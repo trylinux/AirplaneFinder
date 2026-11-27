@@ -130,3 +130,93 @@ This was the biggest preserved-aircraft story of the window and none of the
 eight passes surfaced it: it ran in the defence press, not the museum press,
 and the "museum" is a NASA centre. Future sweeps need a defence-trade query
 set (TWZ, Aviation Week, The Aviationist) alongside the heritage outlets.
+
+# Pass 2 — the regions and leads pass 1 missed
+
+Six further passes: the unread leads, the defence/trade press, Latin America
+with southern Europe and the Nordics, the CIS and eastern Europe, Asia with
+Africa, and local news. **13 more operations** via
+`scripts/apply_news_nov2026_pass2.py`. Totals for the whole sweep: 48
+operations, 26 airframes added, 4 sites added. Live: 31,195 airframes, 6,212 sites.
+
+## Applied in pass 2
+
+Added: VH-3A 150617, Nixon's helicopter, at March Field for restoration (owned
+by the Nixon Library, to return there) · T-1A 95-0071 at Vance AFB · Fokker
+Dr.I flying replica at the Museo Nacional de Aeronautica, Moron · new sites
+for the Sungurlu F-4E (Turkey), the Taubate HM-1 Pantera (Brazil) and the
+Gresham, Wisconsin AH-1 Cobra.
+
+Updated: Edwards F-84F 51-9350 moved to the south gate · Tillamook T-33
+identified as 51-4286 · The Fighter Collection's P-40C 41-13357 under repair
+after a forced landing 28 Aug · Mirage F1CZ 213 on display at Ysterplaat ·
+Pedras Grandes AMX inaugurated, painted as 5522 but really 5541 · Volandia's
+S.55X replica complete and on display · Severomorsk Il-4 off its pedestal.
+
+## Leads closed without a change
+
+- **Stale, not 2026:** Jatai F-5 (2023), Novosibirsk An-2 (2022), Ufa MiG-29s (2024).
+- **Not in the catalogue, so nothing to change:** UcakPark Kocaeli A340 TC-JDL
+  (burnt out 5 Sep 2026, likely destroyed — do not add); The Leonardo, Salt
+  Lake City (C-131 scrapped from 28 Sep, MiG-21 to be cut up); Jumbo Stay 747
+  at Arlanda (being scrapped Nov 2026).
+- **Still unconfirmed:** Gatow A340 16+01 (museum still says "expected" on
+  27 Nov); Midway E-2C 161227's destination; the Brussels-to-Lyon object;
+  Maringa Xavante reinstallation.
+- **RAAF Museum Point Cook:** not closing. Ministerial release 8 Nov 2026 keeps
+  the heritage parts of the base in public ownership; arrangement undecided.
+- **Southern Heritage Air Foundation:** closure confirmed, no aircraft
+  destinations published.
+
+## Not applied — too thin
+
+Gorno-Altaysk Su-24M (Victory Park; social-channel posts, no bort) · Aviapark
+Oreshkovo UTI MiG-15 "1341U" and Tu-143 (forum reposts; the site is not in the
+catalogue) · St Petersburg An-2R on a developer's site (temporary) · Stavropol
+cadet-school MiG-29 (confirmed installed by GTRK Stavropolye, still no bort or
+coordinates) · Palm Springs Air Museum ex-Blue Angels Super Hornet (no BuNo,
+E or F not stated) · Rohtak-Delhi highway dhaba MiG-21 · Danmarks Flymuseum
+Ellehammer loan (arrival unconfirmed).
+
+## Added to the watch list
+
+| when | what |
+|---|---|
+| Jan 2027 | Narita Museum of Aeronautical Sciences reopens after December closure |
+| by 31 Mar 2027 | all Snowbirds CT-114 Tutors reach IMP Trenton; museum recipients to be named |
+| spring 2027 | Angelholms Flygmuseum reopens (postponed again) · US Space & Rocket Center A-12 60-6930 moves to its permanent mount |
+| May 2027 | Belgrade Aeronautical Museum reconstruction due to finish (closed since 2022) |
+| Veterans Day 2027 | Gresham WI Cobra dedicated — get the serial then |
+| undated | three 9/11 F-16s to the NMUSAF Heritage Program · Nixon VH-3A returns to Yorba Linda · Pedreira SP ex-VASP 737-200 · Tu-144D 77115 static restoration at Zhukovsky |
+
+## Found while looking — real, but older than the window
+
+Not applied; these are a backlog for a normal data pass, each with a source in
+the agent reports: Villatobas (Toledo) C-101 E.25-12 · Albacete Mirage F1
+roundabout · Jesolo AMX · Balneario Picarras A-4 N-1012 · Base Tuono F-86K ·
+Poltava MiG-23 · Cherepovets MiG-21PFM ex-Savasleyka · Polotsk cadet school
+MiG-15 · Verkhnyaya Pyshma An-2R and Mi-26 · Yogyakarta F-28 A-2801 ·
+Kaohsiung F-5E 5150 · Subathu MiG-21 · Cold Lake CF-188 188733 · Trenton
+CH-125 9641 · Lakehurst F-4 · Barnes ANGB A-10 · Dyess A-10 and F-16 ·
+Cecil Field S-3B 159746 · Evans Head P-3 A9-752 · Sculthorpe F-5E replica ·
+Ulster Aviation Society Harrier ZD465 and SB.5 WG768 · South Yorkshire
+Bolingbroke 9893 · Engels "Patriot" park inventory with borts and c/ns.
+
+## One more defect spotted
+
+SAAF Museum Ysterplaat holds Mirage III 857 twice (ids 38383 "R2Z" and 38260
+"RZ"). Same tail, one airframe — merge.
+
+## Coverage after pass 2
+
+Now genuinely searched with nothing found in the window: Ukraine (State
+Aviation Museum news read in full; no damage or removals reported), Belarus,
+Hungary, Romania, Bulgaria, Slovakia, the Baltics, Spain, Portugal, Mexico,
+Colombia, Chile, Peru, India beyond NITK, Indonesia, Thailand, Vietnam,
+Taiwan, South Korea, Nigeria, Egypt.
+
+Still weak: most of sub-Saharan Africa, the Caucasus and Central Asia, the
+Caribbean and Central America, China, the Gulf, Malta, Iceland. US local news
+was searched by theme, not state by state — search tools ignore date terms,
+so small-town monument changes remain the likeliest misses. Scramble,
+Key.Aero/FlyPast and DVIDS could not be read at all.
