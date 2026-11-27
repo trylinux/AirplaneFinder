@@ -1,0 +1,116 @@
+# News sweep — 29 Aug to 27 Nov 2026
+
+Eight regional research passes over 90 days of aviation-museum news, matched
+against the live catalogue. **34 operations applied live** by
+`scripts/apply_news_nov2026.py` (resumable; `actions.log` beside this file):
+20 airframes added, 1 site added, 5 airframes relinked, 12 display statuses
+changed, 3 identities corrected. 31,169 -> 31,189 airframes, 6,208 -> 6,209 sites.
+
+Only COMPLETED events were applied. Announcements are in the watch list.
+
+## Coverage — read this first
+
+**The sweep is partial.** Every regional pass ran out of web-search budget
+after 19-30 queries. What was read thoroughly: Vintage Aviation News (whole
+window, all categories), General Aviation News, Fox Alpha Zoulou's three
+monthly French round-ups, dlapilota.pl, Aerobuzz, the Classic Wings hub.
+
+Not covered, so absence here is not evidence: Italy, Spain, Portugal, Greece,
+Austria, the Nordics bar Finland; all of Africa; Latin America bar one
+Brazilian and one Chilean item; Ukraine, Russia and the rest of the CIS bar
+one item; India beyond two queries; SE Asia, China, Korea; US local news
+(VFW-post and park monuments, gate guards, small-museum closures).
+
+## Applied
+
+Added: F-117A 85-0818 (Udvar-Hazy) · TAV-8B 164122 (Hickory) · AV-8B 165429
+(Navy-Marine Corps Memorial Stadium) · AV-8B+ 166288 (NNAM) · DC-3 NC17334
+Flagship Detroit (Mid America Flight Museum) · JF-86F 52-4608 (Estrella) ·
+Yak-52W (Fargo) · Prime Air MK30 (Museum of Flight) · F-5E 73-0932 (Flying
+Leatherneck, store) · PT-26 FV729 (Nanton, store) · Curtiss Oriole (Cradle of
+Aviation, restoration) · C-47 PH-PBA (Aviodrome) · Mirage IIIE 571 (Excenevex)
+· Alouette II 2165 (Morbihan Aero Musee) · PZL M26 Iskierka (Krakow) · Mi-24V
+and Mi-8PS-11 0835 (Kunovice) · SpaceJet JA26MJ (Aichi) · Fokker 100 VH-NPU
+(HARS) · new site NITK Surathkal with its MiG-21 two-seater.
+
+Relinked: B-25J 5237 Reynolds-Alberta -> Nanton · Varsity WL679 Cosford ->
+Chetton · Venom NF.3 WX853 London Colney -> Coltishall (fuselage only; wings
+had not followed) · PBY-5A N459CF American Heritage -> EAA (loan to summer
+2027) · the Savigny T-6 -> CANOPEE.
+
+Status: Air Zoo SBD-1 01612 on display · P-40E AK803 under restoration at
+Duxford · Magister 60 on its pedestal at BA 106 · RAAF Museum Catalina into
+store · seven California Science Center exhibits (Endeavour, Harrier T.4,
+F11F, Pitts S-1C, Mercury, Gemini, Apollo-Soyuz) on display now the Samuel
+Oschin Air and Space Center has opened · link note on Old Rhinebeck's Spirit
+of St. Louis, wintering at Lakeland.
+
+## Three existing errors the news exposed
+
+- **USS Midway's Hawkeye was filed as an E-2B with no BuNo.** The aircraft on
+  deck 2004-2026 was E-2C 161227; it has been replaced by E-2C 166506. Row
+  2299 now carries the new identity and records the swap.
+- **USS Midway's Skyraider had no BuNo** — 127922, built as an AD-4W.
+- **Aviodrome's Catalina carried the Dakota's registration.** PH-PBA is the
+  C-47; row 29667 (PBY-5A) had it. Tail blanked rather than guessed, and the
+  Dakota — which was missing entirely — added. The Catalina's own
+  registration needs confirming.
+
+## Judgement calls
+
+- **Loans follow the aircraft.** The Collings PBY is recorded at Oshkosh
+  because that is where it is until summer 2027. It must be relinked back.
+- **The Spirit of St. Louis replica was NOT relinked** — Florida Air Museum
+  has no record in the catalogue, and a five-month stay does not justify
+  creating one. Link note instead.
+- **Three French items rest on one blog** (Mirage IIIE 571, Alouette II 2165,
+  the CANOPEE T-6). Fox Alpha Zoulou has been reliable on base displays, and
+  each description says "single source". The T-6's reported "88-10675" looks
+  like a manufacturer number, not a serial, so it is in the description only.
+- **Venom WX853** is recorded at Coltishall on a fuselage-only move. The
+  "Spirit of Coltishall Association" record is treated as the Heritage Centre
+  site; if those are two organisations on one airfield, rename, do not split.
+- **Kunovice Mi-24V and the Fargo Yak-52W have no serial** in any article.
+- **NITK coordinates are the campus** (Nominatim), not a fix on the airframe.
+
+## Watch list — announced, not applied
+
+| when | what |
+|---|---|
+| 24 Dec 2026 | **Southern Heritage Air Foundation, Tallulah LA closes permanently.** One row (Pratt Sport Spitfire N459RP, museum 3509). Delete or relink once the collection disperses |
+| by Christmas 2026 | Newark Air Museum expects a Hawk T.1 (serial not given) |
+| Dec 2026 | Chetton Heritage Museum open day 6 Dec — confirms the Varsity |
+| 29 Jan 2027 | Aichi Museum of Flight reopens |
+| 1 May 2027 | Tokorozawa Aviation Museum reopens, with a C-1 cockpit section |
+| summer 2027 | Air Zoo's SBD-1 01612 ships to Flying Leatherneck; Collings PBY leaves EAA |
+| 2027-28 | Flying Leatherneck opens at the Great Park (catalogue holds 2 of its 40+ aircraft); Museu Aeroespacial Paulista, Sao Paulo, opens to the public; Finnish Aviation Museum moves into its new building; Pole Aeronautique d'Avord moves (Mar 2028) |
+| undated | MHM Gatow: A340 16+01 "Konrad Adenauer" forward fuselage was in transit 19 Nov, arrival unconfirmed · Tillamook: PV-2 Harpoon and AT-11 to come from Utah · Military Aviation Museum: A6M3 Zero ferry from Everett · Empire State Aerosciences: C-53B "Elli May" from Plattsburgh · Fort Worth Aviation Museum: A-10 from Sheppard · Nimrod XV232 Coventry -> Manston by road · Mirage IIIE 504 leaving the Roquebrune radar base for Bordeaux · Jaguar A-148 leaving Saint-Dizier · Snowbirds CT-114 Tutors retiring at Trenton, recipients unnamed · Nowra's "Chopper on a Stick" returns as a Seahawk replica · SWISS A340 HB-JMH to the Verkehrshaus in 2028 if funded |
+
+## Not applied, and why
+
+- **USS Midway E-2C 161227** — removed from display, destination undecided.
+  No row created for an aircraft with nowhere to be.
+- **Stavropol cadet-school MiG-29** — new monument, one source, no bort
+  number, no coordinates. Wants russianplanes confirmation.
+- **Kocaeli Aviation Science Center A340 fire** — the site is not in the
+  catalogue, and the article gives no date or registration.
+- **Caravelle F-GCVJ, Rennes** — moved into a hangar of a museum that does not
+  exist yet.
+- **BA 123 Orleans-Bricy base museum** — one blog line, a Noratlas nose.
+- **Tillamook T-33** — the article gives 51-4286 in text and 51-2486 in a
+  caption. Tail left blank until one is confirmed.
+- **Wethersfield Airfield Museum (closed)** and the MS.760 at Tarbes (moved out
+  of public view) — neither was ever in the catalogue.
+- **Vanuatu B-17E 41-9227** — recovered wreckage, not an airframe on display.
+- Brussels "exceptional piece to Lyon" — headline only, object unidentified.
+
+## Unread leads for the next pass
+
+Mirage F1CZ 213 unveiled at the SAAF Museum (defenceWeb, would not load) ·
+Edwards AFB F-84F at the south gate · March Field VH-3A · Jatai, Goias F-5
+monument · Maringa AT-26 Xavante reinstallation · Novosibirsk An-2 monument ·
+veteran-donated monuments reported for Ufa, Yoshkar-Ola and Andreapol ·
+RAAF Williams Point Cook divestment and what it means for the RAAF Museum.
+
+Useful standing sources: capa-acca.com/news (Canada, monthly), airmuseums.co.uk/updates
+(UK log), foxalphazoulou.overblog.com (France, monthly), grahamorphan.substack.com (NZ).
