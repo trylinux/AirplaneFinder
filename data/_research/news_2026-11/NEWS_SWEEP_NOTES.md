@@ -220,3 +220,60 @@ Caribbean and Central America, China, the Gulf, Malta, Iceland. US local news
 was searched by theme, not state by state — search tools ignore date terms,
 so small-town monument changes remain the likeliest misses. Scramble,
 Key.Aero/FlyPast and DVIDS could not be read at all.
+
+# Backlog pass — changes older than the 90-day window
+
+Everything the sweep turned up that predated 29 Aug 2026, re-verified against a
+dated source first, then applied by `scripts/apply_news_backlog_nov2026.py`.
+**30 operations.** Live after this pass: 31,208 airframes, 6,219 sites.
+
+## Applied
+
+New sites (7): Villatobas C-101 E.25-12 (Spain) · Base Tuono F-86K 54-1288
+(Italy) · Stsiapyanka Su-7B, Minsk · Polotsk Cadet School MiG-15 (Belarus) ·
+Gorno-Altaysk Su-24 (Russia) · Pinegrove School MiG-21, Subathu (India) ·
+National POW/MIA Memorial S-3B 159746, Cecil Field (Florida).
+
+Added at existing sites (8): Yak-40 044 at the Muzeum Wojska Polskiego ·
+F-28 A-2801 at Dirgantara Mandala, Yogyakarta · F-5E 5150 at Chung Cheng
+Preparatory School · CF-188 188733 at Cold Lake Air Force Museum · an A-10 and
+an F-16 at Dyess (no serials published) · F/A-18E 165536 at Palm Springs ·
+T-37B 67-14748 at Natal, painted as FAB 0930.
+
+Moved or re-statused (4): CH-125 9641 Comox -> National Air Force Museum of
+Canada, in store · MUSAM Ro.41 on display · Barnes A-10 79-0100 off its
+pedestal · Oreshkovo Mi-26 identified as bort 68.
+
+Notes on seven existing rows, and two duplicates deleted:
+- **Aviodrome Catalina (29667).** It was PH-PBY, which left Lelystad for the US
+  on 29 May 2019 and is N459CF — the Collings aircraft already in the catalogue
+  (25164, now at EAA). Aviodrome holds no Catalina.
+- **Ysterplaat Mirage III 857 (38260).** 857 is an R2Z; the RZ row was the copy.
+
+## Verified, and deliberately not applied
+
+- **Su-22M4 3306, Sosnowiec -> Zbroslawice.** The only source is dated four days
+  BEFORE the planned move. Caveat written on the row; relink when confirmed.
+- **Poltava MiG-23.** Museum 5087 already holds a MiG-23; adding the Aug 2026
+  arrival blind risked a duplicate. Needs a by-hand look at which is which.
+- **UTI MiG-15 1341U at Oreshkovo.** Already in the catalogue (34075).
+- **Condeuba, Bahia C-130H FAB 2479** — museum not built, arrival unconfirmed.
+- **BAC 1-11 G-AVMO** — gone from East Fortune; the nose's arrival at Gatwick
+  rests on a reader comment.
+- **Cytadela Su-22M4** — the catalogue already has 8512 there.
+- **Lakehurst F-4 and Dyess A-10/F-16 serials** — unpublished.
+- **Brussels-to-Lyon** — still unidentified; tags hint at the Voisin LA.
+
+## Gaps this exposed
+
+- **UMMC Museum Complex, Verkhnyaya Pyshma is not in the catalogue at all** —
+  only a single I-16 monument is. One of Russia's largest military museums; its
+  An-2R and Mi-26 could not be added without it. Wants a full build.
+- **Aviapark Oreshkovo is filed as three "Vorotynsk Aircraft Monuments"
+  records** (5248, 5255, 5276). It is one ticketed open-air museum at
+  ul. Aerodromnaya 4, Vorotynsk. Merge and rename; the museum's own roster has
+  ~40 exhibits with pages that give borts and c/ns.
+- **Nationaal Militair Museum's Catalina 16-212** (c/n 1679) does not appear
+  under Soesterberg.
+- **CH-125 9641's Comox placement was never sourced** — check the rest of the
+  Comox roster the same way.
