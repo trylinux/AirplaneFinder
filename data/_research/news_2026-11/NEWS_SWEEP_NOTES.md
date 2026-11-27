@@ -114,3 +114,19 @@ RAAF Williams Point Cook divestment and what it means for the RAAF Museum.
 
 Useful standing sources: capa-acca.com/news (Canada, monthly), airmuseums.co.uk/updates
 (UK log), foxalphazoulou.overblog.com (France, monthly), grahamorphan.substack.com (NZ).
+
+## Added after the sweep — the one the sweep missed
+
+**SR-71A 61-7980 (NASA 844), Armstrong Flight Research Center** — removed from
+its outdoor public display; absent in satellite imagery since at least
+17 May 2026, reported 24 Sep 2026 by Aviation Week and TWZ. Aviation Week's
+sources say it went into a hangar for inspection, amid NASA's X-plane push and
+unconfirmed reports that former SR-71 staff were contacted. NASA has confirmed
+nothing: "no additional information to share regarding the aircraft at this
+time." Row 118 set to `in_storage` at the same site with the uncertainty
+written into the description. Not relinked — no source places it anywhere else.
+
+This was the biggest preserved-aircraft story of the window and none of the
+eight passes surfaced it: it ran in the defence press, not the museum press,
+and the "museum" is a NASA centre. Future sweeps need a defence-trade query
+set (TWZ, Aviation Week, The Aviationist) alongside the heritage outlets.
