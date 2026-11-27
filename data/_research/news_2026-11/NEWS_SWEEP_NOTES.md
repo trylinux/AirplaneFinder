@@ -266,13 +266,15 @@ Notes on seven existing rows, and two duplicates deleted:
 
 ## Gaps this exposed
 
-- **UMMC Museum Complex, Verkhnyaya Pyshma is not in the catalogue at all** —
-  only a single I-16 monument is. One of Russia's largest military museums; its
-  An-2R and Mi-26 could not be added without it. Wants a full build.
-- **Aviapark Oreshkovo is filed as three "Vorotynsk Aircraft Monuments"
-  records** (5248, 5255, 5276). It is one ticketed open-air museum at
-  ul. Aerodromnaya 4, Vorotynsk. Merge and rename; the museum's own roster has
-  ~40 exhibits with pages that give borts and c/ns.
+- ~~UMMC Museum Complex, Verkhnyaya Pyshma is not in the catalogue~~ —
+  **wrong.** It was museum 1415 all along, filed as "Battle Glory of the Urals
+  Museum of Military Equipment" with 52 aircraft; the search used
+  UMMC/Pyshma/Krylya and missed that name. Renamed "UMMC Museum Complex (Battle
+  Glory of the Urals)" so it is findable, Mi-26 added (identity unpublished).
+  The 1987 An-2R reported assembled in Aug 2026 is taken to be the existing
+  An-2R RA-33353 (c/n 1G226-12, a 1987 batch) and was not added again.
+- ~~Aviapark Oreshkovo filed as three "Vorotynsk Aircraft Monuments" records~~
+  — done 27 Nov 2026, see ORESHKOVO_NOTES.md.
 - **Nationaal Militair Museum's Catalina 16-212** (c/n 1679) does not appear
   under Soesterberg.
 - **CH-125 9641's Comox placement was never sourced** — check the rest of the
