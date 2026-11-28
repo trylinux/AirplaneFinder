@@ -36,7 +36,7 @@ Run as root/sudo on the production host. `debian` below is the user that owns
 2. **Lock the key to the deploy script** in `~debian/.ssh/authorized_keys`, one line:
 
    ```
-   restrict,command="/storage/AirplaneFinder/scripts/deploy_remote.sh" ssh-ed25519 AAAA... airplanefinder-deploy
+   restrict,command="/bin/bash /storage/AirplaneFinder/scripts/deploy_remote.sh" ssh-ed25519 AAAA... airplanefinder-deploy
    ```
 
    `restrict` disables shell, forwarding and pty. The only thing the key can do is
@@ -62,7 +62,7 @@ Run as root/sudo on the production host. `debian` below is the user that owns
 
    Compare the fingerprint to `ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub` on the server.
 
-6. Dry run by hand: `sudo -u debian /storage/AirplaneFinder/scripts/deploy_remote.sh`
+6. Dry run by hand: `sudo -u debian bash /storage/AirplaneFinder/scripts/deploy_remote.sh`
    (already at origin/main, so it only restarts and health-checks).
 
 ## GitHub setup (repo trylinux/AirplaneFinder)
