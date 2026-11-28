@@ -116,3 +116,15 @@ def test_public_pages_use_the_register_shell(client, path):
     assert "airplane<span>.</span>museum" in body
     assert "Aircraft Finder" not in body
     assert "fonts.googleapis.com" not in body, "public fonts are self-hosted"
+
+
+def test_static_assets_are_served_by_the_app_under_assets(client):
+    """Production nginx serves a stale /static/ directory; assets must not
+    route through it. See create_app()."""
+    body = client.get("/").get_data(as_text=True)
+    assert 'href="/assets/css/style.css' in body
+    assert "/static/" not in body
+    r = client.get("/assets/css/style.css")
+    assert r.status_code == 200 and b"The Register" in r.data
+    r = client.get("/assets/fonts/b612-latin-400-normal.woff2")
+    assert r.status_code == 200

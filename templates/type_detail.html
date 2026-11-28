@@ -29,10 +29,10 @@
     {% for r in rows %}
     {% set a = r.aircraft %}{% set l = r.link %}
     <tr data-href="/aircraft/{{ a.id }}" data-search="{{ [a.tail_number, a.aircraft_name, a.full_designation, l.museum.name if l, l.museum.city if l, l.museum.country if l] | select | join(' ') | lower }}">
-        <td class="mono"><a class="row-link" href="/aircraft/{{ a.id }}">{{ a.tail_number or '—' }}</a></td>
+        <td class="mono"><a class="row-link" href="/aircraft/{{ a.id }}">{% if a.tail_number %}{{ a.tail_number }}{% else %}<span class="muted" style="font-family:var(--ui);font-size:14px">Serial not recorded</span>{% endif %}</a></td>
         <td>{% if a.aircraft_name %}<i>{{ a.aircraft_name }}</i>{% endif %}</td>
         <td>{{ a.full_designation or a.model }}</td>
-        <td>{% if l %}<a href="/museums/{{ l.museum.id }}">{{ l.museum.name }}</a><span class="loc">{{ [l.museum.city, l.museum.state_province, l.museum.country] | select | join(', ') }}{% if r.more %} · and {{ r.more }} more{% endif %}</span>{% else %}<span class="muted">Not on public display</span>{% endif %}</td>
+        <td class="block">{% if l %}<a href="/museums/{{ l.museum.id }}">{{ l.museum.name }}</a><span class="loc">{{ [l.museum.city, l.museum.state_province, l.museum.country] | select | join(', ') }}{% if r.more %} · and {{ r.more }} more{% endif %}</span>{% else %}<span class="muted">Not on public display</span>{% endif %}</td>
         <td class="status">{{ (l.display_status | pretty_enum) if l else '' }}</td>
     </tr>
     {% endfor %}

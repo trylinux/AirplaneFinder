@@ -8,22 +8,22 @@
     <p class="subtitle">Sites in the register closest to you, and what each has on display.</p>
 </div>
 
-<div class="card">
+<div class="near-form">
     <div class="search-bar">
-        <input type="text" id="loc-input" placeholder="Zip code or city..." autocomplete="postal-code">
-        <select id="radius" style="max-width:12rem;">
+        <label for="loc-input" class="visually-hidden">Town, city or postcode</label>
+        <input type="search" id="loc-input" placeholder="Town, city or postcode" autocomplete="postal-code">
+        <button class="btn btn-primary" id="btn-search" type="button">Search</button>
+    </div>
+    <div class="filter-row">
+        <label for="radius">Distance</label>
+        <select id="radius" class="select-input">
             <option value="">Any distance</option>
             <option value="25">Within 25 miles</option>
             <option value="50">Within 50 miles</option>
             <option value="100" selected>Within 100 miles</option>
             <option value="250">Within 250 miles</option>
         </select>
-        <button class="btn btn-primary" id="btn-search">
-            <i class="fa-solid fa-magnifying-glass"></i> Search
-        </button>
-        <button class="btn btn-secondary" id="btn-gps">
-            <i class="fa-solid fa-crosshairs"></i> Use my location
-        </button>
+        <button class="btn btn-secondary" id="btn-gps" type="button">Use my location</button>
     </div>
     <div id="status" class="form-message" style="margin-top:.5rem;"></div>
 </div>

@@ -84,8 +84,17 @@ _DEFAULT_SECRET_KEY = "change-me-in-production"
 
 
 def create_app():
-    app = Flask(__name__)
+    # Static files are served by Flask under /assets rather than /static.
+    # Production's nginx has a `location /static/` that serves a stale copy
+    # of the directory from before the app moved to /storage (last modified
+    # 14 Sep 2026), so every deploy shipped new templates against old CSS
+    # and JS. /assets is proxied to gunicorn like every other path, so the
+    # files always match the deployed commit. Point nginx's static location
+    # at /storage/AirplaneFinder/static before moving this back.
+    app = Flask(__name__, static_url_path="/assets")
     app.config.from_object(Config)
+    # Fingerprinted by the ?v= query string in the templates.
+    app.config.setdefault("SEND_FILE_MAX_AGE_DEFAULT", 60 * 60 * 24 * 7)
 
     # Refuse to boot in production with the placeholder SECRET_KEY. Sessions
     # are signed with this key — a known value means anyone can forge a

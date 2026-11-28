@@ -113,6 +113,8 @@ i[class*="fa-"] { display: none !important; }
 .muted, .d-dim { color: var(--ink-2); }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 [hidden] { display: none !important; }
+.m-only { display: none; }
+@media (max-width: 700px) { .m-only { display: inline; } }
 
 .container { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
 
@@ -248,7 +250,7 @@ label { display: block; font-family: var(--ui); font-size: 12px; letter-spacing:
 .result-table th.sortable-th { cursor: pointer; }
 .result-table th.sortable-th:hover { color: var(--ink); }
 .result-table th .sort-indicator { color: var(--signal-text); margin-left: 4px; }
-.result-table td.mono, .register td.mono { font-family: var(--mono); font-size: 15px; }
+.result-table td.mono, .register td.mono { font-family: var(--mono); font-size: 15px; white-space: nowrap; }
 .register td.num { font-family: var(--ui); font-variant-numeric: tabular-nums; font-size: 15px; }
 .result-table .row-link strong, .register .row-link { font-weight: 600; }
 .register .loc { display: block; font-size: 14px; color: var(--ink-2); }
@@ -410,5 +412,19 @@ pre code { font-size: inherit; }
     .result-table tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
     .result-table td { border: 0; padding: 0; }
     .result-table td:empty { display: none; }
+
+    /* Register tables (types, type pages, museum rosters) stack the same way:
+       the first cell is the heading line, the rest follow as one line of
+       metadata; a cell marked .block (a place) gets its own line. */
+    .register thead { display: none; }
+    .register, .register tbody, .register tr { display: block; width: 100%; }
+    .register tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .register td { display: inline; border: 0; padding: 0; margin-right: 12px; font-size: 15px; }
+    .register td:first-child { display: block; margin: 0 0 2px; font-size: 17px; }
+    .register td.block { display: block; margin: 4px 0 0; }
+    .register td:empty { display: none; }
+    .register td.status, .register td.num, .register td.mono:not(:first-child) { font-family: var(--ui); font-size: 13px; color: var(--ink-2); }
+    .register td.status:not(:empty)::before { content: "· "; }
+    .register td[style*="text-align:right"] { text-align: left !important; }
     .result-table td:nth-child(n+3) { display: inline; margin-right: 14px; font-family: var(--ui); font-size: 13px; color: var(--ink-2); }
 }
