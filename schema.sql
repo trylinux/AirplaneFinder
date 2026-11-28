@@ -22,8 +22,25 @@ CREATE TABLE IF NOT EXISTS users (
     contribution_count INT       DEFAULT 0 NOT NULL,
     failed_login_count INT       NOT NULL DEFAULT 0,
     locked_until    TIMESTAMP    NULL DEFAULT NULL,
+    -- Part of the login identity; rotating it revokes the user's sessions.
+    -- See migrate_login_security.sql.
+    session_token   VARCHAR(64)  NULL DEFAULT NULL,
     created_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- ─────────────────────────────────────────────
+-- Failed-login counter per (username, client address)
+-- ─────────────────────────────────────────────
+CREATE TABLE IF NOT EXISTS login_throttle (
+    id            INT AUTO_INCREMENT PRIMARY KEY,
+    username      VARCHAR(80) NOT NULL,
+    ip            VARCHAR(45) NOT NULL,
+    failed_count  INT         NOT NULL DEFAULT 0,
+    locked_until  DATETIME    NULL DEFAULT NULL,
+    updated_at    DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_login_throttle (username, ip),
+    INDEX idx_login_throttle_updated (updated_at)
 ) ENGINE=InnoDB;
 
 -- ─────────────────────────────────────────────

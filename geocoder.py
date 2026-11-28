@@ -12,6 +12,8 @@ future use so the same query never hits external services twice.
 import math
 import logging
 import re
+import threading
+import time
 
 from sqlalchemy import and_ as db_and_
 
@@ -129,6 +131,53 @@ def _guess_country_code(location_str):
     return "us"
 
 
+# ── Negative cache ────────────────────────────────────────────
+#
+# Successful lookups are cached in the database. Failures were not cached
+# at all, so every repeat of a string nobody can resolve made another
+# blocking request to the public Nominatim service. Remember misses in
+# memory for a few minutes; bounded so junk input cannot grow it forever.
+
+MAX_LOCATION_LENGTH = 200
+_MISS_TTL = 10 * 60
+_MISS_MAX = 2048
+_miss_cache = {}
+_miss_lock = threading.Lock()
+
+
+def _miss_key(location_str):
+    return " ".join(location_str.lower().split())
+
+
+def _recently_missed(location_str):
+    key = _miss_key(location_str)
+    with _miss_lock:
+        expires = _miss_cache.get(key)
+        if expires is None:
+            return False
+        if expires < time.monotonic():
+            _miss_cache.pop(key, None)
+            return False
+        return True
+
+
+def _remember_miss(location_str):
+    now = time.monotonic()
+    with _miss_lock:
+        if len(_miss_cache) >= _MISS_MAX:
+            for key in [k for k, exp in _miss_cache.items() if exp < now]:
+                _miss_cache.pop(key, None)
+            if len(_miss_cache) >= _MISS_MAX:
+                _miss_cache.pop(next(iter(_miss_cache)), None)
+        _miss_cache[_miss_key(location_str)] = now + _MISS_TTL
+
+
+def _reset_miss_cache():
+    """Test hook."""
+    with _miss_lock:
+        _miss_cache.clear()
+
+
 # ── Main resolver ─────────────────────────────────────────────
 
 def resolve_location(location_str, db=None, ZipCode=None):
@@ -150,7 +199,7 @@ def resolve_location(location_str, db=None, ZipCode=None):
         (lat, lon) tuple of floats, or (None, None) if unresolvable.
     """
     location_str = location_str.strip()
-    if not location_str:
+    if not location_str or len(location_str) > MAX_LOCATION_LENGTH:
         return None, None
 
     # ── Layer 1: Database cache ──
@@ -181,6 +230,9 @@ def resolve_location(location_str, db=None, ZipCode=None):
         z = ZipCode.query.filter(or_(*clauses)).first()
         if z:
             return float(z.latitude), float(z.longitude)
+
+    if _recently_missed(location_str):
+        return None, None
 
     # ── Layer 2: pgeocode (offline postal codes) ──
 
@@ -215,6 +267,7 @@ def resolve_location(location_str, db=None, ZipCode=None):
         _cache_result(location_str, lat, lon, country_code, db, ZipCode)
         return lat, lon
 
+    _remember_miss(location_str)
     return None, None
 
 

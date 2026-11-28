@@ -1,7 +1,6 @@
 """Airframe histories, map discovery, and aircraft-focused itinerary suggestions."""
 from datetime import date
 from math import isfinite
-from urllib.parse import urlparse
 
 from flask import abort, jsonify, render_template, request
 from flask_login import current_user, login_required
@@ -10,6 +9,7 @@ from sqlalchemy.orm import joinedload
 
 from models import db, Aircraft, AircraftMuseum, AircraftHistoryEvent, Museum, haversine
 from logger import change_log
+from validators import http_url_error
 import routing
 
 HISTORY_TYPES = ('built', 'delivered', 'service', 'registration', 'transfer',
@@ -34,10 +34,9 @@ def history_fields(data):
     clean['event_type'] = clean['event_type'] or 'other'
     if clean['event_type'] not in HISTORY_TYPES:
         raise ValueError('Unknown event type.')
-    if clean['source_url']:
-        parsed = urlparse(clean['source_url'])
-        if parsed.scheme not in ('http', 'https') or not parsed.netloc or parsed.username or parsed.password:
-            raise ValueError('Source URL must be an HTTP or HTTPS link without credentials.')
+    url_error = http_url_error(clean['source_url'], 'Source URL')
+    if url_error:
+        raise ValueError(url_error)
     if not (clean['source_name'] or clean['source_url']):
         raise ValueError('Add a source URL or a source citation (such as a book and page).')
     for field in ('is_approximate', 'is_published'):

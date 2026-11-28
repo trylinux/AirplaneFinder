@@ -46,6 +46,27 @@ def _build_handler(filename):
         return logging.StreamHandler(sys.stderr), exc
 
 
+_CONTROL_CHARS = {c: f"\\x{c:02x}" for c in list(range(32)) + [127]}
+_CONTROL_CHARS[ord("\n")] = "\\n"
+_CONTROL_CHARS[ord("\r")] = "\\r"
+_CONTROL_CHARS[ord("\t")] = "\\t"
+
+
+class _SingleLineFilter(logging.Filter):
+    """Escape control characters so one log call is always one log line.
+
+    Usernames, URL paths and upstream error text all reach these logs. A
+    raw newline in any of them would let a client write lines of its own
+    into an audit log, e.g. a fake LOGIN_SUCCESS."""
+
+    def filter(self, record):
+        message = record.getMessage()
+        clean = message.translate(_CONTROL_CHARS)
+        if clean != message or record.args:
+            record.msg, record.args = clean, None
+        return True
+
+
 def _make_logger(name, filename):
     """Create a named logger that writes to ``logs/<filename>`` if possible,
     or to stderr if the file can't be opened. Either way, callers always get
@@ -61,6 +82,7 @@ def _make_logger(name, filename):
     handler, fallback_reason = _build_handler(filename)
     handler.setFormatter(_FMT)
     logger.addHandler(handler)
+    logger.addFilter(_SingleLineFilter())
 
     # If we fell back, leave a single line on stderr at startup so an
     # operator notices the misconfig — without this, structured logs

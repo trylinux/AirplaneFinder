@@ -38,6 +38,13 @@ class User(UserMixin, db.Model):
     failed_login_count = db.Column(db.Integer, default=0, nullable=False)
     locked_until = db.Column(db.DateTime, nullable=True)
     created_at = db.Column(db.DateTime, server_default=db.func.now())
+    # Per-user session secret. It is part of the Flask-Login identity
+    # (see get_id), so rotating it invalidates every session and remember
+    # cookie already issued for this user. Rotated on logout, password
+    # change, role change and deactivation. NULL only on rows that predate
+    # the column; such a row cannot authenticate until its next login.
+    session_token = db.Column(db.String(64), nullable=True,
+                              default=lambda: secrets.token_hex(32))
 
     # Default lazy loading; the only site that walks user.api_keys is
     # User.to_dict. Everywhere else queries ApiKey directly via its own model.
@@ -54,6 +61,24 @@ class User(UserMixin, db.Model):
 
     def check_password(self, password):
         return check_password_hash(self.password_hash, password)
+
+    def get_id(self):
+        """Flask-Login identity: ``<id>:<session_token>``.
+
+        The stock UserMixin returns the bare id, which makes the signed
+        remember cookie a credential that never expires and cannot be
+        revoked. Binding the token in means load_user can reject any
+        cookie minted before the last rotation."""
+        return f"{self.id}:{self.session_token or ''}"
+
+    def ensure_session_token(self):
+        """Give a pre-migration row its first token. Caller commits."""
+        if not self.session_token:
+            self.rotate_session_token()
+
+    def rotate_session_token(self):
+        """Invalidate every existing session for this user. Caller commits."""
+        self.session_token = secrets.token_hex(32)
 
     @property
     def is_active(self):
@@ -164,6 +189,38 @@ class User(UserMixin, db.Model):
             "assigned_countries": [a.country for a in self.country_assignments],
             "api_keys": [k.to_dict() for k in self.api_keys if k.is_active],
         }
+
+
+class LoginThrottle(db.Model):
+    """Failed-login counter for one (username, client address) pair.
+
+    The account-level counter on User locks the account for everybody,
+    which lets a stranger lock out a named user with five bad guesses.
+    This row scopes the fast lock to the address the guesses came from;
+    the account-level lock stays as a slower backstop against guessing
+    spread across many addresses. Rows exist for unknown usernames too,
+    so the lock response says nothing about whether an account exists.
+    """
+    __tablename__ = "login_throttle"
+    __table_args__ = (db.UniqueConstraint("username", "ip", name="uq_login_throttle"),)
+
+    id = db.Column(db.Integer, primary_key=True)
+    username = db.Column(db.String(80), nullable=False)   # lowercased
+    ip = db.Column(db.String(45), nullable=False)
+    failed_count = db.Column(db.Integer, nullable=False, default=0)
+    locked_until = db.Column(db.DateTime, nullable=True)
+    updated_at = db.Column(db.DateTime, nullable=False,
+                           default=lambda: datetime.now(timezone.utc),
+                           onupdate=lambda: datetime.now(timezone.utc), index=True)
+
+    @property
+    def is_locked(self):
+        if self.locked_until is None:
+            return False
+        lu = self.locked_until
+        if lu.tzinfo is None:
+            lu = lu.replace(tzinfo=timezone.utc)
+        return datetime.now(timezone.utc) < lu
 
 
 class UserMuseumAssignment(db.Model):
