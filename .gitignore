@@ -1,6 +1,7 @@
 .idea
 __pycache__
 .*
+!.github/
 logs/*
 merged_pairs.*
 *.log
