@@ -190,7 +190,8 @@ def test_feature_pages_and_edit_access(client, manager_user, viewer_user, make_a
     for route in ['/map','/trips',f'/aircraft/{a.id}/history']:
         response=client.get(route,headers=headers)
         assert response.status_code==200
-        assert (b'mobile-layout' in response.data) == phone
+        # One responsive template set since the Nov 2026 redesign.
+        assert b'register-layout' in response.data
     login_as(client, manager_user)
     assert client.get(f'/admin/aircraft/{a.id}/history',headers=headers).status_code==200
     login_as(client, viewer_user)

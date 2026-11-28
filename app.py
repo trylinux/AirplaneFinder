@@ -41,7 +41,7 @@ from models import (
     Museum, Aircraft, AircraftAlias, AircraftMuseum, AircraftFact, ZipCode, haversine,
     UserMuseumAssignment, UserCountryAssignment,
     AircraftTemplate, AircraftTemplateAlias,
-    AircraftType, AircraftTypeAlias, type_match_key,
+    AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
     join_designation,
 )
 from geocoder import resolve_location
@@ -356,7 +356,7 @@ def _generate_csp_nonce():
 
 
 # Hand-curated enum labels. MUST stay in sync with PRETTY_ENUM_OVERRIDES in
-# static/js/app.js and templates/mobile/base.html — the same values are
+# static/js/app.js — the same values are
 # rendered server-side on the detail pages and client-side in the directories.
 PRETTY_ENUM_OVERRIDES = {
     "missile_rocket": "Missile / Rocket",
@@ -500,13 +500,14 @@ def _inject_mobile_flag():
 
 
 def mobile_render(name, **context):
-    """Render ``mobile/<name>`` for phone clients, else the desktop ``<name>``.
+    """Render a public template — the same one on every device.
 
-    Public routes have dedicated mobile templates. Management routes use
-    the shared responsive templates on every device.
+    Phones used to get separate ``mobile/<name>`` templates.
     """
-    if getattr(g, "is_mobile", False):
-        return render_template(f"mobile/{name}", **context)
+    # The Register redesign (Nov 2026) folded the separate phone templates
+    # into one responsive set, so every device gets the same page. The
+    # helper stays so routes keep one call site and is_mobile is still
+    # available to templates that want it.
     return render_template(name, **context)
 
 
@@ -634,7 +635,18 @@ def _user_can_write_museum(museum_id):
 
 @app.route("/")
 def index():
-    return mobile_render("index.html")
+    stats = {
+        "aircraft": Aircraft.query.count(),
+        "museums": Museum.query.count(),
+        "countries": db.session.query(func.count(func.distinct(Museum.country))).scalar() or 0,
+    }
+    counts = _type_airframe_counts()
+    top_types = sorted(
+        (t for t in _published_types() if counts.get(t.id)),
+        key=lambda t: (-counts[t.id], t.designation),
+    )[:24]
+    return mobile_render("index.html", stats=stats, top_types=top_types,
+                         type_counts=counts, type_total=len(_published_types()))
 
 
 @app.route("/aircraft")
@@ -684,12 +696,24 @@ def aircraft_detail_page(aircraft_id):
     aircraft_type_info = AircraftType.resolve_for(
         aircraft.model, aircraft.variant, aircraft.manufacturer
     )
+    siblings, sibling_total = [], 0
+    if aircraft_type_info is not None and aircraft_type_info.is_published:
+        sib_ids = [i for i in _type_airframe_ids([aircraft_type_info]).get(aircraft_type_info.id, [])
+                   if i != aircraft.id]
+        sibling_total = len(sib_ids)
+        if sib_ids:
+            siblings = (Aircraft.query.filter(Aircraft.id.in_(sib_ids))
+                        .order_by(Aircraft.aircraft_name.is_(None), Aircraft.aircraft_name,
+                                  Aircraft.tail_number)
+                        .limit(6).all())
     return render_template(
         "aircraft_detail.html",
         aircraft=aircraft,
         links=links,
         facts=facts,
         type_info=aircraft_type_info,
+        siblings=siblings,
+        sibling_total=sibling_total,
     )
 
 
@@ -710,6 +734,122 @@ def museum_detail_page(museum_id):
         lnk.aircraft.tail_number or "",
     ))
     return render_template("museum_detail.html", museum=museum, links=links)
+
+
+# ══════════════════════════════════════════════
+# Type pages: "every surviving B-17"
+# ══════════════════════════════════════════════
+#
+# A type page lists every airframe that answers to one AircraftType record.
+# Matching mirrors AircraftType.resolve_for() from the other direction: a
+# base type (no variant) claims every airframe whose MODEL normalises to its
+# key, a variant type claims those whose model+variant does, and an alias
+# claims either. Manufacturer scope is honoured exactly as on the airframe
+# page, so the Pitts S-2s never turn up on the Grumman Tracker page.
+#
+# All of it runs off one pass over (id, model, variant, manufacturer) for
+# the whole catalogue, which is a few hundred milliseconds cold. In
+# production that pass is cached for ten minutes; tests bypass the cache so
+# a record created in a test is visible on the next request.
+
+_TYPE_MATCH_CACHE = {"at": 0.0, "rows": None}
+_TYPE_MATCH_TTL = 600
+
+
+def _published_types():
+    return (AircraftType.query
+            .filter(AircraftType.is_published.is_(True))
+            .order_by(AircraftType.model, AircraftType.variant)
+            .all())
+
+
+def _airframe_key_rows():
+    import time as _time
+    now = _time.monotonic()
+    use_cache = not app.config.get("TESTING")
+    if use_cache and _TYPE_MATCH_CACHE["rows"] is not None and now - _TYPE_MATCH_CACHE["at"] < _TYPE_MATCH_TTL:
+        return _TYPE_MATCH_CACHE["rows"]
+    rows = [
+        (aid, type_match_key(model), type_match_key(model, variant), manufacturer)
+        for aid, model, variant, manufacturer in db.session.query(
+            Aircraft.id, Aircraft.model, Aircraft.variant, Aircraft.manufacturer)
+    ]
+    if use_cache:
+        _TYPE_MATCH_CACHE.update(at=now, rows=rows)
+    return rows
+
+
+def _type_key_index(types):
+    """match_key -> [(type_id, scope)], from types and their aliases."""
+    index = {}
+    for t in types:
+        if t.match_key:
+            index.setdefault(t.match_key, []).append((t.id, t.manufacturer_scope or ""))
+        for alias in t.aliases:
+            if alias.match_key:
+                index.setdefault(alias.match_key, []).append((t.id, alias.manufacturer_scope or ""))
+    return index
+
+
+def _type_airframe_ids(types):
+    """{type_id: [aircraft_id, ...]} for the given types."""
+    index = _type_key_index(types)
+    out = {}
+    for aid, model_key, full_key, manufacturer in _airframe_key_rows():
+        seen = set()
+        for key in {model_key, full_key}:
+            for type_id, scope in index.get(key, ()):
+                if type_id in seen:
+                    continue
+                if manufacturer_matches(scope, manufacturer):
+                    seen.add(type_id)
+                    out.setdefault(type_id, []).append(aid)
+    return out
+
+
+def _type_airframe_counts():
+    return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
+
+
+@app.route("/types")
+def types_page():
+    types = _published_types()
+    counts = _type_airframe_counts()
+    types.sort(key=lambda t: ((t.manufacturer or "").lower(), t.designation))
+    return render_template("types.html", types=types, counts=counts,
+                           total=sum(counts.values()))
+
+
+@app.route("/types/<slug>")
+def type_detail_page(slug):
+    t = AircraftType.query.filter_by(slug=slug, is_published=True).first_or_404()
+    ids = _type_airframe_ids([t]).get(t.id, [])
+    airframes, links_by_aircraft = [], {}
+    if ids:
+        airframes = Aircraft.query.filter(Aircraft.id.in_(ids)).all()
+        # Aircraft.museum_links is a dynamic relationship, so the public
+        # links are fetched in one separate query rather than eager-loaded.
+        for lnk in (AircraftMuseum.query
+                    .options(joinedload(AircraftMuseum.museum))
+                    .filter(AircraftMuseum.aircraft_id.in_(ids))
+                    .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)):
+            links_by_aircraft.setdefault(lnk.aircraft_id, []).append(lnk)
+    rows = []
+    for a in airframes:
+        viewable = links_by_aircraft.get(a.id, [])
+        viewable.sort(key=lambda lnk: (lnk.museum.name or "").lower())
+        rows.append({"aircraft": a, "link": viewable[0] if viewable else None,
+                     "more": len(viewable) - 1 if viewable else 0})
+    # Viewable first, then by country and site, then serial.
+    rows.sort(key=lambda r: (
+        r["link"] is None,
+        (r["link"].museum.country or "").lower() if r["link"] else "",
+        (r["link"].museum.name or "").lower() if r["link"] else "",
+        r["aircraft"].tail_number or "~",
+    ))
+    countries = sorted({r["link"].museum.country for r in rows if r["link"] and r["link"].museum.country})
+    return render_template("type_detail.html", t=t, rows=rows, countries=countries,
+                           viewable=sum(1 for r in rows if r["link"]))
 
 
 # ══════════════════════════════════════════════

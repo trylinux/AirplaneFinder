@@ -1,128 +1,98 @@
-/* Detail pages — /aircraft/<id> and /museums/<id>.
+/* Object pages — /aircraft/<id>, /museums/<id>, /types/<slug>.
  *
- * Loaded by BOTH layouts. style.css and mobile.css declare an identical
- * custom-property set, so these rules render correctly under either shell
- * without knowing which one it is. Everything here is namespaced `d-` so it
- * cannot collide with the `.detail-*` modal classes or the mobile `.m-*` set.
+ * The layout is a museum label: a wide column for the object and a narrow
+ * one for where it is. Namespaced `d-` so nothing here collides with the
+ * directory or admin styles. Tokens come from style.css.
  */
 
-.d-back {
-    display: inline-flex; align-items: center; gap: .45rem;
-    color: var(--text-dim); text-decoration: none;
-    font-size: .85rem; margin-bottom: .9rem;
-}
-.d-back:hover { color: var(--text); }
+.d-wrap { display: flex; flex-wrap: wrap; gap: 32px 56px; margin-top: 8px; }
+.d-main { flex: 999 1 600px; min-width: 0; }
+.d-side { flex: 1 1 320px; min-width: 0; }
 
-.d-head { margin-bottom: 1.25rem; }
-.d-head h1 {
-    font-size: 1.65rem; line-height: 1.2; margin: 0;
-    display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+/* Tombstone */
+.d-maker { font-size: 20px; color: var(--ink-2); line-height: 1.2; }
+.d-title {
+    font-family: var(--serif); font-weight: 600; letter-spacing: -.02em;
+    font-size: clamp(40px, 6vw, 64px); line-height: 1; margin-top: 4px;
 }
-.d-head h1 i { color: var(--primary); font-size: 1.2rem; }
-.d-sub { color: var(--text-dim); margin: .35rem 0 0; font-size: 1rem; }
-.d-headmeta { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
+.d-title .d-maker-inline { display: block; font-size: 20px; font-weight: 400; letter-spacing: 0; color: var(--ink-2); margin-bottom: 6px; }
+.d-ident { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 22px; margin-top: 22px; }
+.d-ident .serial { font-size: clamp(22px, 3vw, 30px); border-bottom-width: 3px; }
+.d-ident .d-name { font-size: clamp(22px, 3vw, 30px); font-style: italic; }
 
-.d-card {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 1.1rem 1.2rem; margin-bottom: 1rem;
+/* Field list: label over value, ruled, three across. */
+.d-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; margin-top: 32px; }
+.d-fields > div { border-top: 1px solid var(--rule); padding: 10px 0 12px; min-width: 0; }
+.d-fields dt { font-family: var(--ui); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.d-fields dd { margin-top: 2px; font-family: var(--ui); font-variant-numeric: tabular-nums; font-size: 16px; overflow-wrap: anywhere; }
+.d-fields dd.mono { font-family: var(--mono); }
+.d-fields dd.text { font-family: var(--serif); font-size: 17px; }
+.d-fields dd .none { color: var(--ink-2); }
+
+.d-section { margin-top: 56px; }
+.d-section > h2 {
+    font-family: var(--ui); font-size: 12px; font-weight: 400; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--ink);
+    border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 16px;
+    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
 }
-.d-card > h2 {
-    font-size: .95rem; margin: 0 0 .85rem; display: flex;
-    align-items: center; gap: .5rem; letter-spacing: .01em;
+.d-section > h2 a { color: var(--signal-text); }
+.d-prose { font-size: 18px; line-height: 1.6; max-width: var(--measure); }
+.d-prose + .d-prose { margin-top: 14px; }
+.d-note { font-family: var(--ui); font-size: 13px; color: var(--ink-2); margin-top: 12px; }
+.d-note a { color: var(--signal-text); }
+.d-empty { font-family: var(--ui); font-size: 15px; color: var(--ink-2); }
+
+/* Also-known-as: plain words, each a search link. */
+.d-aka { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 17px; line-height: 1.5; }
+.d-aka a { text-decoration: none; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.d-aka a:hover { border-bottom-color: var(--signal); }
+
+/* Facts */
+.d-facts { list-style: none; }
+.d-facts li { border-top: 1px solid var(--rule); padding: 14px 0; }
+.d-facts li:last-child { border-bottom: 1px solid var(--rule); }
+
+/* History timeline (rendered by airframe-history.js into .x-timeline) */
+.d-timeline { list-style: none; margin: 0; padding: 0; border: 0; }
+
+/* The location panel — the one raised surface on the site. */
+.d-panel { border: 1px solid var(--ink); background: var(--paper-2); }
+.d-panel-body { padding: 20px 22px; }
+.d-panel-body + .d-panel-body { border-top: 1px solid var(--rule); }
+.d-panel h2 { font-family: var(--ui); font-size: 12px; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.d-place { display: block; margin-top: 8px; font-size: 24px; line-height: 1.2; font-weight: 600; }
+.d-place-loc { margin-top: 4px; font-size: 17px; color: #3A3832; }
+.d-kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 16px; margin-top: 16px; font-size: 15px; }
+.d-kv dt { font-family: var(--ui); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); padding-top: 2px; }
+.d-kv dd { font-family: var(--ui); }
+.d-kv dd.mono { font-family: var(--mono); }
+.d-kv dd.num { font-variant-numeric: tabular-nums; }
+.d-panel-actions { display: flex; border-top: 1px solid var(--ink); }
+.d-panel-actions a { flex: 1; text-align: center; padding: 14px 10px; font-family: var(--ui); font-size: 14px; min-height: 48px; }
+.d-panel-actions a + a { border-left: 1px solid var(--ink); }
+.d-panel-actions a.primary { background: var(--ink); color: var(--paper); }
+.d-panel-actions a.primary:hover { background: #000; color: var(--paper); }
+.d-panel-actions a:not(.primary):hover { background: var(--ink); color: var(--paper); }
+
+/* Chart-style location inset (no tiles: a still, sectional-chart vignette). */
+.d-chart { display: block; width: 100%; height: auto; border-top: 1px solid var(--ink); background: var(--chart-tan); }
+
+/* Secondary links under the panel */
+.d-links { margin-top: 20px; font-family: var(--ui); font-size: 14px; display: flex; flex-direction: column; gap: 10px; }
+.d-links a { color: var(--signal-text); }
+
+/* Short register list (sidebar siblings, several museum links) */
+.d-list { list-style: none; }
+.d-list li { border-bottom: 1px solid var(--rule); }
+.d-list a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; font-size: 16px; }
+.d-list .mono { font-size: 14px; }
+
+/* Museum roster filter */
+.d-filter { margin-bottom: 12px; max-width: 420px; }
+
+@media (max-width: 700px) {
+    .d-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+    .d-section { margin-top: 40px; }
+    .d-prose { font-size: 17px; }
 }
-.d-card > h2 i { color: var(--primary); }
-
-/* Spec grid — auto-fits from one column on a phone to four on a wide desktop. */
-.d-specs {
-    display: grid; gap: .85rem 1.4rem;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-}
-.d-spec-label {
-    display: block; font-size: .7rem; text-transform: uppercase;
-    letter-spacing: .06em; color: var(--text-dim); margin-bottom: .15rem;
-}
-.d-spec-value { font-weight: 500; word-break: break-word; }
-
-.d-prose { color: var(--text); font-size: .95rem; line-height: 1.6; margin: 0; }
-.d-prose + .d-prose { margin-top: .6rem; }
-
-/* Aliases. Each is a link into the directory search, which is the whole
-   point of storing them: "PT22" is a search term, not a note. */
-.d-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
-.d-tag {
-    display: inline-block; padding: .22rem .6rem; border-radius: 999px;
-    background: rgba(59,130,246,.14); border: 1px solid rgba(59,130,246,.3);
-    color: var(--text); font-size: .8rem; text-decoration: none;
-    transition: background .12s ease;
-}
-.d-tag:hover { background: rgba(59,130,246,.3); }
-
-.d-list { display: flex; flex-direction: column; gap: .55rem; }
-.d-item {
-    display: block; text-decoration: none; color: inherit;
-    background: var(--bg-input); border: 1px solid var(--border);
-    border-radius: 8px; padding: .7rem .85rem;
-    transition: border-color .12s ease;
-}
-a.d-item:hover { border-color: var(--primary); }
-.d-item-title {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: .75rem; font-weight: 600;
-}
-.d-item-meta {
-    color: var(--text-dim); font-size: .82rem; margin-top: .25rem;
-    display: flex; flex-wrap: wrap; gap: .3rem 1rem;
-}
-
-.d-badge {
-    display: inline-block; padding: .15rem .55rem; border-radius: 999px;
-    font-size: .72rem; font-weight: 600; white-space: nowrap;
-    background: var(--bg-input); border: 1px solid var(--border); color: var(--text-dim);
-}
-.d-badge.military   { background: rgba(59,130,246,.18);  border-color: rgba(59,130,246,.4);  color: #bfdbfe; }
-.d-badge.civilian   { background: rgba(6,182,212,.18);   border-color: rgba(6,182,212,.4);   color: #a5f3fc; }
-.d-badge.on_display { background: rgba(34,197,94,.16);   border-color: rgba(34,197,94,.38);  color: #bbf7d0; }
-.d-badge.in_storage { background: rgba(245,158,11,.16);  border-color: rgba(245,158,11,.38); color: #fde68a; }
-.d-badge.under_restoration { background: rgba(168,85,247,.16); border-color: rgba(168,85,247,.38); color: #e9d5ff; }
-
-.d-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
-.d-btn {
-    display: inline-flex; align-items: center; gap: .45rem;
-    padding: .55rem 1rem; border-radius: 8px; text-decoration: none;
-    font-size: .88rem; font-weight: 500;
-    background: var(--primary); color: #fff; border: 1px solid var(--primary);
-}
-.d-btn:hover { background: var(--primary-h); }
-.d-btn.secondary { background: transparent; color: var(--text); border-color: var(--border); }
-.d-btn.secondary:hover { border-color: var(--primary); }
-
-.d-empty { color: var(--text-dim); font-size: .9rem; margin: 0; }
-
-/* Timeline — the airframe history events, rendered by airframe-history.js. */
-.d-timeline { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .6rem; }
-
-/* Two-column split on wide screens; single column on phones and tablets. */
-@media (min-width: 900px) {
-    .d-split { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
-    .d-split > * { min-width: 0; }
-}
-
-.d-dim { color: var(--text-dim); font-weight: 400; }
-.d-note { color: var(--text-dim); font-size: .88rem; margin-top: .8rem; }
-.d-filter {
-    width: 100%; box-sizing: border-box; margin-bottom: .75rem;
-    padding: .5rem .75rem; border-radius: 8px; font: inherit; font-size: .88rem;
-    background: var(--bg-input); border: 1px solid var(--border); color: var(--text);
-}
-.d-filter:focus { outline: none; border-color: var(--primary); }
-.d-item[hidden] { display: none !important; }
-
-/* Directory tables: the first cell is a real link into the detail page.
-   Inherit colour so the table still reads as a table, not a list of links. */
-.row-link { color: inherit; text-decoration: none; }
-.row-link:hover { color: var(--primary); }
-
-/* Manufacturer leads an aircraft title, set lighter than the designation
-   so "Lockheed SR-71-A" still reads designation-first at a glance. */
-.d-mfr { color: var(--text-dim); font-weight: 500; }
-.d-head h1 .d-mfr { font-size: .95em; }

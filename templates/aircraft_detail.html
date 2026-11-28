@@ -1,61 +1,90 @@
-{% extends "mobile/base.html" if is_mobile else "base.html" %}
-{% set title_bits = [aircraft.manufacturer, aircraft.full_designation or aircraft.model, aircraft.tail_number] | select | list %}
-{% block title %}{{ title_bits | join(' ') }} — Aircraft Finder{% endblock %}
-{% block nav_aircraft %}active{% endblock %}
+{% extends "base.html" %}
+{% set designation = aircraft.full_designation or aircraft.model %}
+{% set title_bits = [aircraft.manufacturer, designation, aircraft.model_name, aircraft.tail_number] | select | list %}
+{% block title %}{{ title_bits | join(' ') }}{% if aircraft.aircraft_name %} “{{ aircraft.aircraft_name }}”{% endif %} — airplane.museum{% endblock %}
 
 {% block head %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=explore-1">
-<meta name="description" content="{{ (aircraft.description or (type_info.description if type_info else None) or (aircraft.full_designation ~ ' at ' ~ (links|length) ~ ' museum(s)'))|striptags|truncate(180) }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=register-1">
+<meta name="description" content="{{ (aircraft.description or (type_info.description if type_info else None) or (designation ~ ' at ' ~ (links|length) ~ ' museum(s)'))|striptags|truncate(180) }}">
 {% endblock %}
 
 {% block content %}
-<a href="/aircraft" class="d-back"><i class="fa-solid fa-arrow-left"></i> Back to aircraft</a>
+<nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/aircraft">Aircraft</a>
+    {% if type_info and type_info.is_published %} / <a href="/types/{{ type_info.slug }}">{{ type_info.designation }}{% if type_info.model_name %} {{ type_info.model_name }}{% endif %}</a>{% endif %}
+    / <span class="mono">{{ aircraft.tail_number or designation }}</span>
+</nav>
 
-<div class="d-head">
-    <h1>
-        <i class="fa-solid fa-jet-fighter"></i>
-        {% if aircraft.manufacturer %}<span class="d-mfr">{{ aircraft.manufacturer }}</span>{% endif %}
-        {{ aircraft.full_designation or aircraft.model }}
+<div class="d-wrap">
+  <article class="d-main">
+    <h1 class="d-title">
+        {% if aircraft.manufacturer %}<span class="d-maker-inline">{{ aircraft.manufacturer }}</span>{% endif %}
+        {{ designation }}{% if aircraft.model_name %} {{ aircraft.model_name }}{% endif %}
     </h1>
-    {% set subtitle = [aircraft.model_name, ('"' ~ aircraft.aircraft_name ~ '"') if aircraft.aircraft_name else None] | select | list %}
-    {% if subtitle %}<p class="d-sub">{{ subtitle | join(' · ') }}</p>{% endif %}
-    <div class="d-headmeta">
-        {% if aircraft.military_civilian %}
-        <span class="d-badge {{ aircraft.military_civilian }}">{{ aircraft.military_civilian | pretty_enum }}</span>
-        {% endif %}
-        {% if aircraft.role_type %}<span class="d-badge">{{ aircraft.role_type | pretty_enum }}</span>{% endif %}
-        {% if aircraft.tail_number %}<span class="d-badge">{{ aircraft.tail_number }}</span>{% endif %}
+    {% if aircraft.tail_number or aircraft.aircraft_name %}
+    <div class="d-ident">
+        {% if aircraft.tail_number %}<span class="serial" title="Serial or registration">{{ aircraft.tail_number }}</span>{% endif %}
+        {% if aircraft.aircraft_name %}<span class="d-name">“{{ aircraft.aircraft_name }}”</span>{% endif %}
     </div>
-</div>
+    {% endif %}
 
-<div class="d-split">
-  <div>
-    <div class="d-card">
-        <h2><i class="fa-solid fa-circle-info"></i> Airframe details</h2>
-        <div class="d-specs">
-            <div><span class="d-spec-label">Manufacturer</span><span class="d-spec-value">{{ aircraft.manufacturer or '—' }}</span></div>
-            <div><span class="d-spec-label">Model</span><span class="d-spec-value">{{ aircraft.model or '—' }}</span></div>
-            {% if aircraft.variant %}<div><span class="d-spec-label">Variant</span><span class="d-spec-value">{{ aircraft.variant }}</span></div>{% endif %}
-            {% if aircraft.tail_number %}<div><span class="d-spec-label">Tail number</span><span class="d-spec-value">{{ aircraft.tail_number }}</span></div>{% endif %}
-            <div><span class="d-spec-label">Type</span><span class="d-spec-value">{{ aircraft.aircraft_type | pretty_enum }}</span></div>
-            {% if aircraft.wing_type %}<div><span class="d-spec-label">Wing</span><span class="d-spec-value">{{ aircraft.wing_type | pretty_enum }}</span></div>{% endif %}
-            {% if aircraft.role_type %}<div><span class="d-spec-label">Role</span><span class="d-spec-value">{{ aircraft.role_type | pretty_enum }}</span></div>{% endif %}
-            <div><span class="d-spec-label">Class</span><span class="d-spec-value">{{ aircraft.military_civilian | pretty_enum }}</span></div>
-            {% if aircraft.year_built %}<div><span class="d-spec-label">Year built</span><span class="d-spec-value">{{ aircraft.year_built }}</span></div>{% endif %}
-            {% if aircraft.aircraft_name %}<div><span class="d-spec-label">Name</span><span class="d-spec-value">{{ aircraft.aircraft_name }}</span></div>{% endif %}
-        </div>
-    </div>
+    <dl class="d-fields">
+        <div><dt>Manufacturer</dt><dd class="text">{{ aircraft.manufacturer or '—' }}</dd></div>
+        <div><dt>Model</dt><dd class="text">{{ aircraft.model or '—' }}</dd></div>
+        {% if aircraft.variant %}<div><dt>Variant</dt><dd class="text">{{ aircraft.variant }}</dd></div>{% endif %}
+        {% if aircraft.tail_number %}<div><dt>Serial</dt><dd class="mono">{{ aircraft.tail_number }}</dd></div>{% endif %}
+        {% if aircraft.construction_number %}<div><dt>Construction no.</dt><dd class="mono">{{ aircraft.construction_number }}</dd></div>{% endif %}
+        {% if aircraft.year_built %}<div><dt>Built</dt><dd>{{ aircraft.year_built }}</dd></div>{% endif %}
+        {% if aircraft.operator_country %}<div><dt>Operator</dt><dd>{{ aircraft.operator_country }}</dd></div>{% endif %}
+        {% if aircraft.role_type %}<div><dt>Role</dt><dd class="text">{{ aircraft.role_type | pretty_enum }}</dd></div>{% endif %}
+        <div><dt>Type</dt><dd class="text">{{ aircraft.aircraft_type | pretty_enum }}</dd></div>
+        {% if aircraft.wing_type %}<div><dt>Wing</dt><dd class="text">{{ aircraft.wing_type | pretty_enum }}</dd></div>{% endif %}
+        <div><dt>Class</dt><dd class="text">{{ aircraft.military_civilian | pretty_enum }}</dd></div>
+    </dl>
+
+    {% if aircraft.description %}
+    <section class="d-section">
+        <h2>This airframe</h2>
+        {# description is semicolon-separated research notes; one per paragraph #}
+        {% for part in aircraft.description.split(';') if part.strip() %}
+        <p class="d-prose">{{ part.strip() }}</p>
+        {% endfor %}
+    </section>
+    {% endif %}
+
+    {# Rendered by airframe-history.js against /api/v1/aircraft/<id>/history —
+       the same renderer as the standalone /aircraft/<id>/history page. #}
+    <section class="d-section" id="history-app"
+         data-aircraft-id="{{ aircraft.id }}"
+         data-editing="false"
+         data-can-delete="false">
+        <h2>History <a href="/aircraft/{{ aircraft.id }}/history">Full history →</a></h2>
+        <p id="history-status" class="d-empty" role="status" aria-live="polite">Loading history…</p>
+        <ol id="history-events" class="d-timeline x-timeline"></ol>
+    </section>
+
+    {% if facts %}
+    <section class="d-section">
+        <h2>Facts</h2>
+        <ul class="d-facts">
+            {% for fact in facts %}
+            <li>
+                <p class="d-prose">{{ fact.fact }}</p>
+                {% if fact.source_url %}<p class="d-note"><a href="{{ fact.source_url }}" target="_blank" rel="noopener noreferrer">Source ↗</a></p>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
 
     {% if type_info %}
-    {# Type-level write-up, inherited from aircraft_types by designation --
-       one record serves every airframe of the type. Deliberately placed
-       ABOVE "About this airframe": the visitor standing in front of a
-       T-33 wants to know what a T-33 is before they want this one's
-       individual story. #}
-    <div class="d-card">
-        <h2><i class="fa-solid fa-plane-circle-check"></i> About the {{ type_info.designation }}</h2>
+    {# Type-level write-up, inherited from aircraft_types — one record serves
+       every airframe of the designation. #}
+    <section class="d-section">
+        <h2>About the {{ type_info.designation }}
+            {% if type_info.is_published %}<a href="/types/{{ type_info.slug }}">Every {{ type_info.designation }} →</a>{% endif %}</h2>
         {% if type_info.display_name and type_info.display_name != type_info.designation %}
-        <p class="d-sub">{{ type_info.display_name }}</p>
+        <p class="d-maker" style="margin-bottom:12px">{{ type_info.display_name }}</p>
         {% endif %}
         {% for para in type_info.description.split('\n\n') if para.strip() %}
         <p class="d-prose">{{ para.strip() }}</p>
@@ -76,114 +105,87 @@
             ('Ceiling', ('{:,} m'.format(type_info.ceiling_m)) if type_info.ceiling_m else None),
         ] | rejectattr('1', 'none') | list %}
         {% if type_specs %}
-        {% if type_info.spec_basis %}
-        <p class="d-item-meta" style="margin-top:1rem;margin-bottom:-.25rem;">Figures below describe the {{ type_info.spec_basis }}.</p>
-        {% endif %}
-        <div class="d-specs" style="margin-top:1rem;">
+        {% if type_info.spec_basis %}<p class="d-note" style="margin-top:24px">Figures describe the {{ type_info.spec_basis }}.</p>{% endif %}
+        <dl class="d-fields" style="margin-top:8px">
             {% for label, value in type_specs %}
-            <div><span class="d-spec-label">{{ label }}</span><span class="d-spec-value">{{ value }}</span></div>
+            <div><dt>{{ label }}</dt><dd{% if label == 'Powerplant' or label == 'Crew' %} class="text"{% endif %}>{{ value }}</dd></div>
             {% endfor %}
+        </dl>
+        {% endif %}
+        {% if type_info.also_built_by %}<p class="d-note">Also built under licence by {{ type_info.also_built_by }}.</p>{% endif %}
+        <p class="d-note">Type information, shared by every {{ type_info.designation }} in the register.
+            {% if type_info.wikipedia_url %}<a href="{{ type_info.wikipedia_url }}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
+            {% elif type_info.source_url %}<a href="{{ type_info.source_url }}" target="_blank" rel="noopener noreferrer">{{ type_info.source_name or 'Source' }} ↗</a>{% endif %}
+        </p>
+    </section>
+    {% endif %}
+  </article>
+
+  <aside class="d-side">
+    <div class="d-panel">
+        <div class="d-panel-body">
+            <h2>On display at</h2>
+            {% if links %}
+            {% set first = links[0] %}
+            <a class="d-place" href="/museums/{{ first.museum.id }}">{{ first.museum.name }}</a>
+            <p class="d-place-loc">{{ [first.museum.city, first.museum.state_province, first.museum.country] | select | join(', ') }}</p>
+            <dl class="d-kv">
+                <dt>Status</dt><dd>{{ first.display_status | pretty_enum }}</dd>
+                <dt>Access</dt><dd>{{ first.museum.access_type | pretty_enum }}</dd>
+                {% if first.notes %}<dt>Notes</dt><dd style="font-family:var(--serif)">{{ first.notes }}</dd>{% endif %}
+            </dl>
+            {% else %}
+            <p class="d-empty" style="margin-top:8px">Not currently on display at any museum in the register.</p>
+            {% endif %}
+        </div>
+        {% if links | length > 1 %}
+        <div class="d-panel-body">
+            <h2>Also recorded at</h2>
+            <ul class="d-list" style="margin-top:6px">
+                {% for link in links[1:] %}
+                <li><a href="/museums/{{ link.museum.id }}"><span>{{ link.museum.name }}</span><span class="label">{{ link.museum.country }}</span></a></li>
+                {% endfor %}
+            </ul>
         </div>
         {% endif %}
-
-        {% if type_info.also_built_by %}
-        <p class="d-item-meta" style="margin-top:.75rem;">Also built under licence by {{ type_info.also_built_by }}.</p>
-        {% endif %}
-
-        <div class="d-item-meta" style="margin-top:.75rem;">
-            <span>Type information, shared across every {{ type_info.designation }} on this site.</span>
-            {% if type_info.wikipedia_url %}
-            <a href="{{ type_info.wikipedia_url }}" target="_blank" rel="noopener noreferrer">Wikipedia <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            {% elif type_info.source_url %}
-            <a href="{{ type_info.source_url }}" target="_blank" rel="noopener noreferrer">{{ type_info.source_name or 'Source' }} <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        {% if links %}{% include "_chart_inset.html" %}{% endif %}
+        <div class="d-panel-actions">
+            <a class="primary" href="/trips?aircraft_id={{ aircraft.id }}">Plan a visit</a>
+            {% if links and links[0].museum.latitude is not none and links[0].museum.longitude is not none %}
+            <a href="https://www.google.com/maps/search/?api=1&query={{ links[0].museum.latitude }},{{ links[0].museum.longitude }}" target="_blank" rel="noopener noreferrer">Directions ↗</a>
             {% endif %}
         </div>
     </div>
-    {% endif %}
-
-    {% if aircraft.description %}
-    <div class="d-card">
-        <h2><i class="fa-solid fa-book-open"></i> About this airframe</h2>
-        {# description is semicolon-separated research notes; render one per line #}
-        {% for part in aircraft.description.split(';') if part.strip() %}
-        <p class="d-prose">{{ part.strip() }}</p>
-        {% endfor %}
-    </div>
-    {% endif %}
-
-    {% if facts %}
-    <div class="d-card">
-        <h2><i class="fa-solid fa-lightbulb"></i> Facts</h2>
-        <div class="d-list">
-            {% for fact in facts %}
-            <div class="d-item">
-                <p class="d-prose">{{ fact.fact }}</p>
-                {% if fact.source_url %}
-                <div class="d-item-meta"><a href="{{ fact.source_url }}" target="_blank" rel="noopener noreferrer">Source <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-                {% endif %}
-            </div>
-            {% endfor %}
-        </div>
-    </div>
-    {% endif %}
-
-    {# The history timeline is rendered by airframe-history.js against
-       /api/v1/aircraft/<id>/history — the same code the standalone
-       /aircraft/<id>/history page uses, so there is one renderer. #}
-    <div class="d-card" id="history-app"
-         data-aircraft-id="{{ aircraft.id }}"
-         data-editing="false"
-         data-can-delete="false">
-        <h2><i class="fa-solid fa-clock-rotate-left"></i> Airframe history</h2>
-        <p id="history-status" class="d-empty" role="status" aria-live="polite">Loading history…</p>
-        <ol id="history-events" class="d-timeline x-timeline"></ol>
-    </div>
-  </div>
-
-  <div>
-    <div class="d-card">
-        <h2><i class="fa-solid fa-building-columns"></i> On display at</h2>
-        {% if links %}
-        <div class="d-list">
-            {% for link in links %}
-            <a href="/museums/{{ link.museum.id }}" class="d-item">
-                <div class="d-item-title">
-                    <span>{{ link.museum.name }}</span>
-                    <span class="d-badge {{ link.display_status }}">{{ link.display_status | pretty_enum }}</span>
-                </div>
-                <div class="d-item-meta">
-                    <span><i class="fa-solid fa-location-dot"></i>
-                        {{ [link.museum.city, link.museum.state_province, link.museum.country] | select | join(', ') }}
-                    </span>
-                    {% if link.notes %}<span>{{ link.notes }}</span>{% endif %}
-                </div>
-            </a>
-            {% endfor %}
-        </div>
-        {% else %}
-        <p class="d-empty">Not currently on display at any tracked museum.</p>
-        {% endif %}
-    </div>
 
     {% if aircraft.aliases %}
-    <div class="d-card">
-        <h2><i class="fa-solid fa-tags"></i> Also known as</h2>
-        <div class="d-tags">
-            {% for alias in aircraft.aliases %}
-            <a class="d-tag" href="/aircraft?q={{ alias.alias | urlencode }}">{{ alias.alias }}</a>
+    <section class="d-section" style="margin-top:40px">
+        <h2>Also known as</h2>
+        <p class="d-aka">
+            {% for alias in aircraft.aliases | sort(attribute='alias') %}
+            <a href="/aircraft?q={{ alias.alias | urlencode }}">{{ alias.alias }}</a>
             {% endfor %}
-        </div>
-    </div>
+        </p>
+    </section>
     {% endif %}
 
-    <div class="d-actions">
-        <a class="d-btn" href="/trips?aircraft_id={{ aircraft.id }}"><i class="fa-solid fa-route"></i> Plan a visit</a>
-        <a class="d-btn secondary" href="/aircraft/{{ aircraft.id }}/history"><i class="fa-solid fa-clock-rotate-left"></i> Full history</a>
-        {% if current_user.is_authenticated and current_user.is_manager %}
-        <a class="d-btn secondary" href="/admin/aircraft?focus={{ aircraft.id }}"><i class="fa-solid fa-pen"></i> Edit</a>
-        {% endif %}
-    </div>
-  </div>
+    {% if siblings %}
+    <section class="d-section" style="margin-top:40px">
+        <h2>More {{ type_info.designation }} <a href="/types/{{ type_info.slug }}">All {{ '{:,}'.format(sibling_total) }} →</a></h2>
+        <ul class="d-list">
+            {% for s in siblings %}
+            <li><a href="/aircraft/{{ s.id }}">
+                <span>{% if s.aircraft_name %}<i>{{ s.aircraft_name }}</i>{% else %}{{ s.full_designation or s.model }}{% endif %}</span>
+                <span class="mono">{{ s.tail_number or '—' }}</span>
+            </a></li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% if current_user.is_authenticated and current_user.is_manager %}
+    <div class="d-links"><a href="/admin/aircraft?focus={{ aircraft.id }}">Edit this record →</a></div>
+    {% endif %}
+  </aside>
 </div>
 {% endblock %}
 
