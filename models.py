@@ -1293,7 +1293,7 @@ class TypeHistorySection(db.Model):
     history_id = db.Column(db.Integer, db.ForeignKey("type_histories.id", ondelete="CASCADE"),
                            nullable=False, index=True)
     position = db.Column(db.Integer, nullable=False, default=0)
-    heading = db.Column(db.String(120), nullable=False)
+    heading = db.Column(db.String(120), nullable=False, default="")   # "" = untitled
     body = db.Column(db.Text, nullable=False)
 
     history = db.relationship("TypeHistory", back_populates="sections")

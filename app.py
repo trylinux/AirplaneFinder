@@ -3880,7 +3880,20 @@ _BULK_CITE_MAX_RECORDS = 500
 
 @app.route("/api/v1/sources")
 def api_list_sources():
-    """The source registry, with how many records cite each source."""
+    """The source registry, with how many records cite each source.
+
+    ?q= narrows to sources whose slug or name contains it (at most 20, best
+    first) -- the editor's source lookup. The registry is 5,000+ rows, far
+    too many to ship to a browser for an autocomplete.
+    """
+    q = (request.args.get("q") or "").strip()[:100]
+    if q:
+        like = f"%{q}%"
+        hits = (Source.query
+                .filter(or_(Source.slug.ilike(like), Source.name.ilike(like)))
+                .order_by(func.length(Source.name), Source.name)
+                .limit(20).all())
+        return jsonify({"results": [s.to_dict() for s in hits], "total": len(hits)})
     counts = dict(
         db.session.query(AircraftCitation.source_id, func.count(AircraftCitation.id))
         .group_by(AircraftCitation.source_id).all()
