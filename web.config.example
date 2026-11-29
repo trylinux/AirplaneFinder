@@ -34,3 +34,16 @@ api_key =
 routes_cache_ttl = 86400
 # Per-IP rate limit for POST /api/v1/trips/route (each call may bill one Routes request).
 routes_rate_limit = 20 per minute
+
+[auth]
+# Optional; defaults shown. lockout_max_attempts applies per (username,
+# client address); lockout_global_max_attempts is the account-wide backstop.
+# lockout_max_attempts = 5
+# lockout_global_max_attempts = 50
+# lockout_duration = 900
+
+[security]
+# Optional; defaults shown.
+# geocode_rate_limit = 30 per minute
+# api_key_rate_limit = 10 per hour
+# api_key_max_active = 25

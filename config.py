@@ -20,6 +20,26 @@ def _get(section, key, env_var, default):
         return os.environ.get(env_var, default)
 
 
+def isolation_options(uri):
+    """Engine isolation setting for a database URI.
+
+    MariaDB 11.6+ defaults innodb_snapshot_isolation=ON, under which a
+    REPEATABLE READ transaction that read a row and then updates it fails
+    with error 1020 ("Record has changed since last read") if another
+    transaction committed that row in between. Every API write reads the
+    caller's users row during auth and later bumps contribution_count on
+    it, so two concurrent writes from one account -- or one write and that
+    account's login -- became HTTP 500s. READ COMMITTED takes a fresh view
+    per statement, so a contended UPDATE waits for the row lock instead of
+    failing. Nothing here relies on repeatable reads within a request.
+    MySQL/MariaDB only: SQLite has no such level.
+    """
+    if uri.startswith(("mysql", "mariadb")):
+        return {"isolation_level": _get("database", "isolation_level",
+                                        "DB_ISOLATION_LEVEL", "READ COMMITTED")}
+    return {}
+
+
 class Config:
     # Public map tiles; keep provider attribution visible when changing providers.
     MAP_TILE_URL = _get("map", "tile_url", "MAP_TILE_URL", "https://tile.openstreetmap.org/{z}/{x}/{y}.png")
@@ -68,6 +88,7 @@ class Config:
         "pool_recycle": int(_get("database", "pool_recycle", "DB_POOL_RECYCLE", "1800")),
         "pool_pre_ping": True,
     }
+    SQLALCHEMY_ENGINE_OPTIONS.update(isolation_options(SQLALCHEMY_DATABASE_URI))
 
     # Logging
     LOG_DIR = _get("app", "log_dir", "LOG_DIR", os.path.join(os.path.dirname(__file__), "logs"))
@@ -92,6 +113,11 @@ class Config:
     # any successful login.
     LOGIN_LOCKOUT_MAX_ATTEMPTS   = int(_get("auth", "lockout_max_attempts", "LOGIN_LOCKOUT_MAX_ATTEMPTS", "5"))
     LOGIN_LOCKOUT_DURATION       = int(_get("auth", "lockout_duration",     "LOGIN_LOCKOUT_DURATION",     str(15 * 60)))   # 15 min
+    # LOGIN_LOCKOUT_MAX_ATTEMPTS applies per (username, client address), so
+    # a stranger guessing at an account locks out their own address and not
+    # the account's owner. The account-wide lock still exists as a backstop
+    # against guessing spread over many addresses, at this higher threshold.
+    LOGIN_LOCKOUT_GLOBAL_MAX_ATTEMPTS = int(_get("auth", "lockout_global_max_attempts", "LOGIN_LOCKOUT_GLOBAL_MAX_ATTEMPTS", "50"))
 
     # Password policy: minimum length and required character classes.
     # Enforced on register, admin-create-user, and any password change.
@@ -112,14 +138,17 @@ class Config:
     REMEMBER_COOKIE_SECURE   = SESSION_COOKIE_SECURE
     REMEMBER_COOKIE_HTTPONLY = True
     REMEMBER_COOKIE_SAMESITE = SESSION_COOKIE_SAMESITE
-    # Cap the remember-me cookie lifetime. SESSION_ABSOLUTE_TIMEOUT logs the
-    # user out after 12 h regardless; tying the cookie to the same window
-    # means a stolen cookie can't outlive the absolute timeout.
+    # This is only the browser-side Max-Age. It does NOT bound a copied
+    # cookie: the value carries no timestamp. What bounds it is server-side:
+    # the cookie embeds User.session_token (rotated on logout and password
+    # change), and a session re-created from it has no login clock, which
+    # the timeout middleware treats as expired.
     REMEMBER_COOKIE_DURATION = SESSION_ABSOLUTE_TIMEOUT
 
-    # PERMANENT_SESSION_LIFETIME is what Flask uses to set the session-cookie
-    # Max-Age. We don't currently mark sessions permanent, but if any code
-    # path does, this caps it to the same window.
+    # Sessions are marked permanent at login so the signed session cookie,
+    # which carries the login and activity clocks, survives a browser
+    # restart. Flask also enforces this age server-side when it verifies
+    # the cookie signature.
     PERMANENT_SESSION_LIFETIME = SESSION_ABSOLUTE_TIMEOUT
 
     # Reject obscenely large request bodies. The largest legitimate POST is
@@ -138,6 +167,18 @@ class Config:
     # still stopping a runaway loop.
     BULK_IMPORT_RATE_LIMIT = _get("security", "bulk_import_rate_limit",
                                   "BULK_IMPORT_RATE_LIMIT", "200 per hour")
+
+    # Per-address limit on the public endpoints that geocode a free-text
+    # location. A cache miss is a blocking call to the public Nominatim
+    # service, whose usage policy is about one request a second.
+    GEOCODE_RATE_LIMIT = _get("security", "geocode_rate_limit",
+                              "GEOCODE_RATE_LIMIT", "30 per minute")
+    # API-key creation, on both the self-service and the per-user route.
+    API_KEY_RATE_LIMIT = _get("security", "api_key_rate_limit",
+                              "API_KEY_RATE_LIMIT", "10 per hour")
+    # Most active (not revoked) keys one user may hold.
+    API_KEY_MAX_ACTIVE = int(_get("security", "api_key_max_active",
+                                  "API_KEY_MAX_ACTIVE", "25"))
 
     # Toggle for adding HSTS / strict cookies / CSP. Off in debug so local
     # HTTP dev works; on otherwise.

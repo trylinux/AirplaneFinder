@@ -1,5 +1,5 @@
-{% extends "base.html" %}
-{% block title %}Exhibits — Admin — Aircraft Finder{% endblock %}
+{% extends "admin_base.html" %}
+{% block title %}Exhibits — Admin — airplane.museum{% endblock %}
 {% block nav_admin %}active{% endblock %}
 
 {% set admin_section = 'exhibits' %}
@@ -124,9 +124,9 @@ $(function() {
             if (r.aircraft.tail_number)   acLabel += ' (' + escHtml(r.aircraft.tail_number) + ')';
 
             var isDupe = dupes[rowKey(r)] === true;
-            var rowStyle = isDupe ? ' style="background: rgba(245,158,11,.07);"' : '';
+            var rowStyle = isDupe ? ' style="background: rgba(125,90,8,.07);"' : '';
             var dupeChip = isDupe
-                ? ' <span class="badge" style="background:rgba(245,158,11,.18);color:#fcd34d;" '
+                ? ' <span class="badge" style="background:rgba(125,90,8,.18);color:var(--warning);" '
                   + 'title="Another row shares this airframe and museum">'
                   + '<i class="fa-solid fa-triangle-exclamation"></i> dup</span>'
                 : '';

@@ -4,140 +4,89 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{% block title %}Aircraft Finder{% endblock %}</title>
+    <meta name="theme-color" content="#141B24">
+    <title>{% block title %}airplane.museum{% endblock %}</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-condensed-latin-600-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+
+    <!-- Fonts and colour tokens, shared with the admin shell. Loaded before style.css. -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=tokens-1">
 
     <!-- jQuery — SRI integrity hash protects against CDN compromise. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
             integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-          integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g"
-          crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <!-- ?v= cache-buster: bump this string whenever style.css changes so browsers
-         pick up the new file without requiring users to hard-refresh. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=front-page-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile-nav.css') }}?v=bottom-tabs-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=detail-1">
+    <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=hangar-4">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=hangar-3">
+    {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
 </head>
-<body class="shared-layout">
-    <!-- CSS-only sidebar toggle (no JS needed). Label in the topbar flips it. -->
-    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle navigation">
+<body class="register-layout">
+{% set path = request.path %}
+{% macro navlink(href, label, match=None) -%}
+    {%- set m = match or href -%}
+    <a href="{{ href }}"{% if path == m or path.startswith(m ~ '/') %} aria-current="page"{% endif %}>{{ label }}</a>
+{%- endmacro %}
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="app-shell">
-        <!-- Mobile topbar: brand + hamburger. Hidden on desktop. -->
-        <header class="topbar" aria-hidden="false">
-            <a href="/" class="topbar-brand">
-                <i class="fa-solid fa-plane"></i>
-                <span>Aircraft Finder</span>
-            </a>
-            <label for="sidebar-toggle" class="hamburger" aria-controls="sidebar" role="button" tabindex="0">
-                <i class="fa-solid fa-bars"></i>
-            </label>
-        </header>
-
-        <!-- Sidebar backdrop (mobile only, tap to close) -->
-        <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
-
-        <!-- Sidebar -->
-        <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
-            <a href="/" class="sidebar-brand">
-                <i class="fa-solid fa-plane"></i>
-                <span>Aircraft Finder</span>
-            </a>
-
-            <nav class="sidebar-nav">
-                <div class="nav-section">
-                    <div class="nav-section-label">Explore</div>
-                    <a href="/" class="nav-link {% block nav_home %}{% endblock %}">
-                        <i class="fa-solid fa-gauge-high"></i><span>Dashboard</span>
-                    </a>
-                    <a href="/aircraft" class="nav-link {% block nav_aircraft %}{% endblock %}">
-                        <i class="fa-solid fa-jet-fighter"></i><span>Aircraft</span>
-                    </a>
-                    <a href="/museums" class="nav-link {% block nav_museums %}{% endblock %}">
-                        <i class="fa-solid fa-building-columns"></i><span>Museums</span>
-                    </a>
-                    <a href="/map" class="nav-link {% block nav_map %}{% endblock %}"><i class="fa-solid fa-map"></i><span>Museum Map</span></a>
-                    <a href="/trips" class="nav-link {% block nav_trips %}{% endblock %}"><i class="fa-solid fa-route"></i><span>Trip Planner</span></a>
-                    <a href="/near-me" class="nav-link {% block nav_nearme %}{% endblock %}">
-                        <i class="fa-solid fa-location-dot"></i><span>Near Me</span>
-                    </a>
-                    <a href="/facts" class="nav-link {% block nav_facts %}{% endblock %}">
-                        <i class="fa-solid fa-lightbulb"></i><span>Facts</span>
-                    </a>
-                    <a href="/contributors" class="nav-link {% block nav_contributors %}{% endblock %}">
-                        <i class="fa-solid fa-ranking-star"></i><span>Contributors</span>
-                    </a>
-                    <a href="/api/v1/docs" class="nav-link {% block nav_docs %}{% endblock %}">
-                        <i class="fa-solid fa-book"></i><span>API Docs</span>
-                    </a>
-                </div>
-
-                {% if current_user.is_authenticated %}
-                <div class="nav-section">
-                    <div class="nav-section-label">Account</div>
-                    <a href="/account" class="nav-link {% block nav_account %}{% endblock %}">
-                        <i class="fa-solid fa-user"></i><span>My Account</span>
-                    </a>
-                    <a href="/admin" class="nav-link {% block nav_admin %}{% endblock %}">
-                        <i class="fa-solid fa-gear"></i><span>Admin</span>
-                    </a>
-                    <form method="post" action="/logout" style="display:contents"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button type="submit" class="nav-link">
-                        <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
-                    </button></form>
-                </div>
-                {% else %}
-                <div class="nav-section">
-                    <div class="nav-section-label">Account</div>
-                    <a href="/login" class="nav-link {% block nav_login %}{% endblock %}">
-                        <i class="fa-solid fa-right-to-bracket"></i><span>Login</span>
-                    </a>
-                </div>
-                {% endif %}
+    <header class="masthead">
+        <div class="masthead-inner">
+            <a href="/" class="wordmark" aria-label="airplane.museum home">airplane<span>.</span>museum</a>
+            <nav class="primary-nav" aria-label="Primary">
+                {{ navlink('/aircraft', 'Aircraft') }}
+                {{ navlink('/types', 'Types') }}
+                {{ navlink('/museums', 'Museums') }}
+                {{ navlink('/map', 'Map') }}
+                {{ navlink('/trips', 'Trips') }}
             </nav>
-        </aside>
-
-        <!-- Main column -->
-        <div class="app-main">
-            <!-- Flash messages -->
-            {% with messages = get_flashed_messages(with_categories=true) %}
-            {% if messages %}
-            <div class="container" style="margin-top:1rem;">
-                {% for category, message in messages %}
-                <div class="alert alert-{{ category }}">
-                    <i class="fa-solid fa-{% if category == 'error' %}circle-exclamation{% elif category == 'success' %}circle-check{% else %}circle-info{% endif %}"></i>
-                    {{ message }}
-                </div>
-                {% endfor %}
-            </div>
+            {% if path != '/' %}
+            <form class="mast-search" action="/" method="get" role="search">
+                <label for="mast-q" class="visually-hidden">Search the register</label>
+                <input id="mast-q" type="search" name="q" placeholder="Search the register" autocomplete="off">
+            </form>
             {% endif %}
-            {% endwith %}
-
-            <main class="main-content">
-                <div class="container">
-                    {% block content %}{% endblock %}
-                </div>
-            </main>
-
-            <footer class="footer">
-                <div class="container">
-                    <p>Aircraft Finder &mdash; Find historic aircraft near you</p>
-                </div>
-            </footer>
+            <div class="mast-account">
+                {% if current_user.is_authenticated %}
+                <a href="/account">Account</a>
+                {% if current_user.is_manager %}<a href="/admin">Admin</a>{% endif %}
+                <form method="post" action="/logout" class="signout"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button type="submit">Sign out</button></form>
+                {% else %}
+                <a href="/login">Sign in</a>
+                {% endif %}
+            </div>
         </div>
+    </header>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="flash-wrap">
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category }}" role="status">{{ message }}</div>
+        {% endfor %}
     </div>
+    {% endif %}
+    {% endwith %}
 
-    {% include "_mobile_bottomnav.html" %}
+    <main class="main-content" id="main">
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
 
-    <script src="{{ url_for('static', filename='js/app.js') }}?v=pager-window-1"></script>
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="colophon"><b>airplane.museum</b> An independent register of preserved aircraft, and where to go and see them.</span>
+            <a href="/near-me">Near me</a>
+            <a href="/facts">Facts</a>
+            <a href="/contributors">Contributors</a>
+            <a href="/api/v1/docs">API</a>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=hangar-3"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>

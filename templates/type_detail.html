@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}Every surviving {{ t.designation }}{% if t.model_name %} {{ t.model_name }}{% endif %} — airplane.museum{% endblock %}
+{% block head %}
+<meta name="description" content="{{ rows | length }} preserved {{ t.designation }} airframes, with serials, names and where each one is displayed.">
+{% endblock %}
+
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/types">Types</a>{% if t.manufacturer %} / {{ t.manufacturer }}{% endif %}
+</nav>
+
+<header class="page-header" style="max-width:880px">
+    <h1>Every surviving {{ t.designation }}</h1>
+    <p class="subtitle">
+        {{ t.display_name }}{% if t.first_flight_year %}, first flown {{ t.first_flight_year }}{% endif %}.
+        {% if t.number_built %}Of <span class="num">{{ '{:,}'.format(t.number_built) }}</span> built, <span class="num">{{ rows | length }}</span> {{ 'is' if rows | length == 1 else 'are' }} in the register{% else %}<span class="num">{{ rows | length }}</span> {{ 'airframe is' if rows | length == 1 else 'airframes are' }} in the register{% endif %}{% if viewable %}, <span class="num">{{ viewable }}</span> on public display{% endif %}{% if countries %} in {{ countries | length }} {{ 'country' if countries | length == 1 else 'countries' }}{% endif %}.
+    </p>
+</header>
+
+{% if rows %}
+<div class="filter-row" style="margin-bottom:8px">
+    <label for="reg-filter" class="visually-hidden">Filter airframes</label>
+    <input type="search" id="reg-filter" placeholder="Filter by serial, name, museum or country" autocomplete="off" style="max-width:420px">
+</div>
+<div class="table-scroll">
+<table class="register" id="reg">
+    <thead><tr><th>Serial</th><th>Name</th><th>Variant</th><th>Where</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+    {% set a = r.aircraft %}{% set l = r.link %}
+    <tr data-href="/aircraft/{{ a.id }}" data-search="{{ [a.tail_number, a.aircraft_name, a.full_designation, l.museum.name if l, l.museum.city if l, l.museum.country if l] | select | join(' ') | lower }}">
+        <td class="mono"><a class="row-link" href="/aircraft/{{ a.id }}">{% if a.tail_number %}{{ a.tail_number }}{% else %}<span class="muted" style="font-family:var(--ui);font-size:14px">Serial not recorded</span>{% endif %}</a></td>
+        <td>{% if a.aircraft_name %}<i>{{ a.aircraft_name }}</i>{% endif %}</td>
+        <td>{{ a.full_designation or a.model }}</td>
+        <td class="block">{% if l %}<a href="/museums/{{ l.museum.id }}">{{ l.museum.name }}</a><span class="loc">{{ [l.museum.city, l.museum.state_province, l.museum.country] | select | join(', ') }}{% if r.more %} · and {{ r.more }} more{% endif %}</span>{% else %}<span class="muted">Not on public display</span>{% endif %}</td>
+        <td class="status">{{ (l.display_status | pretty_enum) if l else '' }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+<p class="d-empty" id="reg-none" hidden>No airframe matches that filter.</p>
+{% else %}
+<p class="d-empty">No airframe of this type is in the register yet.</p>
+{% endif %}
+
+<div class="split" style="margin-top:72px">
+  <section class="main">
+    <div class="section-head"><h2>About the {{ t.designation }}</h2></div>
+    <div style="margin-top:16px">
+    {% for para in t.description.split('\n\n') if para.strip() %}
+    <p class="d-prose">{{ para.strip() }}</p>
+    {% endfor %}
+    </div>
+    {% if t.also_built_by %}<p class="d-note">Also built under licence by {{ t.also_built_by }}.</p>{% endif %}
+    {% if t.aliases %}<p class="d-note">Also catalogued as {{ t.aliases | map(attribute='designation') | sort | join(', ') }}.</p>{% endif %}
+    <p class="d-note">
+        {% if t.wikipedia_url %}<a href="{{ t.wikipedia_url }}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
+        {% elif t.source_url %}<a href="{{ t.source_url }}" target="_blank" rel="noopener noreferrer">{{ t.source_name or 'Source' }} ↗</a>{% endif %}
+    </p>
+  </section>
+  <section class="side">
+    {% set specs = [
+        ('First flight', t.first_flight_year), ('Introduced', t.introduced_year), ('Retired', t.retired_year),
+        ('Number built', '{:,}'.format(t.number_built) if t.number_built else None), ('Crew', t.crew),
+        ('Powerplant', t.engines),
+        ('Length', (t.length_m ~ ' m') if t.length_m else None), ('Wingspan', (t.wingspan_m ~ ' m') if t.wingspan_m else None),
+        ('Max speed', ('{:,} km/h'.format(t.max_speed_kmh)) if t.max_speed_kmh else None),
+        ('Range', ('{:,} km'.format(t.range_km)) if t.range_km else None),
+    ] | rejectattr('1', 'none') | list %}
+    {% if specs %}
+    <div class="section-head"><h2>Specification</h2></div>
+    {% if t.spec_basis %}<p class="d-note" style="margin-top:8px">Figures describe the {{ t.spec_basis }}.</p>{% endif %}
+    <dl class="d-kv" style="font-size:16px">
+        {% for label, value in specs %}<dt>{{ label }}</dt><dd class="{{ 'num' if label not in ('Crew', 'Powerplant') }}"{% if label in ('Crew', 'Powerplant') %} style="font-family:var(--serif)"{% endif %}>{{ value }}</dd>{% endfor %}
+    </dl>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script nonce="{{ csp_nonce }}">
+(function () {
+    var rows = Array.prototype.slice.call(document.querySelectorAll('#reg tbody tr'));
+    rows.forEach(function (row) {
+        row.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            window.location.href = row.dataset.href;
+        });
+    });
+    var input = document.getElementById('reg-filter'), none = document.getElementById('reg-none');
+    if (!input) return;
+    input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase(), shown = 0;
+        rows.forEach(function (row) {
+            var hit = !q || row.dataset.search.indexOf(q) !== -1;
+            row.hidden = !hit;
+            if (hit) shown++;
+        });
+        none.hidden = shown !== 0;
+    });
+})();
+</script>
+{% endblock %}

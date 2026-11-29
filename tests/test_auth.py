@@ -103,7 +103,13 @@ class TestLogout:
 class TestLockout:
 
     def test_lockout_after_threshold_failed_attempts(self, app, admin_user, db_session):
-        """5th failed attempt locks the account."""
+        """5th failed attempt locks that client out of the account.
+
+        The lock is on the (username, client address) pair, so the correct
+        password is refused from the address that did the guessing. The
+        account itself stays open to its owner elsewhere; the account-wide
+        lock only trips at LOGIN_LOCKOUT_GLOBAL_MAX_ATTEMPTS. See
+        tests/test_security_review_nov2026.py for that half."""
         from config import Config
         threshold = Config.LOGIN_LOCKOUT_MAX_ATTEMPTS
         client = app.test_client()
@@ -112,8 +118,11 @@ class TestLockout:
                         data={"username": admin_user.username, "password": "wrong"},
                         follow_redirects=False)
         db_session.refresh(admin_user)
-        assert admin_user.is_locked, "account should be locked after threshold failures"
         assert admin_user.failed_login_count >= threshold
+        r = client.post("/login",
+                        data={"username": admin_user.username, "password": "Tester-1234"},
+                        follow_redirects=False)
+        assert r.status_code == 200, "guessing address should be locked out after threshold failures"
 
     def test_correct_password_during_lockout_is_rejected(self, app, admin_user, db_session):
         """Lockout check runs before password check, so even the right

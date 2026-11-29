@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Login — Aircraft Finder{% endblock %}
+{% block title %}Login — airplane.museum{% endblock %}
 {% block nav_login %}active{% endblock %}
 
 {% block content %}
@@ -7,11 +7,11 @@
     <div class="auth-card card">
         <div class="auth-header">
             <i class="fa-solid fa-lock"></i>
-            <h1>Sign In</h1>
-            <p class="subtitle">Log in to access the admin panel</p>
+            <h1>Sign in</h1>
+            <p class="subtitle">Contributors and editors sign in here.</p>
         </div>
 
-        <form method="POST" class="auth-form">
+        <form method="POST" class="auth-form" action="{{ url_for('login_page', next=request.args.get('next')) }}">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <div class="form-group">
                 <label for="username">Username</label>

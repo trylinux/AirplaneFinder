@@ -1,10 +1,10 @@
 {% extends "base.html" %}
-{% block title %}My Account — Aircraft Finder{% endblock %}
+{% block title %}My Account — airplane.museum{% endblock %}
 {% block nav_account %}active{% endblock %}
 
 {% block content %}
 <div class="card">
-    <h1><i class="fa-solid fa-user"></i> My Account</h1>
+    <h1>Account</h1>
 
     <div class="form-grid" style="max-width:500px;">
         <div class="form-group">
@@ -27,14 +27,14 @@
 </div>
 
 <div class="card" style="margin-top:1.5rem;">
-    <h2><i class="fa-solid fa-key"></i> My API Keys</h2>
+    <h2>API keys</h2>
     <p style="color:#aaa;margin-bottom:1rem;">Use these keys to authenticate with the REST API. Include the key in the <code>Authorization: Bearer &lt;key&gt;</code> header.</p>
 
     <div id="my-keys-container"></div>
 
     <hr style="border-color:#333;margin:1.5rem 0;">
     <h3>Generate New Key</h3>
-    <p style="color:#ff9800;margin-bottom:1rem;"><i class="fa-solid fa-triangle-exclamation"></i> The key will only be shown <strong>once</strong>. Copy it immediately.</p>
+    <p style="color:var(--ochre);margin-bottom:1rem;"><i class="fa-solid fa-triangle-exclamation"></i> The key will only be shown <strong>once</strong>. Copy it immediately.</p>
     <div style="display:flex;gap:8px;align-items:end;">
         <div class="form-group" style="flex:1;margin:0;">
             <label>Label</label>
@@ -74,7 +74,7 @@ function loadMyKeys() {
                 '<td><span class="badge ' + permClass + '">' + k.permissions + '</span></td>' +
                 '<td>' + formatTime(k.created_at) + '</td>' +
                 '<td>' + formatTime(k.last_used) + '</td>' +
-                '<td><button type="button" class="btn-icon self-revoke-btn" data-key-id="' + k.id + '" title="Revoke"><i class="fa-solid fa-xmark" style="color:#f44336;"></i></button></td>' +
+                '<td><button type="button" class="btn-icon self-revoke-btn" data-key-id="' + k.id + '" title="Revoke">Revoke</button></td>' +
             '</tr>';
         });
         html += '</tbody></table>';
@@ -95,7 +95,7 @@ $(function() {
             success: function(resp) {
                 $('#self-key-result').html(
                     '<div style="background:#1a2a1a;border:2px solid #4caf50;border-radius:8px;padding:12px;">' +
-                    '<p style="color:#ff9800;margin:0 0 8px 0;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Copy this key now — it will never be shown again.</strong></p>' +
+                    '<p style="color:var(--ochre);margin:0 0 8px 0;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Copy this key now — it will never be shown again.</strong></p>' +
                     '<div style="display:flex;gap:8px;align-items:center;">' +
                         '<code style="flex:1;font-size:1.05em;user-select:all;word-break:break-all;background:#0d1117;padding:8px;border-radius:4px;border:1px solid #333;">' + escHtml(resp.key) + '</code>' +
                         '<button type="button" class="btn btn-primary copy-key-btn" data-key="' + escHtml(resp.key) + '" style="white-space:nowrap;"><i class="fa-solid fa-copy"></i> Copy</button>' +

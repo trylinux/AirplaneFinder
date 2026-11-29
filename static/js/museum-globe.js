@@ -364,7 +364,7 @@ function initMuseumGlobe(options) {
     var spinBtn = document.getElementById(prefix + 'globe-spin-toggle');
     spinBtn.addEventListener('click', function() {
         spinPaused = !spinPaused;
-        spinBtn.innerHTML = spinPaused ? '<i class="fa-solid fa-play"></i>' : '<i class="fa-solid fa-pause"></i>';
+        spinBtn.textContent = spinPaused ? 'Play' : 'Pause';
         spinBtn.setAttribute('aria-label', spinPaused ? 'Resume rotation' : 'Pause rotation');
         spinBtn.classList.toggle('paused', spinPaused);
     });

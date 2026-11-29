@@ -426,6 +426,10 @@ pytest tests/test_auth.py::TestLogout::test_logout_actually_logs_out_with_rememb
 
 ### Deploying (gunicorn + systemd)
 
+> Pushes to `main` deploy automatically via GitHub Actions — see
+> [`docs/DEPLOY.md`](docs/DEPLOY.md) for setup and operation. The manual steps
+> below remain the fallback and the way to repair a broken venv.
+
 The server runs the app under gunicorn, launched by a systemd unit pointing
 at `.venv/bin/gunicorn`. Install the production requirements — **not** just
 `requirements.txt`, which deliberately omits gunicorn:

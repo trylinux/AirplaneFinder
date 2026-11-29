@@ -1,128 +1,135 @@
-/* Detail pages — /aircraft/<id> and /museums/<id>.
+/* Object pages — /aircraft/<id>, /museums/<id>, /types/<slug>.
  *
- * Loaded by BOTH layouts. style.css and mobile.css declare an identical
- * custom-property set, so these rules render correctly under either shell
- * without knowing which one it is. Everything here is namespaced `d-` so it
- * cannot collide with the `.detail-*` modal classes or the mobile `.m-*` set.
+ * Laid out like a museum placard beside a spec plate: a wide column for the
+ * object, a narrow one for where it is. The serial is set as the stencilled
+ * data block an airframe carries on its nose; the specification is a plate
+ * of ruled cells; the location panel is headed like an airfield location
+ * sign. Namespaced `d-`; tokens come from style.css.
  */
 
-.d-back {
-    display: inline-flex; align-items: center; gap: .45rem;
-    color: var(--text-dim); text-decoration: none;
-    font-size: .85rem; margin-bottom: .9rem;
-}
-.d-back:hover { color: var(--text); }
+.d-wrap { display: flex; flex-wrap: wrap; gap: 40px 64px; margin-top: 8px; }
+.d-main { flex: 999 1 600px; min-width: 0; }
+.d-side { flex: 1 1 320px; min-width: 0; }
 
-.d-head { margin-bottom: 1.25rem; }
-.d-head h1 {
-    font-size: 1.65rem; line-height: 1.2; margin: 0;
-    display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+/* Tombstone */
+.d-maker { font-family: var(--display); font-size: 22px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-2); line-height: 1.2; }
+.d-title {
+    font-family: var(--display); font-weight: 600; letter-spacing: -.01em;
+    font-size: clamp(48px, 7.2vw, 96px); line-height: .9; margin-top: 2px; text-wrap: balance;
 }
-.d-head h1 i { color: var(--primary); font-size: 1.2rem; }
-.d-sub { color: var(--text-dim); margin: .35rem 0 0; font-size: 1rem; }
-.d-headmeta { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
-
-.d-card {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 1.1rem 1.2rem; margin-bottom: 1rem;
+.d-title .d-maker-inline { display: block; font-size: 22px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 8px; line-height: 1.2; }
+.d-ident { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; margin-top: 26px; }
+/* The data block. */
+.d-ident .serial {
+    display: inline-block; border: 2px solid var(--ink); padding: 6px 14px 8px; background: var(--paper-2);
+    font-size: clamp(24px, 3.2vw, 34px); line-height: 1.05; letter-spacing: 0;
 }
-.d-card > h2 {
-    font-size: .95rem; margin: 0 0 .85rem; display: flex;
-    align-items: center; gap: .5rem; letter-spacing: .01em;
+.d-ident .serial::before {
+    content: "Serial no."; display: block; margin-bottom: 4px;
+    font-family: var(--display); font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2);
 }
-.d-card > h2 i { color: var(--primary); }
+.d-ident .d-name { font-family: var(--serif); font-size: clamp(26px, 3.4vw, 38px); font-style: italic; color: var(--magenta); line-height: 1.1; }
 
-/* Spec grid — auto-fits from one column on a phone to four on a wide desktop. */
-.d-specs {
-    display: grid; gap: .85rem 1.4rem;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+/* Spec plate: ruled cells, label over value. */
+.d-fields {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 34px; background: var(--paper-2); border: 2px solid var(--ink); overflow: hidden;
 }
-.d-spec-label {
-    display: block; font-size: .7rem; text-transform: uppercase;
-    letter-spacing: .06em; color: var(--text-dim); margin-bottom: .15rem;
+/* Each cell rules its own right and bottom edge; the outer border hides
+   the overhang, so a short last row leaves blank plate, not a hole. */
+.d-fields > div { padding: 9px 14px 11px; min-width: 0; box-shadow: 1px 0 0 var(--ink), 0 1px 0 var(--ink); }
+.d-fields dt { font-family: var(--display); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.d-fields dd { margin-top: 1px; font-family: var(--ui); font-weight: 500; font-variant-numeric: tabular-nums; font-size: 17px; overflow-wrap: anywhere; }
+.d-fields dd.mono { font-family: var(--mono); font-weight: 400; font-size: 16px; }
+.d-fields dd.text { font-family: var(--ui); }
+.d-fields dd .none { color: var(--ink-2); }
+
+.d-section { margin-top: 60px; }
+.d-section > h2 {
+    display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px;
+    font-family: var(--display); font-size: 26px; font-weight: 600; line-height: 1.1; color: var(--ink);
 }
-.d-spec-value { font-weight: 500; word-break: break-word; }
+.d-section > h2::after { content: ""; order: 1; flex: 1; border-bottom: 1px solid var(--ink); transform: translateY(-6px); min-width: 20px; }
+.d-section > h2 > a { order: 2; font-family: var(--ui); font-size: 15px; font-weight: 500; color: var(--magenta); white-space: nowrap; }
+.d-prose { font-family: var(--serif); font-size: 19px; line-height: 1.62; max-width: var(--measure); }
+.d-prose + .d-prose { margin-top: 14px; }
+.d-note { font-family: var(--ui); font-size: 14px; color: var(--ink-2); margin-top: 12px; }
+.d-note a { color: var(--magenta); }
+.d-empty { font-family: var(--ui); font-size: 16px; color: var(--ink-2); }
 
-.d-prose { color: var(--text); font-size: .95rem; line-height: 1.6; margin: 0; }
-.d-prose + .d-prose { margin-top: .6rem; }
+/* Also-known-as: each a search link, set as small tags. */
+.d-aka { display: flex; flex-wrap: wrap; gap: 6px; font-size: 15px; line-height: 1.4; }
+.d-aka a { text-decoration: none; border: 1px solid var(--rule); background: var(--paper-2); padding: 3px 9px; overflow-wrap: anywhere; }
+.d-aka a:hover { border-color: var(--ink); color: var(--ink); background: var(--zinc-wash); }
 
-/* Aliases. Each is a link into the directory search, which is the whole
-   point of storing them: "PT22" is a search term, not a note. */
-.d-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
-.d-tag {
-    display: inline-block; padding: .22rem .6rem; border-radius: 999px;
-    background: rgba(59,130,246,.14); border: 1px solid rgba(59,130,246,.3);
-    color: var(--text); font-size: .8rem; text-decoration: none;
-    transition: background .12s ease;
+/* Facts */
+.d-facts { list-style: none; counter-reset: fact; }
+.d-facts li { border-top: 1px solid var(--rule); padding: 14px 0 14px 44px; position: relative; counter-increment: fact; }
+.d-facts li::before { content: counter(fact, decimal-leading-zero); position: absolute; left: 0; top: 17px; font-family: var(--mono); font-size: 13px; color: var(--magenta); }
+.d-facts li:last-child { border-bottom: 1px solid var(--rule); }
+
+/* Sources: a numbered reference list, quieter than the facts above it. */
+.d-sources { list-style: none; counter-reset: src; margin: 0; padding: 0; font-family: var(--ui); font-size: 15px; line-height: 1.45; }
+.d-sources li { counter-increment: src; position: relative; padding: 7px 0 7px 36px; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.d-sources li:last-child { border-bottom: 1px solid var(--rule); }
+.d-sources li::before { content: "[" counter(src) "]"; position: absolute; left: 0; top: 8px; font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.d-sources a { color: var(--magenta); }
+.d-src-title::before { content: " \2014  "; color: var(--ink-2); }
+.d-src-date { font-family: var(--mono); font-size: 12px; color: var(--ink-2); margin-left: 8px; white-space: nowrap; }
+
+/* History timeline (rendered by airframe-history.js into .x-timeline) */
+.d-timeline { list-style: none; margin: 0; padding: 0; border: 0; }
+
+/* Location panel, headed like a location sign. */
+.d-panel { border: 2px solid var(--ink); background: var(--paper-2); }
+.d-panel-body { padding: 18px 20px 20px; }
+.d-panel-body + .d-panel-body { border-top: 1px solid var(--ink); }
+.d-panel h2 { font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.d-panel-body:first-child { padding-top: 0; }
+.d-panel-body:first-child > h2:first-child {
+    margin: 0 -20px 16px; padding: 9px 20px 8px; background: var(--ink); color: var(--sign);
+    font-size: 19px; letter-spacing: .05em;
 }
-.d-tag:hover { background: rgba(59,130,246,.3); }
+.d-place { display: block; font-family: var(--display); font-size: 30px; line-height: 1.02; font-weight: 600; }
+.d-place-loc { margin-top: 6px; font-family: var(--serif); font-size: 18px; color: #2E3742; }
+.d-kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 7px 16px; margin-top: 16px; font-size: 16px; }
+.d-kv dt { font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); padding-top: 1px; }
+.d-kv dd { font-family: var(--ui); }
+.d-kv dd.mono { font-family: var(--mono); }
+.d-kv dd.num { font-variant-numeric: tabular-nums; }
+.d-panel-actions { display: flex; border-top: 2px solid var(--ink); }
+.d-panel-actions a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 10px; min-height: 52px; font-family: var(--display); font-size: 18px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.d-panel-actions a + a { border-left: 2px solid var(--ink); }
+.d-panel-actions a.primary { background: var(--sign); color: var(--ink); }
+.d-panel-actions a.primary::after { content: "→"; font-family: var(--ui); }
+.d-panel-actions a.primary:hover { background: var(--ink); color: var(--sign); }
+.d-panel-actions a:not(.primary):hover { background: var(--ink); color: var(--paper); }
 
-.d-list { display: flex; flex-direction: column; gap: .55rem; }
-.d-item {
-    display: block; text-decoration: none; color: inherit;
-    background: var(--bg-input); border: 1px solid var(--border);
-    border-radius: 8px; padding: .7rem .85rem;
-    transition: border-color .12s ease;
+/* Location inset: a small live map with one pin (js/location-inset.js). */
+.d-locmap { height: 190px; border-top: 1px solid var(--ink); background: var(--chart-tan); isolation: isolate; z-index: 0; }
+.d-locmap.leaflet-container { font-family: var(--ui); cursor: default; }
+.d-locmap .leaflet-bar { border-radius: 0; box-shadow: none; border: 1px solid var(--ink); }
+.d-locmap .leaflet-bar a { border-radius: 0 !important; color: var(--ink); }
+.d-locmap .leaflet-control-attribution { font-size: 10px; color: #222; }
+.d-locmap .leaflet-control-attribution a { color: #005a85; }
+.d-locpin { background: var(--sign); border: 2px solid var(--ink); border-radius: 50%; box-shadow: 0 0 0 3px rgba(242, 194, 0, .35); }
+
+/* Secondary links under the panel */
+.d-links { margin-top: 20px; font-family: var(--ui); font-size: 15px; display: flex; flex-direction: column; gap: 10px; }
+.d-links a { color: var(--magenta); }
+
+/* Short register list (sidebar siblings, several museum links) */
+.d-list { list-style: none; }
+.d-list li { border-bottom: 1px solid var(--rule); }
+.d-list a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; font-size: 16px; }
+.d-list a:hover { background: var(--zinc-wash); }
+.d-list .mono { font-size: 14px; }
+
+/* Museum roster filter */
+.d-filter { margin-bottom: 14px; max-width: 420px; }
+
+@media (max-width: 700px) {
+    .d-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .d-section { margin-top: 44px; }
+    .d-prose { font-size: 17px; }
 }
-a.d-item:hover { border-color: var(--primary); }
-.d-item-title {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: .75rem; font-weight: 600;
-}
-.d-item-meta {
-    color: var(--text-dim); font-size: .82rem; margin-top: .25rem;
-    display: flex; flex-wrap: wrap; gap: .3rem 1rem;
-}
-
-.d-badge {
-    display: inline-block; padding: .15rem .55rem; border-radius: 999px;
-    font-size: .72rem; font-weight: 600; white-space: nowrap;
-    background: var(--bg-input); border: 1px solid var(--border); color: var(--text-dim);
-}
-.d-badge.military   { background: rgba(59,130,246,.18);  border-color: rgba(59,130,246,.4);  color: #bfdbfe; }
-.d-badge.civilian   { background: rgba(6,182,212,.18);   border-color: rgba(6,182,212,.4);   color: #a5f3fc; }
-.d-badge.on_display { background: rgba(34,197,94,.16);   border-color: rgba(34,197,94,.38);  color: #bbf7d0; }
-.d-badge.in_storage { background: rgba(245,158,11,.16);  border-color: rgba(245,158,11,.38); color: #fde68a; }
-.d-badge.under_restoration { background: rgba(168,85,247,.16); border-color: rgba(168,85,247,.38); color: #e9d5ff; }
-
-.d-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
-.d-btn {
-    display: inline-flex; align-items: center; gap: .45rem;
-    padding: .55rem 1rem; border-radius: 8px; text-decoration: none;
-    font-size: .88rem; font-weight: 500;
-    background: var(--primary); color: #fff; border: 1px solid var(--primary);
-}
-.d-btn:hover { background: var(--primary-h); }
-.d-btn.secondary { background: transparent; color: var(--text); border-color: var(--border); }
-.d-btn.secondary:hover { border-color: var(--primary); }
-
-.d-empty { color: var(--text-dim); font-size: .9rem; margin: 0; }
-
-/* Timeline — the airframe history events, rendered by airframe-history.js. */
-.d-timeline { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .6rem; }
-
-/* Two-column split on wide screens; single column on phones and tablets. */
-@media (min-width: 900px) {
-    .d-split { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
-    .d-split > * { min-width: 0; }
-}
-
-.d-dim { color: var(--text-dim); font-weight: 400; }
-.d-note { color: var(--text-dim); font-size: .88rem; margin-top: .8rem; }
-.d-filter {
-    width: 100%; box-sizing: border-box; margin-bottom: .75rem;
-    padding: .5rem .75rem; border-radius: 8px; font: inherit; font-size: .88rem;
-    background: var(--bg-input); border: 1px solid var(--border); color: var(--text);
-}
-.d-filter:focus { outline: none; border-color: var(--primary); }
-.d-item[hidden] { display: none !important; }
-
-/* Directory tables: the first cell is a real link into the detail page.
-   Inherit colour so the table still reads as a table, not a list of links. */
-.row-link { color: inherit; text-decoration: none; }
-.row-link:hover { color: var(--primary); }
-
-/* Manufacturer leads an aircraft title, set lighter than the designation
-   so "Lockheed SR-71-A" still reads designation-first at a glance. */
-.d-mfr { color: var(--text-dim); font-weight: 500; }
-.d-head h1 .d-mfr { font-size: .95em; }

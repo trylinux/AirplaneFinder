@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% block title %}API Documentation — Aircraft Finder{% endblock %}
+{% block title %}API Documentation — airplane.museum{% endblock %}
 {% block nav_docs %}active{% endblock %}
 
 {% block content %}
 <div class="page-header">
-    <h1><i class="fa-solid fa-book"></i> REST API Documentation</h1>
-    <p class="subtitle">Programmatic access to aircraft and museum data</p>
+    <h1>API</h1>
+    <p class="subtitle">Read the register programmatically: aircraft, sites, exhibits and types as JSON.</p>
 </div>
 
 <!-- Auth section -->
@@ -56,6 +56,13 @@
     <p class="doc-text">GET /api/v1/aircraft/{id}/history lists published milestones; /history/manage requires readwrite access and includes drafts. POST on /history creates a milestone; PUT/PATCH /api/v1/history/{event_id} edits one; DELETE requires admin data access. Entries require a title and source_name or source_url. Optional integer event_year, event_month, event_day preserve date precision; is_approximate and is_published are booleans. Histories belong to the individual aircraft ID and do not change current exhibit assignments.</p>
     <p class="doc-text">GET /api/v1/museums/map accepts q, region, country and returns all matching museums in results and no_coordinates, with total and on-display aircraft_count. The <a href="/map">museum map</a> supports clusters and area search.</p>
     <p class="doc-text">POST /api/v1/trips/plan accepts origin (location text, or latitude and longitude), targets (1–12 objects), radius_miles (1–5000, default 500), max_stops (1–8, default 5), and round_trip (boolean). Targets use kind=airframe plus aircraft_id, or kind=model plus manufacturer and model. The public endpoint requires a CSRF token and is limited to 30 requests per minute. It returns ordered stops, covered targets, unmatched reasons, and straight-line mileage. Suggestions use on_display exhibits only and do not calculate driving time or opening hours. Try the <a href="/trips">trip planner</a>.</p>
+</div>
+
+<div class="card">
+    <h2>Sources and citations</h2>
+    <p class="doc-text">Every aircraft and museum can cite the sources it was compiled from. GET /api/v1/sources lists the registry (slug, name, homepage_url, kind) with citation counts; POST creates one and PUT/PATCH /api/v1/sources/{id} edits one (admin data access; a taken slug returns 409 with the existing record). kind is one of registry, database, museum, official, reference, imagery, photo, news, survey, other.</p>
+    <p class="doc-text">GET /api/v1/aircraft/{id}/sources and /api/v1/museums/{id}/sources return a record's citations; the detail endpoints include them as <code>sources</code>. PUT on the same path (readwrite) <strong>replaces</strong> the list with <code>{"sources": [...]}</code>. Each citation takes <code>source</code> (slug or id, required), <code>url</code> (http/https page, optional), <code>title</code> (what was consulted), <code>source_date</code> (YYYY, YYYY-MM or YYYY-MM-DD) and <code>basis</code>: <code>record</code> (consulted for this record, the default) or <code>batch</code> (the record came from a research batch that used the source). Pages list record citations as Sources and batch ones as "Compiled from". Re-sending an identical citation updates it in place.</p>
+    <p class="doc-text">POST /api/v1/sources/bulk_cite (admin, BULK_IMPORT_RATE_LIMIT) takes <code>{"aircraft": {"id": [...]}, "museums": {"id": [...]}, "dry_run": false}</code> for up to 500 records, with the same replace semantics. It is all-or-nothing: an unknown id or invalid citation returns 400 with per-record errors and writes nothing.</p>
 </div>
 
 <!-- Endpoints -->

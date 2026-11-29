@@ -1,5 +1,5 @@
-{% extends "base.html" %}
-{% block title %}User Management — Aircraft Finder{% endblock %}
+{% extends "admin_base.html" %}
+{% block title %}User Management — airplane.museum{% endblock %}
 {% block nav_admin %}active{% endblock %}
 
 {% set admin_section = 'users' %}
@@ -136,7 +136,7 @@ function loadUserList() {
 
         users.forEach(function(u) {
             var roleBadge = u.role === 'admin' ? 'status-on_display' : (u.role === 'manager' ? 'status-on_loan' : 'status-in_storage');
-            var statusColor = u.is_active ? '#4caf50' : '#f44336';
+            var statusColor = u.is_active ? 'var(--success)' : 'var(--error)';
             var statusIcon = u.is_active ? 'fa-circle-check' : 'fa-circle-xmark';
             var statusText = u.is_active ? 'Active' : 'Disabled';
 
@@ -144,7 +144,7 @@ function loadUserList() {
             var museumCount = (u.assigned_museums || []).length;
             var countryList = (u.assigned_countries || []).join(', ') || '';
             var scopeParts = [];
-            if (u.role === 'admin') { scopeParts.push('<span style="color:#4caf50;">All</span>'); }
+            if (u.role === 'admin') { scopeParts.push('<span style="color:var(--success);">All</span>'); }
             else {
                 if (museumCount > 0) scopeParts.push(museumCount + ' museum' + (museumCount > 1 ? 's' : ''));
                 if (countryList) scopeParts.push(escHtml(countryList));
@@ -155,7 +155,7 @@ function loadUserList() {
             var isSelf = (u.id === {{ current_user.id }});
             var toggleTitle = u.is_active ? 'Disable' : 'Enable';
             var toggleIcon = u.is_active ? 'fa-user-slash' : 'fa-user-check';
-            var toggleColor = u.is_active ? '#ff9800' : '#4caf50';
+            var toggleColor = u.is_active ? 'var(--warning)' : 'var(--success)';
 
             html += '<tr>' +
                 '<td><strong>' + escHtml(u.username) + '</strong>' +
@@ -172,7 +172,7 @@ function loadUserList() {
                         '<i class="fa-solid ' + toggleIcon + '" style="color:' + toggleColor + ';"></i></button>' +
                     '<button class="btn-icon edit-user-btn" data-id="' + u.id + '" title="Edit"><i class="fa-solid fa-pen-to-square"></i></button>' +
                     '<button class="btn-icon delete-user-btn" data-id="' + u.id + '" data-name="' + escHtml(u.username) + '" title="Delete"' + (isSelf ? ' disabled style="opacity:0.3;"' : '') + '>' +
-                        '<i class="fa-solid fa-trash" style="color:#f44336;"></i></button>' +
+                        '<i class="fa-solid fa-trash" style="color:var(--error);"></i></button>' +
                 '</div></td>' +
             '</tr>';
         });
@@ -254,7 +254,7 @@ function openEditModal(userId) {
 
         // Museums
         html += '<div class="form-group form-group-wide" style="margin-top:12px;"><label>Assigned Museums</label>' +
-            '<div style="max-height:180px;overflow-y:auto;border:1px solid #333;padding:8px;border-radius:4px;">' +
+            '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--rule);padding:8px;border-radius:0;">' +
             (museumCb || '<em style="color:#888;">No museums in database</em>') + '</div></div>';
 
         // API Keys
@@ -265,12 +265,12 @@ function openEditModal(userId) {
             keys.forEach(function(k) {
                 var permClass = k.permissions === 'admin' ? 'status-on_display' : (k.permissions === 'readwrite' ? 'status-on_loan' : 'status-in_storage');
                 html += '<tr>' +
-                    '<td><code style="font-size:0.85em;background:#1a1a2e;padding:2px 5px;border-radius:3px;">' + escHtml(k.key_prefix || 'amt_????…') + '</code></td>' +
+                    '<td><code style="font-size:0.85em;background:var(--paper-3);padding:2px 5px;border-radius:0;">' + escHtml(k.key_prefix || 'amt_????…') + '</code></td>' +
                     '<td>' + escHtml(k.label) + '</td>' +
                     '<td><span class="badge ' + permClass + '">' + k.permissions + '</span></td>' +
                     '<td>' + (k.created_at ? k.created_at.substring(0,10) : '—') + '</td>' +
                     '<td>' + (k.last_used ? k.last_used.substring(0,10) : 'never') + '</td>' +
-                    '<td><button type="button" class="btn-icon revoke-key-btn" data-key-id="' + k.id + '" title="Revoke"><i class="fa-solid fa-xmark" style="color:#f44336;"></i></button></td>' +
+                    '<td><button type="button" class="btn-icon revoke-key-btn" data-key-id="' + k.id + '" title="Revoke"><i class="fa-solid fa-xmark" style="color:var(--error);"></i></button></td>' +
                 '</tr>';
             });
             html += '</tbody></table>';
@@ -346,10 +346,10 @@ $(document).on('click', '#create-key-btn', function() {
         data: JSON.stringify({label: label, permissions: perms}),
         success: function(resp) {
             $('#new-key-result').html(
-                '<div style="background:#1a2a1a;border:2px solid #4caf50;border-radius:8px;padding:12px;">' +
-                '<p style="color:#ff9800;margin:0 0 8px;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Copy now — never shown again.</strong></p>' +
+                '<div style="background:var(--paper-2);border:2px solid var(--success);border-radius:0;padding:12px;">' +
+                '<p style="color:var(--warning);margin:0 0 8px;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Copy now — never shown again.</strong></p>' +
                 '<div style="display:flex;gap:8px;align-items:center;">' +
-                    '<code style="flex:1;font-size:1em;user-select:all;word-break:break-all;background:#0d1117;padding:8px;border-radius:4px;border:1px solid #333;">' + escHtml(resp.key) + '</code>' +
+                    '<code style="flex:1;font-size:1em;user-select:all;word-break:break-all;background:var(--paper-3);padding:8px;border-radius:0;border:1px solid var(--rule);">' + escHtml(resp.key) + '</code>' +
                     '<button type="button" class="btn btn-primary copy-key-btn" data-key="' + escHtml(resp.key) + '"><i class="fa-solid fa-copy"></i> Copy</button>' +
                 '</div></div>'
             );
@@ -401,11 +401,11 @@ $('#form-create-user').on('submit', function(e) {
         success: function(resp) {
             var msg = '<div class="alert alert-success"><i class="fa-solid fa-circle-check"></i> User <strong>' + escHtml(resp.username) + '</strong> created.</div>';
             if (resp.generated_api_key) {
-                msg += '<div style="background:#1a2a1a;border:2px solid #4caf50;border-radius:8px;padding:16px;margin-top:12px;">' +
-                    '<div style="margin-bottom:10px;"><i class="fa-solid fa-key" style="color:#ffc107;"></i> <strong>API Key for ' + escHtml(resp.username) + '</strong></div>' +
-                    '<p style="color:#ff9800;margin:0 0 10px;"><i class="fa-solid fa-triangle-exclamation"></i> Copy and share with the user. <strong>Never shown again.</strong></p>' +
+                msg += '<div style="background:var(--paper-2);border:2px solid var(--success);border-radius:0;padding:16px;margin-top:12px;">' +
+                    '<div style="margin-bottom:10px;"><i class="fa-solid fa-key" style="color:var(--warning);"></i> <strong>API Key for ' + escHtml(resp.username) + '</strong></div>' +
+                    '<p style="color:var(--warning);margin:0 0 10px;"><i class="fa-solid fa-triangle-exclamation"></i> Copy and share with the user. <strong>Never shown again.</strong></p>' +
                     '<div style="display:flex;gap:8px;align-items:center;">' +
-                        '<code style="flex:1;font-size:1.05em;user-select:all;word-break:break-all;background:#0d1117;padding:10px;border-radius:4px;border:1px solid #333;">' + escHtml(resp.generated_api_key) + '</code>' +
+                        '<code style="flex:1;font-size:1.05em;user-select:all;word-break:break-all;background:var(--paper-3);padding:10px;border-radius:0;border:1px solid var(--rule);">' + escHtml(resp.generated_api_key) + '</code>' +
                         '<button type="button" class="btn btn-primary copy-key-btn" data-key="' + escHtml(resp.generated_api_key) + '"><i class="fa-solid fa-copy"></i> Copy</button>' +
                     '</div></div>';
             }

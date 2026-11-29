@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Museums — Aircraft Finder{% endblock %}
+{% block title %}Museums — airplane.museum{% endblock %}
 {% block nav_museums %}active{% endblock %}
 
 {% block head %}
@@ -10,21 +10,16 @@
         width: 100%;
         aspect-ratio: 1 / 1;
         max-height: 720px;
-        border-radius: var(--radius);
         overflow: hidden;
-        background:
-            radial-gradient(circle at 50% 45%, #0a1430 0%, #050a1a 60%, #02050f 100%),
-            linear-gradient(rgba(50,80,160,.18) 1px, transparent 1px) 0 0 / 32px 32px,
-            linear-gradient(90deg, rgba(50,80,160,.18) 1px, transparent 1px) 0 0 / 32px 32px;
-        background-color: #02050f;
-        box-shadow: inset 0 0 80px rgba(0,10,40,.7);
+        background: #141B24;
+        border: 1px solid #141B24;
     }
     .globe-wrap::before {
         content: "";
         position: absolute; inset: 0;
         background-image:
-            linear-gradient(rgba(60,100,200,.10) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(60,100,200,.10) 1px, transparent 1px);
+            linear-gradient(rgba(233,235,228,.06) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(233,235,228,.06) 1px, transparent 1px);
         background-size: 40px 40px;
         pointer-events: none;
     }
@@ -40,34 +35,32 @@
     .globe-tooltip {
         position: absolute;
         pointer-events: none;
-        background: rgba(10, 20, 40, .92);
-        border: 1px solid rgba(120, 180, 255, .4);
-        color: #e2e8f0;
+        background: #E9EBE4;
+        border: 1px solid #141B24;
+        color: #141B24;
         padding: .55rem .75rem;
-        border-radius: 8px;
+        font-family: "Barlow", sans-serif;
         font-size: .85rem;
         line-height: 1.35;
-        box-shadow: 0 6px 24px rgba(0,0,0,.5);
-        transform: translate(-50%, -130%);
+                transform: translate(-50%, -130%);
         white-space: nowrap;
         opacity: 0;
         transition: opacity .12s ease;
         z-index: 10;
     }
     .globe-tooltip.show { opacity: 1; }
-    .globe-tooltip .t-name { font-weight: 600; color: #fff; }
-    .globe-tooltip .t-loc  { color: #94a3b8; font-size: .75rem; }
+    .globe-tooltip .t-name { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 1rem; }
+    .globe-tooltip .t-loc  { color: #4A5462; font-size: .75rem; }
     .globe-tooltip .t-count {
-        color: #60a5fa; font-weight: 600; margin-top: .25rem; display: block;
+        color: #A01F64; font-family: "B612 Mono", monospace; margin-top: .25rem; display: block;
     }
     .globe-legend {
         position: absolute;
         bottom: 12px; left: 12px;
-        color: #94a3b8; font-size: .75rem;
-        background: rgba(5, 10, 25, .6);
+        color: #C3C8BC; font-family: "Barlow", sans-serif; font-size: .75rem;
+        background: transparent;
         padding: .4rem .65rem;
-        border-radius: 6px;
-        border: 1px solid rgba(120, 180, 255, .15);
+        border: 0;
         pointer-events: none;
     }
     .globe-controls {
@@ -76,117 +69,86 @@
         z-index: 11;
     }
     .globe-controls button {
-        background: rgba(10, 20, 40, .85);
-        border: 1px solid rgba(120, 180, 255, .35);
-        color: #dbe7ff;
+        background: #E9EBE4;
+        border: 1px solid #E9EBE4;
+        color: #141B24; font-family: "Barlow", sans-serif; min-width: 40px; min-height: 36px;
         padding: .45rem .75rem;
-        border-radius: 6px;
         font-size: .8rem;
         cursor: pointer;
         transition: background .15s ease, border-color .15s ease;
     }
-    .globe-controls button:hover { background: rgba(30, 50, 90, .95); border-color: rgba(160, 210, 255, .6); }
-    .globe-controls button.paused { background: rgba(90, 30, 30, .85); border-color: rgba(255, 150, 150, .5); }
+    .globe-controls button:hover { background: #F2C200; border-color: #F2C200; }
+    .globe-controls button.paused { background: #F2C200; border-color: #F2C200; }
     .globe-controls { display: flex; gap: .35rem; }
     .globe-loading {
         position: absolute; inset: 0;
         display: flex; align-items: center; justify-content: center;
-        color: #94a3b8; font-size: .95rem;
+        color: #C3C8BC; font-family: "Barlow", sans-serif; font-size: .95rem;
     }
 </style>
 {% endblock %}
 
 {% block content %}
-<div class="page-header">
+<header class="page-header">
     <h1>Museums</h1>
-    <p class="subtitle">Browse aviation museums worldwide or explore them on an interactive globe</p>
+    <p class="subtitle">Museums, air bases, gate guards and memorials that keep aircraft. Search by name, town or country, or find the ones near you.</p>
+</header>
+
+<div class="tab-nav" role="tablist">
+    <button class="tab-btn active" type="button" data-tab="tab-directory">Directory</button>
+    <button class="tab-btn" type="button" data-tab="tab-nearby">Near a place</button>
+    <button class="tab-btn" type="button" data-tab="tab-discovery">Globe</button>
+    <a class="tab-btn" href="/map">Street map</a>
 </div>
 
-<div class="tab-nav">
-    <button class="tab-btn active" data-tab="tab-directory"><i class="fa-solid fa-list"></i> Directory</button>
-    <button class="tab-btn" data-tab="tab-discovery"><i class="fa-solid fa-earth-americas"></i> Discovery</button>
-</div>
-
-<div class="filter-chips"><a class="btn btn-secondary" href="/map"><i class="fa-solid fa-map"></i> Street map</a><a class="btn btn-secondary" href="/trips">Plan an aircraft trip</a></div>
-
-<!-- ═══════════════════════════════════════════════════
-     DIRECTORY TAB
-     ═══════════════════════════════════════════════════ -->
 <div class="tab-panel active" id="tab-directory">
-
-<!-- Proximity Search -->
-<div class="card proximity-card">
-    <h2><i class="fa-solid fa-location-crosshairs"></i> Find Nearby Museums</h2>
-    <p class="card-subtitle">Enter your location to discover the closest aviation museums.</p>
-
-    <div class="proximity-form">
-        <div class="form-row">
-            <div class="form-group">
-                <label for="museum-prox-location">Your Location (zip or city)</label>
-                <input type="text" id="museum-prox-location" placeholder="e.g. 92591, Dayton, London" autocomplete="off">
-            </div>
-            <div class="form-group">
-                <label for="museum-prox-region">Region (optional)</label>
-                <select id="museum-prox-region" class="select-input">
-                    <option value="">All Regions</option>
-                </select>
-            </div>
-            <div class="form-group form-group-btn">
-                <button id="museum-prox-search" class="btn btn-primary">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <div id="museum-prox-results" class="prox-results" style="display:none;"></div>
-    <div id="museum-prox-error" class="alert alert-error" style="display:none;"></div>
-</div>
-
-<!-- Name / Region Search -->
-<div class="card">
-    <h2><i class="fa-solid fa-search"></i> Browse Museums</h2>
     <div class="search-bar">
-        <input type="text" id="museum-search" placeholder="Search museums by name, city, country..." autocomplete="off">
-        <button id="museum-search-btn" class="btn btn-primary">
-            <i class="fa-solid fa-magnifying-glass"></i> Search
-        </button>
+        <label for="museum-search" class="visually-hidden">Search museums</label>
+        <input type="search" id="museum-search" placeholder="Duxford, Dayton, Smithsonian, Turkey" autocomplete="off">
+        <button id="museum-search-btn" class="btn btn-primary" type="button">Search</button>
     </div>
-
     <div class="filter-row">
-        <label for="region-filter">Filter by Region:</label>
+        <label for="region-filter">Region</label>
         <select id="region-filter" class="select-input">
-            <option value="">All Regions</option>
+            <option value="">All regions</option>
         </select>
     </div>
+    <div id="museum-results" class="results-container"></div>
 </div>
 
-<div id="museum-results" class="results-container"></div>
-
-</div><!-- /tab-directory -->
-
-<!-- ═══════════════════════════════════════════════════
-     DISCOVERY TAB (globe)
-     ═══════════════════════════════════════════════════ -->
-<div class="tab-panel" id="tab-discovery">
-    <div class="card">
-        <h2><i class="fa-solid fa-earth-americas"></i> Global Museum Map</h2>
-        <p class="card-subtitle">Hover over a pin to see how many aircraft are in that museum. Drag to rotate.</p>
-
-        <div class="globe-wrap" id="globe-wrap">
-            <canvas id="globe-canvas"></canvas>
-            <div class="globe-controls">
-                <button id="globe-zoom-in" title="Zoom in"><i class="fa-solid fa-plus"></i></button>
-                <button id="globe-zoom-out" title="Zoom out"><i class="fa-solid fa-minus"></i></button>
-                <button id="globe-zoom-reset" title="Reset zoom"><i class="fa-solid fa-expand"></i></button>
-                <button id="globe-spin-toggle" title="Pause / resume rotation">
-                    <i class="fa-solid fa-pause"></i> Pause
-                </button>
-            </div>
-            <div class="globe-tooltip" id="globe-tooltip"></div>
-            <div class="globe-legend"><i class="fa-solid fa-circle" style="color:#fff;font-size:.55em;"></i> Each pin is a museum</div>
-            <div class="globe-loading" id="globe-loading"><i class="fa-solid fa-spinner fa-spin"></i>&nbsp;Loading globe…</div>
+<div class="tab-panel" id="tab-nearby">
+    <div class="form-row">
+        <div class="form-group">
+            <label for="museum-prox-location">From</label>
+            <input type="text" id="museum-prox-location" placeholder="Town, city or postcode" autocomplete="off">
         </div>
+        <div class="form-group">
+            <label for="museum-prox-region">Region</label>
+            <select id="museum-prox-region" class="select-input">
+                <option value="">All regions</option>
+            </select>
+        </div>
+        <div class="form-group form-group-btn">
+            <button id="museum-prox-search" class="btn btn-primary" type="button">Find nearby</button>
+        </div>
+    </div>
+    <div id="museum-prox-error" class="alert alert-error" style="display:none;margin-top:16px"></div>
+    <div id="museum-prox-results" class="prox-results" style="display:none;"></div>
+</div>
+
+<div class="tab-panel" id="tab-discovery">
+    <p class="card-subtitle" style="margin:0 0 16px">Each pin is a site in the register. Hover for its aircraft count; drag to rotate.</p>
+    <div class="globe-wrap" id="globe-wrap">
+        <canvas id="globe-canvas"></canvas>
+        <div class="globe-controls">
+            <button id="globe-zoom-in" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+            <button id="globe-zoom-out" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+            <button id="globe-zoom-reset" type="button" title="Reset zoom">Reset</button>
+            <button id="globe-spin-toggle" type="button" title="Pause / resume rotation" aria-label="Pause rotation">Pause</button>
+        </div>
+        <div class="globe-tooltip" id="globe-tooltip"></div>
+        <div class="globe-legend">Each pin is a site</div>
+        <div class="globe-loading" id="globe-loading">Loading globe…</div>
     </div>
 </div>
 
@@ -204,7 +166,7 @@ $(function() {
        TAB SWITCHING
        ──────────────────────────────────────────────── */
     var globe = null;
-    $('.tab-btn').on('click', function() {
+    $('button.tab-btn').on('click', function() {
         var tab = $(this).data('tab');
         $('.tab-btn').removeClass('active');
         $(this).addClass('active');
@@ -222,7 +184,7 @@ $(function() {
     $.getJSON('/api/museums/regions', function(data) {
         data.forEach(function(r) {
             var opt = '<option value="' + escHtml(r.region) + '">' +
-                escHtml(r.region) + ' (' + r.count + ')</option>';
+                escHtml(r.region) + ' (' + Number(r.count).toLocaleString() + ')</option>';
             $('#region-filter').append(opt);
             $('#museum-prox-region').append(opt);
         });
@@ -232,7 +194,7 @@ $(function() {
     function doMuseumProximity() {
         var location = $('#museum-prox-location').val().trim();
         if (!location) {
-            $('#museum-prox-error').text('Please enter a zip code or city name.').show();
+            $('#museum-prox-error').text('Enter a town, city or postcode.').show();
             $('#museum-prox-results').hide();
             return;
         }
@@ -241,16 +203,15 @@ $(function() {
         if (region) params.region = region;
 
         $('#museum-prox-error').hide();
-        $('#museum-prox-results').html('<p class="loading-text">Searching...</p>').show();
+        $('#museum-prox-results').html('<p class="loading">Searching…</p>').show();
 
         $.getJSON('/api/v1/museums/nearby', params, function(data) {
             if ((!data.results || !data.results.length) && (!data.no_coordinates || !data.no_coordinates.length)) {
-                $('#museum-prox-results').html('<p class="no-results">No museums found near that location.</p>');
+                $('#museum-prox-results').html('<p class="no-results">No sites in the register near that place.</p>');
                 return;
             }
 
-            var html = '<div class="prox-origin">Showing museums nearest to <strong>' +
-                       escHtml(data.origin.location) + '</strong></div>';
+            var html = '<div class="prox-origin">Nearest to ' + escHtml(data.origin.location) + '</div>';
             html += '<div class="prox-list">';
 
             (data.results || []).forEach(function(r) {
@@ -260,23 +221,21 @@ $(function() {
                 html += '<div class="prox-item museum-prox-row" data-id="' + m.id + '">' +
                     '<div class="prox-distance"><span class="dist-num">' + r.distance_miles + '</span><span class="dist-unit">miles</span></div>' +
                     '<div class="prox-info">' +
-                        '<h4>' + escHtml(m.name) + '</h4>' +
-                        '<p class="prox-location-text">' + escHtml(loc + ' — ' + m.country) + '</p>' +
-                        '<span class="badge status-on_display">' + escHtml(m.region) + '</span>' +
-                        (m.website ? ' <a href="' + escHtml(m.website) + '" target="_blank" class="btn-link"><i class="fa-solid fa-external-link-alt"></i> Website</a>' : '') +
+                        '<h4><a class="row-link" href="/museums/' + m.id + '">' + escHtml(m.name) + '</a></h4>' +
+                        '<p class="prox-location-text">' + escHtml(loc + ', ' + m.country) + '</p>' +
                     '</div>' +
                 '</div>';
             });
 
             if (data.no_coordinates && data.no_coordinates.length > 0) {
-                html += '<div class="prox-no-coords"><h4>Other museums (distance unavailable):</h4>';
+                html += '<div class="prox-no-coords"><h4>Distance unknown</h4>';
                 data.no_coordinates.forEach(function(r) {
                     var m = r.museum;
                     html += '<div class="prox-item museum-prox-row" data-id="' + m.id + '">' +
-                        '<div class="prox-distance"><span class="dist-num">?</span><span class="dist-unit">miles</span></div>' +
+                        '<div class="prox-distance"><span class="dist-num">—</span></div>' +
                         '<div class="prox-info">' +
-                            '<h4>' + escHtml(m.name) + '</h4>' +
-                            '<p class="prox-location-text">' + escHtml(m.city + ' — ' + m.country) + '</p>' +
+                            '<h4><a class="row-link" href="/museums/' + m.id + '">' + escHtml(m.name) + '</a></h4>' +
+                            '<p class="prox-location-text">' + escHtml(m.city + ', ' + m.country) + '</p>' +
                         '</div>' +
                     '</div>';
                 });
@@ -298,7 +257,8 @@ $(function() {
 
     // Click on proximity result opens museum detail. visible_only=true so
     // the aircraft list only shows what's actually on display today.
-    $(document).on('click', '.museum-prox-row', function() {
+    $(document).on('click', '.museum-prox-row', function(e) {
+        if ($(e.target).closest('a').length) return;
         window.location.href = '/museums/' + $(this).data('id');
     });
 

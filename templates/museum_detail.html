@@ -1,95 +1,108 @@
-{% extends "mobile/base.html" if is_mobile else "base.html" %}
-{% block title %}{{ museum.name }} — Aircraft Finder{% endblock %}
-{% block nav_museums %}active{% endblock %}
+{% extends "base.html" %}
+{% set place = [museum.city, museum.state_province, museum.country] | select | join(', ') %}
+{% block title %}{{ museum.name }}, {{ museum.city }} — airplane.museum{% endblock %}
 
 {% block head %}
-<meta name="description" content="{{ museum.name }} in {{ [museum.city, museum.state_province, museum.country] | select | join(', ') }} — {{ links | length }} aircraft on display.">
+{% if museum.latitude is not none and museum.longitude is not none %}<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">{% endif %}
+<meta name="description" content="{{ museum.name }} in {{ place }}: {{ links | length }} aircraft on display, with serials and histories.">
 {% endblock %}
 
 {% block content %}
-<a href="/museums" class="d-back"><i class="fa-solid fa-arrow-left"></i> Back to museums</a>
+<nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/museums">Museums</a> / {{ museum.country }}{% if museum.state_province %} / {{ museum.state_province }}{% endif %}
+</nav>
 
-<div class="d-head">
-    <h1><i class="fa-solid fa-building-columns"></i> {{ museum.name }}</h1>
-    <p class="d-sub">{{ [museum.city, museum.state_province, museum.country] | select | join(', ') }}</p>
-    <div class="d-headmeta">
-        <span class="d-badge">{{ museum.access_type | pretty_enum }}</span>
-        <span class="d-badge">{{ links | length }} aircraft</span>
-        {% if museum.region %}<span class="d-badge">{{ museum.region }}</span>{% endif %}
-    </div>
-</div>
+<div class="d-wrap">
+  <article class="d-main">
+    <h1 class="d-title">{{ museum.name }}</h1>
+    <p class="d-place-loc" style="font-size:21px;margin-top:12px">{{ place }}</p>
 
-<div class="d-split">
-  <div>
-    <div class="d-card">
-        <h2><i class="fa-solid fa-plane"></i> Aircraft on display</h2>
+    <section class="d-section">
+        <h2><span>On display <span class="num" style="color:var(--ink-2)">{{ links | length }}</span></span></h2>
         {% if links %}
         {% if links | length > 12 %}
-        <input type="text" id="ac-filter" class="d-filter" placeholder="Filter these {{ links | length }} aircraft…" autocomplete="off">
+        <label for="ac-filter" class="visually-hidden">Filter these aircraft</label>
+        <input type="search" id="ac-filter" class="d-filter" placeholder="Filter these {{ links | length }} aircraft" autocomplete="off">
         {% endif %}
-        <div class="d-list" id="ac-list">
+        <div class="table-scroll">
+        <table class="register" id="ac-list">
+            <thead><tr><th>Aircraft</th><th>Name</th><th>Serial</th><th>Built</th></tr></thead>
+            <tbody>
             {% for link in links %}
             {% set a = link.aircraft %}
-            <a href="/aircraft/{{ a.id }}" class="d-item"
-               data-search="{{ [a.manufacturer, a.full_designation, a.model, a.model_name, a.aircraft_name, a.tail_number] | select | join(' ') | lower }}">
-                <div class="d-item-title">
-                    <span>{% if a.manufacturer %}<span class="d-mfr">{{ a.manufacturer }}</span> {% endif %}{{ a.full_designation or a.model }}{% if a.model_name %} <span class="d-dim">{{ a.model_name }}</span>{% endif %}</span>
-                    {% if a.tail_number %}<span class="d-badge">{{ a.tail_number }}</span>{% endif %}
-                </div>
-                <div class="d-item-meta">
-                    {% if a.aircraft_name %}<span>"{{ a.aircraft_name }}"</span>{% endif %}
-                    {% if a.role_type %}<span>{{ a.role_type | pretty_enum }}</span>{% endif %}
-                    {% if a.year_built %}<span>{{ a.year_built }}</span>{% endif %}
-                </div>
-            </a>
+            <tr class="d-item" data-href="/aircraft/{{ a.id }}"
+                data-search="{{ [a.manufacturer, a.full_designation, a.model, a.model_name, a.aircraft_name, a.tail_number] | select | join(' ') | lower }}">
+                <td><a class="d-item-title" href="/aircraft/{{ a.id }}">{% if a.manufacturer %}<span class="muted">{{ a.manufacturer }}</span> {% endif %}{{ a.full_designation or a.model }}</a>{% if a.model_name %} <span class="muted">{{ a.model_name }}</span>{% endif %}</td>
+                <td>{% if a.aircraft_name %}<i>{{ a.aircraft_name }}</i>{% endif %}</td>
+                <td class="mono">{{ a.tail_number or '' }}</td>
+                <td class="num">{{ a.year_built or '' }}</td>
+            </tr>
             {% endfor %}
+            </tbody>
+        </table>
         </div>
         <p class="d-empty" id="ac-none" hidden>No aircraft match that filter.</p>
         {% else %}
         <p class="d-empty">No aircraft are currently recorded on display here.</p>
         {% endif %}
-    </div>
-  </div>
+    </section>
 
-  <div>
-    <div class="d-card">
-        <h2><i class="fa-solid fa-circle-info"></i> Visiting</h2>
-        <div class="d-specs">
-            {% if museum.address %}<div><span class="d-spec-label">Address</span><span class="d-spec-value">{{ museum.address }}</span></div>{% endif %}
-            {% if museum.postal_code %}<div><span class="d-spec-label">Postal code</span><span class="d-spec-value">{{ museum.postal_code }}</span></div>{% endif %}
-            <div><span class="d-spec-label">Access</span><span class="d-spec-value">{{ museum.access_type | pretty_enum }}</span></div>
-            {% if museum.latitude is not none and museum.longitude is not none %}
-            <div><span class="d-spec-label">Coordinates</span><span class="d-spec-value">{{ '%.4f' % museum.latitude }}, {{ '%.4f' % museum.longitude }}</span></div>
+    {% include "_sources.html" %}
+  </article>
+
+  <aside class="d-side">
+    <div class="d-panel">
+        <div class="d-panel-body">
+            <h2>Visiting</h2>
+            <dl class="d-kv">
+                <dt>Access</dt><dd>{{ museum.access_type | pretty_enum }}</dd>
+                {% if museum.address %}<dt>Address</dt><dd style="font-family:var(--serif)">{{ museum.address }}{% if museum.postal_code %}, {{ museum.postal_code }}{% endif %}</dd>
+                {% elif museum.postal_code %}<dt>Postcode</dt><dd class="mono">{{ museum.postal_code }}</dd>{% endif %}
+                {% if museum.region %}<dt>Region</dt><dd>{{ museum.region }}</dd>{% endif %}
+                {% if museum.latitude is not none and museum.longitude is not none %}
+                <dt>Position</dt><dd class="num">{{ '%.4f' % museum.latitude }}, {{ '%.4f' % museum.longitude }}</dd>
+                {% endif %}
+            </dl>
+            {% if museum.access_type == 'appointment' %}
+            <p class="d-note">Viewing must be arranged in advance. Contact the museum before travelling.</p>
+            {% elif museum.access_type == 'restricted' %}
+            <p class="d-note">This collection is behind a controlled or military gate and is not open to general public access.</p>
             {% endif %}
         </div>
-        {% if museum.access_type == 'appointment' %}
-        <p class="d-prose d-note">Viewing must be arranged in advance — contact the museum before travelling.</p>
-        {% elif museum.access_type == 'restricted' %}
-        <p class="d-prose d-note">This collection sits behind a controlled or military gate and is not open to general public access.</p>
-        {% endif %}
+        {% set loc = museum %}{% include "_location_inset.html" %}
+        <div class="d-panel-actions">
+            <a class="primary" href="/trips?museum_id={{ museum.id }}">Plan a visit</a>
+            {% if museum.latitude is not none and museum.longitude is not none %}
+            <a href="https://www.google.com/maps/search/?api=1&query={{ museum.latitude }},{{ museum.longitude }}" target="_blank" rel="noopener noreferrer">Directions ↗</a>
+            {% endif %}
+        </div>
     </div>
-
-    <div class="d-actions">
-        {% if museum.website %}
-        <a class="d-btn" href="{{ museum.website | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Official site</a>
-        {% endif %}
-        {% if museum.latitude is not none and museum.longitude is not none %}
-        <a class="d-btn secondary" href="https://www.google.com/maps/search/?api=1&query={{ museum.latitude }},{{ museum.longitude }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-map-location-dot"></i> Directions</a>
-        {% endif %}
-        <a class="d-btn secondary" href="/trips?museum_id={{ museum.id }}"><i class="fa-solid fa-route"></i> Plan a visit</a>
+    <div class="d-links">
+        {% if museum.website %}<a href="{{ museum.website | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">Official website ↗</a>{% endif %}
+        <a href="/map">See it on the map →</a>
     </div>
-  </div>
+  </aside>
 </div>
 {% endblock %}
 
 {% block scripts %}
+{% if museum.latitude is not none and museum.longitude is not none %}
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script src="{{ url_for('static', filename='js/location-inset.js') }}?v=inset-1"></script>
+{% endif %}
 <script nonce="{{ csp_nonce }}">
-/* Client-side filter over the already-rendered list. The list is server-
-   rendered so it works with JS off; this only narrows what is shown. */
 (function () {
+    /* Whole row opens the aircraft; the designation is a real link too. */
+    document.querySelectorAll('#ac-list tr[data-href]').forEach(function (row) {
+        row.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            window.location.href = row.dataset.href;
+        });
+    });
+    /* Client-side filter over the server-rendered list (works with JS off). */
     var input = document.getElementById('ac-filter');
     if (!input) return;
-    var items = Array.prototype.slice.call(document.querySelectorAll('#ac-list .d-item'));
+    var items = Array.prototype.slice.call(document.querySelectorAll('#ac-list tbody tr'));
     var none = document.getElementById('ac-none');
     input.addEventListener('input', function () {
         var q = input.value.trim().toLowerCase(), shown = 0;
