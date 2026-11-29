@@ -67,6 +67,9 @@
     {% endif %}
 
     {% include "_sources.html" %}
+    {% if wiki %}
+    <p class="d-note learn-further">Further reading: <a href="{{ wiki[0] }}" target="_blank" rel="noopener noreferrer">{{ wiki[1] }}</a> on Wikipedia ↗</p>
+    {% endif %}
     <p class="d-note">Last revised {{ h.updated_at.strftime('%-d %b %Y') if h.updated_at else '' }}. {{ '{:,}'.format(h.word_count) }} words.</p>
   </article>
 
