@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="theme-color" content="#141B24">
     <title>{% block title %}airplane.museum — management{% endblock %}</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 
     <!-- jQuery — SRI integrity hash protects against CDN compromise. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
@@ -22,9 +21,10 @@
 
     <!-- ?v= cache-buster: bump this string whenever style.css changes so browsers
          pick up the new file without requiring users to hard-refresh. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}?v=admin-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile-nav.css') }}?v=bottom-tabs-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=detail-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=tokens-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}?v=admin-hangar-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile-nav.css') }}?v=admin-hangar-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=admin-hangar-1">
     {% block head %}{% endblock %}
 </head>
 <body class="shared-layout">

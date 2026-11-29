@@ -353,7 +353,7 @@ def _build_csp(nonce):
                                       templates have many inline `style=`
                                       attributes and inline <style> blocks.
                                       Lower XSS risk than script.
-      font-src                        Google Fonts and Font Awesome.
+      font-src                        our origin (self-hosted fonts) and Font Awesome.
       img-src 'self' data: https:     museum/site images from any HTTPS origin.
       connect-src                     'self' + jsDelivr (world-borders GeoJSON).
                                       Tight allowlist — not 'https:' — so an
@@ -366,8 +366,8 @@ def _build_csp(nonce):
     return (
         f"default-src 'self'; "
         f"script-src 'nonce-{nonce}' 'self' https://cdnjs.cloudflare.com; "
-        f"style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; "
-        f"font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; "
+        f"style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
+        f"font-src 'self' https://cdnjs.cloudflare.com data:; "
         f"img-src 'self' data: https:; "
         f"connect-src 'self' https://cdn.jsdelivr.net; "
         f"frame-ancestors 'none'; "
