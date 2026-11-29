@@ -368,3 +368,38 @@ def test_sources_search(client, source, db_session):
     d = client.get("/api/v1/sources?q=wiki").get_json()
     assert [s["slug"] for s in d["results"]] == ["wikipedia"]
     assert client.get("/api/v1/sources").get_json()["total"] == 2   # unfiltered unchanged
+
+
+def test_excerpt_cuts_cleanly():
+    from learn import excerpt
+    text = "Lockheed kept building it until 1959, by which time 5,691 had left the line [1]. More text follows here."
+    out = excerpt(text, 78)
+    assert out.endswith("line…") and "[1]" not in out
+    assert excerpt("Short [1].", 50) == "Short."
+
+
+def test_batch_profiles_are_valid(admin_client, db_session):
+    """Every profile file in data/learn passes the server validator as a
+    PUBLISHED history: sources exist, every [n] has an entry, two paragraphs."""
+    import glob, json, os, re
+    from models import AircraftType, Source
+    slugs = {"museum-20": "museum", "ref-smithsonian": "other", "wikipedia": "reference",
+             "ref-air-and-space-forces-magazine": "news"}
+    for s, k in slugs.items():
+        db_session.add(Source(slug=s, name=s, kind=k))
+    files = [f for f in glob.glob("data/learn/*.json") if not f.endswith("TEMPLATE.json")]
+    assert files
+    for f in files:
+        slug = os.path.basename(f)[:-5]
+        t = AircraftType(model=slug.upper(), display_name=slug, description="x", aircraft_type="fixed_wing",
+                         military_civilian="military", manufacturer_scope="", slug=slug, is_published=True)
+        t.sync_key()
+        db_session.add(t)
+    db_session.commit()
+    for f in files:
+        slug = os.path.basename(f)[:-5]
+        body = {k: v for k, v in json.load(open(f)).items() if not k.startswith("_")}
+        paras = [p for p in ([body["summary"]] + [s["body"] for s in body["sections"]]) for p in p.split("\n\n") if p.strip()]
+        assert len(paras) == 2, f"{slug}: {len(paras)} paragraphs"
+        r = admin_client.put(f"/api/v1/learn/{slug}?dry_run=true", json={**body, "status": "published"})
+        assert r.status_code == 200, (slug, r.get_json())

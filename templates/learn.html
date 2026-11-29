@@ -20,7 +20,7 @@
             <a class="learn-card" href="/learn/{{ t.slug }}">
                 <span class="learn-desig">{{ t.designation }}{% if t.model_name %} <span class="learn-name">{{ t.model_name }}</span>{% endif %}</span>
                 <span class="learn-meta">{{ [t.manufacturer, ('first flew ' ~ t.first_flight_year) if t.first_flight_year] | select | join(' · ') }}{% if counts.get(t.id) %} · {{ '{:,}'.format(counts[t.id]) }} in the register{% endif %}</span>
-                <span class="learn-sum">{{ h.summary | strip_cites | truncate(220) }}</span>
+                <span class="learn-sum">{{ h.summary | excerpt }}</span>
                 {% if not h.is_published %}<span class="badge status-in_storage">Draft</span>{% endif %}
             </a>
         </li>

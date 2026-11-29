@@ -136,7 +136,7 @@
 
 /* Learn: type histories */
 .learn-head h1 { margin-top: 4px; }
-.learn-lede { font-family: var(--serif); font-size: 22px; line-height: 1.5; max-width: var(--measure); margin-top: 14px; }
+.learn-lede { font-family: var(--serif); font-size: 20px; line-height: 1.55; max-width: var(--measure); margin-top: 14px; }
 .learn-toc { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 12px 0; margin-bottom: 8px; font-family: var(--ui); font-size: 15px; }
 .learn-toc ol { list-style: decimal inside; margin: 0; padding: 0; columns: 2 220px; }
 .learn-toc a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 3px; }

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ t.display_name }}: a history — airplane.museum{% endblock %}
 {% block head %}
-<meta name="description" content="{{ h.summary | strip_cites | truncate(180) }}">
+<meta name="description" content="{{ h.summary | excerpt(180) }}">
 {% endblock %}
 
 {% block content %}

@@ -94,6 +94,16 @@ def strip_cites(text):
     return re.sub(r"\s*\[\d{1,2}\]", "", text or "")
 
 
+def excerpt(text, limit=220):
+    """First `limit` characters at a word boundary, citations removed, with
+    one clean ellipsis (no "line...." when the cut follows a full stop)."""
+    text = " ".join(strip_cites(text).split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.-")
+    return cut + "\u2026"
+
+
 def _markers(text):
     return {int(n) for n in _MARKER.findall(text or "")}
 
@@ -200,6 +210,7 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
     app.add_template_global(published_history, "published_history")
     app.add_template_filter(cited_paragraphs, "cited_paragraphs")
     app.add_template_filter(strip_cites, "strip_cites")
+    app.add_template_filter(excerpt, "excerpt")
 
     def _type_or_404(slug):
         return AircraftType.query.filter_by(slug=slug, is_published=True).first_or_404()
