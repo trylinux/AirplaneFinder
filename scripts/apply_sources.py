@@ -35,9 +35,12 @@ DEFAULT_PLAN = os.path.join(HERE, "..", "data", "sources_nov2026", "plan")
 
 def call(method, path, body=None, tries=5):
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(HOST + path, data=data, method=method, headers={
-        "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
-        "User-Agent": "airplane-museum-apply-sources/1"})
+    headers = {"Authorization": f"Bearer {KEY}", "User-Agent": "airplane-museum-apply-sources/1"}
+    # Content-Type only with a body: Flask answers a bodiless GET that claims
+    # to be JSON with 400 Bad Request, which failed every read-back check.
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(HOST + path, data=data, method=method, headers=headers)
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
