@@ -1001,6 +1001,13 @@ class AircraftFact(db.Model):
         db.ForeignKey("aircraft.id", ondelete="SET NULL"),
         nullable=True,
     )
+    # What the fact is ABOUT, as designations: "SR-71", or several for one
+    # family ("Harrier, AV-8, Sea Harrier"). Most facts describe a type, not
+    # one airframe, and aircraft_id can only point at one airframe -- so
+    # without this a type-level fact linked to nothing in the catalogue.
+    # Matched with type_match_key(), the same key the type library uses,
+    # so "SR-71" reaches every SR-71A/B/C however the model was written.
+    designations = db.Column(db.String(255))
     # Hide a fact without deleting it — useful when something is disputed
     # but you don't want to lose the text.
     is_active = db.Column(db.Boolean, default=True, nullable=False)
@@ -1016,9 +1023,40 @@ class AircraftFact(db.Model):
             "source_url": self.source_url,
             "aircraft_id": self.aircraft_id,
             "aircraft": self.aircraft.to_dict() if self.aircraft else None,
+            "designations": self.designation_list(),
             "is_active": bool(self.is_active),
             "created_at": self.created_at.isoformat() if self.created_at else None,
         }
+
+
+    def designation_list(self):
+        """The designations as a clean list, in the order written."""
+        return split_designations(self.designations)
+
+    def match_keys(self):
+        """type_match_key() of every designation, de-duplicated, in order."""
+        keys = []
+        for d in self.designation_list():
+            k = type_match_key(d)
+            if k and k not in keys:
+                keys.append(k)
+        return keys
+
+
+def split_designations(raw):
+    """"Harrier, AV-8; Sea Harrier" -> ["Harrier", "AV-8", "Sea Harrier"].
+
+    Comma or semicolon separated. Blank parts are dropped and duplicates
+    (by match key, so "SR-71" and "sr71" are one) keep the first spelling.
+    """
+    out, seen = [], set()
+    for part in re.split(r"[,;]", raw or ""):
+        part = " ".join(part.split())
+        key = type_match_key(part)
+        if part and key and key not in seen:
+            seen.add(key)
+            out.append(part)
+    return out
 
 
 class AircraftHistoryEvent(db.Model):

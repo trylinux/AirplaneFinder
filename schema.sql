@@ -370,6 +370,7 @@ CREATE TABLE IF NOT EXISTS aircraft_facts (
     fact        TEXT         NOT NULL,
     source_url  VARCHAR(500) DEFAULT NULL,
     aircraft_id INT          DEFAULT NULL,
+    designations VARCHAR(255) DEFAULT NULL,
     is_active   BOOLEAN      NOT NULL DEFAULT TRUE,
     created_by  INT          DEFAULT NULL,
     created_at  TIMESTAMP    DEFAULT CURRENT_TIMESTAMP,

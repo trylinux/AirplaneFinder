@@ -81,6 +81,7 @@
             <p>Search aircraft by tail number, model, variant, name, manufacturer, or alias (e.g. "B29", "Superfortress").</p>
             <table class="param-table">
                 <tr><td><code>q</code></td><td>Search query (optional)</td></tr>
+                <tr><td><code>designation</code></td><td>Exact designation filter, comma-separated for several (<code>SR-71</code>, <code>Harrier, AV-8</code>). Matches model or model+variant by normalised key, so unlike <code>q</code> it never substring-matches</td></tr>
                 <tr><td><code>page</code></td><td>Page number (default 1)</td></tr>
                 <tr><td><code>per_page</code></td><td>Results per page (default 20, max 100)</td></tr>
             </table>
@@ -392,7 +393,7 @@
                 <code>/api/v1/facts</code>
                 <span class="badge status-in_storage">public</span>
             </div>
-            <p>List facts. Hidden facts are excluded unless <code>include_inactive=true</code>.</p>
+            <p>List facts. Hidden facts are excluded unless <code>include_inactive=true</code>. Each fact carries <code>designations</code> (what it is about) and a computed <code>link</code>: <code>{kind, url, label, airframe_count}</code> pointing at the type write-up when one exists, otherwise at <code>/aircraft?designation=…</code>; <code>null</code> when nothing in the catalogue matches.</p>
             <table class="param-table">
                 <tr><td><code>aircraft_id</code></td><td>Only facts about this aircraft</td></tr>
                 <tr><td><code>include_inactive</code></td><td>Include hidden facts</td></tr>
@@ -414,7 +415,7 @@
                 <code>/api/v1/facts</code>
                 <span class="badge status-on_display">readwrite</span>
             </div>
-            <p>Add a fact. Required: <code>fact</code> (max 5000 chars). Optional: <code>source_url</code>, <code>aircraft_id</code> to attach it to a specific airframe.</p>
+            <p>Add a fact. Required: <code>fact</code> (max 5000 chars). Optional: <code>source_url</code>; <code>designations</code> (comma-separated or a list, e.g. <code>"Harrier, AV-8"</code>) to attach it to every airframe of those types; <code>aircraft_id</code> to attach it to one specific airframe.</p>
         </div>
 
         <div class="endpoint">
@@ -423,7 +424,7 @@
                 <code>/api/v1/facts/{id}</code>
                 <span class="badge status-on_display">readwrite</span>
             </div>
-            <p>Update <code>fact</code>, <code>source_url</code>, <code>aircraft_id</code> or <code>is_active</code>. Set <code>is_active=false</code> to hide a fact without deleting it.</p>
+            <p>Update <code>fact</code>, <code>source_url</code>, <code>designations</code>, <code>aircraft_id</code> or <code>is_active</code>. Set <code>is_active=false</code> to hide a fact without deleting it.</p>
         </div>
 
         <div class="endpoint">
