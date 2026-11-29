@@ -1,0 +1,22 @@
+{# Citations for one record. Expects record_sources and batch_sources
+   (lists of AircraftCitation / MuseumCitation, see citations.split_citations). #}
+{% if record_sources or batch_sources %}
+<section class="d-section" id="sources">
+    <h2>Sources</h2>
+    {% if record_sources %}
+    <ol class="d-sources">
+        {% for c in record_sources %}
+        {% set href = c.url or c.source.homepage_url %}
+        <li>
+            {% if href %}<a href="{{ href }}" target="_blank" rel="noopener noreferrer nofollow">{{ c.source.name }}</a>{% else %}{{ c.source.name }}{% endif %}{% if c.title %}<span class="d-src-title">{{ c.title }}</span>{% endif %}{% if c.source_date %}<span class="d-src-date">{{ c.source_date | source_date }}</span>{% endif %}
+        </li>
+        {% endfor %}
+    </ol>
+    {% endif %}
+    {% if batch_sources %}
+    <p class="d-note">{% if record_sources %}Also compiled{% else %}Compiled{% endif %} from
+        {% for c in batch_sources %}{% set href = c.url or c.source.homepage_url %}{% if href %}<a href="{{ href }}" target="_blank" rel="noopener noreferrer nofollow">{{ c.source.name }}</a>{% else %}{{ c.source.name }}{% endif %}{% if c.title %} ({{ c.title }}){% endif %}{% if not loop.last %}{% if loop.revindex == 2 %} and {% else %}, {% endif %}{% endif %}{% endfor %},
+        the sources used for the research batch this record came from.</p>
+    {% endif %}
+</section>
+{% endif %}

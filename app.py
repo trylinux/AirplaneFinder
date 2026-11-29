@@ -43,12 +43,14 @@ from models import (
     UserMuseumAssignment, UserCountryAssignment,
     AircraftTemplate, AircraftTemplateAlias,
     AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
+    Source, AircraftCitation, MuseumCitation,
     join_designation,
 )
 from geocoder import resolve_location
 from config import Config
 from logger import auth_log, change_log, access_log
 from validators import http_url_error
+import citations as cite
 
 
 # ══════════════════════════════════════════════
@@ -395,6 +397,28 @@ PRETTY_ENUM_OVERRIDES = {
 }
 
 
+@app.template_filter("paragraphs")
+def _paragraphs(value):
+    return cite.description_paragraphs(value)
+
+
+_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+@app.template_filter("source_date")
+def _source_date(value):
+    """'2024' / '2024-11' / '2024-11-26' -> '2024' / 'Nov 2024' / '26 Nov 2024'."""
+    parts = (value or "").split("-")
+    try:
+        if len(parts) == 3:
+            return f"{int(parts[2])} {_MONTHS[int(parts[1]) - 1]} {parts[0]}"
+        if len(parts) == 2:
+            return f"{_MONTHS[int(parts[1]) - 1]} {parts[0]}"
+    except (ValueError, IndexError):
+        pass
+    return value or ""
+
+
 @app.template_filter("pretty_enum")
 def _pretty_enum(value):
     """snake_case enum -> Title Case label. Empty renders as an em dash.
@@ -739,6 +763,7 @@ def aircraft_detail_page(aircraft_id):
                         .order_by(Aircraft.aircraft_name.is_(None), Aircraft.aircraft_name,
                                   Aircraft.tail_number)
                         .limit(6).all())
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(aircraft))
     return render_template(
         "aircraft_detail.html",
         aircraft=aircraft,
@@ -747,6 +772,8 @@ def aircraft_detail_page(aircraft_id):
         type_info=aircraft_type_info,
         siblings=siblings,
         sibling_total=sibling_total,
+        record_sources=record_sources,
+        batch_sources=batch_sources,
     )
 
 
@@ -766,7 +793,9 @@ def museum_detail_page(museum_id):
         (lnk.aircraft.full_designation or lnk.aircraft.model or "").lower(),
         lnk.aircraft.tail_number or "",
     ))
-    return render_template("museum_detail.html", museum=museum, links=links)
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
+    return render_template("museum_detail.html", museum=museum, links=links,
+                           record_sources=record_sources, batch_sources=batch_sources)
 
 
 # ══════════════════════════════════════════════
@@ -1364,6 +1393,7 @@ def api_aircraft_detail(aircraft_id):
         "aircraft": aircraft.to_dict(),
         "museums": museums,
         "type": type_info.to_dict() if type_info else None,
+        "sources": [c.to_dict() for c in cite.load_citations(aircraft)],
     })
 
 
@@ -1428,7 +1458,8 @@ def api_museum_detail(museum_id):
         }
         for lnk in links
     ]
-    return jsonify({"museum": museum.to_dict(), "aircraft": aircraft_list})
+    return jsonify({"museum": museum.to_dict(), "aircraft": aircraft_list,
+                    "sources": [c.to_dict() for c in cite.load_citations(museum)]})
 
 
 @app.route("/api/v1/museums/nearest")
@@ -3722,6 +3753,181 @@ def api_delete_aircraft_type(type_id):
     user = _get_effective_user()
     change_log.info(f"TYPE_DELETE id={type_id} key={key} by={user.username}")
     return jsonify({"deleted": True, "id": type_id})
+
+
+# ══════════════════════════════════════════════
+# Sources and citations
+# ══════════════════════════════════════════════
+#
+# /api/v1/sources is the registry; /api/v1/{aircraft,museums}/<id>/sources
+# reads or replaces one record's citations; /api/v1/sources/bulk_cite
+# replaces many records' citations in one transaction. Replacement rather
+# than append is deliberate: the caller always sends the whole list, so a
+# re-run converges instead of accumulating. See citations.py.
+
+_BULK_CITE_MAX_RECORDS = 500
+
+
+@app.route("/api/v1/sources")
+def api_list_sources():
+    """The source registry, with how many records cite each source."""
+    counts = dict(
+        db.session.query(AircraftCitation.source_id, func.count(AircraftCitation.id))
+        .group_by(AircraftCitation.source_id).all()
+    )
+    mcounts = dict(
+        db.session.query(MuseumCitation.source_id, func.count(MuseumCitation.id))
+        .group_by(MuseumCitation.source_id).all()
+    )
+    out = []
+    for src in Source.query.order_by(Source.name).all():
+        d = src.to_dict()
+        d["aircraft_citations"] = counts.get(src.id, 0)
+        d["museum_citations"] = mcounts.get(src.id, 0)
+        out.append(d)
+    return jsonify({"results": out, "total": len(out)})
+
+
+@app.route("/api/v1/sources", methods=["POST"])
+@api_auth_required("admin")
+def api_create_source():
+    """Register a source. 409 (with the existing record) if the slug is taken."""
+    clean, errors = cite.validate_source(request.get_json() or {})
+    if errors:
+        return jsonify({"error": "Invalid source.", "errors": errors}), 400
+    existing = Source.query.filter_by(slug=clean["slug"]).first()
+    if existing:
+        return jsonify({"error": "Slug already registered.", "source": existing.to_dict()}), 409
+    src = Source(**{k: v for k, v in clean.items() if v is not None})
+    src.kind = src.kind or "other"
+    db.session.add(src)
+    db.session.commit()
+    change_log.info(f"SOURCE_CREATE slug={src.slug} by={_get_effective_user().username}")
+    return jsonify(src.to_dict()), 201
+
+
+@app.route("/api/v1/sources/<int:source_id>", methods=["PUT", "PATCH"])
+@api_auth_required("admin")
+def api_update_source(source_id):
+    src = Source.query.get_or_404(source_id)
+    clean, errors = cite.validate_source(request.get_json() or {}, partial=True)
+    if "slug" in clean and not clean["slug"]:
+        errors.append("slug cannot be blank.")
+    if "name" in clean and not clean["name"]:
+        errors.append("name cannot be blank.")
+    if errors:
+        return jsonify({"error": "Invalid source.", "errors": errors}), 400
+    if clean.get("slug") and clean["slug"] != src.slug:
+        if Source.query.filter_by(slug=clean["slug"]).first():
+            return jsonify({"error": "Slug already registered."}), 409
+    for field, value in clean.items():
+        setattr(src, field, value if field != "kind" else (value or "other"))
+    db.session.commit()
+    change_log.info(f"SOURCE_UPDATE id={src.id} by={_get_effective_user().username}")
+    return jsonify(src.to_dict())
+
+
+def _citations_response(record):
+    return jsonify({"id": record.id, "sources": [c.to_dict() for c in cite.load_citations(record)]})
+
+
+def _put_citations(record, kind):
+    data = request.get_json(silent=True)
+    items = data.get("sources") if isinstance(data, dict) else data
+    rows, errors = cite.validate_citations(items, cite.SourceResolver())
+    if errors:
+        return jsonify({"error": "Invalid citations.", "errors": errors}), 400
+    cite.replace_citations(record, rows)
+    _increment_contribution()
+    db.session.commit()
+    db.session.refresh(record)
+    change_log.info(f"CITATIONS_REPLACE {kind}={record.id} n={len(rows)} "
+                    f"by={_get_effective_user().username}")
+    return _citations_response(record)
+
+
+@app.route("/api/v1/aircraft/<int:aircraft_id>/sources")
+def api_aircraft_sources(aircraft_id):
+    return _citations_response(Aircraft.query.get_or_404(aircraft_id))
+
+
+@app.route("/api/v1/aircraft/<int:aircraft_id>/sources", methods=["PUT"])
+@api_auth_required("readwrite")
+def api_put_aircraft_sources(aircraft_id):
+    """Replace this aircraft's citations with the list sent."""
+    return _put_citations(Aircraft.query.get_or_404(aircraft_id), "aircraft")
+
+
+@app.route("/api/v1/museums/<int:museum_id>/sources")
+def api_museum_sources(museum_id):
+    return _citations_response(Museum.query.get_or_404(museum_id))
+
+
+@app.route("/api/v1/museums/<int:museum_id>/sources", methods=["PUT"])
+@api_auth_required("readwrite")
+def api_put_museum_sources(museum_id):
+    """Replace this museum's citations with the list sent."""
+    return _put_citations(Museum.query.get_or_404(museum_id), "museum")
+
+
+@app.route("/api/v1/sources/bulk_cite", methods=["POST"])
+@api_auth_required("admin")
+@limiter.limit(lambda: Config.BULK_IMPORT_RATE_LIMIT)
+def api_bulk_cite():
+    """Replace citations on many records in one transaction.
+
+    Body: {"aircraft": {"<id>": [citation, ...]}, "museums": {"<id>": [...]},
+           "dry_run": false}
+
+    All-or-nothing: any unknown record id or invalid citation rejects the
+    whole call with a per-record error list and nothing written, so the
+    caller fixes the batch and resends. Records not named are untouched.
+    """
+    data = request.get_json(silent=True) or {}
+    groups = {"aircraft": (Aircraft, data.get("aircraft") or {}),
+              "museums": (Museum, data.get("museums") or {})}
+    total = sum(len(v) for _, v in groups.values())
+    if not total:
+        return jsonify({"error": "Nothing to cite."}), 400
+    if total > _BULK_CITE_MAX_RECORDS:
+        return jsonify({"error": f"At most {_BULK_CITE_MAX_RECORDS} records per call."}), 400
+    resolver = cite.SourceResolver()
+    errors, plan = [], []
+    for group, (model, payload) in groups.items():
+        if not isinstance(payload, dict):
+            errors.append({"group": group, "errors": ["must be an object keyed by id."]})
+            continue
+        ids = []
+        for raw_id in payload:
+            try:
+                ids.append(int(raw_id))
+            except (TypeError, ValueError):
+                errors.append({"group": group, "id": raw_id, "errors": ["id must be an integer."]})
+        found = {r.id: r for r in model.query.filter(model.id.in_(ids)).all()} if ids else {}
+        for raw_id, items in payload.items():
+            try:
+                rid = int(raw_id)
+            except (TypeError, ValueError):
+                continue
+            if rid not in found:
+                errors.append({"group": group, "id": rid, "errors": ["no such record."]})
+                continue
+            rows, errs = cite.validate_citations(items, resolver)
+            if errs:
+                errors.append({"group": group, "id": rid, "errors": errs})
+                continue
+            plan.append((found[rid], rows))
+    if errors:
+        return jsonify({"error": "Invalid batch; nothing written.", "errors": errors}), 400
+    n = sum(len(rows) for _, rows in plan)
+    if data.get("dry_run"):
+        return jsonify({"dry_run": True, "records": len(plan), "citations": n})
+    for record, rows in plan:
+        cite.replace_citations(record, rows)
+    db.session.commit()
+    change_log.info(f"CITATIONS_BULK records={len(plan)} citations={n} "
+                    f"by={_get_effective_user().username}")
+    return jsonify({"dry_run": False, "records": len(plan), "citations": n})
 
 
 # ── Backward-compat write aliases ──

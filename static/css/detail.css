@@ -68,6 +68,15 @@
 .d-facts li::before { content: counter(fact, decimal-leading-zero); position: absolute; left: 0; top: 17px; font-family: var(--mono); font-size: 13px; color: var(--magenta); }
 .d-facts li:last-child { border-bottom: 1px solid var(--rule); }
 
+/* Sources: a numbered reference list, quieter than the facts above it. */
+.d-sources { list-style: none; counter-reset: src; margin: 0; padding: 0; font-family: var(--ui); font-size: 15px; line-height: 1.45; }
+.d-sources li { counter-increment: src; position: relative; padding: 7px 0 7px 36px; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.d-sources li:last-child { border-bottom: 1px solid var(--rule); }
+.d-sources li::before { content: "[" counter(src) "]"; position: absolute; left: 0; top: 8px; font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.d-sources a { color: var(--magenta); }
+.d-src-title::before { content: " \2014  "; color: var(--ink-2); }
+.d-src-date { font-family: var(--mono); font-size: 12px; color: var(--ink-2); margin-left: 8px; white-space: nowrap; }
+
 /* History timeline (rendered by airframe-history.js into .x-timeline) */
 .d-timeline { list-style: none; margin: 0; padding: 0; border: 0; }
 
