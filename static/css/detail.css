@@ -105,8 +105,14 @@
 .d-panel-actions a.primary:hover { background: var(--ink); color: var(--sign); }
 .d-panel-actions a:not(.primary):hover { background: var(--ink); color: var(--paper); }
 
-/* Chart-style location inset (no tiles: a still, sectional-chart vignette). */
-.d-chart { display: block; width: 100%; height: auto; border-top: 1px solid var(--ink); background: var(--chart-tan); }
+/* Location inset: a small live map with one pin (js/location-inset.js). */
+.d-locmap { height: 190px; border-top: 1px solid var(--ink); background: var(--chart-tan); isolation: isolate; z-index: 0; }
+.d-locmap.leaflet-container { font-family: var(--ui); cursor: default; }
+.d-locmap .leaflet-bar { border-radius: 0; box-shadow: none; border: 1px solid var(--ink); }
+.d-locmap .leaflet-bar a { border-radius: 0 !important; color: var(--ink); }
+.d-locmap .leaflet-control-attribution { font-size: 10px; color: #222; }
+.d-locmap .leaflet-control-attribution a { color: #005a85; }
+.d-locpin { background: var(--sign); border: 2px solid var(--ink); border-radius: 50%; box-shadow: 0 0 0 3px rgba(242, 194, 0, .35); }
 
 /* Secondary links under the panel */
 .d-links { margin-top: 20px; font-family: var(--ui); font-size: 15px; display: flex; flex-direction: column; gap: 10px; }
