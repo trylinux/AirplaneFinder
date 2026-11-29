@@ -94,6 +94,27 @@ def strip_cites(text):
     return re.sub(r"\s*\[\d{1,2}\]", "", text or "")
 
 
+def _norm_url(url):
+    from urllib.parse import unquote, urlsplit
+    p = urlsplit((url or "").strip())
+    return (p.netloc.lower().removeprefix("www."), unquote(p.path).rstrip("/"))
+
+
+def wikipedia_link(t, citations):
+    """(url, title) for the type's Wikipedia article, or None when the type
+    has none or the profile already cites that exact article (it is then
+    in the Sources list, and a second link would just repeat it)."""
+    url = (getattr(t, "wikipedia_url", None) or "").strip()
+    if not url.lower().startswith(("https://", "http://")):
+        return None
+    target = _norm_url(url)
+    if any(_norm_url(c.url) == target for c in citations if c.url):
+        return None
+    from urllib.parse import unquote
+    title = unquote(url.rstrip("/").rsplit("/", 1)[-1]).replace("_", " ") or "Wikipedia"
+    return url, title
+
+
 def excerpt(text, limit=220):
     """First `limit` characters at a word boundary, citations removed, with
     one clean ellipsis (no "line...." when the cut follows a full stop)."""
@@ -282,6 +303,7 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
             anchors[s.id] = a
         return render_template(
             "learn_detail.html", t=t, h=h, anchors=anchors,
+            wiki=wikipedia_link(t, h.citations),
             airframe_count=airframe_count, facts=_facts_for_type(t),
             record_sources=list(h.citations), batch_sources=[],
         )

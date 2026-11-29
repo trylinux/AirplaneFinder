@@ -403,3 +403,41 @@ def test_batch_profiles_are_valid(admin_client, db_session):
         assert len(paras) == 2, f"{slug}: {len(paras)} paragraphs"
         r = admin_client.put(f"/api/v1/learn/{slug}?dry_run=true", json={**body, "status": "published"})
         assert r.status_code == 200, (slug, r.get_json())
+
+
+# ── Wikipedia link ──
+
+def test_wikipedia_link_shown_when_not_cited(client, db_session, make_type, source):
+    from models import TypeHistory, TypeHistorySection, TypeHistoryCitation
+    t = make_type(wikipedia_url="https://en.wikipedia.org/wiki/North_American_P-51_Mustang")
+    h = TypeHistory(aircraft_type_id=t.id, summary="Opening [1].", status="published")
+    h.sections = [TypeHistorySection(position=0, heading="", body="Body.")]
+    h.citations = [TypeHistoryCitation(source_id=source.id, url="https://www.nationalmuseum.af.mil/p51",
+                                       position=0, citation_key="a")]
+    db_session.add(h); db_session.commit()
+    html = client.get("/learn/p-51").get_data(as_text=True)
+    assert 'href="https://en.wikipedia.org/wiki/North_American_P-51_Mustang"' in html
+    assert "North American P-51 Mustang</a> on Wikipedia" in html
+
+
+def test_wikipedia_link_not_repeated_when_already_a_source(client, db_session, make_type, source):
+    from models import Source, TypeHistory, TypeHistorySection, TypeHistoryCitation
+    wp = Source(slug="wikipedia", name="Wikipedia", kind="reference")
+    db_session.add(wp); db_session.flush()
+    t = make_type(wikipedia_url="https://en.wikipedia.org/wiki/North_American_P-51_Mustang")
+    h = TypeHistory(aircraft_type_id=t.id, summary="Opening [1].", status="published")
+    h.sections = [TypeHistorySection(position=0, heading="", body="Body.")]
+    # same article, written with www. and a trailing slash: still the same page
+    h.citations = [TypeHistoryCitation(source_id=wp.id, url="https://www.en.wikipedia.org/wiki/North_American_P-51_Mustang/",
+                                       position=0, citation_key="a")]
+    db_session.add(h); db_session.commit()
+    html = client.get("/learn/p-51").get_data(as_text=True)
+    assert "Further reading" not in html
+    assert html.count("North_American_P-51_Mustang") == 1
+
+
+def test_wikipedia_link_ignores_non_http_urls():
+    from types import SimpleNamespace
+    from learn import wikipedia_link
+    assert wikipedia_link(SimpleNamespace(wikipedia_url="javascript:alert(1)"), []) is None
+    assert wikipedia_link(SimpleNamespace(wikipedia_url=None), []) is None
