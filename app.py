@@ -19,7 +19,7 @@ import re
 import secrets
 from datetime import datetime, timedelta, timezone
 from functools import wraps
-from urllib.parse import urlparse, urljoin
+from urllib.parse import urlparse, urljoin, urlencode
 
 from flask import (
     Flask, render_template, request, jsonify,
@@ -34,7 +34,7 @@ from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from math import isfinite
 
-from sqlalchemy import or_, and_, func
+from sqlalchemy import or_, and_, func, false
 from sqlalchemy.orm import joinedload, selectinload, contains_eager
 
 from models import (
@@ -44,7 +44,7 @@ from models import (
     AircraftTemplate, AircraftTemplateAlias,
     AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
     Source, AircraftCitation, MuseumCitation,
-    join_designation,
+    join_designation, split_designations,
 )
 from geocoder import resolve_location
 from config import Config
@@ -716,6 +716,22 @@ def museums_page():
     return mobile_render("museums.html")
 
 
+def _facts_for_airframe(aircraft):
+    """Active facts about this airframe: pinned to it, or to its designation.
+
+    The facts table is small (trivia, written by hand), so matching the
+    designations in Python is cheaper and simpler than a key column.
+    """
+    own = {type_match_key(aircraft.model), type_match_key(aircraft.model, aircraft.variant)}
+    own.discard(None)
+    out = []
+    for f in (AircraftFact.query.filter(AircraftFact.is_active.is_(True))
+              .order_by(AircraftFact.id.desc())):
+        if f.aircraft_id == aircraft.id or own.intersection(f.match_keys()):
+            out.append(f)
+    return out
+
+
 @app.route("/aircraft/<int:aircraft_id>")
 def aircraft_detail_page(aircraft_id):
     """Dedicated aircraft page.
@@ -738,13 +754,7 @@ def aircraft_detail_page(aircraft_id):
         .all()
     )
     links.sort(key=lambda lnk: (lnk.museum.name or "").lower())
-    facts = (
-        AircraftFact.query
-        .filter(AircraftFact.aircraft_id == aircraft_id)
-        .filter(AircraftFact.is_active.is_(True))
-        .order_by(AircraftFact.id.desc())
-        .all()
-    )
+    facts = _facts_for_airframe(aircraft)
     # Type-level write-up, inherited rather than stored per airframe. An
     # exact variant record wins, a base model record catches the rest --
     # see AircraftType.resolve_for(). None is the normal case until the
@@ -871,6 +881,67 @@ def _type_airframe_ids(types):
 
 def _type_airframe_counts():
     return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
+
+
+def _airframe_ids_for_keys(keys):
+    """Aircraft ids whose model, or model+variant, has one of these match keys.
+
+    The same two keys the type library joins on, so a designation reaches
+    an airframe exactly when a type record for it would.
+    """
+    keys = set(k for k in keys if k)
+    if not keys:
+        return []
+    return [aid for aid, model_key, full_key, _ in _airframe_key_rows()
+            if model_key in keys or full_key in keys]
+
+
+def _fact_link(fact, published=None, type_index=None):
+    """Where a fact should send the reader in the catalogue, or None.
+
+    A published type write-up wins -- it is the richer page and already
+    lists every airframe. Otherwise the aircraft list, filtered to these
+    designations by match key (never the free-text search: that is a
+    substring match, so "U-2" also returns every Po-2 and MU-2).
+    """
+    keys = fact.match_keys()
+    if not keys:
+        return None
+    if type_index is None:
+        published = _published_types() if published is None else published
+        type_index = _type_key_index(published)
+    by_id = {t.id: t for t in (published or [])}
+    for key in keys:
+        for type_id, scope in type_index.get(key, ()):
+            t = by_id.get(type_id) or AircraftType.query.get(type_id)
+            # A scoped type (Grumman S-2 vs Pitts S-2) only applies when the
+            # designation itself is unambiguous; a bare fact cannot tell, so
+            # it links to the scoped write-up only if that is the sole match.
+            if scope and len(type_index.get(key, ())) > 1:
+                continue
+            if t is not None and t.is_published:
+                count = len(_type_airframe_ids([t]).get(t.id, []))
+                return {"kind": "type", "url": f"/types/{t.slug}",
+                        "label": t.display_name, "airframe_count": count}
+    count = len(_airframe_ids_for_keys(keys))
+    if not count:
+        return None
+    names = fact.designation_list()
+    return {"kind": "airframes",
+            "url": "/aircraft?" + urlencode({"designation": ", ".join(names)}),
+            "label": " / ".join(names), "airframe_count": count}
+
+
+def _fact_dict(fact, published=None, type_index=None):
+    d = fact.to_dict()
+    d["link"] = _fact_link(fact, published, type_index)
+    return d
+
+
+def _facts_dicts(facts):
+    published = _published_types()
+    index = _type_key_index(published)
+    return [_fact_dict(f, published, index) for f in facts]
 
 
 @app.route("/types")
@@ -1343,6 +1414,14 @@ def api_aircraft_search():
     query = Aircraft.query
     if q:
         query = query.filter(_build_aircraft_filter(q))
+    # ?designation=SR-71 (comma-separated for several) is an EXACT designation
+    # filter on the type-library match key -- what a fact or Learn page links
+    # to. Unlike q it does not substring-match, so U-2 stays the U-2.
+    designation = request.args.get("designation", "").strip()[:255]
+    if designation:
+        keys = [type_match_key(d) for d in split_designations(designation)]
+        ids = _airframe_ids_for_keys(keys)
+        query = query.filter(Aircraft.id.in_(ids) if ids else false())
     # Honor ?sort_by=field&sort_dir=asc|desc; default ordering otherwise.
     query = _apply_sort(
         query, _AIRCRAFT_SORT_COLUMNS,
@@ -3077,10 +3156,25 @@ def _validate_fact_payload(data, require_text=True):
     else:
         aircraft_id = None
 
+    designations = data.get("designations")
+    if isinstance(designations, list):
+        if not all(isinstance(d, str) for d in designations):
+            return None, (jsonify({"error": "'designations' must be text."}), 400)
+        designations = ", ".join(designations)
+    if designations is not None and not isinstance(designations, str):
+        return None, (jsonify({"error": "'designations' must be text or a list of text."}), 400)
+    names = split_designations(designations)
+    if any(len(n) > 50 for n in names):
+        return None, (jsonify({"error": "Each designation is limited to 50 characters."}), 400)
+    designations = ", ".join(names) or None
+    if designations and len(designations) > 255:
+        return None, (jsonify({"error": "'designations' is limited to 255 characters."}), 400)
+
     return {
         "fact": text,
         "source_url": (data.get("source_url") or "").strip() or None,
         "aircraft_id": aircraft_id,
+        "designations": designations,
     }, None
 
 
@@ -3100,7 +3194,7 @@ def api_list_facts():
     if aircraft_id:
         q = q.filter(AircraftFact.aircraft_id == aircraft_id)
     facts = q.order_by(AircraftFact.id.desc()).all()
-    return jsonify({"results": [f.to_dict() for f in facts], "total": len(facts)})
+    return jsonify({"results": _facts_dicts(facts), "total": len(facts)})
 
 
 @app.route("/api/v1/facts/random")
@@ -3119,7 +3213,7 @@ def api_random_fact():
     fact = q.order_by(func.random()).first()
     if fact is None:
         return jsonify({"error": "No facts available."}), 404
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts", methods=["POST"])
@@ -3135,7 +3229,7 @@ def api_create_fact():
     _increment_contribution()
     db.session.commit()
     change_log.info(f"FACT_CREATE id={fact.id} by={user.username}")
-    return jsonify(fact.to_dict()), 201
+    return jsonify(_fact_dict(fact)), 201
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["PUT", "PATCH"])
@@ -3155,13 +3249,15 @@ def api_update_fact(fact_id):
         fact.source_url = clean["source_url"]
     if "aircraft_id" in data:
         fact.aircraft_id = clean["aircraft_id"]
+    if "designations" in data:
+        fact.designations = clean["designations"]
     if "is_active" in data:
         fact.is_active = bool(data["is_active"])
     _increment_contribution()
     db.session.commit()
     user = _get_effective_user()
     change_log.info(f"FACT_UPDATE id={fact_id} by={user.username}")
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["DELETE"])
