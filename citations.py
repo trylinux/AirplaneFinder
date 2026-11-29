@@ -145,6 +145,21 @@ def replace_citations(record, rows):
     return len(rows)
 
 
+def load_citations(record):
+    """The record's citations, or [] if the citation tables do not exist yet.
+
+    Production deploys on merge but migrate_sources.sql is applied by hand,
+    so for a short window the code can run against a schema without these
+    tables. A detail page must still render then, just without sources.
+    """
+    from sqlalchemy.exc import OperationalError, ProgrammingError
+    try:
+        return list(record.citations)
+    except (OperationalError, ProgrammingError):
+        db.session.rollback()
+        return []
+
+
 def split_citations(citations):
     """(record-level, batch-level) for templates."""
     record = [c for c in citations if c.basis == "record"]

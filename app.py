@@ -763,7 +763,7 @@ def aircraft_detail_page(aircraft_id):
                         .order_by(Aircraft.aircraft_name.is_(None), Aircraft.aircraft_name,
                                   Aircraft.tail_number)
                         .limit(6).all())
-    record_sources, batch_sources = cite.split_citations(aircraft.citations)
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(aircraft))
     return render_template(
         "aircraft_detail.html",
         aircraft=aircraft,
@@ -793,7 +793,7 @@ def museum_detail_page(museum_id):
         (lnk.aircraft.full_designation or lnk.aircraft.model or "").lower(),
         lnk.aircraft.tail_number or "",
     ))
-    record_sources, batch_sources = cite.split_citations(museum.citations)
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
     return render_template("museum_detail.html", museum=museum, links=links,
                            record_sources=record_sources, batch_sources=batch_sources)
 
@@ -1393,7 +1393,7 @@ def api_aircraft_detail(aircraft_id):
         "aircraft": aircraft.to_dict(),
         "museums": museums,
         "type": type_info.to_dict() if type_info else None,
-        "sources": [c.to_dict() for c in aircraft.citations],
+        "sources": [c.to_dict() for c in cite.load_citations(aircraft)],
     })
 
 
@@ -1459,7 +1459,7 @@ def api_museum_detail(museum_id):
         for lnk in links
     ]
     return jsonify({"museum": museum.to_dict(), "aircraft": aircraft_list,
-                    "sources": [c.to_dict() for c in museum.citations]})
+                    "sources": [c.to_dict() for c in cite.load_citations(museum)]})
 
 
 @app.route("/api/v1/museums/nearest")
@@ -3828,7 +3828,7 @@ def api_update_source(source_id):
 
 
 def _citations_response(record):
-    return jsonify({"id": record.id, "sources": [c.to_dict() for c in record.citations]})
+    return jsonify({"id": record.id, "sources": [c.to_dict() for c in cite.load_citations(record)]})
 
 
 def _put_citations(record, kind):

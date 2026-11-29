@@ -17,6 +17,7 @@ The contract these tests hold:
 """
 
 import pytest
+from sqlalchemy import text
 
 from citations import description_paragraphs
 from models import AircraftCitation, MuseumCitation, Source, citation_key
@@ -240,3 +241,19 @@ def test_museum_page_shows_sources(manager_client, client, sources, make_museum)
                        json={"sources": [{"source": "aerial-visuals", "title": "Location dossier"}]})
     html = client.get(f"/museums/{m.id}").get_data(as_text=True)
     assert "Location dossier" in html
+
+
+# ── deploy window: code live before migrate_sources.sql ─────────────
+
+def test_pages_render_before_migration(client, db_session, make_aircraft, make_museum):
+    """Autodeploy runs on merge; the migration is applied by hand. Until it
+    is, detail pages must render (without sources) rather than 500."""
+    a = make_aircraft(tail_number="30")
+    m = make_museum(name="Pre-migration Museum")
+    for t in ("aircraft_citations", "museum_citations", "sources"):
+        db_session.execute(text(f"DROP TABLE {t}"))
+    db_session.commit()
+    assert client.get(f"/aircraft/{a.id}").status_code == 200
+    assert client.get(f"/museums/{m.id}").status_code == 200
+    assert client.get(f"/api/v1/aircraft/{a.id}").get_json()["sources"] == []
+    assert client.get(f"/api/v1/museums/{m.id}").get_json()["sources"] == []
