@@ -127,3 +127,31 @@
     .d-section { margin-top: 44px; }
     .d-prose { font-size: 17px; }
 }
+
+/* Learn: type histories */
+.learn-head h1 { margin-top: 4px; }
+.learn-lede { font-family: var(--serif); font-size: 22px; line-height: 1.5; max-width: var(--measure); margin-top: 14px; }
+.learn-toc { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 12px 0; margin-bottom: 8px; font-family: var(--ui); font-size: 15px; }
+.learn-toc ol { list-style: decimal inside; margin: 0; padding: 0; columns: 2 220px; }
+.learn-toc a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.learn-toc a:hover { color: var(--magenta); }
+.cite-ref { font-family: var(--mono); font-size: 11px; line-height: 0; margin-left: 1px; }
+.cite-ref a { color: var(--magenta); text-decoration: none; }
+.cite-ref a::before { content: "["; } .cite-ref a::after { content: "]"; }
+.d-sources li:target { background: var(--zinc-wash); }
+.learn-see { border: 1px solid var(--ink); padding: 18px 20px; font-family: var(--ui); }
+.learn-count { font-size: 40px; line-height: 1; }
+.learn-see p { margin: 0 0 12px; }
+.learn-era { margin-top: 48px; }
+.learn-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
+.learn-card { display: block; border-top: 1px solid var(--rule); padding: 14px 0 18px; text-decoration: none; color: var(--ink); }
+.learn-card:hover .learn-desig { color: var(--magenta); }
+.learn-desig { display: block; font-family: var(--display); font-size: 22px; font-weight: 600; }
+.learn-name { font-weight: 400; }
+.learn-meta { display: block; font-family: var(--ui); font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.learn-sum { display: block; font-family: var(--serif); font-size: 16px; line-height: 1.5; margin-top: 8px; }
+.learn-jump { display: none; font-size: 15px; }
+@media (max-width: 900px) { .learn-jump { display: block; } .learn-see { display: none; } }
+.learn-todo-list { margin: 12px 0 0; padding: 0 0 0 1.6em; font-family: var(--ui); font-size: 15px; columns: 2 360px; }
+.learn-todo-list li { padding: 4px 0; break-inside: avoid; }
+.learn-todo-list a { color: var(--magenta); }

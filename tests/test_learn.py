@@ -1,0 +1,267 @@
+"""Learn: long-form type histories."""
+import pytest
+
+from learn import cited_paragraphs, era_for, strip_cites
+
+
+# ── fixtures ──
+
+@pytest.fixture
+def source(db_session):
+    from models import Source
+    s = Source(slug="nmusaf", name="National Museum of the USAF", kind="official",
+               homepage_url="https://www.nationalmuseum.af.mil/")
+    db_session.add(s)
+    db_session.commit()
+    return s
+
+
+@pytest.fixture
+def make_type(db_session):
+    import models
+
+    def _factory(**kwargs):
+        d = dict(model="P-51", variant=None, display_name="North American P-51 Mustang",
+                 description="Escort fighter.", manufacturer="North American",
+                 model_name="Mustang", aircraft_type="fixed_wing", military_civilian="military",
+                 manufacturer_scope="", slug="p-51", is_published=True, first_flight_year=1940)
+        d.update(kwargs)
+        t = models.AircraftType(**d)
+        t.sync_key()
+        db_session.add(t)
+        db_session.commit()
+        return t
+    return _factory
+
+
+def payload(**over):
+    d = {
+        "summary": "The fighter that took the bombers to Berlin [1].",
+        "status": "published",
+        "sections": [
+            {"heading": "Origins", "body": "Designed in 1940 [1].\n\nFor the British Purchasing Commission."},
+            {"heading": "Service", "body": "Escorted the heavy bombers."},
+            {"heading": "Survivors", "body": "Many still fly."},
+        ],
+        "citations": [{"source": "nmusaf", "url": "https://www.nationalmuseum.af.mil/p51",
+                       "title": "P-51D fact sheet"}],
+    }
+    d.update(over)
+    return d
+
+
+# ── pure helpers ──
+
+def test_cited_paragraphs_escapes_and_links():
+    out = cited_paragraphs("<script>x</script> fact [1].\n\nTwo [2] [9].", 2)
+    assert len(out) == 2
+    assert "<script>" not in out[0] and "&lt;script&gt;" in out[0]
+    assert '<a href="#cite-1"' in out[0]
+    assert '<a href="#cite-2"' in out[1]
+    assert "[9]" in out[1] and "#cite-9" not in out[1]   # past the list: left as text
+
+
+def test_markup_inside_a_marker_cannot_escape():
+    out = cited_paragraphs('[1]"><img src=x onerror=alert(1)>', 1)[0]
+    assert "<img" not in out
+
+
+def test_strip_cites():
+    assert strip_cites("Went to Berlin [1] and back [12].") == "Went to Berlin and back."
+
+
+@pytest.mark.parametrize("year,era", [(1903, "Pioneers and the First World War"),
+                                      (1939, "Second World War"), (1940, "Second World War"),
+                                      (1954, "The early jet age"), (1964, "The Cold War"),
+                                      (1996, "Since the Cold War"), (None, "Undated")])
+def test_era_for(year, era):
+    assert era_for(year) == era
+
+
+# ── write API ──
+
+def test_put_creates_then_replaces(admin_client, make_type, source):
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51", json=payload())
+    assert r.status_code == 201, r.get_json()
+    d = r.get_json()
+    assert [s["heading"] for s in d["sections"]] == ["Origins", "Service", "Survivors"]
+    assert d["citations"][0]["source"] == "nmusaf"
+    r = admin_client.put("/api/v1/learn/p-51", json=payload(
+        status="draft", sections=[{"heading": "Only", "body": "One section."}], citations=[],
+        summary="Rewritten."))
+    assert r.status_code == 200
+    d = r.get_json()
+    assert d["status"] == "draft" and len(d["sections"]) == 1 and d["citations"] == []
+
+
+def test_put_requires_readwrite(client, viewer_client, make_type, source):
+    make_type()
+    assert client.put("/api/v1/learn/p-51", json=payload()).status_code in (401, 403)
+
+
+def test_put_unknown_or_unpublished_type_404(admin_client, make_type, source):
+    make_type(is_published=False)
+    assert admin_client.put("/api/v1/learn/p-51", json=payload()).status_code == 404
+    assert admin_client.put("/api/v1/learn/nope", json=payload()).status_code == 404
+
+
+@pytest.mark.parametrize("bad,needle", [
+    ({"summary": ""}, "summary"),
+    ({"status": "live"}, "status"),
+    ({"sections": []}, "sections"),
+    ({"sections": [{"heading": "", "body": "x"}]}, "heading"),
+    ({"sections": [{"heading": "A", "body": "x"}, {"heading": "a", "body": "y"}]}, "twice"),
+    ({"summary": "Claim [2]."}, "[2]"),
+    ({"citations": []}, "at least one citation"),
+    ({"citations": [{"source": "nobody"}]}, "unknown source"),
+])
+def test_put_validation(admin_client, make_type, source, bad, needle):
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51", json=payload(**bad))
+    assert r.status_code == 400
+    assert needle in " ".join(r.get_json()["errors"])
+
+
+def test_draft_may_be_unsourced(admin_client, make_type, source):
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51", json=payload(
+        status="draft", summary="Unsourced draft.", citations=[],
+        sections=[{"heading": "Notes", "body": "Work in progress."}]))
+    assert r.status_code == 201
+
+
+def test_delete_is_admin_only(manager_client, make_type, source, db_session):
+    from models import TypeHistory, AircraftType
+    t = make_type()
+    db_session.add(TypeHistory(aircraft_type_id=t.id, summary="x", status="draft"))
+    db_session.commit()
+    assert manager_client.delete("/api/v1/learn/p-51").status_code == 403
+
+
+def test_deleting_type_deletes_history(admin_client, make_type, source, db_session):
+    from models import TypeHistory
+    t = make_type()
+    admin_client.put("/api/v1/learn/p-51", json=payload())
+    db_session.delete(t)
+    db_session.commit()
+    assert TypeHistory.query.count() == 0
+
+
+# ── read side ──
+
+def _history(db_session, t, source, status):
+    """Built in the database, not through the API: admin_client and
+    manager_client share one test client, so a fixture that logs one in
+    and out leaves the other signed out too."""
+    from models import TypeHistory, TypeHistorySection, TypeHistoryCitation
+    p = payload(status=status)
+    h = TypeHistory(aircraft_type_id=t.id, summary=p["summary"], status=status)
+    h.sections = [TypeHistorySection(position=i, **sec) for i, sec in enumerate(p["sections"])]
+    h.citations = [TypeHistoryCitation(source_id=source.id, url=p["citations"][0]["url"],
+                                       title=p["citations"][0]["title"], position=0,
+                                       citation_key="k1")]
+    db_session.add(h)
+    db_session.commit()
+    return h
+
+
+@pytest.fixture
+def published(db_session, make_type, source):
+    return _history(db_session, make_type(), source, "published")
+
+
+@pytest.fixture
+def drafted(db_session, make_type, source):
+    return _history(db_session, make_type(), source, "draft")
+
+
+def test_public_page_renders_sections_citations_and_specs(client, published, make_aircraft):
+    make_aircraft(manufacturer="North American", model="P-51", variant="D", tail_number="44-73029")
+    html = client.get("/learn/p-51").get_data(as_text=True)
+    assert "took the bombers to Berlin" in html
+    assert 'id="origins"' in html and 'href="#origins"' in html
+    assert 'href="#cite-1"' in html and 'id="cite-1"' in html
+    assert "P-51D fact sheet" in html
+    assert "/types/p-51" in html
+    assert ">1<" in html            # airframe count
+
+
+def test_index_groups_by_era(client, published):
+    html = client.get("/learn").get_data(as_text=True)
+    assert "Second World War" in html and "/learn/p-51" in html
+    assert "[1]" not in html        # markers stripped from excerpts
+
+
+def test_draft_hidden_from_public(client, drafted):
+    assert client.get("/learn/p-51").status_code == 404
+    assert "/learn/p-51" not in client.get("/learn").get_data(as_text=True)
+    assert client.get("/api/v1/learn/p-51").status_code == 404
+    assert client.get("/api/v1/learn?include_drafts=true").get_json()["total"] == 0
+
+
+def test_draft_visible_to_staff(manager_client, drafted):
+    r = manager_client.get("/learn/p-51")
+    assert r.status_code == 200 and b"Draft" in r.data
+    assert manager_client.get("/api/v1/learn?include_drafts=true").get_json()["total"] == 1
+
+
+def test_staff_index_lists_unwritten_types(manager_client, make_type, make_aircraft):
+    make_type(model="F-4", slug="f-4", display_name="McDonnell Douglas F-4 Phantom II",
+              manufacturer="McDonnell Douglas", model_name="Phantom II")
+    html = manager_client.get("/learn").get_data(as_text=True)
+    assert "Not written yet" in html and "/types/f-4" in html
+
+
+def test_public_index_has_no_worklist(client, make_type):
+    make_type()
+    assert "Not written yet" not in client.get("/learn").get_data(as_text=True)
+
+
+def test_api_get_includes_matching_facts(client, published, db_session):
+    from models import AircraftFact
+    db_session.add(AircraftFact(fact="Merlin-engined.", designations="P-51"))
+    db_session.add(AircraftFact(fact="Unrelated.", designations="F-4"))
+    db_session.commit()
+    d = client.get("/api/v1/learn/p-51").get_json()
+    assert [f["fact"] for f in d["facts"]] == ["Merlin-engined."]
+    assert "Merlin-engined." in client.get("/learn/p-51").get_data(as_text=True)
+
+
+def test_type_and_airframe_pages_link_to_history(client, published, make_aircraft):
+    a = make_aircraft(manufacturer="North American", model="P-51", variant="D", tail_number="44-73029")
+    assert "/learn/p-51" in client.get("/types/p-51").get_data(as_text=True)
+    assert "/learn/p-51" in client.get(f"/aircraft/{a.id}").get_data(as_text=True)
+
+
+def test_no_history_link_while_draft(client, drafted):
+    assert "/learn/p-51" not in client.get("/types/p-51").get_data(as_text=True)
+
+
+def test_nav_has_learn(client):
+    assert 'href="/learn"' in client.get("/").get_data(as_text=True)
+
+
+def test_pages_render_before_migration(client, db_session, make_type, make_aircraft):
+    """Deploy happens on merge, migrate_type_histories.sql by hand: until
+    it runs, the type and airframe pages must still render."""
+    from sqlalchemy import text
+    make_type()
+    a = make_aircraft(manufacturer="North American", model="P-51", variant="D", tail_number="44-73029")
+    for t in ("type_history_citations", "type_history_sections", "type_histories"):
+        db_session.execute(text(f"DROP TABLE {t}"))
+    db_session.commit()
+    db_session.expire_all()
+    assert client.get("/types/p-51").status_code == 200
+    assert client.get(f"/aircraft/{a.id}").status_code == 200
+
+
+def test_dry_run_validates_without_saving(admin_client, make_type, source):
+    from models import TypeHistory
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51?dry_run=true", json=payload())
+    assert r.status_code == 200 and r.get_json()["valid"] is True
+    assert r.get_json()["citations"] == 1
+    assert TypeHistory.query.count() == 0
+    assert admin_client.put("/api/v1/learn/p-51?dry_run=true",
+                            json=payload(summary="")).status_code == 400

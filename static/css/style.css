@@ -352,6 +352,7 @@ label { display: block; font-family: var(--display); font-size: 15px; font-weigh
 .alert { border: 0; border-left: 6px solid var(--ink); background: var(--paper-2); padding: 12px 16px; margin-bottom: 16px; font-family: var(--ui); font-size: 15px; }
 .alert-error { border-left-color: var(--danger); color: var(--danger); }
 .alert-success { border-left-color: var(--green); }
+.alert-warning { border-left-color: var(--magenta); }
 .alert-warning { border-left-color: var(--sign); }
 .alert-info { border-left-color: var(--ink); }
 .form-message { font-family: var(--ui); font-size: 15px; margin-top: 10px; }
@@ -491,6 +492,24 @@ pre code { font-size: inherit; }
 }
 .register-layout .x-check { font-family: var(--ui); font-size: 16px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); }
 .register-layout .x-card { border-top-width: 2px; }
+
+/* Six nav items (Learn made six). Wide: one row, the nav never wraps and
+   the search box is what gives way. Between the phone breakpoint and
+   1260px there is not room for a signed-in staff masthead on one row, so
+   the nav takes a full second row under wordmark, search and account. */
+@media (min-width: 1261px) {
+    .masthead-inner { gap: 10px 22px; flex-wrap: nowrap; }
+    .primary-nav { gap: 4px 2px; flex-wrap: nowrap; flex: 0 1 auto; }
+    .primary-nav a { padding: 5px 8px 4px; white-space: nowrap; }
+    .mast-search { width: auto; flex: 0 1 250px; min-width: 130px; margin-left: auto; }
+    .mast-account { flex: none; white-space: nowrap; }
+}
+@media (min-width: 901px) and (max-width: 1260px) {
+    .masthead-inner { gap: 2px 20px; padding-top: 4px; padding-bottom: 8px; }
+    .mast-search { order: 2; margin-left: auto; }
+    .mast-account { order: 3; white-space: nowrap; }
+    .primary-nav { order: 4; flex-basis: 100%; margin-left: -10px; }
+}
 
 /* ─── Small screens ────────────────────────── */
 @media (max-width: 1000px) {

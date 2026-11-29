@@ -1,0 +1,14 @@
+{
+  "_note": "Blank Learn history. Copy to data/learn/<type-slug>.json (the slug is the /types/<slug> URL). Keys starting with _ are ignored. Paragraphs: blank line (\\n\\n) between them. Cite with [1], [2] ... matching the order of citations. status draft = staff only; published needs at least one citation. Upload: python3 scripts/put_history.py data/learn/<slug>.json --dry-run, then without --dry-run.",
+  "summary": "One to three sentences that open the page: what the aircraft was and why it mattered [1].",
+  "status": "draft",
+  "sections": [
+    {"heading": "Origins", "body": "The requirement, the design team and the first flight [1]."},
+    {"heading": "Development", "body": "Engines, variants and what changed between them."},
+    {"heading": "Service", "body": "Who flew it, where, and what it did."},
+    {"heading": "Retirement and survivors", "body": "When it left service and what is preserved today."}
+  ],
+  "citations": [
+    {"source": "<source slug from GET /api/v1/sources>", "url": "https://...", "title": "Page or document title", "source_date": "YYYY-MM-DD"}
+  ]
+}
