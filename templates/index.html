@@ -6,11 +6,12 @@
 
 {% block content %}
 <section class="home-hero">
-    <h1>Where every preserved aircraft is.</h1>
+  <div class="hero-copy">
+    <h1>Where every preserved aircraft <em>is.</em></h1>
     <p class="lede">
         <span class="num">{{ '{:,}'.format(stats.aircraft) }}</span> aircraft at
         <span class="num">{{ '{:,}'.format(stats.museums) }}</span> museums, bases and memorials in
-        <span class="num">{{ stats.countries }}</span> countries. Each one identified by serial where a serial is known.
+        <span class="num">{{ stats.countries }}</span> countries, each one identified by serial where a serial is known.
     </p>
 
     <form class="home-search" id="home-search" action="/" method="get" role="search">
@@ -20,8 +21,10 @@
                    placeholder="B-17, Spitfire, 44-83575, or a museum in Dayton" autocomplete="off">
             <button type="submit" class="btn btn-primary">Search</button>
         </div>
-        <p class="hint">Searches designations, names, serials, registrations, museums and towns together.</p>
+        <p class="hint">Designations, names, serials, registrations, museums and towns, all at once.</p>
     </form>
+  </div>
+  <div class="rose">{% include "_compass_rose.html" %}</div>
 </section>
 
 <div class="home-results" id="home-results" aria-live="polite">
@@ -30,7 +33,7 @@
     <div id="quick-museum-results"></div>
 </div>
 
-<div class="split" style="margin-top:72px">
+<div class="split" style="margin-top:88px">
     <section class="main">
         <div class="section-head">
             <h2>Type index</h2>
@@ -45,29 +48,31 @@
             </a>
             {% endfor %}
         </div>
-        <p class="d-note">Number of airframes in the register for each type.</p>
+        <p class="d-note">Figures are airframes in the register for each type.</p>
         {% else %}
         <p class="d-empty">The type library is empty.</p>
         {% endif %}
     </section>
 
     <section class="side">
-        <div class="section-head"><h2>Find the nearest</h2></div>
-        <p style="font-size:16px;color:var(--ink-2);margin:10px 0 16px">The closest place to see a particular aircraft.</p>
-        <div class="form-group">
+      <div class="flightplan">
+        <div class="flightplan-head"><h2>Find the nearest</h2><span>FORM AM-1</span></div>
+        <p class="flightplan-intro">The closest place to go and see a particular aircraft.</p>
+        <div class="fp-box"><span class="fp-n">1</span><div class="form-group">
             <label for="prox-aircraft">Aircraft</label>
             <input type="text" id="prox-aircraft" placeholder="SR-71, Superfortress, 61-7976" autocomplete="off">
-        </div>
-        <div class="form-group">
-            <label for="prox-location">From</label>
+        </div></div>
+        <div class="fp-box"><span class="fp-n">2</span><div class="form-group">
+            <label for="prox-location">Departing from</label>
             <input type="text" id="prox-location" placeholder="Town, city or postcode" autocomplete="off">
-        </div>
-        <div class="form-group">
-            <label for="prox-museum">Museum (optional)</label>
+        </div></div>
+        <div class="fp-box"><span class="fp-n">3</span><div class="form-group">
+            <label for="prox-museum">Museum <span style="text-transform:none;font-weight:500">(optional)</span></label>
             <input type="text" id="prox-museum" placeholder="Smithsonian, Duxford" autocomplete="off">
-        </div>
+        </div></div>
         <button id="prox-search" class="btn btn-primary btn-full" type="button">Find nearest</button>
-        <div id="prox-error" class="alert alert-error" style="display:none;margin-top:16px"></div>
+      </div>
+      <div id="prox-error" class="alert alert-error" style="display:none;margin-top:16px"></div>
     </section>
 </div>
 <div id="prox-results" class="prox-results" style="display:none"></div>

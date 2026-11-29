@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="theme-color" content="#F3EFE6">
+    <meta name="theme-color" content="#141B24">
     <title>{% block title %}airplane.museum{% endblock %}</title>
 
-    <link rel="preload" href="{{ url_for('static', filename='fonts/source-serif-4-latin-opsz-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="{{ url_for('static', filename='fonts/b612-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-condensed-latin-600-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 
     <!-- jQuery — SRI integrity hash protects against CDN compromise. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
@@ -16,8 +16,8 @@
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=register-2">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=register-2">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=hangar-2">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=hangar-2">
     {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
 </head>
@@ -75,7 +75,7 @@
 
     <footer class="footer">
         <div class="footer-inner">
-            <span class="colophon">airplane.museum — an independent register of preserved aircraft and where to see them.</span>
+            <span class="colophon"><b>airplane.museum</b> An independent register of preserved aircraft, and where to go and see them.</span>
             <a href="/near-me">Near me</a>
             <a href="/facts">Facts</a>
             <a href="/contributors">Contributors</a>
@@ -83,7 +83,7 @@
         </div>
     </footer>
 
-    <script src="{{ url_for('static', filename='js/app.js') }}?v=register-2"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=hangar-2"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>

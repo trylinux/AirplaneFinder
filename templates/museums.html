@@ -11,15 +11,15 @@
         aspect-ratio: 1 / 1;
         max-height: 720px;
         overflow: hidden;
-        background: #1B1A16;
-        border: 1px solid #1B1A16;
+        background: #141B24;
+        border: 1px solid #141B24;
     }
     .globe-wrap::before {
         content: "";
         position: absolute; inset: 0;
         background-image:
-            linear-gradient(rgba(243,239,230,.06) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(243,239,230,.06) 1px, transparent 1px);
+            linear-gradient(rgba(233,235,228,.06) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(233,235,228,.06) 1px, transparent 1px);
         background-size: 40px 40px;
         pointer-events: none;
     }
@@ -35,11 +35,11 @@
     .globe-tooltip {
         position: absolute;
         pointer-events: none;
-        background: #F3EFE6;
-        border: 1px solid #1B1A16;
-        color: #1B1A16;
+        background: #E9EBE4;
+        border: 1px solid #141B24;
+        color: #141B24;
         padding: .55rem .75rem;
-        font-family: "B612", sans-serif;
+        font-family: "Barlow", sans-serif;
         font-size: .85rem;
         line-height: 1.35;
                 transform: translate(-50%, -130%);
@@ -49,15 +49,15 @@
         z-index: 10;
     }
     .globe-tooltip.show { opacity: 1; }
-    .globe-tooltip .t-name { font-family: "Source Serif 4", serif; font-weight: 600; font-size: 1rem; }
-    .globe-tooltip .t-loc  { color: #5E5A50; font-size: .75rem; }
+    .globe-tooltip .t-name { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 1rem; }
+    .globe-tooltip .t-loc  { color: #4A5462; font-size: .75rem; }
     .globe-tooltip .t-count {
-        color: #B53A00; font-family: "B612 Mono", monospace; margin-top: .25rem; display: block;
+        color: #A01F64; font-family: "B612 Mono", monospace; margin-top: .25rem; display: block;
     }
     .globe-legend {
         position: absolute;
         bottom: 12px; left: 12px;
-        color: #D8D2C3; font-family: "B612", sans-serif; font-size: .75rem;
+        color: #C3C8BC; font-family: "Barlow", sans-serif; font-size: .75rem;
         background: transparent;
         padding: .4rem .65rem;
         border: 0;
@@ -69,21 +69,21 @@
         z-index: 11;
     }
     .globe-controls button {
-        background: #F3EFE6;
-        border: 1px solid #F3EFE6;
-        color: #1B1A16; font-family: "B612", sans-serif; min-width: 40px; min-height: 36px;
+        background: #E9EBE4;
+        border: 1px solid #E9EBE4;
+        color: #141B24; font-family: "Barlow", sans-serif; min-width: 40px; min-height: 36px;
         padding: .45rem .75rem;
         font-size: .8rem;
         cursor: pointer;
         transition: background .15s ease, border-color .15s ease;
     }
-    .globe-controls button:hover { background: #FF4F00; border-color: #FF4F00; }
-    .globe-controls button.paused { background: #FF4F00; border-color: #FF4F00; }
+    .globe-controls button:hover { background: #F2C200; border-color: #F2C200; }
+    .globe-controls button.paused { background: #F2C200; border-color: #F2C200; }
     .globe-controls { display: flex; gap: .35rem; }
     .globe-loading {
         position: absolute; inset: 0;
         display: flex; align-items: center; justify-content: center;
-        color: #D8D2C3; font-family: "B612", sans-serif; font-size: .95rem;
+        color: #C3C8BC; font-family: "Barlow", sans-serif; font-size: .95rem;
     }
 </style>
 {% endblock %}
