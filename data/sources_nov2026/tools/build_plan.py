@@ -45,7 +45,7 @@ GENERIC = re.compile(r"^(the )?((february|feb|december|dated|visit|press|feature
 NEW_ALIAS = {
     "abrapac-aeronaves-preservadas-e-estocadas-no-brasil-2019": "ref-abrapac",
     "wrecks-and-relics-online": "spottingmode", "wrecks-and-relics": "spottingmode",
-    "harold-skaarup": "ref-skaarup", "cordoba-preservation-survey": "ref-cordoba-preservation-survey",
+    "harold-skaarup": "ref-skaarup",
     "wikidata": "web-wikidata.org", "google-maps": "satellite-imagery",
 }
 NEWSY = re.compile(r"news|times|gazette|post|herald|journal|tribune|daily|press|tv|radio|magazine|pravda|izvestia|telegraph|courier|observer|record\b", re.I)
@@ -257,6 +257,11 @@ for mid, m in sorted(mus.items()):
         used[c["source"]] += 1
 
 srcs = [s for slug, s in sorted(sources.items()) if used[slug]]
+# Every cited slug must be registered, or bulk_cite rejects the whole batch
+# (an alias pointing at a slug nothing created did exactly that once).
+_registered = {s["slug"] for s in srcs}
+_dangling = {c["source"] for r in cit_rows + mus_rows for c in r["sources"]} - _registered
+assert not _dangling, f"cited but not registered: {sorted(_dangling)}"
 json.dump(srcs, open(os.path.join(PLAN, "sources.json"), "w"), ensure_ascii=False, indent=1)
 for name, rows in (("citations_aircraft", cit_rows), ("citations_museums", mus_rows), ("descriptions", desc_rows)):
     with open(os.path.join(PLAN, f"{name}.jsonl"), "w") as f:

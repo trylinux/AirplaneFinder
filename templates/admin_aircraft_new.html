@@ -16,26 +16,26 @@
         max-height: 220px;
         overflow-y: auto;
         z-index: 20;
-        box-shadow: 0 8px 24px rgba(0,0,0,.4);
+        box-shadow: none;
     }
     .museum-autocomplete .ac-item {
         padding: .55rem .75rem;
         cursor: pointer;
-        border-bottom: 1px solid rgba(255,255,255,.05);
+        border-bottom: 1px solid var(--rule);
         font-size: .88rem;
     }
     .museum-autocomplete .ac-item:hover,
     .museum-autocomplete .ac-item.highlighted {
-        background: rgba(100,160,255,.15);
+        background: var(--zinc-wash);
     }
     .museum-autocomplete .ac-item .ac-city {
         color: var(--text-dim);
         font-size: .78rem;
     }
     .museum-autocomplete .ac-new {
-        color: #60a5fa;
+        color: var(--magenta);
         font-weight: 600;
-        border-top: 1px solid rgba(100,160,255,.2);
+        border-top: 1px solid var(--rule);
     }
 </style>
 {% endblock %}
@@ -51,7 +51,7 @@
 
     <!-- Template picker. Picking one prefills the type-level fields below;
          per-airframe fields (tail number, aircraft name, year built) stay blank. -->
-    <div class="form-group form-group-wide" style="margin-top:1rem;border:1px solid rgba(120,180,255,.3);border-radius:8px;padding:1rem;background:rgba(10,20,40,.4);">
+    <div class="form-group form-group-wide" style="margin-top:1rem;border:1px solid var(--ink);border-radius:0;padding:1rem;background:var(--paper-3);">
         <label style="display:flex;align-items:center;gap:.4rem;">
             <i class="fa-solid fa-clone"></i> Start from a template (optional)
         </label>
@@ -134,7 +134,7 @@
                 "An invalid form control with name='' is not focusable."
              The * marks in the labels are kept for the user; the JS handler
              on #new-museum-save validates these fields manually (see below). -->
-        <div id="new-museum-panel" class="form-group-wide" style="display:none;border:1px solid rgba(120,180,255,.3);border-radius:8px;padding:1rem;margin-bottom:1rem;background:rgba(10,20,40,.4);">
+        <div id="new-museum-panel" class="form-group-wide" style="display:none;border:1px solid var(--ink);border-radius:0;padding:1rem;margin-bottom:1rem;background:var(--paper-3);">
             <h3 style="margin:0 0 .75rem;font-size:.95rem;"><i class="fa-solid fa-building-columns"></i> Create New Museum</h3>
             <div class="form-grid">
                 <div class="form-group"><label>Museum Name *</label>

@@ -4,7 +4,8 @@
 {% block title %}{{ title_bits | join(' ') }}{% if aircraft.aircraft_name %} “{{ aircraft.aircraft_name }}”{% endif %} — airplane.museum{% endblock %}
 
 {% block head %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=hangar-2">
+{% if links and links[0].museum.latitude is not none and links[0].museum.longitude is not none %}<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">{% endif %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=hangar-3">
 <meta name="description" content="{{ (aircraft.description or (type_info.description if type_info else None) or (designation ~ ' at ' ~ (links|length) ~ ' museum(s)'))|striptags|truncate(180) }}">
 {% endblock %}
 
@@ -153,7 +154,7 @@
             </ul>
         </div>
         {% endif %}
-        {% if links %}{% include "_chart_inset.html" %}{% endif %}
+        {% if links %}{% set loc = links[0].museum %}{% include "_location_inset.html" %}{% endif %}
         <div class="d-panel-actions">
             <a class="primary" href="/trips?aircraft_id={{ aircraft.id }}">Plan a visit</a>
             {% if links and links[0].museum.latitude is not none and links[0].museum.longitude is not none %}
@@ -195,6 +196,10 @@
 {% endblock %}
 
 {% block scripts %}
+{% if links and links[0].museum.latitude is not none and links[0].museum.longitude is not none %}
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script src="{{ url_for('static', filename='js/location-inset.js') }}?v=inset-1"></script>
+{% endif %}
 <script src="{{ url_for('static', filename='js/explorer.js') }}?v=explore-1"></script>
 <script src="{{ url_for('static', filename='js/airframe-history.js') }}?v=explore-1"></script>
 {% endblock %}
