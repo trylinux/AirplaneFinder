@@ -1,0 +1,25 @@
+{
+  "slug": "oh-58",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Bell_206",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Bell_OH-58_Kiowa",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "The Army withdrew its last OH-58s in 2017 [2].",
+      "problem": "Page [2] says 'In 2017, the U.S. Army withdrew its remaining OH-58s', but also 'In September 2020, the US Army retired its last OH-58Cs from active service at Fort Irwin' (infobox also gives 2020). The last ones went in 2020, not 2017.",
+      "fix": "The Army retired its last OH-58Cs, by then used for training, in September 2020 [2]."
+    }
+  ],
+  "supported_sentences": 7
+}

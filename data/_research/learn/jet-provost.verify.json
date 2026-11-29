@@ -1,0 +1,25 @@
+{
+  "slug": "jet-provost",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://collections.rafmuseum.org.uk/collection/object/object-4085",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "The T5 was the final development.",
+      "problem": "Sentence carries no citation marker. The claim itself is stated by [2]: the T5 was \"the final development of the Jet Provost.\" Fix is only the missing marker.",
+      "fix": "The T5 was the final development [2]."
+    }
+  ],
+  "supported_sentences": 9
+}

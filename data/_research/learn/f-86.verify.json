@@ -1,0 +1,27 @@
+{
+  "slug": "f-86",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196118/north-american-f-86a-sabre/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    },
+    {
+      "n": 2,
+      "url": "https://www.airandspace.si.edu/collection-objects/north-american-f-86a-sabre/nasm_A19620066000",
+      "loaded": true,
+      "note": "WebFetch twice failed (robots.txt unreachable on www host); page text retrieved and read directly from airandspace.si.edu (same object page)."
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "It first flew in October 1947, and in September 1948 an F-86A set a world speed record of 670.9 mph [1].",
+      "problem": "Page [1] does not name the month of the record: \"The first production model flew in May 1948, and four months later, an F-86A set a new world speed record of 670.9 mph.\" September is only implied. Page [2] does name it (\"On September 15, 1948, an F-86A set a world speed record of 671 mph\") but is not cited here.",
+      "fix": "It first flew in October 1947, and in September 1948 an F-86A set a world speed record of 670.9 mph [1][2]."
+    }
+  ],
+  "supported_sentences": 3
+}

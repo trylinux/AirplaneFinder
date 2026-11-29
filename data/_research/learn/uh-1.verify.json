@@ -1,0 +1,20 @@
+{
+  "slug": "uh-1",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://airandspace.si.edu/collection-objects/bell-uh-1h-iroquois-huey-smokey-iii/nasm_A19960005000",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "The UH-1H, with a 1,400 hp T53, was the last major version, and more than 5,500 of those alone were built before production ended in 1982.",
+      "problem": "Sentence carries no [n] marker, so it cites nothing. Page [1] does support it: 'The H Model was equipped with a 1,400 hp T53-L- 13B engine', 'This was the last major Huey upgrade', 'More than 5,500 were built before production ended in 1982.'",
+      "fix": "The UH-1H, with a 1,400 hp T53, was the last major version, and more than 5,500 of those alone were built before production ended in 1982 [1]."
+    }
+  ],
+  "supported_sentences": 6
+}

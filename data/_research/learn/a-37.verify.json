@@ -1,0 +1,26 @@
+{
+  "slug": "a-37",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196046/cessna-a-37-dragonfly/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Cessna_A-37_Dragonfly",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "summary",
+      "sentence": "In 1967 Cessna was contracted to convert 39 T-37Bs into A-37As, which were tried in combat under the name Combat Dragon [1].",
+      "problem": "Page [1]: \"the USAF contracted Cessna to modify 39 T-37Bs into A-37As in 1967\" and then \"sent 25 A-37As ... to Southeast Asia for combat evaluation under the name Combat Dragon\". Only 25 of the 39 went to the combat evaluation, not all of them.",
+      "fix": "In 1967 Cessna was contracted to convert 39 T-37Bs into A-37As, and 25 of them were sent to Southeast Asia for combat evaluation under the name Combat Dragon [1]."
+    }
+  ],
+  "supported_sentences": 8
+}

@@ -383,8 +383,13 @@ def test_batch_profiles_are_valid(admin_client, db_session):
     PUBLISHED history: sources exist, every [n] has an entry, two paragraphs."""
     import glob, json, os, re
     from models import AircraftType, Source
-    slugs = {"museum-20": "museum", "ref-smithsonian": "other", "wikipedia": "reference",
-             "ref-air-and-space-forces-magazine": "news"}
+    # Every slug the profiles cite. A profile citing anything else fails
+    # here, as it would on the live server (unknown source).
+    slugs = {s: "other" for s in (
+        "museum-20", "museum-26", "naval-history-heritage", "ref-smithsonian", "museum-33",
+        "museum-34", "museum-1807", "museum-1987", "museum-36", "museum-101", "museum-4032",
+        "museum-32", "museum-38", "museum-35", "museum-3170", "ref-nasa",
+        "ref-air-and-space-forces-magazine", "wikipedia")}
     for s, k in slugs.items():
         db_session.add(Source(slug=s, name=s, kind=k))
     files = [f for f in glob.glob("data/learn/*.json") if not f.endswith("TEMPLATE.json")]

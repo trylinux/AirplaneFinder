@@ -1,0 +1,20 @@
+{
+  "slug": "su-24",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "summary",
+      "sentence": "Once the Su-7B was accepted, Sukhoi was asked for an all-weather variant capable of precision air strikes, but the Su-7 was too small to hold the avionics [1].",
+      "problem": "The page makes the all-weather variant a condition of acceptance, not a later request: \"One of the conditions for accepting the Sukhoi Su-7B into service in 1961 was the requirement for Sukhoi to develop an all-weather variant capable of precision air strikes.\"",
+      "fix": "One condition for accepting the Su-7B into service in 1961 was that Sukhoi develop an all-weather variant capable of precision air strikes, but the Su-7 was too small to hold the avionics [1]."
+    }
+  ],
+  "supported_sentences": 9
+}

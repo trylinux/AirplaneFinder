@@ -1,0 +1,20 @@
+{
+  "slug": "su-7",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-7",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "Range was the weak point [1].",
+      "problem": "The page never calls range \"the weak point\". It says the AL-7's fuel consumption \"seriously limited the aircraft's payload\" and \"the very short combat radius and need for long runways limited the Su-7's operational usefulness\"; the next sentence of the profile already says this.",
+      "fix": "DELETE"
+    }
+  ],
+  "supported_sentences": 10
+}

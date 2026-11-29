@@ -1,0 +1,32 @@
+{
+  "slug": "l-39",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.smithsonianmag.com/air-space-magazine/reno-enters-the-jet-age-32839847/",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "It was easy to learn.",
+      "problem": "The Smithsonian page says the L-39 is easy to fly (\"It's such an easy airplane to fly\"), not easy to learn; the sentence also carries no citation.",
+      "fix": "It was easy to fly [2]."
+    },
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "Racers liked its availability, looks and simplicity, and seven L-39s were entered in the first jet-class race at the National Championship Air Races in Reno [2].",
+      "problem": "\"Availability, looks, simplicity\" is Rick Vandam, Reno's air boss and director of operations, explaining why the L-39 suited the race, not racers in general. The seven-L-39 part is supported (\"seven L-39s will compete in the first jet-class race at the National Championship Air Races in Reno\").",
+      "fix": "Reno's director of operations cited its availability, looks and simplicity, and seven L-39s were entered in the first jet-class race at the National Championship Air Races in Reno [2]."
+    }
+  ],
+  "supported_sentences": 6
+}

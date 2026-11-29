@@ -1,0 +1,26 @@
+{
+  "slug": "f-100",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195798/north-american-f-100d-super-sabre/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "Later in its career crews knew it as the Hun [2].",
+      "problem": "Page [2] does not attribute the nickname to crews: \"During its later life, the F-100 was often referred to as the \\\"Hun\\\", a shortened version of \\\"one hundred\\\".\"",
+      "fix": "Later in its life it was often called the Hun, short for one hundred [2]."
+    }
+  ],
+  "supported_sentences": 7
+}

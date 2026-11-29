@@ -1,0 +1,37 @@
+{
+  "slug": "mig-17",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196057/mikoyan-gurevich-mig-17f/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2010/December%202010/1210classics.pdf",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "summary",
+      "sentence": "About 8,000 were built in the Soviet Union [2], and Poland and China built more than 2,600 under licence [3].",
+      "problem": "Cited page [2] says \"The Soviet Union produced more than 6,000 MiG-17s before it stopped building them in 1958. Poland and China, combined, built another 2,000.\" Its \"number built, about 8,000\" is the total for USSR, China and Poland, not the Soviet figure. (Wikipedia [3] lists Soviet sub-totals summing to about 8,045 but states no rounded figure.) The second clause, \"Over 2,600 were built under licence in Poland and China\", is supported by [3].",
+      "fix": "The Soviet Union built more than 6,000 [2], and Poland and China built more than 2,600 under licence [3]."
+    },
+    {
+      "verdict": "OVERSTATED",
+      "where": "body",
+      "sentence": "The jet was subsonic and carried only cannon, but it was nimble, and at close range it gave the faster F-105s and F-4s real trouble [3].",
+      "problem": "Wikipedia says the MiG-17 was subsonic, \"more agile and maneuverable than the American F-4 Phantom and F-105 Thunderchief\" and \"armed with guns, which initial models of the F-4 Phantom lacked\". It does not say it carried only cannon; it describes the missile-armed MiG-17PFU (\"four APU-4 launch rails for K-5 air-to-air missiles\"). \"At close range ... real trouble\" is stronger than the page's \"surprising success\".",
+      "fix": "The jet was subsonic and armed with guns, but it was more agile than the faster F-105s and F-4s, and it had surprising success against them over Vietnam [3]."
+    }
+  ],
+  "supported_sentences": 4
+}

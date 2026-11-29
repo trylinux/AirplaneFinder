@@ -1,0 +1,25 @@
+{
+  "slug": "hunter",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Hawker_Hunter",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.iwm.org.uk/history/cold-war/end-of-empire/hawker-hunter",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "It was meant as an interceptor, but early Hunters were short of fuel and range, so the type shifted into ground attack [2].",
+      "problem": "IWM gives a different cause for the role change: technology moved on, \"leading to supersonic level flight and the addition of air-to-air missiles\" which the Hunter could not be adapted for, \"So it sees a shift ... into a ground attack role.\" The fuel shortfall is mentioned separately (\"The early ones suffered from a lack of fuel and therefore range\"), and was addressed by making fuel tanks standard on the ground attack Hunters. The 'so' causal link is not on the page.",
+      "fix": "It was meant as an interceptor, but once supersonic fighters and air-to-air missiles arrived it shifted into ground attack [2]."
+    }
+  ],
+  "supported_sentences": 11
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "f-84",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196111/republic-f-84e-thunderjet/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198069/republic-f-84f-thunderstreak/",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "Republic put two quite different aircraft under one number: the straight-wing Thunderjet, which first flew in February 1946, and the swept-wing Thunderstreak that followed it [1][2].",
+      "problem": "Neither page characterises them as \"two quite different aircraft under one number\". [1] says the Thunderjet \"first flew ... in February 1946\" and the design \"evolved into a swept-wing fighter version called the Thunderstreak\"; [2] says the F-84F \"Evolved from the straight-wing F-84\". Dates and names are supported; the framing is not.",
+      "fix": "Republic's F-84 began as the straight-wing Thunderjet, which first flew in February 1946, and evolved into the swept-wing Thunderstreak [1][2]."
+    }
+  ],
+  "supported_sentences": 6
+}

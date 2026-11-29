@@ -1,0 +1,25 @@
+{
+  "slug": "pt-17",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196291/stearman-pt-13d-kaydet/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Boeing-Stearman_Model_75",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "summary",
+      "sentence": "Lloyd Stearman designed the Kaydet for the civilian market, and Boeing bought the Stearman company two years later [1].",
+      "problem": "The fact sheet's 'two years later' counts from Army adoption, not design: 'Originally designed in 1933 by Lloyd Stearman for the civilian market, it received the designation PT-13 Kaydet when the U.S. Army Air Corps adopted it in 1936. Two years later, the Boeing Airplane Co. purchased the Stearman Co.' The profile sentence makes it two years after design.",
+      "fix": "Lloyd Stearman designed the Kaydet for the civilian market, the Army Air Corps adopted it in 1936, and Boeing bought the Stearman company two years later [1]."
+    }
+  ],
+  "supported_sentences": 8
+}
