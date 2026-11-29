@@ -34,7 +34,8 @@ from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from math import isfinite
 
-from sqlalchemy import or_, and_, func
+from sqlalchemy import or_, and_, func, update as sa_update
+from sqlalchemy.orm.attributes import set_committed_value
 from sqlalchemy.orm import joinedload, selectinload, contains_eager
 
 from models import (
@@ -667,10 +668,23 @@ def _get_effective_user():
 
 
 def _increment_contribution():
-    """Bump the contribution counter for the effective user."""
+    """Bump the contribution counter for the effective user.
+
+    A single atomic UPDATE rather than read-modify-write on the ORM object:
+    the old ``user.contribution_count += 1`` lost increments under
+    concurrency and widened the window in which two writes from the same
+    account contend on the users row (see the isolation note in config.py).
+    The in-memory object is kept in step so the rest of the request sees it.
+    """
     user = _get_effective_user()
     if user:
-        user.contribution_count = (user.contribution_count or 0) + 1
+        db.session.execute(
+            sa_update(User)
+            .where(User.id == user.id)
+            .values(contribution_count=func.coalesce(User.contribution_count, 0) + 1)
+            .execution_options(synchronize_session=False)
+        )
+        set_committed_value(user, "contribution_count", (user.contribution_count or 0) + 1)
 
 
 def _user_can_write_museum(museum_id):
