@@ -22,6 +22,7 @@ markers into links, so stored text can never inject markup.
 import re
 
 from flask import abort, jsonify, render_template, request
+from flask_login import current_user, login_required
 from markupsafe import Markup, escape
 
 import citations as cite
@@ -93,6 +94,16 @@ def strip_cites(text):
     return re.sub(r"\s*\[\d{1,2}\]", "", text or "")
 
 
+def excerpt(text, limit=220):
+    """First `limit` characters at a word boundary, citations removed, with
+    one clean ellipsis (no "line...." when the cut follows a full stop)."""
+    text = " ".join(strip_cites(text).split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.-")
+    return cut + "\u2026"
+
+
 def _markers(text):
     return {int(n) for n in _MARKER.findall(text or "")}
 
@@ -105,7 +116,7 @@ def validate_history(data, resolver):
 
     summary = data.get("summary")
     if not isinstance(summary, str) or not summary.strip():
-        errors.append("summary is required: one to three sentences that open the page.")
+        errors.append("summary is required: the opening paragraph.")
         summary = ""
     summary = (summary or "").strip()
     if len(summary) > SUMMARY_MAX:
@@ -115,10 +126,13 @@ def validate_history(data, resolver):
     if status not in TypeHistory.STATUSES:
         errors.append(f"status must be one of {', '.join(TypeHistory.STATUSES)}.")
 
-    sections = data.get("sections")
+    # A short profile is the opening paragraph plus one untitled body
+    # section; a longer history adds titled sections. Both are just
+    # sections, so zero sections (opening only) is valid too.
+    sections = data.get("sections", [])
     clean_sections = []
-    if not isinstance(sections, list) or not sections:
-        errors.append("sections must be a non-empty list of {heading, body}.")
+    if not isinstance(sections, list):
+        errors.append("sections must be a list of {heading, body}.")
         sections = []
     elif len(sections) > SECTIONS_MAX:
         errors.append(f"At most {SECTIONS_MAX} sections.")
@@ -129,9 +143,11 @@ def validate_history(data, resolver):
         if not isinstance(sec, dict):
             errors.append(f"{where}: must be an object.")
             continue
-        heading, body = sec.get("heading"), sec.get("body")
-        if not isinstance(heading, str) or not heading.strip():
-            errors.append(f"{where}: heading is required.")
+        heading, body = sec.get("heading", ""), sec.get("body")
+        if heading is None:
+            heading = ""
+        if not isinstance(heading, str):
+            errors.append(f"{where}: heading must be text (or empty for an untitled section).")
             continue
         if not isinstance(body, str) or not body.strip():
             errors.append(f"{where}: body is required.")
@@ -141,9 +157,10 @@ def validate_history(data, resolver):
             errors.append(f"{where}: heading is limited to {HEADING_MAX} characters.")
         if len(body) > BODY_MAX:
             errors.append(f"{where}: body is limited to {BODY_MAX} characters.")
-        if heading.lower() in seen_headings:
+        if heading and heading.lower() in seen_headings:
             errors.append(f"{where}: heading '{heading}' is used twice.")
-        seen_headings.add(heading.lower())
+        if heading:
+            seen_headings.add(heading.lower())
         clean_sections.append({"heading": heading, "body": body.strip(), "position": i})
 
     rows, cit_errors = cite.validate_citations(data.get("citations", []), resolver)
@@ -193,6 +210,7 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
     app.add_template_global(published_history, "published_history")
     app.add_template_filter(cited_paragraphs, "cited_paragraphs")
     app.add_template_filter(strip_cites, "strip_cites")
+    app.add_template_filter(excerpt, "excerpt")
 
     def _type_or_404(slug):
         return AircraftType.query.filter_by(slug=slug, is_published=True).first_or_404()
@@ -255,6 +273,8 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
         # Unique anchors even if two headings slugify alike ("Service" / "Service!").
         anchors, used = {}, set()
         for s in h.sections:
+            if not s.heading:
+                continue
             a, n = s.anchor, 2
             while a in used:
                 a, n = f"{s.anchor}-{n}", n + 1
@@ -265,6 +285,20 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
             airframe_count=airframe_count, facts=_facts_for_type(t),
             record_sources=list(h.citations), batch_sources=[],
         )
+
+    @app.route("/learn/<slug>/edit")
+    @login_required
+    def learn_edit(slug):
+        """The profile editor. Any signed-in user can open it; saving goes
+        through PUT /api/v1/learn/<slug>, which needs edit rights (manager
+        and up), so the page is read-only for everyone else."""
+        t = _type_or_404(slug)
+        h = t.history
+        can_edit = bool(current_user.is_manager)
+        if h is not None and not h.is_published and not can_edit:
+            abort(404)     # drafts stay invisible to accounts that cannot edit them
+        return render_template("learn_edit.html", t=t, h=h, can_edit=can_edit,
+                               airframe_count=len(type_airframe_ids([t]).get(t.id, [])))
 
     # ── API ──
 

@@ -109,8 +109,9 @@ def test_put_unknown_or_unpublished_type_404(admin_client, make_type, source):
 @pytest.mark.parametrize("bad,needle", [
     ({"summary": ""}, "summary"),
     ({"status": "live"}, "status"),
-    ({"sections": []}, "sections"),
-    ({"sections": [{"heading": "", "body": "x"}]}, "heading"),
+    ({"sections": "not a list"}, "sections"),
+    ({"sections": [{"heading": 5, "body": "x"}]}, "heading"),
+    ({"sections": [{"heading": "A", "body": "  "}]}, "body"),
     ({"sections": [{"heading": "A", "body": "x"}, {"heading": "a", "body": "y"}]}, "twice"),
     ({"summary": "Claim [2]."}, "[2]"),
     ({"citations": []}, "at least one citation"),
@@ -210,7 +211,7 @@ def test_staff_index_lists_unwritten_types(manager_client, make_type, make_aircr
     make_type(model="F-4", slug="f-4", display_name="McDonnell Douglas F-4 Phantom II",
               manufacturer="McDonnell Douglas", model_name="Phantom II")
     html = manager_client.get("/learn").get_data(as_text=True)
-    assert "Not written yet" in html and "/types/f-4" in html
+    assert "Not written yet" in html and "/learn/f-4/edit" in html
 
 
 def test_public_index_has_no_worklist(client, make_type):
@@ -265,3 +266,140 @@ def test_dry_run_validates_without_saving(admin_client, make_type, source):
     assert TypeHistory.query.count() == 0
     assert admin_client.put("/api/v1/learn/p-51?dry_run=true",
                             json=payload(summary="")).status_code == 400
+
+
+# ── short profiles: opening + untitled body ──
+
+SHORT = {
+    "summary": "In 1940 North American promised the British a fighter in 120 days [1].",
+    "status": "published",
+    "sections": [{"heading": "", "body": "It flew as the NA-73X in October that year."}],
+    "citations": [{"source": "nmusaf", "url": "https://www.nationalmuseum.af.mil/p51"}],
+}
+
+
+def test_short_profile_saves_and_renders_without_headings(admin_client, client, make_type, source):
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51", json=SHORT)
+    assert r.status_code == 201, r.get_json()
+    assert r.get_json()["sections"][0]["heading"] == ""
+    admin_client.get("/logout")
+    html = client.get("/learn/p-51").get_data(as_text=True)
+    assert "It flew as the NA-73X" in html
+    assert 'class="learn-toc"' not in html
+    assert "<h2></h2>" not in html
+
+
+def test_opening_only_is_valid(admin_client, make_type, source):
+    make_type()
+    r = admin_client.put("/api/v1/learn/p-51", json={**SHORT, "sections": []})
+    assert r.status_code == 201
+
+
+def test_two_untitled_sections_are_not_duplicate_headings(admin_client, make_type, source):
+    make_type()
+    body = {**SHORT, "sections": [{"heading": "", "body": "One."}, {"body": "Two."}]}
+    assert admin_client.put("/api/v1/learn/p-51", json=body).status_code == 201
+
+
+# ── editor ──
+
+def test_editor_requires_sign_in(client, make_type):
+    make_type()
+    r = client.get("/learn/p-51/edit")
+    assert r.status_code in (302, 401)
+
+
+def test_editor_for_staff_loads_existing_profile(manager_client, published):
+    html = manager_client.get("/learn/p-51/edit").get_data(as_text=True)
+    assert 'id="le-save"' in html and 'id="le-publish"' in html
+    assert "took the bombers to Berlin" in html          # embedded JSON
+    assert "<fieldset disabled" not in html
+
+
+def test_editor_works_for_a_type_with_no_profile_yet(manager_client, make_type):
+    make_type()
+    r = manager_client.get("/learn/p-51/edit")
+    assert r.status_code == 200 and b">New<" in r.data
+
+
+def test_editor_read_only_for_viewer(viewer_client, published):
+    html = viewer_client.get("/learn/p-51/edit").get_data(as_text=True)
+    assert "<fieldset disabled" in html and 'id="le-save"' not in html
+
+
+def test_viewer_cannot_open_a_draft_in_the_editor(viewer_client, drafted):
+    assert viewer_client.get("/learn/p-51/edit").status_code == 404
+
+
+def test_viewer_cannot_save(viewer_client, make_type, source):
+    make_type()
+    assert viewer_client.put("/api/v1/learn/p-51", json=payload()).status_code in (401, 403)
+
+
+def test_embedded_json_cannot_break_out_of_script(manager_client, make_type, source, db_session):
+    from models import TypeHistory
+    t = make_type()
+    db_session.add(TypeHistory(aircraft_type_id=t.id, status="draft",
+                               summary="</script><script>alert(1)</script>"))
+    db_session.commit()
+    html = manager_client.get("/learn/p-51/edit").get_data(as_text=True)
+    assert "</script><script>alert(1)" not in html
+
+
+# client and manager_client share one test client, so each role gets its own test.
+def test_edit_link_hidden_from_public(client, published):
+    assert "/learn/p-51/edit" not in client.get("/learn/p-51").get_data(as_text=True)
+
+
+def test_edit_link_shown_to_staff(manager_client, published):
+    assert "/learn/p-51/edit" in manager_client.get("/learn/p-51").get_data(as_text=True)
+
+
+def test_type_page_offers_write_link_to_staff_when_no_profile(manager_client, make_type):
+    make_type()
+    assert "/learn/p-51/edit" in manager_client.get("/types/p-51").get_data(as_text=True)
+
+
+def test_sources_search(client, source, db_session):
+    from models import Source
+    db_session.add(Source(slug="wikipedia", name="Wikipedia", kind="reference"))
+    db_session.commit()
+    d = client.get("/api/v1/sources?q=wiki").get_json()
+    assert [s["slug"] for s in d["results"]] == ["wikipedia"]
+    assert client.get("/api/v1/sources").get_json()["total"] == 2   # unfiltered unchanged
+
+
+def test_excerpt_cuts_cleanly():
+    from learn import excerpt
+    text = "Lockheed kept building it until 1959, by which time 5,691 had left the line [1]. More text follows here."
+    out = excerpt(text, 78)
+    assert out.endswith("line…") and "[1]" not in out
+    assert excerpt("Short [1].", 50) == "Short."
+
+
+def test_batch_profiles_are_valid(admin_client, db_session):
+    """Every profile file in data/learn passes the server validator as a
+    PUBLISHED history: sources exist, every [n] has an entry, two paragraphs."""
+    import glob, json, os, re
+    from models import AircraftType, Source
+    slugs = {"museum-20": "museum", "ref-smithsonian": "other", "wikipedia": "reference",
+             "ref-air-and-space-forces-magazine": "news"}
+    for s, k in slugs.items():
+        db_session.add(Source(slug=s, name=s, kind=k))
+    files = [f for f in glob.glob("data/learn/*.json") if not f.endswith("TEMPLATE.json")]
+    assert files
+    for f in files:
+        slug = os.path.basename(f)[:-5]
+        t = AircraftType(model=slug.upper(), display_name=slug, description="x", aircraft_type="fixed_wing",
+                         military_civilian="military", manufacturer_scope="", slug=slug, is_published=True)
+        t.sync_key()
+        db_session.add(t)
+    db_session.commit()
+    for f in files:
+        slug = os.path.basename(f)[:-5]
+        body = {k: v for k, v in json.load(open(f)).items() if not k.startswith("_")}
+        paras = [p for p in ([body["summary"]] + [s["body"] for s in body["sections"]]) for p in p.split("\n\n") if p.strip()]
+        assert len(paras) == 2, f"{slug}: {len(paras)} paragraphs"
+        r = admin_client.put(f"/api/v1/learn/{slug}?dry_run=true", json={**body, "status": "published"})
+        assert r.status_code == 200, (slug, r.get_json())

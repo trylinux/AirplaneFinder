@@ -20,7 +20,7 @@
             <a class="learn-card" href="/learn/{{ t.slug }}">
                 <span class="learn-desig">{{ t.designation }}{% if t.model_name %} <span class="learn-name">{{ t.model_name }}</span>{% endif %}</span>
                 <span class="learn-meta">{{ [t.manufacturer, ('first flew ' ~ t.first_flight_year) if t.first_flight_year] | select | join(' · ') }}{% if counts.get(t.id) %} · {{ '{:,}'.format(counts[t.id]) }} in the register{% endif %}</span>
-                <span class="learn-sum">{{ h.summary | strip_cites | truncate(220) }}</span>
+                <span class="learn-sum">{{ h.summary | excerpt }}</span>
                 {% if not h.is_published %}<span class="badge status-in_storage">Draft</span>{% endif %}
             </a>
         </li>
@@ -35,9 +35,9 @@
 {% if todo %}
 <section class="learn-era learn-todo">
     <div class="section-head"><h2>Not written yet</h2></div>
-    <p class="d-note">Visible to staff only. Published types with no history, most airframes first: a history here reaches the most aircraft pages. Write one with <code>PUT /api/v1/learn/&lt;slug&gt;</code>.</p>
+    <p class="d-note">Visible to staff only. Published types with no history, most airframes first: a history here reaches the most aircraft pages. Pick one to open it in the editor.</p>
     <ol class="learn-todo-list">
-        {% for t in todo %}<li><a href="/types/{{ t.slug }}">{{ t.display_name }}</a> <span class="d-src-date">{{ t.slug }} · {{ '{:,}'.format(counts.get(t.id, 0)) }} {{ 'airframe' if counts.get(t.id, 0) == 1 else 'airframes' }}</span></li>{% endfor %}
+        {% for t in todo %}<li><a href="/learn/{{ t.slug }}/edit">{{ t.display_name }}</a> <span class="d-src-date">{{ t.slug }} · {{ '{:,}'.format(counts.get(t.id, 0)) }} {{ 'airframe' if counts.get(t.id, 0) == 1 else 'airframes' }}</span></li>{% endfor %}
     </ol>
 </section>
 {% endif %}

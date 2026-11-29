@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% block title %}{{ t.display_name }}: a history — airplane.museum{% endblock %}
 {% block head %}
-<meta name="description" content="{{ h.summary | strip_cites | truncate(180) }}">
+<meta name="description" content="{{ h.summary | excerpt(180) }}">
 {% endblock %}
 
 {% block content %}
 <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/learn">Learn</a> / {{ t.designation }}
+    {% if current_user.is_authenticated and current_user.is_manager %}<a class="crumb-action" href="/learn/{{ t.slug }}/edit">Edit this profile</a>{% endif %}
 </nav>
 
 {% if not h.is_published %}
@@ -26,19 +27,29 @@
 
 <div class="split">
   <article class="main">
-    {% if h.sections | length > 2 %}
+    {% set titled = h.sections | selectattr('heading') | list %}
+    {% if titled | length > 2 %}
     <nav class="learn-toc" aria-label="Contents">
-        <ol>{% for s in h.sections %}<li><a href="#{{ anchors[s.id] }}">{{ s.heading }}</a></li>{% endfor %}</ol>
+        <ol>{% for s in titled %}<li><a href="#{{ anchors[s.id] }}">{{ s.heading }}</a></li>{% endfor %}</ol>
     </nav>
     {% endif %}
 
     {% for s in h.sections %}
+    {% if s.heading %}
     <section class="d-section" id="{{ anchors[s.id] }}">
         <h2>{{ s.heading }}</h2>
         {% for para in s.body | cited_paragraphs(h.citations | length) %}
         <p class="d-prose">{{ para }}</p>
         {% endfor %}
     </section>
+    {% else %}
+    {# Untitled: the body of a short profile, read straight on from the opening. #}
+    <div class="learn-body">
+        {% for para in s.body | cited_paragraphs(h.citations | length) %}
+        <p class="d-prose">{{ para }}</p>
+        {% endfor %}
+    </div>
+    {% endif %}
     {% endfor %}
 
     {% if facts %}
