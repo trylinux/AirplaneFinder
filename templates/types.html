@@ -7,7 +7,7 @@
 {% block content %}
 <header class="page-header">
     <h1>Types</h1>
-    <p class="subtitle">{{ types | length }} aircraft types with a written history. Each page lists every airframe of the type in the register and where it can be seen.</p>
+    <p class="subtitle">{{ types | length }} aircraft types, each with a short write-up and every airframe of the type in the register and where it can be seen. Types marked History have a full profile in <a href="/learn">Learn</a>.</p>
 </header>
 
 <label for="type-filter" class="visually-hidden">Filter types</label>
@@ -19,7 +19,7 @@
     <tbody>
     {% for t in types %}
     <tr data-href="/types/{{ t.slug }}" data-search="{{ [t.designation, t.model_name, t.manufacturer, t.display_name] | select | join(' ') | lower }} {{ t.aliases | map(attribute='designation') | join(' ') | lower }}">
-        <td><a class="row-link" href="/types/{{ t.slug }}">{{ t.designation }}</a>{% if t.model_name %} <span class="muted">{{ t.model_name }}</span>{% endif %}</td>
+        <td><a class="row-link" href="/types/{{ t.slug }}">{{ t.designation }}</a>{% if t.model_name %} <span class="muted">{{ t.model_name }}</span>{% endif %}{% if t.id in profiled %} <a class="type-learn" href="/learn/{{ t.slug }}" title="Read the history of the {{ t.designation }}">History</a>{% endif %}</td>
         <td>{{ t.manufacturer or '' }}</td>
         <td class="num">{{ t.first_flight_year or '' }}</td>
         <td class="num" style="text-align:right">{{ '{:,}'.format(counts.get(t.id, 0)) }}<span class="m-only"> airframes</span></td>

@@ -223,3 +223,20 @@
     .le-actions .btn { flex: 1; }
 }
 .crumb-action { float: right; color: var(--magenta) !important; text-decoration: none !important; }
+
+/* Learn: search, mentions, sidebar lists */
+.learn-search { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; max-width: 640px; margin-top: 8px; }
+.learn-search input { flex: 1 1 280px; }
+.learn-search-clear { font-family: var(--ui); font-size: 15px; }
+.learn-hits { list-style: none; margin: 16px 0 0; padding: 0; max-width: var(--measure); }
+.learn-hits mark, .learn-card mark { background: none; color: inherit; font-weight: 600; box-shadow: inset 0 -0.35em 0 rgba(200, 40, 120, .18); }
+.crumb-search { display: inline-block; margin-left: 16px; vertical-align: middle; }
+.crumb-search input { font-size: 14px; padding: 2px 8px; height: 30px; min-height: 0; width: 170px; }
+a.learn-mention { color: inherit; text-decoration-color: var(--magenta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.learn-mention:hover { color: var(--magenta); }
+.learn-side-list { list-style: none; margin: 10px 0 0; padding: 0; font-family: var(--ui); font-size: 15px; }
+.learn-side-list li { padding: 6px 0; border-top: 1px solid var(--rule); }
+.learn-side-list .learn-meta { display: inline; }
+.d-learn { margin-top: 24px; }
+.d-learn h2 { font-family: var(--display); font-size: 20px; margin: 0; }
+.type-learn { font-family: var(--ui); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; margin-left: 6px; color: var(--magenta); }

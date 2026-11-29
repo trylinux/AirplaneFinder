@@ -69,7 +69,8 @@ def test_fact_with_published_type_links_to_type_page(client, make_aircraft, make
     make_fact(designations="F-4")
     link = client.get("/api/v1/facts/random").get_json()["link"]
     assert link == {"kind": "type", "url": "/types/f-4",
-                    "label": "McDonnell Douglas F-4 Phantom II", "airframe_count": 1}
+                    "label": "McDonnell Douglas F-4 Phantom II", "airframe_count": 1,
+                    "learn_url": None}       # no published history yet
 
 
 def test_unpublished_type_is_not_linked(client, make_aircraft, make_type, make_fact):
