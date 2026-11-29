@@ -3,6 +3,7 @@
 {% block title %}{{ museum.name }}, {{ museum.city }} — airplane.museum{% endblock %}
 
 {% block head %}
+{% if museum.latitude is not none and museum.longitude is not none %}<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">{% endif %}
 <meta name="description" content="{{ museum.name }} in {{ place }}: {{ links | length }} aircraft on display, with serials and histories.">
 {% endblock %}
 
@@ -66,7 +67,7 @@
             <p class="d-note">This collection is behind a controlled or military gate and is not open to general public access.</p>
             {% endif %}
         </div>
-        {% if museum.latitude is not none and museum.longitude is not none %}{% include "_chart_inset.html" %}{% endif %}
+        {% set loc = museum %}{% include "_location_inset.html" %}
         <div class="d-panel-actions">
             <a class="primary" href="/trips?museum_id={{ museum.id }}">Plan a visit</a>
             {% if museum.latitude is not none and museum.longitude is not none %}
@@ -83,6 +84,10 @@
 {% endblock %}
 
 {% block scripts %}
+{% if museum.latitude is not none and museum.longitude is not none %}
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script src="{{ url_for('static', filename='js/location-inset.js') }}?v=inset-1"></script>
+{% endif %}
 <script nonce="{{ csp_nonce }}">
 (function () {
     /* Whole row opens the aircraft; the designation is a real link too. */
