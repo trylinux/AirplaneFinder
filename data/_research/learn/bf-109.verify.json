@@ -1,0 +1,35 @@
+{
+  "slug": "bf-109",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196264/messerschmitt-bf-109g-10/",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://airandspace.si.edu/collection-objects/messerschmitt-bf-109-g-6r3/nasm_A19600327000",
+      "loaded": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.iwm.org.uk/history/messerschmitt-bf-109-the-spitfires-nemesis",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "summary",
+      "sentence": "The first prototype flew in 1935 [3], and four British Rolls-Royce Kestrel engines were bought to get early prototypes flying [1].",
+      "problem": "Wikipedia says the engines were not bought but traded for: the RLM \"acquired four Rolls-Royce Kestrel VI engines by trading Rolls-Royce a Heinkel He 70 Blitz\", because \"the new German engines were not yet ready.\" The 1935 first flight is supported by [3] (\"flew in September 1935\").",
+      "fix": "The first prototype flew in 1935 [3], and because German engines were not yet ready, four British Rolls-Royce Kestrel engines were obtained in exchange for a Heinkel He 70 [1]."
+    }
+  ],
+  "supported_sentences": 6
+}

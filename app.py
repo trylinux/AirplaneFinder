@@ -3518,6 +3518,13 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
         candidate = f"{base}-{n}"
 
 
+_TYPE_ENUM_FIELDS = {
+    "aircraft_type": _AIRCRAFT_TYPE_VALUES,
+    "wing_type": _WING_TYPE_VALUES,
+    "military_civilian": _MILITARY_CIVILIAN_VALUES,
+}
+
+
 def _coerce_type_payload(data):
     """Normalize numeric fields from JSON. Returns (values, error)."""
     values = {}
@@ -3541,6 +3548,15 @@ def _coerce_type_payload(data):
                 values[field] = float(raw)
             except (TypeError, ValueError):
                 return None, f"{field} must be a number."
+        elif field in _TYPE_ENUM_FIELDS:
+            # The schema columns are ENUMs. MariaDB in strict mode rejects an
+            # unknown value at flush time with a 500 (SQLite stores anything),
+            # so refuse it here with a 400 that names the allowed values.
+            value = str(raw).strip()
+            if value not in _TYPE_ENUM_FIELDS[field]:
+                allowed = ", ".join(sorted(_TYPE_ENUM_FIELDS[field]))
+                return None, f"{field} must be one of: {allowed}."
+            values[field] = value
         elif field == "origin_country":
             code = str(raw).strip().upper()
             if len(code) != 2 or not code.isalpha():

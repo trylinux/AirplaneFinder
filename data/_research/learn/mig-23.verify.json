@@ -1,0 +1,25 @@
+{
+  "slug": "mig-23",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1162493/mikoyan-gurevich-mig-23ms-flogger-e/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "summary",
+      "sentence": "The answer to the runway problem was a swing wing, which the pilot could set at 16, 45 or 72 degrees in flight [1].",
+      "problem": "The museum page credits the variable-sweep wings and the landing gear together: \"robust landing gear allowed the MiG-23 to operate from short, remote runways\"; the pilot selected sweep \"for low-speed take-off and landing or for supersonic flight\" (settings \"16, 45, and 72 degrees; adjustable in flight\").",
+      "fix": "Swing wings, which the pilot could set at 16, 45 or 72 degrees in flight, and robust landing gear let it use short, remote runways [1]."
+    }
+  ],
+  "supported_sentences": 6
+}

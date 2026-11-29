@@ -1,0 +1,25 @@
+{
+  "slug": "ah-1",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.smithsonianmag.com/air-space-magazine/13_aug2017-birth-of-the-cobra-180963930/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1_Cobra",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "summary",
+      "sentence": "So it called the new design a modified Huey, which avoided a fresh competition, and built it in a walled-off hangar without telling the Army [1].",
+      "problem": "Page [1] says Bell was 'positioning it as a \"modified UH-1,\" strictly an interim weapons platform' and that 'the military could buy a modification of a pre-existing helicopter model, no contest required', but it also reports the Army later mandated a fly-off for interim candidates. It did not in the end avoid a competition. Hangar/secrecy part is supported ('concealed behind 16-foot walls erected in a hangar', 'we kept this entire project secret from them').",
+      "fix": "So it presented the new design as a modified Huey, the kind of aircraft the military could buy with no contest required, and built it behind 16-foot walls in a hangar without telling the Army [1]."
+    }
+  ],
+  "supported_sentences": 5
+}

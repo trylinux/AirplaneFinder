@@ -643,3 +643,29 @@ def test_only_the_colliding_designations_are_scoped():
     scoped records is pinned."""
     scoped = {r["model"] for r in _seed_records() if (r.get("manufacturer_scope") or "").strip()}
     assert scoped == {"T-6", "S-2", "T-38", "47", "737"}, scoped
+
+
+def test_create_rejects_unknown_enum_value(admin_client):
+    """aircraft_type/wing_type/military_civilian are ENUMs in MariaDB. An
+    unknown value must be a 400 from the API, not a 500 from the database
+    (SQLite in tests would otherwise store it silently)."""
+    for field, bad in (("aircraft_type", "helicopter"), ("wing_type", "sesquiplane"),
+                       ("military_civilian", "both")):
+        r = admin_client.post("/api/v1/aircraft-types", json={
+            "model": f"ZZ-{field[:3]}", "display_name": "x", "description": "x",
+            field: bad})
+        assert r.status_code == 400, (field, r.status_code)
+        assert field in r.get_json()["error"]
+
+
+def test_batch_files_use_schema_enum_values():
+    """Every committed type batch uses values the production ENUMs accept."""
+    import glob, json
+    from app import _TYPE_ENUM_FIELDS
+    for path in glob.glob("data/aircraft_types/*.json"):
+        if path.endswith("TEMPLATE.json"):
+            continue
+        for rec in json.load(open(path, encoding="utf-8")):
+            for field, allowed in _TYPE_ENUM_FIELDS.items():
+                v = rec.get(field)
+                assert v in (None, "") or v in allowed, (path, rec.get("model"), field, v)

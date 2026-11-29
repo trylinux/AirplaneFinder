@@ -1,0 +1,30 @@
+{
+  "slug": "mig-19",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198064/mikoyan-gurevich-mig-19s/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2013/July%202013/0713classics.pdf",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "Its Soviet front-line career was short [1].",
+      "problem": "The museum page does not call its career short. It says the MiG-19 \"became the Soviet Union's primary fighter during the last half of the 1950s\" before being phased out in the early 1960s.",
+      "fix": "It was the Soviet Union's primary fighter in the second half of the 1950s [1]."
+    }
+  ],
+  "supported_sentences": 8
+}

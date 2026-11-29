@@ -1,0 +1,32 @@
+{
+  "slug": "c-47",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196271/douglas-c-47d-skytrain/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "summary",
+      "sentence": "The C-47 was the DC-3 airliner with a cargo door and a strengthened floor [1][2].",
+      "problem": "[1] says it \"was adapted from the Douglas DC-3 commercial airliner\"; [2] says it \"differed from the civilian DC-3 by numerous modifications, including being fitted with a cargo door, hoist attachment with a strengthened floor, a shortened tail cone for glider-towing shackles, and an astrodome\". The profile implies the door and floor were the only differences.",
+      "fix": "The C-47 was adapted from the DC-3 airliner, with changes that included a cargo door and a strengthened floor [1][2]."
+    },
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "It was nicknamed the Gooney Bird, and by the end of the Second World War the Army Air Forces had taken 9,348 of them [1].",
+      "problem": "Page says the \"U.S. Army Air Corps ordered its first C-47s in 1940, and by the end of World War II, procured a total of 9,348.\" It does not name the Army Air Forces. Nickname and number are supported.",
+      "fix": "It was nicknamed the Gooney Bird, and 9,348 had been procured by the end of the Second World War [1]."
+    }
+  ],
+  "supported_sentences": 3
+}

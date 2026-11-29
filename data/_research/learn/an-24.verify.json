@@ -1,0 +1,20 @@
+{
+  "slug": "an-24",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-24",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "Production in the USSR was shut down by 1978, but China still licence-produces it as the Xi'an Y-7 [1].",
+      "problem": "Page says it \"was license-produced in China as the early versions of the Xi'an Y-7\" (past tense) and that \"Manufacture of the Y-7, in civil form, has now been supplanted by the MA60 derivative\". It does not say China still produces it.",
+      "fix": "Production in the USSR was shut down by 1978, and China licence-produced it as the early versions of the Xi'an Y-7 [1]."
+    }
+  ],
+  "supported_sentences": 9
+}
