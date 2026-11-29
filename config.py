@@ -35,6 +35,16 @@ class Config:
 
     SECRET_KEY = _get("app", "secret_key", "SECRET_KEY", "change-me-in-production")
 
+    # Production runs gunicorn on 127.0.0.1 behind nginx, so the socket peer
+    # of every request is the proxy, not the visitor. With this on, a request
+    # whose peer is a loopback address takes its client address from the
+    # proxy's X-Forwarded-For (rightmost entry, the one nginx appended) or
+    # X-Real-IP. A request from any other peer is left alone, so exposing
+    # gunicorn directly cannot be used to spoof an address. Login throttling
+    # and every rate limit key on this address.
+    TRUST_LOCAL_PROXY = _get("server", "trust_local_proxy", "TRUST_LOCAL_PROXY",
+                             "true").lower() in ("1", "true", "yes")
+
     # Server (used by app.run in __main__)
     SERVER_HOST = _get("server", "host", "SERVER_HOST", "0.0.0.0")
     SERVER_PORT = int(_get("server", "port", "SERVER_PORT", "5000"))

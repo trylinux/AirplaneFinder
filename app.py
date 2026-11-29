@@ -14,6 +14,7 @@ Features:
 import csv
 import hmac
 import io
+import ipaddress
 import json
 import re
 import secrets
@@ -87,6 +88,43 @@ limiter = Limiter(key_func=get_remote_address, default_limits=[])
 _DEFAULT_SECRET_KEY = "change-me-in-production"
 
 
+def _parse_ip(value):
+    try:
+        return str(ipaddress.ip_address((value or "").strip()))
+    except ValueError:
+        return None
+
+
+class _LocalProxyFix:
+    """Recover the visitor's address when a local reverse proxy fronts us.
+
+    Only a loopback peer is trusted: that can only be the proxy on this
+    host. The rightmost X-Forwarded-For entry is the address nginx itself
+    appended ($proxy_add_x_forwarded_for), so anything a client prepends is
+    ignored. Without this, every visitor is 127.0.0.1, which makes the
+    per-address login lock and every rate limit global: a bot guessing at a
+    username locks that user out for everyone.
+    """
+
+    def __init__(self, wsgi_app):
+        self.wsgi_app = wsgi_app
+
+    def __call__(self, environ, start_response):
+        peer = environ.get("REMOTE_ADDR", "")
+        try:
+            local = ipaddress.ip_address(peer).is_loopback
+        except ValueError:
+            local = False
+        if local:
+            xff = environ.get("HTTP_X_FORWARDED_FOR", "")
+            client = _parse_ip(xff.split(",")[-1]) if xff else None
+            client = client or _parse_ip(environ.get("HTTP_X_REAL_IP", ""))
+            if client:
+                environ["werkzeug.proxy_fix.orig_remote_addr"] = peer
+                environ["REMOTE_ADDR"] = client
+        return self.wsgi_app(environ, start_response)
+
+
 def create_app():
     # Static files are served by Flask under /assets rather than /static.
     # Production's nginx has a `location /static/` that serves a stale copy
@@ -97,6 +135,8 @@ def create_app():
     # at /storage/AirplaneFinder/static before moving this back.
     app = Flask(__name__, static_url_path="/assets")
     app.config.from_object(Config)
+    if Config.TRUST_LOCAL_PROXY:
+        app.wsgi_app = _LocalProxyFix(app.wsgi_app)
     # Fingerprinted by the ?v= query string in the templates.
     app.config.setdefault("SEND_FILE_MAX_AGE_DEFAULT", 60 * 60 * 24 * 7)
 
@@ -991,8 +1031,8 @@ def login_page():
 
         if user and user.check_password(password) and user.is_active:
             user.last_login = datetime.now(timezone.utc)
-            # remote_addr, never X-Forwarded-For: gunicorn is the edge, so
-            # that header is whatever the client chose to send.
+            # remote_addr, never a raw X-Forwarded-For: _LocalProxyFix has
+            # already taken the visitor's address from nginx, and only nginx.
             user.last_login_ip = client_ip
             user.reset_failed_logins()
             user.ensure_session_token()

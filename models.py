@@ -147,6 +147,12 @@ class User(UserMixin, db.Model):
         Caller must commit. Returns True if the failure caused a fresh lock.
         """
         from datetime import timedelta
+        if self.locked_until is not None and not self.is_locked:
+            # A previous lock has run out: start counting again. Without
+            # this the count only ever reset on a successful login, so once
+            # it passed the threshold every later failure relocked at once,
+            # and steady bot traffic kept the account locked indefinitely.
+            self.failed_login_count, self.locked_until = 0, None
         self.failed_login_count = (self.failed_login_count or 0) + 1
         if self.failed_login_count >= max_attempts:
             self.locked_until = datetime.now(timezone.utc) + timedelta(seconds=lockout_seconds)

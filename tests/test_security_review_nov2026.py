@@ -308,11 +308,15 @@ def grab_log():
 class TestAuditTrail:
 
     def test_login_ip_ignores_client_supplied_header(self, app, db_session, admin_user):
+        # A visitor reaching gunicorn directly (non-loopback peer) cannot
+        # choose its recorded address. Behind the local nginx, the proxy's
+        # header is trusted instead: see test_login_behind_proxy.py.
         app.test_client().post(
             "/login", data={"username": admin_user.username, "password": PW},
-            headers={"X-Forwarded-For": "203.0.113.77"})
+            headers={"X-Forwarded-For": "203.0.113.77"},
+            environ_base={"REMOTE_ADDR": "198.51.100.5"})
         db_session.refresh(admin_user)
-        assert admin_user.last_login_ip == "127.0.0.1"
+        assert admin_user.last_login_ip == "198.51.100.5"
 
     def test_username_cannot_forge_an_auth_log_line(self, client, db_session, grab_log):
         import logger
