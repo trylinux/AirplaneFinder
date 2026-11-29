@@ -1,0 +1,65 @@
+slug	name	homepage_url	kind	match
+russianplanes	russianplanes.net	https://russianplanes.net/	database	russianplanes
+aerial-visuals	Aerial Visuals Airframe Dossier	https://www.aerialvisuals.ca/	database	aerial ?visuals|aerialvisuals
+faa-registry	FAA Aircraft Registry	https://registry.faa.gov/aircraftinquiry/	registry	\bFAA\b|registry\.faa
+wikipedia	Wikipedia	https://en.wikipedia.org/	reference	wikipedia
+openstreetmap	OpenStreetMap	https://www.openstreetmap.org/	imagery	\bOSM\b|openstreetmap|overpass
+google-street-view	Google Street View	https://www.google.com/maps	imagery	street ?view
+satellite-imagery	Satellite imagery (Google Maps / Earth)	https://www.google.com/maps	imagery	satellite|google earth
+aviationmuseum-eu	aviationmuseum.eu	https://www.aviationmuseum.eu/	survey	aviationmuseum\.eu
+nmusaf-loans	National Museum of the USAF loan list	https://www.nationalmuseum.af.mil/	official	nmusaf|national museum of the (?:u\.?s\.? )?air force|usaf museum
+spottingmode	spottingmode.com World Register of Aircraft	https://www.spottingmode.com/	database	spottingmode
+bharat-rakshak	Bharat Rakshak	https://www.bharat-rakshak.com/	database	bharat ?rakshak
+warbirds-of-india	Warbirds of India	https://www.warbirds.in/	database	warbirds\.in|warbirds ?of ?india
+adf-serials	ADF Serials	https://www.adf-serials.com.au/	registry	adf-serials|adf serials
+joe-baugher	Joe Baugher's USAF/USN serial lists	http://www.joebaugher.com/	registry	baugher
+abpic	ABPic (Air-Britain photographs)	https://abpic.co.uk/	photo	abpic
+eurodemobbed	Eurodemobbed	https://www.eurodemobbed.org.uk/	database	eurodemobbed
+demobbed	Demobbed (defunct)		database	(?<!euro)demobbed
+hmdb	Historical Marker Database	https://www.hmdb.org/	reference	hmdb
+airhistory-net	AirHistory.net	https://www.airhistory.net/	photo	airhistory
+flickr	Flickr	https://www.flickr.com/	photo	flickr
+tripadvisor	Tripadvisor	https://www.tripadvisor.com/	other	tripadvisor
+dvids	DVIDS	https://www.dvidshub.net/	official	dvids
+jetphotos	JetPhotos	https://www.jetphotos.com/	photo	jetphotos
+airliners-net	Airliners.net	https://www.airliners.net/	photo	airliners\.net
+planespotters	Planespotters.net	https://www.planespotters.net/	database	planespotters
+scramble	Scramble	https://www.scramble.nl/	database	\bscramble\b
+caspir	CASPIR (Canadian Warplane Heritage serial database)	https://caspir.warplane.com/	database	caspir
+silverhawk	Silverhawk Author: Canadian preserved aircraft	https://silverhawkauthor.com/	survey	silverhawk
+rwrwalker	R.W.R. Walker, Canadian Military Aircraft Serial Numbers (archived)	https://web.archive.org/web/20211025221528/http://www.rwrwalker.ca/	registry	rwrwalker|walker's? serial
+mig-21-de	mig-21.de	https://www.mig-21.de/	database	mig-21\.de
+thunder-and-lightnings	Thunder & Lightnings	https://www.thunder-and-lightnings.co.uk/	database	thunder.and.lightnings
+helis	Helis.com	https://www.helis.com/	database	helis\.com
+vintage-aviation-news	Vintage Aviation News	https://vintageaviationnews.com/	news	vintage ?aviation ?news
+wikimapia	Wikimapia	https://wikimapia.org/	imagery	wikimapia
+panoramio	Panoramio (defunct)		photo	panoramio
+yandex-maps	Yandex Maps	https://yandex.ru/maps/	imagery	yandex
+vk	VK	https://vk.com/	other	\bvk\b|vk\.com
+facebook	Facebook	https://www.facebook.com/	other	facebook
+youtube	YouTube	https://www.youtube.com/	other	youtube
+instagram	Instagram	https://www.instagram.com/	other	instagram
+aviamonuments	aviamonuments.ru	https://aviamonuments.ru/	survey	aviamonuments
+aviamirinfo	aviamirinfo.ru	https://aviamirinfo.ru/	survey	aviamirinfo
+mkugmk	UMMC Museum Complex	https://mkugmk.ru/	museum	mkugmk
+foxalphazoulou	Fox Alpha Zoulou	https://foxalphazoulou.overblog.com/	survey	foxalphazoulou
+ardhan	ARDHAN, Aéronefs préservés de l'Aéronautique navale	https://www.ardhan.fr/	survey	ardhan
+kosmonavtika	kosmonavtika.com	https://www.kosmonavtika.com/	database	kosmonavtika
+international-f104-society	International F-104 Society	https://www.i-f-s.nl/	database	f-104 society|i-f-s\.nl
+916-starfighter	916-starfighter.de	https://www.916-starfighter.de/	database	916-starfighter
+spottermania	SpotterMania	https://www.spottermania.com/	database	spottermania
+aarg	aarg.com.au	https://www.aarg.com.au/	survey	aarg
+warbird-registry	Warbird Registry	https://www.warbirdregistry.org/	database	warbird ?registry
+roadside-america	Roadside America	https://www.roadsideamerica.com/	survey	roadside ?america
+atlas-obscura	Atlas Obscura	https://www.atlasobscura.com/	survey	atlas ?obscura
+naval-history-heritage	Naval History and Heritage Command	https://www.history.navy.mil/	official	naval history and heritage|nhhc|history\.navy\.mil
+national-naval-aviation-museum	National Naval Aviation Museum	https://www.navalaviationmuseum.org/	museum	national naval aviation museum loan
+airport-data	Airport-Data.com	https://www.airport-data.com/	database	airport-data
+airfleets	Airfleets.net	https://www.airfleets.net/	database	airfleets
+rzjets	RZJets	https://rzjets.net/	database	rzjets
+gracesguide	Grace's Guide	https://www.gracesguide.co.uk/	reference	grace'?s guide
+air-britain	Air-Britain	https://air-britain.com/	database	air-britain(?! photo)
+ukserials	UK Serials	https://www.ukserials.com/	registry	ukserials
+caa-ginfo	UK CAA G-INFO register	https://siteapps.caa.co.uk/g-info/	registry	g-info|caa register
+casa-register	CASA aircraft register (Australia)	https://www.casa.gov.au/	registry	casa register|vh- register
+transport-canada	Transport Canada Civil Aircraft Register	https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/	registry	transport canada|ccarcs

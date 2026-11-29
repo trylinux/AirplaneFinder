@@ -45,9 +45,9 @@
     {% if aircraft.description %}
     <section class="d-section">
         <h2>This airframe</h2>
-        {# description is semicolon-separated research notes; one per paragraph #}
-        {% for part in aircraft.description.split(';') if part.strip() %}
-        <p class="d-prose">{{ part.strip() }}</p>
+        {# prose paragraphs; older note-style records still split on ';' -- see citations.description_paragraphs #}
+        {% for part in aircraft.description | paragraphs %}
+        <p class="d-prose">{{ part }}</p>
         {% endfor %}
     </section>
     {% endif %}
@@ -119,6 +119,8 @@
         </p>
     </section>
     {% endif %}
+
+    {% include "_sources.html" %}
   </article>
 
   <aside class="d-side">

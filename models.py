@@ -348,6 +348,12 @@ class Museum(db.Model):
         passive_deletes=True,
     )
 
+    citations = db.relationship(
+        "MuseumCitation", back_populates="museum",
+        cascade="all, delete-orphan", passive_deletes=True,
+        order_by="(MuseumCitation.basis, MuseumCitation.position, MuseumCitation.id)",
+    )
+
     @property
     def has_coordinates(self):
         return self.latitude is not None and self.longitude is not None
@@ -467,6 +473,12 @@ class Aircraft(db.Model):
         passive_deletes=True,
     )
     aliases = db.relationship("AircraftAlias", back_populates="aircraft", cascade="all, delete-orphan", lazy="joined")
+    # Ordered for display; lazy="select" so search results never pay for them.
+    citations = db.relationship(
+        "AircraftCitation", back_populates="aircraft",
+        cascade="all, delete-orphan", passive_deletes=True,
+        order_by="(AircraftCitation.basis, AircraftCitation.position, AircraftCitation.id)",
+    )
 
     # Note: full_designation is declared above as a generated column. Loaded
     # instances have it populated by the database; unflushed new instances see
@@ -1040,6 +1052,134 @@ class AircraftHistoryEvent(db.Model):
         result = {field: getattr(self, field) for field in fields}
         result["updated_at"] = self.updated_at.isoformat() if self.updated_at else None
         return result
+
+
+# ── Sources and citations ─────────────────────────────────────────────
+#
+# Every catalogue record should say where it came from. A Source is a
+# publication or database consulted ("russianplanes.net", "NMUSAF loan
+# list"); a citation ties one record to one source, optionally to the exact
+# page (url), with what was consulted (title) and when it was true
+# (source_date). Sources are a registry rather than free text on each row so
+# 9,000 citations of Aerial Visuals are one name spelled one way, and the
+# registry can be corrected in one place when a site moves or dies.
+#
+# basis says how strong the link is:
+#   'record' -- the source was consulted for THIS record
+#   'batch'  -- the record was compiled in a research batch that used this
+#               source; it is provenance, not a claim the page says so.
+# The site prints the two separately ("Sources" / "Compiled from").
+#
+# source_date is ISO-8601 truncated to whatever precision is known
+# ("2024", "2024-11", "2024-11-26"): those sort correctly as strings, and a
+# DATE column would force a false day onto "Street View, Nov 2024".
+
+SOURCE_KINDS = (
+    "registry",    # official serial/registration registers (FAA, adf-serials)
+    "database",    # enthusiast airframe databases (Aerial Visuals, russianplanes)
+    "museum",      # the holding museum's own pages
+    "official",    # government, military or loan-list documents
+    "reference",   # encyclopaedic / secondary (Wikipedia, books)
+    "imagery",     # satellite, Street View, OpenStreetMap
+    "photo",       # dated photographs (ABPic, Flickr, jetphotos)
+    "news",        # press and magazines
+    "survey",      # third-party site surveys and directories
+    "other",
+)
+CITATION_BASES = ("record", "batch")
+SOURCE_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$")
+
+
+def citation_key(source_id, url=None, title=None, basis="record"):
+    """Stable identity of one citation on one record.
+
+    Re-sending the same citation is then a no-op rather than a duplicate,
+    which is what makes the bulk applier safe to re-run.
+    """
+    raw = "|".join([str(source_id), (url or "").strip(), (title or "").strip().lower(),
+                    basis or "record"])
+    return hashlib.sha1(raw.encode("utf-8")).hexdigest()
+
+
+class Source(db.Model):
+    __tablename__ = "sources"
+
+    id = db.Column(db.Integer, primary_key=True)
+    slug = db.Column(db.String(80), nullable=False, unique=True)
+    name = db.Column(db.String(200), nullable=False)
+    publisher = db.Column(db.String(200))
+    homepage_url = db.Column(db.String(500))
+    kind = db.Column(db.String(20), nullable=False, default="other")
+    # Editorial note on the source itself ("dead since 2024; Wayback capture
+    # 20211025221528"). Shown to admins, not on public pages.
+    notes = db.Column(db.Text)
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+    updated_at = db.Column(db.DateTime, server_default=db.func.now(), onupdate=db.func.now())
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "slug": self.slug,
+            "name": self.name,
+            "publisher": self.publisher,
+            "homepage_url": self.homepage_url,
+            "kind": self.kind,
+            "notes": self.notes,
+        }
+
+
+class _CitationMixin:
+    id = db.Column(db.Integer, primary_key=True)
+    url = db.Column(db.String(1000))
+    title = db.Column(db.String(300))
+    source_date = db.Column(db.String(10))
+    basis = db.Column(db.String(10), nullable=False, default="record")
+    position = db.Column(db.Integer, nullable=False, default=0)
+    citation_key = db.Column(db.String(40), nullable=False)
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+
+    def to_dict(self):
+        src = self.source
+        return {
+            "id": self.id,
+            "source": src.slug if src else None,
+            "source_name": src.name if src else None,
+            "source_kind": src.kind if src else None,
+            "url": self.url or (src.homepage_url if src else None),
+            "page_url": self.url,
+            "title": self.title,
+            "source_date": self.source_date,
+            "basis": self.basis,
+            "position": self.position,
+        }
+
+
+class AircraftCitation(_CitationMixin, db.Model):
+    __tablename__ = "aircraft_citations"
+    __table_args__ = (
+        db.UniqueConstraint("aircraft_id", "citation_key", name="uq_aircraft_citation"),
+    )
+
+    aircraft_id = db.Column(db.Integer, db.ForeignKey("aircraft.id", ondelete="CASCADE"),
+                            nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    aircraft = db.relationship("Aircraft", back_populates="citations")
+
+
+class MuseumCitation(_CitationMixin, db.Model):
+    __tablename__ = "museum_citations"
+    __table_args__ = (
+        db.UniqueConstraint("museum_id", "citation_key", name="uq_museum_citation"),
+    )
+
+    museum_id = db.Column(db.Integer, db.ForeignKey("museums.id", ondelete="CASCADE"),
+                          nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    museum = db.relationship("Museum", back_populates="citations")
 
 
 class ZipCode(db.Model):
