@@ -139,6 +139,15 @@ CONFIRMED = [
     # this collection.
     ("SH-3", "", "Sea King", "", "the US Navy Sea King"),
     ("S-61", "", "Sea King", "", "Sikorsky's own number for the Sea King"),
+    # ── Famous types 01 (Nov 2026). ──
+    ("FG-1",   "", "F4U",     "", "Goodyear-built Corsair, same airframe"),
+    ("AV-8A",  "", "Harrier", "", "US Marine Corps first-generation Harrier, bought from Hawker Siddeley"),
+    ("AV-8C",  "", "Harrier", "", "upgraded AV-8A"),
+    ("AV-8S",  "", "Harrier", "", "Spanish Navy Matador, an AV-8A export"),
+    ("CF-188", "", "F/A-18",  "", "Canada's Hornet, with the naval features kept"),
+    ("Chinook","", "CH-47",   "", "the CH-47's name, recorded as the model (RAF HC.1/HC.4)"),
+    ("T-41A",  "", "172",     "Cessna", "the T-41A Mescalero is an off-the-shelf 172"),
+    ("NB-52",  "", "B-52",    "", "B-52 test carrier, same airframe"),
 ]
 
 # Real relationships that are NOT the same aeroplane. Each of these would
@@ -168,4 +177,13 @@ JUDGEMENT = [
                               "and nothing in the data separates them"),
     ("Fennec",    "T-28",     "the Sud Aviation T-28 — but 'Fennec' is also the Eurocopter "
                               "AS550, which is a helicopter"),
+    ("AV-8B",     "Harrier",  "the McDonnell Douglas/BAe Harrier II: new wing, fuselage and "
+                              "cockpit. Wants its own record, as do Harrier GR.5/7/9"),
+    ("T-41B/C/D", "172",      "R172 airframe with a 210 hp engine and constant-speed prop, so "
+                              "the 172 spec block does not describe it"),
+    ("PB4Y",      "B-24",     "PB4Y-1 was a Liberator but PB4Y-2 is the single-fin Privateer, "
+                              "and the string covers both"),
+    ("A-12/YF-12","SR-71",    "Lockheed's predecessors, different crew and role"),
+    ("P.1127",    "Harrier",  "the prototype; the Kestrel and the Harrier came after"),
+    ("TR-1",      "U-2",      "safe as a U-2 alias, but 'Trident' rows share the string"),
 ]
