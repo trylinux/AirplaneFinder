@@ -4,7 +4,7 @@
 {% block title %}{{ title_bits | join(' ') }}{% if aircraft.aircraft_name %} “{{ aircraft.aircraft_name }}”{% endif %} — airplane.museum{% endblock %}
 
 {% block head %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=register-2">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/exploration.css') }}?v=hangar-1">
 <meta name="description" content="{{ (aircraft.description or (type_info.description if type_info else None) or (designation ~ ' at ' ~ (links|length) ~ ' museum(s)'))|striptags|truncate(180) }}">
 {% endblock %}
 

@@ -99,7 +99,7 @@ def test_types_index_counts_airframes(client, mustangs):
 def test_home_page_shows_the_numbers_and_the_type_index(client, mustangs):
     body = client.get("/").get_data(as_text=True)
     assert 'href="/types/p-51"' in body
-    assert "Where every preserved aircraft is." in body
+    assert "Where every preserved aircraft <em>is.</em>" in body
 
 
 def test_airframe_page_links_to_its_type_and_siblings(client, mustangs):
@@ -125,6 +125,6 @@ def test_static_assets_are_served_by_the_app_under_assets(client):
     assert 'href="/assets/css/style.css' in body
     assert "/static/" not in body
     r = client.get("/assets/css/style.css")
-    assert r.status_code == 200 and b"The Register" in r.data
-    r = client.get("/assets/fonts/b612-latin-400-normal.woff2")
+    assert r.status_code == 200 and b"Hangar" in r.data
+    r = client.get("/assets/fonts/barlow-condensed-latin-600-normal.woff2")
     assert r.status_code == 200
