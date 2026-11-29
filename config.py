@@ -20,6 +20,26 @@ def _get(section, key, env_var, default):
         return os.environ.get(env_var, default)
 
 
+def isolation_options(uri):
+    """Engine isolation setting for a database URI.
+
+    MariaDB 11.6+ defaults innodb_snapshot_isolation=ON, under which a
+    REPEATABLE READ transaction that read a row and then updates it fails
+    with error 1020 ("Record has changed since last read") if another
+    transaction committed that row in between. Every API write reads the
+    caller's users row during auth and later bumps contribution_count on
+    it, so two concurrent writes from one account -- or one write and that
+    account's login -- became HTTP 500s. READ COMMITTED takes a fresh view
+    per statement, so a contended UPDATE waits for the row lock instead of
+    failing. Nothing here relies on repeatable reads within a request.
+    MySQL/MariaDB only: SQLite has no such level.
+    """
+    if uri.startswith(("mysql", "mariadb")):
+        return {"isolation_level": _get("database", "isolation_level",
+                                        "DB_ISOLATION_LEVEL", "READ COMMITTED")}
+    return {}
+
+
 class Config:
     # Public map tiles; keep provider attribution visible when changing providers.
     MAP_TILE_URL = _get("map", "tile_url", "MAP_TILE_URL", "https://tile.openstreetmap.org/{z}/{x}/{y}.png")
@@ -65,6 +85,7 @@ class Config:
         "pool_recycle": int(_get("database", "pool_recycle", "DB_POOL_RECYCLE", "1800")),
         "pool_pre_ping": True,
     }
+    SQLALCHEMY_ENGINE_OPTIONS.update(isolation_options(SQLALCHEMY_DATABASE_URI))
 
     # Logging
     LOG_DIR = _get("app", "log_dir", "LOG_DIR", os.path.join(os.path.dirname(__file__), "logs"))

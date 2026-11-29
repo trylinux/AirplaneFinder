@@ -23,7 +23,8 @@ Steps, each resumable (progress logged under <plan>/../applied/):
     add --dry-run to check every bulk_cite batch without writing.
 
 The bulk endpoint shares the bulk_import limit (200/hour by default); the
-whole catalogue is ~95 calls. Description PATCHes run on 2 threads.
+whole catalogue is ~95 calls. Description PATCHes run on one thread by
+default (--threads N for more; see the option help for why one).
 """
 import argparse, json, os, sys, threading, time, queue, urllib.error, urllib.request
 
@@ -35,9 +36,12 @@ DEFAULT_PLAN = os.path.join(HERE, "..", "data", "sources_nov2026", "plan")
 
 def call(method, path, body=None, tries=5):
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(HOST + path, data=data, method=method, headers={
-        "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
-        "User-Agent": "airplane-museum-apply-sources/1"})
+    headers = {"Authorization": f"Bearer {KEY}", "User-Agent": "airplane-museum-apply-sources/1"}
+    # Content-Type only with a body: Flask answers a bodiless GET that claims
+    # to be JSON with 400 Bad Request, which failed every read-back check.
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(HOST + path, data=data, method=method, headers=headers)
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -171,7 +175,7 @@ def _desc_worker(q, log, drift, errs, counts, reverse):
             print(f"  {n} {dict(counts)}", flush=True)
 
 
-def step_descriptions(plan, logdir, dry, reverse=False, threads=2):
+def step_descriptions(plan, logdir, dry, reverse=False, threads=1):
     rows = jsonl(os.path.join(plan, "descriptions.jsonl"))
     name = "rollback" if reverse else "descriptions"
     log = Log(os.path.join(logdir, f"{name}.done"))
@@ -197,6 +201,10 @@ def main():
     ap.add_argument("steps", nargs="+", choices=["sources", "cite", "descriptions", "rollback"])
     ap.add_argument("--plan", default=DEFAULT_PLAN)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--threads", type=int, default=1,
+                    help="description PATCH workers (default 1). Every write also updates "
+                         "the key owner's users row, so >1 writer contends on that row and "
+                         "the server answers 500 until a retry wins")
     a = ap.parse_args()
     if not KEY:
         sys.exit("Set AIRPLANE_KEY to an admin API key.")
@@ -208,9 +216,9 @@ def main():
         elif s == "cite":
             step_cite(a.plan, logdir, a.dry_run)
         elif s == "descriptions":
-            step_descriptions(a.plan, logdir, a.dry_run)
+            step_descriptions(a.plan, logdir, a.dry_run, threads=a.threads)
         elif s == "rollback":
-            step_descriptions(a.plan, logdir, a.dry_run, reverse=True)
+            step_descriptions(a.plan, logdir, a.dry_run, reverse=True, threads=a.threads)
 
 
 if __name__ == "__main__":

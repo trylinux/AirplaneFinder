@@ -10,14 +10,17 @@
     <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-condensed-latin-600-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 
+    <!-- Fonts and colour tokens, shared with the admin shell. Loaded before style.css. -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=tokens-1">
+
     <!-- jQuery — SRI integrity hash protects against CDN compromise. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
             integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=hangar-2">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=sources-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=hangar-3">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=hangar-3">
     {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
 </head>
@@ -83,7 +86,7 @@
         </div>
     </footer>
 
-    <script src="{{ url_for('static', filename='js/app.js') }}?v=hangar-2"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=hangar-3"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>
