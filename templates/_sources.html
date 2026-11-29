@@ -7,7 +7,7 @@
     <ol class="d-sources">
         {% for c in record_sources %}
         {% set href = c.url or c.source.homepage_url %}
-        <li>
+        <li id="cite-{{ loop.index }}">
             {% if href %}<a href="{{ href }}" target="_blank" rel="noopener noreferrer nofollow">{{ c.source.name }}</a>{% else %}{{ c.source.name }}{% endif %}{% if c.title %}<span class="d-src-title">{{ c.title }}</span>{% endif %}{% if c.source_date %}<span class="d-src-date">{{ c.source_date | source_date }}</span>{% endif %}
         </li>
         {% endfor %}

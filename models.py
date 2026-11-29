@@ -1220,6 +1220,106 @@ class MuseumCitation(_CitationMixin, db.Model):
     museum = db.relationship("Museum", back_populates="citations")
 
 
+class TypeHistory(db.Model):
+    """The long-form history of one aircraft type: the Learn page.
+
+    One per AircraftType. The type's own description is a ~150-word
+    identification card; this is the history behind it, in ordered
+    sections. It hangs off the type record rather than off a designation
+    string so the page inherits everything the type library already
+    resolves: specs, aliases, licence builders and every airframe on display.
+
+    Plain text, not Markdown or HTML. Paragraphs are separated by blank
+    lines and "[3]" cites the third entry in citations; both are rendered
+    by the template with autoescaping on, so a history can never carry
+    markup into the page and needs no sanitizer dependency.
+
+    status: "draft" is visible to staff only, "published" to everyone.
+    """
+    __tablename__ = "type_histories"
+
+    id = db.Column(db.Integer, primary_key=True)
+    aircraft_type_id = db.Column(db.Integer, db.ForeignKey("aircraft_types.id", ondelete="CASCADE"),
+                                 nullable=False, unique=True)
+    summary = db.Column(db.Text, nullable=False)          # the lede: 1-3 sentences
+    status = db.Column(db.String(10), nullable=False, default="draft")
+    created_by = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="SET NULL"))
+    updated_by = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="SET NULL"))
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+    updated_at = db.Column(db.DateTime, server_default=db.func.now(), onupdate=db.func.now())
+
+    aircraft_type = db.relationship(
+        "AircraftType",
+        backref=db.backref("history", uselist=False, cascade="all, delete-orphan",
+                           passive_deletes=True))
+    sections = db.relationship("TypeHistorySection", order_by="TypeHistorySection.position",
+                               cascade="all, delete-orphan", back_populates="history")
+    citations = db.relationship("TypeHistoryCitation", order_by="TypeHistoryCitation.position",
+                                cascade="all, delete-orphan", back_populates="history")
+
+    STATUSES = ("draft", "published")
+
+    @property
+    def is_published(self):
+        return self.status == "published"
+
+    @property
+    def word_count(self):
+        return sum(len((s.body or "").split()) for s in self.sections) + len(self.summary.split())
+
+    def to_dict(self, full=True):
+        t = self.aircraft_type
+        d = {
+            "id": self.id,
+            "slug": t.slug if t else None,
+            "aircraft_type_id": self.aircraft_type_id,
+            "designation": t.designation if t else None,
+            "display_name": t.display_name if t else None,
+            "summary": self.summary,
+            "status": self.status,
+            "word_count": self.word_count,
+            "updated_at": self.updated_at.isoformat() if self.updated_at else None,
+        }
+        if full:
+            d["sections"] = [s.to_dict() for s in self.sections]
+            d["citations"] = [c.to_dict() for c in self.citations]
+        return d
+
+
+class TypeHistorySection(db.Model):
+    __tablename__ = "type_history_sections"
+
+    id = db.Column(db.Integer, primary_key=True)
+    history_id = db.Column(db.Integer, db.ForeignKey("type_histories.id", ondelete="CASCADE"),
+                           nullable=False, index=True)
+    position = db.Column(db.Integer, nullable=False, default=0)
+    heading = db.Column(db.String(120), nullable=False)
+    body = db.Column(db.Text, nullable=False)
+
+    history = db.relationship("TypeHistory", back_populates="sections")
+
+    @property
+    def anchor(self):
+        return re.sub(r"[^a-z0-9]+", "-", self.heading.lower()).strip("-") or f"s{self.position}"
+
+    def to_dict(self):
+        return {"heading": self.heading, "body": self.body, "position": self.position}
+
+
+class TypeHistoryCitation(_CitationMixin, db.Model):
+    __tablename__ = "type_history_citations"
+    __table_args__ = (
+        db.UniqueConstraint("history_id", "citation_key", name="uq_type_history_citation"),
+    )
+
+    history_id = db.Column(db.Integer, db.ForeignKey("type_histories.id", ondelete="CASCADE"),
+                           nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    history = db.relationship("TypeHistory", back_populates="citations")
+
+
 class ZipCode(db.Model):
     __tablename__ = "zip_codes"
 

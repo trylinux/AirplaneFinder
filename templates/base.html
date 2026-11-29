@@ -19,8 +19,8 @@
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=hangar-3">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=hangar-3">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=learn-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=learn-1">
     {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
 </head>
@@ -38,6 +38,7 @@
             <nav class="primary-nav" aria-label="Primary">
                 {{ navlink('/aircraft', 'Aircraft') }}
                 {{ navlink('/types', 'Types') }}
+                {{ navlink('/learn', 'Learn') }}
                 {{ navlink('/museums', 'Museums') }}
                 {{ navlink('/map', 'Map') }}
                 {{ navlink('/trips', 'Trips') }}
@@ -45,7 +46,7 @@
             {% if path != '/' %}
             <form class="mast-search" action="/" method="get" role="search">
                 <label for="mast-q" class="visually-hidden">Search the register</label>
-                <input id="mast-q" type="search" name="q" placeholder="Search the register" autocomplete="off">
+                <input id="mast-q" type="search" name="q" placeholder="Search" autocomplete="off">
             </form>
             {% endif %}
             <div class="mast-account">

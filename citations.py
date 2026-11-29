@@ -6,7 +6,7 @@ so the single-record PUT and the bulk endpoint cannot drift apart.
 """
 
 from models import (
-    db, Source, AircraftCitation, MuseumCitation,
+    db, Source, AircraftCitation, MuseumCitation, TypeHistoryCitation,
     SOURCE_KINDS, CITATION_BASES, SOURCE_DATE_RE, citation_key,
 )
 from validators import http_url_error
@@ -119,14 +119,20 @@ def validate_citations(items, resolver):
     return rows, errors
 
 
+_CITATION_TABLES = {
+    "aircraft": (AircraftCitation, "aircraft_id"),
+    "museums": (MuseumCitation, "museum_id"),
+    "type_histories": (TypeHistoryCitation, "history_id"),
+}
+
+
 def replace_citations(record, rows):
     """Make the record's citations exactly ``rows``.
 
     Existing citations with the same key are updated in place rather than
     deleted and re-inserted, so ids survive a re-run of the applier.
     """
-    cls = AircraftCitation if record.__tablename__ == "aircraft" else MuseumCitation
-    fk = "aircraft_id" if cls is AircraftCitation else "museum_id"
+    cls, fk = _CITATION_TABLES[record.__tablename__]
     existing = {c.citation_key: c for c in cls.query.filter_by(**{fk: record.id}).all()}
     keep = set()
     for row in rows:

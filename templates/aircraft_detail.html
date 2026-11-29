@@ -84,6 +84,9 @@
     <section class="d-section">
         <h2>About the {{ type_info.designation }}
             {% if type_info.is_published %}<a href="/types/{{ type_info.slug }}">Every {{ type_info.designation }} →</a>{% endif %}</h2>
+        {% if type_info.is_published and published_history(type_info) %}
+        <p class="d-note" style="margin:0 0 12px"><a href="/learn/{{ type_info.slug }}">Read the history of the {{ type_info.designation }} →</a></p>
+        {% endif %}
         {% if type_info.display_name and type_info.display_name != type_info.designation %}
         <p class="d-maker" style="margin-bottom:12px">{{ type_info.display_name }}</p>
         {% endif %}

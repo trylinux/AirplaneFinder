@@ -385,6 +385,46 @@
     </div>
 
     <div class="endpoint-group">
+        <h3>Learn: type histories</h3>
+
+        <div class="endpoint">
+            <div class="endpoint-header">
+                <span class="method get">GET</span>
+                <code>/api/v1/learn</code>
+                <span class="badge status-in_storage">public</span>
+            </div>
+            <p>Published histories (slug, designation, summary, word count). Staff may add <code>include_drafts=true</code>.</p>
+        </div>
+
+        <div class="endpoint">
+            <div class="endpoint-header">
+                <span class="method get">GET</span>
+                <code>/api/v1/learn/{slug}</code>
+                <span class="badge status-in_storage">public</span>
+            </div>
+            <p>One history with its sections, citations and the facts that match the type. <code>slug</code> is the type's, as in <code>/types/{slug}</code>. Drafts return 404 except to staff.</p>
+        </div>
+
+        <div class="endpoint">
+            <div class="endpoint-header">
+                <span class="method put">PUT</span>
+                <code>/api/v1/learn/{slug}</code>
+                <span class="badge status-on_display">readwrite</span>
+            </div>
+            <p>Create or replace the whole history. Body: <code>summary</code>, <code>status</code> (<code>draft</code> or <code>published</code>), <code>sections</code> (list of <code>{heading, body}</code>, up to 20) and <code>citations</code> (same shape as record citations). Text is plain: blank lines separate paragraphs and <code>[n]</code> cites the n-th citation; a marker with no matching citation is rejected, and a published history needs at least one citation. <code>?dry_run=true</code> validates without saving. Template: <code>data/learn/TEMPLATE.json</code>; uploader: <code>scripts/put_history.py</code>.</p>
+        </div>
+
+        <div class="endpoint">
+            <div class="endpoint-header">
+                <span class="method delete">DELETE</span>
+                <code>/api/v1/learn/{slug}</code>
+                <span class="badge status-under_restoration">admin</span>
+            </div>
+            <p>Delete a history. To take one down without losing it, PUT it back with <code>status=draft</code>.</p>
+        </div>
+    </div>
+
+    <div class="endpoint-group">
         <h3>Aviation Facts</h3>
 
         <div class="endpoint">

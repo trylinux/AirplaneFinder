@@ -4481,6 +4481,10 @@ def _resolve_location(location_str):
     return resolve_location(location_str, db=db, ZipCode=ZipCode)
 
 
+from learn import register_learn
+register_learn(app, api_auth_required, _get_effective_user, _increment_contribution,
+               _caller_is_staff, _type_airframe_ids, _facts_dicts)
+
 from exploration import register_exploration
 register_exploration(app, api_auth_required, _get_effective_user, _increment_contribution,
                      lambda location: _resolve_location(location), limiter)
