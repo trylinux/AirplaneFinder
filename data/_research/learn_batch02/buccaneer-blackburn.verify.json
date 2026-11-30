@@ -1,0 +1,22 @@
+{
+  "slug": "buccaneer-blackburn",
+  "pages": [
+    {"url": "https://en.wikipedia.org/wiki/Blackburn_Buccaneer", "loaded": true},
+    {"url": "https://collections.rafmuseum.org.uk/collection/object/object-18946", "loaded": true},
+    {"url": "https://www.ulsteraviationsociety.org/buccaneer", "loaded": true},
+    {"url": "https://gracesguide.co.uk/Blackburn:_Buccaneer", "loaded": true},
+    {"url": "https://heritage.baesystems.com/page/blackburn-buccaneer", "loaded": true},
+    {"url": "https://thunder-and-lightnings.co.uk/buccaneer/survivor.php?id=114", "loaded": true},
+    {"url": "https://en.wikipedia.org/wiki/Thunder_City", "loaded": true}
+  ],
+  "type_findings": [
+    {"verdict": "UNSUPPORTED",
+     "field": "description",
+     "current": "211 were built, including two prototypes.",
+     "problem": "211 itself is supported by two sources (Wikipedia infobox 'Number built: 211'; Grace's Guide 'Number produced: 211', https://gracesguide.co.uk/Blackburn:_Buccaneer). The 'including two prototypes' tag comes only from the Wikipedia infobox and is contradicted by the same article's pre-production batch, by Grace's Guide ('Pre-production build of 9 prototype NA.39 aircraft' plus a development batch of 14) and by BAE Heritage ('20 NA.39 development aircraft'). There was no licence production, so nothing else needs saying.",
+     "fix": "211 were built."}
+  ],
+  "profile_findings": [],
+  "supported_count": 34,
+  "_notes": "retired_year 1994 settled: the only operators were the UK and South Africa (Wikipedia: 'South Africa was the only country other than the UK to operate the Buccaneer'); the SAAF flew it 'from 1965 to 1991'; the RAF's 'last Buccaneers were withdrawn in March 1994, when 208 Squadron disbanded' (Wikipedia; BAE Heritage and Grace's Guide also give 1994). So the RAF was the last military operator anywhere and 1994 is right. Caveat for the reviewer: ex-RAE/RAF Buccaneers flew as civil aircraft with Thunder City in Cape Town from 1996 (ZU-AVI first flew there 6 May 1996) until the company's flying ended after its 2010 CAA suspension; none is flying now (ZU-AVI and ZU-BCR stored for sale, December 2024). This matches the library's B-29 example, where retired_year is the military retirement despite civil flyers, so no change. number_built 211: Wikipedia and Grace's Guide agree; BAE Heritage gives only a partial breakdown, no conflicting total; keep. Specs (Wikipedia, Spey Mk.101, data from Observer's Book / Aeroguide 30 S Mks 1 and 2; corroborated by Ulster Aviation Society XV361 page and BAE Heritage): 63 ft 5 in = 19.33 m, 44 ft = 13.41 m, 16 ft 3 in = 4.95 m, 580 kn = 1,074 km/h (at 200 ft), 2,000 nmi = 3,704 km (labelled 'Range' by Wikipedia and BAE Heritage, '2300 miles' by Ulster; no source calls it ferry range), 40,000 ft = 12,192 m; all conversions correct. first_flight 1958 (Wikipedia, BAE Heritage 30 April 1958), introduced 1962 (Wikipedia 17 July 1962; Ulster 'between 1962 and 1994'). All other description sentences and all 9 profile sentences supported by their cited pages (RAF Museum object-18946 for role, S.2 RAF 1969, laser designator modification; Wikipedia for Sverdlov, high speed low level, TSR-2 substitute, single designator pod and designating targets for other aircraft, South Africa sole other operator, 208 Squadron March 1994)."
+}

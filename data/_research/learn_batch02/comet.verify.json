@@ -1,0 +1,50 @@
+{
+ "slug": "comet",
+ "pages": [
+  {
+   "url": "https://www.rafmuseum.org.uk/research/collections/de-havilland-comet-1a/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/De_Havilland_Comet",
+   "loaded": true
+  },
+  {
+   "url": "https://www.baesystems.com/heritage/page/de-havilland-dh-106-comet-3-and-4",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "retired_year",
+   "current": "1997",
+   "problem": "1997 is the date of XS235 Canopus's last flight, a Comet 4C 'acquired by the British Ministry of Technology and used for radio, radar and avionics trials' that 'made the last documented production Comet flight' on 14 March 1997 (Wikipedia infobox 'Retired: 14 March 1997 (Comet 4C XS235 Canopus)'). That is a trials airframe's final flight, not an operator withdrawing the type from service. Operator dates on the same page: BOAC retired its Comet 4s in November 1965, RAF 51 and 216 Squadrons 1975, 'other operators continued commercial passenger flights with the Comet until 1981'. No fetched page states the year the last operator (including the MoD trials fleet) withdrew the type, so no single year is supportable. https://en.wikipedia.org/wiki/De_Havilland_Comet",
+   "fix": "OMIT"
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "114 were built, prototypes included, and the last production Comet flight was on 14 March 1997.",
+   "problem": "Wikipedia: XS235 'made the last documented production Comet flight' on 14 March 1997. The source qualifies it as the last documented flight. https://en.wikipedia.org/wiki/De_Havilland_Comet",
+   "fix": "114 were built, prototypes included, and the last documented flight by a production Comet was on 14 March 1997."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "The Comet 4 has pinion fuel tanks on its wings, which the short-range 4B gave up.",
+   "problem": "Wikipedia says it was the short-range Comet 4A (for Capital Airlines) that lacked 'the pinion (outboard wing) fuel tanks of the Comet 4'; of the BEA 4B it says only that it had a longer fuselage 'and a shorter wingspan'. It does not call the 4B short-range or say the 4B dropped the pinion tanks. https://en.wikipedia.org/wiki/De_Havilland_Comet",
+   "fix": "The Comet 4 has pinion fuel tanks on its outer wings, and BEA's Comet 4B has a shorter wingspan."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "body",
+   "sentence": "On 10 January 1954 the first production Comet crashed into the Mediterranean, and another was lost soon after [1].",
+   "problem": "RAF Museum gives the 10 January 1954 crash, then says only that a 'similar incident involving a Comet en route from Rome to Johannesburg' followed; it gives no date or timing for the second loss. https://www.rafmuseum.org.uk/research/collections/de-havilland-comet-1a/",
+   "fix": "On 10 January 1954 the first production Comet crashed into the Mediterranean, and another was lost in a similar accident [1]."
+  }
+ ],
+ "supported_count": 27
+}

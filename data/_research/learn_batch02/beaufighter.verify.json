@@ -1,0 +1,63 @@
+{
+ "slug": "beaufighter",
+ "pages": [
+  {
+   "url": "https://heritage.baesystems.com/page/bristol-type-156-beaufighter",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bristol_Beaufighter",
+   "loaded": false
+  },
+  {
+   "url": "https://wikiwand.com/en/Beaufighter",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196290/boeing-bird-of-prey/",
+   "loaded": true
+  },
+  {
+   "url": "https://ingeniumcanada.org/artifact/bristol-beaufighter-tfx",
+   "loaded": true
+  },
+  {
+   "url": "https://www.rafmuseum.org.uk/documents/collections/74-A-13-Beaufighter-X-RD253.pdf",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "source_name",
+   "current": "BAE Systems Heritage, Bristol Type 156 Beaufighter",
+   "problem": "max_speed_kmh 491, range_km 2253 and ceiling_m 5791 are not BAE figures. BAE's Mk X column gives 323 mph (520 km/h), range '1,500-1,750 miles with wing tanks' and no ceiling. The three values are Ingenium's TF X figures exactly: 'Maximum speed: 490 km/h (305 mph)' (305 mph = 490.8 km/h), 'Range: 2,250 km (1,400 mi)' (1,400 mi = 2,253 km), 'Service ceiling: 5,790 m (19,000 ft)' (19,000 ft = 5,791 m). Dimensions (41 ft 4 in = 12.60 m, 57 ft 10 in = 17.63 m, 15 ft 10 in = 4.83 m) and Hercules XVII appear on both pages. So the set is coherent and TF X-specific, but the cited source is the wrong one. https://ingeniumcanada.org/artifact/bristol-beaufighter-tfx ; https://heritage.baesystems.com/page/bristol-type-156-beaufighter",
+   "fix": "Ingenium (Canada Aviation and Space Museum), Bristol Beaufighter TF.X; source_url https://ingeniumcanada.org/artifact/bristol-beaufighter-tfx"
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "The RAF took it into operational service in July 1940, and with Airborne Interception radar it became a night fighter.",
+   "problem": "July 1940 is delivery, not operations. Wikipedia (via Wikiwand mirror): 'On 27 July 1940, the first five production Beaufighters were delivered to the RAF.' BAE gives Mk IF night fighter service as September 1940, and NMUSAF says the night fighter 'entered service just as' the Blitz began 'in September 1940'. https://wikiwand.com/en/Beaufighter ; https://heritage.baesystems.com/page/bristol-type-156-beaufighter",
+   "fix": "The first production aircraft reached the RAF in July 1940, and with Airborne Interception radar it became a night fighter."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Four 20 mm Hispano cannon sit in the lower nose below the cockpit, and six .303 in Browning machine guns are in the wings.",
+   "problem": "No page puts the cannon in the nose below the cockpit. Wikipedia: 'four forward-firing 20 mm Hispano Mk.III cannons were mounted in the lower fuselage area'; NMUSAF: 'four 20mm Hispano cannon in the fuselage'. The wing guns are confirmed. https://wikiwand.com/en/Beaufighter ; NMUSAF 196290",
+   "fix": "Four 20 mm Hispano cannon sit in the lower fuselage, and six .303 in Browning machine guns are in the wings."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "Portugal used its Beaufighters for maritime patrol until 1949 [3], and many others stayed in front-line service into the 1950s [2].",
+   "problem": "RAF Museum RD253 history: 'The Portuguese used the Beaufighters for maritime patrol duties', but 'By early 1946 the Beaufighters were out of use' through serviceability problems, and they 'were withdrawn from service in 1949' when Esquadrilha B was disbanded. They did not patrol until 1949. The second clause is on Ingenium ('many continued in front-line service into the 1950s'). https://www.rafmuseum.org.uk/documents/collections/74-A-13-Beaufighter-X-RD253.pdf",
+   "fix": "Portugal used its Beaufighters for maritime patrol and withdrew them in 1949 [3], and many others stayed in front-line service into the 1950s [2]."
+  }
+ ],
+ "supported_count": 29,
+ "notes": "(1) number_built 5,928: KEEP. BAE: Bristol 4,804 (including the Weston-super-Mare shadow factory), Fairey 500, Rootes 260, Australia 364 Mk 21 = 5,928; Wikipedia infobox 5,928 with '364 Mk.21s' by DAP; Ingenium 5,562 UK + 365 Australia = 5,927. Sources agree to within one, the count includes Australian production and the description says so. (2) also_built_by 'Fairey Aviation (UK); Rootes (UK); Department of Aircraft Production (Australia)': CORRECT. BAE and Wikipedia both name Fairey and Rootes; Wikipedia names DAP for the Australian aircraft (BAE says 'Government Aircraft Factory', the DAP-run factory, same production). The shadow-factory output (Weston) is counted under Bristol by BAE, so no extra entry is needed. Rootes' site differs (BAE Speke, Wikipedia Blythe Bridge) but no location is in the record. (3) retired_year absent: fine (Wikipedia infobox 1960 is the RAF; Portugal, Turkey, Dominican Republic and Israel also used it, with no last-operator date on any page). (4) en.wikipedia.org was blocked by a permission prompt nobody answered; the Wikiwand mirror of the same article was used instead. (5) Profile citation [1] URL slug reads 'boeing-bird-of-prey', but article 196290 serves the Bristol Beaufighter fact sheet; every [1] claim (September 1940, Mk IV AI radar, 414th to 417th NFS, more than 100 reverse Lend-Lease, Italy and France to the closing days) is supported. Worth fixing the URL slug cosmetically if the real one is known. (6) Description otherwise confirmed: F.37/35 private venture, Beaufort wings and tail, Frise led the team, R2052 unarmed 17 July 1939, TF Mk X May 1943, TT Mk 10 last RAF flight 12 May 1960 (RD761, Seletar), Merlin XX on the Mk II, 18 in torpedo."
+}

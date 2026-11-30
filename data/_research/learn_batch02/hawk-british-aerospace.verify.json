@@ -1,0 +1,33 @@
+{
+  "slug": "hawk-british-aerospace",
+  "pages": [
+    {"url": "https://www.nms.ac.uk/redarrowshawk", "loaded": true},
+    {"url": "https://en.wikipedia.org/wiki/BAE_Systems_Hawk", "loaded": true},
+    {"url": "https://www.raf.mod.uk/aircraft/hawk-t1/", "loaded": true},
+    {"url": "https://www.rafmuseum.org.uk/news/new-raf-museum-aircraft-to-make-first-appearance-at-cosford/", "loaded": true},
+    {"url": "https://www.defenseadvancement.com/projects/hawk-t1-advanced-jet-trainer-aircraft/", "loaded": true},
+    {"url": "https://armyrecognition.com/military-products/air/other/trainer-aircraft/hawk", "loaded": true},
+    {"url": "https://en.wikipedia.org/wiki/BAE_Hawk_200", "loaded": false}
+  ],
+  "type_findings": [
+    {"verdict": "UNSUPPORTED",
+     "field": "description",
+     "current": "Valmet built Finland's Hawks under licence, Hindustan Aeronautics builds them in India, and more than 900 have been sold.",
+     "problem": "No page gives 900. National Museums Scotland: 'More than 1,000 Hawks have been sold worldwide' (https://www.nms.ac.uk/redarrowshawk); Wikipedia: 'over 1000 Hawks sold to 18 operators around the world' and 'as of July 2012, they had sold nearly 1000 Hawks' (https://en.wikipedia.org/wiki/BAE_Systems_Hawk). 'More than 900' is technically true but understates the sourced figure and matches no source. Also, Wikipedia's Hawk 51 entry says the first four of Finland's 50 were built by British Aerospace and the rest assembled in Finland, so 'Finland's Hawks' needs 'most of'.",
+     "fix": "Valmet built most of Finland's Hawks under licence, Hindustan Aeronautics builds them in India, and more than 1,000 have been sold."},
+    {"verdict": "UNVERIFIABLE",
+     "field": "range_km",
+     "current": "2519",
+     "problem": "1,565 mi x 1.609344 = 2,518.7, so the conversion is right, and NMS lists 'Range: 1,565 miles (2,520 km)' for its T.1A. But the figure is not shown to be a normal range for the T1A: defenseadvancement.com gives the same 2,520 km for the Hawk T1 as 'Ferry range of 2,520 km'; Wikipedia's spec block lists 'Range: 2,520 km' beside an 'Adour Mk. 951 turbofan with FADEC' engine (the Hawk 120/128 engine, not the T1's), so it is not a coherent T1A set; armyrecognition gives '2,520 km maximum' with no variant. The museum figure is most likely a drop-tank ferry figure copied from generic Hawk data.",
+     "fix": "OMIT"}
+  ],
+  "profile_findings": [
+    {"verdict": "OVERSTATED",
+     "where": "summary",
+     "sentence": "In 1964 the Royal Air Force set out a requirement for a new fast jet trainer, and the SEPECAT Jaguar soon proved too complex for the job [2].",
+     "problem": "Wikipedia says the 1964 requirement (AST 362) was first meant to be met by the Jaguar, which was judged too complex for fast-jet training; it gives no timing, so 'soon proved' adds a claim the page does not make.",
+     "fix": "In 1964 the Royal Air Force set out a requirement for a new fast jet trainer, but the SEPECAT Jaguar, first meant to fill it, was judged too complex for the job [2]."}
+  ],
+  "supported_count": 25,
+  "_notes": "max_speed_kmh 1027: NMS T.1A 'Top speed: 638 mph (1,028 kph)'; 638 x 1.609344 = 1,026.8, so 1027 is correct. crew '2' supported (NMS; RAF 'two-seat'). first_flight 1974 (Wikipedia XX154 21 August 1974; NMS) and introduced 1976 (Wikipedia April 1976; RAF; RAF Museum; NMS). retired_year correctly absent: Wikipedia infobox 'In service'; RAF says Red Arrows keep the Hawk to the end of the 2029 display season. number_built correctly absent. Other description sentences (1968 start, Ralph Hooper, HS.1182 October 1971, Hawk 100/200, T-45, Brough 2020, T1 retirements by 31 March 2022, low wing, tandem cockpits, Adour, centreline gun pod, T1A smoke fairing with diesel and dye) all supported by Wikipedia/NMS. Profile body sentences all supported (RAF Museum: entered RAF service 1976; selected in 1979 to replace the Gnat for the Red Arrows; Wikipedia: US Navy 1981, HAL Hawk 132 14 August 2008, nearly 1,000 sold by July 2012)."
+}

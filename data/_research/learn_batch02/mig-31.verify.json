@@ -1,0 +1,37 @@
+{
+ "slug": "mig-31",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31#Specifications_(MiG-31)",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2015/July%202015/0715russia.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airforce-technology.com/projects/mig-31/",
+   "loaded": true
+  },
+  {
+   "url": "https://aerospaceweb.org/aircraft/fighter/mig31/",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "ceiling_m",
+   "current": 25000,
+   "problem": "Wikipedia's 25,000 m '+' is footnoted to a separate csef.ru article on combat altitudes, not to the block's main refs, so it is outside the source set. airforce-technology: 'Service ceiling: 20,600m'; aerospaceweb: 'Service Ceiling: 67,600 ft (20,600 m)' (67,600 x 0.3048 = 20,604 m).",
+   "fix": 20600
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 35,
+ "notes": "introduced_year 1981: Wikipedia ('entered operational service with the Soviet Air Defence Forces (PVO) in 1981'; infobox 6 May 1981) and Air Force Magazine 2015 ('Delivered: February 1981-94') agree; airforce-technology (1982) and aerospaceweb (1983) differ, but 1981 has two sources. number_built correctly omitted (Wikipedia infobox 519 vs production text 519+101+69; airforce-technology '500'). retired_year correctly absent (in Russian service). All description and profile sentences supported by Wikipedia or Air Force Magazine 2015 as cited."
+}

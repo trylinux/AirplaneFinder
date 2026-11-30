@@ -1,0 +1,28 @@
+{
+ "slug": "ju-52",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195965/junkers-ju-52/",
+   "loaded": true
+  },
+  {
+   "url": "https://si.edu/object/junkers-ju52%3Anasm_A19880044000",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Junkers_Ju_52",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Junkers engineer Ernst Zindel designed the Ju 52, and the single-engined original first flew on 11 September 1930.",
+   "problem": "Day is disputed. SI (si.edu NASM A19880044000) gives 11 September 1930; Wikipedia gives \"13 October 1930 (Ju 52/1m)\" in the infobox and body, and \"First flight: 3 September 1930\" in its variant list. All agree on 1930. first_flight_year 1930 itself is SUPPORTED as the type's (Ju 52/1m) first flight by SI and WP; NMUSAF's \"maiden flight was in April 1931\" refers to the trimotor, for which WP gives 7 March 1932, so no trimotor date should be published.",
+   "fix": "Junkers engineer Ernst Zindel designed the Ju 52, and the single-engined original first flew in 1930."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 38
+}

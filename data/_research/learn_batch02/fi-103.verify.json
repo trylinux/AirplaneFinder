@@ -1,0 +1,60 @@
+{
+ "slug": "fi-103",
+ "pages": [
+  {
+   "url": "https://pimaair.org/designation/v-1",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/V-1_flying_bomb",
+   "loaded": false
+  },
+  {
+   "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/V-1_flying_bomb",
+   "loaded": true
+  },
+  {
+   "url": "https://collections.rafmuseum.org.uk/collection/object/object-30960",
+   "loaded": true
+  },
+  {
+   "url": "https://www.awm.gov.au/collection/C110882",
+   "loaded": true
+  },
+  {
+   "url": "https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/2016-154/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.iwm.org.uk/history/the-terrifying-german-revenge-weapons-of-the-second-world-war",
+   "loaded": true
+  },
+  {
+   "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/fieseler-fi-103-v1",
+   "loaded": true
+  },
+  {
+   "url": "https://historynet.com/piloted-v-1-flying-bomb-restored/",
+   "loaded": true
+  },
+  {
+   "url": "https://silverhawkauthor.com/?p=51410",
+   "loaded": true
+  },
+  {
+   "url": "https://britannica.com/EBchecked/topic/621148/V-1-missile",
+   "loaded": true
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "WRONG",
+   "where": "body",
+   "sentence": "Of the 9,251 fired against England, 4,261 were destroyed by anti-aircraft fire [2], and fast RAF fighters shot down or tipped over others [4].",
+   "problem": "AWM [2] does say \"9,251 were fired against England of which 4,261 were destroyed by anti-aircraft fire\", but IWM [4] (already cited) puts guns at \"over 1,800 V1s\" with \"Similar numbers ... downed by fighter aircraft and 200 ... by barrage balloons\" (https://www.iwm.org.uk/history/the-terrifying-german-revenge-weapons-of-the-second-world-war). The 4,261 is the all-defences total; crediting it to guns and then adding fighter kills on top double counts.",
+   "fix": "Of the 9,251 fired against England, 4,261 were destroyed [2]. Anti-aircraft guns shot down over 1,800, and fast RAF fighters downed a similar number [4]."
+  }
+ ],
+ "supported_count": 33
+}
