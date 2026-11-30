@@ -100,8 +100,11 @@ work. An alias must satisfy its target type's scope too.
 
 - **707 → Boeing:** keeps out Avro 707 delta research aircraft (3).
 - **727 → Boeing:** a bare number, same precedent as the 737 and 747.
-- **F-8 → Vought:** keeps out 11 Gloster Meteor F.8s recorded as model "F-8".
-  See Data defects. The single LTV row is reached through an alias scoped to LTV.
+- **F-8 → `Vought|LTV`:** keeps out 11 Gloster Meteor F.8s recorded as model
+  "F-8". See Data defects. LTV is Vought after the 1961 merger. The batch
+  first tried an alias scoped to LTV, but it reached nothing, because an alias
+  must also satisfy its target's scope. The scope was changed on production
+  on 30 Nov 2026.
 
 **Left unscoped:**
 
