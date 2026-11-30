@@ -3550,8 +3550,11 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
     normalizing to the same string.
     """
     base = _type_slug(model, variant)
-    if base and (scope or "").strip():
-        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', scope.lower()).strip('-')}"
+    # A "|" scope lists alternative builders; the first one names the slug
+    # ("buccaneer-blackburn", not "buccaneer-blackburn-hawker-siddeley").
+    first = (scope or "").split("|")[0].strip()
+    if base and first:
+        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', first.lower()).strip('-')}"
     if not base:
         return None
     candidate, n = base, 1

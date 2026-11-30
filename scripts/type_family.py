@@ -58,13 +58,15 @@ def match_key(model, variant=None):
 
 def scope_matches(scope, manufacturer):
     """Must agree with manufacturer_matches() in models.py."""
-    scope_key = _NOISE.sub("", (scope or "").upper())
-    if not scope_key:
+    # Must agree with models.manufacturer_matches(), "|" alternatives included.
+    parts = [_NOISE.sub("", p.upper()) for p in (scope or "").split("|")]
+    parts = [p for p in parts if p]
+    if not parts:
         return True
     mfr_key = _NOISE.sub("", (manufacturer or "").upper())
     if not mfr_key:
         return False
-    return mfr_key.startswith(scope_key) or scope_key.startswith(mfr_key)
+    return any(mfr_key.startswith(p) or p.startswith(mfr_key) for p in parts)
 
 
 def build_index(types):

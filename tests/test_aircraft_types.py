@@ -491,6 +491,15 @@ def test_seed_records_declare_which_variant_their_figures_describe(admin_client)
     ("Northrop", "Slingsby", False),
     ("Grumman", None, False),            # unknown builder can't be proven right
     ("Grumman", "", False),
+    # "|" lists alternative builders: a firm renamed mid-production.
+    ("Blackburn|Hawker Siddeley", "Blackburn", True),
+    ("Blackburn|Hawker Siddeley", "Hawker Siddeley", True),
+    ("Blackburn|Hawker Siddeley", "Buzzman", False),
+    ("British Aerospace|BAE", "BAE Systems", True),
+    ("British Aerospace|BAE", "BAe", True),
+    ("British Aerospace|BAE", "Pilcher", False),
+    ("Blackburn| ", "Anyone", False),    # an empty alternative is not "unscoped"
+    ("|", "Anyone", True),               # ...but a scope of nothing at all is
 ])
 def test_manufacturer_matches(scope, manufacturer, expected):
     assert manufacturer_matches(scope, manufacturer) is expected
@@ -669,3 +678,17 @@ def test_batch_files_use_schema_enum_values():
             for field, allowed in _TYPE_ENUM_FIELDS.items():
                 v = rec.get(field)
                 assert v in (None, "") or v in allowed, (path, rec.get("model"), field, v)
+
+
+def test_multi_builder_scope_resolves_and_slugs_by_first_builder(admin_client, make_aircraft):
+    """Buccaneer: Blackburn and Hawker Siddeley built it, a Buzzman
+    ultralight shares the name. One record covers the first two only."""
+    from models import AircraftType
+    r = admin_client.post("/api/v1/aircraft-types", json={
+        "model": "Buccaneer", "display_name": "Blackburn Buccaneer", "description": "Strike jet.",
+        "manufacturer_scope": "Blackburn|Hawker Siddeley"})
+    assert r.status_code == 201, r.get_json()
+    assert r.get_json()["slug"] == "buccaneer-blackburn"
+    for mfr, expected in (("Blackburn", True), ("Hawker Siddeley", True), ("Buzzman", False)):
+        got = AircraftType.resolve_for("Buccaneer", "S.2B", mfr)
+        assert (got is not None) is expected, mfr
