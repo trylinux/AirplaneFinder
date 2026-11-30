@@ -1,0 +1,57 @@
+{
+ "slug": "me-163",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196267/messerschmitt-bf-109/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.si.edu/object/messerschmitt-me-163b-1a-komet:nasm_A19530072000",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_163_Komet",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "height_m",
+   "current": "2.76",
+   "problem": "NMUSAF Me 163B fact sheet (https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196267/messerschmitt-bf-109/) gives \"Height: About 9 ft (on takeoff dolly)\". 9 ft x 0.3048 = 2.74 m, not 2.76, and the figure is approximate and measured on the jettisonable take-off trolley, i.e. it includes ground equipment the aircraft drops after take-off, so it is not the airframe's height. WP gives 2.5 m (8 ft 2 in) from a different source set, which cannot be mixed into the NMUSAF set. SI gives unlabelled dimensions only.",
+   "fix": "OMIT"
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "The prototype first flew on 1 September 1941, and on 2 October 1941 the Me 163 V1 set a world speed record of 1,004.5 km/h.",
+   "problem": "First-flight day conflicts: WP \"On 1 September 1941, the prototype performed its maiden flight\"; SI says V1 flight testing began in spring 1941 with unpowered flights. Record airframe conflicts: SI says Me 163 V1; WP says \"By 2 October 1941, Me 163A V4\" and notes some publications credit V3. Date and 1,004.5 km/h agree. first_flight_year 1941 is SUPPORTED.",
+   "fix": "The prototype first flew in 1941, and on 2 October 1941 an Me 163A prototype set a world speed record of 1,004.5 km/h."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Its only operational unit, JG 400 at Brandis near Leipzig, made its first interception of Allied bombers on 16 August 1944 without success.",
+   "problem": "No page says JG 400 was the only operational unit; WP also describes EK 16, which \"received their first B-series armed Komets in January 1944, and was ready for action by May while at Bad Zwischenahn.\" Brandis, 16 August 1944 and the failed interception are supported (SI, WP).",
+   "fix": "JG 400, based at Brandis near Leipzig, made its first interception of Allied bombers on 16 August 1944 without success."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "Before it became a fighter, the Me 163 V1 set a new world speed record of 1,004.5 km/h on 2 October 1941 [2].",
+   "problem": "SI [2] says V1, but WP [3] says \"Me 163A V4\" (some publications V3). Brief: where sources disagree, leave the detail out.",
+   "fix": "Before it became a fighter, an Me 163A prototype set a new world speed record of 1,004.5 km/h on 2 October 1941 [2]."
+  },
+  {
+   "verdict": "WRONG",
+   "where": "body",
+   "sentence": "Britain flew one captured Komet, VF241, but never under power [3].",
+   "problem": "WP [3]: \"only one, VF241, was test flown (unpowered)\", but also \"On around 17 May 1945, he [Eric Brown] flew an Me 163B at Husum with the help of a cooperative German ground crew\", a powered flight made unofficially. \"Never under power\" is contradicted.",
+   "fix": "Of the Komets Britain captured, only VF241 was officially test flown, and only without power [3]."
+  }
+ ],
+ "supported_count": 33
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "j-35",
+  "pages": [
+    {"url": "https://www.saab.com/markets/brazil/stories/2015/saab-35-draken", "loaded": true},
+    {"url": "https://en.wikipedia.org/wiki/Saab_35_Draken", "loaded": true},
+    {"url": "https://aerospaceweb.org/aircraft/fighter/draken", "loaded": true},
+    {"url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2011/December%202011/1211classics.pdf", "loaded": true},
+    {"url": "https://pimaair.org/museum-aircraft/saab-35-draken/", "loaded": true},
+    {"url": "https://flygmuseum.engelholm.se/se-och-gora/utstallningen/texter-till-qr-koder/aircraft-j35-draken.html", "loaded": true},
+    {"url": "https://en.wikipedia.org/wiki/National_Test_Pilot_School", "loaded": false}
+  ],
+  "type_findings": [
+    {"verdict": "OVERSTATED",
+     "field": "description",
+     "current": "Denmark retired them in 1993, Sweden in 1998 or 1999 by differing accounts, Finland in 2000 and Austria in 2005, but ex-Danish Drakens still train test pilots in the United States.",
+     "problem": "The retirement years are all supported (Wikipedia: Denmark 1993, Sweden December 1999, Finland 2000, Austria 2005; Saab: 'On 8 December 1998, the Draken was retired'). The present-tense test-pilot claim is not safe in 2026. Saab (2015) says 'Draken continues to be used in the USA for training test pilots', but Wikipedia says the six ex-Danish NTPS Drakens 'were retired in 2009' and only that 'A small number of Drakens are still with civilian owners mainly in the United States'. https://en.wikipedia.org/wiki/Saab_35_Draken",
+     "fix": "Denmark retired them in 1993, Sweden in 1998 or 1999 by differing accounts, Finland in 2000 and Austria in 2005. Ex-Danish Drakens went on to train test pilots in the United States, and a few remain with civilian owners there."}
+  ],
+  "profile_findings": [],
+  "supported_count": 32,
+  "_notes": "Spec block (aerospaceweb, header 'Data below for J35J'): 50.33 ft = 15.34 m, 30.83 ft = 9.40 m, 12.75 ft = 3.89 m, 1,320 mph = 2,124 km/h, 700 nmi = 1,296 km, 65,000 ft = 19,812 m, engine 'one Volvo Flygmotor RM6C'; all conversions correct and all from one J35J block. Range: aerospaceweb lists 'Range typical: 700 nm (1,300 km)' separately from 'ferry: 1,755 nm (3,250 km)'; the ferry figure matches Wikipedia's 2,750-3,250 km drop-tank figures and Air and Space Forces' 'max range 2,020 mi' (3,251 km), so 1,296 km is the normal (typical, internal fuel) range, not a ferry figure or a combat radius. Accepted. first_flight 1955 (Wikipedia, Saab, A&SF), introduced 1960 (Wikipedia 8 March 1960, aerospaceweb, Engelholm). number_built correctly omitted: Saab 611, Wikipedia 651, A&SF and Engelholm 644, aerospaceweb 'about 600'; 'More than 600' is supported by all. retired_year correctly omitted (civil use continues in the US; Austria's 2005 was the last military retirement). Profile: all 10 sentences supported by their cited pages."
+}

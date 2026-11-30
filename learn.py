@@ -23,7 +23,7 @@ markers into links, so stored text can never inject markup.
 import re
 import unicodedata
 
-from flask import abort, jsonify, render_template, request
+from flask import abort, jsonify, make_response, render_template, request
 from flask_login import current_user, login_required
 from markupsafe import Markup, escape
 
@@ -590,8 +590,16 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
     app.add_template_filter(excerpt, "excerpt")
     app.add_template_global(published_history_types, "published_history_types")
 
-    def _type_or_404(slug):
-        return AircraftType.query.filter_by(slug=slug, is_published=True).first_or_404()
+    def _type_or_404(slug, *, include_unpublished=False):
+        q = AircraftType.query.filter_by(slug=slug)
+        if not include_unpublished:
+            q = q.filter_by(is_published=True)
+        return q.first_or_404()
+
+    def _private_preview(response):
+        response = make_response(response)
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
 
     def _type_keys(t):
         keys = {t.match_key}
@@ -648,9 +656,10 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
 
     @app.route("/learn/<slug>")
     def learn_detail(slug):
-        t = _type_or_404(slug)
+        staff = caller_is_staff()
+        t = _type_or_404(slug, include_unpublished=staff)
         h = t.history
-        if h is None or (not h.is_published and not caller_is_staff()):
+        if h is None or (not h.is_published and not staff):
             abort(404)
         airframe_count = len(type_airframe_ids([t]).get(t.id, []))
         # Unique anchors even if two headings slugify alike ("Service" / "Service!").
@@ -675,7 +684,7 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
         museums = museums_for_airframes(type_airframe_ids([t]).get(t.id, []))[:6] \
             if museums_for_airframes else []
         alt = sorted({a.designation for a in t.aliases} - {t.designation})
-        return render_template(
+        response = render_template(
             "learn_detail.html", t=t, h=h, anchors=anchors, lede=lede, bodies=bodies,
             wiki=wikipedia_link(t, h.citations),
             airframe_count=airframe_count, facts=_facts_for_type(t),
@@ -683,6 +692,7 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
             alt_designations=alt,
             record_sources=list(h.citations), batch_sources=[],
         )
+        return _private_preview(response) if not (t.is_published and h.is_published) else response
 
     @app.route("/learn/<slug>/edit")
     @login_required
@@ -690,13 +700,15 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
         """The profile editor. Any signed-in user can open it; saving goes
         through PUT /api/v1/learn/<slug>, which needs edit rights (manager
         and up), so the page is read-only for everyone else."""
-        t = _type_or_404(slug)
-        h = t.history
         can_edit = bool(current_user.is_manager)
+        t = _type_or_404(slug, include_unpublished=can_edit)
+        h = t.history
         if h is not None and not h.is_published and not can_edit:
             abort(404)     # drafts stay invisible to accounts that cannot edit them
-        return render_template("learn_edit.html", t=t, h=h, can_edit=can_edit,
-                               airframe_count=len(type_airframe_ids([t]).get(t.id, [])))
+        return _private_preview(render_template(
+            "learn_edit.html", t=t, h=h, can_edit=can_edit,
+            airframe_count=len(type_airframe_ids([t]).get(t.id, [])),
+        ))
 
     # ── API ──
 
@@ -724,13 +736,15 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
 
     @app.route("/api/v1/learn/<slug>")
     def api_learn_get(slug):
-        t = _type_or_404(slug)
+        staff = caller_is_staff()
+        t = _type_or_404(slug, include_unpublished=staff)
         h = t.history
-        if h is None or (not h.is_published and not caller_is_staff()):
+        if h is None or (not h.is_published and not staff):
             return jsonify({"error": f"No history for '{slug}'."}), 404
         d = h.to_dict()
         d["facts"] = facts_dicts(_facts_for_type(t))
-        return jsonify(d)
+        response = jsonify(d)
+        return _private_preview(response) if not (t.is_published and h.is_published) else response
 
     @app.route("/api/v1/learn/<slug>", methods=["PUT"])
     @api_auth_required("readwrite")
@@ -741,10 +755,13 @@ def register_learn(app, api_auth_required, get_user, increment_contribution, cal
         sections and citations together is what keeps the [n] markers and
         the citation list numbered consistently.
         """
-        t = _type_or_404(slug)
+        # The readwrite decorator already requires a manager-or-higher account.
+        t = _type_or_404(slug, include_unpublished=True)
         clean, errors = validate_history(request.get_json(silent=True), cite.SourceResolver())
         if errors:
             return jsonify({"error": errors[0], "errors": errors}), 400
+        if not t.is_published and clean["status"] == "published":
+            return jsonify({"error": "Publish the aircraft type before publishing its history."}), 409
         if request.args.get("dry_run", "").lower() in ("1", "true", "yes"):
             words = len(clean["summary"].split()) + sum(len(s["body"].split()) for s in clean["sections"])
             return jsonify({"dry_run": True, "valid": True, "exists": t.history is not None,

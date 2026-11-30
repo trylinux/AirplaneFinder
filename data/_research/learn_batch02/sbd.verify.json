@@ -1,0 +1,78 @@
+{
+ "slug": "sbd",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196307/douglas-a-24/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/s/sbd-dauntless-buno-2106.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspaceforces.com/article/1210bombers/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+   "loaded": true
+  },
+  {
+   "url": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-first-douglas-sbd-dauntless-delivered-to-the-u-s-navy.html",
+   "loaded": true
+  },
+  {
+   "url": "https://defenceaviation.com/history-of-the-mexican-air-force-1945-2012",
+   "loaded": true
+  },
+  {
+   "url": "https://www.aerovintage.com/the-tallmantz-a-24b/",
+   "loaded": true
+  },
+  {
+   "url": "https://warbirdregistry.org/sbdregistry/a24-4254682.html",
+   "loaded": true
+  },
+  {
+   "url": "https://latinairforces.blogspot.com/2008/01/mexico-chile-two-latin-american.html",
+   "loaded": true
+  },
+  {
+   "url": "https://generalaviationnews.com/2026/08/27/the-last-hurrah-for-the-a-24/",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "The Army Air Forces bought it as the A-24 Banshee, which went without the carrier tail hook, but withdrew it from combat after heavy losses off New Guinea in 1942.",
+   "problem": "Only the early A-24s were withdrawn. NMUSAF: \"The more powerful A-24B was used later against the Japanese forces in the Gilbert Islands.\" Wikipedia: the 531st Fighter Squadron flew A-24Bs from Makin \"From December 1943 until March 1944\". https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196307/douglas-a-24/",
+   "fix": "The Army Air Forces bought it as the A-24 Banshee, which went without the carrier tail hook, but withdrew the early A-24s from combat after heavy losses off New Guinea in 1942."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "summary",
+   "sentence": "At Midway in June 1942, SBDs sank three Japanese carriers within minutes and damaged a fourth so badly that it sank the next day [2].",
+   "problem": "NNAM [2] does not say the damage alone sank it: \"In a matter of minutes SBDs sank three Japanese carriers and heavily damaged a fourth that was attacked again and sunk the following day.\"",
+   "fix": "At Midway in June 1942, SBDs sank three Japanese carriers within minutes and heavily damaged a fourth, which was attacked again and sank the following day [2]."
+  },
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "In the Navy the SBD was nominally replaced by the SB2C Helldiver in 1944, yet the two fought side by side until the war ended [4].",
+   "problem": "Wikipedia [4] says \"By 1944, the U.S. Navy began replacing the SBD with the more powerful SB2C Helldiver\", that the Battle of the Philippine Sea (June 1944) \"was the last major engagement of the carrier-borne SBDs\", and that \"Marine squadrons continued to fly SBDs until the end of the war.\" Neither 'nominally' nor the two fighting 'side by side until the war ended' is on the page.",
+   "fix": "The Navy began replacing the SBD with the SB2C Helldiver in 1944, and the Philippine Sea was the last major action for carrier-based SBDs, but Marine squadrons flew them until the war ended [4]."
+  }
+ ],
+ "supported_count": 34,
+ "notes": [
+  "Settled (1): retired_year 1959. The only page that states the year is the Wikipedia infobox ('Retired 1959 (Mexico)', no citation). It is corroborated in substance by defenceaviation.com: Mexico received A-24Bs in the war and in 1947, 'only a very few F-47D's and A-24B's were only operational' in the 1950s, in 1956 the FAM tried to 'bring back some aircraft into service such as the A-24B', and in 1958 T-28s were bought 'to replace some older aircraft like the A-24B'. No later military operator found: French Navy Dauntlesses last saw combat in Indochina in 1947 (Wikipedia); USAF F-24s served 'until 1950' (Air and Space Forces); no retirement date found for Chile or the Moroccan Desert Police, and nothing suggests either outlasted Mexico. Verdict: keep 1959, Mexico as last operator, with the caveat that it rests on an uncited infobox plus consistent secondary evidence.",
+  "Spec block (A-24, NMUSAF technical notes) checks line for line: Wright R-1820-52 of 1,000 hp; crew two; 250 mph = 402.3 km/h; range '950 miles with 1,200 lbs. of bombs' = 1,528.9 km (a range with load, not a ferry range or radius); ceiling 26,000 ft = 7,924.8 m; span 41 ft 6 in = 12.65 m; length 33 ft = 10.06 m; height 12 ft 11 in = 3.94 m. Note the -52 is the A-24/SBD-3 engine; the A-24B had the R-1820-60, so the block must stay labelled A-24.",
+  "number_built 5,936 (Wikipedia infobox and production section; the same article also says 'the 5,937 Dauntlesses built' in the A-24 section). The one-aircraft discrepancy is not material; the description correctly says Army A-24s are included and there was no licence production.",
+  "first_flight_year 1940 (1 May 1940) and introduced_year 1940 confirmed by Wikipedia and Vintage Aviation News ('first flown on May 1, 1940'; 'on September 6, 1940, the United States Navy received its first Douglas SBD Dauntless').",
+  "Profile body Buna date: NMUSAF [1] says 'On July 26, 1942, seven A-24s attacked a convoy off Buna, but only one survived', so the profile sentence is supported as cited, although Wikipedia gives 29 July 1942."
+ ]
+}

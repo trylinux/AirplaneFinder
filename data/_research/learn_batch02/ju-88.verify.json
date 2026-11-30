@@ -1,0 +1,57 @@
+{
+ "slug": "ju-88",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196268/junkers-ju-88d-1trop/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.rafmuseum.org.uk/documents/collections/78-AF-953_Junkers_Ju88_R1.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Junkers_Ju_88",
+   "loaded": true
+  },
+  {
+   "url": "https://cdn.aviation-safety.net/wikibase/166473",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_aircraft_of_Spain_in_World_War_II",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "retired_year",
+   "current": "1951",
+   "problem": "1951 rests only on the WP infobox line \"Retired: 1945 (Luftwaffe) 1951 (France)\" (no footnote, no body text). France was not the last operator: WP Operators lists \"Spanish Air Force bought ten aircraft and put into service another 15 interned during the war\", and Aviation Safety Network records a Junkers Ju 88A-4 of the Ejército del Aire in an accident on Saturday 5 January 1952 (https://cdn.aviation-safety.net/wikibase/166473). Spain's end date is not established by any page fetched, so the last operator's year is unknown.",
+   "fix": "OMIT"
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Luftwaffe use ended in 1945, and France flew captured examples until 1951.",
+   "problem": "The 1951 end date is infobox-only and not the last operator's (Spanish Air Force Ju 88A-4 accident 5 January 1952, ASN). WP Operators: French Air Force flew aircraft \"captured in Toulouse repair depot\" and the French Navy \"(Postwar)\"; Spain also operated the type.",
+   "fix": "Luftwaffe use ended in 1945, and France and Spain kept examples in service after the war."
+  },
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "W. H. Evers and the American engineer Alfred Gassner led the design, and it first flew on 21 December 1936.",
+   "problem": "WP: \"The detailed design work was performed by Junkers chief designer Ernst Zindel. He was assisted by Wilhelm Heinrich Evers and an American engineer Alfred Gassner.\" Evers and Gassner assisted; they did not lead. First flight 21 December 1936 is supported (NMUSAF, WP).",
+   "fix": "Chief designer Ernst Zindel led the detailed design, assisted by W. H. Evers and the American engineer Alfred Gassner, and it first flew on 21 December 1936."
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Only two complete aircraft exist, both flown into British hands by defecting crews.",
+   "problem": "WP says \"Only two complete aircraft exist\" but itself describes intact recoveries; the RAF Museum R-1 history (https://www.rafmuseum.org.uk/documents/collections/78-AF-953_Junkers_Ju88_R1.pdf) says \"The only other complete original aircraft are:\" and lists seven more, e.g. \"Ju88A-1 W/Nr 0880119 U4+TK Virtually intact; Ex Norwegian Lake\", A-4 at Sinsheim, A-5 and G-1 in Berlin. Sources conflict; the defector part (Romanian D-1 to Cyprus, R-1 to Scotland) is supported.",
+   "fix": "Two survivors were flown into British hands by defecting crews, and others have been recovered from lakes and crash sites."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 34
+}

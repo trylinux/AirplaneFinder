@@ -1,0 +1,33 @@
+{
+ "slug": "c-119",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197556/fairchild-c-119j-flying-boxcar/",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2008/December%202008/1208classics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar#Specifications_(C-119C)",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Fairchild developed the C-119 Flying Boxcar from its wartime C-82 Packet to carry cargo, troops, stretchers and vehicles and to drop them by parachute.",
+   "problem": "Wikipedia: \"designed to carry cargo, personnel, litter patients, and mechanized equipment, and to drop cargo and troops by parachute.\" 'drop them' takes in stretchers and vehicles too. https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar",
+   "fix": "Fairchild developed the C-119 Flying Boxcar from its wartime C-82 Packet to carry cargo, troops, stretchers and vehicles, and to drop cargo and troops by parachute."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 35,
+ "notes": "Spec block checked against the article's wikitext, heading '==Specifications (C-119C)==', ref Jane's 1951-52: crew 5; 2 x P&W R-4360-20W; 86 ft 6 in = 26.37 m; 109 ft 3 in = 33.30 m; 26 ft 6 in = 8.08 m; 281 mph (at 18,000 ft) = 452.2 km/h; range 1,770 mi with 5,500 lb cargo = 2,848.5 km (2849 OK; a true range, not ferry/combat); ceiling 23,900 ft = 7,284.7 m (7285 OK). All correct and one coherent source. first_flight 1947 (Wikipedia 17 Nov 1947; NMUSAF and AFM 1947), introduced 1949 (Dec 1949 C-119B deliveries). number_built and retired_year omitted: right (built 1,150 AFM vs 1,183 Wikipedia; last operator Taiwan 1995 infobox vs 1997 text). Note: the NMUSAF C-119J sheet's own specs are for an R-3350 aircraft, so not usable for the C-119C block."
+}

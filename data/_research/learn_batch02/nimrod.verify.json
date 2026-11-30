@@ -1,0 +1,29 @@
+{
+ "slug": "nimrod",
+ "pages": [
+  {
+   "url": "https://www.baesystems.com/heritage/page/hawker-siddeley-nimrod",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod",
+   "loaded": true
+  },
+  {
+   "url": "https://collections.rafmuseum.org.uk/collection/object/object-423592/",
+   "loaded": true
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "body",
+   "sentence": "The R1s flew on with No. 51 Squadron from RAF Waddington until 28 June 2011 [1].",
+   "problem": "Citation [1] (RAF Museum object page) ties the date only to its own airframe XV249: 'XV249 selected as a replacement and, after conversion, flew with No. 51 Squadron from RAF Waddington' ... 'remaining operational until its withdrawal from squadron service on 28 June 2011.' It says nothing about the R1 fleet's end. Wikipedia [2] does support the fleet claim: 'The Nimrod R1 was based initially at RAF Wyton ... and later at RAF Waddington ... flown by 51 Sqn' and 'The last flight of the type was on 28 June 2011 from RAF Waddington'. https://collections.rafmuseum.org.uk/collection/object/object-423592/ ; https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod",
+   "fix": "The R1s flew on with No. 51 Squadron from RAF Waddington until 28 June 2011 [1][2]."
+  }
+ ],
+ "supported_count": 31,
+ "_notes": "retired_year 2011 is correct: the RAF was the sole operator (WP primary_user RAF, no other users); WP infobox 'retired = 28 June 2011', 'All Nimrod variants had been retired by mid-2011', 'The last flight of the type was on 28 June 2011 from RAF Waddington'; BAE 'The last R1 flight was on 28 June 2011'; RAF Museum XV249 withdrawn 28 June 2011. MRA4 never entered service (cancelled 19 October 2010, BAE). first_flight 1967 (BAE and WP 23 May 1967); introduced 1969 (BAE XV230 delivered October 1969; WP infobox 2 October 1969, entered squadron service at St Mawgan October 1969). number_built 51 (BAE 'two prototypes and 49 production aircraft'; WP '49 (+2 prototypes)'), and the description states the split. Spec block, all from BAE MR.2 table: crew 'up to 13', four Spey 12,160 lbst, span 114 ft 10 in = 35.001 m -> 35.0, 580 mph x 1.609344 = 933.4 -> 933. Range correctly omitted (BAE band 5,200-5,750 miles; WP labels 4,501-5,001 nmi as ferry range). Length, height, ceiling correctly omitted (not in BAE table). Description: all sentences supported (ASR 381 of 4 June 1964 for aging Shackleton; extensive modification of Comet 4; prototypes from unsold Comet 4C airframes at Chester; 23 May 1967; 46 ordered; October 1969; WP 'first jet-powered MPA to enter service'; ASW and SAR roles; 35 to MR2 with Searchwater; R1 SIGINT; 49+2; MR2 withdrawn end March 2010; MRA4 cancelled 19 October 2010; pannier lower fuselage; internal weapons bay; Avons replaced by Speys; MAD boom absent on R1; ESM sensors in bulky tail fairing). Profile: other 7 sentences supported (WP fatigue limits on Shackleton fleet; RAF Museum Comet derivation, 1969 MR1, 35 to MR2 'From 1979', three R1s in 1971 with up to 29 crew, Falklands Sidewinder modification; WP 111 missions from Ascension, MR2 withdrawn 31 March 2010 'a year earlier than planned, for financial reasons', MRA4 cancelled 2010 'as a result of the Strategic Defence and Security Review'). Note WP dates the R1s replacing No. 51 Sqn's Comets/Canberras to May 1974 while the RAF Museum says 1971; the profile cites the RAF Museum, so it stands."
+}

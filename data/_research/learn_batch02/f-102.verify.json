@@ -1,0 +1,32 @@
+{
+ "slug": "f-102",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198057/convair-f-102a-delta-dagger",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2010/July%202010/0710classics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://nuke.fas.org/guide/usa/airdef/f-102.htm",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Convair_F-102_Delta_Dagger",
+   "loaded": false
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "Air Defense Command wanted an interceptor whose radar would steer it into position against enemy aircraft and whose fire control system would launch its rockets and missiles automatically at the right moment [1].",
+   "problem": "[1] describes how the F-102 worked, not what Air Defense Command asked for: 'The primary mission of the F-102 was to intercept and destroy enemy aircraft.' / 'the F-102's radar would guide it into position for attack.' / 'At the proper moment, the electronic fire control system would automatically fire the F-102's air-to-air rockets and missiles.' Nothing on the page attributes a requirement to ADC. https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198057/convair-f-102a-delta-dagger",
+   "fix": "The F-102 was built to intercept and destroy enemy aircraft: its radar would guide it into position, and at the right moment its fire control system would fire its rockets and missiles automatically [1]."
+  }
+ ],
+ "supported_count": 33
+}

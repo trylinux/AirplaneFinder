@@ -1,0 +1,86 @@
+{
+ "slug": "mig-27",
+ "pages": [
+  {
+   "url": "https://www.airforce-technology.com/?p=1881",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-27",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/1986/March%201986/0386gallery.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://aerospaceweb.org/aircraft/attack/mig27",
+   "loaded": true
+  },
+  {
+   "url": "https://aviamuseum.com.ua/en/exposition/exposition/kb-mig/210-mig-27k",
+   "loaded": true
+  },
+  {
+   "url": "https://island.lk/long-after-migs-were-removed-from-active-service-mothballed-fighter-handed-over-to-moratuwa-university/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.dailymirror.lk/print/breaking-news/SLAF-hands-over-Mig-27-fighter-aircraft-to-Moratuwa-University/108-227348",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_MiG-27_operators",
+   "loaded": false
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/No._12_Squadron_SLAF",
+   "loaded": false
+  },
+  {
+   "url": "https://mil.in.ua/en/news/kazakhstan-sells-over-100-military-aircraft/",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "height_m",
+   "current": 6.0,
+   "problem": "Only the airforce-technology page gives 6 m. Wikipedia's MiG-27K spec block gives 'height m=5' (https://en.wikipedia.org/wiki/Mikoyan_MiG-27) and aerospaceweb gives 'Height: 16.42 ft (5.00 m)' (https://aerospaceweb.org/aircraft/attack/mig27). 16.42 ft x 0.3048 = 5.00 m.",
+   "fix": 5.0
+  },
+  {
+   "verdict": "WRONG",
+   "field": "max_speed_kmh",
+   "current": 1800,
+   "problem": "airforce-technology rounds to '1,800km per hour'; Wikipedia MiG-27K block gives 1885 km/h (M1.7 at 8,000 m), aerospaceweb '1,170 mph (1,885 km/h) at 26,250 ft (8,000 m)', aviamuseum.com.ua MiG-27K '1885 km/h(M=1.72)'. 1,170 mph x 1.609344 = 1,883 km/h, consistent.",
+   "fix": 1885
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "range_km",
+   "current": 2100,
+   "problem": "2,100 km is airforce-technology's 'Operational range at altitude', with no load stated. Other sources differ materially: Wikipedia gives combat range 780 km and ferry 2,500 km and no plain range; aerospaceweb 'typical: 415 nm (770 km)', 'ferry: 1,350 nm (2,500 km)'; aviamuseum '1910 kilometres (with drop tanks 3050)'. No coherent plain range for the MiG-27K.",
+   "fix": "OMIT"
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "source_name / source_url",
+   "current": "Airforce Technology, MiG-27K (MiG 23) Flogger Fighter Bomber | https://www.airforce-technology.com/?p=1881",
+   "problem": "Once height and speed are corrected the block no longer rests on airforce-technology alone, whose height (6 m) is contradicted by two sources. Wikipedia's 'Specifications (MiG-27K)' block (refs airforce-technology and deagel) gives a coherent MiG-27K set: length 17.08 m, span 13.97 m spread, height 5 m, 1 x Tumansky R-29B-300, 1885 km/h, ceiling 14,000 m.",
+   "fix": "source_name: 'Wikipedia, Mikoyan MiG-27, Specifications (MiG-27K)'; source_url: 'https://en.wikipedia.org/wiki/Mikoyan_MiG-27#Specifications_(MiG-27K)'; with length_m 17.08 and wingspan_m 13.97 from the same block (current 17.1 and 14.0 are the same figures rounded, so optional)."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "summary",
+   "sentence": "Soviet planners wanted transonic speed at low altitude, and the MiG-23 changed so much to deliver it that its designation became MiG-27 [1].",
+   "problem": "The 1986 Air Force Magazine gallery says the MiG-27 has 'many airframe features in common with the MiG-23' but differs enough that its Soviet designation was changed, and separately that the fixed nozzle and intakes suit 'transonic speed at low altitude'. It does not say planners wanted that speed or that the changes made to deliver it caused the redesignation.",
+   "fix": "The MiG-27 shared many airframe features with the MiG-23, but differed enough that its Soviet designation was changed [1]."
+  }
+ ],
+ "supported_count": 32,
+ "retired_year_note": "retired_year 2023 stands. Sri Lanka: The Island and Daily Mirror (21 Dec 2021) describe SLAF MiG-27s as 'removed from active service' when one was handed to the University of Moratuwa on 20 December 2021, so Sri Lanka stopped flying the type before 2023. India retired its last on 27 December 2019; Russia ordered phase-out in 1993; Ukraine and Belarus retired theirs. Wikipedia: Kazakh Air Force had 12 MiG-27Ms as of December 2022 (FlightGlobal 2023 World Air Forces) and 'In October 2023, the aircraft were retired and put up for auction'; 'in 2023 ... the type is no longer in active service'. No source found showing any operator flying it after 2023."
+}

@@ -643,14 +643,21 @@ def manufacturer_matches(scope, manufacturer):
     An empty scope matches everything -- that is the unscoped default. An
     empty manufacturer against a non-empty scope does NOT match: an airframe
     with no recorded builder cannot be shown to be the right one.
+
+    A scope may list alternatives separated by "|", for a type whose
+    builder changed name partway through production and where an unrelated
+    aircraft shares the designation: "Blackburn|Hawker Siddeley" keeps both
+    halves of Buccaneer production and still refuses the Buzzman ultralight.
+    One prefix cannot do that, because the two names do not prefix-match.
     """
-    scope_key = _TYPE_KEY_NOISE.sub("", (scope or "").upper())
-    if not scope_key:
+    parts = [_TYPE_KEY_NOISE.sub("", p.upper()) for p in (scope or "").split("|")]
+    parts = [p for p in parts if p]
+    if not parts:
         return True
     mfr_key = _TYPE_KEY_NOISE.sub("", (manufacturer or "").upper())
     if not mfr_key:
         return False
-    return mfr_key.startswith(scope_key) or scope_key.startswith(mfr_key)
+    return any(mfr_key.startswith(p) or p.startswith(mfr_key) for p in parts)
 
 
 class AircraftType(db.Model):

@@ -1,0 +1,104 @@
+{
+ "slug": "f8f",
+ "pages": [
+  {
+   "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f8f-bearcat.html",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspace.si.edu/collection-objects/grumman-f8f-2-bearcat-conquest-i/nasm_A19770989000",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grumman_F8F_Bearcat",
+   "loaded": true
+  },
+  {
+   "url": "https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://planesoffame.org/aircraft/F8F-2",
+   "loaded": true
+  },
+  {
+   "url": "https://www.scramble.nl/planning/orbats/thailand/royal-thai-air-force-history",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "The Navy wanted a small, light fighter that could fly from escort carriers.",
+   "problem": "Wikipedia gives this as a Grumman design goal, not a Navy requirement: \"Another goal was that the G-58 (Grumman's design designation for the aircraft) should be able to operate from escort carriers\". NHHC: Grumman based the design on its own study of carrier fighter operations. https://en.wikipedia.org/wiki/Grumman_F8F_Bearcat",
+   "fix": "One design goal was a fighter small and light enough to fly from escort carriers."
+  },
+  {
+   "verdict": "UNVERIFIABLE",
+   "field": "description",
+   "current": "Thailand received F8Fs in the late 1940s, France took nearly 200 in 1951 for the war in Indochina, and South Vietnam flew them from 1956.",
+   "problem": "Only Wikipedia gives 'late 1940s' (\"The U.S. Navy sold several F8Fs to Thailand during the late 1940s\"), and the Planes of Fame page it cites for that gives no date (\"The Royal Thai Air Force also flew a number of Bearcats that were purchased from the Navy\"). scramble.nl's RTAF history lists the first Thai Bearcat squadrons as \"F8F Bearcat (51-...)\", i.e. from 1951. The date is unconfirmed and probably wrong; the France and South Vietnam clauses are supported by Wikipedia.",
+   "fix": "Thailand also received F8Fs, France took nearly 200 in 1951 for the war in Indochina, and South Vietnam flew them from 1956."
+  },
+  {
+   "verdict": "WRONG",
+   "field": "length_m",
+   "current": "8.61",
+   "problem": "Wikipedia's spec block (now headed 'Specifications (F8F-2)', data from F8F Bearcat in Action) gives 28 ft 3 in, but that is the F8F-1 length: NHHC's spec block for the R-2800-34W F8F-1 gives \"Length: 28 ft 3 in\". US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. DIMENSIONS: \"LENGTH....27' - 8\"\". 27.667 ft x 0.3048 = 8.433 m. Smithsonian's F8F-2 Conquest I also lists 27 ft 8 in. Planes of Fame repeats the Wikipedia table verbatim, so is not independent.",
+   "fix": "8.43"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "wingspan_m",
+   "current": "10.92",
+   "problem": "35 ft 10 in is not the F8F-2 figure. US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. \"SPAN....35' - 6\"\". 35.5 ft x 0.3048 = 10.820 m.",
+   "fix": "10.82"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "height_m",
+   "current": "4.22",
+   "problem": "13 ft 10 in is not the F8F-2 figure. US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. \"HEIGHT....13' - 8\"\". 13.667 ft x 0.3048 = 4.166 m.",
+   "fix": "4.17"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "max_speed_kmh",
+   "current": "732",
+   "problem": "455 mph (Wikipedia, sourced to Planes of Fame, which copies Wikipedia) does not match the F8F-2 official figure. US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. Performance summary, combat loading, combat power: \"Max. speed/Alt ... 388/28,000\" kn/ft. 388 kn x 1.852 = 718.6 km/h (447 mph). Note the SAC says \"Performance is based on F8F-1 flight test\" with F8F-2 engine ratings; it is still the Navy's own F8F-2 sheet.",
+   "fix": "719"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "range_km",
+   "current": "1778",
+   "problem": "1,105 mi has no traceable F8F-2 basis (Wikipedia gives no note; Planes of Fame copies it). US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. Fighter loading with one 150 gal drop tank: \"Combat Range/V av 15,000 ft ... 1,055/181\" n.mi/kn (the 3-tank escort figure 1,595 nmi and the 235 nmi combat radius are separate rows). 1,055 nmi x 1.852 = 1953.9 km. This is the standard fighter mission loading, not ferry range or radius. If the library requires internal-fuel range, OMIT instead: no fetched source gives one for the F8F-2.",
+   "fix": "1954"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "ceiling_m",
+   "current": "12436",
+   "problem": "40,800 ft (Wikipedia/Planes of Fame) does not match the F8F-2 official figure. US Navy Standard Aircraft Characteristics F8F-2 \"Bearcat\", 1 Sept 1949 (https://www.wwiiaircraftperformance.org/F8F/F8F-2_Standard_Aircraft_Characteristics.pdf), cited by Wikipedia itself. \"Service Ceiling ... 36,900\" ft (fighter loading, normal power); the 38,200 ft figure is a combat ceiling for 500 fpm. 36,900 x 0.3048 = 11247.1 m.",
+   "fix": "11247"
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "The Navy ordered the XF8F-1 in November 1943, a fighter smaller and 2,000 pounds lighter than the Hellcat yet using the same engine [1].",
+   "problem": "NHHC [1] supports the November 1943 order and 'smaller and 2,000 pounds lighter than its F6F predecessor', and says the F8F was built around the R-2800, but never says which engine the Hellcat used. Wikipedia [3] does: \"the F6F Hellcat, powered by the Pratt & Whitney R-2800 ... it would be retained for the G-58\".",
+   "fix": "The Navy ordered the XF8F-1 in November 1943, a fighter smaller and 2,000 pounds lighter than the Hellcat yet using the same engine [1][3]."
+  },
+  {
+   "verdict": "UNVERIFIABLE",
+   "where": "body",
+   "sentence": "Thailand had been supplied in the late 1940s [3].",
+   "problem": "Wikipedia [3] says \"during the late 1940s\", but its own cited source (Planes of Fame) gives no date, and scramble.nl's RTAF history shows Thai Bearcat squadrons from 1951. The date is unconfirmed and probably wrong.",
+   "fix": "The US Navy also sold Bearcats to Thailand [3]."
+  }
+ ],
+ "supported_count": 26
+}

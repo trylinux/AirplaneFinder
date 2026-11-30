@@ -1,0 +1,45 @@
+{
+ "slug": "f-8-vought",
+ "pages": [
+  {
+   "url": "https://www.vought.org/products/html/f8u-2nespec.html",
+   "loaded": true
+  },
+  {
+   "url": "https://vought.org/products/html/f8uquant.html",
+   "loaded": true
+  },
+  {
+   "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f-8-crusader.html",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+   "loaded": true
+  },
+  {
+   "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/vought-xf-8a-xf8u-1-crusader",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vought_F-8E(FN)_Crusader",
+   "loaded": true
+  },
+  {
+   "url": "https://seaforces.org/marint/French-Navy/AVIATION/F-8E-FN-Crusader.htm",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "Look for the high-mounted wing, which allows short landing gear, and the single Pratt & Whitney J57 engine.",
+   "problem": "Causality reversed. Wikipedia: the Crusader had a 'high-mounted wing which necessitated the use of a short and lightweight landing gear in the fuselage.' The high wing required short fuselage-mounted gear; it did not 'allow' it. https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+   "fix": "Look for the high-mounted wing, which meant short landing gear in the fuselage, and the single Pratt & Whitney J57 engine."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 37,
+ "_writer_note_settled": "retired_year 1999 is correct. Wikipedia F-8E(FN) article: 'The final flight of the Aeronavale's Crusaders came on 3 December 1999' and Flottille 12F 'was disbanded on 15 December 1999'; infobox 'Retired: 15 December 1999'. Main F-8 article infobox: '19 December 1999 (French Naval Aviation fighter)'. Museum of Flight: French version served 'until 1999'. The '2000' in 'replaced by the Dassault Rafale M in 2000' is the year the replacement arrived, not the Crusader's retirement."
+}

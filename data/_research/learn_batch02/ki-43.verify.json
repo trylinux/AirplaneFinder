@@ -1,0 +1,35 @@
+{
+ "slug": "ki-43",
+ "pages": [
+  {
+   "url": "https://si.edu/object/nakajima-ki-43-iib-hayabusa-peregrine-falcon-oscar:nasm_A19600098000",
+   "loaded": true
+  },
+  {
+   "url": "https://awm.gov.au/collection/REL:12326",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nakajima_Ki-43_Hayabusa",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "Lightness came first: the company fitted only two machine guns and left out pilot armour and self-sealing fuel tanks.",
+   "problem": "Smithsonian: the two-gun armament was the Army's requirement, not Nakajima's weight-saving choice: \"The specified armament comprised two 7.7 mm machine guns.\" Nakajima's own omission was the pilot armour and self-sealing tanks.",
+   "fix": "Lightness came first: the Army specified only two machine guns, and Nakajima left out pilot armour and self-sealing fuel tanks."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Originals are scarce, and some aircraft on show are reproductions incorporating parts of wrecked Ki-43s.",
+   "problem": "Wikipedia supports the reproductions (Museum of Flight Ki-43-IIIa \"contains parts from four different wrecks\"), but no fetched page says originals are scarce.",
+   "fix": "Some aircraft on show are reproductions incorporating parts of wrecked Ki-43s."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 35
+}
