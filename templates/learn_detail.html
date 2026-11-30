@@ -11,8 +11,8 @@
     {% if current_user.is_authenticated and current_user.is_manager %}<a class="crumb-action" href="/learn/{{ t.slug }}/edit">Edit this profile</a>{% endif %}
 </nav>
 
-{% if not h.is_published %}
-<div class="alert alert-warning" role="status">Draft. Only staff can see this page until it is published.</div>
+{% if not t.is_published or not h.is_published %}
+<div class="alert alert-warning" role="status">Draft. Only staff can see this page until both the type and its history are published.</div>
 {% endif %}
 
 <header class="page-header learn-head">

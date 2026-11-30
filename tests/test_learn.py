@@ -100,10 +100,85 @@ def test_put_requires_readwrite(client, viewer_client, make_type, source):
     assert client.put("/api/v1/learn/p-51", json=payload()).status_code in (401, 403)
 
 
-def test_put_unknown_or_unpublished_type_404(admin_client, make_type, source):
-    make_type(is_published=False)
-    assert admin_client.put("/api/v1/learn/p-51", json=payload()).status_code == 404
-    assert admin_client.put("/api/v1/learn/nope", json=payload()).status_code == 404
+def test_put_unknown_type_404(admin_client):
+    assert admin_client.put("/api/v1/learn/nope", json=payload(status="draft")).status_code == 404
+
+
+def test_unpublished_type_accepts_draft_through_uploader_api(
+        client, manager_user, make_type, source, db_session):
+    from models import ApiKey, TypeHistory
+
+    t = make_type(is_published=False)
+    key, token = ApiKey.generate(manager_user.id, permissions="readwrite")
+    db_session.add(key)
+    db_session.commit()
+    headers = {"Authorization": f"Bearer {token}"}
+    url = "/api/v1/learn/p-51"
+
+    preview = client.put(url + "?dry_run=true", headers=headers, json=payload(status="draft"))
+    assert preview.status_code == 200, preview.get_json()
+    assert preview.get_json()["valid"] and not preview.get_json()["exists"]
+    assert TypeHistory.query.count() == 0
+
+    saved = client.put(url, headers=headers, json=payload(status="draft"))
+    assert saved.status_code == 201, saved.get_json()
+    assert saved.get_json()["status"] == "draft"
+    assert not t.is_published
+
+    revised = client.put(url, headers=headers, json=payload(status="draft", summary="Revised draft."))
+    assert revised.status_code == 200, revised.get_json()
+    assert TypeHistory.query.count() == 1
+
+    staff = client.get(url, headers=headers)
+    assert staff.get_json()["summary"] == "Revised draft."
+    assert staff.cache_control.private and staff.cache_control.no_store
+    assert client.get(url).status_code == 404
+    assert client.get("/learn/p-51").status_code == 404
+    assert "/learn/p-51" not in client.get("/learn?q=Mustang").get_data(as_text=True)
+    assert client.get("/api/v1/learn?include_drafts=true&q=Mustang").get_json()["total"] == 0
+
+
+def test_staff_can_preview_and_edit_history_before_type_publication(
+        manager_client, make_type, source, db_session):
+    _history(db_session, make_type(is_published=False), source, "draft")
+    preview = manager_client.get("/learn/p-51")
+    assert preview.status_code == 200 and b"Draft" in preview.data
+    assert preview.cache_control.private and preview.cache_control.no_store
+    assert manager_client.get("/learn/p-51/edit").status_code == 200
+
+
+def test_viewer_cannot_read_or_write_history_of_unpublished_type(
+        viewer_client, make_type, source, db_session):
+    _history(db_session, make_type(is_published=False), source, "draft")
+    assert viewer_client.get("/learn/p-51").status_code == 404
+    assert viewer_client.get("/learn/p-51/edit").status_code == 404
+    assert viewer_client.get("/api/v1/learn/p-51").status_code == 404
+    r = viewer_client.put("/api/v1/learn/p-51", json=payload(status="draft"))
+    assert r.status_code == 403
+
+
+def test_publish_history_requires_published_type(
+        client, admin_user, make_type, source, db_session):
+    from models import ApiKey
+
+    t = make_type(is_published=False)
+    h = _history(db_session, t, source, "draft")
+    key, token = ApiKey.generate(admin_user.id, permissions="admin")
+    db_session.add(key)
+    db_session.commit()
+    headers = {"Authorization": f"Bearer {token}"}
+    url = "/api/v1/learn/p-51"
+    for suffix in ("?dry_run=true", ""):
+        r = client.put(url + suffix, headers=headers, json=payload(summary="New published history."))
+        assert r.status_code == 409, r.get_json()
+    assert h.status == "draft" and h.summary != "New published history."
+
+    t.is_published = True
+    db_session.commit()
+    assert client.get(url).status_code == 404
+    r = client.put(url, headers=headers, json=payload(summary="New published history."))
+    assert r.status_code == 200, r.get_json()
+    assert client.get(url).get_json()["summary"] == "New published history."
 
 
 @pytest.mark.parametrize("bad,needle", [

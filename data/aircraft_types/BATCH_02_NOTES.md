@@ -233,3 +233,15 @@ source gives the last operator's year".
 - **Sources with wrong URL slugs:** the NMUSAF Me 163B fact sheet and an
   NMUSAF Beaufighter page both sit under unrelated slugs ("messerschmitt-bf-109",
   "boeing-bird-of-prey"). They serve the right content.
+
+## Stage and review the Learn histories
+
+After deploying this change and importing the new types as unpublished, run
+`python3 scripts/put_history.py data/learn/nimrod.json --dry-run` with a staff
+key that has write access. Check that it validates without replacing an existing
+history. Then upload that one draft and preview `/learn/nimrod` while signed in
+as staff before uploading the rest of the batch as drafts. Use only this batch's
+files: the uploader replaces a profile's whole history.
+
+Review both drafts before publishing. Publish the type first, then the history;
+a draft history is not public just because its type has been published.
