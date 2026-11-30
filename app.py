@@ -819,6 +819,7 @@ def museum_detail_page(museum_id):
     ))
     record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
     return render_template("museum_detail.html", museum=museum, links=links,
+                           learn_types=_learn_types_for([lnk.aircraft for lnk in links]),
                            record_sources=record_sources, batch_sources=batch_sources)
 
 
@@ -893,6 +894,47 @@ def _type_airframe_ids(types):
     return out
 
 
+def _museums_for_airframes(aircraft_ids):
+    """[(museum, n)] -- public sites holding these airframes, most first.
+    For "where to see one" lists; restricted and stored airframes are left
+    out exactly as on the type page."""
+    ids = list(aircraft_ids)
+    if not ids:
+        return []
+    counts = {}
+    for lnk in (AircraftMuseum.query
+                .options(joinedload(AircraftMuseum.museum))
+                .filter(AircraftMuseum.aircraft_id.in_(ids))
+                .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)):
+        m = lnk.museum
+        counts[m.id] = (m, counts.get(m.id, (m, 0))[1] + 1)
+    return sorted(counts.values(), key=lambda mc: (-mc[1], (mc[0].name or "").lower()))
+
+
+def _learn_types_for(aircraft_list):
+    """[(type, n)] -- profiled types among these airframes, most first.
+
+    Resolves each airframe the way its own page does (variant key before
+    model key, manufacturer scope honoured), but in memory against the
+    small set of types that have a published history, so a 300-aircraft
+    museum page costs no extra queries per row.
+    """
+    from learn import published_history_types
+    types = published_history_types()
+    if not types:
+        return []
+    index, by_id, counts = _type_key_index(types), {t.id: t for t in types}, {}
+    for a in aircraft_list:
+        for key in (type_match_key(a.model, a.variant), type_match_key(a.model)):
+            hits = [tid for tid, scope in index.get(key, ())
+                    if manufacturer_matches(scope, a.manufacturer)]
+            if hits:
+                counts[hits[0]] = counts.get(hits[0], 0) + 1
+                break
+    return sorted(((by_id[i], n) for i, n in counts.items()),
+                  key=lambda tn: (-tn[1], tn[0].designation))
+
+
 def _type_airframe_counts():
     return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
 
@@ -935,8 +977,11 @@ def _fact_link(fact, published=None, type_index=None):
                 continue
             if t is not None and t.is_published:
                 count = len(_type_airframe_ids([t]).get(t.id, []))
+                from learn import published_history
+                h = published_history(t)
                 return {"kind": "type", "url": f"/types/{t.slug}",
-                        "label": t.display_name, "airframe_count": count}
+                        "label": t.display_name, "airframe_count": count,
+                        "learn_url": f"/learn/{t.slug}" if h is not None else None}
     count = len(_airframe_ids_for_keys(keys))
     if not count:
         return None
@@ -963,7 +1008,9 @@ def types_page():
     types = _published_types()
     counts = _type_airframe_counts()
     types.sort(key=lambda t: ((t.manufacturer or "").lower(), t.designation))
+    from learn import published_history_types
     return render_template("types.html", types=types, counts=counts,
+                           profiled={t.id for t in published_history_types()},
                            total=sum(counts.values()))
 
 
@@ -4512,7 +4559,7 @@ def _resolve_location(location_str):
 
 from learn import register_learn
 register_learn(app, api_auth_required, _get_effective_user, _increment_contribution,
-               _caller_is_staff, _type_airframe_ids, _facts_dicts)
+               _caller_is_staff, _type_airframe_ids, _facts_dicts, _museums_for_airframes)
 
 from exploration import register_exploration
 register_exploration(app, api_auth_required, _get_effective_user, _increment_contribution,

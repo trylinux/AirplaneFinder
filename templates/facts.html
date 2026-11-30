@@ -42,6 +42,9 @@ $(function () {
                             ? 'Read about the ' + escHtml(f.link.label)
                             : 'See the ' + escHtml(f.link.label)) +
                         (n ? ' &middot; ' + n + ' in the catalogue' : '') + ' &rarr;</a>');
+                    if (f.link.learn_url) {
+                        bits.push('<a href="' + escHtml(f.link.learn_url) + '">Read its history</a>');
+                    }
                 }
                 if (f.aircraft) {
                     bits.push('<a href="/aircraft/' + f.aircraft.id + '">' +
