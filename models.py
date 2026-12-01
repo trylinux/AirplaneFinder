@@ -25,7 +25,11 @@ class User(UserMixin, db.Model):
 
     id = db.Column(db.Integer, primary_key=True)
     username = db.Column(db.String(80), unique=True, nullable=False)
-    email = db.Column(db.String(200))
+    email = db.Column(db.String(200), unique=True)
+    email_verified_at = db.Column(db.DateTime, nullable=True)
+    # Only accounts created through public sign-up while email is configured
+    # set this. Existing and administrator-created accounts stay usable.
+    email_verification_required = db.Column(db.Boolean, nullable=False, default=False)
     password_hash = db.Column(db.String(256), nullable=False)
     role = db.Column(db.String(20), nullable=False, default="viewer")  # admin, aircraft_admin, manager, viewer
     is_active_user = db.Column("is_active", db.Boolean, default=True)
@@ -60,11 +64,6 @@ class User(UserMixin, db.Model):
 
     def set_password(self, password):
         self.password_hash = generate_password_hash(password)
-
-    def get_id(self):
-        """Changing a password invalidates both session and remember cookies."""
-        fingerprint = hashlib.sha256(self.password_hash.encode()).hexdigest()
-        return f'{self.id}:{fingerprint}'
 
     def check_password(self, password):
         return check_password_hash(self.password_hash, password)
@@ -184,6 +183,8 @@ class User(UserMixin, db.Model):
             "id": self.id,
             "username": self.username,
             "email": self.email,
+            "email_verified": self.email_verified_at is not None,
+            "email_verified_at": self.email_verified_at.isoformat() if self.email_verified_at else None,
             "role": self.role,
             "is_admin": self.is_admin,
             "is_active": self.is_active,

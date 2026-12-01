@@ -13,6 +13,9 @@ CREATE TABLE IF NOT EXISTS users (
     id              INT AUTO_INCREMENT PRIMARY KEY,
     username        VARCHAR(80)  NOT NULL UNIQUE,
     email           VARCHAR(200) DEFAULT NULL,
+    -- Sign-up verification; see migrate_transactional_email.sql.
+    email_verified_at TIMESTAMP  NULL DEFAULT NULL,
+    email_verification_required BOOLEAN NOT NULL DEFAULT FALSE,
     password_hash   VARCHAR(256) NOT NULL,
     role            ENUM('admin','aircraft_admin','manager','viewer') NOT NULL DEFAULT 'viewer',
     is_active       BOOLEAN      DEFAULT TRUE,
@@ -26,7 +29,8 @@ CREATE TABLE IF NOT EXISTS users (
     -- See migrate_login_security.sql.
     session_token   VARCHAR(64)  NULL DEFAULT NULL,
     created_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    updated_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_users_email (email)
 ) ENGINE=InnoDB;
 
 -- ─────────────────────────────────────────────
