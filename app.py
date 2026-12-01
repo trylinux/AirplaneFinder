@@ -119,6 +119,11 @@ def create_app():
         import logging as _logging
         _logging.warning("SECRET_KEY is the default placeholder. OK in debug, never in prod.")
 
+    if Config.PROXY_FIX_X_FOR > 0:
+        from werkzeug.middleware.proxy_fix import ProxyFix
+        app.wsgi_app = ProxyFix(app.wsgi_app, x_for=Config.PROXY_FIX_X_FOR,
+                                x_proto=Config.PROXY_FIX_X_FOR)
+
     db.init_app(app)
     csrf.init_app(app)
     limiter.init_app(app)
@@ -1183,8 +1188,9 @@ def login_page():
 
         if user and user.check_password(password) and user.is_active:
             user.last_login = datetime.now(timezone.utc)
-            # remote_addr, never X-Forwarded-For: gunicorn is the edge, so
-            # that header is whatever the client chose to send.
+            # remote_addr, never X-Forwarded-For read by hand: the header is
+            # whatever the client chose to send. Behind nginx, remote_addr is
+            # only the real client once PROXY_FIX_X_FOR is set (config.py).
             user.last_login_ip = client_ip
             user.reset_failed_logins()
             user.ensure_session_token()
@@ -3558,6 +3564,9 @@ def _caller_is_staff():
     carry no auth decorator, so nothing has resolved the caller yet."""
     user = None
     if request.headers.get("Authorization"):
+        # Any key of a staff account reads drafts, read-only keys included:
+        # reading a draft is a read. Pinned by test_security_review_nov2026
+        # (TestHiddenContent.test_manager_api_key_sees_draft_types).
         user, _ = _get_api_user()
     elif current_user.is_authenticated:
         user = current_user

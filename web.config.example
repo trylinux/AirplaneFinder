@@ -43,6 +43,14 @@ routes_rate_limit = 20 per minute
 # lockout_duration = 900
 
 [security]
+# Behind nginx (production): set to 1, once nginx sends
+#   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+#   proxy_set_header X-Forwarded-Proto $scheme;
+# Without it every visitor shares one address for rate limits and login
+# throttling. Leave at 0 when gunicorn faces the internet directly.
+# proxy_fix_x_for = 0
+# api_rate_limit = 120 per minute
+# ratelimit_storage_uri = memory://   (per worker; use redis://... for a shared limit)
 # Optional; defaults shown.
 # geocode_rate_limit = 30 per minute
 # api_key_rate_limit = 10 per hour
