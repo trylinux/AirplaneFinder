@@ -491,6 +491,15 @@ def test_seed_records_declare_which_variant_their_figures_describe(admin_client)
     ("Northrop", "Slingsby", False),
     ("Grumman", None, False),            # unknown builder can't be proven right
     ("Grumman", "", False),
+    # "|" lists alternative builders: a firm renamed mid-production.
+    ("Blackburn|Hawker Siddeley", "Blackburn", True),
+    ("Blackburn|Hawker Siddeley", "Hawker Siddeley", True),
+    ("Blackburn|Hawker Siddeley", "Buzzman", False),
+    ("British Aerospace|BAE", "BAE Systems", True),
+    ("British Aerospace|BAE", "BAe", True),
+    ("British Aerospace|BAE", "Pilcher", False),
+    ("Blackburn| ", "Anyone", False),    # an empty alternative is not "unscoped"
+    ("|", "Anyone", True),               # ...but a scope of nothing at all is
 ])
 def test_manufacturer_matches(scope, manufacturer, expected):
     assert manufacturer_matches(scope, manufacturer) is expected
@@ -643,3 +652,43 @@ def test_only_the_colliding_designations_are_scoped():
     scoped records is pinned."""
     scoped = {r["model"] for r in _seed_records() if (r.get("manufacturer_scope") or "").strip()}
     assert scoped == {"T-6", "S-2", "T-38", "47", "737"}, scoped
+
+
+def test_create_rejects_unknown_enum_value(admin_client):
+    """aircraft_type/wing_type/military_civilian are ENUMs in MariaDB. An
+    unknown value must be a 400 from the API, not a 500 from the database
+    (SQLite in tests would otherwise store it silently)."""
+    for field, bad in (("aircraft_type", "helicopter"), ("wing_type", "sesquiplane"),
+                       ("military_civilian", "both")):
+        r = admin_client.post("/api/v1/aircraft-types", json={
+            "model": f"ZZ-{field[:3]}", "display_name": "x", "description": "x",
+            field: bad})
+        assert r.status_code == 400, (field, r.status_code)
+        assert field in r.get_json()["error"]
+
+
+def test_batch_files_use_schema_enum_values():
+    """Every committed type batch uses values the production ENUMs accept."""
+    import glob, json
+    from app import _TYPE_ENUM_FIELDS
+    for path in glob.glob("data/aircraft_types/*.json"):
+        if path.endswith("TEMPLATE.json"):
+            continue
+        for rec in json.load(open(path, encoding="utf-8")):
+            for field, allowed in _TYPE_ENUM_FIELDS.items():
+                v = rec.get(field)
+                assert v in (None, "") or v in allowed, (path, rec.get("model"), field, v)
+
+
+def test_multi_builder_scope_resolves_and_slugs_by_first_builder(admin_client, make_aircraft):
+    """Buccaneer: Blackburn and Hawker Siddeley built it, a Buzzman
+    ultralight shares the name. One record covers the first two only."""
+    from models import AircraftType
+    r = admin_client.post("/api/v1/aircraft-types", json={
+        "model": "Buccaneer", "display_name": "Blackburn Buccaneer", "description": "Strike jet.",
+        "manufacturer_scope": "Blackburn|Hawker Siddeley"})
+    assert r.status_code == 201, r.get_json()
+    assert r.get_json()["slug"] == "buccaneer-blackburn"
+    for mfr, expected in (("Blackburn", True), ("Hawker Siddeley", True), ("Buzzman", False)):
+        got = AircraftType.resolve_for("Buccaneer", "S.2B", mfr)
+        assert (got is not None) is expected, mfr

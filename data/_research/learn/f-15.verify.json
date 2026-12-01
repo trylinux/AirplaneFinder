@@ -1,0 +1,33 @@
+{
+  "slug": "f-15",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196332/mcdonnell-douglas-f-15a-eagle/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "The F-15 was the Air Force's response, a twin-engine, all-weather air superiority fighter that first flew in 1972 [2].",
+      "problem": "Page [2] gives the type description and first-flight year (\"The F-15 is a twin-engine, high-performance, all-weather air superiority fighter. First flown in 1972...\") but says nothing about the F-15 being a response to Vietnam missile performance or the MiG-25. Page [1] only says \"an effort to improve the F-X followed\".",
+      "fix": "The F-15 is a twin-engine, all-weather air superiority fighter, and it first flew in 1972 [2]."
+    },
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "The Air Force requested new-build F-15EX aircraft based on the export F-15QA, and production of enhanced variants is still going on [1].",
+      "problem": "Page [1] says the Pentagon made the request, in its budget: \"the Pentagon in its FY 2020 budget requested new-build F-15EXs, an advanced variant based on the export F-15QA then in production\".",
+      "fix": "In its 2020 budget the Pentagon requested new-build F-15EX aircraft based on the export F-15QA, and production of enhanced variants is still going on [1]."
+    }
+  ],
+  "supported_sentences": 6
+}

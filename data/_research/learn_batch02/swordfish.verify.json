@@ -1,0 +1,53 @@
+{
+ "slug": "swordfish",
+ "pages": [
+  {
+   "url": "https://ingeniumcanada.org/artifact/fairey-swordfish-ii",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+   "loaded": true
+  },
+  {
+   "url": "https://www.historyofwar.org/articles/weapons_fairey_swordfish.html",
+   "loaded": true
+  },
+  {
+   "url": "https://aero-web.org/specs/fairey/fry-sfii.htm",
+   "loaded": true
+  },
+  {
+   "url": "https://airpages.ru/eng/uk/swf.shtml",
+   "loaded": true
+  },
+  {
+   "url": "https://www.flugzeuginfo.net/acdata_php/acdata_fairey_swordfish_en.php",
+   "loaded": true
+  },
+  {
+   "url": "https://bac-lac.wayback.archive-it.org/web/20061029123536/http://www.aviation.technomuses.ca/pdf/Fairey_Swordfish_TH-M.PDF",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNVERIFIABLE",
+   "field": "ceiling_m",
+   "current": "2896",
+   "problem": "Conversion is right (Ingenium 'Service ceiling: 2,900 m (9,500 ft)'; 9,500 ft = 2,895.6 m), and the Ingenium set is coherent for a Pegasus XXX Mk II: 13.9 m/45 ft 6 in, 10.9 m/35 ft 8 in, 3.8 m/12 ft 4 in, 224 km/h (139 mph), 879 km (546 mi); historyofwar's Mk II block independently gives 138 mph and 546 miles. Only the ceiling has no independent support, and Mk II ceilings disagree by a factor of two: 9,500 ft (Ingenium; aero-web copies it), 10,700 ft (flugzeuginfo Mk II, the same as airpages' Mk I figure), 19,250 ft (historyofwar Mk II). Wikipedia's 16,500 ft is NOT a Mk II figure: its spec block is headed 'Swordfish Mks I-IV' with a 690 hp Pegasus IIIM.3, which is the Mk I engine, so it fails the spec_basis rule. Neither 9,500 ft nor 16,500 ft can be confirmed for the Mk II. The likeliest reason for the spread is load (torpedo or no torpedo), which no page states. https://ingeniumcanada.org/artifact/fairey-swordfish-ii ; https://www.historyofwar.org/articles/weapons_fairey_swordfish.html ; https://www.flugzeuginfo.net/acdata_php/acdata_fairey_swordfish_en.php",
+   "fix": "OMIT"
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "On 11 November 1940, torpedo-armed Swordfish flying from HMS Illustrious struck the Italian fleet at Taranto [2].",
+   "problem": "Wikipedia: the attack started with flares, 'after which the Swordfish began bomb and torpedo runs'; 'many of the Swordfish had been armed with bombs'. Only some were torpedo-armed ('The six torpedo-armed Swordfish inflicted serious damage on three of the battleships'). https://en.wikipedia.org/wiki/Fairey_Swordfish",
+   "fix": "On 11 November 1940, Swordfish flying from HMS Illustrious attacked the Italian fleet at Taranto with torpedoes and bombs [2]."
+  }
+ ],
+ "supported_count": 27,
+ "notes": "(1) Ceiling settled as far as sources allow: Wikipedia's 16,500 ft is for Mk I-IV with the Pegasus IIIM.3 and is not the Mk II answer; Ingenium's 9,500 ft is the one figure in an otherwise coherent and independently corroborated Mk II set (speed and range match historyofwar's Mk II block, all conversions correct: 35 ft 8 in = 10.87 m, 45 ft 6 in = 13.87 m, 12 ft 4 in = 3.76 m, 139 mph = 223.7 km/h, 546 mi = 878.7 km), but it has no independent Mk II confirmation and the published Mk II figures range from 9,500 to 19,250 ft, so omit ceiling_m. Keep all other Ingenium figures. (2) number_built 2,391 = Wikipedia's 692 Fairey + 1,699 Blackburn, which the description states; historyofwar and flugzeuginfo give 2,396 (probably prototypes): a difference of 5, not material, so keep. (3) retired_year absent: fine (Wikipedia infobox 21 May 1945 is RN operational only; training to mid 1946; Ingenium says the RCN's 743 was equipped with Swordfish in 1946). (4) Profile: 'crippled that fleet', 'confined mainly to anti-submarine' and 'Fleet Requirement Unit 743 (RCN)' in 1946 are word for word on Ingenium [1]; S.15/33 'In 1934' and 'In 1933 Fairey ... began development' on Wikipedia [2]. Ingenium's 'produced by the Fairey Aviation Company ... between 1936 and 1944' is what [1] says, though Blackburn built most of them; the summary sentence is SUPPORTED as cited. (5) Description: TSR = Torpedo-Spotter-Reconnaissance, 17 April 1934 T.S.R. II, July 1936 FAA entry, 692/1,699/2,391, Blackfish, 21 May 1945 and mid 1946 disbandments, Mk II strengthened lower wing, Mk III 'large centimetric radar unit' between the undercarriage legs, fabric-covered metal, folding wings, Ernie Simmons, Stringbag all confirmed on Wikipedia."
+}

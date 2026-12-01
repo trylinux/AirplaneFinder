@@ -1,0 +1,54 @@
+{
+ "slug": "707-boeing",
+ "pages": [
+  {
+   "url": "https://www.si.edu/object/nasm_A19730272000",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_707",
+   "loaded": true
+  },
+  {
+   "url": "https://boeing.mediaroom.com/2007-12-20-Boeing-Marks-50th-Anniversary-of-707-First-Flight",
+   "loaded": true
+  },
+  {
+   "url": "https://www.boeing.com/history/products/707",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Airline production ended in the late 1970s, and military versions such as the C-137, E-3 Sentry and E-6 Mercury kept the line open into the 1990s.",
+   "problem": "Wikipedia: 'The 707 production line remained open for purpose-built military variants until 1991', with the last new-build airframes being 'E-3 and E-6 aircraft'. The C-137 is named only as a military derivative, not as one that kept the line open; and 'until 1991' is narrower than 'into the 1990s'. Boeing release: commercial production 'ended in 1978'. https://en.wikipedia.org/wiki/Boeing_707",
+   "fix": "Airline production ended in 1978, and purpose-built military versions kept the line open until 1991, the last new airframes being E-3 Sentry and E-6 Mercury aircraft."
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Iran's Saha Airlines ended scheduled passenger flights in 2013, and in 2019 a handful still flew with air forces.",
+   "problem": "Wikipedia says Saha, 'the last commercial operator of the Boeing 707', was 'suspending its scheduled passenger service in April 2013', not ending it. https://en.wikipedia.org/wiki/Boeing_707",
+   "fix": "Iran's Saha Airlines, the last commercial operator, suspended scheduled passenger flights in 2013, and in 2019 a handful still flew with air forces."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "The four engines hang in separate pods below a wing swept back at 35 degrees.",
+   "problem": "Wikipedia says 'a swept wing quadjet with podded engines' and 'wings are swept back at 35°'; no fetched page says the pods hang below the wing. https://en.wikipedia.org/wiki/Boeing_707",
+   "fix": "The four engines are in separate pods, and the wing is swept back at 35 degrees."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "WRONG",
+   "where": "summary",
+   "sentence": "Boeing first offered the Air Force a jet military transport, and when it showed no interest the company built a prototype with its own capital [1].",
+   "problem": "Smithsonian: 'In the early 1950s, Boeing had begun to study the possibility of creating a jet-powered military transport and tanker', then 'When the Air Force showed no interest, Boeing invested $16 million of its own capital'. The page says Boeing studied the idea, not that it offered one to the Air Force. https://www.si.edu/object/nasm_A19730272000",
+   "fix": "Boeing had studied a jet military transport and tanker, and when the Air Force showed no interest the company built a prototype with its own capital [1]."
+  }
+ ],
+ "supported_count": 27
+}

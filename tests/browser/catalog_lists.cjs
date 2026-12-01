@@ -66,7 +66,8 @@ const {chromium, devices} = require('playwright');
             await home.goto(base + '/');
             await home.fill('#prox-aircraft', 'C-130');
             await home.fill('#prox-location', 'Dayton');
-            await home.click(mobile ? '#prox-go' : '#prox-search');
+            // One responsive home page since the Nov 2026 redesign: same button on every device.
+            await home.click('#prox-search');
             await home.locator('#prox-results').getByText(quoted, {exact:true}).waitFor();
             assert.equal(await home.evaluate(() => escHtml(0)), '0');
             await context.close();

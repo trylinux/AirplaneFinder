@@ -1,0 +1,2743 @@
+{
+ "africa_asia_sep2026": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "WRO location pages; carried all of Africa"
+   }
+  ]
+ },
+ "aircraft_types": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "wikipedia",
+    "title": "Type articles and specification blocks, headings checked"
+   }
+  ]
+ },
+ "alabama": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "AAM collection page, Battleship Park table, SMoF site"
+   },
+   {
+    "source": "faa-registry",
+    "title": "MASTER + DEREG: SMoF, Battleship, USVMM evidence"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Serial/c-n corrections at Fort Rucker"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Site coordinates, type and arrival confirmation"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim reverse geocoding of site fixes"
+   },
+   {
+    "source": "web:nps.gov",
+    "title": "Tuskegee Airmen NHS pages"
+   },
+   {
+    "source": "silverhawk",
+    "title": "Cross-check only; single-source Mobile serials"
+   }
+  ]
+ },
+ "alaska": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r7_rockies",
+  "sources": []
+ },
+ "argentina": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "MNA, MUAN and FAA base museum pages"
+   },
+   {
+    "source": "web:aerospotter.blogspot.com",
+    "title": "Roll Out blog feed: dated visits, identity chains"
+   },
+   {
+    "source": "web:aeron-aves.blogspot.com",
+    "title": "Aeronaves Preservadas: serials and c/ns"
+   },
+   {
+    "source": "web:gacetaeronautica.com",
+    "title": "Type censuses (Mirage/Dagger, Guarani, monuments)"
+   },
+   {
+    "source": "web:aeronavespreservadasdelaaviacionnaval.blogspot.com",
+    "title": "Naval airframe histories"
+   },
+   {
+    "source": "web:argentina.gob.ar",
+    "title": "FAA heritage/museum listings, addresses"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "MNA location dossier: c/ns, ex-identities"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor lists, gap-filling"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Gap-filling only"
+   }
+  ]
+ },
+ "arizona": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Bulk registry join: presence evidence"
+   },
+   {
+    "source": "web:skytamer.com",
+    "title": "Arizona survey chain: identities, c/ns (2007-12)"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own 2026 collection pages"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Re-aligned raw tables, cross-check"
+   }
+  ]
+ },
+ "arkansas": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "vintage-aviation-news",
+    "title": "Arkansas Air & Military Museum walk-through, Oct 2025"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registrations and deregistration trail"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Airframe dossiers; Aug 2026 LRAFB photo batch"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "historic=aircraft nodes with serials"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Serial block checks"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Aircraft on Loan list, Apr 2016"
+   },
+   {
+    "source": "google-street-view",
+    "title": "Dated Street View currency checks"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Satellite currency checks"
+   },
+   {
+    "source": "museum",
+    "title": "Museum collection pages (types)"
+   }
+  ]
+ },
+ "australia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "adf-serials",
+    "title": "Per-serial dispositions; backbone for every ADF airframe"
+   },
+   {
+    "source": "museum",
+    "title": "Museum collection pages (QAM, ANAM, CAAM etc.) for currency"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Serial inventories for NSW museums, cross-checked"
+   },
+   {
+    "source": "web:aviationwa.org.au",
+    "title": "WA preserved-aircraft lists with c/ns"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "AWM store, Temora, RAAF heritage fleet reports"
+   },
+   {
+    "source": "web:airforce.gov.au",
+    "title": "Defence/RAAF heritage centre pages and news"
+   },
+   {
+    "source": "web:aviationspottersonline.com",
+    "title": "Dated walk-round photo reports"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum lists (e.g. SAAM) and survivor lists, cross-checked"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated photos (Greenock replicas)"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim coordinates"
+   }
+  ]
+ },
+ "bahrain": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "bolivia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "airhistory-net",
+    "title": "Dated photos incl. Oct 2025 Bolivia trip"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos 2009-2026"
+   },
+   {
+    "source": "web:aerospotter.blogspot.com",
+    "title": "Roll Out fleet lists and monument posts"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "El Alto museum serial list (c.2016), re-parsed"
+   },
+   {
+    "source": "new:Revista Fuentes (SciELO, Dec 2015)",
+    "title": "Museum curator's article on the collection"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass/Nominatim leads and positions"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum article (type list, coordinates)"
+   },
+   {
+    "source": "helis",
+    "title": "FAB helicopter c/ns"
+   }
+  ]
+ },
+ "brazil": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:forum.aeroentusiasta.com.br",
+    "title": "Avioes Preservados compilation, Feb 2026: backbone"
+   },
+   {
+    "source": "museum",
+    "title": "MUSAL, Panambi pages; MuseusBr cadastro entries"
+   },
+   {
+    "source": "web:aviacaoemfloripa.com.br",
+    "title": "Dated walk-rounds (MUSAL, BASC, SC monuments)"
+   },
+   {
+    "source": "web:gacetaeronautica.com",
+    "title": "Brazilian naval aviation preserved lists, Jan 2025"
+   },
+   {
+    "source": "new:ABRAPAC, Aeronaves preservadas e estocadas no Brasil (2019)",
+    "title": "Serials and c/ns, cross-checked"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "MUSAL and other location dossiers: identities"
+   },
+   {
+    "source": "wikipedia",
+    "title": "MUSAL 2012 inventory; survivor lists as leads"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated photos of MUSAL/MAB"
+   },
+   {
+    "source": "web:monolitonimbus.com.br",
+    "title": "Per-type monument location detail"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated presence photos"
+   }
+  ]
+ },
+ "california": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Each museum's own site and collection pages"
+   },
+   {
+    "source": "web:aerocorner.com",
+    "title": "65 Aviation Museums in California: starting list"
+   }
+  ]
+ },
+ "canada": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museum feeds and collection pages (CAM, CWH, CASM, RAMWC)"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Locator and location dossiers: coordinates, serials"
+   },
+   {
+    "source": "silverhawk",
+    "title": "Canadian Warplanes per-province/per-type pages"
+   },
+   {
+    "source": "caspir",
+    "title": "Per-serial RCAF disposition histories"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor and display lists, cross-checks"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Per-site tables (Borden, Bagotville, JAM)"
+   },
+   {
+    "source": "rwrwalker",
+    "title": "Surviving CF-101 page and archived spot checks"
+   },
+   {
+    "source": "new:Veterans Affairs Canada National Inventory of Memorials",
+    "title": "North Bay Bomarc removal"
+   }
+  ]
+ },
+ "caribbean": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museums' own pages"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "FARD serials"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registry-sourced identifiers (N292AA)"
+   }
+  ]
+ },
+ "central_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "62 WRO location pages; carried the survey"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Esri World Imagery with per-tile dates"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated contributor captions"
+   },
+   {
+    "source": "web:aviationsmilitaires.net",
+    "title": "French-language base and air-arm pages"
+   },
+   {
+    "source": "web:osintsahel.com",
+    "title": "Equatorial Guinea Mi-26 identity"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Nsele park ownership and access"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Blog post on Sao Tome Constellations"
+   }
+  ]
+ },
+ "central_america": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:flotilla-aerea.com",
+    "title": "Aeronaves de El Salvador en exposicion"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass historic=aircraft nodes (Guatemala)"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own lists and contact/hours pages"
+   },
+   {
+    "source": "new:Honduras Congress Decree 144-2003",
+    "title": "Museo del Aire de Honduras holdings"
+   }
+  ]
+ },
+ "chile": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "MNAE per-aircraft PDFs and collection posts"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated MNAE photo sets 2004-2024"
+   },
+   {
+    "source": "web:tallyho.cl",
+    "title": "MNAE anniversary reports, preserved A-37s, monuments"
+   },
+   {
+    "source": "web:modocharlie.com",
+    "title": "Archived monument and museum reports"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Chile location dossiers: coordinates, identities"
+   },
+   {
+    "source": "web:laahs.com",
+    "title": "Catalina identity chain, 2021 accessions"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor tables, leads"
+   }
+  ]
+ },
+ "colombia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museo Aeroespacial per-airframe pages"
+   },
+   {
+    "source": "web:fac.mil.co",
+    "title": "FAC press releases 2014-2026"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos with c/ns 2017-2025"
+   },
+   {
+    "source": "web:volavi.co",
+    "title": "Javier Franco walk-rounds (EMAVI, Museo Fenix)"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Compilation, secondary"
+   },
+   {
+    "source": "web:oldjets.net",
+    "title": "April 2015 CATAM photo essay"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor lists, museum coordinates"
+   }
+  ]
+ },
+ "colorado": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "WOR, Pueblo Weisbrod, NMWWIIA roster pages"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Location dossiers and Colorado locator"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Identity for flying collections"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list, Apr 2016 edition"
+   }
+  ]
+ },
+ "connecticut": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "cyprus": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "delaware": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r2_midatlantic",
+  "sources": []
+ },
+ "denmark": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "WRO: 61 dated Danish locations; backbone"
+   },
+   {
+    "source": "museum",
+    "title": "Hangar 2, Stauning and other museum sites"
+   },
+   {
+    "source": "wikipedia",
+    "title": "da.wikipedia F-35 Draken fate tracker"
+   },
+   {
+    "source": "web:flyhis.dk",
+    "title": "Hvor blev de af dispersal pages"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Aalborg garrison museum dossier"
+   }
+  ]
+ },
+ "district_of_columbia": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r2_midatlantic",
+  "sources": []
+ },
+ "east_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "WRO: coordinates, c/ns, status codes, dates"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated photo captions"
+   },
+   {
+    "source": "web:ruudleeuw.com",
+    "title": "Asmara field notes 2003/2006"
+   },
+   {
+    "source": "web:defenceweb.co.za",
+    "title": "Moi Forces Academy Bulldog handover"
+   },
+   {
+    "source": "new:Kenyan Ministry of Defence",
+    "title": "Bulldog handover"
+   },
+   {
+    "source": "web:ethiopianmonitor.com",
+    "title": "Tsehai repatriation"
+   },
+   {
+    "source": "tripadvisor",
+    "title": "Dated eyewitness reviews (Mekelle)"
+   }
+  ]
+ },
+ "ecuador": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:fae.mil.ec",
+    "title": "FAE news: museum status and access"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos with remarks 2019-2025"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Quito museum location dossier"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor lists, leads"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Museum and earthquake photos"
+   }
+  ]
+ },
+ "england": {
+  "research_month": null,
+  "inherit": "ROOT:WORLDS_LARGEST_NOTES.md",
+  "sources": []
+ },
+ "eurasia_sep2026": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:wrecks.hatenablog.com",
+    "title": "Japanese national census of retired airframes"
+   },
+   {
+    "source": "spottingmode",
+    "title": "WRO; carried Greece"
+   },
+   {
+    "source": "museum",
+    "title": "Museum structured feeds (Krakow, Deblin, Volandia, NMM)"
+   },
+   {
+    "source": "web:aviahistory.ucoz.ru",
+    "title": "Russian monument registry (Central Asia)"
+   },
+   {
+    "source": "web:kozterkep.hu",
+    "title": "Hungarian public-art register"
+   },
+   {
+    "source": "web:iar93.ro",
+    "title": "All surviving IAR-93s with roll-out dates"
+   },
+   {
+    "source": "web:flotilla-aerea.com",
+    "title": "Salvadoran airframe inventory"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Filenames and categories (Datangshan, Riga)"
+   }
+  ]
+ },
+ "eurasia_sep2026_w3": {
+  "research_month": "2026-09",
+  "inherit": "eurasia_sep2026",
+  "sources": []
+ },
+ "eurasia_sep2026_w4": {
+  "research_month": "2026-09",
+  "inherit": "eurasia_sep2026",
+  "sources": []
+ },
+ "finland": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:ilmailumuseot.fi",
+    "title": "Finnish Aviation Museums catalogue; primary spine"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own sites: address, hours, holdings"
+   },
+   {
+    "source": "wikipedia",
+    "title": "fi.wikipedia coordinates and Draken/MiG-21 fate lists"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass and Nominatim coordinates"
+   },
+   {
+    "source": "web:lentoposti.fi",
+    "title": "Dated Finnish news (with Yle, siivet.fi)"
+   },
+   {
+    "source": "web:finavia.fi",
+    "title": "Turku Caravelle placement"
+   }
+  ]
+ },
+ "florida": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "NNAM's own site"
+   },
+   {
+    "source": "naval-history-heritage",
+    "title": "Aircraft on Display catalogue (JSON API)"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Roster and citations followed"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "BuNos via Wikipedia citations"
+   },
+   {
+    "source": "web:cgibin.rcn.com",
+    "title": "Navy serial number registry"
+   }
+  ]
+ },
+ "france": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "ardhan",
+    "title": "Aeronefs preserves par lieux, Feb/Aug 2025"
+   },
+   {
+    "source": "museum",
+    "title": "AAT, Montelimar, CAEA, Lyon, CANOPEE and other own pages"
+   },
+   {
+    "source": "foxalphazoulou",
+    "title": "Infos patrimoine: current base displays"
+   },
+   {
+    "source": "kosmonavtika",
+    "title": "Ou sont-ils? registers"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Per-museum tables for the museum sweep"
+   },
+   {
+    "source": "new:Delta Reflex forum, Liste des Mirages IV (Dec 2023)",
+    "title": "Mirage IV disposals"
+   },
+   {
+    "source": "wikipedia",
+    "title": "fr.wikipedia per-type preserved lists"
+   },
+   {
+    "source": "new:French local press and municipal sites",
+    "title": "Monument moves and returns"
+   }
+  ]
+ },
+ "georgia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museum of Aviation portfolio pages via Wayback"
+   },
+   {
+    "source": "new:Oxford Aviation Group visit, 15 Oct 2022",
+    "title": "Dated Robins walk-through"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "True identities behind painted serials"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Dossiers and coordinates"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Departures and registrations"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list for base displays"
+   }
+  ]
+ },
+ "germany": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Per-museum two-column tables, parsed cell by cell"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own pages (Deutsches Museum, Laatzen, Rothenburg)"
+   },
+   {
+    "source": "spottermania",
+    "title": "Per-airfield PRESERVED tables"
+   },
+   {
+    "source": "mig-21-de",
+    "title": "NVA MiG-21 fate register"
+   },
+   {
+    "source": "international-f104-society",
+    "title": "Preserved in Germany"
+   },
+   {
+    "source": "916-starfighter",
+    "title": "German F-104 fate quicklist"
+   },
+   {
+    "source": "web:biancahoegel.de",
+    "title": "Su-22 disposal table"
+   },
+   {
+    "source": "wikipedia",
+    "title": "de.wikipedia museum list and leads"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated location photos (Cottbus, Zehdenick)"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated Off-Airport photos"
+   }
+  ]
+ },
+ "guianas": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "wikipedia",
+    "title": "fr.wikipedia Guyaspace Experience"
+   },
+   {
+    "source": "museum",
+    "title": "CNES visitor site"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated Ariane 5 mock-up photo"
+   },
+   {
+    "source": "new:Guyaweb / France-Guyane 2024 reporting",
+    "title": "Reopening details"
+   }
+  ]
+ },
+ "hawaii": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Pearl Harbor Aviation Museum collection pages and blog"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Hickam, Kaneohe, Wheeler location dossiers"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated photos"
+   }
+  ]
+ },
+ "iceland": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Flugsafn Islands aircraft pages"
+   },
+   {
+    "source": "spottingmode",
+    "title": "WRO Iceland planes and locations"
+   },
+   {
+    "source": "web:visir.is",
+    "title": "2025 Gunnfaxi news series"
+   },
+   {
+    "source": "web:planewreck.is",
+    "title": "Eyvindarholt DC-3 operator site"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Solheimasandur crash; displayed F-4 list"
+   },
+   {
+    "source": "new:Skyrsla nefndar um flugsogu og flugminjar a Islandi (2006)",
+    "title": "Hnjotur collection"
+   },
+   {
+    "source": "web:keilir.net",
+    "title": "Phantom at Keilir"
+   },
+   {
+    "source": "web:mbl.is",
+    "title": "Super Puma delivery"
+   },
+   {
+    "source": "web:feykir.is",
+    "title": "Storm-damaged Cherokee"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "F-4 dossier"
+   }
+  ]
+ },
+ "idaho": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Identities and departures"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Identities"
+   },
+   {
+    "source": "warbird-registry",
+    "title": "Identities"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "Identities"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own pages"
+   }
+  ]
+ },
+ "illinois": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r5_greatlakes",
+  "sources": []
+ },
+ "india": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "warbirds-of-india",
+    "title": "Dated posts, painted vs real serials, map fixes"
+   },
+   {
+    "source": "bharat-rakshak",
+    "title": "IAF aircraft database: serial backbone"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Real identities and coordinates (museums pass)"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Museum lists (EAC Shillong, Kolkata Tu-142)"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim geocoding"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Coordinates and survivor lists"
+   },
+   {
+    "source": "youtube",
+    "title": "Dated sightings from upload dates"
+   }
+  ]
+ },
+ "indiana": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r5_greatlakes",
+  "sources": []
+ },
+ "indonesia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:aviahistoria.com",
+    "title": "Per-airframe articles (Satriamandala)"
+   },
+   {
+    "source": "web:tni-au.mil.id",
+    "title": "TNI-AU newsroom: monuments and cleaning reports"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Dirgantara Mandala serial list"
+   },
+   {
+    "source": "web:pacificwrecks.com",
+    "title": "WWII airframe provenance"
+   },
+   {
+    "source": "wikipedia",
+    "title": "id.wikipedia lists and mirror (Skyhawk monuments)"
+   },
+   {
+    "source": "new:Indonesian local government sites",
+    "title": "Locations and dates"
+   }
+  ]
+ },
+ "iowa": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r6_uppermidwest",
+  "sources": []
+ },
+ "iran": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "iraq": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "israel": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "jordan": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "kansas": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Combat Air Museum roster PDF; Mid-America and KNG pages"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Presence via deregistration to museum"
+   }
+  ]
+ },
+ "kentucky": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r4_midsouth",
+  "sources": []
+ },
+ "kuwait": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "abpic",
+    "title": "Dated photos with c/n; highest weight"
+   },
+   {
+    "source": "flickr",
+    "title": "Dated 2016 Kuwait album"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated photos"
+   },
+   {
+    "source": "thunder-and-lightnings",
+    "title": "Lightning and Hunter survivor pages"
+   },
+   {
+    "source": "scramble",
+    "title": "Kuwaiti Lightning dispositions"
+   },
+   {
+    "source": "web:dstorm.eu",
+    "title": "Oman/Kuwait individual aircraft fates"
+   },
+   {
+    "source": "web:bacstrikemaster.co.uk",
+    "title": "Strikemaster survivors"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Map pins for Muscat monuments"
+   },
+   {
+    "source": "tripadvisor",
+    "title": "Reviews for currency"
+   }
+  ]
+ },
+ "lebanon": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "louisiana": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r4_midsouth",
+  "sources": []
+ },
+ "maine": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "malaysia_singapore": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "airhistory-net",
+    "title": "RSAF Museum dated photos"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass discovery"
+   },
+   {
+    "source": "museum",
+    "title": "RSAF Museum operator site"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "RMAF and Army museum inventories"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Displayed A-4 list: Singapore BuNos"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Construction numbers, conflicts"
+   },
+   {
+    "source": "web:mindef.gov.sg",
+    "title": "Reopening speech, Jun 2026"
+   },
+   {
+    "source": "web:airforce.mil.my",
+    "title": "RMAF news"
+   },
+   {
+    "source": "web:freemalaysiatoday.com",
+    "title": "Sendayan museum project"
+   },
+   {
+    "source": "web:asisbiz.com",
+    "title": "FM1064 and Kuala Kangsar Skyhawk"
+   }
+  ]
+ },
+ "maryland": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r2_midatlantic",
+  "sources": []
+ },
+ "massachusetts": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "michigan": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r5_greatlakes",
+  "sources": []
+ },
+ "minnesota": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r6_uppermidwest",
+  "sources": []
+ },
+ "mississippi": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r4_midsouth",
+  "sources": []
+ },
+ "missouri": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "HARM, Transportation Museum, Missouri Military History"
+   },
+   {
+    "source": "wikipedia",
+    "title": "HARM FAA-cited roster"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Kansas City airliners"
+   }
+  ]
+ },
+ "montana": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r7_rockies",
+  "sources": []
+ },
+ "nebraska": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "SAC & Aerospace Museum exhibit pages"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Nebraska locator and site dossiers"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Corroboration"
+   }
+  ]
+ },
+ "nevada": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Cactus Air Force dispersal, identities"
+   },
+   {
+    "source": "new:Carson City Airport Authority board packet, 19 Aug 2026",
+    "title": "Hangar 33 lease assignment"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "Cactus Air Force confirmation"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Serial confirmations"
+   },
+   {
+    "source": "museum",
+    "title": "Primary site sources"
+   }
+  ]
+ },
+ "new_hampshire": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "new_jersey": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r2_midatlantic",
+  "sources": []
+ },
+ "new_mexico": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Identities and display locations"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registrations for flying collections"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own pages and rosters"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Block and fate checks"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Cross-checks"
+   }
+  ]
+ },
+ "new_york": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Bulk registry owner sweeps"
+   },
+   {
+    "source": "new:US Army display-helicopter loan list",
+    "title": "14 upstate monument sites"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Locator: 149 NY rows, identities"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "2026 historic=aircraft extract"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "48 NY rows, Apr 2016"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own collection pages"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Serial checks"
+   },
+   {
+    "source": "hmdb",
+    "title": "Markers"
+   }
+  ]
+ },
+ "new_zealand": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "AFMNZ, Ashburton, Classic Flyers, Ferrymead pages"
+   },
+   {
+    "source": "adf-serials",
+    "title": "NZ serials: Skyhawk fates"
+   },
+   {
+    "source": "web:skyhawk.org",
+    "title": "Skyhawk Association fleet record"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Discovery and registration lists"
+   },
+   {
+    "source": "web:motataircraft.blogspot.com",
+    "title": "MOTAT per-airframe blog"
+   },
+   {
+    "source": "web:nzcivair.blogspot.com",
+    "title": "Dated field reports"
+   },
+   {
+    "source": "wikipedia",
+    "title": "MOTAT collections article"
+   }
+  ]
+ },
+ "north_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "openstreetmap",
+    "title": "Overpass historic/memorial=aircraft sweep"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Esri World Imagery, dated tiles"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated photos"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated photos"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Seed list of sites and candidate serials"
+   }
+  ]
+ },
+ "north_carolina": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r3_carolinas",
+  "sources": []
+ },
+ "north_dakota": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r6_uppermidwest",
+  "sources": []
+ },
+ "norway": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "WRO Norway locations: serials and coordinates"
+   },
+   {
+    "source": "international-f104-society",
+    "title": "Preserved in Norway"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own sites: types, addresses, access"
+   },
+   {
+    "source": "wikipedia",
+    "title": "no/en.wikipedia collection lists"
+   },
+   {
+    "source": "web:f-16.net",
+    "title": "Preserved RNoAF F-16s"
+   },
+   {
+    "source": "web:tu.no",
+    "title": "F-16 heritage airframes, 2021"
+   },
+   {
+    "source": "web:tracesofwar.com",
+    "title": "Grenselandmuseet Il-2"
+   }
+  ]
+ },
+ "ohio": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "MAPS and other museums' per-airframe pages"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Civil collections, year_built"
+   }
+  ]
+ },
+ "oklahoma": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "joe-baugher",
+    "title": "Serial pages"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Airframe and location dossiers"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated photographer logs"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registrations"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list"
+   },
+   {
+    "source": "hmdb",
+    "title": "Markers"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own sites"
+   }
+  ]
+ },
+ "oman": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "abpic",
+    "title": "Dated photos with c/n; highest weight"
+   },
+   {
+    "source": "flickr",
+    "title": "Dated 2016 Kuwait album"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Dated photos"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated photos"
+   },
+   {
+    "source": "thunder-and-lightnings",
+    "title": "Lightning and Hunter survivor pages"
+   },
+   {
+    "source": "scramble",
+    "title": "Kuwaiti Lightning dispositions"
+   },
+   {
+    "source": "web:dstorm.eu",
+    "title": "Oman/Kuwait individual aircraft fates"
+   },
+   {
+    "source": "web:bacstrikemaster.co.uk",
+    "title": "Strikemaster survivors"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Map pins for Muscat monuments"
+   },
+   {
+    "source": "tripadvisor",
+    "title": "Reviews for currency"
+   }
+  ]
+ },
+ "oregon": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Live DB 8 Sep 2026 + DEREG; WAAAM, Erickson etc."
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Civic-loan custody; Oregon monument leads"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Airframe dossiers; block checks, last sighting"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Tillamook and WAAAM articles (edited to Aug 2026)"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own current aircraft pages"
+   },
+   {
+    "source": "dvids",
+    "title": "Clackamas F-86 reassembly report and press"
+   }
+  ]
+ },
+ "paraguay": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "FAP museum page (Wayback 2021)"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Locator entries: identities"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated Loma Grande 707 photo, Feb 2025"
+   },
+   {
+    "source": "wikipedia",
+    "title": "es.wikipedia museum and Loma Grande"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim geocode"
+   }
+  ]
+ },
+ "pennsylvania": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "faa-registry",
+    "title": "Owner-name search: ~100 airframes"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Location dossiers: identities"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Jul 2026 historic=aircraft extract"
+   },
+   {
+    "source": "hmdb",
+    "title": "Marker coordinates and serials"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "15 PA rows, Apr 2016"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "Horsham report, Oct 2025"
+   },
+   {
+    "source": "roadside-america",
+    "title": "Erie visitor report, Apr 2026"
+   },
+   {
+    "source": "google-street-view",
+    "title": "Currency pass"
+   }
+  ]
+ },
+ "peru": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "flickr",
+    "title": "Dated photos: currency backbone"
+   },
+   {
+    "source": "abpic",
+    "title": "Las Palmas location listing (baseline)"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Peru Locator: coordinates, serials"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Memorial nodes and park names"
+   },
+   {
+    "source": "youtube",
+    "title": "Dated park sightings"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Museum address, hours, airframes"
+   },
+   {
+    "source": "museum",
+    "title": "museos.cultura.pe"
+   },
+   {
+    "source": "wikipedia",
+    "title": "es.wikipedia museum and type articles"
+   }
+  ]
+ },
+ "philippines": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:wrecks.hatenablog.com",
+    "title": "Dated on-site visits; currency backbone"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Type-survivor lists: two-thirds of sites"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "c/ns and ex-US serials"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "PAF Museum dated photos, Feb 2024"
+   },
+   {
+    "source": "web:yocumusa.com",
+    "title": "Duncan's F-86 Sabre register"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "PAF Museum and Air Force City Park serials"
+   }
+  ]
+ },
+ "qatar": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "rhode_island": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "russia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "russianplanes",
+    "title": "Monument registry, museum JSON/KML endpoints"
+   },
+   {
+    "source": "web:kpopov.ru",
+    "title": "Per-museum photo surveys"
+   },
+   {
+    "source": "wikipedia",
+    "title": "ru/en museum articles and aircraft list"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass sweep and Nominatim"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated photos 2019/2021"
+   },
+   {
+    "source": "museum",
+    "title": "cmvvs.ru and other museum sites"
+   },
+   {
+    "source": "aviamirinfo",
+    "title": "Ulyanovsk photo survey 2019"
+   },
+   {
+    "source": "web:aviation21.ru",
+    "title": "Museum of Victory transfer, Jun 2025"
+   },
+   {
+    "source": "web:livejournal.com",
+    "title": "Engels and Moscow surveys"
+   }
+  ]
+ },
+ "russia_monuments": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "russianplanes",
+    "title": "Monument database: 9,657 points with category"
+   }
+  ]
+ },
+ "saudi_arabia": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Locator and 15 location dossiers"
+   },
+   {
+    "source": "abpic",
+    "title": "Riyadh museum photos, Apr 2012"
+   },
+   {
+    "source": "thunder-and-lightnings",
+    "title": "Lightning survivor tables"
+   },
+   {
+    "source": "web:lightningassociation.co.uk",
+    "title": "Lightning survivor tables"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Lightning survivor section, museum and base articles"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Museum and base photos"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Single photo pages"
+   },
+   {
+    "source": "flickr",
+    "title": "Single photo pages"
+   },
+   {
+    "source": "new:Saudi Arabic press (Makkah, Al Bilad, SPA)",
+    "title": "Local reporting"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim reverse geocoding"
+   }
+  ]
+ },
+ "south_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:saairforce.co.za",
+    "title": "Wingrin's Unofficial SAAF Website tables"
+   },
+   {
+    "source": "abpic",
+    "title": "Serial and c/n photo search"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Dated Off-Airport photos 2018/2022"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Esri World Imagery for base displays"
+   },
+   {
+    "source": "new:Reid and Strumpfer, The Dassault Mirage F1 in SAAF service (Rev 2, 2025)",
+    "title": "Mirage F1 corrections"
+   }
+  ]
+ },
+ "south_carolina": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r3_carolinas",
+  "sources": []
+ },
+ "south_dakota": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r6_uppermidwest",
+  "sources": []
+ },
+ "southern_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "National Museums and Monuments of Zimbabwe, Gweru"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Livingstone photo, Jun 2025"
+   },
+   {
+    "source": "web:alamy.com",
+    "title": "Gweru Viscount photo, Nov 2019"
+   },
+   {
+    "source": "web:vickersviscount.net",
+    "title": "Viscount build and service dates"
+   },
+   {
+    "source": "warbird-registry",
+    "title": "Spitfire Rhodesian identity chain"
+   },
+   {
+    "source": "web:zimfieldguide.com",
+    "title": "Paired inventory"
+   },
+   {
+    "source": "web:aeroflight.co.uk",
+    "title": "Paired inventory"
+   }
+  ]
+ },
+ "sweden": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "wikipedia",
+    "title": "sv.wikipedia bevarade militara luftfarkoster list: backbone"
+   },
+   {
+    "source": "web:flyghistoria.org",
+    "title": "SFF museum list and flygminnesmarken register"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own sites: status, address, access"
+   },
+   {
+    "source": "web:corren.se",
+    "title": "Linkoping E4 pylon installation"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Frosön Draken photo, 2004"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim coordinates"
+   },
+   {
+    "source": "web:ipmsstockholm.se",
+    "title": "Museum walk-round reports"
+   }
+  ]
+ },
+ "syria": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "tennessee": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r4_midsouth",
+  "sources": []
+ },
+ "texas": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "nmusaf-loans",
+    "title": "Aircraft on Loan list: spine"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "Serial pages and dispositions"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Dossiers with coordinates and dated photos"
+   },
+   {
+    "source": "abpic",
+    "title": "Photographer logs incl. 2024 survey trip"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registrations and deregistrations"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own pages"
+   }
+  ]
+ },
+ "thailand": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:thai-aviation.net",
+    "title": "Steve Darke's preserved-aircraft PDFs, 2026"
+   },
+   {
+    "source": "web:aviationspottersonline.com",
+    "title": "Dec 2017 visit report (U-Tapao)"
+   },
+   {
+    "source": "wikipedia",
+    "title": "th.wikipedia museum history"
+   },
+   {
+    "source": "museum",
+    "title": "Jesada Technik Museum site"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Site discovery only"
+   }
+  ]
+ },
+ "turkey": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "uae": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "abpic",
+    "title": "Dated Al Mahatta and CERT photos"
+   },
+   {
+    "source": "web:ruudleeuw.com",
+    "title": "Al Mahatta 2010 visit"
+   },
+   {
+    "source": "web:sites.google.com",
+    "title": "lgarey RAF Sharjah page: identities, c/ns"
+   },
+   {
+    "source": "museum",
+    "title": "Sharjah Museums Al Mahatta page"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Emirates National Auto Museum TriStar photos"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "Anson identity photo"
+   },
+   {
+    "source": "flickr",
+    "title": "Dated photos 2015/2020"
+   },
+   {
+    "source": "web:vc10.net",
+    "title": "VC10 timeline"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Comet XK655 dossier"
+   },
+   {
+    "source": "new:UAE local press (The National, Khaleej Times, Gulf News)",
+    "title": "Display confirmations"
+   }
+  ]
+ },
+ "uk": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "eurodemobbed",
+    "title": "Dated last sightings by county; spine"
+   },
+   {
+    "source": "museum",
+    "title": "RAF Museum, NMRN, Newark, Midland and other own pages"
+   },
+   {
+    "source": "demobbed",
+    "title": "Dated sightings (RAF Museum, Yeovilton passes)"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Scottish/NI museum inventories"
+   },
+   {
+    "source": "thunder-and-lightnings",
+    "title": "Survivor pages with dated visits"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "RAF Museum Midlands disposals update"
+   },
+   {
+    "source": "new:Oxford Aviation Group site log, Dumfries, 2 Oct 2021",
+    "title": "Dated site log"
+   },
+   {
+    "source": "abpic",
+    "title": "Dated photos and BAPC identities"
+   },
+   {
+    "source": "web:navywings.org.uk",
+    "title": "Ownership and airworthiness"
+   }
+  ]
+ },
+ "uruguay": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museo Aeronautico hangar list (Wayback Jan 2026)"
+   },
+   {
+    "source": "web:fau.mil.uy",
+    "title": "FAU news via Wayback"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Locator and airframe dossiers"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated photos 2011-2017"
+   },
+   {
+    "source": "jetphotos",
+    "title": "S-2G photo, 2019"
+   },
+   {
+    "source": "helis",
+    "title": "FAU Wessex production list"
+   }
+  ]
+ },
+ "utah": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Hill Aerospace Museum pages and floor map"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "C-7B move, B-29 identity"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Registrations"
+   }
+  ]
+ },
+ "venezuela": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Museum location dossier 4170 (2012)"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Museo Aeronautico de Maracay photo sets"
+   },
+   {
+    "source": "web:steemit.com",
+    "title": "Visitor report, Aug 2025"
+   },
+   {
+    "source": "jetphotos",
+    "title": "Gate guard and museum photos"
+   },
+   {
+    "source": "airhistory-net",
+    "title": "DC-3 false identity remarks"
+   },
+   {
+    "source": "warbird-registry",
+    "title": "B-25 histories"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum background and survivor lists"
+   }
+  ]
+ },
+ "vermont": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r1_newengland",
+  "sources": []
+ },
+ "vietnam": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "kitmasterbloke Hanoi Air Force Museum album, Apr 2025"
+   },
+   {
+    "source": "web:oldjets.net",
+    "title": "Jan-Feb 2025 visit"
+   },
+   {
+    "source": "web:vnexpress.net",
+    "title": "Southern AF Museum and Ta Con coverage"
+   },
+   {
+    "source": "web:thanhnien.vn",
+    "title": "Southern AF Museum coverage, Apr 2025"
+   },
+   {
+    "source": "wikipedia",
+    "title": "vi.wikipedia Zone 5 Military Museum inventory"
+   },
+   {
+    "source": "web:vtcnews.vn",
+    "title": "Military History Museum outdoor inventory"
+   },
+   {
+    "source": "web:caa.gov.vn",
+    "title": "Aviation Museum at Gia Lam"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Coordinates and ward names"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Uncontaminated southern lists, flagged"
+   }
+  ]
+ },
+ "virginia": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "airandspace.si.edu object pages; museums' own pages"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Udvar-Hazy roster enumeration, site coordinates"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Owner-name search (Military Aviation Museum)"
+   },
+   {
+    "source": "hmdb",
+    "title": "Marker fixes (Air Power Park etc.)"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Dossiers (Langley, F-14D)"
+   },
+   {
+    "source": "web:jble.af.mil",
+    "title": "Joint Base Langley-Eustis official article"
+   },
+   {
+    "source": "silverhawk",
+    "title": "Fort Eustis rows, flagged single-source"
+   }
+  ]
+ },
+ "washington": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museum of Flight per-aircraft Specs panels"
+   }
+  ]
+ },
+ "west_africa": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "openstreetmap",
+    "title": "Overpass sweep, reverse-geocoded"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Esri World Imagery with dated tiles"
+   },
+   {
+    "source": "spottingmode",
+    "title": "WRO locations (second pass)"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Dated EXIF photographs"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Lead list"
+   }
+  ]
+ },
+ "west_virginia": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r2_midatlantic",
+  "sources": []
+ },
+ "wisconsin": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "EAA aircraft collection listing"
+   }
+  ]
+ },
+ "wyoming": {
+  "research_month": "2026-09",
+  "inherit": "REGION:r7_rockies",
+  "sources": []
+ },
+ "yemen": {
+  "research_month": "2026-09",
+  "inherit": "ROOT:MIDDLE_EAST_NOTES.md",
+  "sources": []
+ },
+ "zero_sweep_sep2026": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "wikipedia",
+    "title": "Native-language Wikipedia articles"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass on three mirrors"
+   },
+   {
+    "source": "web:commons.wikimedia.org",
+    "title": "Commons categories and photos"
+   },
+   {
+    "source": "spottingmode",
+    "title": "WRO status codes"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "Guam B-52D scrapping"
+   },
+   {
+    "source": "thunder-and-lightnings",
+    "title": "Falklands Phantom nose"
+   },
+   {
+    "source": "aviationmuseum-eu",
+    "title": "Falklands double-source"
+   }
+  ]
+ },
+ "ROOT:castle_air_museum_NOTES.md": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Castle Air Museum collection listing"
+   },
+   {
+    "source": "web:skytamer.com",
+    "title": "Actual airframe identities behind markings"
+   }
+  ]
+ },
+ "ROOT:MIDDLE_EAST_NOTES.md": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "spottingmode",
+    "title": "WRO: carried the region, all Turkish coordinates"
+   },
+   {
+    "source": "satellite-imagery",
+    "title": "Esri World Imagery dated tiles"
+   },
+   {
+    "source": "new:Turkish local newspapers",
+    "title": "Niğde Phantom and other monuments"
+   }
+  ]
+ },
+ "ROOT:SOUTH_AMERICA_NOTES.md": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museums' own pages, PDFs and REST feeds"
+   },
+   {
+    "source": "web:forum.aeroentusiasta.com.br",
+    "title": "AeroEntusiasta 2026 compilation (Brazil)"
+   },
+   {
+    "source": "new:ABRAPAC, Aeronaves preservadas e estocadas no Brasil (2019)",
+    "title": "Brazil compilation"
+   },
+   {
+    "source": "web:gacetaeronautica.com",
+    "title": "Argentine type censuses"
+   },
+   {
+    "source": "web:aerospotter.blogspot.com",
+    "title": "Roll Out blog (Argentina)"
+   },
+   {
+    "source": "web:aeron-aves.blogspot.com",
+    "title": "Aeronaves Preservadas blog (Argentina)"
+   },
+   {
+    "source": "web:tallyho.cl",
+    "title": "Chile"
+   },
+   {
+    "source": "web:fac.mil.co",
+    "title": "FAC press (Colombia)"
+   },
+   {
+    "source": "web:fae.mil.ec",
+    "title": "FAE press (Ecuador)"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Nominatim geocoding of 280 sites"
+   }
+  ]
+ },
+ "ROOT:WORLDS_LARGEST_NOTES.md": {
+  "research_month": null,
+  "inherit": null,
+  "sources": [
+   {
+    "source": "museum",
+    "title": "Museums' own sites (Le Bourget inventory, Evergreen)"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "Evergreen location dossier: nearly all identifiers"
+   },
+   {
+    "source": "web:aviamuseum.ru",
+    "title": "Monino volunteer roster with hangar locations"
+   },
+   {
+    "source": "ukserials",
+    "title": "Duxford serials"
+   },
+   {
+    "source": "abpic",
+    "title": "Duxford serials"
+   },
+   {
+    "source": "caa-ginfo",
+    "title": "Duxford civil registrations"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Evergreen N-numbers"
+   }
+  ]
+ },
+ "REGION:r1_newengland": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Locator/LocationDossier: serials, c/ns, arc-second fixes"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Bulk ReleasableAircraft Sep 2026; museum currency"
+   },
+   {
+    "source": "museum",
+    "title": "Museums' own collection pages, fetched 2026-09-10"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass historic=aircraft; currency for monuments"
+   },
+   {
+    "source": "joe-baugher",
+    "title": "USAF/USN serial pages; painted-number corrections"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum collection lists, Loring Hound Dog"
+   },
+   {
+    "source": "silverhawk",
+    "title": "Lead list only; Quonset dispersal destinations"
+   },
+   {
+    "source": "web:pressherald.com",
+    "title": "Brunswick display, July 2025"
+   }
+  ]
+ },
+ "REGION:r2_midatlantic": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Per-location dossiers; monument fixes, identity"
+   },
+   {
+    "source": "museum",
+    "title": "AMC, College Park, Wildwood, Massey, Millville pages"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Aircraft on Loan by Location; 62 rows, custody"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Bulk registry: Hagerstown, Delaware, Massey fleets"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass; currency spine for monuments"
+   },
+   {
+    "source": "web:api.si.edu",
+    "title": "Smithsonian Open Access API: NASM Mall locations"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Collection tables and survivor lists"
+   },
+   {
+    "source": "vintage-aviation-news",
+    "title": "NASM gallery reopening July 2026"
+   },
+   {
+    "source": "hmdb",
+    "title": "Guardian Park marker"
+   },
+   {
+    "source": "tripadvisor",
+    "title": "Dated Feb 2026 visit, Air Victory Museum"
+   }
+  ]
+ },
+ "REGION:r3_carolinas": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "89 NC / 46 SC locations; identity and fixes"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "56 NC/SC loan rows; custody and USAF serials"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass; 2024-25 serial-tagged currency spine"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Bulk registry; museum fleets, c/ns, YEAR-MFR"
+   },
+   {
+    "source": "museum",
+    "title": "Sullenberger (Wayback), Hickory, Patriots Point etc."
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum articles"
+   },
+   {
+    "source": "hmdb",
+    "title": "Goldsboro, Citadel, New River, Pope markers"
+   }
+  ]
+ },
+ "REGION:r4_midsouth": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Identity backbone; 105 location dossiers"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass 2026 extract; currency spine"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Beechcraft Heritage, Swift, TN museum rosters"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list; custody, confirmed 44 airframes"
+   },
+   {
+    "source": "museum",
+    "title": "Barksdale, TN Museum of Aviation, Beechcraft etc."
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor lists (AH-56A)"
+   }
+  ]
+ },
+ "REGION:r5_greatlakes": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Identity: per-site serials, c/ns, fixes"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "Loan list; backbone of the monument set"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Bulk registry IL/IN/MI; 2026 museum currency"
+   },
+   {
+    "source": "museum",
+    "title": "Air Zoo, Selfridge, Grissom, IN Military Museum pages"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass; Michigan only partially returned"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor and museum articles, cross-checks"
+   },
+   {
+    "source": "roadside-america",
+    "title": "Rantoul currency"
+   },
+   {
+    "source": "silverhawk",
+    "title": "Lead list only; three monument leads"
+   }
+  ]
+ },
+ "REGION:r6_uppermidwest": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Military serials, c/ns, fixes; 136 dossiers"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Primary museum discovery, 446 rows, Sep 2026"
+   },
+   {
+    "source": "nmusaf-loans",
+    "title": "July 2015 loan list; 174 civic-loan rows"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass; only current source for monuments"
+   },
+   {
+    "source": "museum",
+    "title": "Fagen, CAF MN, Fargo, Dakota Territory, Iowa pages"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Collection lists, cross-check only"
+   },
+   {
+    "source": "web:nps.gov",
+    "title": "Minuteman Missile NHS / Delta-09"
+   }
+  ]
+ },
+ "REGION:r7_rockies": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "nmusaf-loans",
+    "title": "July 2015 list; 59 MT/WY/AK rows, custody"
+   },
+   {
+    "source": "aerial-visuals",
+    "title": "135 locations; identity and fixes"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass; MT and AK currency, WY returned zero"
+   },
+   {
+    "source": "faa-registry",
+    "title": "181 museum-owner rows; Alaska Aviation Museum"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Survivor lists, serial corroboration"
+   },
+   {
+    "source": "museum",
+    "title": "warrenmuseum.com, malmstrom.af.mil access/hours"
+   },
+   {
+    "source": "tripadvisor",
+    "title": "Sep 2026 review, Malmstrom Museum"
+   }
+  ]
+ },
+ "REGION:r8_topup": {
+  "research_month": "2026-09",
+  "inherit": null,
+  "sources": [
+   {
+    "source": "aerial-visuals",
+    "title": "Location + AirframeDossier latest-location checks"
+   },
+   {
+    "source": "faa-registry",
+    "title": "Dakota Aviation Museum C-47, Greybull checks"
+   },
+   {
+    "source": "openstreetmap",
+    "title": "Overpass currency + Nominatim reverse geocoding"
+   },
+   {
+    "source": "wikipedia",
+    "title": "Museum collection and state museum lists"
+   },
+   {
+    "source": "museum",
+    "title": "Wyoming Military Department museum page"
+   }
+  ]
+ }
+}

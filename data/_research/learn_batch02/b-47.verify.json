@@ -1,0 +1,41 @@
+{
+ "slug": "b-47",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196900/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet#Specifications_(B-47E)",
+   "loaded": true
+  },
+  {
+   "url": "https://museumofflight.org/aircraft/boeing-wb-47e-stratojet",
+   "loaded": true
+  },
+  {
+   "url": "https://www.thisdayinaviation.com/17-june-1986/",
+   "loaded": true
+  },
+  {
+   "url": "https://warbirdregistry.org/jetregistry/b47-520410.html",
+   "loaded": true
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "Two EB-47Es used by the US Navy kept flying until December 1977 [2].",
+   "problem": "Wikipedia says the Navy kept the EB-47Es \"in occasional use ... until December 1977\" and that the two Navy EB-47Es \"were the last B-47s in service, 52-0410 performed its last flight on 20 December 1977\". Only one aircraft is dated to December 1977; the page does not say both flew until then.",
+   "fix": "Two EB-47Es on loan to the US Navy were the last B-47s in service, and the last of them flew in December 1977 [2]."
+  }
+ ],
+ "supported_count": 36,
+ "notes": "retired_year 1977 settled as correct: the only operators were the USAF, the US Navy (EB-47E and NB-47E, on loan) and the RCAF (one B-47B, 1956-57). USAF's last were WB-47Es in 1969 (NMUSAF; Museum of Flight: last weather mission 29 October 1969), the Navy's EB-47E 52-0410 last flew 20 December 1977 (Wikipedia, which also sets infobox 'retired 1977 (EB-47E)'); This Day in Aviation independently gives service '1951 to 1977'. The 17 June 1986 China Lake to Castle flight of 52-0166 was a museum ferry, not service. Description's '1977' is correctly sourced to Wikipedia. Spec block checked against wikitext heading '==Specifications (B-47E)==', ref Quest for Performance: crew 3; 6 x J47-GE-25; 107 ft 1 in = 32.64 m; 116 ft = 35.36 m; 28 ft = 8.53 m; 607 mph = 976.9 km/h; ceiling 40,500 ft = 12,344 m (ceiling line cites Boeing within the same block). All conversions correct. range_km rightly absent: the block gives only combat range (2,013 mi) and ferry range (4,647 mi). first_flight 17 Dec 1947 (Wikipedia, NMUSAF); introduced 1951 (NMUSAF May 1951, Wikipedia June 1951). 'first large multi-engine swept-wing airplane', '35-degree', 'backbone of SAC medium-bomber fleet' all confirmed on Museum of Flight page; bicycle gear with outrigger struts on inboard pods, ribbon chute, radar-controlled tail turret confirmed on Wikipedia; 'Between 1947 and 1957, Boeing, Douglas and Lockheed built over 2,000' verbatim NMUSAF."
+}

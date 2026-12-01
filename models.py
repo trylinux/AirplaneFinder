@@ -25,7 +25,11 @@ class User(UserMixin, db.Model):
 
     id = db.Column(db.Integer, primary_key=True)
     username = db.Column(db.String(80), unique=True, nullable=False)
-    email = db.Column(db.String(200))
+    email = db.Column(db.String(200), unique=True)
+    email_verified_at = db.Column(db.DateTime, nullable=True)
+    # Only accounts created through public sign-up while email is configured
+    # set this. Existing and administrator-created accounts stay usable.
+    email_verification_required = db.Column(db.Boolean, nullable=False, default=False)
     password_hash = db.Column(db.String(256), nullable=False)
     role = db.Column(db.String(20), nullable=False, default="viewer")  # admin, aircraft_admin, manager, viewer
     is_active_user = db.Column("is_active", db.Boolean, default=True)
@@ -40,6 +44,13 @@ class User(UserMixin, db.Model):
     failed_login_count = db.Column(db.Integer, default=0, nullable=False)
     locked_until = db.Column(db.DateTime, nullable=True)
     created_at = db.Column(db.DateTime, server_default=db.func.now())
+    # Per-user session secret. It is part of the Flask-Login identity
+    # (see get_id), so rotating it invalidates every session and remember
+    # cookie already issued for this user. Rotated on logout, password
+    # change, role change and deactivation. NULL only on rows that predate
+    # the column; such a row cannot authenticate until its next login.
+    session_token = db.Column(db.String(64), nullable=True,
+                              default=lambda: secrets.token_hex(32))
 
     # Default lazy loading; the only site that walks user.api_keys is
     # User.to_dict. Everywhere else queries ApiKey directly via its own model.
@@ -54,13 +65,26 @@ class User(UserMixin, db.Model):
     def set_password(self, password):
         self.password_hash = generate_password_hash(password)
 
-    def get_id(self):
-        """Changing a password invalidates both session and remember cookies."""
-        fingerprint = hashlib.sha256(self.password_hash.encode()).hexdigest()
-        return f'{self.id}:{fingerprint}'
-
     def check_password(self, password):
         return check_password_hash(self.password_hash, password)
+
+    def get_id(self):
+        """Flask-Login identity: ``<id>:<session_token>``.
+
+        The stock UserMixin returns the bare id, which makes the signed
+        remember cookie a credential that never expires and cannot be
+        revoked. Binding the token in means load_user can reject any
+        cookie minted before the last rotation."""
+        return f"{self.id}:{self.session_token or ''}"
+
+    def ensure_session_token(self):
+        """Give a pre-migration row its first token. Caller commits."""
+        if not self.session_token:
+            self.rotate_session_token()
+
+    def rotate_session_token(self):
+        """Invalidate every existing session for this user. Caller commits."""
+        self.session_token = secrets.token_hex(32)
 
     @property
     def is_active(self):
@@ -159,6 +183,8 @@ class User(UserMixin, db.Model):
             "id": self.id,
             "username": self.username,
             "email": self.email,
+            "email_verified": self.email_verified_at is not None,
+            "email_verified_at": self.email_verified_at.isoformat() if self.email_verified_at else None,
             "role": self.role,
             "is_admin": self.is_admin,
             "is_active": self.is_active,
@@ -171,6 +197,38 @@ class User(UserMixin, db.Model):
             "assigned_countries": [a.country for a in self.country_assignments],
             "api_keys": [k.to_dict() for k in self.api_keys if k.is_active],
         }
+
+
+class LoginThrottle(db.Model):
+    """Failed-login counter for one (username, client address) pair.
+
+    The account-level counter on User locks the account for everybody,
+    which lets a stranger lock out a named user with five bad guesses.
+    This row scopes the fast lock to the address the guesses came from;
+    the account-level lock stays as a slower backstop against guessing
+    spread across many addresses. Rows exist for unknown usernames too,
+    so the lock response says nothing about whether an account exists.
+    """
+    __tablename__ = "login_throttle"
+    __table_args__ = (db.UniqueConstraint("username", "ip", name="uq_login_throttle"),)
+
+    id = db.Column(db.Integer, primary_key=True)
+    username = db.Column(db.String(80), nullable=False)   # lowercased
+    ip = db.Column(db.String(45), nullable=False)
+    failed_count = db.Column(db.Integer, nullable=False, default=0)
+    locked_until = db.Column(db.DateTime, nullable=True)
+    updated_at = db.Column(db.DateTime, nullable=False,
+                           default=lambda: datetime.now(timezone.utc),
+                           onupdate=lambda: datetime.now(timezone.utc), index=True)
+
+    @property
+    def is_locked(self):
+        if self.locked_until is None:
+            return False
+        lu = self.locked_until
+        if lu.tzinfo is None:
+            lu = lu.replace(tzinfo=timezone.utc)
+        return datetime.now(timezone.utc) < lu
 
 
 class UserMuseumAssignment(db.Model):
@@ -298,6 +356,12 @@ class Museum(db.Model):
         passive_deletes=True,
     )
 
+    citations = db.relationship(
+        "MuseumCitation", back_populates="museum",
+        cascade="all, delete-orphan", passive_deletes=True,
+        order_by="(MuseumCitation.basis, MuseumCitation.position, MuseumCitation.id)",
+    )
+
     @property
     def has_coordinates(self):
         return self.latitude is not None and self.longitude is not None
@@ -402,6 +466,12 @@ class Aircraft(db.Model):
         passive_deletes=True,
     )
     aliases = db.relationship("AircraftAlias", back_populates="aircraft", cascade="all, delete-orphan", lazy="joined")
+    # Ordered for display; lazy="select" so search results never pay for them.
+    citations = db.relationship(
+        "AircraftCitation", back_populates="aircraft",
+        cascade="all, delete-orphan", passive_deletes=True,
+        order_by="(AircraftCitation.basis, AircraftCitation.position, AircraftCitation.id)",
+    )
 
     # Note: full_designation is declared above as a generated column. Loaded
     # instances have it populated by the database; unflushed new instances see
@@ -567,14 +637,21 @@ def manufacturer_matches(scope, manufacturer):
     An empty scope matches everything -- that is the unscoped default. An
     empty manufacturer against a non-empty scope does NOT match: an airframe
     with no recorded builder cannot be shown to be the right one.
+
+    A scope may list alternatives separated by "|", for a type whose
+    builder changed name partway through production and where an unrelated
+    aircraft shares the designation: "Blackburn|Hawker Siddeley" keeps both
+    halves of Buccaneer production and still refuses the Buzzman ultralight.
+    One prefix cannot do that, because the two names do not prefix-match.
     """
-    scope_key = _TYPE_KEY_NOISE.sub("", (scope or "").upper())
-    if not scope_key:
+    parts = [_TYPE_KEY_NOISE.sub("", p.upper()) for p in (scope or "").split("|")]
+    parts = [p for p in parts if p]
+    if not parts:
         return True
     mfr_key = _TYPE_KEY_NOISE.sub("", (manufacturer or "").upper())
     if not mfr_key:
         return False
-    return mfr_key.startswith(scope_key) or scope_key.startswith(mfr_key)
+    return any(mfr_key.startswith(p) or p.startswith(mfr_key) for p in parts)
 
 
 class AircraftType(db.Model):
@@ -925,6 +1002,13 @@ class AircraftFact(db.Model):
         db.ForeignKey("aircraft.id", ondelete="SET NULL"),
         nullable=True,
     )
+    # What the fact is ABOUT, as designations: "SR-71", or several for one
+    # family ("Harrier, AV-8, Sea Harrier"). Most facts describe a type, not
+    # one airframe, and aircraft_id can only point at one airframe -- so
+    # without this a type-level fact linked to nothing in the catalogue.
+    # Matched with type_match_key(), the same key the type library uses,
+    # so "SR-71" reaches every SR-71A/B/C however the model was written.
+    designations = db.Column(db.String(255))
     # Hide a fact without deleting it — useful when something is disputed
     # but you don't want to lose the text.
     is_active = db.Column(db.Boolean, default=True, nullable=False)
@@ -940,9 +1024,40 @@ class AircraftFact(db.Model):
             "source_url": safe_http_url(self.source_url),
             "aircraft_id": self.aircraft_id,
             "aircraft": self.aircraft.to_dict() if self.aircraft else None,
+            "designations": self.designation_list(),
             "is_active": bool(self.is_active),
             "created_at": self.created_at.isoformat() if self.created_at else None,
         }
+
+
+    def designation_list(self):
+        """The designations as a clean list, in the order written."""
+        return split_designations(self.designations)
+
+    def match_keys(self):
+        """type_match_key() of every designation, de-duplicated, in order."""
+        keys = []
+        for d in self.designation_list():
+            k = type_match_key(d)
+            if k and k not in keys:
+                keys.append(k)
+        return keys
+
+
+def split_designations(raw):
+    """"Harrier, AV-8; Sea Harrier" -> ["Harrier", "AV-8", "Sea Harrier"].
+
+    Comma or semicolon separated. Blank parts are dropped and duplicates
+    (by match key, so "SR-71" and "sr71" are one) keep the first spelling.
+    """
+    out, seen = [], set()
+    for part in re.split(r"[,;]", raw or ""):
+        part = " ".join(part.split())
+        key = type_match_key(part)
+        if part and key and key not in seen:
+            seen.add(key)
+            out.append(part)
+    return out
 
 
 class AircraftHistoryEvent(db.Model):
@@ -977,6 +1092,234 @@ class AircraftHistoryEvent(db.Model):
         result["source_url"] = safe_http_url(self.source_url)
         result["updated_at"] = self.updated_at.isoformat() if self.updated_at else None
         return result
+
+
+# ── Sources and citations ─────────────────────────────────────────────
+#
+# Every catalogue record should say where it came from. A Source is a
+# publication or database consulted ("russianplanes.net", "NMUSAF loan
+# list"); a citation ties one record to one source, optionally to the exact
+# page (url), with what was consulted (title) and when it was true
+# (source_date). Sources are a registry rather than free text on each row so
+# 9,000 citations of Aerial Visuals are one name spelled one way, and the
+# registry can be corrected in one place when a site moves or dies.
+#
+# basis says how strong the link is:
+#   'record' -- the source was consulted for THIS record
+#   'batch'  -- the record was compiled in a research batch that used this
+#               source; it is provenance, not a claim the page says so.
+# The site prints the two separately ("Sources" / "Compiled from").
+#
+# source_date is ISO-8601 truncated to whatever precision is known
+# ("2024", "2024-11", "2024-11-26"): those sort correctly as strings, and a
+# DATE column would force a false day onto "Street View, Nov 2024".
+
+SOURCE_KINDS = (
+    "registry",    # official serial/registration registers (FAA, adf-serials)
+    "database",    # enthusiast airframe databases (Aerial Visuals, russianplanes)
+    "museum",      # the holding museum's own pages
+    "official",    # government, military or loan-list documents
+    "reference",   # encyclopaedic / secondary (Wikipedia, books)
+    "imagery",     # satellite, Street View, OpenStreetMap
+    "photo",       # dated photographs (ABPic, Flickr, jetphotos)
+    "news",        # press and magazines
+    "survey",      # third-party site surveys and directories
+    "other",
+)
+CITATION_BASES = ("record", "batch")
+SOURCE_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$")
+
+
+def citation_key(source_id, url=None, title=None, basis="record"):
+    """Stable identity of one citation on one record.
+
+    Re-sending the same citation is then a no-op rather than a duplicate,
+    which is what makes the bulk applier safe to re-run.
+    """
+    raw = "|".join([str(source_id), (url or "").strip(), (title or "").strip().lower(),
+                    basis or "record"])
+    return hashlib.sha1(raw.encode("utf-8")).hexdigest()
+
+
+class Source(db.Model):
+    __tablename__ = "sources"
+
+    id = db.Column(db.Integer, primary_key=True)
+    slug = db.Column(db.String(80), nullable=False, unique=True)
+    name = db.Column(db.String(200), nullable=False)
+    publisher = db.Column(db.String(200))
+    homepage_url = db.Column(db.String(500))
+    kind = db.Column(db.String(20), nullable=False, default="other")
+    # Editorial note on the source itself ("dead since 2024; Wayback capture
+    # 20211025221528"). Shown to admins, not on public pages.
+    notes = db.Column(db.Text)
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+    updated_at = db.Column(db.DateTime, server_default=db.func.now(), onupdate=db.func.now())
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "slug": self.slug,
+            "name": self.name,
+            "publisher": self.publisher,
+            "homepage_url": self.homepage_url,
+            "kind": self.kind,
+            "notes": self.notes,
+        }
+
+
+class _CitationMixin:
+    id = db.Column(db.Integer, primary_key=True)
+    url = db.Column(db.String(1000))
+    title = db.Column(db.String(300))
+    source_date = db.Column(db.String(10))
+    basis = db.Column(db.String(10), nullable=False, default="record")
+    position = db.Column(db.Integer, nullable=False, default=0)
+    citation_key = db.Column(db.String(40), nullable=False)
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+
+    def to_dict(self):
+        src = self.source
+        return {
+            "id": self.id,
+            "source": src.slug if src else None,
+            "source_name": src.name if src else None,
+            "source_kind": src.kind if src else None,
+            "url": self.url or (src.homepage_url if src else None),
+            "page_url": self.url,
+            "title": self.title,
+            "source_date": self.source_date,
+            "basis": self.basis,
+            "position": self.position,
+        }
+
+
+class AircraftCitation(_CitationMixin, db.Model):
+    __tablename__ = "aircraft_citations"
+    __table_args__ = (
+        db.UniqueConstraint("aircraft_id", "citation_key", name="uq_aircraft_citation"),
+    )
+
+    aircraft_id = db.Column(db.Integer, db.ForeignKey("aircraft.id", ondelete="CASCADE"),
+                            nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    aircraft = db.relationship("Aircraft", back_populates="citations")
+
+
+class MuseumCitation(_CitationMixin, db.Model):
+    __tablename__ = "museum_citations"
+    __table_args__ = (
+        db.UniqueConstraint("museum_id", "citation_key", name="uq_museum_citation"),
+    )
+
+    museum_id = db.Column(db.Integer, db.ForeignKey("museums.id", ondelete="CASCADE"),
+                          nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    museum = db.relationship("Museum", back_populates="citations")
+
+
+class TypeHistory(db.Model):
+    """The long-form history of one aircraft type: the Learn page.
+
+    One per AircraftType. The type's own description is a ~150-word
+    identification card; this is the history behind it, in ordered
+    sections. It hangs off the type record rather than off a designation
+    string so the page inherits everything the type library already
+    resolves: specs, aliases, licence builders and every airframe on display.
+
+    Plain text, not Markdown or HTML. Paragraphs are separated by blank
+    lines and "[3]" cites the third entry in citations; both are rendered
+    by the template with autoescaping on, so a history can never carry
+    markup into the page and needs no sanitizer dependency.
+
+    status: "draft" is visible to staff only, "published" to everyone.
+    """
+    __tablename__ = "type_histories"
+
+    id = db.Column(db.Integer, primary_key=True)
+    aircraft_type_id = db.Column(db.Integer, db.ForeignKey("aircraft_types.id", ondelete="CASCADE"),
+                                 nullable=False, unique=True)
+    summary = db.Column(db.Text, nullable=False)          # the lede: 1-3 sentences
+    status = db.Column(db.String(10), nullable=False, default="draft")
+    created_by = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="SET NULL"))
+    updated_by = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="SET NULL"))
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+    updated_at = db.Column(db.DateTime, server_default=db.func.now(), onupdate=db.func.now())
+
+    aircraft_type = db.relationship(
+        "AircraftType",
+        backref=db.backref("history", uselist=False, cascade="all, delete-orphan",
+                           passive_deletes=True))
+    sections = db.relationship("TypeHistorySection", order_by="TypeHistorySection.position",
+                               cascade="all, delete-orphan", back_populates="history")
+    citations = db.relationship("TypeHistoryCitation", order_by="TypeHistoryCitation.position",
+                                cascade="all, delete-orphan", back_populates="history")
+
+    STATUSES = ("draft", "published")
+
+    @property
+    def is_published(self):
+        return self.status == "published"
+
+    @property
+    def word_count(self):
+        return sum(len((s.body or "").split()) for s in self.sections) + len(self.summary.split())
+
+    def to_dict(self, full=True):
+        t = self.aircraft_type
+        d = {
+            "id": self.id,
+            "slug": t.slug if t else None,
+            "aircraft_type_id": self.aircraft_type_id,
+            "designation": t.designation if t else None,
+            "display_name": t.display_name if t else None,
+            "summary": self.summary,
+            "status": self.status,
+            "word_count": self.word_count,
+            "updated_at": self.updated_at.isoformat() if self.updated_at else None,
+        }
+        if full:
+            d["sections"] = [s.to_dict() for s in self.sections]
+            d["citations"] = [c.to_dict() for c in self.citations]
+        return d
+
+
+class TypeHistorySection(db.Model):
+    __tablename__ = "type_history_sections"
+
+    id = db.Column(db.Integer, primary_key=True)
+    history_id = db.Column(db.Integer, db.ForeignKey("type_histories.id", ondelete="CASCADE"),
+                           nullable=False, index=True)
+    position = db.Column(db.Integer, nullable=False, default=0)
+    heading = db.Column(db.String(120), nullable=False, default="")   # "" = untitled
+    body = db.Column(db.Text, nullable=False)
+
+    history = db.relationship("TypeHistory", back_populates="sections")
+
+    @property
+    def anchor(self):
+        return re.sub(r"[^a-z0-9]+", "-", self.heading.lower()).strip("-") or f"s{self.position}"
+
+    def to_dict(self):
+        return {"heading": self.heading, "body": self.body, "position": self.position}
+
+
+class TypeHistoryCitation(_CitationMixin, db.Model):
+    __tablename__ = "type_history_citations"
+    __table_args__ = (
+        db.UniqueConstraint("history_id", "citation_key", name="uq_type_history_citation"),
+    )
+
+    history_id = db.Column(db.Integer, db.ForeignKey("type_histories.id", ondelete="CASCADE"),
+                           nullable=False, index=True)
+    source_id = db.Column(db.Integer, db.ForeignKey("sources.id", ondelete="RESTRICT"),
+                          nullable=False, index=True)
+    source = db.relationship("Source", lazy="joined")
+    history = db.relationship("TypeHistory", back_populates="citations")
 
 
 class ZipCode(db.Model):

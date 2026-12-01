@@ -1,0 +1,118 @@
+name: CI and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      skip_audit:
+        description: "Skip the pip-audit gate (e.g. hotfix while an unrelated CVE is open)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-prod.txt
+            requirements-dev.txt
+      - name: Install
+        run: pip install -r requirements-prod.txt -r requirements-dev.txt
+      - name: Tests (SQLite in-memory, no services needed)
+        run: pytest -q --maxfail=20
+
+  audit:
+    if: github.event_name != 'workflow_dispatch' || !inputs.skip_audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: pip-audit (scripts/security_check.sh)
+        run: bash scripts/security_check.sh
+
+  deploy:
+    needs: [test, audit]
+    # audit may be skipped on manual dispatch; test must have passed.
+    if: >-
+      always()
+      && needs.test.result == 'success'
+      && (needs.audit.result == 'success' || needs.audit.result == 'skipped')
+      && github.ref == 'refs/heads/main'
+      && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: production
+      url: ${{ vars.PUBLIC_URL || 'https://airplane.museum' }}
+    # Never run two deploys at once, and never cancel one halfway through.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    env:
+      PUBLIC_URL: ${{ vars.PUBLIC_URL || 'https://airplane.museum' }}
+    steps:
+      - name: Prepare SSH
+        shell: bash
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+
+      - name: Deploy over SSH
+        shell: bash
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+        run: |
+          # The key is locked to scripts/deploy_remote.sh with a forced
+          # command; the only thing we send is the commit sha.
+          ssh -i ~/.ssh/deploy_key -p "$DEPLOY_PORT" \
+              -o BatchMode=yes -o IdentitiesOnly=yes \
+              -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts \
+              -o ServerAliveInterval=15 \
+              "$DEPLOY_USER@$DEPLOY_HOST" "$GITHUB_SHA" 2>&1 | tee deploy.log
+
+      - name: Surface migration warnings
+        if: always()
+        shell: bash
+        run: |
+          [ -f deploy.log ] || exit 0
+          if grep -q '^MIGRATION-WARNING' deploy.log; then
+            grep '^MIGRATION-WARNING' deploy.log | while read -r l; do echo "::warning::$l"; done
+            { echo '### Schema files changed'; grep '^MIGRATION-WARNING' deploy.log | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Verify from outside
+        shell: bash
+        run: |
+          for i in $(seq 1 10); do
+            if curl -fsS --max-time 15 "$PUBLIC_URL/api/v1/stats" | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)
+          sys.exit(0 if d.get("aircraft_count", 0) > 0 else 1)'; then
+              echo "public endpoint healthy"; exit 0
+            fi
+            sleep 3
+          done
+          echo "public endpoint not healthy after deploy" >&2; exit 1

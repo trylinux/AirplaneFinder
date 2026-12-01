@@ -1,0 +1,25 @@
+{
+  "slug": "47-bell",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://airandspace.si.edu/collection-objects/bell-47b/nasm_A20050066000",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Bell_47",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "body",
+      "sentence": "From the 47G of 1953 it carried the full \"soap bubble\" canopy [2].",
+      "problem": "Page [2] says the 47G, 'the most common model, ... introduced in 1953, can be recognized by the full \"soap bubble\" canopy', but its variant list says the 47D was 'First to appear with a molded \"soap bubble\" canopy'. The bubble did not start with the 47G.",
+      "fix": "The most common model, the 47G of 1953, can be recognised by its full \"soap bubble\" canopy [2]."
+    }
+  ],
+  "supported_sentences": 7
+}

@@ -198,6 +198,46 @@ and aircraft admins, and 60 for viewers; the absolute timeout is 12 hours. Login
 lockout defaults to five failed attempts for 15 minutes. Password policy defaults
 to eight characters including a letter and a digit.
 
+### Sign-up confirmation and password reset (email)
+
+Public sign-up and "Forgot your password?" send email through Brevo's HTTPS
+API. The feature switches on only when all three required settings are
+present (`[app] public_base_url`, `[email] brevo_api_key`, `[email]
+sender_email`, or the matching environment variables), and only for an
+`https` public URL. Until then sign-up works as it always has: no email
+needed, signed in straight away.
+
+```ini
+[app]
+public_base_url = https://airplane.museum
+
+[email]
+brevo_api_key = xkeysib-...
+sender_email = no-reply@airplane.museum
+# sender_name = airplane.museum
+# verify_max_age = 86400      ; seconds a confirmation link lasts
+# reset_max_age = 3600        ; seconds a reset link lasts
+```
+
+Once on:
+
+- New accounts must confirm their address before they can sign in. Existing
+  and administrator-created accounts are not affected.
+- Reset links work once: a reset changes the password hash, which the link
+  is bound to, and ends every session of the account (`session_token`).
+- Confirmation links change nothing on GET. Mail scanners follow links, so
+  confirming takes a button press.
+- Forgot-password and resend answer the same whether or not an address is
+  registered.
+- Links are built from `public_base_url`, never from the request's Host
+  header.
+
+Apply `migrate_transactional_email.sql` **before** deploying the code: the
+app reads the new columns on every user load. Its first query lists
+duplicate addresses and must come back empty before the unique index is
+added. Authenticate the sender domain in Brevo (SPF, DKIM, DMARC) before
+switching delivery on, or the messages land in spam.
+
 ## API overview
 
 All paths below are prefixed with `/api/v1`. The built-in
@@ -425,6 +465,10 @@ pytest tests/test_auth.py::TestLogout::test_logout_actually_logs_out_with_rememb
 ```
 
 ### Deploying (gunicorn + systemd)
+
+> Pushes to `main` deploy automatically via GitHub Actions — see
+> [`docs/DEPLOY.md`](docs/DEPLOY.md) for setup and operation. The manual steps
+> below remain the fallback and the way to repair a broken venv.
 
 The server runs the app under gunicorn, launched by a systemd unit pointing
 at `.venv/bin/gunicorn`. Install the production requirements — **not** just

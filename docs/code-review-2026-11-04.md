@@ -28,7 +28,7 @@ not a formal CVSS calculation. All entries in this table were addressed locally.
 | Priority | Finding and consequence | Implemented correction |
 | --- | --- | --- |
 | P1 | The first public registration became an administrator. An outsider could claim a fresh deployment. | Public registration always creates a viewer. Initial administration requires the documented local bootstrap. Registration also initializes session timestamps. |
-| P1 | Aircraft-type search combined a filtered query with a broader union, exposing unpublished records. Other draft reads did not consistently require an editor. | Apply publication restrictions to the combined search predicate. Draft access requires an editor, with a readwrite/admin key when using Bearer authentication. Explicit invalid credentials do not fall back to a session. Private/Bearer responses use `no-store`. |
+| P1 | Aircraft-type search combined a filtered query with a broader union, exposing unpublished records. Other draft reads did not consistently require an editor. | Apply publication restrictions to the combined search predicate. Draft access requires an editor (manager or above). With Bearer authentication any key of an editor account reads drafts, read-only keys included; see the Dec 2026 addendum. Explicit invalid credentials do not fall back to a session. Private/Bearer responses use `no-store`. |
 | P1 | Merge tooling could delete a losing record after partial transfer, dropping facts, histories, notes, assignments, or fields. | Shared transactional merge services preserve related data, reject conflicting fields, and check the reviewed losing museum collection. New authorized merge endpoints commit once per operation. The remote script stops on failure and has no client-side DELETE fallback. |
 | P1 | Stored website/source values could use active URL schemes, and several management error messages interpolated server text into HTML. | Central HTTP(S) URL validation rejects credentials, controls, malformed ports, and unsafe schemes. Render/serialization guards cover legacy URLs. Error strings are escaped before HTML insertion. |
 | P2 | Password changes left existing session and remember cookies usable. Logout used a state-changing GET. | Login identities include a password-hash fingerprint, invalidating old cookies when passwords change. Logout is POST with CSRF-protected forms. |
@@ -213,3 +213,48 @@ than interpreted as a newly discovered UI failure.
 
 No production migration, import, merge, credential rotation, commit, or deployment
 was performed as part of this review.
+
+## Addendum, 1 Dec 2026: merge with main
+
+This branch was merged with main after 23 commits had landed there (Learn
+histories and search, the profile editor, the sources registry, type
+library batch 02, multi-builder manufacturer scopes). The review's rules
+were then checked against that newer code. Changes made in the merge:
+
+- **One URL rule.** `validators.http_url_error`, which guards Learn
+  citations, the sources registry and trip sources, now uses
+  `validation.safe_http_url`. It had accepted control characters, embedded
+  whitespace, backslashes and malformed ports. The Learn "Further reading"
+  link uses the same rule. Before merging, every URL stored on production
+  was checked against it: 6,219 museum websites, 5,082 sources, the type
+  records, facts and the 163 per-record citation URLs. All pass. The
+  profile files had one failure (unencoded spaces in an F-111 citation),
+  which is fixed in the file and on production.
+- **Draft reads by API key.** `main`'s earlier review pins that any key of
+  a staff account reads drafts, read-only keys included. This review's
+  table said a readwrite/admin key was required, but no code enforced
+  that. The table now states the tested rule. An invalid key still never
+  falls back to a session.
+- **Cache headers.** The private-response hook sets `private, no-store`
+  and never weakens a stricter header a handler set (Learn draft previews).
+- **Validation messages.** `catalog_fields` errors name the failing fields
+  in `error`, as every other endpoint does. Fact `designations` accept a
+  string or a list; the facts handler normalises and length-checks them.
+- **Client address behind a proxy (deployment blocker).** Production
+  answers with `server: nginx`, but the code assumed gunicorn faced the
+  internet. Every per-client control keys on `request.remote_addr`: the
+  new 120/min API limit, the geocoding limits, login throttling and the
+  recorded login IP. Behind nginx that address is nginx's own, so every
+  visitor would share one bucket. A new setting, `[security]
+  proxy_fix_x_for` (default 0, no behaviour change), wraps the app in
+  Werkzeug's `ProxyFix`. It must be set to 1 on production, once nginx is
+  confirmed to send `X-Forwarded-For $proxy_add_x_forwarded_for`, before
+  this branch deploys.
+- **Duplicate setting.** `GEOCODE_RATE_LIMIT` was defined twice in
+  `config.py` (20/min and 30/min, the later silently winning). It is now
+  defined once.
+
+Browser suites: `exploration.cjs` passes on the merged branch.
+`mobile_views.cjs`, `globe_markers.cjs` and `catalog_lists.cjs` fail
+identically on main. They test controls the 28 Nov redesign removed (the
+globe view, `#prox-go`) and need rewriting against the new frontend.

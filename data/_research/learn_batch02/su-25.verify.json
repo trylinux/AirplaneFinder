@@ -1,0 +1,98 @@
+{
+ "slug": "su-25",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25#Specifications_(Su-25/Su-25K,_late_production)",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2015/July%202015/0715russia.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://aerospaceweb.org/aircraft/attack/su25",
+   "loaded": true
+  },
+  {
+   "url": "https://milavia.net/aircraft/su-25/su-25_specifications.htm",
+   "loaded": true
+  },
+  {
+   "url": "https://web.archive.org/web/20160106033631/http://www.sukhoi.org/eng/planes/military/su25k/lth/",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "engines",
+   "current": "2 x Soyuz/Tumansky R-195",
+   "problem": "The set is not coherent for one variant. Wikipedia's own Design section: 'Early versions of the Su-25 were equipped with two R-95Sh non-afterburning turbojets ... The latest versions (Su-25T and TM) are equipped with improved R-195 engines'; the Su-25BM is 'powered by R-195 engines'; the Su-25SM section says 'The R-95sh engines have been overhauled'. The 44.18 kN rating in the block is R-195 thrust, while Gordon and Dawes (via Milavia) give the Su-25 'two 40.21 kN (4100 kgf) Soyuz/Tumansky R-95Sh'. Only Jane's (via Wikipedia) and aerospaceweb assign R-195 to the Su-25K; the Sukhoi Su-25K performance page the block also cites would not load. The range and ceiling in the block come from that Sukhoi page, not Jane's, so the block mixes sources. The overwhelming majority of preserved Su-25/Su-25K airframes are R-95Sh aircraft.",
+   "fix": "2 x Soyuz/Tumansky R-95Sh"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "spec_basis",
+   "current": "Su-25K (late production)",
+   "problem": "Replace the mixed Jane's/Sukhoi 'late production' block with one coherent source: Gordon and Dawes 2004 as tabulated by Milavia for the baseline Su-25 'Frogfoot-A' (https://milavia.net/aircraft/su-25/su-25_specifications.htm).",
+   "fix": "Su-25"
+  },
+  {
+   "verdict": "WRONG",
+   "field": "length_m",
+   "current": 15.53,
+   "problem": "For the Su-25 set (Milavia, after Gordon and Dawes): 'length 15.36m (50 ft 4.72 in) incl. pitot tube'. 15.53 m is the Jane's Su-25K figure.",
+   "fix": 15.36
+  },
+  {
+   "verdict": "WRONG",
+   "field": "height_m",
+   "current": 4.8,
+   "problem": "Milavia/Gordon and Dawes: 'height on ground 5.20m (17 ft 0.72 in)'. 4.80 m is the Jane's figure.",
+   "fix": 5.2
+  },
+  {
+   "verdict": "WRONG",
+   "field": "max_speed_kmh",
+   "current": 975,
+   "problem": "Milavia/Gordon and Dawes: 'max level speed at sea level 850 km/h', 'max speed at 5.000m (16,404 ft) 950 km/h'. 975 km/h is the Jane's figure.",
+   "fix": 950
+  },
+  {
+   "verdict": "WRONG",
+   "field": "range_km",
+   "current": 1000,
+   "problem": "1,000 km 'at altitude' is cited in Wikipedia to the Sukhoi Su-25K page, not to Jane's (mixed source); that page would not load. aerospaceweb's Su-25K set gives '200 nm (375 km) with max payload' and ferry '675 nm (1,250 km)'. Milavia/Gordon and Dawes: 'range with normal 1400 kg combat load ... at altitude 640 km (345 nm)'. 345 nmi x 1.852 = 639 km.",
+   "fix": 640
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "ceiling_m",
+   "current": 7000,
+   "problem": "7,000 m is also from the Sukhoi page rather than Jane's; aerospaceweb's Su-25K set gives '16,400 ft (5,000 m)'. Milavia/Gordon and Dawes: 'service ceiling 7000m (22,966 ft), in combat configuration 5000m', so 7,000 m stands only once the block is re-based on that source.",
+   "fix": 7000
+  },
+  {
+   "verdict": "WRONG",
+   "field": "source_name / source_url",
+   "current": "Wikipedia, Sukhoi Su-25, Specifications (Su-25/Su-25K, late production), after Jane's All the World's Aircraft 2003-2004 | https://en.wikipedia.org/wiki/Sukhoi_Su-25#Specifications_(Su-25/Su-25K,_late_production)",
+   "problem": "See engines: the cited block mixes Jane's 2003-2004 (dimensions, engine, speed) with the Sukhoi Su-25K page (range, ceiling, MTOW).",
+   "fix": "source_name: 'Milavia, Su-25 Specifications (Su-25 Frogfoot-A), after Gordon and Dawes, Sukhoi Su-25 Frogfoot, 2004'; source_url: 'https://milavia.net/aircraft/su-25/su-25_specifications.htm'. wingspan_m 14.36 and crew 1 are unchanged (same in all sets)."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "body",
+   "sentence": "Its first real test came in Afghanistan, where the 200th Independent Attack Squadron arrived at Shindand on 19 July 1981 [2].",
+   "problem": "Wikipedia says on 19 July 1981 the 200th Independent Attack Squadron 'was reassigned to Shindand Airbase in western Afghanistan, becoming the first Su-25 unit deployed to that country'. 'First real test' is an evaluative claim the page does not make.",
+   "fix": "On 19 July 1981 the 200th Independent Attack Squadron moved to Shindand, becoming the first Su-25 unit deployed to Afghanistan [2]."
+  }
+ ],
+ "supported_count": 31,
+ "spec_coherence_note": "Question (2): No. The Wikipedia 'Su-25/Su-25K, late production' block pairs Jane's R-195 (44.18 kN, the R-195 rating) and Jane's dimensions/speed with range and MTOW cited to Sukhoi's Su-25K page; aerospaceweb's Jane's-style Su-25K set with the same dimensions and R-195 gives a 5,000 m ceiling and 375/1,250 km range, so the 1,000 km / 7,000 m figures are not from the same set. Wikipedia's own text puts R-195 only on the Su-25T/TM and Su-25BM and says early versions and the SM retain R-95Sh. Whether late Su-25Ks really had R-195 could not be settled (the Sukhoi page would not load). Fix: re-base the whole block on Gordon and Dawes via Milavia (Su-25, R-95Sh)."
+}

@@ -1,35 +1,37 @@
 {% extends "base.html" %}
-{% block title %}Aircraft — Aircraft Finder{% endblock %}
-{% block nav_aircraft %}active{% endblock %}
+{% block title %}Aircraft — airplane.museum{% endblock %}
 
 {% block content %}
-<div class="page-header">
-    <h1>Aircraft Directory</h1>
-    <p class="subtitle">Search by tail number, model, variant, or name</p>
+<header class="page-header">
+    <h1>Aircraft</h1>
+    <p class="subtitle">Every airframe in the register. Search by designation, popular name, individual name, serial or registration.</p>
+</header>
+
+<div class="search-bar">
+    <label for="aircraft-search" class="visually-hidden">Search aircraft</label>
+    <input type="search" id="aircraft-search" placeholder="C-130J, 44-27297, Enola Gay, Blackbird" autocomplete="off">
+    <button id="aircraft-search-btn" class="btn btn-primary" type="button">Search</button>
 </div>
 
-<div class="card">
-    <div class="search-bar">
-        <input type="text" id="aircraft-search" placeholder="e.g. C-130J, 44-27297, Enola Gay, SR-71..." autocomplete="off">
-        <button id="aircraft-search-btn" class="btn btn-primary">
-            <i class="fa-solid fa-magnifying-glass"></i> Search
-        </button>
-    </div>
-
-    <div class="filter-chips" id="variant-examples">
-        <span class="chip-label">Try:</span>
-        <button class="chip" data-q="C-130">C-130</button>
-        <button class="chip" data-q="F-16">F-16</button>
-        <button class="chip" data-q="B-17">B-17</button>
-        <button class="chip" data-q="SR-71">SR-71</button>
-        <button class="chip" data-q="P-51">P-51</button>
-    </div>
+<div class="filter-chips" id="variant-examples">
+    <span class="chip-label">Try</span>
+    <button class="chip" type="button" data-q="C-130">C-130</button>
+    <button class="chip" type="button" data-q="F-16">F-16</button>
+    <button class="chip" type="button" data-q="B-17">B-17</button>
+    <button class="chip" type="button" data-q="SR-71">SR-71</button>
+    <button class="chip" type="button" data-q="P-51">P-51</button>
+    <a href="/types" class="chip-label" style="margin-left:auto;color:var(--signal-text)">Browse by type →</a>
 </div>
+
+<p class="filter-chips" id="designation-filter" hidden>
+    <span class="chip-label">Showing only</span>
+    <strong id="designation-filter-label"></strong>
+    <button class="chip" type="button" id="designation-filter-clear">Show all aircraft ×</button>
+</p>
 
 <div id="aircraft-results" class="results-container"></div>
 
 {% endblock %}
-
 {% block scripts %}
 <script nonce="{{ csp_nonce }}">
 $(function() {
@@ -42,6 +44,7 @@ $(function() {
         var q = $('#aircraft-search').val().trim();
         currentPage = page || 1;
         var params = {q: q, page: currentPage};
+        if (designation) params.designation = designation;
         if (sortState.sort_by) {
             params.sort_by  = sortState.sort_by;
             params.sort_dir = sortState.sort_dir;
@@ -61,6 +64,19 @@ $(function() {
 
     var initialParams = new URLSearchParams(window.location.search);
     if (initialParams.get('q')) $('#aircraft-search').val(initialParams.get('q'));
+    // ?designation= is an exact type filter (from a fact or Learn link). It
+    // narrows the list until cleared; the text box still searches within it.
+    var designation = (initialParams.get('designation') || '').trim();
+    if (designation) {
+        $('#designation-filter-label').text(designation);
+        $('#designation-filter').prop('hidden', false);
+    }
+    $('#designation-filter-clear').on('click', function () {
+        designation = '';
+        $('#designation-filter').prop('hidden', true);
+        history.replaceState(null, '', window.location.pathname);
+        searchAircraft(1);
+    });
     searchAircraft(1);
 
     $('#aircraft-search-btn').on('click', function() { searchAircraft(1); });

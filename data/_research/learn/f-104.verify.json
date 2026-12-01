@@ -1,0 +1,35 @@
+{
+  "slug": "f-104",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198067/lockheed-f-104c-starfighter/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.airandspace.si.edu/collection-objects/lockheed-f-104a-starfighter/nasm_A19761017000",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2008/February%202008/0208classics.pdf",
+      "loaded": true
+    },
+    {
+      "n": 4,
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "It was the first US jet fighter in service to fly at twice the speed of sound [2], and in 1958 an F-104A set a world speed record of 1,404.19 mph.",
+      "problem": "The first clause is supported by [2] (\"the first U.S. jet fighter in service to fly Mach 2\"). The speed record clause has no citation marker and [2] does not give it; [1] does: \"On May 18, 1958, an F-104A set a world speed record of 1,404.19 mph.\" Fix is only the missing marker.",
+      "fix": "It was the first US jet fighter in service to fly at twice the speed of sound [2], and in 1958 an F-104A set a world speed record of 1,404.19 mph [1]."
+    }
+  ],
+  "supported_sentences": 5
+}

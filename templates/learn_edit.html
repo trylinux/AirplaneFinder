@@ -1,0 +1,313 @@
+{% extends "base.html" %}
+{% block title %}Edit: {{ t.designation }} profile — airplane.museum{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/learn">Learn</a> / {% if h and h.is_published %}<a href="/learn/{{ t.slug }}">{{ t.designation }}</a>{% else %}{{ t.designation }}{% endif %} / Edit
+</nav>
+
+<header class="le-head">
+    <div>
+        <p class="d-maker">Profile editor</p>
+        <h1>{{ t.designation }}{% if t.model_name %} {{ t.model_name }}{% endif %}</h1>
+    </div>
+    <p class="le-state">
+        <span class="badge" id="le-status">{{ 'New' if not h else ('Published' if h.is_published else 'Draft') }}</span>
+        {% if h and h.updated_at %}<span class="muted">Last saved {{ h.updated_at.strftime('%-d %b %Y') }}</span>{% endif %}
+        {% if h %}<a href="/learn/{{ t.slug }}" id="le-view">View page</a>{% endif %}
+        <a href="/types/{{ t.slug }}">{{ '{:,}'.format(airframe_count) }} airframes</a>
+    </p>
+</header>
+
+{% if not can_edit %}
+<div class="alert" role="status">You can read this editor, but your account cannot save changes. Profile edits need an editor account; ask an administrator if you would like to contribute.</div>
+{% endif %}
+
+<div class="le-tabs" role="tablist" aria-label="Editor view">
+    <button type="button" role="tab" aria-selected="true" data-pane="write">Write</button>
+    <button type="button" role="tab" aria-selected="false" data-pane="preview">Preview</button>
+</div>
+
+<div class="le-grid">
+  <form class="le-form" id="le-form" data-pane="write" autocomplete="off" novalidate>
+    <fieldset {% if not can_edit %}disabled{% endif %}>
+    <div class="form-group">
+        <label for="le-summary">Opening paragraph</label>
+        <p class="le-hint">What the aircraft was and why it mattered. Shown large at the top, and as the excerpt on the Learn index.</p>
+        <textarea id="le-summary" rows="5" maxlength="1500"></textarea>
+    </div>
+    <div class="form-group">
+        <label for="le-body">Body</label>
+        <p class="le-hint">The rest of the profile. Leave a blank line between paragraphs. Two paragraphs in all is about right.</p>
+        <textarea id="le-body" rows="8" maxlength="20000"></textarea>
+    </div>
+
+    <div id="le-sections"></div>
+    <button type="button" class="btn btn-secondary le-small" id="le-add-section">Add a titled section</button>
+    <p class="le-hint">Only for a longer history. A short profile needs no headings.</p>
+
+    <div class="le-sources-head">
+        <h2>Sources</h2>
+        <p class="le-hint">Cite in the text as [1], [2]: the numbers follow this list. A published profile needs at least one source.</p>
+    </div>
+    <ol id="le-cites" class="le-cites"></ol>
+    <button type="button" class="btn btn-secondary le-small" id="le-add-cite">Add a source</button>
+    </fieldset>
+  </form>
+
+  <aside class="le-preview" data-pane="preview" aria-label="Preview">
+    <p class="le-preview-label">Preview</p>
+    <div id="le-preview" class="le-preview-body"></div>
+  </aside>
+</div>
+
+<div class="le-bar" role="region" aria-label="Save">
+    <div class="le-bar-inner">
+        <p class="le-count" id="le-count" aria-live="polite"></p>
+        <div id="le-msg" class="le-msg" aria-live="assertive"></div>
+        {% if can_edit %}
+        <div class="le-actions">
+            <button type="button" class="btn btn-secondary" id="le-save">Save</button>
+            <button type="button" class="btn btn-primary" id="le-publish">Publish</button>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<template id="tpl-section">
+    <div class="le-section">
+        <div class="le-row">
+            <input type="text" class="le-sec-heading" maxlength="120" placeholder="Section heading" aria-label="Section heading">
+            <span class="le-tools">
+                <button type="button" class="btn-icon" data-act="up" title="Move up" aria-label="Move section up">↑</button>
+                <button type="button" class="btn-icon" data-act="down" title="Move down" aria-label="Move section down">↓</button>
+                <button type="button" class="btn-icon" data-act="remove" title="Remove section" aria-label="Remove section">×</button>
+            </span>
+        </div>
+        <textarea class="le-sec-body" rows="6" maxlength="20000" aria-label="Section text"></textarea>
+    </div>
+</template>
+
+<template id="tpl-cite">
+    <li class="le-cite">
+        <div class="le-row">
+            <span class="le-num"></span>
+            <div class="le-src">
+                <input type="text" class="le-src-slug" placeholder="Source: type to search the registry" aria-label="Source">
+                <span class="le-src-name"></span>
+                <div class="le-hits" role="listbox"></div>
+            </div>
+            <span class="le-tools">
+                <button type="button" class="btn-icon" data-act="up" title="Move up" aria-label="Move source up">↑</button>
+                <button type="button" class="btn-icon" data-act="down" title="Move down" aria-label="Move source down">↓</button>
+                <button type="button" class="btn-icon" data-act="remove" title="Remove source" aria-label="Remove source">×</button>
+            </span>
+        </div>
+        <div class="le-row le-cite-detail">
+            <input type="url" class="le-url" placeholder="https://… the page itself" aria-label="Page URL">
+            <input type="text" class="le-title" maxlength="300" placeholder="Page title" aria-label="Page title">
+            <input type="text" class="le-date" maxlength="10" placeholder="YYYY-MM-DD" aria-label="Source date">
+        </div>
+    </li>
+</template>
+
+<script type="application/json" id="le-data" nonce="{{ csp_nonce }}">{{ (h.to_dict() if h else None) | tojson }}</script>
+{% endblock %}
+
+{% block scripts %}
+<script nonce="{{ csp_nonce }}">
+(function () {
+    var SLUG = {{ t.slug | tojson }};
+    var CAN_EDIT = {{ 'true' if can_edit else 'false' }};
+    var data = JSON.parse(document.getElementById('le-data').textContent);
+    var status = data ? data.status : null;          // null = never saved
+    var dirty = false;
+
+    var $form = $('#le-form'), $summary = $('#le-summary'), $body = $('#le-body');
+    var $sections = $('#le-sections'), $cites = $('#le-cites');
+
+    // ── build rows ──
+    function addSection(sec) {
+        var node = $($('#tpl-section').html());
+        node.find('.le-sec-heading').val(sec ? sec.heading : '');
+        node.find('.le-sec-body').val(sec ? sec.body : '');
+        $sections.append(node);
+        return node;
+    }
+    function addCite(c) {
+        var node = $($('#tpl-cite').html());
+        node.find('.le-src-slug').val(c ? c.source || '' : '');
+        node.find('.le-src-name').text(c && c.source_name ? c.source_name : '');
+        node.find('.le-url').val(c ? (c.page_url || '') : '');
+        node.find('.le-title').val(c ? c.title || '' : '');
+        node.find('.le-date').val(c ? c.source_date || '' : '');
+        $cites.append(node);
+        renumber();
+        return node;
+    }
+    function renumber() {
+        $cites.children().each(function (i) { $(this).find('.le-num').text('[' + (i + 1) + ']'); });
+    }
+
+    // The first section, if untitled, is the body of a short profile; any
+    // others stay in order as sections (an untitled one shows no heading).
+    if (data) {
+        $summary.val(data.summary);
+        var secs = data.sections.slice();
+        if (secs.length && !secs[0].heading) $body.val(secs.shift().body);
+        secs.forEach(addSection);
+        data.citations.forEach(addCite);
+    }
+    if (!$cites.children().length) addCite();
+
+    // ── collect ──
+    function collect() {
+        var sections = [];
+        var body = $body.val().trim();
+        if (body) sections.push({heading: '', body: body});
+        $sections.children().each(function () {
+            var h = $(this).find('.le-sec-heading').val().trim(), b = $(this).find('.le-sec-body').val().trim();
+            if (h || b) sections.push({heading: h, body: b});
+        });
+        var citations = [];
+        $cites.children().each(function () {
+            var row = $(this), src = row.find('.le-src-slug').val().trim();
+            var url = row.find('.le-url').val().trim(), title = row.find('.le-title').val().trim();
+            var date = row.find('.le-date').val().trim();
+            if (!src && !url && !title) return;      // an empty row is not a citation
+            var c = {source: src, _name: row.find('.le-src-name').text()};
+            if (url) c.url = url;
+            if (title) c.title = title;
+            if (date) c.source_date = date;
+            citations.push(c);
+        });
+        return {summary: $summary.val().trim(), sections: sections, citations: citations};
+    }
+
+    // ── preview: the same rules as the page (escape, blank-line paragraphs, [n]) ──
+    var MARK = /\s*\[(\d{1,2})\]/g;
+    function paras(text, n, dangling) {
+        return (text || '').trim().split(/\n\s*\n/).filter(function (p) { return p.trim(); }).map(function (p) {
+            return escHtml(p.trim()).replace(MARK, function (m, d) {
+                var k = parseInt(d, 10);
+                if (k >= 1 && k <= n) return '<sup class="cite-ref"><a>' + k + '</a></sup>';
+                dangling[k] = true;
+                return ' <mark class="le-bad" title="No source ' + k + ' in the list">[' + k + ']</mark>';
+            });
+        });
+    }
+    function words(s) { var m = (s || '').match(/\S+/g); return m ? m.length : 0; }
+
+    function render() {
+        var d = collect(), n = d.citations.length, dangling = {}, html = '', wc = words(d.summary), pc = 0;
+        paras(d.summary, n, dangling).forEach(function (p) { html += '<p class="learn-lede">' + p + '</p>'; pc++; });
+        d.sections.forEach(function (s) {
+            wc += words(s.body);
+            if (s.heading) html += '<h2 class="le-pv-h">' + escHtml(s.heading) + '</h2>';
+            paras(s.body, n, dangling).forEach(function (p) { html += '<p class="d-prose">' + p + '</p>'; pc++; });
+        });
+        if (n) {
+            html += '<h2 class="le-pv-h">Sources</h2><ol class="d-sources">';
+            d.citations.forEach(function (c) {
+                html += '<li>' + escHtml(c._name || c.source || '(no source)') + (c.title ? '<span class="d-src-title">' + escHtml(c.title) + '</span>' : '') + '</li>';
+            });
+            html += '</ol>';
+        }
+        $('#le-preview').html(html || '<p class="muted">Start writing and the page appears here.</p>');
+        var bad = Object.keys(dangling);
+        var note = wc > 320 ? ' · longer than a short profile' : '';
+        $('#le-count').html(wc + ' words · ' + pc + (pc === 1 ? ' paragraph' : ' paragraphs') + escHtml(note) +
+            (bad.length ? ' · <span class="le-bad">no source for ' + bad.map(function (k) { return '[' + k + ']'; }).join(', ') + '</span>' : ''));
+    }
+
+    // ── events ──
+    $form.on('input', 'input, textarea', function () { dirty = true; render(); });
+    $('#le-add-section').on('click', function () { addSection().find('.le-sec-heading').trigger('focus'); dirty = true; render(); });
+    $('#le-add-cite').on('click', function () { addCite().find('.le-src-slug').trigger('focus'); dirty = true; render(); });
+    $form.on('click', '.btn-icon', function () {
+        var row = $(this).closest('.le-section, .le-cite'), act = $(this).data('act');
+        if (act === 'remove') row.remove();
+        if (act === 'up') row.prev().before(row);
+        if (act === 'down') row.next().after(row);
+        renumber(); dirty = true; render();
+    });
+
+    // Source lookup against the registry (GET /api/v1/sources?q=).
+    var timer = null;
+    $form.on('input', '.le-src-slug', function () {
+        var input = $(this), row = input.closest('.le-cite'), q = input.val().trim();
+        row.find('.le-src-name').text('');
+        clearTimeout(timer);
+        if (q.length < 2) { row.find('.le-hits').empty(); return; }
+        timer = setTimeout(function () {
+            $.getJSON('/api/v1/sources', {q: q}, function (d) {
+                row.find('.le-hits').html(d.results.map(function (s) {
+                    return '<button type="button" role="option" data-slug="' + escHtml(s.slug) + '" data-name="' + escHtml(s.name) + '">' +
+                        escHtml(s.name) + ' <span class="muted">' + escHtml(s.slug) + ' · ' + escHtml(s.kind) + '</span></button>';
+                }).join('') || '<p class="le-hint">No source matches. New sources are added by an administrator.</p>');
+            });
+        }, 200);
+    });
+    $form.on('click', '.le-hits button', function () {
+        var row = $(this).closest('.le-cite');
+        row.find('.le-src-slug').val($(this).data('slug'));
+        row.find('.le-src-name').text($(this).data('name'));
+        row.find('.le-hits').empty();
+        dirty = true; render();
+    });
+    $(document).on('click', function (e) { if (!$(e.target).closest('.le-src').length) $('.le-hits').empty(); });
+
+    // Mobile: one pane at a time.
+    $('.le-tabs button').on('click', function () {
+        var pane = $(this).data('pane');
+        $('.le-tabs button').attr('aria-selected', 'false');
+        $(this).attr('aria-selected', 'true');
+        $('[data-pane]').not('.le-tabs button').removeClass('le-active');
+        $('[data-pane="' + pane + '"]').not('.le-tabs button').addClass('le-active');
+    });
+    $('.le-form').addClass('le-active');
+
+    // ── save ──
+    function setStatus(s) {
+        status = s;
+        $('#le-status').text(s === 'published' ? 'Published' : (s === 'draft' ? 'Draft' : 'New'));
+        $('#le-publish').text(s === 'published' ? 'Move to draft' : 'Publish');
+        if (s) {
+            if (!$('#le-view').length) $('.le-state').append(' <a href="/learn/' + SLUG + '" id="le-view">View page</a>');
+        }
+    }
+    function save(nextStatus) {
+        var payload = collect();
+        payload.status = nextStatus;
+        payload.citations.forEach(function (c) { delete c._name; });
+        $('#le-msg').removeClass('le-err').text('Saving…');
+        $('.le-actions button').prop('disabled', true);
+        $.ajax({url: '/api/v1/learn/' + encodeURIComponent(SLUG), method: 'PUT',
+                contentType: 'application/json', data: JSON.stringify(payload)})
+            .done(function (d) {
+                dirty = false;
+                setStatus(d.status);
+                var t = new Date();
+                $('#le-msg').text((d.status === 'published' ? 'Published' : 'Saved as draft') + ' at ' +
+                    t.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}) + '.');
+            })
+            .fail(function (xhr) {
+                var j = xhr.responseJSON || {}, errs = j.errors || [j.error || ('Save failed (' + xhr.status + ').')];
+                if (xhr.status === 401 || xhr.status === 403) errs = ['Your session has expired or your account cannot save. Sign in again and retry; your text is still here.'];
+                $('#le-msg').addClass('le-err').html('<ul>' + errs.map(function (e) { return '<li>' + escHtml(e) + '</li>'; }).join('') + '</ul>');
+            })
+            .always(function () { $('.le-actions button').prop('disabled', false); });
+    }
+    $('#le-save').on('click', function () { save(status || 'draft'); });
+    $('#le-publish').on('click', function () { save(status === 'published' ? 'draft' : 'published'); });
+    $(document).on('keydown', function (e) {
+        if (CAN_EDIT && (e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); save(status || 'draft'); }
+    });
+    window.addEventListener('beforeunload', function (e) { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+
+    setStatus(status);
+    render();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,52 @@
+{
+ "slug": "tu-134",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-134",
+   "loaded": true
+  },
+  {
+   "url": "https://skybrary.aero/aircraft/t134",
+   "loaded": true
+  },
+  {
+   "url": "https://www.aviation-safety.net/database/types/Tupolev-134/specs",
+   "loaded": true
+  },
+  {
+   "url": "https://aif.ru/society/ptransport/konec_epohi_tu-134_legendarnyy_samolet_vyveden_iz_ekspluatacii",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airlines-inform.com/commercial-aircraft/tu-134.html",
+   "loaded": true
+  },
+  {
+   "url": "https://apps.dtic.mil/sti/html/tr/AD0785156/index.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.techinsider.ru/technologies/482181-proshchay-legenda-kakim-zapomnitsya-tu-134/",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNVERIFIABLE",
+   "field": "length_m",
+   "current": "34.3",
+   "problem": "Rests only on SkyBrary's meta description ('TU-134: Length 34,3 m Height 9,0 m MTOW 44,500kg'), which contradicts the same page's Technical Data table ('Length: 37.10 m', 'Height: 9.10 m', MTOW 47000 kg) (https://skybrary.aero/aircraft/t134). No second page gives a base Tu-134 length: WP gives only an unnamed 37.1 m set; airlines-inform gives Tu-134A/B only (37.1 m); ASN and DTIC give no dimensions.",
+   "fix": "OMIT"
+  },
+  {
+   "verdict": "UNVERIFIABLE",
+   "field": "height_m",
+   "current": "9.0",
+   "problem": "Same single internally inconsistent SkyBrary line (meta 'Height 9,0 m' vs table 'Height: 9.10 m', https://skybrary.aero/aircraft/t134). WP 9.02 m and airlines-inform 9.0 m are not tied to the base Tu-134. Without the length, keeping height from a different, unnamed variant set breaks the one-coherent-source rule.",
+   "fix": "OMIT"
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 27,
+ "_notes": "number_built 854 confirmed by WP ('854 ... of all versions') and AiF ('выпустил 854 единицы различных модификаций'); ASN's 725 with production ending 1984 is an outlier from a casualty database, not treated as a reputable production figure. introduced_year 1967: WP infobox '9 September 1967', AiF first commercial flight Moscow to Adler in September 1967 (SkyBrary's 'In service since 1964' is wrong and was not used). first_flight 29 July 1963: WP and ASN. retired_year correctly absent: WP lists Air Koryo ('the last commercial airline to operate the Tupolev 134') and Ukrainian Air Force / Air Guard operators, and says a few remain in civil passenger service as of 2024. 'Aeroflot retired its last one on 1 January 2008' matches WP ('Aeroflot announced that it would be retiring its fleet, and the last Tu-134 was removed from service on 1 January 2008'); note WP also says some stayed with Aeroflot subsidiaries and the last Russian passenger flight was 22 May 2019, so the wording 'Aeroflot' is right and should not be broadened to Russia. Radar nose: WP 'some were modified to the B standard with the radar moved to the nose radome'. engines 2 x Soloviev D-30: SkyBrary '134: 2 x 64,9 KN Soloviev D-30 turbofans'. All 8 profile sentences supported by WP."
+}

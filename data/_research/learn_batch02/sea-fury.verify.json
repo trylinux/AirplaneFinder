@@ -1,0 +1,41 @@
+{
+ "slug": "sea-fury",
+ "pages": [
+  {
+   "url": "https://seapower.navy.gov.au/aircraft/hawker-sea-fury-mark-11",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hawker_Sea_Fury",
+   "loaded": true
+  },
+  {
+   "url": "https://www.baesystems.com/heritage/page/hawker-fury-and-sea-fury",
+   "loaded": true
+  },
+  {
+   "url": "https://collections.ingeniumcanada.org/fr/id/1967.0665.001",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "max_speed_kmh",
+   "current": "700",
+   "problem": "Converts the RAN Sea Power Centre table's '435 mph' correctly (700.07 km/h), but the manufacturer and Wikipedia both give the FB.11 a materially higher figure: BAE Systems Heritage FB.11 table 'Maximum speed: 460 mph at 18,000 ft' (https://www.baesystems.com/heritage/page/hawker-fury-and-sea-fury); Wikipedia Specifications (FB.11), refs Brown 1980 and Flight 1946: 'max speed mph=460 ... at 18000 ft' (https://en.wikipedia.org/wiki/Hawker_Sea_Fury). The RAN set also diverges on range (680 mi 'at 30,000 feet' vs WP 780 mi, BAE 700 mi) and ceiling (34,000 ft vs WP 35,800 ft). The RAN set is internally one source and correctly converted, so this is a source-quality call, not a variant mix; but 435 mph matches no manufacturer figure and would print a speed about 40 km/h low on every Sea Fury page.",
+   "fix": "740, but only together with switching the whole spec block to the one Wikipedia FB.11 set (Brown 1980 / Flight 1946) to keep one source: length_m 10.57 (34 ft 8 in), wingspan_m 11.70 (38 ft 4.75 in = 11.703), height_m 4.84 (15 ft 10.5 in = 4.839), max_speed_kmh 740 (460 mph = 740.3), range_km 1255 (780 mi = 1255.3; WP lists 904 mi separately as ferry range with two drop tanks), ceiling_m 10912 (35,800 ft = 10911.8); crew 1 and engines unchanged; source_name 'Wikipedia, Hawker Sea Fury, Specifications (FB.11), data from Hawker's Tempestuous Finale and Flight International', source_url https://en.wikipedia.org/wiki/Hawker_Sea_Fury. If the RAN block is kept instead, keep 700 and accept it as the RAN figure."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "Once the navies sold them, many went to private owners as racing aircraft because of their speed [2].",
+   "problem": "Wikipedia says 'Upon the type's withdrawal from military service, many Sea Furies were sold to private individuals, often as racing aircraft due to their high speed.' It is withdrawal from military service generally (the same passage covers West German target tugs), not navies selling them, and 'often as racing aircraft', not that the many all became racers. https://en.wikipedia.org/wiki/Hawker_Sea_Fury",
+   "fix": "Once retired from military service, many were sold to private owners, often as racing aircraft because of their speed [2]."
+  }
+ ],
+ "supported_count": 33,
+ "_notes": "Other spec fields check against the RAN table (spec_basis 'Sea Fury Mk 11', all from one source): crew 1; engine 'One 2,480 hp Bristol Centaurus 18-cylinder radial'; 34 ft 8 in = 10.566 -> 10.57; 38 ft 5 in = 11.709 -> 11.71; 15 ft 10 in = 4.826 -> 4.83; 680 mi x 1.609344 = 1094.35 -> 1094 (RAN '680 miles at 30,000 ft', a normal range, not ferry); 34,000 ft = 10363.2 -> 10363. first_flight 1945 (WP 'first Sea Fury prototype, SR661, first flew at Langley, Berkshire, on 21 February 1945'; BAE SR661 21 February 1945; land Fury flew 1 September 1944). introduced 1947 (BAE 'entered FAA service in September 1947'; WP infobox August 1947 RCN, September 1947 RN). retired_year correctly omitted (Burma 1968 per WP and BAE; West German target tugs 'into the 1970s'/'until the mid-1970s'; civil flying continues). number_built correctly omitted (WP infobox 864 and 'around 860', Ingenium 860, BAE 882 Sea Furies plus 60 Iraqi Furies and 6 prototypes); 'More than 850' supported by all. also_built_by Fokker (WP 25 FB.51s under licence). origin GB. Description: all sentences supported (BAE late 1942 Camm lighter Tempest, though WP says development began in 1943; RAF order cancelled; WP SR661 lacked folding wings, BAE calls it semi-navalised; BAE Sept 1947, 'Royal Navy's main single-seat fighter during the Korean War', replaced by Sea Hawk, left RN front line 1953, WP 'primarily as ground-attack aircraft'; Canada (Ingenium), Australia (RAN, WP), Netherlands first foreign operator (BAE), Fokker licence (WP); BAE 'the largest foreign operator of the Hawker Sea Fury was Pakistan'; Iraq, Egypt, Burma, Cuba Bay of Pigs 1961 (BAE, WP); Centaurus with five-bladed propeller, four 20 mm Hispano on FB.11, racers, 'Around a dozen heavily modified Sea Furies are raced regularly at the Reno Air Races as of 2009', 'Most of these examples were modified to replace the original sleeve valve Centaurus'). Profile: other 6 sentences supported (Ingenium: 'smaller and lighter version of the Hawker Tempest', naval version 'with folding wings and tail-hook', 'Most of the 860 Sea Furys built went to the Royal Navy, including 60 Mk.20 two-seat trainer versions', 'The RCN's 74 FB.11s were based on shore and on the aircraft carrier HMCS Magnificent', 'retired in 1956'; WP: Korea 'flown throughout the conflict, primarily as ground-attack aircraft', Pakistan '87 new-build Sea Furies was purchased and delivered between 1950 and 1952', Cuba 'The only FAR fighter aircraft to see combat were three Sea Furies and five Lockheed T-33')."
+}

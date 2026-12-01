@@ -154,9 +154,8 @@ class TestNormalizeTailNumber:
 class TestPrettyEnumOverrides:
     """The JS prettyEnum has an override map for enum values where the
     default snake_case → Title Case rule reads awkwardly. This test pins
-    the canonical labels in BOTH copies (app.js and mobile/base.html) so
-    the two stay in sync — a common source of "the desktop and mobile
-    pages disagree on a label" bugs."""
+    the canonical labels in app.js, which must agree with the server-side
+    PRETTY_ENUM_OVERRIDES in app.py."""
 
     EXPECTED = {
         "missile_rocket":  "Missile / Rocket",
@@ -168,7 +167,6 @@ class TestPrettyEnumOverrides:
 
     @pytest.mark.parametrize("path", [
         "static/js/app.js",
-        "templates/mobile/base.html",
     ])
     def test_override_map_present_and_canonical(self, path):
         import os

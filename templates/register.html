@@ -1,13 +1,13 @@
 {% extends "base.html" %}
-{% block title %}Register — Aircraft Finder{% endblock %}
+{% block title %}Register — airplane.museum{% endblock %}
 
 {% block content %}
 <div class="auth-container">
     <div class="auth-card card">
         <div class="auth-header">
             <i class="fa-solid fa-user-plus"></i>
-            <h1>Create Account</h1>
-            <p class="subtitle">Register to manage aircraft and museum data</p>
+            <h1>Create an account</h1>
+            <p class="subtitle">Accounts let you suggest and make corrections to the register.</p>
         </div>
 
         <form method="POST" class="auth-form">
@@ -17,8 +17,14 @@
                 <input type="text" id="username" name="username" required autofocus placeholder="Choose a username">
             </div>
             <div class="form-group">
+                {% if account_email_enabled %}
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required maxlength="200" autocomplete="email" placeholder="your@email.com">
+                <p class="d-note" style="margin-top:6px">We'll send a link to confirm it. It's also how you reset a forgotten password.</p>
+                {% else %}
                 <label for="email">Email (optional)</label>
-                <input type="email" id="email" name="email" placeholder="your@email.com">
+                <input type="email" id="email" name="email" maxlength="200" autocomplete="email" placeholder="your@email.com">
+                {% endif %}
             </div>
             <div class="form-group">
                 <label for="password">Password *</label>

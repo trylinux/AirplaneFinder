@@ -1,0 +1,40 @@
+{
+ "slug": "i-16",
+ "pages": [
+  {
+   "url": "https://airpages.ru/eng/ru/i16_28.shtml",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Polikarpov_I-16",
+   "loaded": true
+  },
+  {
+   "url": "https://vintageaviationnews.com/warbird-articles/polikarpov-i-16-rata-air-to-air.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.historyofwar.org/articles/weapons_polikarpov_I-16.html",
+   "loaded": true
+  },
+  {
+   "url": "https://airpages.ru/eng/ru/i16.shtml",
+   "loaded": false
+  },
+  {
+   "url": "https://www.defensa.com/espana/caza-sovietico-polikarpov-i-16-fundacion-infante-orleans",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "Look for the stubby fuselage behind a radial engine, the narrow enclosed cockpit, and the partly fabric-covered wings.",
+   "problem": "The enclosed canopy belongs only to early aircraft. Wikipedia: on the Type 10 the 'windscreen replaced the sliding canopy', and Type 5 pilots 'typically left the canopy open or removed the rear portion completely' (https://en.wikipedia.org/wiki/Polikarpov_I-16). HistoryOfWar: 'On many later aircraft the enclosed cockpit was removed and a windscreen replaced it' (https://www.historyofwar.org/articles/weapons_polikarpov_I-16.html). The spec_basis Type 24 and most survivors have an open cockpit, so visitors would be told to look for a feature that is not there.",
+   "fix": "Look for the stubby fuselage behind a radial engine, the small cockpit, enclosed on early aircraft but open behind a windscreen on later ones, and the partly fabric-covered wings."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 31
+}

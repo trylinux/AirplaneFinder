@@ -1,0 +1,32 @@
+{
+  "slug": "f-105",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196054/republic-f-105d-thunderchief/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Republic_F-105_Thunderchief",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196044/republic-f-105g-thunderchief/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "body",
+      "sentence": "A two-seat Wild Weasel version was developed [2], and F-105Fs fitted with electronic countermeasures equipment, later upgraded to F-105G standard, went after surface-to-air missile sites [3].",
+      "problem": "Page [3] describes one airframe, not F-105Fs in general: \"In 1970 it was fitted with electronic counter-measure equipment and joined the 388th TFW for \\\"Wild Weasel\\\" duty ... attacking enemy surface-to-air missile sites. In 1972 the aircraft was modified to the improved F-105G \\\"Wild Weasel\\\" configuration.\" The general claim is in [2]: \"the two-seat F-105F and F-105G Wild Weasel variants became the first dedicated SEAD platforms, fighting against the Soviet-built S-75 Dvina ... surface-to-air missiles.\"",
+      "fix": "A two-seat Wild Weasel version was developed, and F-105Fs and F-105Gs went after surface-to-air missile sites [2]. The museum's F-105G began as an F-105F fitted with electronic countermeasures equipment in 1970 and was modified to F-105G standard in 1972 [3]."
+    }
+  ],
+  "supported_sentences": 7
+}

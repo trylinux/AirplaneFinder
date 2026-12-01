@@ -1,0 +1,40 @@
+{
+ "slug": "il-14",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "loaded": true
+  },
+  {
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/iljuszyn-veb-il-14s-2/",
+   "loaded": true
+  },
+  {
+   "url": "https://muzejvazduhoplovstva.mod.gov.rs/eng/281/iljusin-il-14p-281",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-12",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "It improved on the earlier Il-12 with a new wing and a broader tail fin, keeping two Shvetsov ASh-82T radial engines.",
+   "problem": "'Keeping' says the Il-12 already had the ASh-82T. It did not: the Il-12 used the ASh-82FN/FNV ('Powerplant: 2 × ASh-82FNV fourteen-cylinder two-row air cooled radial engine', https://en.wikipedia.org/wiki/Ilyushin_Il-12). The Il-14 page gives 'Shvetsov ASh-82T' for the Il-14 only (https://en.wikipedia.org/wiki/Ilyushin_Il-14).",
+   "fix": "It improved on the earlier Il-12 with a new wing and a broader tail fin, and was powered by two Shvetsov ASh-82T radial engines."
+  },
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Survivors come from Soviet, East German and Czechoslovak lines, and cabins vary from VIP saloons to freighters, since most passenger aircraft were converted to carry cargo, some for polar flying.",
+   "problem": "No page says where surviving airframes were built, and none says aircraft were converted for polar flying. Belgrade says 'After retirement from passenger traffic, most of these aircrafts were converted into cargo versions for transportation.' and, separately, 'It was used for traffic in polar regions because it had good properties in winter conditions.' (https://muzejvazduhoplovstva.mod.gov.rs/eng/281/iljusin-il-14p-281). It also says 'it was also produced under license in Czechoslovakia and East Germany'.",
+   "fix": "It was built on Soviet, East German and Czechoslovak lines, and cabins vary from VIP saloons to freighters, since most were converted to carry cargo after passenger service."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 33,
+ "_notes": "Spec block: single source (Krakow museum table on its VEB-built Il-14S exhibit page): 31.7 m, 21.3 m, 430 km/h, 7400 m, 1500 km, 2 x ASz-82T. The table does not itself name a variant; it sits on the Il-14S page and the museum says the GDR built Il-14P versions, consistent with the short 21.3 m fuselage (WP's unnamed set gives 22.3 m, 417 km/h, 1,305 km; not mixed in). number_built correctly omitted: WP 1,345 text / 1,348 infobox, Belgrade 'around 1.350', Krakow '3,500'. retired_year correctly omitted: WP says three remain airworthy in Russia. First flight: WP 1 October 1950, Krakow 20 September 1950, Belgrade 1950; year agrees, and the profile's '1 October 1950 [1]' matches its cited page. Profile: 'about 200' for Avia is fair against WP's 203. All 10 profile sentences supported by WP."
+}

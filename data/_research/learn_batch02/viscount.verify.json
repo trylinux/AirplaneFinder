@@ -1,0 +1,24 @@
+{
+ "slug": "viscount",
+ "pages": [
+  {
+   "url": "https://ingeniumcanada.org/artifact/vickers-757-viscount",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "More than 60 operators in 40 countries bought the type, and more than 440 were built.",
+   "problem": "Neither page gives a count of operators or countries. Wikipedia gives only the production total: '445 Viscounts were built for a range of international customers.' https://en.wikipedia.org/wiki/Vickers_Viscount",
+   "fix": "445 were built for customers around the world."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 30
+}

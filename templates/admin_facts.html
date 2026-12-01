@@ -1,5 +1,5 @@
-{% extends "base.html" %}
-{% block title %}Facts — Admin — Aircraft Finder{% endblock %}
+{% extends "admin_base.html" %}
+{% block title %}Facts — Admin — airplane.museum{% endblock %}
 {% block nav_admin %}active{% endblock %}
 
 {% set admin_section = 'facts' %}
@@ -21,7 +21,14 @@
                 <input type="url" name="source_url" placeholder="https://...">
             </div>
             <div class="form-group">
-                <label>About a specific aircraft?</label>
+                <label>About which type?</label>
+                <input type="text" name="designations" maxlength="255"
+                       placeholder="SR-71 — or several: Harrier, AV-8, Sea Harrier">
+                <small class="muted">Links the fact to every airframe of these designations
+                    and shows it on their pages. Leave blank for general trivia.</small>
+            </div>
+            <div class="form-group">
+                <label>Or one specific airframe?</label>
                 <input type="text" id="ac-search" placeholder="Search aircraft (optional)"
                        autocomplete="off">
                 <input type="hidden" name="aircraft_id" id="ac-id">
@@ -95,6 +102,24 @@ $(function () {
     });
 
     // ── List ──
+    // A fact with designations that match nothing in the catalogue is flagged:
+    // that is exactly the "fact links nowhere" failure this column exists for.
+    function linksCell(f) {
+        var out = [];
+        if (f.link) {
+            out.push('<a href="' + escHtml(f.link.url) + '">' + escHtml(f.link.label) + '</a>' +
+                     ' <span class="muted">(' + f.link.airframe_count + ')</span>');
+        } else if (f.designations && f.designations.length) {
+            out.push('<span class="badge status-in_storage" title="No airframe in the catalogue matches">' +
+                     escHtml(f.designations.join(', ')) + ' — no match</span>');
+        }
+        if (f.aircraft) {
+            out.push('<a href="/aircraft/' + f.aircraft.id + '">' +
+                     escHtml(f.aircraft.full_designation || f.aircraft.model) + '</a>');
+        }
+        return out.length ? out.join('<br>') : '<span class="badge status-in_storage">links nowhere</span>';
+    }
+
     function load() {
         var params = $('#show-hidden').is(':checked') ? {include_inactive: 'true'} : {};
         $.getJSON('/api/v1/facts', params, function (d) {
@@ -102,7 +127,7 @@ $(function () {
                 $('#results').html('<p class="no-results">No facts yet.</p>'); return;
             }
             var html = '<table class="result-table"><thead><tr>' +
-                       '<th>Fact</th><th>Aircraft</th><th>Status</th><th>Actions</th>' +
+                       '<th>Fact</th><th>Links to</th><th>Status</th><th>Actions</th>' +
                        '</tr></thead><tbody>';
             d.results.forEach(function (f) {
                 html += '<tr' + (f.is_active ? '' : ' style="opacity:.55;"') + '>' +
@@ -110,10 +135,7 @@ $(function () {
                         (f.source_url ? ' <a href="' + escHtml(f.source_url) +
                             '" target="_blank" rel="noopener" title="Source">' +
                             '<i class="fa-solid fa-link"></i></a>' : '') + '</td>' +
-                    '<td>' + (f.aircraft
-                        ? '<a href="/aircraft/' + f.aircraft.id + '">' +
-                          escHtml(f.aircraft.full_designation || f.aircraft.model) + '</a>'
-                        : '<span class="muted">—</span>') + '</td>' +
+                    '<td>' + linksCell(f) + '</td>' +
                     '<td><span class="badge status-' + (f.is_active ? 'on_display' : 'in_storage') +
                         '">' + (f.is_active ? 'Visible' : 'Hidden') + '</span></td>' +
                     '<td>' +

@@ -120,9 +120,14 @@ class TestFactsRead:
         assert "Hidden fact." not in texts
         assert d["total"] == 2
 
-    def test_include_inactive_shows_hidden(self, client, facts):
-        d = client.get("/api/v1/facts?include_inactive=true").get_json()
+    def test_include_inactive_shows_hidden_to_staff(self, manager_client, facts):
+        d = manager_client.get("/api/v1/facts?include_inactive=true").get_json()
         assert d["total"] == 3
+
+    def test_include_inactive_is_ignored_for_the_public(self, client, facts):
+        d = client.get("/api/v1/facts?include_inactive=true").get_json()
+        assert d["total"] == 2
+        assert "Hidden fact." not in [f["fact"] for f in d["results"]]
 
     def test_filter_by_aircraft(self, client, facts):
         d = client.get(f"/api/v1/facts?aircraft_id={facts.id}").get_json()

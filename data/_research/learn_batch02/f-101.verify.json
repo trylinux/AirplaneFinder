@@ -1,0 +1,52 @@
+{
+ "slug": "f-101",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196899/mcdonnell-f-101b-voodoo/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/858859/USAFmuseum/",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196065",
+   "loaded": true
+  },
+  {
+   "url": "https://ingeniumcanada.org/artifact/mcdonnell-cf-101b-voodoo",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/CF-101",
+   "loaded": false
+  },
+  {
+   "url": "https://silverhawkauthor.com/aviation/canadian-warplanes-6-mcdonnell-cf-101-voodoos-flown-by-nos-409-410-414-416-423-and-425-squadrons-in-rcaf-and-caf-service/",
+   "loaded": true
+  },
+  {
+   "url": "https://laststandonzombieisland.com/tag/ef-101b",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airhistory.net/photo/747622/101067",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "retired_year",
+   "current": "1984",
+   "problem": "1984 is when the CF-101B squadrons stood down (Ingenium: 'retired from the Canadian Forces in 1984'; Wikipedia infobox '1984 (RCAF)'), but Canada, the last operator, kept flying Voodoos until April 1987. Silverhawkauthor (CF-101 squadron history): the EF-101B of No. 414 (EW) Squadron 'was returned to the United States on 7 April 1987' and CF-101F 101006 'made the world's last Voodoo flight on 9 April 1987' (https://silverhawkauthor.com/aviation/canadian-warplanes-6-mcdonnell-cf-101-voodoos-flown-by-nos-409-410-414-416-423-and-425-squadrons-in-rcaf-and-caf-service/). Corroborated by laststandonzombieisland.com: 'farewell flight of 101067 in April 1987' (https://laststandonzombieisland.com/tag/ef-101b). Wikipedia's CF-101 article could not be fetched (permission request timed out), so no top-tier page confirms 1987; but the writer's premise that Canadian Voodoo flying ended in 1984 is contradicted by two independent pages. The description sentence 'Canada flew ex-USAF F-101Bs as CF-101s with five NORAD squadrons until 1984' remains correct because it is about the NORAD squadrons.",
+   "fix": "1987 (if a top-tier confirmation is required before publishing, OMIT rather than keep 1984)"
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 33
+}

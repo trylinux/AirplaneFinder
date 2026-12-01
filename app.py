@@ -12,13 +12,16 @@ Features:
 """
 
 import csv
+import hashlib
+import hmac
 import io
 import json
 import re
 import secrets
+from itsdangerous import BadSignature, SignatureExpired, URLSafeTimedSerializer
 from datetime import datetime, timedelta, timezone
 from functools import wraps
-from urllib.parse import urlparse, urljoin
+from urllib.parse import urlparse, urljoin, urlencode
 
 from flask import (
     Flask, render_template, request, jsonify,
@@ -33,24 +36,29 @@ from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from math import isfinite
 
-from sqlalchemy import or_, and_, func
+from sqlalchemy import or_, and_, func, false, update as sa_update
 from sqlalchemy.exc import IntegrityError, DataError
+from sqlalchemy.orm.attributes import set_committed_value
 from werkzeug.exceptions import HTTPException
 from sqlalchemy.orm import joinedload, selectinload, contains_eager
 
 from models import (
-    db, User, ApiKey,
+    db, User, ApiKey, LoginThrottle,
     Museum, Aircraft, AircraftAlias, AircraftMuseum, AircraftFact, ZipCode, haversine,
     UserMuseumAssignment, UserCountryAssignment,
     AircraftTemplate, AircraftTemplateAlias,
-    AircraftType, AircraftTypeAlias, type_match_key,
-    join_designation,
+    AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
+    Source, AircraftCitation, MuseumCitation,
+    join_designation, split_designations,
 )
 from geocoder import resolve_location
+from email_service import EmailDeliveryError, email_is_configured, send_transactional_email
 from config import Config
 from logger import auth_log, change_log, access_log
 from validation import safe_http_url, model_text_errors, alias_errors
 from catalog_identity import is_usable_construction_number
+from validators import http_url_error
+import citations as cite
 
 
 # ══════════════════════════════════════════════
@@ -89,8 +97,17 @@ _DEFAULT_SECRET_KEY = "change-me-in-production"
 
 
 def create_app():
-    app = Flask(__name__)
+    # Static files are served by Flask under /assets rather than /static.
+    # Production's nginx has a `location /static/` that serves a stale copy
+    # of the directory from before the app moved to /storage (last modified
+    # 14 Sep 2026), so every deploy shipped new templates against old CSS
+    # and JS. /assets is proxied to gunicorn like every other path, so the
+    # files always match the deployed commit. Point nginx's static location
+    # at /storage/AirplaneFinder/static before moving this back.
+    app = Flask(__name__, static_url_path="/assets")
     app.config.from_object(Config)
+    # Fingerprinted by the ?v= query string in the templates.
+    app.config.setdefault("SEND_FILE_MAX_AGE_DEFAULT", 60 * 60 * 24 * 7)
 
     # Refuse to boot in production with the placeholder SECRET_KEY. Sessions
     # are signed with this key — a known value means anyone can forge a
@@ -104,6 +121,11 @@ def create_app():
         # Dev mode: still loud about it.
         import logging as _logging
         _logging.warning("SECRET_KEY is the default placeholder. OK in debug, never in prod.")
+
+    if Config.PROXY_FIX_X_FOR > 0:
+        from werkzeug.middleware.proxy_fix import ProxyFix
+        app.wsgi_app = ProxyFix(app.wsgi_app, x_for=Config.PROXY_FIX_X_FOR,
+                                x_proto=Config.PROXY_FIX_X_FOR)
 
     db.init_app(app)
     csrf.init_app(app)
@@ -120,13 +142,19 @@ def create_app():
 
     @login_manager.user_loader
     def load_user(user_id):
-        try:
-            identity, _fingerprint = user_id.split(':', 1)
-            user = db.session.get(User, int(identity))
-        except (ValueError, TypeError, AttributeError):
+        # The identity is "<id>:<session_token>" (User.get_id). A bare id is
+        # a cookie from before the token existed; a token that no longer
+        # matches is one the user has since rotated away (logout, password
+        # change, deactivation). Neither authenticates.
+        raw_id, sep, token = str(user_id).partition(":")
+        if not sep or not token or not raw_id.isdigit():
             return None
-        return user if (user and user.is_active and
-                        secrets.compare_digest(user.get_id(), user_id)) else None
+        user = db.session.get(User, int(raw_id))
+        if not user or not user.is_active or not user.session_token:
+            return None
+        if not hmac.compare_digest(user.session_token, token):
+            return None
+        return user
 
     return app
 
@@ -159,7 +187,9 @@ def _database_write_error(error):
 def _private_response(response):
     if (current_user.is_authenticated or request.headers.get('Authorization')
             or request.path.startswith(('/account', '/admin', '/api/v1/keys', '/api/v1/users'))):
-        response.headers['Cache-Control'] = 'no-store'
+        # "private" too, and never weaken a header a handler already set.
+        if 'no-store' not in response.headers.get('Cache-Control', ''):
+            response.headers['Cache-Control'] = 'private, no-store'
     if response.status_code >= 400:
         db.session.rollback()
     return response
@@ -212,7 +242,8 @@ def _log_response(response):
 # timed out — otherwise we can't render the login page or process the logout.
 _TIMEOUT_EXEMPT_ENDPOINTS = {
     "login_page", "logout", "register_page", "static",
-    "desktop_only_page",
+    "desktop_only_page", "verify_email", "resend_verification",
+    "forgot_password", "reset_password",
 }
 
 
@@ -281,12 +312,18 @@ def _enforce_session_timeout():
     login_time_iso = session.get("login_time")
     last_activity_iso = session.get("last_activity")
 
-    # Defensive: if either value is missing (e.g. the user is on a session
-    # cookie issued before this code shipped), seed both and continue.
+    # An authenticated session with no login clock was not created by the
+    # login form: it was rebuilt from the remember-me cookie. That cookie
+    # carries no timestamp, so there is nothing to measure the absolute
+    # timeout against. Seeding fresh clocks here (the old behaviour) meant a
+    # copied cookie never timed out. Treat it as expired instead; the signed
+    # session cookie is what carries a login across a browser restart.
     if not login_time_iso or not last_activity_iso:
-        session["login_time"] = now.isoformat()
-        session["last_activity"] = now.isoformat()
-        return None
+        username = current_user.username
+        _full_logout()
+        auth_log.info(f"SESSION_NO_CLOCK user={username} ip={request.remote_addr}")
+        flash("Your session has expired. Please sign in again.", "warning")
+        return redirect(url_for("login_page"))
 
     login_time = datetime.fromisoformat(login_time_iso)
     last_activity = datetime.fromisoformat(last_activity_iso)
@@ -338,6 +375,118 @@ def _validate_password_strength(password):
 
 
 # ══════════════════════════════════════════════
+# Account email: verification and password reset
+# ══════════════════════════════════════════════
+#
+# Links carry a signed, timed token (itsdangerous, keyed on SECRET_KEY).
+# A verification token names the user and the address it was sent to, so
+# it dies if the address changes; a reset token also carries a marker of
+# the current password hash, so it is single-use: the reset changes the
+# hash and every earlier link for that account stops working.
+
+_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+_VERIFY_EMAIL_SALT = "airplane-museum-email-verification-v1"
+_RESET_TOKEN_SALT = "airplane-museum-password-reset-v1"
+# Pages whose URL can carry a token: kept out of caches and Referer headers.
+_TOKEN_PAGE_ENDPOINTS = {"forgot_password", "reset_password", "verify_email",
+                         "resend_verification"}
+
+
+def _normalize_email(value):
+    """A stable lower-case address, or None when it is not one."""
+    if not isinstance(value, str):
+        return None
+    address = value.strip().lower()
+    if not address or len(address) > 200 or not _EMAIL_RE.fullmatch(address):
+        return None
+    return address
+
+
+def _email_serializer():
+    return URLSafeTimedSerializer(current_app.config["SECRET_KEY"])
+
+
+def _password_marker(user):
+    """Not secret: changes whenever the password does."""
+    return hashlib.sha256(user.password_hash.encode("utf-8")).hexdigest()
+
+
+def _make_email_token(user, purpose):
+    payload = {"user_id": user.id, "email": user.email}
+    if purpose == "verify":
+        salt = _VERIFY_EMAIL_SALT
+    elif purpose == "reset":
+        salt = _RESET_TOKEN_SALT
+        payload["password"] = _password_marker(user)
+    else:  # pragma: no cover - programming error
+        raise ValueError("Unknown email-token purpose.")
+    return _email_serializer().dumps(payload, salt=salt)
+
+
+def _load_email_token(token, purpose):
+    if not isinstance(token, str) or not token or len(token) > 1000:
+        return None
+    if purpose == "verify":
+        salt, max_age = _VERIFY_EMAIL_SALT, Config.EMAIL_VERIFY_MAX_AGE
+    elif purpose == "reset":
+        salt, max_age = _RESET_TOKEN_SALT, Config.PASSWORD_RESET_MAX_AGE
+    else:  # pragma: no cover - programming error
+        return None
+    try:
+        payload = _email_serializer().loads(token, salt=salt, max_age=max_age)
+        user_id = int(payload["user_id"])
+        email = str(payload["email"])
+    except (BadSignature, SignatureExpired, KeyError, TypeError, ValueError):
+        return None
+    user = db.session.get(User, user_id)
+    if not user or not user.is_active or not user.email \
+            or not secrets.compare_digest(user.email, email):
+        return None
+    if purpose == "reset":
+        marker = str(payload.get("password", ""))
+        if not secrets.compare_digest(_password_marker(user), marker):
+            return None
+    return user
+
+
+def _public_email_url(endpoint, **values):
+    # PUBLIC_BASE_URL, never the request's Host header: a forged Host would
+    # otherwise put an attacker's domain into a password-reset link.
+    return f"{Config.PUBLIC_BASE_URL}{url_for(endpoint, _external=False, **values)}"
+
+
+def _duration_label(seconds):
+    if seconds % 3600 == 0:
+        hours = seconds // 3600
+        return f"{hours} hour" + ("" if hours == 1 else "s")
+    minutes = max(1, seconds // 60)
+    return f"{minutes} minute" + ("" if minutes == 1 else "s")
+
+
+def _send_account_email(user, purpose):
+    if purpose == "verify":
+        link = _public_email_url("verify_email", token=_make_email_token(user, "verify"))
+        context = {"user": user, "verification_url": link,
+                   "expires_in": _duration_label(Config.EMAIL_VERIFY_MAX_AGE)}
+        subject, template, tag = ("Confirm your email for airplane.museum", "verify_email",
+                                  "email-verification")
+    else:
+        link = _public_email_url("reset_password", token=_make_email_token(user, "reset"))
+        context = {"user": user, "reset_url": link,
+                   "expires_in": _duration_label(Config.PASSWORD_RESET_MAX_AGE)}
+        subject, template, tag = ("Reset your airplane.museum password", "reset_password",
+                                  "password-reset")
+    message_id = send_transactional_email(
+        to_email=user.email, to_name=user.username, subject=subject,
+        html_content=render_template(f"emails/{template}.html", **context),
+        text_content=render_template(f"emails/{template}.txt", **context),
+        tag=tag,
+    )
+    auth_log.info(f"EMAIL_SENT purpose={purpose} user={user.username} message_id={message_id}")
+
+
+
+# ══════════════════════════════════════════════
 # Security headers + safe-redirect helper
 # ══════════════════════════════════════════════
 
@@ -365,7 +514,7 @@ def _build_csp(nonce):
                                       templates have many inline `style=`
                                       attributes and inline <style> blocks.
                                       Lower XSS risk than script.
-      font-src                        Google Fonts and Font Awesome.
+      font-src                        our origin (self-hosted fonts) and Font Awesome.
       img-src 'self' data: https:     museum/site images from any HTTPS origin.
       connect-src                     'self' + jsDelivr (world-borders GeoJSON).
                                       Tight allowlist — not 'https:' — so an
@@ -378,8 +527,8 @@ def _build_csp(nonce):
     return (
         f"default-src 'self'; "
         f"script-src 'nonce-{nonce}' 'self' https://cdnjs.cloudflare.com; "
-        f"style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; "
-        f"font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; "
+        f"style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
+        f"font-src 'self' https://cdnjs.cloudflare.com data:; "
         f"img-src 'self' data: https:; "
         f"connect-src 'self' https://cdn.jsdelivr.net; "
         f"frame-ancestors 'none'; "
@@ -399,7 +548,7 @@ def _generate_csp_nonce():
 
 
 # Hand-curated enum labels. MUST stay in sync with PRETTY_ENUM_OVERRIDES in
-# static/js/app.js and templates/mobile/base.html — the same values are
+# static/js/app.js — the same values are
 # rendered server-side on the detail pages and client-side in the directories.
 PRETTY_ENUM_OVERRIDES = {
     "missile_rocket": "Missile / Rocket",
@@ -408,6 +557,28 @@ PRETTY_ENUM_OVERRIDES = {
     "air_to_surface": "Air-to-Surface",
     "anti_ship": "Anti-Ship",
 }
+
+
+@app.template_filter("paragraphs")
+def _paragraphs(value):
+    return cite.description_paragraphs(value)
+
+
+_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+@app.template_filter("source_date")
+def _source_date(value):
+    """'2024' / '2024-11' / '2024-11-26' -> '2024' / 'Nov 2024' / '26 Nov 2024'."""
+    parts = (value or "").split("-")
+    try:
+        if len(parts) == 3:
+            return f"{int(parts[2])} {_MONTHS[int(parts[1]) - 1]} {parts[0]}"
+        if len(parts) == 2:
+            return f"{_MONTHS[int(parts[1]) - 1]} {parts[0]}"
+    except (ValueError, IndexError):
+        pass
+    return value or ""
 
 
 @app.template_filter("pretty_enum")
@@ -437,6 +608,12 @@ def _add_security_headers(response):
     All gated by SECURITY_HEADERS_ENABLED so local HTTP dev isn't disrupted
     (HSTS over HTTP is wasted; some browsers also bicker about it).
     """
+    if request.endpoint in _TOKEN_PAGE_ENDPOINTS:
+        # Tokens can arrive in the query string: keep them out of caches and
+        # out of the Referer of anything the page links to.
+        response.headers["Cache-Control"] = "private, no-store"
+        response.headers["Referrer-Policy"] = "no-referrer"
+
     if not Config.SECURITY_HEADERS_ENABLED:
         return response
 
@@ -482,7 +659,10 @@ def _safe_next_url(target):
     """
     if not target:
         return None
-    if any(ord(c) < 32 for c in target) or '\\' in target:
+    # Browsers read a backslash as a slash and drop tabs and newlines, so
+    # "/\evil.example" is "//evil.example" to them. Werkzeug happens to
+    # percent-encode the backslash in Location today; don't depend on it.
+    if "\\" in target or any(ord(ch) < 32 for ch in target) or target != target.strip():
         return None
     # urljoin resolves a relative target against the current URL; absolute
     # targets pass through unchanged. urlparse then lets us inspect them.
@@ -544,17 +724,19 @@ def _detect_mobile():
 @app.context_processor
 def _inject_mobile_flag():
     """Make ``is_mobile`` available inside every Jinja template."""
-    return {"is_mobile": getattr(g, "is_mobile", False)}
+    return {"is_mobile": getattr(g, "is_mobile", False),
+            "account_email_enabled": email_is_configured()}
 
 
 def mobile_render(name, **context):
-    """Render ``mobile/<name>`` for phone clients, else the desktop ``<name>``.
+    """Render a public template — the same one on every device.
 
-    Public routes have dedicated mobile templates. Management routes use
-    the shared responsive templates on every device.
+    Phones used to get separate ``mobile/<name>`` templates.
     """
-    if getattr(g, "is_mobile", False):
-        return render_template(f"mobile/{name}", **context)
+    # The Register redesign (Nov 2026) folded the separate phone templates
+    # into one responsive set, so every device gets the same page. The
+    # helper stays so routes keep one call site and is_mobile is still
+    # available to templates that want it.
     return render_template(name, **context)
 
 
@@ -648,7 +830,10 @@ def catalog_fields(model):
         def wrapped(*args, **kwargs):
             errors = _catalog_payload_errors(request.get_json() or {}, model)
             if errors:
-                return jsonify(error='Invalid fields.', errors=errors), 400
+                # Name the problems in "error" too, as every other endpoint does:
+                # callers read that field first.
+                return jsonify(error='Invalid fields: ' + '; '.join(
+                    f"{e['field']} {e['message']}" for e in errors[:3]), errors=errors), 400
             return fn(*args, **kwargs)
         return wrapped
     return decorate
@@ -671,10 +856,23 @@ def _get_effective_user():
 
 
 def _increment_contribution():
-    """Bump the contribution counter for the effective user."""
+    """Bump the contribution counter for the effective user.
+
+    A single atomic UPDATE rather than read-modify-write on the ORM object:
+    the old ``user.contribution_count += 1`` lost increments under
+    concurrency and widened the window in which two writes from the same
+    account contend on the users row (see the isolation note in config.py).
+    The in-memory object is kept in step so the rest of the request sees it.
+    """
     user = _get_effective_user()
     if user:
-        user.contribution_count = (user.contribution_count or 0) + 1
+        db.session.execute(
+            sa_update(User)
+            .where(User.id == user.id)
+            .values(contribution_count=func.coalesce(User.contribution_count, 0) + 1)
+            .execution_options(synchronize_session=False)
+        )
+        set_committed_value(user, "contribution_count", (user.contribution_count or 0) + 1)
 
 
 def _user_can_write_museum(museum_id):
@@ -696,7 +894,18 @@ def _user_can_write_museum(museum_id):
 
 @app.route("/")
 def index():
-    return mobile_render("index.html")
+    stats = {
+        "aircraft": Aircraft.query.count(),
+        "museums": Museum.query.count(),
+        "countries": db.session.query(func.count(func.distinct(Museum.country))).scalar() or 0,
+    }
+    counts = _type_airframe_counts()
+    top_types = sorted(
+        (t for t in _published_types() if counts.get(t.id)),
+        key=lambda t: (-counts[t.id], t.designation),
+    )[:24]
+    return mobile_render("index.html", stats=stats, top_types=top_types,
+                         type_counts=counts, type_total=len(_published_types()))
 
 
 @app.route("/aircraft")
@@ -707,6 +916,22 @@ def aircraft_page():
 @app.route("/museums")
 def museums_page():
     return mobile_render("museums.html")
+
+
+def _facts_for_airframe(aircraft):
+    """Active facts about this airframe: pinned to it, or to its designation.
+
+    The facts table is small (trivia, written by hand), so matching the
+    designations in Python is cheaper and simpler than a key column.
+    """
+    own = {type_match_key(aircraft.model), type_match_key(aircraft.model, aircraft.variant)}
+    own.discard(None)
+    out = []
+    for f in (AircraftFact.query.filter(AircraftFact.is_active.is_(True))
+              .order_by(AircraftFact.id.desc())):
+        if f.aircraft_id == aircraft.id or own.intersection(f.match_keys()):
+            out.append(f)
+    return out
 
 
 @app.route("/aircraft/<int:aircraft_id>")
@@ -731,13 +956,7 @@ def aircraft_detail_page(aircraft_id):
         .all()
     )
     links.sort(key=lambda lnk: (lnk.museum.name or "").lower())
-    facts = (
-        AircraftFact.query
-        .filter(AircraftFact.aircraft_id == aircraft_id)
-        .filter(AircraftFact.is_active.is_(True))
-        .order_by(AircraftFact.id.desc())
-        .all()
-    )
+    facts = _facts_for_airframe(aircraft)
     # Type-level write-up, inherited rather than stored per airframe. An
     # exact variant record wins, a base model record catches the rest --
     # see AircraftType.resolve_for(). None is the normal case until the
@@ -746,12 +965,27 @@ def aircraft_detail_page(aircraft_id):
     aircraft_type_info = AircraftType.resolve_for(
         aircraft.model, aircraft.variant, aircraft.manufacturer
     )
+    siblings, sibling_total = [], 0
+    if aircraft_type_info is not None and aircraft_type_info.is_published:
+        sib_ids = [i for i in _type_airframe_ids([aircraft_type_info]).get(aircraft_type_info.id, [])
+                   if i != aircraft.id]
+        sibling_total = len(sib_ids)
+        if sib_ids:
+            siblings = (Aircraft.query.filter(Aircraft.id.in_(sib_ids))
+                        .order_by(Aircraft.aircraft_name.is_(None), Aircraft.aircraft_name,
+                                  Aircraft.tail_number)
+                        .limit(6).all())
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(aircraft))
     return render_template(
         "aircraft_detail.html",
         aircraft=aircraft,
         links=links,
         facts=facts,
         type_info=aircraft_type_info,
+        siblings=siblings,
+        sibling_total=sibling_total,
+        record_sources=record_sources,
+        batch_sources=batch_sources,
     )
 
 
@@ -771,7 +1005,233 @@ def museum_detail_page(museum_id):
         (lnk.aircraft.full_designation or lnk.aircraft.model or "").lower(),
         lnk.aircraft.tail_number or "",
     ))
-    return render_template("museum_detail.html", museum=museum, links=links)
+    record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
+    return render_template("museum_detail.html", museum=museum, links=links,
+                           learn_types=_learn_types_for([lnk.aircraft for lnk in links]),
+                           record_sources=record_sources, batch_sources=batch_sources)
+
+
+# ══════════════════════════════════════════════
+# Type pages: "every surviving B-17"
+# ══════════════════════════════════════════════
+#
+# A type page lists every airframe that answers to one AircraftType record.
+# Matching mirrors AircraftType.resolve_for() from the other direction: a
+# base type (no variant) claims every airframe whose MODEL normalises to its
+# key, a variant type claims those whose model+variant does, and an alias
+# claims either. Manufacturer scope is honoured exactly as on the airframe
+# page, so the Pitts S-2s never turn up on the Grumman Tracker page.
+#
+# All of it runs off one pass over (id, model, variant, manufacturer) for
+# the whole catalogue, which is a few hundred milliseconds cold. In
+# production that pass is cached for ten minutes; tests bypass the cache so
+# a record created in a test is visible on the next request.
+
+_TYPE_MATCH_CACHE = {"at": 0.0, "rows": None}
+_TYPE_MATCH_TTL = 600
+
+
+def _published_types():
+    return (AircraftType.query
+            .filter(AircraftType.is_published.is_(True))
+            .order_by(AircraftType.model, AircraftType.variant)
+            .all())
+
+
+def _airframe_key_rows():
+    import time as _time
+    now = _time.monotonic()
+    use_cache = not app.config.get("TESTING")
+    if use_cache and _TYPE_MATCH_CACHE["rows"] is not None and now - _TYPE_MATCH_CACHE["at"] < _TYPE_MATCH_TTL:
+        return _TYPE_MATCH_CACHE["rows"]
+    rows = [
+        (aid, type_match_key(model), type_match_key(model, variant), manufacturer)
+        for aid, model, variant, manufacturer in db.session.query(
+            Aircraft.id, Aircraft.model, Aircraft.variant, Aircraft.manufacturer)
+    ]
+    if use_cache:
+        _TYPE_MATCH_CACHE.update(at=now, rows=rows)
+    return rows
+
+
+def _type_key_index(types):
+    """match_key -> [(type_id, scope)], from types and their aliases."""
+    index = {}
+    for t in types:
+        if t.match_key:
+            index.setdefault(t.match_key, []).append((t.id, t.manufacturer_scope or ""))
+        for alias in t.aliases:
+            if alias.match_key:
+                index.setdefault(alias.match_key, []).append((t.id, alias.manufacturer_scope or ""))
+    return index
+
+
+def _type_airframe_ids(types):
+    """{type_id: [aircraft_id, ...]} for the given types."""
+    index = _type_key_index(types)
+    out = {}
+    for aid, model_key, full_key, manufacturer in _airframe_key_rows():
+        seen = set()
+        for key in {model_key, full_key}:
+            for type_id, scope in index.get(key, ()):
+                if type_id in seen:
+                    continue
+                if manufacturer_matches(scope, manufacturer):
+                    seen.add(type_id)
+                    out.setdefault(type_id, []).append(aid)
+    return out
+
+
+def _museums_for_airframes(aircraft_ids):
+    """[(museum, n)] -- public sites holding these airframes, most first.
+    For "where to see one" lists; restricted and stored airframes are left
+    out exactly as on the type page."""
+    ids = list(aircraft_ids)
+    if not ids:
+        return []
+    counts = {}
+    for lnk in (AircraftMuseum.query
+                .options(joinedload(AircraftMuseum.museum))
+                .filter(AircraftMuseum.aircraft_id.in_(ids))
+                .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)):
+        m = lnk.museum
+        counts[m.id] = (m, counts.get(m.id, (m, 0))[1] + 1)
+    return sorted(counts.values(), key=lambda mc: (-mc[1], (mc[0].name or "").lower()))
+
+
+def _learn_types_for(aircraft_list):
+    """[(type, n)] -- profiled types among these airframes, most first.
+
+    Resolves each airframe the way its own page does (variant key before
+    model key, manufacturer scope honoured), but in memory against the
+    small set of types that have a published history, so a 300-aircraft
+    museum page costs no extra queries per row.
+    """
+    from learn import published_history_types
+    types = published_history_types()
+    if not types:
+        return []
+    index, by_id, counts = _type_key_index(types), {t.id: t for t in types}, {}
+    for a in aircraft_list:
+        for key in (type_match_key(a.model, a.variant), type_match_key(a.model)):
+            hits = [tid for tid, scope in index.get(key, ())
+                    if manufacturer_matches(scope, a.manufacturer)]
+            if hits:
+                counts[hits[0]] = counts.get(hits[0], 0) + 1
+                break
+    return sorted(((by_id[i], n) for i, n in counts.items()),
+                  key=lambda tn: (-tn[1], tn[0].designation))
+
+
+def _type_airframe_counts():
+    return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
+
+
+def _airframe_ids_for_keys(keys):
+    """Aircraft ids whose model, or model+variant, has one of these match keys.
+
+    The same two keys the type library joins on, so a designation reaches
+    an airframe exactly when a type record for it would.
+    """
+    keys = set(k for k in keys if k)
+    if not keys:
+        return []
+    return [aid for aid, model_key, full_key, _ in _airframe_key_rows()
+            if model_key in keys or full_key in keys]
+
+
+def _fact_link(fact, published=None, type_index=None):
+    """Where a fact should send the reader in the catalogue, or None.
+
+    A published type write-up wins -- it is the richer page and already
+    lists every airframe. Otherwise the aircraft list, filtered to these
+    designations by match key (never the free-text search: that is a
+    substring match, so "U-2" also returns every Po-2 and MU-2).
+    """
+    keys = fact.match_keys()
+    if not keys:
+        return None
+    if type_index is None:
+        published = _published_types() if published is None else published
+        type_index = _type_key_index(published)
+    by_id = {t.id: t for t in (published or [])}
+    for key in keys:
+        for type_id, scope in type_index.get(key, ()):
+            t = by_id.get(type_id) or AircraftType.query.get(type_id)
+            # A scoped type (Grumman S-2 vs Pitts S-2) only applies when the
+            # designation itself is unambiguous; a bare fact cannot tell, so
+            # it links to the scoped write-up only if that is the sole match.
+            if scope and len(type_index.get(key, ())) > 1:
+                continue
+            if t is not None and t.is_published:
+                count = len(_type_airframe_ids([t]).get(t.id, []))
+                from learn import published_history
+                h = published_history(t)
+                return {"kind": "type", "url": f"/types/{t.slug}",
+                        "label": t.display_name, "airframe_count": count,
+                        "learn_url": f"/learn/{t.slug}" if h is not None else None}
+    count = len(_airframe_ids_for_keys(keys))
+    if not count:
+        return None
+    names = fact.designation_list()
+    return {"kind": "airframes",
+            "url": "/aircraft?" + urlencode({"designation": ", ".join(names)}),
+            "label": " / ".join(names), "airframe_count": count}
+
+
+def _fact_dict(fact, published=None, type_index=None):
+    d = fact.to_dict()
+    d["link"] = _fact_link(fact, published, type_index)
+    return d
+
+
+def _facts_dicts(facts):
+    published = _published_types()
+    index = _type_key_index(published)
+    return [_fact_dict(f, published, index) for f in facts]
+
+
+@app.route("/types")
+def types_page():
+    types = _published_types()
+    counts = _type_airframe_counts()
+    types.sort(key=lambda t: ((t.manufacturer or "").lower(), t.designation))
+    from learn import published_history_types
+    return render_template("types.html", types=types, counts=counts,
+                           profiled={t.id for t in published_history_types()},
+                           total=sum(counts.values()))
+
+
+@app.route("/types/<slug>")
+def type_detail_page(slug):
+    t = AircraftType.query.filter_by(slug=slug, is_published=True).first_or_404()
+    ids = _type_airframe_ids([t]).get(t.id, [])
+    airframes, links_by_aircraft = [], {}
+    if ids:
+        airframes = Aircraft.query.filter(Aircraft.id.in_(ids)).all()
+        # Aircraft.museum_links is a dynamic relationship, so the public
+        # links are fetched in one separate query rather than eager-loaded.
+        for lnk in (AircraftMuseum.query
+                    .options(joinedload(AircraftMuseum.museum))
+                    .filter(AircraftMuseum.aircraft_id.in_(ids))
+                    .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)):
+            links_by_aircraft.setdefault(lnk.aircraft_id, []).append(lnk)
+    rows = []
+    for a in airframes:
+        viewable = links_by_aircraft.get(a.id, [])
+        viewable.sort(key=lambda lnk: (lnk.museum.name or "").lower())
+        rows.append({"aircraft": a, "link": viewable[0] if viewable else None,
+                     "more": len(viewable) - 1 if viewable else 0})
+    # Viewable first, then by country and site, then serial.
+    rows.sort(key=lambda r: (
+        r["link"] is None,
+        (r["link"].museum.country or "").lower() if r["link"] else "",
+        (r["link"].museum.name or "").lower() if r["link"] else "",
+        r["aircraft"].tail_number or "~",
+    ))
+    countries = sorted({r["link"].museum.country for r in rows if r["link"] and r["link"].museum.country})
+    return render_template("type_detail.html", t=t, rows=rows, countries=countries,
+                           viewable=sum(1 for r in rows if r["link"]))
 
 
 # ══════════════════════════════════════════════
@@ -782,7 +1242,44 @@ def museum_detail_page(museum_id):
 # attacker spreading attempts across a botnet against one account, while
 # the IP key blocks a single client trying many usernames.
 def _login_username_key():
-    return (request.form.get("username") or "").strip().lower() or get_remote_address()
+    # Username AND address: keyed on the username alone, this limit also
+    # counted against the account's real owner, so anyone could use it to
+    # keep a named user from signing in.
+    username = (request.form.get("username") or "").strip().lower()[:80]
+    return f"{username}|{get_remote_address()}"
+
+
+# One message for every failure. A distinct "account locked" message was
+# shown only for usernames that exist, which confirmed them to a stranger.
+_LOGIN_FAILED_MESSAGE = ("Invalid username or password, or too many failed "
+                         "attempts. If you are sure of your password, wait "
+                         "15 minutes and try again.")
+_LOGIN_THROTTLE_RETENTION = timedelta(days=1)
+
+
+def _record_failed_login(user, throttle, username_key, ip):
+    """Count a failure against the (username, address) pair and, more
+    slowly, against the account. Returns (pair_locked, account_locked)."""
+    now = datetime.now(timezone.utc)
+    if throttle is None:
+        throttle = LoginThrottle(username=username_key, ip=ip, failed_count=0)
+        db.session.add(throttle)
+    elif throttle.locked_until is not None and not throttle.is_locked:
+        # A previous lock has run out: start counting again.
+        throttle.failed_count, throttle.locked_until = 0, None
+    throttle.failed_count = (throttle.failed_count or 0) + 1
+    throttle.updated_at = now
+    pair_locked = throttle.failed_count >= Config.LOGIN_LOCKOUT_MAX_ATTEMPTS
+    if pair_locked:
+        throttle.locked_until = now + timedelta(seconds=Config.LOGIN_LOCKOUT_DURATION)
+    account_locked = bool(user) and user.register_failed_login(
+        Config.LOGIN_LOCKOUT_GLOBAL_MAX_ATTEMPTS, Config.LOGIN_LOCKOUT_DURATION)
+    # Keep the table small: rows nobody has touched for a day are dead.
+    LoginThrottle.query.filter(
+        LoginThrottle.updated_at < now - _LOGIN_THROTTLE_RETENTION
+    ).delete(synchronize_session=False)
+    db.session.commit()
+    return pair_locked, account_locked
 
 
 @app.route("/login", methods=["GET", "POST"])
@@ -795,27 +1292,40 @@ def login_page():
     if request.method == "POST":
         username = request.form.get("username", "").strip()
         password = request.form.get("password", "")
+        client_ip = request.remote_addr or ""
+        username_key = username.lower()[:80]
         user = User.query.filter_by(username=username).first()
+        throttle = LoginThrottle.query.filter_by(username=username_key, ip=client_ip).first()
 
-        # Lockout check runs before the password check so a locked attacker
-        # learns nothing about whether their password is correct, AND so a
-        # legitimate user with a forgotten password sees the lockout
-        # message instead of repeatedly hitting "wrong password" and
-        # extending their own lockout.
-        if user and user.is_locked:
-            remaining = user.lockout_seconds_remaining()
-            mins = max(1, remaining // 60)
+        # Lockout check runs before the password check so a locked client
+        # learns nothing about whether its password is correct. Two locks:
+        # the (username, address) pair, which is what a guesser trips, and
+        # the account-wide backstop on the user row.
+        if (throttle and throttle.is_locked) or (user and user.is_locked):
+            scope = "pair" if (throttle and throttle.is_locked) else "account"
             auth_log.warning(
-                f"LOGIN_BLOCKED_LOCKED user={username} ip={request.remote_addr} "
-                f"remaining={remaining}s"
+                f"LOGIN_BLOCKED_LOCKED user={username} ip={client_ip} scope={scope}"
             )
-            flash(f"Account temporarily locked. Try again in {mins} minute(s).", "error")
+            flash(_LOGIN_FAILED_MESSAGE, "error")
             return mobile_render("login.html")
 
         if user and user.check_password(password) and user.is_active:
+            if user.email_verification_required:
+                # Only reached with the right password, so it tells a
+                # guesser nothing they could not already sign in with.
+                auth_log.info(f"LOGIN_BLOCKED_UNVERIFIED user={username} ip={client_ip}")
+                flash("Confirm your email before signing in. The link is in the message "
+                      "we sent; you can ask for another below.", "warning")
+                return mobile_render("login.html")
             user.last_login = datetime.now(timezone.utc)
-            user.last_login_ip = request.remote_addr
+            # remote_addr, never X-Forwarded-For read by hand: the header is
+            # whatever the client chose to send. Behind nginx, remote_addr is
+            # only the real client once PROXY_FIX_X_FOR is set (config.py).
+            user.last_login_ip = client_ip
             user.reset_failed_logins()
+            user.ensure_session_token()
+            if throttle is not None:
+                db.session.delete(throttle)
             db.session.commit()
 
             # Session-fixation defense: clear any pre-existing session before
@@ -827,11 +1337,15 @@ def login_page():
             session.clear()
 
             login_user(user, remember=True)
+            # Permanent = the session cookie outlives the browser window, up
+            # to PERMANENT_SESSION_LIFETIME. It carries the clocks below, so
+            # the timeouts hold across a restart.
+            session.permanent = True
             # Stamp absolute and idle clocks for the timeout middleware.
             now_iso = datetime.now(timezone.utc).isoformat()
             session["login_time"] = now_iso
             session["last_activity"] = now_iso
-            auth_log.info(f"LOGIN_SUCCESS user={username} ip={user.last_login_ip}")
+            auth_log.info(f"LOGIN_SUCCESS user={username} ip={client_ip}")
 
             # Open-redirect defense: only redirect to ?next= if it's a URL
             # on this host. Anything else (full external URL, missing host)
@@ -839,21 +1353,23 @@ def login_page():
             next_url = _safe_next_url(request.args.get("next")) or url_for("admin_page")
             return redirect(next_url)
 
-        # Failed authentication: bump the counter and possibly lock.
-        if user:
-            locked_now = user.register_failed_login(
-                Config.LOGIN_LOCKOUT_MAX_ATTEMPTS,
-                Config.LOGIN_LOCKOUT_DURATION,
+        # Failed authentication: count it, for unknown usernames too, so
+        # the response is the same whether or not the account exists.
+        pair_locked, account_locked = _record_failed_login(
+            user, throttle, username_key, client_ip)
+        if pair_locked:
+            auth_log.warning(
+                f"LOGIN_LOCKOUT user={username} ip={client_ip} scope=pair "
+                f"after {Config.LOGIN_LOCKOUT_MAX_ATTEMPTS} failed attempts"
             )
-            db.session.commit()
-            if locked_now:
-                auth_log.warning(
-                    f"LOGIN_LOCKOUT user={username} ip={request.remote_addr} "
-                    f"after {user.failed_login_count} failed attempts"
-                )
+        if account_locked:
+            auth_log.warning(
+                f"LOGIN_LOCKOUT user={username} ip={client_ip} scope=account "
+                f"after {user.failed_login_count} failed attempts"
+            )
 
-        auth_log.warning(f"LOGIN_FAILED user={username} ip={request.remote_addr}")
-        flash("Invalid username or password.", "error")
+        auth_log.warning(f"LOGIN_FAILED user={username} ip={client_ip}")
+        flash(_LOGIN_FAILED_MESSAGE, "error")
 
     return mobile_render("login.html")
 
@@ -870,6 +1386,9 @@ def logout():
     user = User.query.get(user_id)
     if user:
         user.last_logout = datetime.now(timezone.utc)
+        # Signing out ends every session for this account, including any
+        # copy of its cookies held somewhere else.
+        user.rotate_session_token()
         db.session.commit()
 
     auth_log.info(f"LOGOUT user={username} ip={request.remote_addr}")
@@ -895,37 +1414,161 @@ def register_page():
 
     if request.method == "POST":
         username = request.form.get("username", "").strip()
-        email = request.form.get("email", "").strip() or None
+        raw_email = request.form.get("email", "").strip()
+        email = _normalize_email(raw_email) if raw_email else None
         password = request.form.get("password", "")
         password2 = request.form.get("password2", "")
+        verify = email_is_configured()
 
         password_error = _validate_password_strength(password) if password else None
         if not username or not password:
             flash("Username and password are required.", "error")
-        elif len(username) > 80 or (email and len(email) > 200) or any(ord(c) < 32 for c in username):
-            flash("Username or email is invalid or too long.", "error")
+        elif len(username) > 80 or any(ord(c) < 32 for c in username):
+            flash("Username is invalid or too long.", "error")
+        elif verify and not raw_email:
+            flash("An email address is required so you can confirm your account.", "error")
+        elif raw_email and not email:
+            flash("Enter a valid email address.", "error")
         elif password != password2:
             flash("Passwords do not match.", "error")
         elif password_error:
             flash(password_error, "error")
         elif User.query.filter_by(username=username).first():
             flash("Username already taken.", "error")
+        elif email and User.query.filter(func.lower(User.email) == email).first():
+            flash("An account with that email already exists.", "error")
         else:
             # Administrator bootstrap is an explicit local operation (README).
             role = "viewer"
-            user = User(username=username, email=email, role=role)
+            user = User(username=username, email=email, role=role,
+                        email_verification_required=verify)
             user.set_password(password)
             db.session.add(user)
-            db.session.commit()
+            try:
+                db.session.commit()
+            except IntegrityError:
+                db.session.rollback()
+                flash("That username or email is already registered.", "error")
+                return mobile_render("register.html")
+            auth_log.info(f"REGISTER user={username} role={role} ip={request.remote_addr}")
+            if verify:
+                try:
+                    _send_account_email(user, "verify")
+                    flash("Account created. Check your email for a link to confirm it, "
+                          "then sign in.", "success")
+                except EmailDeliveryError as exc:
+                    auth_log.error(f"EMAIL_VERIFY_FAILED user={username} error={exc}")
+                    flash("Account created, but the confirmation email could not be sent. "
+                          "Ask for another from the sign-in page in a few minutes.", "warning")
+                return redirect(url_for("login_page"))
+            # Email not configured: sign the new account straight in, as before.
             session.clear()
             login_user(user)
+            session.permanent = True
             now_iso = datetime.now(timezone.utc).isoformat()
-            session['login_time'] = session['last_activity'] = now_iso
-            auth_log.info(f"REGISTER user={username} role={role} ip={request.remote_addr}")
+            session["login_time"] = now_iso
+            session["last_activity"] = now_iso
             flash("Account created!", "success")
             return redirect(url_for("admin_page"))
 
     return mobile_render("register.html")
+
+
+@app.route("/verify-email", methods=["GET", "POST"])
+@limiter.limit("10 per hour")
+def verify_email():
+    token = request.values.get("token", "")
+    user = _load_email_token(token, "verify")
+    if not user:
+        flash("That confirmation link is invalid or has expired.", "error")
+        return redirect(url_for("resend_verification"))
+    # GET only shows a button. Mail scanners follow links, so the account
+    # changes state only when a person submits the form.
+    if request.method == "POST":
+        if user.email_verification_required or user.email_verified_at is None:
+            user.email_verified_at = datetime.now(timezone.utc)
+            user.email_verification_required = False
+            db.session.commit()
+            auth_log.info(f"EMAIL_VERIFIED user={user.username} ip={request.remote_addr}")
+        flash("Email confirmed. You can sign in now.", "success")
+        return redirect(url_for("login_page"))
+    return mobile_render("verify_email.html", token=token, email=user.email)
+
+
+def _email_form_key():
+    return (request.form.get("email") or "").strip().lower()[:200] or get_remote_address()
+
+
+@app.route("/resend-verification", methods=["GET", "POST"])
+@limiter.limit("5 per hour", methods=["POST"])
+@limiter.limit("3 per hour", key_func=_email_form_key, methods=["POST"])
+def resend_verification():
+    if request.method == "POST":
+        email = _normalize_email(request.form.get("email", ""))
+        user = User.query.filter(func.lower(User.email) == email).first() if email else None
+        if email_is_configured() and user and user.is_active and user.email_verification_required:
+            try:
+                _send_account_email(user, "verify")
+            except EmailDeliveryError as exc:
+                auth_log.error(f"EMAIL_VERIFY_RESEND_FAILED user={user.username} error={exc}")
+        # Same answer whether or not the address exists.
+        flash("If that address belongs to an account waiting for confirmation, "
+              "a new link is on its way.", "info")
+        return redirect(url_for("login_page"))
+    return mobile_render("resend_verification.html")
+
+
+@app.route("/forgot-password", methods=["GET", "POST"])
+@limiter.limit("5 per hour", methods=["POST"])
+@limiter.limit("3 per hour", key_func=_email_form_key, methods=["POST"])
+def forgot_password():
+    if request.method == "POST":
+        email = _normalize_email(request.form.get("email", ""))
+        user = User.query.filter(func.lower(User.email) == email).first() if email else None
+        if email_is_configured() and user and user.is_active:
+            try:
+                _send_account_email(user, "reset")
+            except EmailDeliveryError as exc:
+                auth_log.error(f"PASSWORD_RESET_EMAIL_FAILED user={user.username} error={exc}")
+        flash("If an account uses that address, a password-reset link is on its way.", "info")
+        return redirect(url_for("login_page"))
+    return mobile_render("forgot_password.html")
+
+
+@app.route("/reset-password", methods=["GET", "POST"])
+@limiter.limit("10 per hour")
+def reset_password():
+    token = request.values.get("token", "")
+    user = _load_email_token(token, "reset")
+    if not user:
+        flash("That password-reset link is invalid, already used, or expired.", "error")
+        return redirect(url_for("forgot_password"))
+    if request.method == "POST":
+        password = request.form.get("password", "")
+        password2 = request.form.get("password2", "")
+        error = _validate_password_strength(password)
+        if password != password2:
+            flash("Passwords do not match.", "error")
+        elif error:
+            flash(error, "error")
+        else:
+            user.set_password(password)
+            user.reset_failed_logins()
+            # Ends every existing session of this account, as an admin
+            # password change does (load_user checks session_token).
+            user.rotate_session_token()
+            # Receiving the link proves the address, so an unconfirmed
+            # account is confirmed by a completed reset.
+            if user.email_verified_at is None:
+                user.email_verified_at = datetime.now(timezone.utc)
+                user.email_verification_required = False
+            db.session.commit()
+            if current_user.is_authenticated:
+                _full_logout()
+            auth_log.info(f"PASSWORD_RESET_COMPLETE user={user.username} ip={request.remote_addr}")
+            flash("Password updated. Sign in with your new password.", "success")
+            return redirect(url_for("login_page"))
+    return mobile_render("reset_password.html", token=token)
 
 
 # ══════════════════════════════════════════════
@@ -1054,14 +1697,16 @@ def api_contributors():
     # Column-only query: avoids loading full User rows (and their relationships)
     # just to serialize three fields.
     rows = (
-        db.session.query(User.username, User.role, User.contribution_count)
+        db.session.query(User.username, User.contribution_count)
         .filter(User.contribution_count > 0)
         .order_by(User.contribution_count.desc())
         .all()
     )
+    # Roles are deliberately not published: a public list of which usernames
+    # are admins is a target list.
     return jsonify([
-        {"username": username, "role": role, "contributions": count}
-        for username, role, count in rows
+        {"username": username, "contributions": count}
+        for username, count in rows
     ])
 
 
@@ -1149,6 +1794,14 @@ def api_aircraft_search():
     query = Aircraft.query
     if q:
         query = query.filter(_build_aircraft_filter(q))
+    # ?designation=SR-71 (comma-separated for several) is an EXACT designation
+    # filter on the type-library match key -- what a fact or Learn page links
+    # to. Unlike q it does not substring-match, so U-2 stays the U-2.
+    designation = request.args.get("designation", "").strip()[:255]
+    if designation:
+        keys = [type_match_key(d) for d in split_designations(designation)]
+        ids = _airframe_ids_for_keys(keys)
+        query = query.filter(Aircraft.id.in_(ids) if ids else false())
     # Honor ?sort_by=field&sort_dir=asc|desc; default ordering otherwise.
     query = _apply_sort(
         query, _AIRCRAFT_SORT_COLUMNS,
@@ -1199,6 +1852,7 @@ def api_aircraft_detail(aircraft_id):
         "aircraft": aircraft.to_dict(),
         "museums": museums,
         "type": type_info.to_dict() if type_info else None,
+        "sources": [c.to_dict() for c in cite.load_citations(aircraft)],
     })
 
 
@@ -1263,7 +1917,8 @@ def api_museum_detail(museum_id):
         }
         for lnk in links
     ]
-    return jsonify({"museum": museum.to_dict(), "aircraft": aircraft_list})
+    return jsonify({"museum": museum.to_dict(), "aircraft": aircraft_list,
+                    "sources": [c.to_dict() for c in cite.load_citations(museum)]})
 
 
 @app.route("/api/v1/museums/nearest")
@@ -1922,6 +2577,10 @@ def _validate_museum_row(row):
     if (latitude is None) != (longitude is None):
         errors.append({"field": "latitude/longitude",
                        "message": "set both latitude AND longitude, or neither"})
+
+    website_error = http_url_error(g("website"), "website")
+    if website_error:
+        errors.append({"field": "website", "message": website_error})
 
     if errors:
         return None, errors
@@ -2678,7 +3337,12 @@ def api_update_museum(museum_id):
     data = request.get_json() or {}
     if "country" in data and (not isinstance(data["country"], str) or not data["country"].strip()):
         return jsonify({"error": "Country cannot be empty."}), 400
-    clean, errors = _validate_museum_row({**museum.to_dict(), **data})
+    merged = {**museum.to_dict(), **data}
+    if "website" not in data:
+        # Only judge the website when this request is changing it. A legacy
+        # value that would fail today must not block an unrelated edit.
+        merged["website"] = None
+    clean, errors = _validate_museum_row(merged)
     if errors:
         return jsonify({"error": "Invalid museum fields.", "errors": errors}), 400
     data = {field: clean[field] for field in data if field in clean}
@@ -2719,6 +3383,7 @@ _EXHIBIT_SORT_COLUMNS = {
 
 
 @app.route("/api/v1/exhibits", methods=["GET"])
+@limiter.limit("60 per minute")
 def api_list_exhibits():
     """Flat list of every aircraft-museum link.
 
@@ -2801,6 +3466,8 @@ def api_create_exhibit():
             "error": "Invalid display_status",
             "message": f"must be one of {sorted(_DISPLAY_STATUS_VALUES)}",
         }), 400
+    if data.get("notes") is not None and not isinstance(data["notes"], str):
+        return jsonify({"error": "notes must be text."}), 400
 
     link = AircraftMuseum(
         aircraft_id=data["aircraft_id"],
@@ -2833,6 +3500,8 @@ def api_update_exhibit(link_id):
             "error": "Invalid display_status",
             "message": f"must be one of {sorted(_DISPLAY_STATUS_VALUES)}",
         }), 400
+    if data.get("notes") is not None and not isinstance(data["notes"], str):
+        return jsonify({"error": "notes must be text."}), 400
     for field in ["display_status", "notes"]:
         if field in data:
             setattr(link, field, data[field])
@@ -2867,6 +3536,9 @@ def _validate_fact_payload(data, require_text=True):
     errors = _catalog_payload_errors(data, AircraftFact)
     if errors:
         return None, (jsonify(error='Invalid fact fields.', errors=errors), 400)
+    url_error = http_url_error((data.get("source_url") or "").strip(), "source_url")
+    if url_error:
+        return None, (jsonify({"error": url_error}), 400)
     text = (data.get("fact") or "").strip()
     if require_text and not text:
         return None, (jsonify({"error": "'fact' is required and cannot be empty."}), 400)
@@ -2884,28 +3556,45 @@ def _validate_fact_payload(data, require_text=True):
     else:
         aircraft_id = None
 
+    designations = data.get("designations")
+    if isinstance(designations, list):
+        if not all(isinstance(d, str) for d in designations):
+            return None, (jsonify({"error": "'designations' must be text."}), 400)
+        designations = ", ".join(designations)
+    if designations is not None and not isinstance(designations, str):
+        return None, (jsonify({"error": "'designations' must be text or a list of text."}), 400)
+    names = split_designations(designations)
+    if any(len(n) > 50 for n in names):
+        return None, (jsonify({"error": "Each designation is limited to 50 characters."}), 400)
+    designations = ", ".join(names) or None
+    if designations and len(designations) > 255:
+        return None, (jsonify({"error": "'designations' is limited to 255 characters."}), 400)
+
     return {
         "fact": text,
         "source_url": (data.get("source_url") or "").strip() or None,
         "aircraft_id": aircraft_id,
+        "designations": designations,
     }, None
 
 
 @app.route("/api/v1/facts")
 def api_list_facts():
-    """List facts. Public; hidden facts are excluded unless ?include_inactive.
+    """List facts. Public; ?include_inactive adds hidden facts for staff only.
 
     ``?aircraft_id=`` filters to facts about one airframe — that's what the
     aircraft detail page uses.
     """
     q = AircraftFact.query.options(joinedload(AircraftFact.aircraft))
-    if request.args.get("include_inactive", "").lower() not in ("1", "true", "yes"):
+    # Hidden facts are hidden from the public; only staff may ask for them.
+    wants_inactive = request.args.get("include_inactive", "").lower() in ("1", "true", "yes")
+    if not (wants_inactive and _caller_is_staff()):
         q = q.filter(AircraftFact.is_active.is_(True))
     aircraft_id = request.args.get("aircraft_id", type=int)
     if aircraft_id:
         q = q.filter(AircraftFact.aircraft_id == aircraft_id)
     facts = q.order_by(AircraftFact.id.desc()).all()
-    return jsonify({"results": [f.to_dict() for f in facts], "total": len(facts)})
+    return jsonify({"results": _facts_dicts(facts), "total": len(facts)})
 
 
 @app.route("/api/v1/facts/random")
@@ -2924,7 +3613,7 @@ def api_random_fact():
     fact = q.order_by(func.random()).first()
     if fact is None:
         return jsonify({"error": "No facts available."}), 404
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts", methods=["POST"])
@@ -2941,7 +3630,7 @@ def api_create_fact():
     _increment_contribution()
     db.session.commit()
     change_log.info(f"FACT_CREATE id={fact.id} by={user.username}")
-    return jsonify(fact.to_dict()), 201
+    return jsonify(_fact_dict(fact)), 201
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["PUT", "PATCH"])
@@ -2962,13 +3651,15 @@ def api_update_fact(fact_id):
         fact.source_url = clean["source_url"]
     if "aircraft_id" in data:
         fact.aircraft_id = clean["aircraft_id"]
+    if "designations" in data:
+        fact.designations = clean["designations"]
     if "is_active" in data:
         fact.is_active = bool(data["is_active"])
     _increment_contribution()
     db.session.commit()
     user = _get_effective_user()
     change_log.info(f"FACT_UPDATE id={fact_id} by={user.username}")
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["DELETE"])
@@ -2993,6 +3684,21 @@ _TEMPLATE_FIELDS = (
     "name", "manufacturer", "model", "variant", "model_name",
     "aircraft_type", "wing_type", "military_civilian", "role_type", "description",
 )
+
+
+def _json_shape_error(data, text_fields, alias_field="aliases"):
+    """Message when a text field holds a non-string, or the alias list is not
+    a list of strings; None when the shapes are fine. Handlers below call
+    .strip() on these values, so a number or object there used to surface as
+    a 500 instead of a 400."""
+    for field in text_fields:
+        if data.get(field) is not None and not isinstance(data[field], str):
+            return f"{field} must be text."
+    if alias_field and alias_field in data:
+        aliases = data[alias_field]
+        if not isinstance(aliases, list) or not all(isinstance(a, str) for a in aliases):
+            return f"{alias_field} must be a list of text values."
+    return None
 
 
 @app.route("/api/v1/templates")
@@ -3031,9 +3737,15 @@ def api_create_template():
               military_civilian, role_type, description, aliases[].
     """
     data = request.get_json() or {}
+    shape_error = _json_shape_error(data, _TEMPLATE_FIELDS)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
     name = (data.get('name') or '').strip()
+    missing = [f for f in ("name", "manufacturer", "model") if not (data.get(f) or '').strip()]
+    if missing:
+        return jsonify({"error": f"Missing required fields: {', '.join(missing)}"}), 400
     clean, errors = _validate_aircraft_row(data)
-    if not name or errors:
+    if errors:
         return jsonify(error='Template name, manufacturer, and model must be valid.', errors=errors), 400
     if AircraftTemplate.query.filter_by(name=name).first():
         return jsonify(error=f"A template named '{name}' already exists."), 409
@@ -3055,6 +3767,9 @@ def api_update_template(template_id):
     """Update a template. Include 'aliases' to replace the full alias set."""
     t = AircraftTemplate.query.get_or_404(template_id)
     data = request.get_json() or {}
+    shape_error = _json_shape_error(data, _TEMPLATE_FIELDS)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
 
     merged = {**t.to_dict(), **data}
     name = (merged.get('name') or '').strip()
@@ -3095,12 +3810,27 @@ def api_delete_template(template_id):
 
 # ── Aircraft types (shared, inherited type information) ──
 
+def _caller_is_staff():
+    """True when the caller is a manager or above, by API key or by web
+    session. For public endpoints that show a little more to staff: they
+    carry no auth decorator, so nothing has resolved the caller yet."""
+    user = None
+    if request.headers.get("Authorization"):
+        # Any key of a staff account reads drafts, read-only keys included:
+        # reading a draft is a read. Pinned by test_security_review_nov2026
+        # (TestHiddenContent.test_manager_api_key_sees_draft_types).
+        user, _ = _get_api_user()
+    elif current_user.is_authenticated:
+        user = current_user
+    return bool(user and user.is_manager)
+
+
 def _can_see_unpublished_types():
-    """Drafts require a catalog editor; explicit credentials never fall back."""
-    if request.headers.get('Authorization'):
-        user, key = _get_api_user()
-        return bool(user and user.is_manager and key.permissions in ('readwrite', 'admin'))
-    return bool(current_user.is_authenticated and current_user.is_manager)
+    """Unpublished types are drafts, visible to staff only. "Any signed-in
+    account" used to be the bar, but registration is open, so that put every
+    draft one sign-up away from the public. Explicit credentials never fall
+    back to the session: a bad Bearer key sees what the public sees."""
+    return _caller_is_staff()
 
 
 # Fields an API caller may set on a type. model/variant are handled
@@ -3120,6 +3850,9 @@ _AIRCRAFT_TYPE_INT_FIELDS = (
     "max_speed_kmh", "range_km", "ceiling_m",
 )
 _AIRCRAFT_TYPE_DECIMAL_FIELDS = ("length_m", "wingspan_m", "height_m")
+# Keys the type handlers call .strip() on before _coerce_type_payload runs.
+_AIRCRAFT_TYPE_TEXT_KEYS = ("model", "variant", "display_name", "description",
+                            "manufacturer_scope")
 
 
 def _type_slug(model, variant=None):
@@ -3140,8 +3873,11 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
     normalizing to the same string.
     """
     base = _type_slug(model, variant)
-    if base and (scope or "").strip():
-        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', scope.lower()).strip('-')}"
+    # A "|" scope lists alternative builders; the first one names the slug
+    # ("buccaneer-blackburn", not "buccaneer-blackburn-hawker-siddeley").
+    first = (scope or "").split("|")[0].strip()
+    if base and first:
+        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', first.lower()).strip('-')}"
     if not base:
         return None
     candidate, n = base, 1
@@ -3153,6 +3889,13 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
             return candidate
         n += 1
         candidate = f"{base}-{n}"
+
+
+_TYPE_ENUM_FIELDS = {
+    "aircraft_type": _AIRCRAFT_TYPE_VALUES,
+    "wing_type": _WING_TYPE_VALUES,
+    "military_civilian": _MILITARY_CIVILIAN_VALUES,
+}
 
 
 def _coerce_type_payload(data):
@@ -3184,13 +3927,28 @@ def _coerce_type_payload(data):
                     raise ValueError()
             except (TypeError, ValueError, OverflowError):
                 return None, f"{field} must be a number."
+        elif field in _TYPE_ENUM_FIELDS:
+            # The schema columns are ENUMs. MariaDB in strict mode rejects an
+            # unknown value at flush time with a 500 (SQLite stores anything),
+            # so refuse it here with a 400 that names the allowed values.
+            value = str(raw).strip()
+            if value not in _TYPE_ENUM_FIELDS[field]:
+                allowed = ", ".join(sorted(_TYPE_ENUM_FIELDS[field]))
+                return None, f"{field} must be one of: {allowed}."
+            values[field] = value
         elif field == "origin_country":
             code = str(raw).strip().upper()
             if len(code) != 2 or not code.isalpha():
                 return None, "origin_country must be a two-letter ISO 3166-1 code."
             values[field] = code
         else:
+            if isinstance(raw, (dict, list, bool)):
+                return None, f"{field} must be text."
             values[field] = str(raw).strip() or None
+            if field in ("source_url", "wikipedia_url"):
+                url_error = http_url_error(values[field], field)
+                if url_error:
+                    return None, url_error
     return values, None
 
 
@@ -3377,6 +4135,9 @@ def api_create_aircraft_type():
     needs its own text.
     """
     data = request.get_json() or {}
+    shape_error = _json_shape_error(data, _AIRCRAFT_TYPE_TEXT_KEYS, alias_field=None)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
     model = (data.get("model") or "").strip()
     variant = (data.get("variant") or "").strip() or None
     missing = [f for f in ("model", "display_name", "description") if not (data.get(f) or "").strip()]
@@ -3429,6 +4190,9 @@ def api_update_aircraft_type(type_id):
     so the set of airframes inheriting this write-up moves with it."""
     t = AircraftType.query.get_or_404(type_id)
     data = request.get_json() or {}
+    shape_error = _json_shape_error(data, _AIRCRAFT_TYPE_TEXT_KEYS, alias_field=None)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
 
     for field in ("display_name", "description"):
         if field in data and not (data[field] or "").strip():
@@ -3503,6 +4267,194 @@ def api_delete_aircraft_type(type_id):
     return jsonify({"deleted": True, "id": type_id})
 
 
+# ══════════════════════════════════════════════
+# Sources and citations
+# ══════════════════════════════════════════════
+#
+# /api/v1/sources is the registry; /api/v1/{aircraft,museums}/<id>/sources
+# reads or replaces one record's citations; /api/v1/sources/bulk_cite
+# replaces many records' citations in one transaction. Replacement rather
+# than append is deliberate: the caller always sends the whole list, so a
+# re-run converges instead of accumulating. See citations.py.
+
+_BULK_CITE_MAX_RECORDS = 500
+
+
+@app.route("/api/v1/sources")
+def api_list_sources():
+    """The source registry, with how many records cite each source.
+
+    ?q= narrows to sources whose slug or name contains it (at most 20, best
+    first) -- the editor's source lookup. The registry is 5,000+ rows, far
+    too many to ship to a browser for an autocomplete.
+    """
+    q = (request.args.get("q") or "").strip()[:100]
+    if q:
+        like = f"%{q}%"
+        hits = (Source.query
+                .filter(or_(Source.slug.ilike(like), Source.name.ilike(like)))
+                .order_by(func.length(Source.name), Source.name)
+                .limit(20).all())
+        return jsonify({"results": [s.to_dict() for s in hits], "total": len(hits)})
+    counts = dict(
+        db.session.query(AircraftCitation.source_id, func.count(AircraftCitation.id))
+        .group_by(AircraftCitation.source_id).all()
+    )
+    mcounts = dict(
+        db.session.query(MuseumCitation.source_id, func.count(MuseumCitation.id))
+        .group_by(MuseumCitation.source_id).all()
+    )
+    out = []
+    for src in Source.query.order_by(Source.name).all():
+        d = src.to_dict()
+        d["aircraft_citations"] = counts.get(src.id, 0)
+        d["museum_citations"] = mcounts.get(src.id, 0)
+        out.append(d)
+    return jsonify({"results": out, "total": len(out)})
+
+
+@app.route("/api/v1/sources", methods=["POST"])
+@api_auth_required("admin")
+def api_create_source():
+    """Register a source. 409 (with the existing record) if the slug is taken."""
+    clean, errors = cite.validate_source(request.get_json() or {})
+    if errors:
+        return jsonify({"error": "Invalid source.", "errors": errors}), 400
+    existing = Source.query.filter_by(slug=clean["slug"]).first()
+    if existing:
+        return jsonify({"error": "Slug already registered.", "source": existing.to_dict()}), 409
+    src = Source(**{k: v for k, v in clean.items() if v is not None})
+    src.kind = src.kind or "other"
+    db.session.add(src)
+    db.session.commit()
+    change_log.info(f"SOURCE_CREATE slug={src.slug} by={_get_effective_user().username}")
+    return jsonify(src.to_dict()), 201
+
+
+@app.route("/api/v1/sources/<int:source_id>", methods=["PUT", "PATCH"])
+@api_auth_required("admin")
+def api_update_source(source_id):
+    src = Source.query.get_or_404(source_id)
+    clean, errors = cite.validate_source(request.get_json() or {}, partial=True)
+    if "slug" in clean and not clean["slug"]:
+        errors.append("slug cannot be blank.")
+    if "name" in clean and not clean["name"]:
+        errors.append("name cannot be blank.")
+    if errors:
+        return jsonify({"error": "Invalid source.", "errors": errors}), 400
+    if clean.get("slug") and clean["slug"] != src.slug:
+        if Source.query.filter_by(slug=clean["slug"]).first():
+            return jsonify({"error": "Slug already registered."}), 409
+    for field, value in clean.items():
+        setattr(src, field, value if field != "kind" else (value or "other"))
+    db.session.commit()
+    change_log.info(f"SOURCE_UPDATE id={src.id} by={_get_effective_user().username}")
+    return jsonify(src.to_dict())
+
+
+def _citations_response(record):
+    return jsonify({"id": record.id, "sources": [c.to_dict() for c in cite.load_citations(record)]})
+
+
+def _put_citations(record, kind):
+    data = request.get_json(silent=True)
+    items = data.get("sources") if isinstance(data, dict) else data
+    rows, errors = cite.validate_citations(items, cite.SourceResolver())
+    if errors:
+        return jsonify({"error": "Invalid citations.", "errors": errors}), 400
+    cite.replace_citations(record, rows)
+    _increment_contribution()
+    db.session.commit()
+    db.session.refresh(record)
+    change_log.info(f"CITATIONS_REPLACE {kind}={record.id} n={len(rows)} "
+                    f"by={_get_effective_user().username}")
+    return _citations_response(record)
+
+
+@app.route("/api/v1/aircraft/<int:aircraft_id>/sources")
+def api_aircraft_sources(aircraft_id):
+    return _citations_response(Aircraft.query.get_or_404(aircraft_id))
+
+
+@app.route("/api/v1/aircraft/<int:aircraft_id>/sources", methods=["PUT"])
+@api_auth_required("readwrite")
+def api_put_aircraft_sources(aircraft_id):
+    """Replace this aircraft's citations with the list sent."""
+    return _put_citations(Aircraft.query.get_or_404(aircraft_id), "aircraft")
+
+
+@app.route("/api/v1/museums/<int:museum_id>/sources")
+def api_museum_sources(museum_id):
+    return _citations_response(Museum.query.get_or_404(museum_id))
+
+
+@app.route("/api/v1/museums/<int:museum_id>/sources", methods=["PUT"])
+@api_auth_required("readwrite")
+def api_put_museum_sources(museum_id):
+    """Replace this museum's citations with the list sent."""
+    return _put_citations(Museum.query.get_or_404(museum_id), "museum")
+
+
+@app.route("/api/v1/sources/bulk_cite", methods=["POST"])
+@api_auth_required("admin")
+@limiter.limit(lambda: Config.BULK_IMPORT_RATE_LIMIT)
+def api_bulk_cite():
+    """Replace citations on many records in one transaction.
+
+    Body: {"aircraft": {"<id>": [citation, ...]}, "museums": {"<id>": [...]},
+           "dry_run": false}
+
+    All-or-nothing: any unknown record id or invalid citation rejects the
+    whole call with a per-record error list and nothing written, so the
+    caller fixes the batch and resends. Records not named are untouched.
+    """
+    data = request.get_json(silent=True) or {}
+    groups = {"aircraft": (Aircraft, data.get("aircraft") or {}),
+              "museums": (Museum, data.get("museums") or {})}
+    total = sum(len(v) for _, v in groups.values())
+    if not total:
+        return jsonify({"error": "Nothing to cite."}), 400
+    if total > _BULK_CITE_MAX_RECORDS:
+        return jsonify({"error": f"At most {_BULK_CITE_MAX_RECORDS} records per call."}), 400
+    resolver = cite.SourceResolver()
+    errors, plan = [], []
+    for group, (model, payload) in groups.items():
+        if not isinstance(payload, dict):
+            errors.append({"group": group, "errors": ["must be an object keyed by id."]})
+            continue
+        ids = []
+        for raw_id in payload:
+            try:
+                ids.append(int(raw_id))
+            except (TypeError, ValueError):
+                errors.append({"group": group, "id": raw_id, "errors": ["id must be an integer."]})
+        found = {r.id: r for r in model.query.filter(model.id.in_(ids)).all()} if ids else {}
+        for raw_id, items in payload.items():
+            try:
+                rid = int(raw_id)
+            except (TypeError, ValueError):
+                continue
+            if rid not in found:
+                errors.append({"group": group, "id": rid, "errors": ["no such record."]})
+                continue
+            rows, errs = cite.validate_citations(items, resolver)
+            if errs:
+                errors.append({"group": group, "id": rid, "errors": errs})
+                continue
+            plan.append((found[rid], rows))
+    if errors:
+        return jsonify({"error": "Invalid batch; nothing written.", "errors": errors}), 400
+    n = sum(len(rows) for _, rows in plan)
+    if data.get("dry_run"):
+        return jsonify({"dry_run": True, "records": len(plan), "citations": n})
+    for record, rows in plan:
+        cite.replace_citations(record, rows)
+    db.session.commit()
+    change_log.info(f"CITATIONS_BULK records={len(plan)} citations={n} "
+                    f"by={_get_effective_user().username}")
+    return jsonify({"dry_run": False, "records": len(plan), "citations": n})
+
+
 # ── Backward-compat write aliases ──
 
 @app.route("/api/aircraft", methods=["POST"])
@@ -3550,22 +4502,53 @@ def unlink_compat(lid):
 # API: Key management (session-auth only)
 # ══════════════════════════════════════════════
 
-def _key_options(data):
-    label = data.get('label', 'default')
-    if not isinstance(label, str) or not label.strip() or len(label) > 100:
-        raise ValueError('label must be text between 1 and 100 characters.')
-    days = data.get('expires_in_days')
-    expires_at = None
-    if days is not None:
-        if isinstance(days, bool) or not isinstance(days, int) or not 1 <= days <= 36500:
-            raise ValueError('expires_in_days must be an integer between 1 and 36500.')
-        expires_at = datetime.now(timezone.utc) + timedelta(days=days)
-    return label.strip(), expires_at
-
-
+# One quota for both key-creation routes, counted per signed-in user, so the
+# /users/<id>/keys alias cannot double API_KEY_RATE_LIMIT.
 _key_creation_limit = limiter.shared_limit(
-    '10 per hour', scope='key-creation', key_func=lambda: str(current_user.id),
+    lambda: Config.API_KEY_RATE_LIMIT, scope="key-creation",
+    key_func=lambda: str(current_user.id),
 )
+
+
+def _new_key_options(data, user_id):
+    """Validate the parts of a key request both creation routes share.
+
+    Returns ((label, expires_at), None) or (None, error_response). The two
+    routes had drifted: only one of them was rate limited or could set an
+    expiry, and neither capped how many keys an account could hold.
+    """
+    label = data.get("label", "default")
+    if not isinstance(label, str) or not label.strip() or len(label) > 100:
+        return None, (jsonify({"error": "label must be text of at most 100 characters."}), 400)
+
+    expires_at = None
+    expires_in = data.get("expires_in_days")
+    if expires_in is not None:
+        bad = (jsonify({"error": "expires_in_days must be a positive integer."}), 400)
+        if isinstance(expires_in, bool):
+            return None, bad
+        try:
+            days = int(expires_in)
+            if days < 1:
+                return None, bad
+            expires_at = datetime.now(timezone.utc) + timedelta(days=days)
+        except (ValueError, TypeError, OverflowError):
+            return None, bad
+
+    active = ApiKey.query.filter_by(user_id=user_id, is_active=True).count()
+    if active >= Config.API_KEY_MAX_ACTIVE:
+        return None, (jsonify({
+            "error": f"This account already has {active} active API keys "
+                     f"(limit {Config.API_KEY_MAX_ACTIVE}). Revoke one first.",
+        }), 400)
+    return (label.strip(), expires_at), None
+
+
+def _other_active_admins(user_id):
+    """How many active admins exist besides ``user_id``."""
+    return User.query.filter(
+        User.role == "admin", User.is_active_user.is_(True), User.id != user_id
+    ).count()
 
 
 @app.route("/api/v1/keys", methods=["GET"])
@@ -3586,10 +4569,6 @@ def api_create_key():
     key after that many days.  Omit or pass ``null`` for a key that never expires.
     """
     data = request.get_json() or {}
-    try:
-        label, expires_at = _key_options(data)
-    except ValueError as exc:
-        return jsonify(error=str(exc)), 400
     permissions = data.get("permissions", "read")
     if permissions not in ("read", "readwrite", "admin"):
         return jsonify({"error": "permissions must be 'read', 'readwrite', or 'admin'."}), 400
@@ -3597,6 +4576,11 @@ def api_create_key():
         return jsonify({"error": "Only data admins can create admin-level keys."}), 403
     if permissions == "readwrite" and not current_user.is_manager:
         return jsonify({"error": "Your role cannot create readwrite keys."}), 403
+
+    options, err = _new_key_options(data, current_user.id)
+    if err:
+        return err
+    label, expires_at = options
 
     api_key, raw_key = ApiKey.generate(current_user.id, label=label, permissions=permissions, expires_at=expires_at)
     db.session.add(api_key)
@@ -3644,10 +4628,10 @@ def api_create_user_key(user_id):
         abort(403)
     target_user = User.query.get_or_404(user_id)
     data = request.get_json() or {}
-    try:
-        label, expires_at = _key_options(data)
-    except ValueError as exc:
-        return jsonify(error=str(exc)), 400
+    options, err = _new_key_options(data, user_id)
+    if err:
+        return err
+    label, expires_at = options
 
     # Default permissions based on user role
     # aircraft_admin gets admin-level keys (full data CRUD); only the strict
@@ -3670,7 +4654,8 @@ def api_create_user_key(user_id):
     if permissions == "readwrite" and target_user.role == "viewer":
         return jsonify({"error": "Cannot create readwrite keys for viewer users."}), 400
 
-    api_key, raw_key = ApiKey.generate(user_id, label=label, permissions=permissions, expires_at=expires_at)
+    api_key, raw_key = ApiKey.generate(user_id, label=label, permissions=permissions,
+                                       expires_at=expires_at)
     db.session.add(api_key)
     db.session.commit()
     auth_log.info(f"API_KEY_CREATE for_user={target_user.username} label={label} perms={permissions} by={current_user.username}")
@@ -3708,6 +4693,23 @@ def api_list_users():
     else:
         users = [current_user]
     return jsonify([u.to_dict() for u in users])
+
+
+def _user_payload_error(data):
+    """Message when a user payload has a wrong JSON type, else None."""
+    for field in ("username", "password", "email", "role"):
+        if data.get(field) is not None and not isinstance(data[field], str):
+            return f"{field} must be text."
+    if "assigned_museums" in data:
+        ids = data["assigned_museums"]
+        if not isinstance(ids, list) or not all(
+                isinstance(i, int) and not isinstance(i, bool) for i in ids):
+            return "assigned_museums must be a list of museum ids."
+    if "assigned_countries" in data:
+        names = data["assigned_countries"]
+        if not isinstance(names, list) or not all(isinstance(n, str) for n in names):
+            return "assigned_countries must be a list of country names."
+    return None
 
 
 def _user_payload_errors(data):
@@ -3749,13 +4751,19 @@ def api_create_user():
     Optional: email, role (admin/aircraft_admin/manager/viewer).
     """
     data = request.get_json() or {}
+    shape_error = _user_payload_error(data)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
     errors = _user_payload_errors(data)
     if errors:
         return jsonify(error='Invalid user fields.', errors=errors), 400
     username = (data.get("username") or "").strip()
-    password = data.get("password", "")
-    email = (data.get("email") or "").strip() or None
+    password = data.get("password") or ""
+    raw_email = (data.get("email") or "").strip()
+    email = _normalize_email(raw_email) if raw_email else None
     role = data.get("role", "viewer")
+    if raw_email and not email:
+        return jsonify({"error": "Enter a valid email address."}), 400
 
     if not username or not password:
         return jsonify({"error": "username and password are required."}), 400
@@ -3766,6 +4774,8 @@ def api_create_user():
         return jsonify({"error": pw_error}), 400
     if User.query.filter_by(username=username).first():
         return jsonify({"error": "Username already taken."}), 409
+    if email and User.query.filter(func.lower(User.email) == email).first():
+        return jsonify({"error": "Email already registered."}), 409
 
     user = User(username=username, email=email, role=role)
     user.set_password(password)
@@ -3819,12 +4829,39 @@ def api_update_user(user_id):
         return jsonify(error='Invalid user fields.', errors=errors), 400
     if "is_active" in data and not isinstance(data["is_active"], bool):
         return jsonify({"error": "is_active must be a JSON boolean."}), 400
+    shape_error = _user_payload_error(data)
+    if shape_error:
+        return jsonify({"error": shape_error}), 400
 
+    new_role = data.get("role") if data.get("role") in (
+        "admin", "aircraft_admin", "manager", "viewer") else None
+    # Never leave the site with no active admin: user management would then
+    # be unreachable without editing the database by hand.
+    loses_admin = user.is_admin and user.is_active and (
+        (new_role is not None and new_role != "admin") or data.get("is_active") is False)
+    if loses_admin and _other_active_admins(user.id) == 0:
+        return jsonify({"error": "This is the only active admin. Promote "
+                                 "another user to admin first."}), 409
+
+    revoke_sessions = False
     if "email" in data:
-        user.email = data["email"] or None
-    if "role" in data and data["role"] in ("admin", "aircraft_admin", "manager", "viewer"):
-        user.role = data["role"]
+        raw_email = (data["email"] or "").strip()
+        email = _normalize_email(raw_email) if raw_email else None
+        if raw_email and not email:
+            return jsonify({"error": "Enter a valid email address."}), 400
+        if email and User.query.filter(func.lower(User.email) == email,
+                                       User.id != user.id).first():
+            return jsonify({"error": "Email already registered."}), 409
+        if user.email != email:
+            user.email = email
+            # A new address is unconfirmed; existing links to the old one die.
+            user.email_verified_at = None
+    if new_role is not None and new_role != user.role:
+        user.role = new_role
+        revoke_sessions = True
     if "is_active" in data:
+        if user.is_active_user and not data["is_active"]:
+            revoke_sessions = True
         user.is_active_user = bool(data["is_active"])
     if "password" in data and data["password"]:
         pw_error = _validate_password_strength(data["password"])
@@ -3833,6 +4870,17 @@ def api_update_user(user_id):
         user.set_password(data["password"])
         # New password = clean slate, drop any pending lockout.
         user.reset_failed_logins()
+        revoke_sessions = True
+    if revoke_sessions:
+        # A password reset, role change or deactivation ends that user's
+        # existing sessions, so a reset actually evicts whoever held them.
+        user.rotate_session_token()
+        if user.id == current_user.id:
+            # An admin editing their own row: every OTHER session of theirs
+            # is revoked, and the one making this request is re-bound to the
+            # new token so they are not thrown out mid-edit.
+            session["_user_id"] = user.get_id()
+            session["_remember"] = "set"
 
     # Replace museum assignments
     if "assigned_museums" in data:
@@ -3861,6 +4909,8 @@ def api_delete_user(user_id):
     if current_user.id == user_id:
         return jsonify({"error": "Cannot delete your own account."}), 400
     user = User.query.get_or_404(user_id)
+    if user.is_admin and user.is_active and _other_active_admins(user.id) == 0:
+        return jsonify({"error": "Cannot delete the only active admin."}), 409
     db.session.delete(user)
     db.session.commit()
     change_log.info(f"USER_DELETE id={user_id} username={user.username} by={current_user.username}")
@@ -3905,6 +4955,10 @@ def _resolve_location(location_str):
     """
     return resolve_location(location_str, db=db, ZipCode=ZipCode)
 
+
+from learn import register_learn
+register_learn(app, api_auth_required, _get_effective_user, _increment_contribution,
+               _caller_is_staff, _type_airframe_ids, _facts_dicts, _museums_for_airframes)
 
 from exploration import register_exploration
 

@@ -1,0 +1,59 @@
+{
+ "slug": "727-boeing",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_727",
+   "loaded": true
+  },
+  {
+   "url": "https://si.edu/object/model-static-boeing-727-100-frontier-airlines:nasm_A19830257000",
+   "loaded": true
+  },
+  {
+   "url": "https://museumofflight.org/aircraft/boeing-727-022",
+   "loaded": true
+  },
+  {
+   "url": "https://pimaair.org/designation/727-22/",
+   "loaded": true
+  },
+  {
+   "url": "https://skybrary.aero/aircraft/b721",
+   "loaded": true
+  },
+  {
+   "url": "https://airvectors.net/avb727.html",
+   "loaded": true
+  },
+  {
+   "url": "http://web.archive.org/web/20230912133735/https://www.boeing.com/resources/boeingdotcom/company/about_bca/startup/pdf/historical/727-100-20_passenger.pdf",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "Production ran until September 1984, and more than 1,800 were built for more than 100 airlines.",
+   "problem": "Museum of Flight says the 1,832 were \"flown by more than 100 different airlines\" (https://museumofflight.org/aircraft/boeing-727-022), not built for them; many airlines operated second-hand aircraft. Production end September 1984 and 1,832 built are supported by https://en.wikipedia.org/wiki/Boeing_727 (\"Production ended in September 1984 with 1,832 having been built\").",
+   "fix": "Production ran until September 1984, and more than 1,800 were built, flown by more than 100 airlines."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "Eastern wanted a third engine for its overwater flights to the Caribbean, and Boeing's answer was a trijet [2].",
+   "problem": "Wikipedia says the airlines settled it: \"Eventually, the three airlines agreed on a trijet design for the new aircraft.\" It does not present the trijet as Boeing's answer.",
+   "fix": "Eastern wanted a third engine for its overwater flights to the Caribbean, and the three airlines agreed on a trijet [2]."
+  },
+  {
+   "verdict": "WRONG",
+   "where": "body",
+   "sentence": "Boeing delivered the first 727 to Eastern Airlines in 1964 [1].",
+   "problem": "The Smithsonian page does say \"Boeing delivered the first 727 to Eastern Airlines in 1964\", but it is contradicted by Wikipedia [2] (\"initial delivery to United Airlines on October 29, 1963, to allow pilot training to commence. The first 727 passenger service was flown by Eastern Air Lines on February 1, 1964\") and by Pima (N7004U \"was the first one delivered to a customer\", handed to United on 29 October 1963, https://pimaair.org/designation/727-22/). Eastern flew the first passenger service, not took the first delivery.",
+   "fix": "Eastern Air Lines flew the first 727 passenger service in February 1964 [2]."
+  }
+ ],
+ "supported_count": 30
+}
