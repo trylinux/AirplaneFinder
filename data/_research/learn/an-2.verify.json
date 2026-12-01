@@ -1,0 +1,25 @@
+{
+  "slug": "an-2",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://airandspace.si.edu/collection-objects/antonov-2m-colt/nasm_A19830222000",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-2",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "Fabric-covered wings and tail planes kept the design simple, and it is one of the largest single reciprocating engine biplanes in the world [1].",
+      "problem": "Page describes it as \"a simplistically designed airplane with fabric-covered wings and tail planes and a semi-monocoque aluminum fuselage\"; it does not say the fabric covering is what kept the design simple (causal link added). The size claim is supported: \"one of the largest single reciprocating engine biplanes in the world\".",
+      "fix": "It was a simply designed aircraft with fabric-covered wings and tail planes, and it is one of the largest single reciprocating engine biplanes in the world [1]."
+    }
+  ],
+  "supported_sentences": 8
+}

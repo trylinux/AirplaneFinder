@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}{{ t.display_name }}: a history — airplane.museum{% endblock %}
+{% block head %}
+<meta name="description" content="{{ h.summary | excerpt(180) }}">
+{% endblock %}
+
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/learn">Learn</a> / {{ t.designation }}
+    <form class="crumb-search" action="/learn" method="get" role="search"><label for="crumb-q" class="visually-hidden">Search the histories</label><input id="crumb-q" type="search" name="q" placeholder="Search histories" autocomplete="off"></form>
+    {% if current_user.is_authenticated and current_user.is_manager %}<a class="crumb-action" href="/learn/{{ t.slug }}/edit">Edit this profile</a>{% endif %}
+</nav>
+
+{% if not t.is_published or not h.is_published %}
+<div class="alert alert-warning" role="status">Draft. Only staff can see this page until both the type and its history are published.</div>
+{% endif %}
+
+<header class="page-header learn-head">
+    <p class="d-maker">{{ t.manufacturer or '' }}</p>
+    <h1>{{ t.designation }}{% if t.model_name %} {{ t.model_name }}{% endif %}</h1>
+    {% for para in lede %}
+    <p class="learn-lede">{{ para }}</p>
+    {% endfor %}
+    {# On a phone the sidebar lands below the whole article; put the way to
+       the airframes where it is seen. #}
+    <p class="d-note learn-jump"><a href="/types/{{ t.slug }}">{{ '{:,}'.format(airframe_count) }} {{ t.designation }} {{ 'airframe' if airframe_count == 1 else 'airframes' }} in the register: where to see them →</a></p>
+</header>
+
+<div class="split">
+  <article class="main">
+    {% set titled = h.sections | selectattr('heading') | list %}
+    {% if titled | length > 2 %}
+    <nav class="learn-toc" aria-label="Contents">
+        <ol>{% for s in titled %}<li><a href="#{{ anchors[s.id] }}">{{ s.heading }}</a></li>{% endfor %}</ol>
+    </nav>
+    {% endif %}
+
+    {% for s in h.sections %}
+    {% if s.heading %}
+    <section class="d-section" id="{{ anchors[s.id] }}">
+        <h2>{{ s.heading }}</h2>
+        {% for para in bodies[s.id] %}
+        <p class="d-prose">{{ para }}</p>
+        {% endfor %}
+    </section>
+    {% else %}
+    {# Untitled: the body of a short profile, read straight on from the opening. #}
+    <div class="learn-body">
+        {% for para in bodies[s.id] %}
+        <p class="d-prose">{{ para }}</p>
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endfor %}
+
+    {% if facts %}
+    <section class="d-section">
+        <h2>Facts</h2>
+        <ul class="d-facts">
+            {% for fact in facts %}
+            <li>
+                <p class="d-prose">{{ fact.fact }}</p>
+                {% if fact.source_url %}<p class="d-note"><a href="{{ fact.source_url }}" target="_blank" rel="noopener noreferrer">Source ↗</a></p>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% include "_sources.html" %}
+    {% if wiki %}
+    <p class="d-note learn-further">Further reading: <a href="{{ wiki[0] }}" target="_blank" rel="noopener noreferrer">{{ wiki[1] }}</a> on Wikipedia ↗</p>
+    {% endif %}
+    <p class="d-note">Last revised {{ h.updated_at.strftime('%-d %b %Y') if h.updated_at else '' }}. {{ '{:,}'.format(h.word_count) }} words.</p>
+  </article>
+
+  <aside class="side">
+    <div class="learn-see">
+        <p class="num learn-count">{{ '{:,}'.format(airframe_count) }}</p>
+        <p>{{ t.designation }} {{ 'airframe' if airframe_count == 1 else 'airframes' }} in the register</p>
+        <a class="btn btn-primary" href="/types/{{ t.slug }}">Where to see them</a>
+    </div>
+
+    {% set specs = [
+        ('First flight', t.first_flight_year), ('Introduced', t.introduced_year), ('Retired', t.retired_year),
+        ('Number built', '{:,}'.format(t.number_built) if t.number_built else None), ('Crew', t.crew),
+        ('Powerplant', t.engines),
+        ('Length', (t.length_m ~ ' m') if t.length_m else None), ('Wingspan', (t.wingspan_m ~ ' m') if t.wingspan_m else None),
+        ('Max speed', ('{:,} km/h'.format(t.max_speed_kmh)) if t.max_speed_kmh else None),
+        ('Range', ('{:,} km'.format(t.range_km)) if t.range_km else None),
+    ] | rejectattr('1', 'none') | list %}
+    {% if specs %}
+    <div class="section-head" style="margin-top:40px"><h2>Specification</h2></div>
+    {% if t.spec_basis %}<p class="d-note" style="margin-top:8px">Figures describe the {{ t.spec_basis }}.</p>{% endif %}
+    <dl class="d-kv" style="font-size:16px">
+        {% for label, value in specs %}<dt>{{ label }}</dt><dd class="{{ 'num' if label not in ('Crew', 'Powerplant') }}"{% if label in ('Crew', 'Powerplant') %} style="font-family:var(--serif)"{% endif %}>{{ value }}</dd>{% endfor %}
+    </dl>
+    {% endif %}
+    {% if t.also_built_by %}<p class="d-note">Also built under licence by {{ t.also_built_by }}.</p>{% endif %}
+
+    {% if alt_designations %}
+    <div class="section-head" style="margin-top:40px"><h2>Also catalogued as</h2></div>
+    <ul class="learn-side-list">
+        {% for d in alt_designations %}<li><a href="/aircraft?designation={{ d | urlencode }}">{{ d }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if museums %}
+    <div class="section-head" style="margin-top:40px"><h2>Where to see one</h2></div>
+    <ul class="learn-side-list">
+        {% for m, n in museums %}<li><a href="/museums/{{ m.id }}">{{ m.name }}</a> <span class="learn-meta">{{ [m.city, m.country] | select | join(', ') }}{% if n > 1 %} · {{ n }}{% endif %}</span></li>{% endfor %}
+    </ul>
+    <p class="d-note"><a href="/types/{{ t.slug }}">All {{ '{:,}'.format(airframe_count) }}, by country →</a></p>
+    {% endif %}
+
+    {% if related %}
+    <div class="section-head" style="margin-top:40px"><h2>Related histories</h2></div>
+    <ul class="learn-side-list">
+        {% for r, why in related %}{% set rt = r.aircraft_type %}<li><a href="/learn/{{ rt.slug }}">{{ rt.designation }}{% if rt.model_name %} {{ rt.model_name }}{% endif %}</a> <span class="learn-meta">{{ why }}</span></li>{% endfor %}
+    </ul>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}

@@ -28,6 +28,7 @@
 </section>
 
 <div class="home-results" id="home-results" aria-live="polite">
+    <div id="quick-learn-results"></div>
     <div id="quick-type-results"></div>
     <div id="quick-aircraft-results"></div>
     <div id="quick-museum-results"></div>
@@ -98,9 +99,28 @@ $(function() {
         });
     }
 
+    function renderLearnMatches(q) {
+        $.getJSON('/api/v1/learn', {q: q}, function(data) {
+            var hits = (data && data.results || []).slice(0, 4);
+            if (!hits.length) { $('#quick-learn-results').html(''); return; }
+            var html = '<div class="section-head" style="margin-top:40px"><h2>Histories</h2>' +
+                '<a href="/learn?q=' + encodeURIComponent(q) + '">' +
+                (data.total > hits.length ? 'All ' + data.total + ' →' : 'Search Learn →') + '</a></div>' +
+                '<ul class="d-list">';
+            hits.forEach(function(h) {
+                html += '<li><a href="/learn/' + encodeURIComponent(h.slug) + '"><span>' +
+                    escHtml(h.designation || '') +
+                    (h.model_name ? ' <span class="muted">' + escHtml(h.model_name) + '</span>' : '') +
+                    '</span><span class="label">Read the history →</span></a></li>';
+            });
+            $('#quick-learn-results').html(html + '</ul>');
+        });
+    }
+
     function doQuickSearch(q) {
         q = (q || '').trim();
         if (!q) return;
+        renderLearnMatches(q);
         renderTypeMatches(q);
         $.getJSON('/api/aircraft/search', {q: q}, function(data) {
             renderAircraftResults(data.results, data.total, '#quick-aircraft-results',

@@ -1,0 +1,36 @@
+{
+ "slug": "p-39",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196306/bell-p-39q-airacobra/",
+   "loaded": true
+  },
+  {
+   "url": "https://si.edu/object/nasm_A19560019000",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bell_P-39_Airacobra",
+   "loaded": true
+  },
+  {
+   "url": "https://warbirdsresourcegroup.org/URG/p39_specifications.html",
+   "loaded": true
+  },
+  {
+   "url": "https://aero-web.org/specs/bell/p-39q.htm",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNVERIFIABLE",
+   "field": "range_km",
+   "current": "1046",
+   "problem": "Conversion is right (650 mi x 1.609344 = 1046.1) and NMUSAF gives \"Range: 650 miles\", but with no fuel condition. Wikipedia's P-39Q block (from the P-39Q Flight Operating Instructions) gives \"range miles=525 ... on internal fuel\", and warbirdsresourcegroup gives \"Range: 525 miles on internal fuel\". aero-web also gives 650 mi with no condition. Nothing fetched says whether 650 mi includes a drop tank, so it may not be a like-for-like range. https://en.wikipedia.org/wiki/Bell_P-39_Airacobra",
+   "fix": "OMIT"
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 31
+}

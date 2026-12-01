@@ -1,0 +1,25 @@
+{
+  "slug": "mig-21",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195970/mikoyan-gurevich-mig-21pf-fishbed-d/",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2015/April%202015/0415classics.pdf",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "That count leaves out the licence builders: Czechoslovakia built 194 and India 657 under licence, China built an unknown number of its own [2], and some versions were still flying well into this century [1].",
+      "problem": "The Air & Space Forces page gives only the figures: \"number built 11,496 (USSR, 10,645; Czechoslovakia, 194; India, 657) plus undetermined number in China\". It does not say the Czech and Indian aircraft were built under licence.",
+      "fix": "That count leaves out the other builders: Czechoslovakia built 194 and India 657, and China built an undetermined number [2], and some versions were still flying well into this century [1]."
+    }
+  ],
+  "supported_sentences": 3
+}

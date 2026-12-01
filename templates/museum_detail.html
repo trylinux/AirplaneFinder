@@ -77,6 +77,15 @@
             {% endif %}
         </div>
     </div>
+    {% if learn_types %}
+    <div class="d-learn">
+        <h2>Learn about what's here</h2>
+        <ul class="learn-side-list">
+            {% for lt, n in learn_types[:10] %}<li><a href="/learn/{{ lt.slug }}">{{ lt.designation }}{% if lt.model_name %} {{ lt.model_name }}{% endif %}</a>{% if n > 1 %} <span class="learn-meta">{{ n }} here</span>{% endif %}</li>{% endfor %}
+        </ul>
+        {% if learn_types | length > 10 %}<p class="d-note">and {{ learn_types | length - 10 }} more in <a href="/learn">Learn</a>.</p>{% endif %}
+    </div>
+    {% endif %}
     <div class="d-links">
         {% if museum.website %}<a href="{{ museum.website | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">Official website ↗</a>{% endif %}
         <a href="/map">See it on the map →</a>

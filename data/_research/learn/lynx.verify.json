@@ -1,0 +1,20 @@
+{
+  "slug": "lynx",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Westland_Lynx",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "WRONG",
+      "where": "body",
+      "sentence": "Its rigid titanium monobloc rotor head needed no lag dampers, and the Lynx was fully aerobatic, able to loop and roll [1].",
+      "problem": "Page [1]: 'Lag dampers were incorporated but these are not required in flight (owing to the rigidity of the monobloc rotor head).' The dampers were fitted; they were just not needed in flight.",
+      "fix": "Its rigid titanium monobloc rotor head meant its lag dampers were not needed in flight, and the Lynx was fully aerobatic, able to loop and roll [1]."
+    }
+  ],
+  "supported_sentences": 8
+}

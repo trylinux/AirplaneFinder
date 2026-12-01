@@ -1,0 +1,60 @@
+{
+ "slug": "a-26",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196114/douglas-b-26c-a-26c-invader",
+   "loaded": true
+  },
+  {
+   "url": "https://www.smithsonianmag.com/air-space-magazine/truck-killer-34972/",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2007/September%202007/0907classics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Douglas_A-26_Invader",
+   "loaded": true
+  },
+  {
+   "url": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458994/b-26-bomber-martin-or-douglas",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196070/douglas-b-26k-a-26-counter-invader",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196273/on-mark-b-26k-counter-invader/",
+   "loaded": false
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Mechanics at forward bases could swap one nose for the other.",
+   "problem": "Wikipedia says only \"An A-26C nose section could be replaced with an A-26B nose section, or vice versa, in a few hours.\" No source fetched says where (forward bases) or by whom. https://en.wikipedia.org/wiki/Douglas_A-26_Invader",
+   "fix": "One nose could be swapped for the other in a few hours."
+  },
+  {
+   "verdict": "OVERSTATED",
+   "field": "description",
+   "current": "The USAF retired its last in 1969.",
+   "problem": "Sources conflict on the last USAF Invader. NMUSAF B-26K sheet: A-26As \"remained in Southeast Asia until 1969 and retired from USAF service\"; Air & Space Forces: last withdrawn 1969. But Wikipedia: the last A-26 in active US service, assigned to the Air National Guard, was \"retired from military service in 1972 by the USAF and the National Guard Bureau\" and given to NASM. The 1969 date is safe only for the A-26As. https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196070/douglas-b-26k-a-26-counter-invader ; https://en.wikipedia.org/wiki/Douglas_A-26_Invader",
+   "fix": "The last A-26As left Southeast Asia and USAF service in 1969."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "body",
+   "sentence": "The US Air Force withdrew its last in 1969 [3].",
+   "problem": "[3] does say \"the last Invader was withdrawn from service in 1969\", but Wikipedia records an Air National Guard A-26 retired by the USAF and National Guard Bureau in 1972, so as a blanket 'its last' the claim is contested. Smithsonian [2] supports the narrower claim: some Air Commandos believe the all-jet push \"brought an end to their missions in November 1969 and retirement of the A-26\".",
+   "fix": "The Air Commandos' A-26As flew their last missions in November 1969 [2]."
+  }
+ ],
+ "supported_count": 30,
+ "notes": "(1) Redesignations settled: 1948 B-26 is right, and the reason is supported by AFHRA: \"In June 1948, the attack category for aircraft mission designation was officially abandoned by the U.S. Air Force\" and \"All Martin B-26s were declared obsolete by the United States Air Force in 1948\". A-26A is May 1966 (Smithsonian: \"in May 1966 the Invader's name changed from B-26K back to an attack designation, A-26A\", with the Royal Thai government not wanting bombers; Wikipedia agrees). The Air & Space Forces Airpower Classics '1962' is the outlier and wrong; no other page supports it. (2) 'entered combat over Europe in November 1944' matches NMUSAF; Wikipedia has a 553d BS trial mission on 6 September 1944 and the 416th BG entering combat on 17 November 1944, so November is defensible for full-group operations. (3) Specs (A-26C, NMUSAF): 51 ft 3 in = 15.62 m, 70 ft = 21.34 m, 18 ft 3 in = 5.56 m, 373 mph = 600.3 km/h: all correct. No retired_year or number_built in record: correct to omit (Wikipedia infobox Colombia 1980 vs body Indonesia Dec 1977; built 2,451/2,452/2,502/2,503). Counter Invader 'eight nose guns and eight underwing pylons' confirmed by NMUSAF B-26K sheet. The On Mark B-26K URL 196273 was blocked (permission not granted) and not needed."
+}

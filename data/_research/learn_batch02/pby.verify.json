@@ -1,0 +1,50 @@
+{
+ "slug": "pby",
+ "pages": [
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196254/pratt-whitney",
+   "loaded": true
+  },
+  {
+   "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/p/pby-5a-catalina.html",
+   "loaded": true
+  },
+  {
+   "url": "https://si.edu/object/consolidated-pby-5-catalina:nasm_A19730277000",
+   "loaded": true
+  },
+  {
+   "url": "https://ingeniumcanada.org/artifact/consolidated-pby-5a-canso-a",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "Amphibians have retractable tricycle landing gear.",
+   "problem": "No fetched page describes the gear as tricycle; Wikipedia has it only as a category tag ('Aircraft with retractable tricycle landing gear'), not in the text. Smithsonian says only: \"Consolidated first flew an improved PBY-5A with a retractable undercarriage during November 1939.\" https://si.edu/object/consolidated-pby-5-catalina:nasm_A19730277000",
+   "fix": "Amphibians have a retractable undercarriage."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "Answering a Navy order of October 1933 for a monoplane patrol aircraft, Consolidated built an all-metal flying boat with its wing raised on a pylon [2].",
+   "problem": "NNAM [2] supports the October 1933 order (\"In response to an October 1933 order from the Navy for a monoplane patrol aircraft\") and \"the all metal Model 28\" with a \"parasol-mounted wing\", but never mentions a pylon. The pylon is in the Smithsonian page [1]: \"The massive pylon that supported the parasol-wing above the fuselage\".",
+   "fix": "Answering a Navy order of October 1933 for a monoplane patrol aircraft, Consolidated built the all-metal Model 28 [2], its parasol wing carried on a pylon above the hull [1]."
+  }
+ ],
+ "supported_count": 31,
+ "notes": [
+  "Settled (3): the source_url slug '/196254/pratt-whitney' is odd, but the page content is the NMUSAF fact sheet headed 'Consolidated OA-10 Catalina'. Pratt & Whitney appears only as the engine maker and in a related-fact-sheet link. The spec block matches it line for line: R-1830-92 of 1,200 hp; 184 mph = 296.1 km/h; range 2,325 miles = 3,741.7 km; ceiling 22,400 ft = 6,827.5 m; span 104 ft = 31.70 m; length 63 ft 10 in = 19.46 m; height 20 ft 1 in = 6.12 m. All one source, all OA-10, conversions correct.",
+  "Conflicting production totals: NMUSAF (the record's own source_url) says 'produced nearly 2,500 Catalinas', against NNAM 3,276, Smithsonian 3,282 ('Consolidated and its licensees') and Wikipedia 3,308. The description's 'More than 3,000 were built, licence production included' is supported by three of the four and is kept. number_built is correctly absent.",
+  "First flight day differs (NNAM 15 March 1935, Smithsonian and Wikipedia 21 March 1935); the description says only 'March 1935', which is safe.",
+  "retired_year correctly absent: Wikipedia says 'The last military-operated Catalina was withdrawn in the 1980s' (infobox: Brazil 1982; NMUSAF says the Brazilian example flew until 1981)."
+ ]
+}

@@ -33,6 +33,19 @@ $(function () {
             .done(function (f) {
                 $('#fact-text').text(f.fact);
                 var bits = [];
+                if (f.link) {
+                    // Type write-up if there is one, else the exact-designation
+                    // list. Count says what the reader will find there.
+                    var n = f.link.airframe_count;
+                    bits.push('<a href="' + escHtml(f.link.url) + '">' +
+                        (f.link.kind === 'type'
+                            ? 'Read about the ' + escHtml(f.link.label)
+                            : 'See the ' + escHtml(f.link.label)) +
+                        (n ? ' &middot; ' + n + ' in the catalogue' : '') + ' &rarr;</a>');
+                    if (f.link.learn_url) {
+                        bits.push('<a href="' + escHtml(f.link.learn_url) + '">Read its history</a>');
+                    }
+                }
                 if (f.aircraft) {
                     bits.push('<a href="/aircraft/' + f.aircraft.id + '">' +
                         escHtml(f.aircraft.full_designation || f.aircraft.model) +

@@ -1,0 +1,26 @@
+{
+  "slug": "f-4",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196051/mcdonnell-douglas-f-4c-phantom-ii/",
+      "loaded": true,
+      "note": "Read via WebFetch (direct download blocked)."
+    },
+    {
+      "n": 2,
+      "url": "https://airandspace.si.edu/collection-objects/mcdonnell-f-4s-phantom-ii/nasm_A19890038000",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "OVERSTATED",
+      "where": "body",
+      "sentence": "It could carry twice the bomb load of a B-17, and the F-4C at the National Museum of the US Air Force is the one in which Col. Robin Olds and Lt. Stephen Croker shot down two MiG-17s on a single day in May 1967 [1].",
+      "problem": "Page [1] says this of the F-4C and of a normal load: \"the F-4C could carry twice the normal load of a WWII B-17\".",
+      "fix": "The F-4C could carry twice the normal bomb load of a Second World War B-17, and the F-4C at the National Museum of the US Air Force is the one in which Col. Robin Olds and Lt. Stephen Croker shot down two MiG-17s on a single day in May 1967 [1]."
+    }
+  ],
+  "supported_sentences": 4
+}

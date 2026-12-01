@@ -1,0 +1,51 @@
+{
+ "slug": "kc-135",
+ "pages": [
+  {
+   "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1338706/kc-135-fact-sheet/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3123510/boeing-kc-135r-stratotanker/",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2012/February%202012/0212classics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://www.sacmuseum.org/visit/exhibit/ec-135-looking-glass/",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "max_speed_kmh",
+   "current": "853",
+   "problem": "853 km/h is 530 mph, which af.mil gives only as \"Speed: 530 miles per hour at 30,000 feet (9,144 meters)\", not as a maximum. Wikipedia's KC-135R spec block lists 530 mph at 30,000 ft as the cruise speed and gives maximum speed separately as 504 kn (933 km/h) (https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker). The af.mil source set has no maximum speed.",
+   "fix": "OMIT"
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "where": "summary",
+   "sentence": "Strategic Air Command's bombers needed more range than their own tanks gave them, and the KC-135 was developed to extend it [1].",
+   "problem": "NMUSAF says only \"Originally developed to extend the range of Strategic Air Command's bomber fleet\"; the clause about the bombers' own tanks is not on the page.",
+   "fix": "The KC-135 was originally developed to extend the range of Strategic Air Command's bomber fleet [1]."
+  },
+  {
+   "verdict": "WRONG",
+   "where": "body",
+   "sentence": "On 31 May 1967 one crew refuelled two Navy A-3 tankers and two F-8 fighters that were short of fuel while covering a downed Navy pilot, then refuelled two Navy F-4s on the way home, and the mission earned the Mackay Trophy [1].",
+   "problem": "NMUSAF: \"The KC-135 crew responded and refueled the tankers while they simultaneously refueled the fighters.\" The KC-135 refuelled the two A-3 tankers, and the A-3s refuelled the F-8s; the KC-135 did not refuel the F-8s itself. \"Two Navy F-8 fighters provided cover for the pilot\"; on return \"they fueled two more Navy F-4s\".",
+   "fix": "On 31 May 1967 one crew refuelled two Navy A-3 tankers that were short of fuel while the A-3s refuelled two F-8 fighters covering a downed Navy pilot, then refuelled two Navy F-4s on the way home, and the mission earned the Mackay Trophy [1]."
+  }
+ ],
+ "supported_count": 31
+}

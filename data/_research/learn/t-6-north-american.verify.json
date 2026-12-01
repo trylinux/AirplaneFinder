@@ -1,0 +1,30 @@
+{
+  "slug": "t-6-north-american",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://si.edu/object/north-american-snj-4-6:nasm_A19610123000",
+      "loaded": true
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/North_American_T-6_Texan",
+      "loaded": true
+    },
+    {
+      "n": 3,
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196107/north-american-t-6d-mosquito/",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "The Army designated the developed aircraft AT-6 Texan, Advanced Trainer No. 6, and the Navy flew its version as the SNJ [2].",
+      "problem": "Wikipedia [2] gives the designation but no expansion of it: 'The United States Army Air Corps (USAAC) and USAAF designated it as the AT-6, the United States Navy the SNJ'. 'Advanced Trainer No. 6' is not on the page.",
+      "fix": "The US Army designated it the AT-6, and the Navy flew its version as the SNJ [2]."
+    }
+  ],
+  "supported_sentences": 9
+}

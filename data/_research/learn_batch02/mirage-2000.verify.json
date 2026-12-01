@@ -1,0 +1,43 @@
+{
+ "slug": "mirage-2000",
+ "pages": [
+  {
+   "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000",
+   "loaded": true
+  },
+  {
+   "url": "https://www.museeairespace.fr/en/collections/dassault-mirage-2000/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "loaded": true
+  },
+  {
+   "url": "https://archives.defense.gouv.fr/content/download/559579/9683699/fiche_technique_Mirage_2000D_BD.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000N/2000D",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "UNSUPPORTED",
+   "field": "description",
+   "current": "It is a single engine tailless delta with fly-by-wire controls and a degree of relaxed stability built into the design, which together give it a very wide speed range.",
+   "problem": "Causal link not in the sources. The Musee de l'Air credits the speed range to the wing and controls only: 'Its delta wing with slats and electric controls gives it a very wide speed range' (https://www.museeairespace.fr/en/collections/dassault-mirage-2000/). Wikipedia states fly-by-wire and relaxed stability separately and does not tie relaxed stability to speed range.",
+   "fix": "It is a single engine tailless delta with fly-by-wire controls and a degree of relaxed stability built into the design. Its slatted delta wing and electric controls give it a very wide speed range."
+  }
+ ],
+ "profile_findings": [],
+ "supported_count": 32,
+ "_notes": [
+  "Spec block (wingspan 9.13, length 14.55, height 5.15, M53-P2, ceiling 15000) matches the French Ministry of Armed Forces 2000D fiche exactly, and span/length/height/engine are independently confirmed for the 2000N/2000D by https://en.wikipedia.org/wiki/Dassault_Mirage_2000N/2000D ('Length: 14.55 m', 'Height: 5.15 m', 'Wingspan: 9.13 m', SNECMA M53-P2). The figures are correct for the named spec_basis.",
+  "The fiche's claim 'Dimensions identiques pour toutes les versions' is WRONG and must not be relied on: the single-seat type is shorter. Wikipedia Mirage 2000 general characteristics (crew 1): 'Length: 14.36 m (47 ft 1 in)', 'Height: 5.2 m'; Dassault gives length '47 ft' (14.33 m). Only the 9.13 m span is common. Consequence: the 14.55 m length shown on every airframe page is right only for two-seaters (B/N/D); single-seat 2000C/-5/H airframes are about 14.36 m. Labelled as 2000D, the record is not wrong, but a single-seat basis (e.g. 2000C) would fit most preserved airframes better if the caller wants it; that would need a fresh one-source spec set.",
+  "ceiling_m 15000 is the fiche's 'plafond opérationnel'; Wikipedia N/D gives service ceiling 18,000 m and Dassault operational ceiling 60,000 ft. Consistent with the one-source rule, so not flagged.",
+  "max_speed_kmh, range_km, crew correctly omitted (fiche gives only Mach 1.4, no range; 2000D is two-seat, unlike most airframes). number_built correctly omitted (Dassault 600, Wikipedia 601, Musee 'more than 600'). retired_year correctly absent (in service).",
+  "Profile: all 8 sentences supported. 'far more affordable' renders Wikipedia's 'considerably more affordable'; 'speed up' renders 'accelerate the procurement'."
+ ]
+}

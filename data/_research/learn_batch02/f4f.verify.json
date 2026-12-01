@@ -1,0 +1,51 @@
+{
+ "slug": "f4f",
+ "pages": [
+  {
+   "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/fm-2-wildcat--quarterdeck-.html",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grumman_F4F_Wildcat",
+   "loaded": true
+  },
+  {
+   "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/fm-2-wildcat--pacific-island-.html",
+   "loaded": true
+  },
+  {
+   "url": "https://ibiblio.org/hyperwar/OnlineLibrary/photos/ac-usn22/f-types/fm2.htm",
+   "loaded": true
+  },
+  {
+   "url": "https://www.historyofwar.org/articles/weapons_FM-2.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.historyofwar.org/articles/weapons_F4F_prototypes.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspaceforces.com/this-day-in-airpower/september-02-1937/",
+   "loaded": true
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "WRONG",
+   "where": "summary",
+   "sentence": "Four Marine F4F-3s played a prominent part in the defence of Wake Island in December 1941 [2].",
+   "problem": "Wikipedia [2] gives five, not four: \"The detachment of VMF-211 on Wake lost seven Wildcats to Japanese attacks on 8 December, but the remaining five put up a fierce defense, making the first bomber kill on 9 December.\" 'Prominent part' wording is not on the page either.",
+   "fix": "On Wake Island in December 1941, the five Marine F4F-3s left after the first Japanese raid put up a fierce defence [2]."
+  }
+ ],
+ "supported_count": 30,
+ "notes": [
+  "Settled (2): the FM-2 engine is the Wright R-1820-56 (1,350 hp). The NNAM spec boxes on both FM-2 pages (Quarterdeck and Pacific Island) print 'One 1,350 hp. Wright R-1820-65', but that is a template error: the Pacific Island page's own text says 'more powerful Wright R-1820-56 Cyclone engine', the NHHC Online Library FM-2 page (ibiblio mirror) gives 'One 1,350 horsepower Wright R-1820-56 \"Cyclone\" single-row radial engine', History of War gives 'a 1350 HP Wright R-1820-56 Cyclone', and Wikipedia gives 'the 1,350 hp (1,010 kW) Wright R-1820-56'. The same NNAM box also prints 'Wingspan: 28 ft.' (the real span is 38 ft), which confirms it is unreliable on detail. The description's 'R-1820-56' is right. The engines field '1 x Wright R-1820' is not wrong; it can safely become '1 x Wright R-1820-56'.",
+  "wingspan_m is correctly omitted: the NNAM source box says 28 ft, a typo, and taking 38 ft from elsewhere would mix sources.",
+  "Remaining spec block (NNAM FM-2) checks: length 28 ft 11 in = 8.81 m; height 11 ft 5 in = 3.48 m; 332 mph = 534.3 km/h; ceiling 34,700 ft = 10,576.6 m; range 900 miles = 1,448.4 km.",
+  "first_flight_year 1937 (2 September 1937) confirmed by Wikipedia, History of War and Air and Space Forces 'This Day in Airpower'. introduced_year 1940 confirmed by Wikipedia (infobox December 1940; Martlets entered British service in 1940; US F4F-3s 'joined active units in 1940').",
+  "number_built correctly omitted: Wikipedia itself gives 7,885 (infobox) and 7,860 (text). 'More than 7,800 were built, most of them by Eastern' is supported (Eastern built 5,280 FMs)."
+ ]
+}

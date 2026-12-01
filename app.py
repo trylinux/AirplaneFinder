@@ -19,7 +19,7 @@ import re
 import secrets
 from datetime import datetime, timedelta, timezone
 from functools import wraps
-from urllib.parse import urlparse, urljoin
+from urllib.parse import urlparse, urljoin, urlencode
 
 from flask import (
     Flask, render_template, request, jsonify,
@@ -34,7 +34,7 @@ from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from math import isfinite
 
-from sqlalchemy import or_, and_, func, update as sa_update
+from sqlalchemy import or_, and_, func, false, update as sa_update
 from sqlalchemy.exc import IntegrityError, DataError
 from sqlalchemy.orm.attributes import set_committed_value
 from werkzeug.exceptions import HTTPException
@@ -47,7 +47,7 @@ from models import (
     AircraftTemplate, AircraftTemplateAlias,
     AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
     Source, AircraftCitation, MuseumCitation,
-    join_designation,
+    join_designation, split_designations,
 )
 from geocoder import resolve_location
 from config import Config
@@ -179,7 +179,9 @@ def _database_write_error(error):
 def _private_response(response):
     if (current_user.is_authenticated or request.headers.get('Authorization')
             or request.path.startswith(('/account', '/admin', '/api/v1/keys', '/api/v1/users'))):
-        response.headers['Cache-Control'] = 'no-store'
+        # "private" too, and never weaken a header a handler already set.
+        if 'no-store' not in response.headers.get('Cache-Control', ''):
+            response.headers['Cache-Control'] = 'private, no-store'
     if response.status_code >= 400:
         db.session.rollback()
     return response
@@ -700,7 +702,10 @@ def catalog_fields(model):
         def wrapped(*args, **kwargs):
             errors = _catalog_payload_errors(request.get_json() or {}, model)
             if errors:
-                return jsonify(error='Invalid fields.', errors=errors), 400
+                # Name the problems in "error" too, as every other endpoint does:
+                # callers read that field first.
+                return jsonify(error='Invalid fields: ' + '; '.join(
+                    f"{e['field']} {e['message']}" for e in errors[:3]), errors=errors), 400
             return fn(*args, **kwargs)
         return wrapped
     return decorate
@@ -785,6 +790,22 @@ def museums_page():
     return mobile_render("museums.html")
 
 
+def _facts_for_airframe(aircraft):
+    """Active facts about this airframe: pinned to it, or to its designation.
+
+    The facts table is small (trivia, written by hand), so matching the
+    designations in Python is cheaper and simpler than a key column.
+    """
+    own = {type_match_key(aircraft.model), type_match_key(aircraft.model, aircraft.variant)}
+    own.discard(None)
+    out = []
+    for f in (AircraftFact.query.filter(AircraftFact.is_active.is_(True))
+              .order_by(AircraftFact.id.desc())):
+        if f.aircraft_id == aircraft.id or own.intersection(f.match_keys()):
+            out.append(f)
+    return out
+
+
 @app.route("/aircraft/<int:aircraft_id>")
 def aircraft_detail_page(aircraft_id):
     """Dedicated aircraft page.
@@ -807,13 +828,7 @@ def aircraft_detail_page(aircraft_id):
         .all()
     )
     links.sort(key=lambda lnk: (lnk.museum.name or "").lower())
-    facts = (
-        AircraftFact.query
-        .filter(AircraftFact.aircraft_id == aircraft_id)
-        .filter(AircraftFact.is_active.is_(True))
-        .order_by(AircraftFact.id.desc())
-        .all()
-    )
+    facts = _facts_for_airframe(aircraft)
     # Type-level write-up, inherited rather than stored per airframe. An
     # exact variant record wins, a base model record catches the rest --
     # see AircraftType.resolve_for(). None is the normal case until the
@@ -864,6 +879,7 @@ def museum_detail_page(museum_id):
     ))
     record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
     return render_template("museum_detail.html", museum=museum, links=links,
+                           learn_types=_learn_types_for([lnk.aircraft for lnk in links]),
                            record_sources=record_sources, batch_sources=batch_sources)
 
 
@@ -938,8 +954,113 @@ def _type_airframe_ids(types):
     return out
 
 
+def _museums_for_airframes(aircraft_ids):
+    """[(museum, n)] -- public sites holding these airframes, most first.
+    For "where to see one" lists; restricted and stored airframes are left
+    out exactly as on the type page."""
+    ids = list(aircraft_ids)
+    if not ids:
+        return []
+    counts = {}
+    for lnk in (AircraftMuseum.query
+                .options(joinedload(AircraftMuseum.museum))
+                .filter(AircraftMuseum.aircraft_id.in_(ids))
+                .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)):
+        m = lnk.museum
+        counts[m.id] = (m, counts.get(m.id, (m, 0))[1] + 1)
+    return sorted(counts.values(), key=lambda mc: (-mc[1], (mc[0].name or "").lower()))
+
+
+def _learn_types_for(aircraft_list):
+    """[(type, n)] -- profiled types among these airframes, most first.
+
+    Resolves each airframe the way its own page does (variant key before
+    model key, manufacturer scope honoured), but in memory against the
+    small set of types that have a published history, so a 300-aircraft
+    museum page costs no extra queries per row.
+    """
+    from learn import published_history_types
+    types = published_history_types()
+    if not types:
+        return []
+    index, by_id, counts = _type_key_index(types), {t.id: t for t in types}, {}
+    for a in aircraft_list:
+        for key in (type_match_key(a.model, a.variant), type_match_key(a.model)):
+            hits = [tid for tid, scope in index.get(key, ())
+                    if manufacturer_matches(scope, a.manufacturer)]
+            if hits:
+                counts[hits[0]] = counts.get(hits[0], 0) + 1
+                break
+    return sorted(((by_id[i], n) for i, n in counts.items()),
+                  key=lambda tn: (-tn[1], tn[0].designation))
+
+
 def _type_airframe_counts():
     return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
+
+
+def _airframe_ids_for_keys(keys):
+    """Aircraft ids whose model, or model+variant, has one of these match keys.
+
+    The same two keys the type library joins on, so a designation reaches
+    an airframe exactly when a type record for it would.
+    """
+    keys = set(k for k in keys if k)
+    if not keys:
+        return []
+    return [aid for aid, model_key, full_key, _ in _airframe_key_rows()
+            if model_key in keys or full_key in keys]
+
+
+def _fact_link(fact, published=None, type_index=None):
+    """Where a fact should send the reader in the catalogue, or None.
+
+    A published type write-up wins -- it is the richer page and already
+    lists every airframe. Otherwise the aircraft list, filtered to these
+    designations by match key (never the free-text search: that is a
+    substring match, so "U-2" also returns every Po-2 and MU-2).
+    """
+    keys = fact.match_keys()
+    if not keys:
+        return None
+    if type_index is None:
+        published = _published_types() if published is None else published
+        type_index = _type_key_index(published)
+    by_id = {t.id: t for t in (published or [])}
+    for key in keys:
+        for type_id, scope in type_index.get(key, ()):
+            t = by_id.get(type_id) or AircraftType.query.get(type_id)
+            # A scoped type (Grumman S-2 vs Pitts S-2) only applies when the
+            # designation itself is unambiguous; a bare fact cannot tell, so
+            # it links to the scoped write-up only if that is the sole match.
+            if scope and len(type_index.get(key, ())) > 1:
+                continue
+            if t is not None and t.is_published:
+                count = len(_type_airframe_ids([t]).get(t.id, []))
+                from learn import published_history
+                h = published_history(t)
+                return {"kind": "type", "url": f"/types/{t.slug}",
+                        "label": t.display_name, "airframe_count": count,
+                        "learn_url": f"/learn/{t.slug}" if h is not None else None}
+    count = len(_airframe_ids_for_keys(keys))
+    if not count:
+        return None
+    names = fact.designation_list()
+    return {"kind": "airframes",
+            "url": "/aircraft?" + urlencode({"designation": ", ".join(names)}),
+            "label": " / ".join(names), "airframe_count": count}
+
+
+def _fact_dict(fact, published=None, type_index=None):
+    d = fact.to_dict()
+    d["link"] = _fact_link(fact, published, type_index)
+    return d
+
+
+def _facts_dicts(facts):
+    published = _published_types()
+    index = _type_key_index(published)
+    return [_fact_dict(f, published, index) for f in facts]
 
 
 @app.route("/types")
@@ -947,7 +1068,9 @@ def types_page():
     types = _published_types()
     counts = _type_airframe_counts()
     types.sort(key=lambda t: ((t.manufacturer or "").lower(), t.designation))
+    from learn import published_history_types
     return render_template("types.html", types=types, counts=counts,
+                           profiled={t.id for t in published_history_types()},
                            total=sum(counts.values()))
 
 
@@ -1413,6 +1536,14 @@ def api_aircraft_search():
     query = Aircraft.query
     if q:
         query = query.filter(_build_aircraft_filter(q))
+    # ?designation=SR-71 (comma-separated for several) is an EXACT designation
+    # filter on the type-library match key -- what a fact or Learn page links
+    # to. Unlike q it does not substring-match, so U-2 stays the U-2.
+    designation = request.args.get("designation", "").strip()[:255]
+    if designation:
+        keys = [type_match_key(d) for d in split_designations(designation)]
+        ids = _airframe_ids_for_keys(keys)
+        query = query.filter(Aircraft.id.in_(ids) if ids else false())
     # Honor ?sort_by=field&sort_dir=asc|desc; default ordering otherwise.
     query = _apply_sort(
         query, _AIRCRAFT_SORT_COLUMNS,
@@ -3167,10 +3298,25 @@ def _validate_fact_payload(data, require_text=True):
     else:
         aircraft_id = None
 
+    designations = data.get("designations")
+    if isinstance(designations, list):
+        if not all(isinstance(d, str) for d in designations):
+            return None, (jsonify({"error": "'designations' must be text."}), 400)
+        designations = ", ".join(designations)
+    if designations is not None and not isinstance(designations, str):
+        return None, (jsonify({"error": "'designations' must be text or a list of text."}), 400)
+    names = split_designations(designations)
+    if any(len(n) > 50 for n in names):
+        return None, (jsonify({"error": "Each designation is limited to 50 characters."}), 400)
+    designations = ", ".join(names) or None
+    if designations and len(designations) > 255:
+        return None, (jsonify({"error": "'designations' is limited to 255 characters."}), 400)
+
     return {
         "fact": text,
         "source_url": (data.get("source_url") or "").strip() or None,
         "aircraft_id": aircraft_id,
+        "designations": designations,
     }, None
 
 
@@ -3190,7 +3336,7 @@ def api_list_facts():
     if aircraft_id:
         q = q.filter(AircraftFact.aircraft_id == aircraft_id)
     facts = q.order_by(AircraftFact.id.desc()).all()
-    return jsonify({"results": [f.to_dict() for f in facts], "total": len(facts)})
+    return jsonify({"results": _facts_dicts(facts), "total": len(facts)})
 
 
 @app.route("/api/v1/facts/random")
@@ -3209,7 +3355,7 @@ def api_random_fact():
     fact = q.order_by(func.random()).first()
     if fact is None:
         return jsonify({"error": "No facts available."}), 404
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts", methods=["POST"])
@@ -3226,7 +3372,7 @@ def api_create_fact():
     _increment_contribution()
     db.session.commit()
     change_log.info(f"FACT_CREATE id={fact.id} by={user.username}")
-    return jsonify(fact.to_dict()), 201
+    return jsonify(_fact_dict(fact)), 201
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["PUT", "PATCH"])
@@ -3247,13 +3393,15 @@ def api_update_fact(fact_id):
         fact.source_url = clean["source_url"]
     if "aircraft_id" in data:
         fact.aircraft_id = clean["aircraft_id"]
+    if "designations" in data:
+        fact.designations = clean["designations"]
     if "is_active" in data:
         fact.is_active = bool(data["is_active"])
     _increment_contribution()
     db.session.commit()
     user = _get_effective_user()
     change_log.info(f"FACT_UPDATE id={fact_id} by={user.username}")
-    return jsonify(fact.to_dict())
+    return jsonify(_fact_dict(fact))
 
 
 @app.route("/api/v1/facts/<int:fact_id>", methods=["DELETE"])
@@ -3464,8 +3612,11 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
     normalizing to the same string.
     """
     base = _type_slug(model, variant)
-    if base and (scope or "").strip():
-        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', scope.lower()).strip('-')}"
+    # A "|" scope lists alternative builders; the first one names the slug
+    # ("buccaneer-blackburn", not "buccaneer-blackburn-hawker-siddeley").
+    first = (scope or "").split("|")[0].strip()
+    if base and first:
+        base = f"{base}-{re.sub(r'[^a-z0-9]+', '-', first.lower()).strip('-')}"
     if not base:
         return None
     candidate, n = base, 1
@@ -3477,6 +3628,13 @@ def _unique_type_slug(model, variant=None, exclude_id=None, scope=None):
             return candidate
         n += 1
         candidate = f"{base}-{n}"
+
+
+_TYPE_ENUM_FIELDS = {
+    "aircraft_type": _AIRCRAFT_TYPE_VALUES,
+    "wing_type": _WING_TYPE_VALUES,
+    "military_civilian": _MILITARY_CIVILIAN_VALUES,
+}
 
 
 def _coerce_type_payload(data):
@@ -3508,6 +3666,15 @@ def _coerce_type_payload(data):
                     raise ValueError()
             except (TypeError, ValueError, OverflowError):
                 return None, f"{field} must be a number."
+        elif field in _TYPE_ENUM_FIELDS:
+            # The schema columns are ENUMs. MariaDB in strict mode rejects an
+            # unknown value at flush time with a 500 (SQLite stores anything),
+            # so refuse it here with a 400 that names the allowed values.
+            value = str(raw).strip()
+            if value not in _TYPE_ENUM_FIELDS[field]:
+                allowed = ", ".join(sorted(_TYPE_ENUM_FIELDS[field]))
+                return None, f"{field} must be one of: {allowed}."
+            values[field] = value
         elif field == "origin_country":
             code = str(raw).strip().upper()
             if len(code) != 2 or not code.isalpha():
@@ -3854,7 +4021,20 @@ _BULK_CITE_MAX_RECORDS = 500
 
 @app.route("/api/v1/sources")
 def api_list_sources():
-    """The source registry, with how many records cite each source."""
+    """The source registry, with how many records cite each source.
+
+    ?q= narrows to sources whose slug or name contains it (at most 20, best
+    first) -- the editor's source lookup. The registry is 5,000+ rows, far
+    too many to ship to a browser for an autocomplete.
+    """
+    q = (request.args.get("q") or "").strip()[:100]
+    if q:
+        like = f"%{q}%"
+        hits = (Source.query
+                .filter(or_(Source.slug.ilike(like), Source.name.ilike(like)))
+                .order_by(func.length(Source.name), Source.name)
+                .limit(20).all())
+        return jsonify({"results": [s.to_dict() for s in hits], "total": len(hits)})
     counts = dict(
         db.session.query(AircraftCitation.source_id, func.count(AircraftCitation.id))
         .group_by(AircraftCitation.source_id).all()
@@ -4499,6 +4679,10 @@ def _resolve_location(location_str):
     """
     return resolve_location(location_str, db=db, ZipCode=ZipCode)
 
+
+from learn import register_learn
+register_learn(app, api_auth_required, _get_effective_user, _increment_contribution,
+               _caller_is_staff, _type_airframe_ids, _facts_dicts, _museums_for_airframes)
 
 from exploration import register_exploration
 

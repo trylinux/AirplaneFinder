@@ -1,0 +1,34 @@
+{
+  "slug": "mi-8",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+      "loaded": true
+    }
+  ],
+  "findings": [
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "Mil moved from piston engines to turbines after the Mi-4, and the Mi-8 was the result [1].",
+      "problem": "Page [1] never mentions piston engines. It says Mil proposed 'an all-new two-engined turbine helicopter in 1959 after the success of the Mil Mi-4 and the emergence and effectiveness of turbines used in the Mil Mi-6'.",
+      "fix": "After the success of the Mi-4, Mil proposed an all-new twin turbine helicopter, and the Mi-8 was the result [1]."
+    },
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "summary",
+      "sentence": "Its cabin took 24 passengers, and clamshell doors at the back let it carry freight as well [1].",
+      "problem": "Page [1] describes the Mi-8T with 'accommodation for 24 passengers ... and large rear clamshell doors with a sloping hinge line'. It does not say the doors were for freight; the causal 'let it carry freight' is not on the page.",
+      "fix": "The Mi-8T utility version took 24 passengers and had large rear clamshell doors [1]."
+    },
+    {
+      "verdict": "UNSUPPORTED",
+      "where": "body",
+      "sentence": "Gunship versions came later, and the export Mi-17, with more armour for the crew, went to around 20 countries [1].",
+      "problem": "Page [1] says the Mi-8 'is used as an airborne command post, armed gunship, and reconnaissance platform'; it gives no sequence for gunship versions coming 'later'. Mi-17 part is supported ('employed by around 20 countries', 'some improved armour plating for its crew').",
+      "fix": "The Mi-8 also serves as an armed gunship, and the export Mi-17, with improved armour for its crew, is used by around 20 countries [1]."
+    }
+  ],
+  "supported_sentences": 4
+}

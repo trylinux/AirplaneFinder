@@ -1,0 +1,67 @@
+{
+ "slug": "c-54",
+ "pages": [
+  {
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-54d/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Douglas_C-54_Skymaster",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Douglas_DC-4",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Douglas_DC-4E",
+   "loaded": true
+  },
+  {
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195813/douglas-vc-54c-sacred-cow/",
+   "loaded": true
+  },
+  {
+   "url": "https://airandspaceforces.com/PDF/MagazineArchive/Magazine Documents/2006/May 2006/0506classics.pdf",
+   "loaded": true
+  },
+  {
+   "url": "https://www.historyofwar.org/articles/weapons_douglas_C-54_skymaster.html",
+   "loaded": true
+  },
+  {
+   "url": "https://www.jba.af.mil/About/Fact-Sheets/Display/Article/4288514/c-54-skymaster",
+   "loaded": true
+  },
+  {
+   "url": "https://www.sacmuseum.org/visit/exhibit/c-54d-skymaster/",
+   "loaded": true
+  }
+ ],
+ "type_findings": [
+  {
+   "verdict": "WRONG",
+   "field": "description",
+   "current": "In June 1941 the War Department took over the airline orders, and the first aircraft, a C-54, flew from Clover Field in Santa Monica on 14 February 1942.",
+   "problem": "The June 1941 date appears only on the C-54 Wikipedia page. The DC-4 Wikipedia page says \"With the entry of the United States into World War II, in December 1941, the United States Army Air Forces took over the provisional orders for the airlines\"; Air & Space Forces: \"After Pearl Harbor, US Army Air Forces pulled 24 off the line, redesignated them C-54s\"; Pima: \"commandeered by the Army early in 1942\"; historyofwar.org: after Pearl Harbor \"The USAAF requisitioned every DC-4 on the production line\". The Clover Field first flight on 14 February 1942 is supported.",
+   "fix": "After the United States entered the war in December 1941, the Army Air Forces took over the airline orders, and the first aircraft, a C-54, flew from Clover Field in Santa Monica on 14 February 1942."
+  }
+ ],
+ "profile_findings": [
+  {
+   "verdict": "WRONG",
+   "where": "summary",
+   "sentence": "Airlines rejected the first Douglas DC-4E after proving flights by United Airlines [3].",
+   "problem": "There was only one DC-4E, a prototype. DC-4 Wikipedia: \"a prototype 52-seat precursor ... later became known as the DC-4E\" and \"The DC-4E had been rejected by airlines, following proving flights by United Airlines\". \"the first Douglas DC-4E\" implies more than one.",
+   "fix": "Airlines rejected the Douglas DC-4E prototype after proving flights by United Airlines [3]."
+  },
+  {
+   "verdict": "WRONG",
+   "where": "summary",
+   "sentence": "Its successor was still on airline order books when the War Department took over those orders in June 1941 [2].",
+   "problem": "Cited page [2] does say June 1941, but [3] (DC-4 Wikipedia) says the takeover came \"With the entry of the United States into World War II, in December 1941\", and Air & Space Forces and historyofwar.org both place it after Pearl Harbor. June 1941 is not reliable.",
+   "fix": "Its successor was still on airline order books when the US Army Air Forces took over those orders after the United States entered the war in December 1941 [3]."
+  }
+ ],
+ "supported_count": 30
+}

@@ -183,7 +183,7 @@ def test_type_draft_requires_editor_and_honors_bearer(client, admin_client, admi
     assert public_client.get('/api/v1/aircraft-types').json == []
     response = public_client.get('/api/v1/aircraft-types', headers={'Authorization': 'Bearer ' + raw})
     assert len(response.json) == 1
-    assert response.headers['Cache-Control'] == 'no-store'
+    assert response.cache_control.no_store and response.cache_control.private
     public_client.post('/login', data={'username': viewer_user.username, 'password': 'Tester-1234'})
     assert public_client.get('/api/v1/aircraft-types').json == []
     assert admin_client.get('/api/v1/aircraft-types', headers={'Authorization': 'Bearer invalid'}).json == []

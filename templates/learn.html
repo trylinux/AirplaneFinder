@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}{% if q %}“{{ q }}” in Learn{% else %}Learn: aircraft histories{% endif %} — airplane.museum{% endblock %}
+{% block head %}
+<meta name="description" content="Sourced histories of the aircraft in the register: how each type came about, how it served, and where the survivors are now.">
+{% endblock %}
+
+{% block content %}
+<header class="page-header">
+    <h1>Learn</h1>
+    <p class="subtitle">The history behind the aircraft in the register: how each type came about, where it served, and where the survivors are now. Every history cites its sources.</p>
+</header>
+
+<form class="learn-search" action="/learn" method="get" role="search">
+    <label for="learn-q" class="visually-hidden">Search the histories</label>
+    <input id="learn-q" type="search" name="q" value="{{ q }}" placeholder="Search {{ total }} histories: Spitfire, Korea, Lockheed, jet engine" autocomplete="off">
+    <button class="btn btn-primary" type="submit">Search</button>
+    {% if q %}<a class="learn-search-clear" href="/learn">All histories</a>{% endif %}
+</form>
+
+{% if q %}
+<section class="learn-era learn-results" aria-live="polite">
+    <div class="section-head"><h2>{{ results | length }} {{ 'history' if results | length == 1 else 'histories' }} for “{{ q }}”</h2></div>
+    {% if results %}
+    <ol class="learn-hits">
+        {% for h, score, snippet in results %}{% set t = h.aircraft_type %}
+        <li>
+            <a class="learn-card" href="/learn/{{ t.slug }}">
+                <span class="learn-desig">{{ t.designation }}{% if t.model_name %} <span class="learn-name">{{ t.model_name }}</span>{% endif %}</span>
+                <span class="learn-meta">{{ [t.manufacturer, ('first flew ' ~ t.first_flight_year) if t.first_flight_year] | select | join(' · ') }}{% if counts.get(t.id) %} · {{ '{:,}'.format(counts[t.id]) }} in the register{% endif %}</span>
+                <span class="learn-sum">{% if snippet %}{{ snippet }}{% else %}{{ h.summary | excerpt }}{% endif %}</span>
+                {% if not h.is_published %}<span class="badge status-in_storage">Draft</span>{% endif %}
+            </a>
+        </li>
+        {% endfor %}
+    </ol>
+    {% else %}
+    <p class="d-empty">No history mentions “{{ q }}”. The <a href="/types">type library</a> and the <a href="/aircraft?q={{ q | urlencode }}">aircraft register</a> cover more than Learn does yet.</p>
+    {% endif %}
+</section>
+{% endif %}
+
+{% if q %}{# results above #}
+{% elif eras %}
+{% for era, items in eras %}
+<section class="learn-era">
+    <div class="section-head"><h2>{{ era }}</h2></div>
+    <ul class="learn-list">
+        {% for h in items %}{% set t = h.aircraft_type %}
+        <li>
+            <a class="learn-card" href="/learn/{{ t.slug }}">
+                <span class="learn-desig">{{ t.designation }}{% if t.model_name %} <span class="learn-name">{{ t.model_name }}</span>{% endif %}</span>
+                <span class="learn-meta">{{ [t.manufacturer, ('first flew ' ~ t.first_flight_year) if t.first_flight_year] | select | join(' · ') }}{% if counts.get(t.id) %} · {{ '{:,}'.format(counts[t.id]) }} in the register{% endif %}</span>
+                <span class="learn-sum">{{ h.summary | excerpt }}</span>
+                {% if not h.is_published %}<span class="badge status-in_storage">Draft</span>{% endif %}
+            </a>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endfor %}
+{% else %}
+<p class="d-empty">No histories have been published yet. In the meantime, every <a href="/types">type in the library</a> has a short write-up and a list of its surviving airframes.</p>
+{% endif %}
+
+{% if todo %}
+<section class="learn-era learn-todo">
+    <div class="section-head"><h2>Not written yet</h2></div>
+    <p class="d-note">Visible to staff only. Published types with no history, most airframes first: a history here reaches the most aircraft pages. Pick one to open it in the editor.</p>
+    <ol class="learn-todo-list">
+        {% for t in todo %}<li><a href="/learn/{{ t.slug }}/edit">{{ t.display_name }}</a> <span class="d-src-date">{{ t.slug }} · {{ '{:,}'.format(counts.get(t.id, 0)) }} {{ 'airframe' if counts.get(t.id, 0) == 1 else 'airframes' }}</span></li>{% endfor %}
+    </ol>
+</section>
+{% endif %}
+{% endblock %}

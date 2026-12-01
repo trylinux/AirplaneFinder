@@ -25,6 +25,13 @@ def safe_http_url(value):
     return value
 
 
+# Fields whose API shape is not their column shape: the handler accepts more
+# than text and normalises it, then checks the stored length itself.
+# AircraftFact.designations takes "Harrier, AV-8" or ["Harrier", "AV-8"]
+# and is stored comma-joined (see _validate_fact_payload in app.py).
+API_SHAPED_FIELDS = {"aircraft_facts": {"designations"}}
+
+
 def model_text_errors(data, model):
     """Validate supplied text against ORM column lengths before DB writes.
 
@@ -33,8 +40,9 @@ def model_text_errors(data, model):
     """
     from sqlalchemy import String, Text
     errors = []
+    skip = API_SHAPED_FIELDS.get(model.__tablename__, set())
     for column in model.__table__.columns:
-        if column.name not in data or not isinstance(column.type, String):
+        if column.name not in data or not isinstance(column.type, String) or column.name in skip:
             continue
         value = data[column.name]
         if value is None:

@@ -1,0 +1,33 @@
+{
+ "slug": "lysander",
+ "pages": [
+  {
+   "url": "https://pimaair.org/museum-aircraft/westland-lysander-mk-iii/",
+   "loaded": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Westland_Lysander",
+   "loaded": true
+  },
+  {
+   "url": "https://www.airandspace.si.edu/collection-objects/westland-lysander-iiia/nasm_A19810004000",
+   "loaded": true
+  },
+  {
+   "url": "https://collections.rafmuseum.org.uk/collection/object/object-1777",
+   "loaded": true
+  }
+ ],
+ "type_findings": [],
+ "profile_findings": [
+  {
+   "verdict": "OVERSTATED",
+   "where": "summary",
+   "sentence": "Pastures and clearings were the kind of ground the Lysander was designed to use from the start [1].",
+   "problem": "Smithsonian says only what it could do, not what it was designed for: 'The Lysander could operate comfortably from pastures, fields, and even clearings in the forest.' Design intent 'from the start' is not on the page. https://www.airandspace.si.edu/collection-objects/westland-lysander-iiia/nasm_A19810004000",
+   "fix": "The Lysander could operate comfortably from pastures, fields and even forest clearings [1]."
+  }
+ ],
+ "supported_count": 31,
+ "notes": "Specs (Pima, Mk III, Mercury XX; identical to Wikipedia's block from Westland Aircraft since 1915): 30 ft 6 in = 9.30 m, 50 ft = 15.24 m, 14 ft 6 in = 4.42 m, 212 mph = 341.2 km/h, 600 mi = 965.6 km, 21,500 ft = 6,553 m: all correct and one coherent set. First flight 15 June 1936 and service June 1938 match Pima (1936/1938) and Wikipedia. 1,786 including 225 licence-built by National Steel Car at Malton, Ontario: Wikipedia; description says so. retired_year absent: acceptable (Wikipedia infobox gives Portugal 1952 as last; if a value is ever added it must be 1952, not an RAF date). Every description sentence confirmed on Wikipedia (A.39/34 to replace the Hector, Davenport under Petter, 175/118, 138 and 161 Sqns, Egyptian use 1947 to 1949, reverse taper giving gull-wing look, slats and slotted flaps, 65 mph stall, spats with stub-wing fittings, matt black and belly tank). Profile: A.39/34 two-seat, 169 ordered, seven squadrons in Sept 1939, SOE 'formed three squadrons' all word for word on Smithsonian [1]; 118 of 175, full-moon week, 101 in and 128 out on Wikipedia [2]; RAF Museum [3]: Mk IIIs modified for SD were 'painted matte black overall'."
+}

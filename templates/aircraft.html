@@ -23,6 +23,12 @@
     <a href="/types" class="chip-label" style="margin-left:auto;color:var(--signal-text)">Browse by type →</a>
 </div>
 
+<p class="filter-chips" id="designation-filter" hidden>
+    <span class="chip-label">Showing only</span>
+    <strong id="designation-filter-label"></strong>
+    <button class="chip" type="button" id="designation-filter-clear">Show all aircraft ×</button>
+</p>
+
 <div id="aircraft-results" class="results-container"></div>
 
 {% endblock %}
@@ -38,6 +44,7 @@ $(function() {
         var q = $('#aircraft-search').val().trim();
         currentPage = page || 1;
         var params = {q: q, page: currentPage};
+        if (designation) params.designation = designation;
         if (sortState.sort_by) {
             params.sort_by  = sortState.sort_by;
             params.sort_dir = sortState.sort_dir;
@@ -57,6 +64,19 @@ $(function() {
 
     var initialParams = new URLSearchParams(window.location.search);
     if (initialParams.get('q')) $('#aircraft-search').val(initialParams.get('q'));
+    // ?designation= is an exact type filter (from a fact or Learn link). It
+    // narrows the list until cleared; the text box still searches within it.
+    var designation = (initialParams.get('designation') || '').trim();
+    if (designation) {
+        $('#designation-filter-label').text(designation);
+        $('#designation-filter').prop('hidden', false);
+    }
+    $('#designation-filter-clear').on('click', function () {
+        designation = '';
+        $('#designation-filter').prop('hidden', true);
+        history.replaceState(null, '', window.location.pathname);
+        searchAircraft(1);
+    });
     searchAircraft(1);
 
     $('#aircraft-search-btn').on('click', function() { searchAircraft(1); });

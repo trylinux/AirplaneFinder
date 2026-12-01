@@ -46,7 +46,7 @@
 
 <div class="split" style="margin-top:72px">
   <section class="main">
-    <div class="section-head"><h2>About the {{ t.designation }}</h2></div>
+    <div class="section-head"><h2>About the {{ t.designation }}</h2>{% if published_history(t) %}<a href="/learn/{{ t.slug }}">Read the full profile →</a>{% elif current_user.is_authenticated and current_user.is_manager %}<a href="/learn/{{ t.slug }}/edit">Write a profile →</a>{% endif %}</div>
     <div style="margin-top:16px">
     {% for para in t.description.split('\n\n') if para.strip() %}
     <p class="d-prose">{{ para.strip() }}</p>
