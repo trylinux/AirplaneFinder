@@ -166,9 +166,9 @@ CONFIRMED = [
     ("CF-101",   "", "F-101",  "", "Canada's F-101B/F Voodoo"),
     ("RF-101",   "", "F-101",  "", "the reconnaissance Voodoo"),
     ("TF-102",   "", "F-102",  "", "the two-seat Delta Dagger trainer"),
-    ("F8U",      "", "F-8",    "Vought", "the Crusader's pre-1962 Navy designation"),
-    # LTV is Vought after the 1961 merger; one row spells it that way.
-    ("F-8",      "LTV", "F-8", "Vought", "LTV-built Crusader"),
+    ("F8U",      "", "F-8",    "Vought|LTV", "the Crusader's pre-1962 Navy designation"),
+    # LTV-built Crusaders are reached by the type's own scope, "Vought|LTV".
+    # An alias cannot do it: it must also satisfy the target's scope.
     # The Invader was the B-26 from 1948 to 1966. Scoped to Douglas: the
     # Martin B-26 Marauder is a different aircraft (6 rows).
     ("B-26",     "Douglas", "A-26", "", "the Invader's 1948-1966 designation"),
