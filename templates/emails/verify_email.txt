@@ -1,0 +1,7 @@
+Hello {{ user.username }},
+
+Confirm this address to finish creating your airplane.museum account:
+
+{{ verification_url }}
+
+The link expires in {{ expires_in }}. If you did not sign up, ignore this message and nothing will happen.

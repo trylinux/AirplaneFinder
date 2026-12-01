@@ -12,11 +12,13 @@ Features:
 """
 
 import csv
+import hashlib
 import hmac
 import io
 import json
 import re
 import secrets
+from itsdangerous import BadSignature, SignatureExpired, URLSafeTimedSerializer
 from datetime import datetime, timedelta, timezone
 from functools import wraps
 from urllib.parse import urlparse, urljoin, urlencode
@@ -50,6 +52,7 @@ from models import (
     join_designation, split_designations,
 )
 from geocoder import resolve_location
+from email_service import EmailDeliveryError, email_is_configured, send_transactional_email
 from config import Config
 from logger import auth_log, change_log, access_log
 from validation import safe_http_url, model_text_errors, alias_errors
@@ -239,7 +242,8 @@ def _log_response(response):
 # timed out — otherwise we can't render the login page or process the logout.
 _TIMEOUT_EXEMPT_ENDPOINTS = {
     "login_page", "logout", "register_page", "static",
-    "desktop_only_page",
+    "desktop_only_page", "verify_email", "resend_verification",
+    "forgot_password", "reset_password",
 }
 
 
@@ -371,6 +375,118 @@ def _validate_password_strength(password):
 
 
 # ══════════════════════════════════════════════
+# Account email: verification and password reset
+# ══════════════════════════════════════════════
+#
+# Links carry a signed, timed token (itsdangerous, keyed on SECRET_KEY).
+# A verification token names the user and the address it was sent to, so
+# it dies if the address changes; a reset token also carries a marker of
+# the current password hash, so it is single-use: the reset changes the
+# hash and every earlier link for that account stops working.
+
+_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+_VERIFY_EMAIL_SALT = "airplane-museum-email-verification-v1"
+_RESET_TOKEN_SALT = "airplane-museum-password-reset-v1"
+# Pages whose URL can carry a token: kept out of caches and Referer headers.
+_TOKEN_PAGE_ENDPOINTS = {"forgot_password", "reset_password", "verify_email",
+                         "resend_verification"}
+
+
+def _normalize_email(value):
+    """A stable lower-case address, or None when it is not one."""
+    if not isinstance(value, str):
+        return None
+    address = value.strip().lower()
+    if not address or len(address) > 200 or not _EMAIL_RE.fullmatch(address):
+        return None
+    return address
+
+
+def _email_serializer():
+    return URLSafeTimedSerializer(current_app.config["SECRET_KEY"])
+
+
+def _password_marker(user):
+    """Not secret: changes whenever the password does."""
+    return hashlib.sha256(user.password_hash.encode("utf-8")).hexdigest()
+
+
+def _make_email_token(user, purpose):
+    payload = {"user_id": user.id, "email": user.email}
+    if purpose == "verify":
+        salt = _VERIFY_EMAIL_SALT
+    elif purpose == "reset":
+        salt = _RESET_TOKEN_SALT
+        payload["password"] = _password_marker(user)
+    else:  # pragma: no cover - programming error
+        raise ValueError("Unknown email-token purpose.")
+    return _email_serializer().dumps(payload, salt=salt)
+
+
+def _load_email_token(token, purpose):
+    if not isinstance(token, str) or not token or len(token) > 1000:
+        return None
+    if purpose == "verify":
+        salt, max_age = _VERIFY_EMAIL_SALT, Config.EMAIL_VERIFY_MAX_AGE
+    elif purpose == "reset":
+        salt, max_age = _RESET_TOKEN_SALT, Config.PASSWORD_RESET_MAX_AGE
+    else:  # pragma: no cover - programming error
+        return None
+    try:
+        payload = _email_serializer().loads(token, salt=salt, max_age=max_age)
+        user_id = int(payload["user_id"])
+        email = str(payload["email"])
+    except (BadSignature, SignatureExpired, KeyError, TypeError, ValueError):
+        return None
+    user = db.session.get(User, user_id)
+    if not user or not user.is_active or not user.email \
+            or not secrets.compare_digest(user.email, email):
+        return None
+    if purpose == "reset":
+        marker = str(payload.get("password", ""))
+        if not secrets.compare_digest(_password_marker(user), marker):
+            return None
+    return user
+
+
+def _public_email_url(endpoint, **values):
+    # PUBLIC_BASE_URL, never the request's Host header: a forged Host would
+    # otherwise put an attacker's domain into a password-reset link.
+    return f"{Config.PUBLIC_BASE_URL}{url_for(endpoint, _external=False, **values)}"
+
+
+def _duration_label(seconds):
+    if seconds % 3600 == 0:
+        hours = seconds // 3600
+        return f"{hours} hour" + ("" if hours == 1 else "s")
+    minutes = max(1, seconds // 60)
+    return f"{minutes} minute" + ("" if minutes == 1 else "s")
+
+
+def _send_account_email(user, purpose):
+    if purpose == "verify":
+        link = _public_email_url("verify_email", token=_make_email_token(user, "verify"))
+        context = {"user": user, "verification_url": link,
+                   "expires_in": _duration_label(Config.EMAIL_VERIFY_MAX_AGE)}
+        subject, template, tag = ("Confirm your email for airplane.museum", "verify_email",
+                                  "email-verification")
+    else:
+        link = _public_email_url("reset_password", token=_make_email_token(user, "reset"))
+        context = {"user": user, "reset_url": link,
+                   "expires_in": _duration_label(Config.PASSWORD_RESET_MAX_AGE)}
+        subject, template, tag = ("Reset your airplane.museum password", "reset_password",
+                                  "password-reset")
+    message_id = send_transactional_email(
+        to_email=user.email, to_name=user.username, subject=subject,
+        html_content=render_template(f"emails/{template}.html", **context),
+        text_content=render_template(f"emails/{template}.txt", **context),
+        tag=tag,
+    )
+    auth_log.info(f"EMAIL_SENT purpose={purpose} user={user.username} message_id={message_id}")
+
+
+
+# ══════════════════════════════════════════════
 # Security headers + safe-redirect helper
 # ══════════════════════════════════════════════
 
@@ -492,6 +608,12 @@ def _add_security_headers(response):
     All gated by SECURITY_HEADERS_ENABLED so local HTTP dev isn't disrupted
     (HSTS over HTTP is wasted; some browsers also bicker about it).
     """
+    if request.endpoint in _TOKEN_PAGE_ENDPOINTS:
+        # Tokens can arrive in the query string: keep them out of caches and
+        # out of the Referer of anything the page links to.
+        response.headers["Cache-Control"] = "private, no-store"
+        response.headers["Referrer-Policy"] = "no-referrer"
+
     if not Config.SECURITY_HEADERS_ENABLED:
         return response
 
@@ -602,7 +724,8 @@ def _detect_mobile():
 @app.context_processor
 def _inject_mobile_flag():
     """Make ``is_mobile`` available inside every Jinja template."""
-    return {"is_mobile": getattr(g, "is_mobile", False)}
+    return {"is_mobile": getattr(g, "is_mobile", False),
+            "account_email_enabled": email_is_configured()}
 
 
 def mobile_render(name, **context):
@@ -1187,6 +1310,13 @@ def login_page():
             return mobile_render("login.html")
 
         if user and user.check_password(password) and user.is_active:
+            if user.email_verification_required:
+                # Only reached with the right password, so it tells a
+                # guesser nothing they could not already sign in with.
+                auth_log.info(f"LOGIN_BLOCKED_UNVERIFIED user={username} ip={client_ip}")
+                flash("Confirm your email before signing in. The link is in the message "
+                      "we sent; you can ask for another below.", "warning")
+                return mobile_render("login.html")
             user.last_login = datetime.now(timezone.utc)
             # remote_addr, never X-Forwarded-For read by hand: the header is
             # whatever the client chose to send. Behind nginx, remote_addr is
@@ -1284,39 +1414,161 @@ def register_page():
 
     if request.method == "POST":
         username = request.form.get("username", "").strip()
-        email = request.form.get("email", "").strip() or None
+        raw_email = request.form.get("email", "").strip()
+        email = _normalize_email(raw_email) if raw_email else None
         password = request.form.get("password", "")
         password2 = request.form.get("password2", "")
+        verify = email_is_configured()
 
         password_error = _validate_password_strength(password) if password else None
         if not username or not password:
             flash("Username and password are required.", "error")
-        elif len(username) > 80 or (email and len(email) > 200) or any(ord(c) < 32 for c in username):
-            flash("Username or email is invalid or too long.", "error")
+        elif len(username) > 80 or any(ord(c) < 32 for c in username):
+            flash("Username is invalid or too long.", "error")
+        elif verify and not raw_email:
+            flash("An email address is required so you can confirm your account.", "error")
+        elif raw_email and not email:
+            flash("Enter a valid email address.", "error")
         elif password != password2:
             flash("Passwords do not match.", "error")
         elif password_error:
             flash(password_error, "error")
         elif User.query.filter_by(username=username).first():
             flash("Username already taken.", "error")
+        elif email and User.query.filter(func.lower(User.email) == email).first():
+            flash("An account with that email already exists.", "error")
         else:
             # Administrator bootstrap is an explicit local operation (README).
             role = "viewer"
-            user = User(username=username, email=email, role=role)
+            user = User(username=username, email=email, role=role,
+                        email_verification_required=verify)
             user.set_password(password)
             db.session.add(user)
-            db.session.commit()
+            try:
+                db.session.commit()
+            except IntegrityError:
+                db.session.rollback()
+                flash("That username or email is already registered.", "error")
+                return mobile_render("register.html")
+            auth_log.info(f"REGISTER user={username} role={role} ip={request.remote_addr}")
+            if verify:
+                try:
+                    _send_account_email(user, "verify")
+                    flash("Account created. Check your email for a link to confirm it, "
+                          "then sign in.", "success")
+                except EmailDeliveryError as exc:
+                    auth_log.error(f"EMAIL_VERIFY_FAILED user={username} error={exc}")
+                    flash("Account created, but the confirmation email could not be sent. "
+                          "Ask for another from the sign-in page in a few minutes.", "warning")
+                return redirect(url_for("login_page"))
+            # Email not configured: sign the new account straight in, as before.
             session.clear()
             login_user(user)
             session.permanent = True
             now_iso = datetime.now(timezone.utc).isoformat()
             session["login_time"] = now_iso
             session["last_activity"] = now_iso
-            auth_log.info(f"REGISTER user={username} role={role} ip={request.remote_addr}")
             flash("Account created!", "success")
             return redirect(url_for("admin_page"))
 
     return mobile_render("register.html")
+
+
+@app.route("/verify-email", methods=["GET", "POST"])
+@limiter.limit("10 per hour")
+def verify_email():
+    token = request.values.get("token", "")
+    user = _load_email_token(token, "verify")
+    if not user:
+        flash("That confirmation link is invalid or has expired.", "error")
+        return redirect(url_for("resend_verification"))
+    # GET only shows a button. Mail scanners follow links, so the account
+    # changes state only when a person submits the form.
+    if request.method == "POST":
+        if user.email_verification_required or user.email_verified_at is None:
+            user.email_verified_at = datetime.now(timezone.utc)
+            user.email_verification_required = False
+            db.session.commit()
+            auth_log.info(f"EMAIL_VERIFIED user={user.username} ip={request.remote_addr}")
+        flash("Email confirmed. You can sign in now.", "success")
+        return redirect(url_for("login_page"))
+    return mobile_render("verify_email.html", token=token, email=user.email)
+
+
+def _email_form_key():
+    return (request.form.get("email") or "").strip().lower()[:200] or get_remote_address()
+
+
+@app.route("/resend-verification", methods=["GET", "POST"])
+@limiter.limit("5 per hour", methods=["POST"])
+@limiter.limit("3 per hour", key_func=_email_form_key, methods=["POST"])
+def resend_verification():
+    if request.method == "POST":
+        email = _normalize_email(request.form.get("email", ""))
+        user = User.query.filter(func.lower(User.email) == email).first() if email else None
+        if email_is_configured() and user and user.is_active and user.email_verification_required:
+            try:
+                _send_account_email(user, "verify")
+            except EmailDeliveryError as exc:
+                auth_log.error(f"EMAIL_VERIFY_RESEND_FAILED user={user.username} error={exc}")
+        # Same answer whether or not the address exists.
+        flash("If that address belongs to an account waiting for confirmation, "
+              "a new link is on its way.", "info")
+        return redirect(url_for("login_page"))
+    return mobile_render("resend_verification.html")
+
+
+@app.route("/forgot-password", methods=["GET", "POST"])
+@limiter.limit("5 per hour", methods=["POST"])
+@limiter.limit("3 per hour", key_func=_email_form_key, methods=["POST"])
+def forgot_password():
+    if request.method == "POST":
+        email = _normalize_email(request.form.get("email", ""))
+        user = User.query.filter(func.lower(User.email) == email).first() if email else None
+        if email_is_configured() and user and user.is_active:
+            try:
+                _send_account_email(user, "reset")
+            except EmailDeliveryError as exc:
+                auth_log.error(f"PASSWORD_RESET_EMAIL_FAILED user={user.username} error={exc}")
+        flash("If an account uses that address, a password-reset link is on its way.", "info")
+        return redirect(url_for("login_page"))
+    return mobile_render("forgot_password.html")
+
+
+@app.route("/reset-password", methods=["GET", "POST"])
+@limiter.limit("10 per hour")
+def reset_password():
+    token = request.values.get("token", "")
+    user = _load_email_token(token, "reset")
+    if not user:
+        flash("That password-reset link is invalid, already used, or expired.", "error")
+        return redirect(url_for("forgot_password"))
+    if request.method == "POST":
+        password = request.form.get("password", "")
+        password2 = request.form.get("password2", "")
+        error = _validate_password_strength(password)
+        if password != password2:
+            flash("Passwords do not match.", "error")
+        elif error:
+            flash(error, "error")
+        else:
+            user.set_password(password)
+            user.reset_failed_logins()
+            # Ends every existing session of this account, as an admin
+            # password change does (load_user checks session_token).
+            user.rotate_session_token()
+            # Receiving the link proves the address, so an unconfirmed
+            # account is confirmed by a completed reset.
+            if user.email_verified_at is None:
+                user.email_verified_at = datetime.now(timezone.utc)
+                user.email_verification_required = False
+            db.session.commit()
+            if current_user.is_authenticated:
+                _full_logout()
+            auth_log.info(f"PASSWORD_RESET_COMPLETE user={user.username} ip={request.remote_addr}")
+            flash("Password updated. Sign in with your new password.", "success")
+            return redirect(url_for("login_page"))
+    return mobile_render("reset_password.html", token=token)
 
 
 # ══════════════════════════════════════════════
@@ -4507,8 +4759,11 @@ def api_create_user():
         return jsonify(error='Invalid user fields.', errors=errors), 400
     username = (data.get("username") or "").strip()
     password = data.get("password") or ""
-    email = (data.get("email") or "").strip() or None
+    raw_email = (data.get("email") or "").strip()
+    email = _normalize_email(raw_email) if raw_email else None
     role = data.get("role", "viewer")
+    if raw_email and not email:
+        return jsonify({"error": "Enter a valid email address."}), 400
 
     if not username or not password:
         return jsonify({"error": "username and password are required."}), 400
@@ -4519,6 +4774,8 @@ def api_create_user():
         return jsonify({"error": pw_error}), 400
     if User.query.filter_by(username=username).first():
         return jsonify({"error": "Username already taken."}), 409
+    if email and User.query.filter(func.lower(User.email) == email).first():
+        return jsonify({"error": "Email already registered."}), 409
 
     user = User(username=username, email=email, role=role)
     user.set_password(password)
@@ -4588,7 +4845,17 @@ def api_update_user(user_id):
 
     revoke_sessions = False
     if "email" in data:
-        user.email = data["email"] or None
+        raw_email = (data["email"] or "").strip()
+        email = _normalize_email(raw_email) if raw_email else None
+        if raw_email and not email:
+            return jsonify({"error": "Enter a valid email address."}), 400
+        if email and User.query.filter(func.lower(User.email) == email,
+                                       User.id != user.id).first():
+            return jsonify({"error": "Email already registered."}), 409
+        if user.email != email:
+            user.email = email
+            # A new address is unconfirmed; existing links to the old one die.
+            user.email_verified_at = None
     if new_role is not None and new_role != user.role:
         user.role = new_role
         revoke_sessions = True
