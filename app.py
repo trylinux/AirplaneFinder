@@ -65,6 +65,19 @@ import citations as cite
 # App factory
 # ══════════════════════════════════════════════
 
+def _api_prefers_json():
+    accepts = request.accept_mimetypes
+    return (request.path.startswith("/api/v1/")
+            and accepts["application/json"] > accepts["text/html"])
+
+
+class _ApiAwareLoginManager(LoginManager):
+    def unauthorized(self):
+        if _api_prefers_json():
+            return jsonify({"error": "Sign in to access this endpoint."}), 401
+        return super().unauthorized()
+
+
 class _BearerAwareCSRF(CSRFProtect):
     """CSRF protection that skips validation for requests authenticated via
     Authorization: Bearer header.
@@ -135,7 +148,7 @@ def create_app():
     def _handle_csrf_error(e):
         return jsonify({"error": "CSRF validation failed. Reload the page and try again."}), 400
 
-    login_manager = LoginManager()
+    login_manager = _ApiAwareLoginManager()
     login_manager.login_view = "login_page"
     login_manager.login_message_category = "warning"
     login_manager.init_app(app)
@@ -281,6 +294,15 @@ def _full_logout():
         session["_remember_seconds"] = remember_seconds
 
 
+def _expired_session_response(message):
+    if _api_prefers_json():
+        # The session has been cleared. Let the endpoint enforce its own
+        # access policy, including allowing public reads.
+        return None
+    flash(message, "warning")
+    return redirect(url_for("login_page"))
+
+
 @app.before_request
 def _enforce_session_timeout():
     """Log out an authenticated user whose session is idle or too old.
@@ -288,9 +310,8 @@ def _enforce_session_timeout():
     Called on every request. Two conditions can trigger logout:
       - Idle:     more than ``role idle timeout`` since the last activity.
       - Absolute: more than SESSION_ABSOLUTE_TIMEOUT since login_time.
-    Either condition flashes a message and redirects to /login. We update
-    last_activity at the END of this hook so each request resets the idle
-    timer (even unauthenticated ones — harmless).
+    Browser requests redirect to /login with a message. API clients that
+    prefer JSON continue with the expired session cleared.
     """
     # Skip for endpoints that need to work even when the session just expired
     # (login page, logout endpoint, static files, the desktop-only page).
@@ -322,8 +343,7 @@ def _enforce_session_timeout():
         username = current_user.username
         _full_logout()
         auth_log.info(f"SESSION_NO_CLOCK user={username} ip={request.remote_addr}")
-        flash("Your session has expired. Please sign in again.", "warning")
-        return redirect(url_for("login_page"))
+        return _expired_session_response("Your session has expired. Please sign in again.")
 
     login_time = datetime.fromisoformat(login_time_iso)
     last_activity = datetime.fromisoformat(last_activity_iso)
@@ -333,8 +353,7 @@ def _enforce_session_timeout():
         username = current_user.username
         _full_logout()
         auth_log.info(f"SESSION_TIMEOUT_ABSOLUTE user={username} ip={request.remote_addr}")
-        flash("Your session has expired. Please sign in again.", "warning")
-        return redirect(url_for("login_page"))
+        return _expired_session_response("Your session has expired. Please sign in again.")
 
     # Idle timeout: per-role.
     idle_limit = _idle_timeout_for(current_user)
@@ -342,8 +361,7 @@ def _enforce_session_timeout():
         username = current_user.username
         _full_logout()
         auth_log.info(f"SESSION_TIMEOUT_IDLE user={username} ip={request.remote_addr}")
-        flash("You have been signed out due to inactivity.", "warning")
-        return redirect(url_for("login_page"))
+        return _expired_session_response("You have been signed out due to inactivity.")
 
     # Activity recorded — bump the idle clock.
     session["last_activity"] = now.isoformat()
@@ -2901,7 +2919,10 @@ def _bulk_import_request_payload():
             fmt = "json"
         else:
             fmt = "csv"
-        dry_run = request.form.get("dry_run", "").lower() in ("1", "true", "yes", "on")
+        dry_run_value = request.form.get("dry_run", "").lower()
+        dry_run = dry_run_value in ("1", "true", "yes", "on")
+        if not dry_run and dry_run_value not in ("", "0", "false", "no", "off"):
+            raise ValueError("dry_run must be a boolean form value.")
         raw = f.read().decode("utf-8")
     else:
         # 2. JSON body: {"format": "csv"|"json", "data": "...", "dry_run": bool}
@@ -2924,6 +2945,17 @@ def _bulk_import_request_payload():
     return raw, fmt, dry_run
 
 
+def _bulk_import_response(report):
+    # Existing v1 clients read row errors from a 200 response.
+    if report["errors"]:
+        outcome = "rejected"
+    elif report["dry_run"]:
+        outcome = "preview"
+    else:
+        outcome = "applied"
+    return jsonify(**report, outcome=outcome)
+
+
 @app.route("/api/v1/aircraft/bulk_import", methods=["POST"])
 @api_auth_required("admin")
 @limiter.limit(lambda: Config.BULK_IMPORT_RATE_LIMIT)
@@ -2943,7 +2975,7 @@ def api_bulk_import_aircraft():
         f"skipped={report['skipped']} errors={len(report['errors'])} "
         f"dry_run={dry_run} by={user.username}"
     )
-    return jsonify(report)
+    return _bulk_import_response(report)
 
 
 @app.route("/api/v1/museums/bulk_import", methods=["POST"])
@@ -2964,7 +2996,7 @@ def api_bulk_import_museums():
         f"BULK_IMPORT_MUSEUMS created={report['created']} skipped={report['skipped']} "
         f"errors={len(report['errors'])} dry_run={dry_run} by={user.username}"
     )
-    return jsonify(report)
+    return _bulk_import_response(report)
 
 
 # ── Aircraft CRUD ──
@@ -3495,6 +3527,9 @@ def api_update_exhibit(link_id):
         return jsonify({"error": "You do not have access to this museum."}), 403
 
     data = request.get_json() or {}
+    for field in ("aircraft_id", "museum_id"):
+        if field in data and _coerce_int(data[field], field, []) != getattr(link, field):
+            return jsonify({"error": f"{field} cannot change on an existing exhibit."}), 400
     if "display_status" in data and (not isinstance(data["display_status"], str) or data["display_status"] not in _DISPLAY_STATUS_VALUES):
         return jsonify({
             "error": "Invalid display_status",
@@ -4392,7 +4427,10 @@ def api_museum_sources(museum_id):
 @api_auth_required("readwrite")
 def api_put_museum_sources(museum_id):
     """Replace this museum's citations with the list sent."""
-    return _put_citations(Museum.query.get_or_404(museum_id), "museum")
+    museum = Museum.query.get_or_404(museum_id)
+    if not _get_effective_user().can_access_museum(museum):
+        return jsonify({"error": "You do not have access to this museum."}), 403
+    return _put_citations(museum, "museum")
 
 
 @app.route("/api/v1/sources/bulk_cite", methods=["POST"])
@@ -4409,31 +4447,45 @@ def api_bulk_cite():
     caller fixes the batch and resends. Records not named are untouched.
     """
     data = request.get_json(silent=True) or {}
-    groups = {"aircraft": (Aircraft, data.get("aircraft") or {}),
-              "museums": (Museum, data.get("museums") or {})}
-    total = sum(len(v) for _, v in groups.values())
+    dry_run = data.get("dry_run", False)
+    if not isinstance(dry_run, bool):
+        return jsonify({"error": "dry_run must be a JSON boolean."}), 400
+    groups = {"aircraft": (Aircraft, data.get("aircraft", {})),
+              "museums": (Museum, data.get("museums", {}))}
+    errors = [
+        {"group": group, "errors": ["must be an object keyed by id."]}
+        for group, (_, payload) in groups.items()
+        if not isinstance(payload, dict)
+    ]
+    if errors:
+        return jsonify({"error": "Invalid batch; nothing written.", "errors": errors}), 400
+    total = sum(len(payload) for _, payload in groups.values())
     if not total:
         return jsonify({"error": "Nothing to cite."}), 400
     if total > _BULK_CITE_MAX_RECORDS:
         return jsonify({"error": f"At most {_BULK_CITE_MAX_RECORDS} records per call."}), 400
     resolver = cite.SourceResolver()
-    errors, plan = [], []
+    plan = []
     for group, (model, payload) in groups.items():
-        if not isinstance(payload, dict):
-            errors.append({"group": group, "errors": ["must be an object keyed by id."]})
-            continue
-        ids = []
-        for raw_id in payload:
-            try:
-                ids.append(int(raw_id))
-            except (TypeError, ValueError):
-                errors.append({"group": group, "id": raw_id, "errors": ["id must be an integer."]})
-        found = {r.id: r for r in model.query.filter(model.id.in_(ids)).all()} if ids else {}
+        items_by_id = {}
         for raw_id, items in payload.items():
             try:
                 rid = int(raw_id)
-            except (TypeError, ValueError):
+            except ValueError:
+                rid = 0
+            if not 0 < rid <= 2_147_483_647:
+                errors.append({"group": group, "id": raw_id,
+                               "errors": ["id must be a positive 32-bit integer."]})
                 continue
+            if rid in items_by_id:
+                errors.append({"group": group, "id": rid,
+                               "errors": ["duplicate record id."]})
+                continue
+            items_by_id[rid] = items
+        if not items_by_id:
+            continue
+        found = {r.id: r for r in model.query.filter(model.id.in_(list(items_by_id)))}
+        for rid, items in items_by_id.items():
             if rid not in found:
                 errors.append({"group": group, "id": rid, "errors": ["no such record."]})
                 continue
@@ -4445,7 +4497,7 @@ def api_bulk_cite():
     if errors:
         return jsonify({"error": "Invalid batch; nothing written.", "errors": errors}), 400
     n = sum(len(rows) for _, rows in plan)
-    if data.get("dry_run"):
+    if dry_run:
         return jsonify({"dry_run": True, "records": len(plan), "citations": n})
     for record, rows in plan:
         cite.replace_citations(record, rows)

@@ -189,6 +189,9 @@ by both the key permission and its owner's **current** role and scope. Disabling
 a user disables their keys; lowering a role also lowers access through old keys.
 A supplied invalid Authorization header does not fall back to a logged-in session.
 User and key management endpoints require sessions rather than Bearer auth.
+Send `Accept: application/json` to receive JSON `401` responses when a session
+is missing or expired. Clients that prefer HTML or send no preference still
+receive the sign-in redirect. Public JSON reads can continue after session expiry.
 
 Create/revoke your keys at `/account` or `/admin/api-keys`. Raw keys are returned
 only at creation. `POST /api/v1/keys` and `/api/v1/users/{id}/keys` support `expires_in_days`
@@ -284,6 +287,17 @@ include designation, names, manufacturer, type, class, role, year, and ID.
 Send JSON objects for API writes. `is_active` and `dry_run` are JSON booleans,
 not strings. Legacy `/api/...` aliases remain for older clients and templates;
 new clients should use `/api/v1/...`.
+
+- Museum citation replacement uses the same museum/country assignment rules as
+  museum edits. Aircraft citation replacement remains a shared catalog operation.
+- Exhibit updates edit `display_status` and `notes`. The aircraft and museum IDs
+  identify the link and must match it if included in the request.
+- A processed aircraft or museum import returns the existing report with HTTP
+  `200` and an `outcome` of `preview`, `applied`, or `rejected`. A rejected
+  batch includes row errors and commits no records.
+- Treat a timed-out create or import as an unknown outcome. Check the catalog
+  before retrying. Duplicate detection uses record identity when available, so
+  a repeated request can create a second record when identity is unknown.
 
 ## Museum fields
 

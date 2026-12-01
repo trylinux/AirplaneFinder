@@ -12,6 +12,29 @@ from datetime import datetime, timedelta, timezone
 import pytest
 
 
+@pytest.mark.parametrize("path", ["/api/v1/keys", "/api/v1/users"])
+def test_session_api_can_request_json_auth_errors(client, path):
+    response = client.get(path, headers={"Accept": "application/json"})
+    assert response.status_code == 401
+    assert response.json["error"]
+
+    legacy = client.get(path)
+    assert legacy.status_code == 302
+    assert "/login" in legacy.location
+
+
+def test_expired_session_can_read_public_json(admin_client):
+    with admin_client.session_transaction() as session:
+        session["last_activity"] = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+    headers = {"Accept": "application/json"}
+
+    response = admin_client.get("/api/v1/stats", headers=headers)
+
+    assert response.status_code == 200
+    assert "aircraft_count" in response.json
+    assert admin_client.get("/api/v1/keys", headers=headers).status_code == 401
+
+
 # ─────────────────────────────────────────────────────────────────────
 # Login / logout
 # ─────────────────────────────────────────────────────────────────────

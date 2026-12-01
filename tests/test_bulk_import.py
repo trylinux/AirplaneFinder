@@ -12,6 +12,36 @@ import json
 import pytest
 
 
+@pytest.mark.parametrize(("resource", "row"), [
+    ("aircraft", {"manufacturer": "Lockheed", "model": "C-130"}),
+    ("museums", {"name": "Test Museum", "city": "Dayton", "country": "United States",
+                 "region": "North America"}),
+])
+@pytest.mark.parametrize("outcome", ["preview", "applied", "rejected"])
+def test_bulk_import_reports_outcome_without_changing_status(admin_client, resource, row, outcome):
+    response = admin_client.post(f"/api/v1/{resource}/bulk_import", json={
+        "format": "json",
+        "data": json.dumps([{} if outcome == "rejected" else row]),
+        "dry_run": outcome == "preview",
+    })
+    assert response.status_code == 200
+    assert response.json["outcome"] == outcome
+    assert response.json["created"] == (0 if outcome == "rejected" else 1)
+    assert bool(response.json["errors"]) == (outcome == "rejected")
+
+
+def test_multipart_import_rejects_unrecognized_dry_run(admin_client, db_session):
+    from models import Aircraft
+
+    response = admin_client.post("/api/v1/aircraft/bulk_import", data={
+        "file": (io.BytesIO(b"manufacturer,model\nLockheed,C-130\n"), "aircraft.csv"),
+        "dry_run": "treu",
+    })
+    assert response.status_code == 400
+    assert "dry_run" in response.json["error"]
+    assert Aircraft.query.count() == 0
+
+
 # ─────────────────────────────────────────────────────────────────────
 # Aircraft — JSON path
 # ─────────────────────────────────────────────────────────────────────

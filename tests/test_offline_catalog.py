@@ -3,7 +3,7 @@ import hashlib
 import json
 
 from models import AircraftFact, AircraftHistoryEvent, AircraftType
-from offline_catalog import database_snapshot, publish_snapshot
+from offline_catalog import KINDS, database_snapshot, publish_snapshot
 
 
 def test_snapshot_contains_public_relations_not_drafts_or_accounts(client, admin_user,
@@ -56,6 +56,27 @@ def test_new_snapshot_handles_deletions_and_preserves_inflight_version(client, m
     assert client.get('/api/v1/offline/manifest').json['revision'] == second['revision']
     assert client.get(first['download_path']).status_code == 200
     assert json.loads(gzip.decompress(client.get(second['download_path']).data))['aircraft'] == []
+
+
+def test_unchanged_snapshot_keeps_revision_and_timestamp(tmp_path):
+    payload = {kind: [] for kind in KINDS}
+
+    first = publish_snapshot(payload, tmp_path)
+    second = publish_snapshot(payload, tmp_path)
+
+    assert second == first
+    assert len(list(tmp_path.glob('*.json.gz'))) == 1
+
+
+def test_unchanged_snapshot_is_republished_if_file_is_corrupt(tmp_path):
+    payload = {kind: [] for kind in KINDS}
+    first = publish_snapshot(payload, tmp_path)
+    (tmp_path / f"{first['revision']}.json.gz").write_bytes(b'incomplete')
+
+    second = publish_snapshot(payload, tmp_path)
+
+    packed = (tmp_path / f"{second['revision']}.json.gz").read_bytes()
+    assert hashlib.sha256(packed).hexdigest() == second['sha256']
 
 
 def test_unpublished_and_invalid_snapshot_paths(client, tmp_path):

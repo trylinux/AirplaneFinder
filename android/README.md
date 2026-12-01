@@ -62,8 +62,9 @@ It includes repository CSV aircraft/museums and seeded type descriptions. It
 does not invent missing facts/history or infer ambiguous museum links. It may
 include records that later live cleanup merged or corrected.
 
-`scripts/build_android_seed.py` builds this development seed deterministically
-from sorted source files (generation timestamp and resulting revision change).
+`scripts/build_android_seed.py` builds this development seed from sorted source
+files. Publishing identical catalog content to the same directory keeps the
+current revision and generation timestamp while the published file is intact.
 It reports aircraft rows for which it could not resolve a museum unambiguously.
 The seed has a separate catalog namespace so saved itineraries cannot silently
 resolve its IDs against unrelated production IDs.
@@ -91,6 +92,11 @@ The server exposes:
 - `GET /api/v1/offline/manifest`: schema, catalog namespace, generation time,
   revision, compressed/uncompressed sizes, entity counts, and download path.
 - `GET /api/v1/offline/snapshots/<sha256>.json.gz`: immutable, public-only data.
+
+Put optional publication metadata in the manifest. Clients deployed with the
+v1 reader expect the snapshot document's fixed metadata fields and collections.
+Changing that top-level document requires a new schema version and compatible
+readers.
 
 Until deployed and published, the existing website may return 404/503. The app
 reports that state and keeps the bundled catalog. No production deployment or
