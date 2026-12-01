@@ -1,8 +1,9 @@
 # Aircraft Finder for Android
 
 An offline Android companion to the public website. The app uses the website's
-mobile CSS, icons, typography, and Three.js globe in a bundled WebView. Kotlin
-owns the Room database, Android location permissions, saved trips, and WorkManager
+"Hangar" design tokens and typography (`static/css/tokens.css`, `static/fonts`)
+and its Three.js globe in a bundled WebView; `assets/offline.css` lays the app
+out in the same style. Kotlin owns the Room database, Android location permissions, saved trips, and WorkManager
 updates. The Android source belongs in this public repository; signing keys,
 credentials, `local.properties`, and build outputs do not.
 

@@ -42,9 +42,11 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.decorView.setBackgroundColor(Color.rgb(15, 23, 42))
+        // Hangar theme (static/css/tokens.css): the system bars sit on the ink
+        // of the masthead and bottom nav; the page itself is hangar-wall paper.
+        window.decorView.setBackgroundColor(Color.rgb(0x14, 0x1B, 0x24))
         web = WebView(this)
-        web.setBackgroundColor(Color.rgb(15, 23, 42))
+        web.setBackgroundColor(Color.rgb(0xE9, 0xEB, 0xE4))
         val frame = FrameLayout(this)
         frame.addView(web, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
         frame.setOnApplyWindowInsetsListener { view, insets ->
@@ -74,8 +76,13 @@ class MainActivity : ComponentActivity() {
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
             .addPathHandler("/static/", WebViewAssetLoader.PathHandler { path ->
                 try {
-                    val mime = when { path.endsWith(".css") -> "text/css"; path.endsWith(".js") -> "application/javascript"; else -> "application/json" }
-                    WebResourceResponse(mime, "UTF-8", assets.open("static/$path"))
+                    val mime = when {
+                        path.endsWith(".css") -> "text/css"
+                        path.endsWith(".js") -> "application/javascript"
+                        path.endsWith(".woff2") -> "font/woff2"
+                        else -> "application/json"
+                    }
+                    WebResourceResponse(mime, if (mime == "font/woff2") null else "UTF-8", assets.open("static/$path"))
                 } catch (_: Exception) { null }
             }).build()
         web.webViewClient = object : WebViewClientCompat() {

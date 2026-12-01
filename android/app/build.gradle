@@ -36,7 +36,10 @@ tasks.register('prepareSharedAssets', Sync) {
     into layout.buildDirectory.dir('generated/sharedAssets')
     from('../../static') {
         into 'static'
-        include 'css/mobile.css', 'css/mobile-nav.css', 'css/detail.css', 'css/exploration.css'
+        // The website's Hangar design tokens and the self-hosted faces they
+        // name; offline.css builds the app's layout on top of them.
+        include 'css/tokens.css', 'css/mobile-nav.css'
+        include 'fonts/*.woff2', 'fonts/OFL-*.txt'
         include 'data/*.geo.json', 'js/museum-globe.js'
     }
 }
