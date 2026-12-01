@@ -1,0 +1,283 @@
+/* Aircraft Finder (Android) — the "Hangar" theme of airplane.museum, laid
+ * out for a phone.
+ *
+ * Colours and fonts are NOT defined here. tokens.css is copied from the
+ * website at build time (see prepareSharedAssets in app/build.gradle), with
+ * the self-hosted Barlow / Spectral / B612 Mono faces it points at, so the
+ * app cannot drift from the site. This file only lays the app's own markup
+ * out in the site's vocabulary:
+ *
+ *   masthead       — ink band, wordmark with the roundel dot (style.css)
+ *   sections       — a condensed title with a hairline to the edge, no boxes
+ *   primary button — airfield direction sign: black legend on yellow, arrow
+ *   spec plate     — ruled cells, label over value (detail.css .d-fields)
+ *   serials        — B612 Mono, the cockpit face
+ *   bottom nav     — mobile-nav.css, shared with the site's own phone layout
+ *
+ * Like the public site, the app carries no icon font: controls are words.
+ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+body {
+    background: var(--paper); color: var(--ink);
+    font-family: var(--ui); font-size: 16px; line-height: 1.5;
+    min-height: 100vh;
+    padding-bottom: calc(var(--bottomnav-h) + env(safe-area-inset-bottom, 0px) + 24px);
+    -webkit-tap-highlight-color: transparent;
+}
+[hidden] { display: none !important; }
+a { color: var(--ink); text-decoration: none; }
+p a, .prose a, .actions > a:not(.m-btn), .ext { color: var(--magenta); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+strong, b { font-weight: 600; }
+button, input, select { font: inherit; color: inherit; }
+button, a, input, select, label { touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--sign); outline-offset: 2px; box-shadow: 0 0 0 5px var(--ink); }
+::selection { background: var(--zinc); color: var(--ink); }
+.muted { color: var(--ink-2); font-size: 15px; }
+.prose { font-family: var(--serif); font-size: 18px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; }
+
+/* ─── Masthead ─────────────────────────────── */
+.m-topbar {
+    position: sticky; top: 0; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    min-height: 56px; padding: 0 18px;
+    background: var(--ink); color: #D5DAE0;
+}
+.m-brand {
+    display: inline-flex; align-items: center; padding: 12px 0;
+    font-family: var(--display); font-size: 25px; font-weight: 700; letter-spacing: .005em; line-height: 1;
+    color: #fff;
+}
+/* The roundel: yellow disc, ink ring, yellow ring — as the site wordmark. */
+.m-brand span {
+    display: inline-block; width: 8px; height: 8px; margin: 9px 7px 0; border-radius: 50%;
+    background: var(--sign); box-shadow: 0 0 0 2px var(--ink), 0 0 0 3.5px var(--sign);
+}
+.m-topbar-actions { display: flex; gap: 4px; }
+.m-topbar-btn {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 9px;
+    font-family: var(--display); font-size: 17px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase;
+    color: #C9CFD6; border: 2px solid transparent;
+}
+.m-topbar-btn:active { color: #fff; }
+.m-topbar-btn[aria-current="page"] { color: var(--sign); border-color: var(--sign); }
+
+/* ─── Bottom nav (mobile-nav.css), text-only as on the site ─── */
+.m-bottomnav .m-tab span {
+    font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+}
+.m-bottomnav .m-tab.active { box-shadow: inset 0 3px 0 var(--sign); }
+
+/* ─── Page frame ───────────────────────────── */
+.m-main { padding: 22px 18px 0; overflow-x: clip; }
+.d-back {
+    display: inline-flex; align-items: center; min-height: 44px; margin: -8px 0 4px;
+    font-size: 15px; color: var(--ink-2);
+    text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px;
+}
+.m-page-header { margin-bottom: 18px; }
+.m-page-header h1 {
+    font-family: var(--display); font-size: 44px; line-height: .95; font-weight: 600; letter-spacing: -.005em;
+    overflow-wrap: anywhere; text-wrap: balance;
+}
+.m-subtitle { margin-top: 10px; font-family: var(--serif); font-size: 18px; line-height: 1.45; color: #2E3742; }
+
+/* Sections: a condensed title and a hairline running out to the edge,
+   like a legend heading on a chart. */
+.m-card { margin-top: 34px; min-width: 0; overflow-wrap: anywhere; }
+.m-card > h2 {
+    display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px;
+    font-family: var(--display); font-size: 24px; font-weight: 600; line-height: 1.1;
+}
+.m-card > h2::after { content: ""; flex: 1; min-width: 20px; border-bottom: 1px solid var(--ink); transform: translateY(-6px); }
+.m-card > p + p { margin-top: 10px; }
+.m-card h3 { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.15; }
+
+.offline-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--green);
+}
+.offline-badge::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--green); }
+
+/* ─── Figures: a spec plate of ruled cells ─── */
+.m-stats {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 16px; background: var(--paper-2); border: 2px solid var(--ink); overflow: hidden;
+}
+.m-stat { display: block; padding: 10px 14px 12px; min-width: 0; box-shadow: 1px 0 0 var(--ink), 0 1px 0 var(--ink); color: var(--ink); }
+.m-stat-wide { grid-column: 1 / -1; }
+.m-stat:active { background: var(--zinc-wash); }
+.m-stat-num { font-family: var(--display); font-size: 38px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+.m-stat-label { margin-top: 4px; font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.m-stat-wide .m-stat-label { color: var(--magenta); }
+
+.specs {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 14px 0 4px; background: var(--paper-2); border: 2px solid var(--ink); overflow: hidden;
+}
+.specs > div { padding: 8px 12px 10px; min-width: 0; box-shadow: 1px 0 0 var(--ink), 0 1px 0 var(--ink); }
+.specs dt { font-family: var(--display); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.specs dd { margin-top: 1px; font-weight: 500; font-size: 16px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+/* ─── Buttons ──────────────────────────────── */
+/* Primary: a direction sign, black legend on yellow with an arrow.
+   Secondary: a plain ink outline. */
+.m-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px; padding: 10px 18px;
+    font-family: var(--display); font-size: 18px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; line-height: 1.1;
+    text-align: center; text-decoration: none;
+    background: var(--sign); color: var(--ink); border: 2px solid var(--ink); border-radius: 0; cursor: pointer;
+}
+.m-btn::after { content: "→"; font-family: var(--ui); font-weight: 600; text-transform: none; }
+.m-btn:active { background: var(--ink); color: var(--sign); }
+.m-btn.secondary { background: transparent; color: var(--ink); }
+.m-btn.secondary::after { content: none; }
+.m-btn.secondary:active { background: var(--ink); color: var(--paper); }
+form > .m-btn { width: 100%; margin-top: 14px; }
+button:disabled { opacity: .45; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 14px 0 0; }
+.actions .m-btn { flex: 1 1 auto; }
+.actions > a:not(.m-btn) { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+
+/* ─── Forms ────────────────────────────────── */
+label {
+    display: block; margin-bottom: 4px;
+    font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-2);
+}
+input:not([type="checkbox"]), select {
+    width: 100%; min-height: 48px; margin-top: 4px; padding: 10px 12px;
+    background: var(--paper-2); color: var(--ink);
+    border: 1px solid #8C939A; border-bottom: 2px solid var(--ink); border-radius: 0;
+    font-family: var(--ui); font-size: 16px; font-weight: 400; letter-spacing: 0; text-transform: none;
+}
+input:focus, select:focus { outline: none; border-color: var(--ink); box-shadow: inset 0 -2px 0 var(--sign), 0 0 0 1px var(--ink); }
+::placeholder { color: #7D858F; opacity: 1; }
+label.check {
+    display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 8px 0 0;
+    font-family: var(--ui); font-size: 16px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink);
+}
+label.check input { width: 22px; height: 22px; accent-color: var(--ink); }
+.filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.filters label { margin: 0; }
+
+/* The search bar is a single ruled field with the sign at its end. */
+.m-search { display: flex; background: var(--paper-2); border: 2px solid var(--ink); margin-top: 4px; }
+.m-search input { margin: 0; border: 0; background: transparent; min-height: 52px; font-size: 17px; box-shadow: none !important; }
+.m-search:focus-within { box-shadow: 0 0 0 3px var(--sign); }
+.m-search button {
+    flex: none; min-height: 52px; padding: 0 16px; border: 0; border-left: 2px solid var(--ink);
+    background: var(--sign); color: var(--ink); cursor: pointer;
+    font-family: var(--display); font-size: 17px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+}
+.m-search button:active { background: var(--ink); color: var(--sign); }
+
+/* ─── Register lists ───────────────────────── */
+.m-card > .m-list-item:first-of-type, #near-results > .m-list-item:first-of-type, #trip-matches > .m-list-item:first-child { border-top: 2px solid var(--ink); }
+.m-list-item { display: block; padding: 12px 4px 12px 0; border-bottom: 1px solid var(--rule); color: var(--ink); }
+a.m-list-item:active { background: var(--zinc-wash); box-shadow: inset 3px 0 0 var(--ink); }
+.m-list-title { font-weight: 600; font-size: 17px; line-height: 1.3; overflow-wrap: anywhere; }
+.m-list-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 2px; font-size: 14px; color: var(--ink-2); }
+.m-list-item .actions { margin-top: 8px; }
+.m-list-item .actions .m-btn { min-height: 44px; font-size: 16px; padding: 8px 12px; }
+/* Serials, statuses and distances: small mono tags, as the site's chips. */
+.pill {
+    display: inline-block; margin: 2px 4px 2px 0; padding: 1px 7px;
+    background: var(--paper-2); border: 1px solid var(--rule);
+    font-family: var(--mono); font-size: 13px; font-weight: 400; line-height: 1.5; color: var(--ink); white-space: nowrap;
+}
+.m-list-title .pill { margin-left: 4px; vertical-align: 1px; }
+/* Distances are figures, not serials: set like the site's .dist-num. */
+.pill.dist { font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.actions + .muted { margin-top: 8px; }
+
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; font-family: var(--mono); font-size: 15px; }
+.pager button {
+    min-height: 44px; min-width: 96px; padding: 6px 12px; cursor: pointer;
+    background: none; border: 2px solid var(--ink); color: var(--ink);
+    font-family: var(--display); font-size: 16px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase;
+}
+.pager button:active:not(:disabled) { background: var(--ink); color: var(--sign); }
+.pager button:disabled { border-color: var(--rule); color: var(--rule); opacity: 1; }
+
+/* ─── Trips ────────────────────────────────── */
+.stop { border-left: 4px solid var(--ink); padding: 4px 0 4px 14px; margin: 18px 0; }
+.stop h3 { margin-bottom: 2px; }
+.stop p + p { margin-top: 4px; }
+.stop .prose { font-size: 17px; }
+.target { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.target > span { font-weight: 500; overflow-wrap: anywhere; }
+.target .m-btn { flex: 1; justify-content: flex-start; text-align: left; text-transform: none; font-family: var(--ui); font-size: 16px; font-weight: 500; letter-spacing: 0; }
+.target > button:not(.m-btn) {
+    flex: none; min-height: 44px; min-width: 44px; padding: 0 8px; cursor: pointer;
+    background: transparent; border: 0; color: var(--danger);
+    font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+}
+#targets + .m-search { margin-top: 14px; }
+.sync-error { border-left: 6px solid var(--ochre); background: var(--paper-2); padding: 10px 12px; margin: 10px 0; color: var(--ink); }
+
+/* Straight-line sketch, drawn on a sectional-chart tint. */
+.trip-map {
+    display: block; width: 100%; height: auto; aspect-ratio: 320 / 170; margin: 16px 0;
+    background-color: var(--chart-tan);
+    background-image:
+        linear-gradient(rgba(46, 93, 147, .14) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(46, 93, 147, .14) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border: 2px solid var(--ink);
+}
+.trip-map .route { fill: none; stroke: var(--magenta); stroke-width: 2; stroke-dasharray: 6 4; }
+.trip-map .stop-pt { fill: var(--paper-2); stroke: var(--ink); stroke-width: 2; }
+.trip-map .start-pt { fill: var(--sign); stroke: var(--ink); stroke-width: 2; }
+.trip-map text { fill: var(--ink); font-family: var(--mono); font-size: 12px; }
+
+/* ─── Toast ────────────────────────────────── */
+#notice {
+    position: fixed; left: 12px; right: 12px; z-index: 100;
+    bottom: calc(var(--bottomnav-h) + env(safe-area-inset-bottom, 0px) + 12px);
+    padding: 12px 14px; background: var(--ink); color: #fff; border-left: 6px solid var(--sign);
+    font-size: 15px;
+}
+
+/* ─── Discovery globe (museum-globe.js, prefix m-) ─── */
+/* As the site's museums page: ink ground with a faint graticule. */
+#globe-page { padding-bottom: 16px; }
+.m-globe-wrap {
+    position: relative; width: 100%; height: 62vh; min-height: 320px; margin-top: 16px;
+    overflow: hidden; background: var(--ink); border: 1px solid var(--ink);
+}
+.m-globe-wrap::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+        linear-gradient(rgba(233, 235, 228, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(233, 235, 228, .06) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+#m-globe-canvas { position: relative; display: block; width: 100%; height: 100%; touch-action: none; }
+.m-globe-controls { position: absolute; top: 10px; right: 10px; z-index: 5; display: flex; gap: 6px; }
+.m-globe-controls button {
+    min-width: 44px; min-height: 44px; padding: 0 10px; cursor: pointer;
+    background: var(--paper); border: 1px solid var(--paper); color: var(--ink);
+    font-family: var(--ui); font-size: 15px; font-weight: 500;
+}
+.m-globe-controls button:active, .m-globe-controls button.paused { background: var(--sign); border-color: var(--sign); }
+.m-globe-loading {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none;
+    font-family: var(--display); font-size: 16px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #C3C8BC;
+}
+/* A phone has no hover: the pin card docks at the foot of the globe. */
+.m-globe-pin-info {
+    position: absolute; left: 10px !important; right: 10px; top: auto !important; bottom: 10px; z-index: 6;
+    display: none; padding: 10px 12px; background: var(--paper); border: 2px solid var(--ink); color: var(--ink);
+}
+.m-globe-pin-info.show { display: block; }
+.m-globe-pin-info .pin-name { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.15; }
+.m-globe-pin-info .pin-loc { font-size: 14px; color: var(--ink-2); }
+.m-globe-pin-info .pin-count { display: block; margin-top: 2px; font-family: var(--mono); font-size: 13px; color: var(--magenta); }
+.m-globe-pin-info a {
+    display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; padding: 0 14px;
+    background: var(--sign); border: 2px solid var(--ink); color: var(--ink);
+    font-family: var(--display); font-size: 16px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+}

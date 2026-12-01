@@ -26,3 +26,11 @@ data/sources_nov2026/applied/
 
 # Review screenshots
 Claude outputs/*.png
+
+# Android build output and private signing/machine configuration
+android/**/build/
+android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
+instance/offline-catalog/

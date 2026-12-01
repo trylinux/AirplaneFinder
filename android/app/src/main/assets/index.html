@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#141B24">
+  <title>Aircraft Finder</title>
+  <link rel="stylesheet" href="/static/css/tokens.css">
+  <link rel="stylesheet" href="/static/css/mobile-nav.css">
+  <link rel="stylesheet" href="offline.css">
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="/static/js/museum-globe.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="mobile-layout">
+  <header class="m-topbar">
+    <a class="m-brand" href="#/" aria-label="Aircraft Finder home">Aircraft<span aria-hidden="true"></span>Finder</a>
+    <div class="m-topbar-actions">
+      <a class="m-topbar-btn" href="#/trips" data-top="trips" aria-label="Trip planner">Trips</a>
+      <a class="m-topbar-btn" href="#/settings" data-top="settings" aria-label="Offline data and updates">Data</a>
+    </div>
+  </header>
+  <main class="m-main" id="content"><div class="m-card"><h1>Opening your offline catalog…</h1><p>This first launch may take a moment.</p></div></main>
+  <section class="m-main" id="globe-page" hidden aria-label="Museum globe">
+    <div class="m-page-header"><h1>Discovery</h1><p class="m-subtitle">Explore museums offline. Tap a marker to open its collection.</p></div>
+    <a class="m-btn secondary" href="#/museums">Museum directory</a>
+    <div class="m-globe-wrap" id="m-globe-wrap">
+      <canvas id="m-globe-canvas" aria-label="Interactive museum globe"></canvas>
+      <div class="m-globe-controls">
+        <button id="m-globe-zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="m-globe-zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="m-globe-zoom-reset" type="button" aria-label="Reset zoom">Reset</button>
+        <button id="m-globe-spin-toggle" type="button" aria-label="Pause rotation">Pause</button>
+      </div>
+      <div class="m-globe-pin-info" id="m-globe-tooltip"></div>
+      <div class="m-globe-loading" id="m-globe-loading">Loading museum locations…</div>
+    </div>
+  </section>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+  <nav class="m-bottomnav" aria-label="Explore">
+    <a class="m-tab" href="#/" data-tab="home"><span>Home</span></a>
+    <a class="m-tab" href="#/aircraft" data-tab="aircraft"><span>Aircraft</span></a>
+    <a class="m-tab" href="#/museums" data-tab="museums"><span>Museums</span></a>
+    <a class="m-tab" href="#/near-me" data-tab="near-me"><span>Near Me</span></a>
+    <a class="m-tab" href="#/facts" data-tab="facts"><span>Facts</span></a>
+  </nav>
+</body>
+</html>
