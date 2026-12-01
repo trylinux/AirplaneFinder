@@ -112,8 +112,9 @@ def wikipedia_link(t, citations):
     """(url, title) for the type's Wikipedia article, or None when the type
     has none or the profile already cites that exact article (it is then
     in the Sources list, and a second link would just repeat it)."""
-    url = (getattr(t, "wikipedia_url", None) or "").strip()
-    if not url.lower().startswith(("https://", "http://")):
+    from validation import safe_http_url
+    url = safe_http_url(getattr(t, "wikipedia_url", None)) or ""
+    if not url:
         return None
     target = _norm_url(url)
     if any(_norm_url(c.url) == target for c in citations if c.url):

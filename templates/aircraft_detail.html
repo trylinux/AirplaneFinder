@@ -71,7 +71,7 @@
             {% for fact in facts %}
             <li>
                 <p class="d-prose">{{ fact.fact }}</p>
-                {% if fact.source_url %}<p class="d-note"><a href="{{ fact.source_url }}" target="_blank" rel="noopener noreferrer">Source ↗</a></p>{% endif %}
+                {% if fact.source_url %}<p class="d-note"><a href="{{ fact.source_url | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">Source ↗</a></p>{% endif %}
             </li>
             {% endfor %}
         </ul>
@@ -118,8 +118,8 @@
         {% endif %}
         {% if type_info.also_built_by %}<p class="d-note">Also built under licence by {{ type_info.also_built_by }}.</p>{% endif %}
         <p class="d-note">Type information, shared by every {{ type_info.designation }} in the register.
-            {% if type_info.wikipedia_url %}<a href="{{ type_info.wikipedia_url }}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
-            {% elif type_info.source_url %}<a href="{{ type_info.source_url }}" target="_blank" rel="noopener noreferrer">{{ type_info.source_name or 'Source' }} ↗</a>{% endif %}
+            {% if type_info.wikipedia_url %}<a href="{{ type_info.wikipedia_url | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
+            {% elif type_info.source_url %}<a href="{{ type_info.source_url | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">{{ type_info.source_name or 'Source' }} ↗</a>{% endif %}
         </p>
     </section>
     {% endif %}

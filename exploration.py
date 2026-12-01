@@ -155,6 +155,7 @@ def plan_trip(data, resolve_location):
         normalized.append(entry)
     aircraft_ids = set().union(*matches.values())
     links = (AircraftMuseum.query.options(joinedload(AircraftMuseum.museum), joinedload(AircraftMuseum.aircraft))
+             .join(AircraftMuseum.museum).filter(Museum.access_type != 'restricted')
              .filter(AircraftMuseum.aircraft_id.in_(aircraft_ids), AircraftMuseum.display_status == 'on_display').all()) if aircraft_ids else []
     candidates, reasons, missing_coordinates = {}, {}, {}
     for index, ids in matches.items():

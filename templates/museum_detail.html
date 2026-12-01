@@ -87,7 +87,7 @@
     </div>
     {% endif %}
     <div class="d-links">
-        {% if museum.website %}<a href="{{ museum.website }}" target="_blank" rel="noopener noreferrer">Official website ↗</a>{% endif %}
+        {% if museum.website %}<a href="{{ museum.website | safe_http_url or '#' }}" target="_blank" rel="noopener noreferrer">Official website ↗</a>{% endif %}
         <a href="/map">See it on the map →</a>
     </div>
   </aside>

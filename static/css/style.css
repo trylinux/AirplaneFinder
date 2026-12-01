@@ -99,6 +99,10 @@ i[class*="fa-"] { display: none !important; }
 .mast-account { font-family: var(--ui); font-size: 15px; display: flex; gap: 20px; }
 .mast-account a { color: #C9CFD6; }
 .mast-account a:hover { color: var(--sign); }
+/* Sign out is a POST form (CSRF-protected); make its button read as a link. */
+.mast-account .signout { display: contents; }
+.mast-account .signout button { font: inherit; color: #C9CFD6; background: none; border: 0; padding: 0; cursor: pointer; }
+.mast-account .signout button:hover, .mast-account .signout button:focus-visible { color: var(--sign); }
 
 /* ─── Page frame ───────────────────────────── */
 .main-content { flex: 1; padding: 44px 0 104px; overflow-x: clip; }

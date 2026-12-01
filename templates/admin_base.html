@@ -22,7 +22,7 @@
     <!-- ?v= cache-buster: bump this string whenever style.css changes so browsers
          pick up the new file without requiring users to hard-refresh. -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=tokens-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}?v=admin-hangar-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}?v=admin-hangar-2">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile-nav.css') }}?v=admin-hangar-1">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=admin-hangar-1">
     {% block head %}{% endblock %}
@@ -90,9 +90,9 @@
                     <a href="/admin" class="nav-link {% block nav_admin %}{% endblock %}">
                         <i class="fa-solid fa-gear"></i><span>Admin</span>
                     </a>
-                    <a href="/logout" class="nav-link">
+                    <form method="post" action="/logout" style="display:contents"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button type="submit" class="nav-link nav-link-button">
                         <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
-                    </a>
+                    </button></form>
                 </div>
                 {% else %}
                 <div class="nav-section">

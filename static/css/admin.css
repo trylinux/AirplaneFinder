@@ -90,6 +90,7 @@ a:hover { text-decoration: underline; }
     border-left: 2px solid transparent;
 }
 .nav-link i { width: 1.1rem; text-align: center; font-size: .95rem; }
+.nav-link-button { width: 100%; font: inherit; background: none; border-top: 0; border-right: 0; border-bottom: 0; text-align: left; cursor: pointer; }
 .nav-link:hover { color: var(--text); background: rgba(20,27,36,.06); text-decoration: none; }
 .nav-link.active {
     color: var(--primary);

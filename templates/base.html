@@ -19,8 +19,8 @@
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=learn-1">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=learn-4">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=sec-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=sec-1">
     {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
 </head>
@@ -53,7 +53,7 @@
                 {% if current_user.is_authenticated %}
                 <a href="/account">Account</a>
                 {% if current_user.is_manager %}<a href="/admin">Admin</a>{% endif %}
-                <a href="/logout">Sign out</a>
+                <form method="post" action="/logout" class="signout"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button type="submit">Sign out</button></form>
                 {% else %}
                 <a href="/login">Sign in</a>
                 {% endif %}

@@ -1,7 +1,5 @@
 """Small input validators shared by app.py and exploration.py."""
 
-from urllib.parse import urlparse
-
 
 def http_url_error(value, label="URL"):
     """Return None when ``value`` is blank or a plain http(s) link, otherwise
@@ -17,8 +15,10 @@ def http_url_error(value, label="URL"):
         return None
     if not isinstance(value, str):
         return f"{label} must be text."
-    parsed = urlparse(value.strip())
-    if (parsed.scheme not in ("http", "https") or not parsed.netloc
-            or parsed.username or parsed.password):
+    # One rule for every stored URL: validation.safe_http_url, which also
+    # refuses control characters, embedded whitespace, backslashes and
+    # malformed ports. This helper only turns its verdict into a message.
+    from validation import safe_http_url
+    if safe_http_url(value) is None:
         return f"{label} must be an HTTP or HTTPS link without credentials."
     return None

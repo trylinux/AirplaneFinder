@@ -56,9 +56,23 @@ class Config:
     SECRET_KEY = _get("app", "secret_key", "SECRET_KEY", "change-me-in-production")
 
     # Server (used by app.run in __main__)
-    SERVER_HOST = _get("server", "host", "SERVER_HOST", "0.0.0.0")
+    SERVER_HOST = _get("server", "host", "SERVER_HOST", "127.0.0.1")
     SERVER_PORT = int(_get("server", "port", "SERVER_PORT", "5000"))
-    SERVER_DEBUG = _get("server", "debug", "SERVER_DEBUG", "true").lower() in ("1", "true", "yes")
+    SERVER_DEBUG = _get("server", "debug", "SERVER_DEBUG", "false").lower() in ("1", "true", "yes")
+    RATELIMIT_STORAGE_URI = _get('security', 'ratelimit_storage_uri', 'RATELIMIT_STORAGE_URI', 'memory://')
+    API_RATE_LIMIT = _get('security', 'api_rate_limit', 'API_RATE_LIMIT', '120 per minute')
+    # (GEOCODE_RATE_LIMIT is defined once, further down.)
+
+    # How many reverse proxies sit in front of gunicorn. Every per-client
+    # control -- the API and geocoding limits, login throttling, the login
+    # IP recorded on the account -- keys on the client address. Behind
+    # nginx with this at 0, that address is nginx's own (127.0.0.1), so
+    # every visitor shares ONE bucket: one busy minute 429s the whole site
+    # and one attacker can lock everyone out of login. Set it to 1 for a
+    # single nginx that sets X-Forwarded-For with $proxy_add_x_forwarded_for
+    # (and X-Forwarded-Proto). Never set it when nothing in front adds that
+    # header, or clients can choose their own address.
+    PROXY_FIX_X_FOR = int(_get('security', 'proxy_fix_x_for', 'PROXY_FIX_X_FOR', '0'))
 
     # MySQL connection
     MYSQL_HOST = _get("database", "host", "MYSQL_HOST", "127.0.0.1")

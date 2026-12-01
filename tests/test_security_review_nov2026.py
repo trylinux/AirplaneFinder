@@ -79,7 +79,7 @@ class TestCopiedCookies:
     @pytest.mark.parametrize("cookie", ["session", "remember_token"])
     def test_copies_die_on_logout(self, app, admin_user, cookie):
         owner, copies = self._copies(app, admin_user)
-        owner.get("/logout")
+        owner.post("/logout")  # POST-only since the CSRF-safe logout
         assert self._replay(app, cookie, copies[cookie]) in (301, 302)
 
     @pytest.mark.parametrize("change", [
