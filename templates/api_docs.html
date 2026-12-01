@@ -34,7 +34,7 @@
 
 <div class="card">
     <h2>Complete route index</h2>
-    <p class="doc-text">Generated from the running application's routes. PUT and PATCH apply partial updates. Session endpoints require login; users may access their own details and keys, while managing other users requires an admin session.</p>
+    <p class="doc-text">Generated from the running application's routes. Entity updates use PATCH or the legacy partial-update PUT. Citation and Learn history PUT requests replace their entire document. Session endpoints require login. Send <code>Accept: application/json</code> for JSON 401 responses when a session is missing or expired.</p>
     <div class="results-container"><table class="result-table">
         <thead><tr><th>Method</th><th>Route</th><th>Access</th></tr></thead>
         <tbody>{% for endpoint in endpoints %}
@@ -48,6 +48,7 @@
     <p class="doc-text">Detail requests include all exhibits by default. Add visible_only=true to show only on_display exhibits, as the public UI does. Other valid statuses are in_storage and under_restoration. Statistics count only on_display exhibit links.</p>
     <p class="doc-text">GET /api/v1/museums/globe returns coordinates and on-display aircraft counts. GET /api/v1/museums/nearby takes location, optional region, and limit (default 10, maximum 50); museums without coordinates are listed separately. GET /api/v1/museums/nearest takes lat and lon or location, optional radius in miles, and limit (default 10, maximum 50). GET /api/v1/contributors lists contributor rankings.</p>
     <p class="doc-text">Aircraft and museum bulk_import endpoints require admin-level data access. POST a multipart file or a JSON object with format (csv, json, or auto), data (text), and dry_run (boolean). The limits are 5,000 rows, the configured request-size limit (1 MiB by default), and BULK_IMPORT_RATE_LIMIT (200 per hour by default). Validation includes duplicates already in the database; writes are atomic. Aircraft rows may supply museum_id or museum_name to create an exhibit link.</p>
+    <p class="doc-text">A processed import returns HTTP 200 with <code>outcome</code> set to <code>preview</code>, <code>applied</code>, or <code>rejected</code>. A rejected report includes row errors and commits no records. If a create or import times out, check the catalog before retrying because the request may already have succeeded.</p>
     <p class="doc-text">Templates require name, manufacturer, and model; optional type fields and aliases prefill new aircraft without changing existing airframes. API key creation accepts label and permissions. POST /api/v1/keys also accepts expires_in_days; raw keys are returned once. JSON flags such as is_active and dry_run must be booleans, not strings.</p>
 </div>
 
@@ -62,7 +63,8 @@
     <h2>Sources and citations</h2>
     <p class="doc-text">Every aircraft and museum can cite the sources it was compiled from. GET /api/v1/sources lists the registry (slug, name, homepage_url, kind) with citation counts; POST creates one and PUT/PATCH /api/v1/sources/{id} edits one (admin data access; a taken slug returns 409 with the existing record). kind is one of registry, database, museum, official, reference, imagery, photo, news, survey, other.</p>
     <p class="doc-text">GET /api/v1/aircraft/{id}/sources and /api/v1/museums/{id}/sources return a record's citations; the detail endpoints include them as <code>sources</code>. PUT on the same path (readwrite) <strong>replaces</strong> the list with <code>{"sources": [...]}</code>. Each citation takes <code>source</code> (slug or id, required), <code>url</code> (http/https page, optional), <code>title</code> (what was consulted), <code>source_date</code> (YYYY, YYYY-MM or YYYY-MM-DD) and <code>basis</code>: <code>record</code> (consulted for this record, the default) or <code>batch</code> (the record came from a research batch that used the source). Pages list record citations as Sources and batch ones as "Compiled from". Re-sending an identical citation updates it in place.</p>
-    <p class="doc-text">POST /api/v1/sources/bulk_cite (admin, BULK_IMPORT_RATE_LIMIT) takes <code>{"aircraft": {"id": [...]}, "museums": {"id": [...]}, "dry_run": false}</code> for up to 500 records, with the same replace semantics. It is all-or-nothing: an unknown id or invalid citation returns 400 with per-record errors and writes nothing.</p>
+    <p class="doc-text">Managers may replace citations for their assigned museums or countries. Museum citation reads are public.</p>
+    <p class="doc-text">POST /api/v1/sources/bulk_cite (admin, BULK_IMPORT_RATE_LIMIT) takes <code>{"aircraft": {"id": [...]}, "museums": {"id": [...]}, "dry_run": false}</code> for up to 500 records, with the same replace semantics. Omit unused groups or send empty objects. Supply each record once per group. An invalid batch returns 400 and writes nothing.</p>
 </div>
 
 <!-- Endpoints -->

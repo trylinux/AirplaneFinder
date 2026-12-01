@@ -11,6 +11,27 @@ and the page route's login gate.
 import pytest
 
 
+@pytest.mark.parametrize("field", ["aircraft_id", "museum_id"])
+def test_exhibit_update_rejects_relationship_changes(
+        admin_client, make_aircraft, make_museum, make_link, field):
+    aircraft, museum = make_aircraft(), make_museum()
+    link = make_link(aircraft, museum, notes="Original notes")
+    other = make_aircraft(model="B-17") if field == "aircraft_id" else make_museum(name="Another museum")
+    path = f"/api/v1/exhibits/{link.id}"
+
+    response = admin_client.patch(path, json={field: other.id, "notes": "New notes"})
+
+    assert response.status_code == 400
+    assert field in response.json["error"]
+    assert link.notes == "Original notes"
+
+    response = admin_client.put(path, json={
+        "aircraft_id": aircraft.id, "museum_id": museum.id, "notes": "New notes",
+    })
+    assert response.status_code == 200
+    assert response.json["notes"] == "New notes"
+
+
 # ─────────────────────────────────────────────────────────────────────
 # Endpoint shape
 # ─────────────────────────────────────────────────────────────────────

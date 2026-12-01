@@ -60,12 +60,19 @@ class SourceResolver:
         self._by_slug, self._by_id = {}, {}
 
     def get(self, ref):
-        if isinstance(ref, int) or (isinstance(ref, str) and ref.isdigit()):
-            sid = int(ref)
+        if type(ref) is int or (isinstance(ref, str) and ref.isdecimal()):
+            try:
+                sid = int(ref)
+            except ValueError:
+                return None
+            if not 0 < sid <= 2_147_483_647:
+                return None
             if sid not in self._by_id:
                 self._by_id[sid] = db.session.get(Source, sid)
             return self._by_id[sid]
-        slug = (ref or "").strip().lower()
+        if not isinstance(ref, str):
+            return None
+        slug = ref.strip().lower()
         if not slug:
             return None
         if slug not in self._by_slug:

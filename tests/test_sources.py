@@ -20,7 +20,10 @@ import pytest
 from sqlalchemy import text
 
 from citations import description_paragraphs
-from models import AircraftCitation, MuseumCitation, Source, citation_key
+from models import (
+    AircraftCitation, MuseumCitation, Source, UserCountryAssignment,
+    UserMuseumAssignment, citation_key,
+)
 
 
 @pytest.fixture
@@ -149,13 +152,36 @@ def test_put_requires_readwrite(viewer_client, sources, make_aircraft):
     assert r.status_code == 403
 
 
-def test_museum_put_and_get(manager_client, client, sources, make_museum):
+@pytest.mark.parametrize("assignment", ["museum", "country"])
+def test_museum_put_and_get(manager_client, manager_user, db_session, sources, make_museum,
+                            assignment):
     m = make_museum(name="Monino")
+    if assignment == "museum":
+        db_session.add(UserMuseumAssignment(user_id=manager_user.id, museum_id=m.id))
+    else:
+        db_session.add(UserCountryAssignment(user_id=manager_user.id, country=m.country))
+    db_session.commit()
     r = manager_client.put(f"/api/v1/museums/{m.id}/sources",
                            json={"sources": [{"source": "russianplanes", "source_date": "2026-09"}]})
     assert r.status_code == 200
-    detail = client.get(f"/api/v1/museums/{m.id}").get_json()
+    detail = manager_client.get(f"/api/v1/museums/{m.id}").get_json()
     assert detail["sources"][0]["source"] == "russianplanes"
+
+
+def test_unassigned_manager_cannot_replace_museum_citations(
+        manager_client, app, db_session, sources, make_museum):
+    museum = make_museum()
+    source_id = sources["rp"].id
+    db_session.add(MuseumCitation(museum_id=museum.id, source_id=source_id,
+                                  citation_key=citation_key(source_id)))
+    db_session.commit()
+
+    response = manager_client.put(f"/api/v1/museums/{museum.id}/sources", json={"sources": []})
+
+    assert response.status_code == 403
+    public_response = app.test_client().get(f"/api/v1/museums/{museum.id}/sources")
+    assert public_response.status_code == 200
+    assert [row["source"] for row in public_response.json["sources"]] == ["russianplanes"]
 
 
 def test_aircraft_detail_api_includes_sources(manager_client, client, sources, make_aircraft):
@@ -213,6 +239,61 @@ def test_bulk_cite_caps_batch(admin_client, sources):
     assert admin_client.post("/api/v1/sources/bulk_cite", json=body).status_code == 400
 
 
+@pytest.mark.parametrize("invalid_group", [7, [], None])
+def test_bulk_cite_rejects_invalid_group_before_writing(
+        admin_client, sources, make_museum, invalid_group):
+    museum = make_museum()
+    response = admin_client.post("/api/v1/sources/bulk_cite", json={
+        "aircraft": invalid_group,
+        "museums": {str(museum.id): [{"source": "russianplanes"}]},
+    })
+    assert response.status_code == 400
+    assert response.json["errors"][0]["group"] == "aircraft"
+    assert MuseumCitation.query.count() == 0
+
+
+@pytest.mark.parametrize("dry_run", ["false", 0, None])
+def test_bulk_cite_requires_json_boolean_dry_run(admin_client, sources, make_aircraft, dry_run):
+    aircraft = make_aircraft()
+    response = admin_client.post("/api/v1/sources/bulk_cite", json={
+        "aircraft": {str(aircraft.id): [{"source": "russianplanes"}]},
+        "dry_run": dry_run,
+    })
+    assert response.status_code == 400
+    assert "dry_run" in response.json["error"]
+    assert AircraftCitation.query.count() == 0
+
+
+@pytest.mark.parametrize(("bad_record_id", "message"), [
+    ("duplicate", "duplicate"),
+    ("2147483648", "positive"),
+    ("0", "positive"),
+])
+def test_bulk_cite_rejects_invalid_record_ids(
+        admin_client, sources, make_aircraft, bad_record_id, message):
+    aircraft = make_aircraft()
+    invalid_key = f"0{aircraft.id}" if bad_record_id == "duplicate" else bad_record_id
+    response = admin_client.post("/api/v1/sources/bulk_cite", json={
+        "aircraft": {str(aircraft.id): [{"source": "russianplanes"}], invalid_key: []},
+    })
+    assert response.status_code == 400
+    error = response.json["errors"][0]
+    assert error["group"] == "aircraft"
+    assert message in error["errors"][0]
+    assert AircraftCitation.query.count() == 0
+
+
+@pytest.mark.parametrize("source", [True, {"id": 1}])
+def test_bulk_cite_rejects_invalid_source_references(admin_client, sources, make_aircraft, source):
+    aircraft = make_aircraft()
+    response = admin_client.post("/api/v1/sources/bulk_cite", json={
+        "aircraft": {str(aircraft.id): [{"source": source}]},
+    })
+    assert response.status_code == 400
+    assert response.json["errors"][0]["id"] == aircraft.id
+    assert AircraftCitation.query.count() == 0
+
+
 # ── pages ────────────────────────────────────────────────────────────
 
 def test_aircraft_page_separates_record_and_batch(manager_client, client, sources,
@@ -235,11 +316,14 @@ def test_page_without_citations_has_no_sources_section(client, make_aircraft):
     assert 'id="sources"' not in client.get(f"/aircraft/{a.id}").get_data(as_text=True)
 
 
-def test_museum_page_shows_sources(manager_client, client, sources, make_museum):
+def test_museum_page_shows_sources(aircraft_admin_client, sources, make_museum):
     m = make_museum(name="Castle Air Museum")
-    manager_client.put(f"/api/v1/museums/{m.id}/sources",
-                       json={"sources": [{"source": "aerial-visuals", "title": "Location dossier"}]})
-    html = client.get(f"/museums/{m.id}").get_data(as_text=True)
+    response = aircraft_admin_client.put(
+        f"/api/v1/museums/{m.id}/sources",
+        json={"sources": [{"source": "aerial-visuals", "title": "Location dossier"}]},
+    )
+    assert response.status_code == 200
+    html = aircraft_admin_client.get(f"/museums/{m.id}").get_data(as_text=True)
     assert "Location dossier" in html
 
 
