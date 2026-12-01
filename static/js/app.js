@@ -89,6 +89,40 @@ function attachSortableHeaders($container, options) {
         var nextDir = (cur.sort_by === key && cur.sort_dir === 'asc') ? 'desc' : 'asc';
         options.setState({sort_by: key, sort_dir: nextDir});
     });
+
+    // On a phone the table becomes stacked records and its header row is
+    // hidden (style.css), which would take sorting away with it. A "Sort by"
+    // menu built from the same headers drives the same state; CSS shows it
+    // only at phone widths.
+    if (!$hdrs.length) return;
+    function sortWords(key, dir) {
+        // Numeric columns read as quantities, the rest alphabetically.
+        if (/year|built|count|distance/.test(key)) {
+            if (/year|built/.test(key)) return dir === 'asc' ? 'oldest first' : 'newest first';
+            return dir === 'asc' ? 'fewest first' : 'most first';
+        }
+        return dir === 'asc' ? 'A to Z' : 'Z to A';
+    }
+    var sel = '<option value="">Register order</option>';
+    $hdrs.each(function() {
+        var key = $(this).data('sort');
+        var label = $.trim($(this).clone().find('.sort-indicator').remove().end().text());
+        ['asc', 'desc'].forEach(function(dir) {
+            var value = key + ':' + dir;
+            var chosen = state.sort_by === key && (state.sort_dir || 'asc') === dir;
+            sel += '<option value="' + escHtml(value) + '"' + (chosen ? ' selected' : '') + '>' +
+                escHtml(label) + ', ' + sortWords(key, dir) + '</option>';
+        });
+    });
+    var id = ($container.attr('id') || 'results') + '-sort';
+    $container.find('.sort-bar').remove();
+    $container.find('.table-scroll').first().before(
+        '<div class="sort-bar"><label for="' + escHtml(id) + '">Sort by</label>' +
+        '<select id="' + escHtml(id) + '">' + sel + '</select></div>');
+    $container.off('change.sortable').on('change.sortable', '.sort-bar select', function() {
+        var parts = String($(this).val() || '').split(':');
+        options.setState({sort_by: parts[0] || '', sort_dir: parts[1] || 'asc'});
+    });
 }
 
 /* pageWindow(page, pages, radius)

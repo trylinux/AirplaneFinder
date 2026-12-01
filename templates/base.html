@@ -19,7 +19,7 @@
             crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <!-- ?v= cache-buster: bump whenever the stylesheet changes. -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=sec-1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=sort-1">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/detail.css') }}?v=sec-1">
     {% include "_analytics.html" ignore missing %}
     {% block head %}{% endblock %}
@@ -87,7 +87,7 @@
         </div>
     </footer>
 
-    <script src="{{ url_for('static', filename='js/app.js') }}?v=hangar-3"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=sort-1"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>

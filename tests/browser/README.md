@@ -1,6 +1,11 @@
 # Mobile and desktop browser checks
 
 These checks use an isolated SQLite database and a temporary Chrome profile.
+Since the Nov 2026 redesign there is one responsive template set, so the phone
+checks drive the same pages and ids as desktop at a phone viewport. On a phone
+the directory tables hide their header row, and a "Sort by" menu (built by
+`attachSortableHeaders` in `static/js/app.js`) takes over sorting; the suite
+checks both. Screenshots go to `$SCREENSHOT_DIR` (default `/tmp`).
 They exercise museum and aircraft searches, sorting, public collection visibility,
 repeated Near Me searches, globe gestures, narrow layouts, desktop detail links,
 and mobile management login and museum editing with CSRF and production security
@@ -29,7 +34,7 @@ NODE_PATH=/tmp/airplanefinder-browser-tests/node_modules node tests/browser/cata
 NODE_PATH=/tmp/airplanefinder-browser-tests/node_modules node tests/browser/exploration.cjs
 ```
 
-The globe check verifies steady marker size at overview and close zoom, button/wheel/pinch zoom limits, and selection on both mobile and desktop.
+The globe check verifies steady marker size at overview and close zoom, button/wheel/pinch zoom limits, and that tapping or clicking a marker opens that museum's page on both mobile and desktop.
 
 The catalog check verifies admin lists and pickers beyond 100 records, quoted names in edit fields, and home search results when all matching museums lack coordinates. Its larger read responses are intercepted without changing the fixture database.
 

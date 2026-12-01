@@ -60,6 +60,10 @@ i[class*="fa-"] { display: none !important; }
 [hidden] { display: none !important; }
 .m-only { display: none; }
 @media (max-width: 700px) { .m-only { display: inline; } }
+/* Phone-only "Sort by" menu (app.js attachSortableHeaders); the column
+   headers do the job on wider screens. */
+.sort-bar { display: none; align-items: center; gap: 10px; margin: 0 0 10px; font-family: var(--ui); font-size: 15px; }
+.sort-bar select { flex: 1; min-width: 0; }
 
 .container { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
 
@@ -476,6 +480,7 @@ pre code { font-size: inherit; }
 
     /* Directory tables become stacked records on a phone. */
     .result-table thead { display: none; }
+    .sort-bar { display: flex; }
     .result-table, .result-table tbody, .result-table tr, .result-table td { display: block; width: 100%; }
     .result-table tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
     .result-table td, .result-table td:first-child { border: 0; padding: 0; }
