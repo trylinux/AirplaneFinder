@@ -129,8 +129,18 @@ It is the reversible way to pull a write-up; DELETE is not.
     curl -X PUT ".../aircraft-types/42" -d '{"is_published": false}'    # hide
     curl -X PUT ".../aircraft-types/42" -d '{"is_published": true}'     # restore
 
-Anonymous `GET` returns published records only. Any authenticated identity sees
-drafts too, so you can stage a batch and publish it once you have read it back.
+Anonymous `GET` returns published records only. Staff identities (manager and
+above, by session or by any of their API keys) see drafts too, so you can stage
+a batch and publish it once you have read it back.
+
+Before publishing a batch, check that no type claims a different aircraft:
+
+    AIRPLANE_API_KEY=amt_... python3 scripts/check_type_key_collisions.py
+
+The type key drops punctuation and airframes match on model AND model+variant,
+so a designation can spell another aircraft's model plus variant: `F4F` (the
+Wildcat) is also `F-4` + `F` (a Luftwaffe Phantom). The fix is a
+`manufacturer_scope` listing the type's builders, `|`-separated.
 
 ## Responses you should expect
 

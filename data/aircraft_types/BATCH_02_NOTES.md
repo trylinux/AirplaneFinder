@@ -106,6 +106,15 @@ work. An alias must satisfy its target type's scope too.
   must also satisfy its target's scope. The scope was changed on production
   on 30 Nov 2026.
 
+- **F4F → `Grumman|General Motors|Eastern`:** added 1 Dec 2026, after the
+  import. The type key drops punctuation, so the Wildcat's key `F4F` is also
+  model "F-4" + variant "F": eight Luftwaffe F-4F Phantoms, where an exact
+  model-and-variant match beats the F-4's base record. The scope keeps all 13
+  Wildcats and the 16 FM-1/FM-2s and returns the Phantoms to the F-4 text.
+  The slug became `f4f-grumman` (the profile file was renamed to match).
+  `scripts/check_type_key_collisions.py` now finds this class of problem;
+  run it before publishing any batch.
+
 **Left unscoped:**
 
 - **Il-14:** the data includes Avia (Czechoslovakia) and VEB (East Germany)
@@ -220,12 +229,15 @@ source gives the last operator's year".
 
 ## Data defects found
 
-- **"F-8" rows built by Gloster (11):** these are Meteor F.8s. They should be
-  model "Meteor", variant "F.8", which would also bring them under the existing
-  Meteor write-up.
-- **Mystère IV:** recorded under two spellings, 14 rows each.
-- **F4F rows with manufacturer "McDonnell Douglas" (8):** almost certainly
-  wrong. Wildcats were built by Grumman and Eastern (General Motors).
+- **"F-8" rows built by Gloster (11):** Brazilian Air Force Meteor F.8s.
+  FIXED 1 Dec 2026: now model "Meteor", variant "F.8", under the Meteor
+  write-up.
+- **Mystère IV:** recorded under two spellings, 14 rows each. FIXED 1 Dec
+  2026: the 14 "Mystere IV" rows moved to "Mystère IV", the accented form the
+  manufacturer spelling pass standardised on.
+- **"F4F rows with manufacturer McDonnell Douglas (8)":** not a data defect.
+  They are F-4F Phantoms that the F4F type key matched. See the F4F scope
+  above.
 - **B-47 rows (17)** carry no manufacturer at all.
 - **Fewer original survivors than rows:** Ju 88 (two complete originals,
   others recovered), Il-2 (about a dozen), Me 163 (at least 10) and Fi 103
