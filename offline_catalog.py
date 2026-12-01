@@ -21,6 +21,8 @@ from models import (db, Aircraft, Museum, AircraftMuseum, AircraftType,
 
 SCHEMA_VERSION = 1
 KINDS = ('aircraft', 'museums', 'exhibits', 'types', 'facts', 'history')
+MAX_PACKED_BYTES = 16 * 1024 * 1024
+MAX_RAW_BYTES = 64 * 1024 * 1024
 
 
 def resolve_types(aircraft, types):
@@ -67,19 +69,46 @@ def database_snapshot():
     return payload
 
 
+def _reusable_manifest(directory, content_sha256):
+    """Keep the current revision only while its published bytes are intact."""
+    try:
+        manifest = json.loads((directory / 'manifest.json').read_bytes())
+        if not isinstance(manifest, dict) or manifest.get('content_sha256') != content_sha256:
+            return None
+        revision = manifest.get('revision')
+        if not isinstance(revision, str) or not re.fullmatch(r'[0-9a-f]{64}', revision):
+            return None
+        if manifest.get('sha256') != revision:
+            return None
+        with (directory / f'{revision}.json.gz').open('rb') as stream:
+            packed = stream.read(MAX_PACKED_BYTES + 1)
+        if (len(packed) <= MAX_PACKED_BYTES and len(packed) == manifest.get('byte_size')
+                and hashlib.sha256(packed).hexdigest() == revision):
+            return manifest
+    except (OSError, ValueError):
+        pass
+    return None
+
+
 def publish_snapshot(payload, directory, *, catalog_id='airplane.museum', source='Published website catalog'):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
-    document = {'schema_version': SCHEMA_VERSION, 'catalog_id': catalog_id,
-                'generated_at': datetime.now(timezone.utc).isoformat(), 'source': source,
+    document = {'schema_version': SCHEMA_VERSION, 'catalog_id': catalog_id, 'source': source,
                 **{kind: payload[kind] for kind in KINDS}}
-    raw = json.dumps(document, ensure_ascii=False, sort_keys=True, separators=(',', ':'), allow_nan=False).encode()
+    json_options = dict(ensure_ascii=False, sort_keys=True, separators=(',', ':'), allow_nan=False)
+    content_sha256 = hashlib.sha256(json.dumps(document, **json_options).encode()).hexdigest()
+    existing = _reusable_manifest(directory, content_sha256)
+    if existing is not None:
+        return existing
+    document['generated_at'] = datetime.now(timezone.utc).isoformat()
+    raw = json.dumps(document, **json_options).encode()
     packed = gzip.compress(raw, mtime=0)
-    if len(raw) > 64 * 1024 * 1024 or len(packed) > 16 * 1024 * 1024:
+    if len(raw) > MAX_RAW_BYTES or len(packed) > MAX_PACKED_BYTES:
         raise ValueError('Snapshot exceeds the v1 mobile client size limits.')
     revision = hashlib.sha256(packed).hexdigest()
     manifest = {key: document[key] for key in ('schema_version', 'catalog_id', 'generated_at', 'source')}
-    manifest.update(revision=revision, sha256=revision, byte_size=len(packed), uncompressed_size=len(raw),
+    manifest.update(revision=revision, sha256=revision, content_sha256=content_sha256,
+                    byte_size=len(packed), uncompressed_size=len(raw),
                     counts={kind: len(payload[kind]) for kind in KINDS},
                     download_path=f'/api/v1/offline/snapshots/{revision}.json.gz')
     def atomic_write(name, content):
