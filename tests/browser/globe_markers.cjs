@@ -11,7 +11,9 @@ const {chromium, devices} = require('playwright');
             const errors = [];
             page.on('pageerror', error => errors.push(error.message));
             const base = process.env.TEST_BASE_URL || 'http://127.0.0.1:5057';
-            const prefix = mobile ? 'm-' : '';
+            // One responsive /museums page since the Nov 2026 redesign: the
+            // globe has the same ids and the same tab on every device.
+            const prefix = '';
             // Center a compact group of museums under the globe's initial tilt.
             await page.route('**/api/v1/museums/globe', route => route.fulfill({json:
                 Array.from({length:9}, (_, i) => ({id:i+1, name:'Museum ' + (i+1),
@@ -28,7 +30,7 @@ const {chromium, devices} = require('playwright');
                     return renderer;
                 };
             });
-            await page.click(mobile ? '[data-view="globe"]' : '[data-tab="tab-discovery"]');
+            await page.click('[data-tab="tab-discovery"]');
             await page.locator('#' + prefix + 'globe-loading').waitFor({state:'hidden'});
             await page.click('#' + prefix + 'globe-spin-toggle');
             async function marker() {
@@ -58,11 +60,11 @@ const {chromium, devices} = require('playwright');
             assert(close.near<close.z-1.004, 'Near plane must not clip close markers');
             assert(Math.abs(close.pixels-initial.pixels)<0.1, 'Close markers must not grow');
             await page.locator('#'+prefix+'globe-wrap').scrollIntoViewIfNeeded();
-            await page.screenshot({path:'/private/tmp/airplanefinder-dots-'+(mobile?'mobile':'desktop')+'.png'});
+            await page.screenshot({path:(process.env.SCREENSHOT_DIR||'/tmp')+'/airplanefinder-dots-'+(mobile?'mobile':'desktop')+'.png'});
             await page.click('#'+prefix+'globe-zoom-reset');
             assert.equal((await marker()).z,3.2);
             if(mobile) {
-                const rect=await page.locator('#m-globe-canvas').boundingBox();
+                const rect=await page.locator('#globe-canvas').boundingBox();
                 const x=rect.x+rect.width/2, y=rect.y+rect.height/2;
                 const cdp=await context.newCDPSession(page);
                 await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x-1,y,id:0},{x:x+1,y,id:1}]});
@@ -78,18 +80,16 @@ const {chromium, devices} = require('playwright');
             // Selection now navigates to a dedicated page on desktop. Exercise
             // gestures first so navigation does not discard the observed scene.
             const tap=await marker();
-            if(mobile) {
-                await page.touchscreen.tap(tap.x+7,tap.y+7);
-                await page.locator('#m-globe-tooltip.show').waitFor({state:'visible'});
-                assert((await page.locator('#m-globe-tooltip').innerText()).includes('Museum 1'));
-            } else {
-                await page.mouse.click(tap.x,tap.y);
-                await page.waitForURL('**/museums/1');
-                await page.locator('.d-head h1').filter({hasText:'Alpha Aviation Museum'}).waitFor();
-            }
+            // The globe has had one behaviour on every device since the
+            // redesign: selecting a museum opens its page. A tap uses the
+            // wider 24-pixel touch target, so tap a little off the marker.
+            if(mobile) await page.touchscreen.tap(tap.x+7,tap.y+7);
+            else await page.mouse.click(tap.x,tap.y);
+            await page.waitForURL('**/museums/1');
+            await page.locator('h1.d-title').filter({hasText:'Alpha Aviation Museum'}).waitFor();
             assert.deepEqual(errors,[]);
             await context.close();
         }
-        console.log('PASS: steady six-pixel markers, extended button/pinch/wheel zoom, close-range selection, and reset on mobile and desktop.');
+        console.log('PASS: steady six-pixel markers, extended button/pinch/wheel zoom, tap/click selection opening the museum page, and reset on mobile and desktop.');
     } finally {await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
