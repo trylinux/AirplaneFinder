@@ -4,7 +4,7 @@
 Generic successor to the per-museum fix_*.py scripts. The data file holds:
 
   museum_id         the museum every record must still be linked to
-  aircraft_patches  [{id, expect: [model, tail], set: {...}, why}]
+  aircraft_patches  [{id, expect: [model, tail], set: {...}, museum_id?, why}]
   exhibit_patches   [{aircraft_id, expect: [model, tail], set: {...}, why}]
                     (display_status / notes on the aircraft-museum link)
   relinks           [{aircraft_id, from_museum_id, to_museum_id, expect,
@@ -83,7 +83,7 @@ def main():
             plan.append(("patch", f"/api/v1/museums/{mid}", mp["set"]))
 
     for c in spec.get("aircraft_patches", []):
-        ok, a, _ = guard(client, c["id"], c["expect"], mid)
+        ok, a, _ = guard(client, c["id"], c["expect"], c.get("museum_id", mid))
         print(f"  PATCH aircraft {c['id']:>6} {a.get('model')} "
               f"{a.get('variant') or ''} {a.get('tail_number') or '-'} -> {c['set']}"
               f"\n        {c['why']}" + ("" if ok else "\n        ** SKIP: changed since review"))
@@ -120,6 +120,9 @@ def main():
               + ("" if ok else "\n        ** SKIP: changed since review"))
         if ok:
             plan.append(("delete", f"/api/v1/aircraft/{c['id']}", None))
+    # Aircraft deletes run first: a duplicate must be gone before its serial is
+    # given to the surviving record (unique full_designation + tail + country).
+    plan.sort(key=lambda step: 0 if step[0] == "delete" and "/aircraft/" in step[1] else 1)
 
     if not args.apply:
         print("\nDry run - nothing written.")

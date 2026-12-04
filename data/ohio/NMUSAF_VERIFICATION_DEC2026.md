@@ -67,3 +67,42 @@ linked to both museums until rerun.
 
 Working data: per-record facts (url, serial, status, gallery, issues, confidence) were
 kept outside the repo; 120 record ids still need a fact-sheet check.
+
+## Pass 2 (125 records re-checked against fact sheets)
+
+The undated alpha list turned out to be wrong on nearly every display-status point;
+status changes from it were rightly withheld. Fact sheets confirmed the DB status for
+XF-91, YRF-84F, CH-21B, PQ-14B (storage since 25 Jun 2024), AQM-34L, AQM-34Q, C-21A,
+CH-3E, S.4C, and A-26B (still under restoration).
+
+### `nmusaf_corrections_2_dec2026.json` (13 patches, 1 delete)
+
+- **Variants:**
+  - 4171 → YMQ-9A.
+  - 5117 → YRQ-4A.
+  - 4156 → YA-37A.
+  - 4102 → DH-4B.
+  - 5103 → B-25D (an RB-25D rebuilt to look like Doolittle's B-25B).
+  - 5101 → F-82B 44-65162, marked as Moran and Larkins' F-82G.
+- **Serials:**
+  - 4161 A-1H → BuNo 134600; 52-139738 is the Proud American paint and is kept as an alias.
+  - 4199 U-2A → 56-6722.
+  - 25307 (NASM U-2C) → 56-6680.
+- **Delete:** 57, a seed U-2C 56-6680 linked to NMUSAF. That airframe is NASM's 25307.
+- **Names:** 5188 M.R. Ling, 4179 Zeppelinheim, 4128 Strawberry Bitch; 5182's name is cleared because it only repeated the type name.
+
+### `nmusaf_descriptions_dec2026.json` (280 records)
+
+Apply after corrections 2, because some expected serials are post-correction.
+
+### Still open
+
+- **8572 B-23 39-0037:** declared excess and offered for exchange (Solicitation 24-001). It may have left the collection.
+- **8575 XB-42A:** the museum said display was planned for September 2026; the DB still has it in storage.
+- **8570 XP-81:** the alpha list shows both 44-91000 and 44-91001 in storage, but which is which is unknown, so there is no import and no serial.
+- **Standard J-1s 5181 / 8598:** both records exist; which one is serial 1141 is unknown.
+- **5143 XF-84H:** the museum calls it the first prototype, which suggests 51-17059, not the DB's 51-17060. Not stated outright.
+- **54 F-117A:** the museum calls it an F-117A, the second one built. Kept as is.
+- **5131 AGM-28B:** the alpha list's AGM-28A 62-0072 is unconfirmed.
+- **4202 MC-12W:** status unconfirmed.
+- **8571 X-19:** the fact sheet writes 62-12198A; corrections 1 stored X-19A 62-12198, which describes the same aircraft.

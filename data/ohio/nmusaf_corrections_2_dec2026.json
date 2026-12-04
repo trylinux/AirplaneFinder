@@ -1,0 +1,229 @@
+{
+  "museum_id": 20,
+  "aircraft_patches": [
+    {
+      "id": 4171,
+      "expect": [
+        "MQ-9",
+        "02-4002"
+      ],
+      "set": {
+        "model": "YMQ-9",
+        "variant": "A",
+        "aliases": [
+          "MQ-9",
+          "Reaper",
+          "MQ9",
+          "MQ9A",
+          "Guardian",
+          "Predator B",
+          "PredatorB",
+          "Protector",
+          "Sky Guardian",
+          "SkyGuardian",
+          "MQ-9A",
+          "YMQ9A"
+        ]
+      },
+      "why": "02-4002 is a pre-production YMQ-9 per the museum fact sheet; DB convention for Y-prefixes is model YF-4, variant E."
+    },
+    {
+      "id": 5117,
+      "expect": [
+        "RQ-4",
+        "98-2003"
+      ],
+      "set": {
+        "model": "YRQ-4",
+        "variant": "A",
+        "aliases": [
+          "AV-3",
+          "YRQ-4A",
+          "RQ4",
+          "AV3",
+          "YRQ4A",
+          "RQ4A",
+          "Global Hawk",
+          "GlobalHawk",
+          "RQ-4A",
+          "RQ-4"
+        ]
+      },
+      "why": "98-2003 (AV-3) is a YRQ-4A per the museum fact sheet."
+    },
+    {
+      "id": 4156,
+      "expect": [
+        "A-37",
+        "62-5951"
+      ],
+      "set": {
+        "model": "YA-37",
+        "variant": "A",
+        "aliases": [
+          "A-37",
+          "Super Tweet",
+          "A37",
+          "A37A",
+          "Dragonfly",
+          "SuperTweet",
+          "T-37",
+          "Tweet",
+          "Tweety Bird",
+          "TweetyBird",
+          "A-37A",
+          "YAT-37D"
+        ]
+      },
+      "why": "62-5951 is the YA-37A prototype converted from a YAT-37D per the museum fact sheet."
+    },
+    {
+      "id": 4102,
+      "expect": [
+        "DH-4",
+        null
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "Reproduction DH-4B per the museum fact sheet."
+    },
+    {
+      "id": 5103,
+      "expect": [
+        "B-25",
+        "43-3374"
+      ],
+      "set": {
+        "variant": "D",
+        "aliases": [
+          "B25",
+          "B25B",
+          "Mitchell",
+          "B-25B",
+          "RB-25D"
+        ]
+      },
+      "why": "43-3374 is an RB-25D rebuilt to look like Doolittle's B-25B per the museum fact sheet."
+    },
+    {
+      "id": 4161,
+      "expect": [
+        "A-1",
+        "52-139738"
+      ],
+      "set": {
+        "tail_number": "134600",
+        "aliases": [
+          "A-1",
+          "Sandy",
+          "A1",
+          "A1H",
+          "Sky Raider",
+          "Skyraider",
+          "52-139738"
+        ]
+      },
+      "why": "Airframe is ex-Navy BuNo 134600 painted as The Proud American 52-139738 per the museum fact sheet."
+    },
+    {
+      "id": 4199,
+      "expect": [
+        "U-2",
+        null
+      ],
+      "set": {
+        "tail_number": "56-6722"
+      },
+      "why": "NMUSAF's U-2 is the last U-2A built (fact sheet); 56-6722 per the museum alpha list."
+    },
+    {
+      "id": 5101,
+      "expect": [
+        "F-82",
+        null
+      ],
+      "set": {
+        "variant": "B",
+        "tail_number": "44-65162",
+        "aliases": [
+          "F82",
+          "F82G",
+          "Twin Mustang",
+          "TwinMustang",
+          "F-82G"
+        ]
+      },
+      "why": "An F-82B marked as Moran and Larkins' F-82G per the museum fact sheet; serial 44-65162 per the alpha list."
+    },
+    {
+      "id": 5188,
+      "expect": [
+        "AQM-34",
+        "69-6082"
+      ],
+      "set": {
+        "aircraft_name": "M.R. Ling"
+      },
+      "why": "Name 'M.R. Ling' per the museum fact sheet."
+    },
+    {
+      "id": 4179,
+      "expect": [
+        "KC-97",
+        "52-2630"
+      ],
+      "set": {
+        "aircraft_name": "Zeppelinheim"
+      },
+      "why": "Christened Zeppelinheim in 1973 per the museum fact sheet."
+    },
+    {
+      "id": 4128,
+      "expect": [
+        "B-24",
+        "42-72843"
+      ],
+      "set": {
+        "aircraft_name": "Strawberry Bitch"
+      },
+      "why": "Individual name per the museum fact sheet."
+    },
+    {
+      "id": 5182,
+      "expect": [
+        "SG 38",
+        null
+      ],
+      "set": {
+        "aircraft_name": null
+      },
+      "why": "aircraft_name only repeated the type name Schulgleiter."
+    },
+    {
+      "id": 25307,
+      "expect": [
+        "U-2",
+        null
+      ],
+      "set": {
+        "tail_number": "56-6680"
+      },
+      "why": "NASM inventory A19820380000 is U-2C Article 347, 56-6680 (airandspace.si.edu).",
+      "museum_id": 21
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [
+    {
+      "id": 57,
+      "museum_id": 20,
+      "expect": [
+        "U-2",
+        "56-6680"
+      ],
+      "why": "U-2C 56-6680 is NASM's aircraft (record 25307, now given that serial); NMUSAF's only U-2 is U-2A 4199. 57 was a seed duplicate."
+    }
+  ]
+}
