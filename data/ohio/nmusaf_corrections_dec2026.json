@@ -1,0 +1,1236 @@
+{
+  "museum_id": 20,
+  "aircraft_patches": [
+    {
+      "id": 8581,
+      "expect": [
+        "Ju 52",
+        null
+      ],
+      "set": {
+        "manufacturer": "CASA",
+        "model": "352",
+        "variant": "L",
+        "tail_number": "T.2B-244",
+        "aliases": [
+          "Ju 52/3m",
+          "Tante Ju",
+          "CASA 352",
+          "AAC.1",
+          "Auntie Ju",
+          "AuntieJu",
+          "Iron Annie",
+          "IronAnnie",
+          "TanteJu",
+          "Toucan",
+          "Ju 52",
+          "Ju52",
+          "Junkers Ju 52",
+          "CASA 352L"
+        ]
+      },
+      "why": "Airframe is a Spanish-built CASA 352L, T.2B-244, per the museum fact sheet; matches the other CASA 352L records."
+    },
+    {
+      "id": 4194,
+      "expect": [
+        "OA-12",
+        null
+      ],
+      "set": {
+        "model": "J2F",
+        "variant": "6",
+        "tail_number": "33587",
+        "aliases": [
+          "OA-12",
+          "Duck",
+          "OA12",
+          "J2F6",
+          "J2F-6",
+          "Columbia-built"
+        ]
+      },
+      "why": "Columbia-built Navy J2F-6 BuNo 33587 painted as an OA-12, per the museum fact sheet and alpha list. OA-12 kept as alias."
+    },
+    {
+      "id": 5162,
+      "expect": [
+        "PT-16",
+        null
+      ],
+      "set": {
+        "model": "STA",
+        "variant": null,
+        "tail_number": "NC18922",
+        "aliases": [
+          "PT16",
+          "PT16Y",
+          "STA",
+          "YPT-16",
+          "YPT16",
+          "PT-16",
+          "Ryan STA",
+          "Sport Trainer"
+        ]
+      },
+      "why": "Civil Ryan STA NC18922 shown as the YPT-16; the Air Corps never owned it (per the museum fact sheet, alpha list)."
+    },
+    {
+      "id": 5105,
+      "expect": [
+        "BT-14",
+        null
+      ],
+      "set": {
+        "model": "NA-64",
+        "model_name": "Yale",
+        "aliases": [
+          "BT14",
+          "NA64",
+          "BT-14",
+          "Yale",
+          "NA-64 Yale"
+        ]
+      },
+      "why": "Airframe is an NA-64 Yale (French order, ex-RCAF) displayed as a BT-14, per the museum fact sheet. Matches other NA-64 records."
+    },
+    {
+      "id": 5085,
+      "expect": [
+        "B-10",
+        null
+      ],
+      "set": {
+        "model": "139",
+        "variant": "W",
+        "aliases": [
+          "Martin 139W",
+          "B10",
+          "B-10",
+          "139W"
+        ]
+      },
+      "why": "Airframe is an export Martin 139W from Argentina displayed as a B-10, per the museum fact sheet."
+    },
+    {
+      "id": 8571,
+      "expect": [
+        "X-19",
+        "62-12198A"
+      ],
+      "set": {
+        "variant": "A",
+        "tail_number": "62-12198"
+      },
+      "why": "X-19A 62-12198 per the museum's aerospace-vehicle alpha list; the variant letter had been stored in the serial."
+    },
+    {
+      "id": 5073,
+      "expect": [
+        "AGM-12",
+        null
+      ],
+      "set": {
+        "model_name": "Bullpup",
+        "aircraft_name": null
+      },
+      "why": "Bullpup is the type name, not an individual name."
+    },
+    {
+      "id": 8594,
+      "expect": [
+        "XF-85",
+        null
+      ],
+      "set": {
+        "model_name": "Goblin"
+      },
+      "why": "Type name Goblin per the museum fact sheet."
+    },
+    {
+      "id": 8595,
+      "expect": [
+        "XH-20",
+        null
+      ],
+      "set": {
+        "model_name": "Little Henry"
+      },
+      "why": "Type name Little Henry per the museum fact sheet."
+    },
+    {
+      "id": 4235,
+      "expect": [
+        "VC-118",
+        null
+      ],
+      "set": {
+        "variant": null,
+        "tail_number": "46-0505"
+      },
+      "why": "Museum designates The Independence VC-118 (no suffix) per the museum fact sheet; serial 46-505 per the museum's aerospace-vehicle alpha list."
+    },
+    {
+      "id": 4119,
+      "expect": [
+        "Scout",
+        null
+      ],
+      "set": {
+        "variant": "D-1"
+      },
+      "why": "Museum designates it Scout D-1 per the museum fact sheet."
+    },
+    {
+      "id": 4129,
+      "expect": [
+        "OA-10",
+        null
+      ],
+      "set": {
+        "variant": "A",
+        "tail_number": "46595"
+      },
+      "why": "Displayed as OA-10A per the museum fact sheet; ex-Navy PBY-5A BuNo 46595 per the museum's aerospace-vehicle alpha list."
+    },
+    {
+      "id": 4137,
+      "expect": [
+        "A-24",
+        null
+      ],
+      "set": {
+        "variant": "B",
+        "tail_number": "42-54582"
+      },
+      "why": "A-24B 42-54582 per the museum's aerospace-vehicle alpha list; DB variant and serial were blank."
+    },
+    {
+      "id": 5077,
+      "expect": [
+        "RF-101",
+        "56-166"
+      ],
+      "set": {
+        "tail_number": "56-0166"
+      },
+      "why": "Serial format: museum and DB convention write 56-0166."
+    },
+    {
+      "id": 5112,
+      "expect": [
+        "A-17",
+        "36-207"
+      ],
+      "set": {
+        "tail_number": "36-0207"
+      },
+      "why": "Serial format: museum and DB convention write 36-0207."
+    },
+    {
+      "id": 4141,
+      "expect": [
+        "UC-61",
+        null
+      ],
+      "set": {
+        "tail_number": "NC16817",
+        "construction_number": "3118"
+      },
+      "why": "Registration NC16817 and c/n 3118 per the museum fact sheet."
+    },
+    {
+      "id": 8566,
+      "expect": [
+        "P-63",
+        "43-11728"
+      ],
+      "set": {
+        "construction_number": "33-16"
+      },
+      "why": "c/n 33-16 (same airframe as the blank-serial Robins duplicate 24922, ex FAH 401 / N41964)."
+    },
+    {
+      "id": 8611,
+      "expect": [
+        "BGM-109",
+        null
+      ],
+      "set": {
+        "tail_number": "097"
+      },
+      "why": "Serial 097 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5146,
+      "expect": [
+        "XF-91",
+        null
+      ],
+      "set": {
+        "tail_number": "46-0680"
+      },
+      "why": "Serial 46-680 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5144,
+      "expect": [
+        "X-13",
+        null
+      ],
+      "set": {
+        "tail_number": "54-1620"
+      },
+      "why": "Serial 54-1620 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5177,
+      "expect": [
+        "P-35",
+        null
+      ],
+      "set": {
+        "tail_number": "36-0404"
+      },
+      "why": "Serial 36-404 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5188,
+      "expect": [
+        "AQM-34",
+        null
+      ],
+      "set": {
+        "tail_number": "69-6082"
+      },
+      "why": "Serial 69-6082 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4121,
+      "expect": [
+        "AT-10",
+        null
+      ],
+      "set": {
+        "tail_number": "42-35143"
+      },
+      "why": "Serial 42-35143 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4232,
+      "expect": [
+        "VC-6",
+        null
+      ],
+      "set": {
+        "tail_number": "66-7943"
+      },
+      "why": "Serial 66-7943 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4207,
+      "expect": [
+        "X-1",
+        null
+      ],
+      "set": {
+        "tail_number": "48-1385"
+      },
+      "why": "Serial 48-1385 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4209,
+      "expect": [
+        "X-25",
+        null
+      ],
+      "set": {
+        "tail_number": "68-10770"
+      },
+      "why": "Serial 68-10770 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4178,
+      "expect": [
+        "B-1",
+        null
+      ],
+      "set": {
+        "tail_number": "84-0051"
+      },
+      "why": "Serial 84-0051 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4126,
+      "expect": [
+        "Beaufighter",
+        null
+      ],
+      "set": {
+        "tail_number": "A19-43"
+      },
+      "why": "Serial A19-43 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4212,
+      "expect": [
+        "XF-92",
+        null
+      ],
+      "set": {
+        "tail_number": "46-0682"
+      },
+      "why": "Serial 46-682 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4100,
+      "expect": [
+        "O-52",
+        null
+      ],
+      "set": {
+        "tail_number": "40-2763"
+      },
+      "why": "Serial 40-2763 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4190,
+      "expect": [
+        "C-133",
+        null
+      ],
+      "set": {
+        "tail_number": "56-2008"
+      },
+      "why": "Serial 56-2008 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8574,
+      "expect": [
+        "O-46",
+        null
+      ],
+      "set": {
+        "tail_number": "35-0179"
+      },
+      "why": "Serial 35-179 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4105,
+      "expect": [
+        "SE-5",
+        null
+      ],
+      "set": {
+        "tail_number": "AC 22-325"
+      },
+      "why": "Serial AC 22-325 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4142,
+      "expect": [
+        "Fi 156",
+        null
+      ],
+      "set": {
+        "tail_number": "4389"
+      },
+      "why": "Serial 4389 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8579,
+      "expect": [
+        "EF-111",
+        null
+      ],
+      "set": {
+        "tail_number": "66-0057"
+      },
+      "why": "Serial 66-0057 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4202,
+      "expect": [
+        "MC-12",
+        null
+      ],
+      "set": {
+        "tail_number": "08-0293"
+      },
+      "why": "Serial 08-0293 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8585,
+      "expect": [
+        "D-21",
+        null
+      ],
+      "set": {
+        "tail_number": "90-0524"
+      },
+      "why": "Serial 90-0524 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4216,
+      "expect": [
+        "NT-33",
+        null
+      ],
+      "set": {
+        "tail_number": "51-4120"
+      },
+      "why": "Serial 51-4120 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4236,
+      "expect": [
+        "VC-121",
+        null
+      ],
+      "set": {
+        "tail_number": "53-7885"
+      },
+      "why": "Serial 53-7885 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8590,
+      "expect": [
+        "X-24",
+        null
+      ],
+      "set": {
+        "tail_number": "66-13551"
+      },
+      "why": "Serial 66-13551 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5078,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "set": {
+        "tail_number": "64-0829"
+      },
+      "why": "Serial 64-0829 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8593,
+      "expect": [
+        "YF-4",
+        null
+      ],
+      "set": {
+        "tail_number": "62-12200"
+      },
+      "why": "Serial 62-12200 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8602,
+      "expect": [
+        "MiG-25",
+        null
+      ],
+      "set": {
+        "tail_number": "020657"
+      },
+      "why": "Serial 020657 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5125,
+      "expect": [
+        "F-86",
+        null
+      ],
+      "set": {
+        "tail_number": "50-0477"
+      },
+      "why": "Serial 50-477 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5133,
+      "expect": [
+        "OV-10",
+        null
+      ],
+      "set": {
+        "tail_number": "68-3787"
+      },
+      "why": "Serial 68-3787 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5113,
+      "expect": [
+        "YF-23",
+        null
+      ],
+      "set": {
+        "tail_number": "87-0800"
+      },
+      "why": "Serial 87-0800 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5139,
+      "expect": [
+        "L-4",
+        null
+      ],
+      "set": {
+        "tail_number": "42-36790"
+      },
+      "why": "Serial 42-36790 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5155,
+      "expect": [
+        "F-105",
+        null
+      ],
+      "set": {
+        "tail_number": "60-0504"
+      },
+      "why": "Serial 60-0504 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5187,
+      "expect": [
+        "AQM-34",
+        null
+      ],
+      "set": {
+        "tail_number": "69-6108"
+      },
+      "why": "Serial 69-6108 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5184,
+      "expect": [
+        "S4",
+        null
+      ],
+      "set": {
+        "tail_number": "SC38944"
+      },
+      "why": "Serial SC38944 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4203,
+      "expect": [
+        "XH-26",
+        null
+      ],
+      "set": {
+        "tail_number": "50-1841"
+      },
+      "why": "Serial 50-1841 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4122,
+      "expect": [
+        "AT-11",
+        null
+      ],
+      "set": {
+        "tail_number": "41-27561"
+      },
+      "why": "Serial 41-27561 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4208,
+      "expect": [
+        "X-5",
+        null
+      ],
+      "set": {
+        "tail_number": "50-1838"
+      },
+      "why": "Serial 50-1838 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8605,
+      "expect": [
+        "B-17",
+        null
+      ],
+      "set": {
+        "tail_number": "40-3097"
+      },
+      "why": "Serial 40-3097 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4113,
+      "expect": [
+        "LGM-30",
+        null
+      ],
+      "set": {
+        "tail_number": "63-180"
+      },
+      "why": "Serial 63-180 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4180,
+      "expect": [
+        "RB-47",
+        null
+      ],
+      "set": {
+        "tail_number": "53-4299"
+      },
+      "why": "Serial 53-4299 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4097,
+      "expect": [
+        "PT-1",
+        null
+      ],
+      "set": {
+        "tail_number": "26-0233"
+      },
+      "why": "Serial 26-233 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4133,
+      "expect": [
+        "P-36",
+        null
+      ],
+      "set": {
+        "tail_number": "38-0001"
+      },
+      "why": "Serial 38-001 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8573,
+      "expect": [
+        "C-39",
+        null
+      ],
+      "set": {
+        "tail_number": "38-0515"
+      },
+      "why": "Serial 38-515 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4229,
+      "expect": [
+        "C-119",
+        null
+      ],
+      "set": {
+        "tail_number": "51-8037"
+      },
+      "why": "Serial 51-8037 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4214,
+      "expect": [
+        "P-75",
+        null
+      ],
+      "set": {
+        "tail_number": "44-44553"
+      },
+      "why": "Serial 44-44553 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4107,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "tail_number": "N1387B"
+      },
+      "why": "Serial N1387B per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4165,
+      "expect": [
+        "F-111",
+        null
+      ],
+      "set": {
+        "tail_number": "67-0067"
+      },
+      "why": "Serial 67-0067 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8580,
+      "expect": [
+        "X-29",
+        null
+      ],
+      "set": {
+        "tail_number": "82-0003"
+      },
+      "why": "Serial 82-0003 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4215,
+      "expect": [
+        "XV-6",
+        null
+      ],
+      "set": {
+        "tail_number": "64-18262"
+      },
+      "why": "Serial 64-18262 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4146,
+      "expect": [
+        "Ju 88",
+        null
+      ],
+      "set": {
+        "tail_number": "430650"
+      },
+      "why": "Serial 430650 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8597,
+      "expect": [
+        "La-17",
+        null
+      ],
+      "set": {
+        "tail_number": "112650"
+      },
+      "why": "Serial 112650 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4149,
+      "expect": [
+        "P-38",
+        null
+      ],
+      "set": {
+        "tail_number": "44-53232"
+      },
+      "why": "Serial 44-53232 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4237,
+      "expect": [
+        "VC-140",
+        null
+      ],
+      "set": {
+        "tail_number": "61-2492"
+      },
+      "why": "Serial 61-2492 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5087,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "set": {
+        "tail_number": "69-7263"
+      },
+      "why": "Serial 69-7263 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5084,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "tail_number": "610824"
+      },
+      "why": "Serial 610824 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 8603,
+      "expect": [
+        "MiG-29",
+        null
+      ],
+      "set": {
+        "tail_number": "2960516761"
+      },
+      "why": "Serial 2960516761 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5116,
+      "expect": [
+        "T-39",
+        null
+      ],
+      "set": {
+        "tail_number": "62-4478"
+      },
+      "why": "Serial 62-4478 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5159,
+      "expect": [
+        "PT-22",
+        null
+      ],
+      "set": {
+        "tail_number": "41-15721"
+      },
+      "why": "Serial 41-15721 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5165,
+      "expect": [
+        "MH-53",
+        null
+      ],
+      "set": {
+        "tail_number": "68-10357"
+      },
+      "why": "Serial 68-10357 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5176,
+      "expect": [
+        "PT-13",
+        null
+      ],
+      "set": {
+        "tail_number": "42-17800"
+      },
+      "why": "Serial 42-17800 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 5186,
+      "expect": [
+        "AQM-91",
+        null
+      ],
+      "set": {
+        "tail_number": "70-1075"
+      },
+      "why": "Serial 70-1075 per the museum (alpha list); DB serial was blank."
+    },
+    {
+      "id": 4154,
+      "expect": [
+        "QU-22",
+        null
+      ],
+      "set": {
+        "tail_number": "69-7699"
+      },
+      "why": "Serial 69-7699 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4206,
+      "expect": [
+        "P-59",
+        null
+      ],
+      "set": {
+        "tail_number": "44-22650"
+      },
+      "why": "Serial 44-22650 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 8567,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "set": {
+        "tail_number": "56-0665"
+      },
+      "why": "Serial 56-0665 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4096,
+      "expect": [
+        "Ca.36",
+        null
+      ],
+      "set": {
+        "tail_number": "2378"
+      },
+      "why": "Serial 2378 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4186,
+      "expect": [
+        "B-58",
+        null
+      ],
+      "set": {
+        "tail_number": "59-2458"
+      },
+      "why": "Serial 59-2458 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4134,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "tail_number": "AK987"
+      },
+      "why": "Serial AK987 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4140,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "43-49507"
+      },
+      "why": "Serial 43-49507 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4164,
+      "expect": [
+        "C-123",
+        null
+      ],
+      "set": {
+        "tail_number": "56-4362"
+      },
+      "why": "Serial 56-4362 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4191,
+      "expect": [
+        "A-10",
+        null
+      ],
+      "set": {
+        "tail_number": "78-0681"
+      },
+      "why": "Serial 78-0681 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4143,
+      "expect": [
+        "Fa 330",
+        null
+      ],
+      "set": {
+        "tail_number": "100463"
+      },
+      "why": "Serial 100463 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 8578,
+      "expect": [
+        "NF-16",
+        null
+      ],
+      "set": {
+        "tail_number": "75-0750"
+      },
+      "why": "Serial 75-0750 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4109,
+      "expect": [
+        "CL IV",
+        null
+      ],
+      "set": {
+        "tail_number": "8103"
+      },
+      "why": "Serial 8103 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4147,
+      "expect": [
+        "N1K2",
+        null
+      ],
+      "set": {
+        "tail_number": "5312"
+      },
+      "why": "Serial 5312 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 4217,
+      "expect": [
+        "P-80",
+        null
+      ],
+      "set": {
+        "tail_number": "44-85200"
+      },
+      "why": "Serial 44-85200 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 8586,
+      "expect": [
+        "XF-90",
+        null
+      ],
+      "set": {
+        "tail_number": "46-0688"
+      },
+      "why": "Serial 46-0688 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 8588,
+      "expect": [
+        "B-57",
+        null
+      ],
+      "set": {
+        "tail_number": "52-1499"
+      },
+      "why": "Serial 52-1499 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5090,
+      "expect": [
+        "TM-61",
+        null
+      ],
+      "set": {
+        "tail_number": "11079"
+      },
+      "why": "Serial 11079 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5097,
+      "expect": [
+        "F-15",
+        null
+      ],
+      "set": {
+        "tail_number": "72-0119"
+      },
+      "why": "Serial 72-0119 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5080,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "set": {
+        "tail_number": "11593"
+      },
+      "why": "Serial 11593 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5120,
+      "expect": [
+        "F-100",
+        null
+      ],
+      "set": {
+        "tail_number": "55-3754"
+      },
+      "why": "Serial 55-3754 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5119,
+      "expect": [
+        "AT-38",
+        null
+      ],
+      "set": {
+        "tail_number": "63-8172"
+      },
+      "why": "Serial 63-8172 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5141,
+      "expect": [
+        "Tornado",
+        null
+      ],
+      "set": {
+        "tail_number": "ZA374"
+      },
+      "why": "Serial ZA374 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5152,
+      "expect": [
+        "RF-84",
+        null
+      ],
+      "set": {
+        "tail_number": "52-7259"
+      },
+      "why": "Serial 52-7259 per the museum (fact sheet); DB serial was blank."
+    },
+    {
+      "id": 5151,
+      "expect": [
+        "AQM-34",
+        null
+      ],
+      "set": {
+        "tail_number": "67-21506"
+      },
+      "why": "Serial 67-21506 per the museum (fact sheet); DB serial was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 36,
+      "from_museum_id": 20,
+      "to_museum_id": 23,
+      "expect": [
+        "C-130",
+        "57-0457"
+      ],
+      "display_status": "on_display",
+      "why": "C-130A 57-0457 is at Pima (pimaair.org C-130A page gives this serial); it is absent from NMUSAF's alpha list and loan list."
+    },
+    {
+      "aircraft_id": 37,
+      "from_museum_id": 23,
+      "to_museum_id": 20,
+      "expect": [
+        "C-130",
+        "62-1787"
+      ],
+      "display_status": "on_display",
+      "why": "C-130E 62-1787 is NMUSAF's Hercules (Global Reach Gallery, alpha list); 36 and 37 were swapped."
+    },
+    {
+      "aircraft_id": 8564,
+      "from_museum_id": 20,
+      "to_museum_id": 41,
+      "expect": [
+        "C-45",
+        "52-10893"
+      ],
+      "display_status": "on_display",
+      "why": "C-45H 52-10893 lent to the Museum of Aviation, Robins AFB, Sept 2021 (NMUSAF fact sheet note; delivered by 445th AW C-17, 1 Oct 2021)."
+    },
+    {
+      "aircraft_id": 8566,
+      "from_museum_id": 20,
+      "to_museum_id": 41,
+      "expect": [
+        "P-63",
+        "43-11728"
+      ],
+      "display_status": "on_display",
+      "why": "P-63E 43-11728 lent to the Museum of Aviation, Robins AFB, Sept 2021 (NMUSAF fact sheet note); shown there as RP-63A 42-69654."
+    }
+  ],
+  "deletes": [
+    {
+      "id": 24922,
+      "museum_id": 41,
+      "expect": [
+        "P-63",
+        null
+      ],
+      "why": "Duplicate of 8566: Robins' only P-63E is NMUSAF's 43-11728 on loan (c/n 33-16, ex FAH 401 / N41964). Its history moves into 8566's description."
+    }
+  ]
+}

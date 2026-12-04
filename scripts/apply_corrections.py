@@ -7,7 +7,11 @@ Generic successor to the per-museum fix_*.py scripts. The data file holds:
   aircraft_patches  [{id, expect: [model, tail], set: {...}, why}]
   exhibit_patches   [{aircraft_id, expect: [model, tail], set: {...}, why}]
                     (display_status / notes on the aircraft-museum link)
-  deletes           [{id, expect: [model, tail], why}]
+  relinks           [{aircraft_id, from_museum_id, to_museum_id, expect,
+                      display_status, notes?, why}]  move an airframe: link it to
+                    the new museum, then remove the old link (needs --delete)
+  deletes           [{id, expect: [model, tail], museum_id?, why}]
+                    (museum_id overrides the file-level guard museum)
   museum_patch      {expect: {field: value}, set: {...}, why}   (optional)
 
 Every change is guarded: the record must still be linked to the museum and
@@ -94,8 +98,23 @@ def main():
               + ("" if ok and lid else "\n        ** SKIP: changed since review"))
         if ok and lid:
             plan.append(("patch", f"/api/v1/exhibits/{lid}", c["set"]))
+    for c in spec.get("relinks", []):
+        src, dst = c["from_museum_id"], c["to_museum_id"]
+        ok, a, link = guard(client, c["aircraft_id"], c["expect"], src)
+        lid = link and link.get("link_id")
+        print(f"  RELINK aircraft {c['aircraft_id']:>5} {a.get('model')} "
+              f"{a.get('variant') or ''} {a.get('tail_number') or '-'}: museum {src} -> {dst}"
+              f" ({c.get('display_status', 'on_display')})\n        {c['why']}"
+              + ("" if ok and lid else "\n        ** SKIP: changed since review"))
+        if ok and lid:
+            body = {"aircraft_id": c["aircraft_id"], "museum_id": dst,
+                    "display_status": c.get("display_status", "on_display")}
+            if c.get("notes"):
+                body["notes"] = c["notes"]
+            plan.append(("link", "/api/v1/exhibits", body))
+            plan.append(("delete", f"/api/v1/exhibits/{lid}", None))
     for c in spec.get("deletes", []):
-        ok, a, _ = guard(client, c["id"], c["expect"], mid)
+        ok, a, _ = guard(client, c["id"], c["expect"], c.get("museum_id", mid))
         print(f"  DELETE aircraft {c['id']:>5} {a.get('model')} "
               f"{a.get('tail_number') or '-'}: {c['why']}"
               + ("" if ok else "\n        ** SKIP: changed since review"))
@@ -111,10 +130,13 @@ def main():
     failed = 0
     for kind, path, payload in plan:
         if kind == "delete" and not args.delete:
+            print(f"  hold delete {path} (needs --delete)")
             continue
         try:
             if kind == "patch":
                 call(client.patch, path, payload)
+            elif kind == "link":
+                call(client.post, path, payload)
             else:
                 call(client.delete, path)
             print(f"  ok   {kind} {path}")
