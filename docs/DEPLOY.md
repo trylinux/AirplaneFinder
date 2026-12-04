@@ -93,3 +93,44 @@ Also worth enabling: branch protection on `main` requiring the `test` check.
   refused before changing anything); 2 failed and the rollback is also unhealthy.
 - **Python:** CI runs 3.13. If the server's `.venv` is on a different minor version,
   align them (the README covers rebuilding an orphaned venv).
+
+## nginx: temp files and compression (added Dec 2026)
+
+Two server-side settings live outside the repo and must be recreated on any
+rebuild of the production host.
+
+**Proxy temp path on /storage.** Responses larger than nginx's in-memory proxy
+buffers (~80 KB) are spooled to `proxy_temp_path`. When that directory was on
+the full root disk (or not writable by the worker user), nginx sent the headers
+and then cut every large body off at ~81 KB: `/museums/20` (NMUSAF), `/museums/23`
+(Pima), `/api/v1/exhibits` and the globe endpoint were all truncated for visitors.
+
+```
+sudo mkdir -p /storage/nginx-tmp/{proxy,client_body}
+sudo chown -R www-data:www-data /storage/nginx-tmp
+sudo chmod 700 /storage/nginx-tmp/*
+# /etc/nginx/conf.d/temp-paths.conf
+proxy_temp_path       /storage/nginx-tmp/proxy;
+client_body_temp_path /storage/nginx-tmp/client_body;
+```
+
+**gzip for JSON.** Debian's nginx.conf already has `gzip on;`, so only the
+extra directives go in `/etc/nginx/conf.d/gzip.conf` (repeating `gzip on`
+fails `nginx -t`). `gzip_proxied any` is required because every response
+comes through `proxy_pass`. `/api/v1/exhibits` drops from 31.6 MB to 4.9 MB.
+
+```
+gzip_types application/json text/css application/javascript image/svg+xml;
+gzip_min_length 1024;
+gzip_proxied any;
+```
+
+**Check after any change:**
+
+```
+for p in /museums/20 /museums/23 /api/v1/museums/20; do
+  curl -s -o /dev/null -w "$p got=%{size_download} " https://airplane.museum$p
+  curl -sI https://airplane.museum$p | grep -i content-length
+done
+```
+`got=` must equal `content-length` on every line.

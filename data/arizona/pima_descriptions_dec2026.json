@@ -1,0 +1,3230 @@
+{
+ "_note": "Per-airframe descriptions for Pima Air & Space Museum (museum id 23), written Dec 2026 from each aircraft's page on pimaair.org (WordPress museum_aircraft feed). Keyed by live aircraft id; 'expect' is checked at apply time.",
+ "museum_id": 23,
+ "source_slug": "museum-23",
+ "source_date": "2026-12",
+ "records": [
+  {
+   "id": 105,
+   "expect": [
+    "SR-71",
+    "61-7951"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-sr-71a/",
+   "description": "SR-71A 61-7951 is displayed in the markings of Air Force Plant 42 at Palmdale. The Blackbird fleet set records that still stand, including the absolute speed record of 2,193 mph and the sustained-altitude record of 85,069 ft on 28 July 1976, and a New York to London crossing of 1 hour 55 minutes in 1974."
+  },
+  {
+   "id": 3879,
+   "expect": [
+    "Shackleton",
+    "WL790"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/avro-shackleton-aew-2/",
+   "description": "Shackleton AEW.2 WL790 \"Mr. McHenry\", displayed in the markings of No. 8 Squadron RAF at Lossiemouth in 1991, the year the RAF retired its last Shackletons. It later flew on the US register as N790WL."
+  },
+  {
+   "id": 3880,
+   "expect": [
+    "A500",
+    "N504AX"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/adam-a500/",
+   "description": "Adam A500 N504AX, a twin-boom push-pull business aircraft. The prototype flew in July 2002 and was certified in 2005, but the design came out more than 1,000 lb overweight, so badly that with full fuel it could not carry a pilot."
+  },
+  {
+   "id": 3881,
+   "expect": [
+    "C-27",
+    "90-0171"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/aeritalia-c-27a-spartan/",
+   "description": "C-27A Spartan 90-0171, displayed in the markings of the US Department of State Air Wing at Patrick AFB, Florida, in 2013. Currently in storage."
+  },
+  {
+   "id": 3882,
+   "expect": [
+    "377",
+    "N1038V"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/aero-spacelines-377g-super-guppy/",
+   "description": "Super Guppy Turbine N1038V, one of the outsize Aero Spacelines conversions built to carry rocket stages, displayed in NASA's 1991 markings."
+  },
+  {
+   "id": 3883,
+   "expect": [
+    "Quail",
+    "N1387J"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/aerosport-quail/",
+   "description": "Aerosport Quail N1387J, a small single-seat homebuilt, displayed in the museum's 1998 scheme."
+  },
+  {
+   "id": 3884,
+   "expect": [
+    "A109",
+    "N301CM"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/agusta-a109c-max/",
+   "description": "Agusta A109C N301CM, displayed as operated by The Boeing Company at Mesa, Arizona, in 2019."
+  },
+  {
+   "id": 3885,
+   "expect": [
+    "Falcon II",
+    "N3AV"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/avian-falcon-ii/",
+   "description": "Avian Falcon II N3AV, displayed as owned by Barbara Demaree of Muncie, Indiana, in 1992. Currently in storage."
+  },
+  {
+   "id": 3886,
+   "expect": [
+    "400",
+    "N64VM"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-400-beechjet/",
+   "description": "A Beechjet 400, the business jet Beechcraft developed from the Mitsubishi Diamond after buying the design in 1985. It carries constructor's number RJ-01 and registration N64VM, and is shown as operated by Nektor Industries and Pinnacle Air Charter in March 2025."
+  },
+  {
+   "id": 3887,
+   "expect": [
+    "BD-4",
+    "N42EE"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bede-bd-4/",
+   "description": "Bede BD-4 N42EE, a four-seat homebuilt, displayed as owned by Wright and Hartman in 1999."
+  },
+  {
+   "id": 3888,
+   "expect": [
+    "BD-5",
+    "N505MR"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bede-bd-5j/",
+   "description": "BD-5J Microjet N505MR, the tiny single-seat jet that flew in the opening sequence of the 1983 James Bond film Octopussy, and is displayed in those markings."
+  },
+  {
+   "id": 3889,
+   "expect": [
+    "AT-11",
+    "41-9577"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-at-11/",
+   "description": "AT-11 Kansan 41-9577, the bombardier-training version of the Beech 18, displayed in wartime Army Air Forces markings."
+  },
+  {
+   "id": 3890,
+   "expect": [
+    "AT-7",
+    "42-2438"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-at-7/",
+   "description": "AT-7 Navigator 42-2438, the navigator-training version of the Beech 18, displayed in wartime Army Air Forces markings."
+  },
+  {
+   "id": 3891,
+   "expect": [
+    "Bonanza",
+    "N9493Y"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-bonanza/",
+   "description": "Marion Rice Hart bought this Bonanza in July 1961 and flew it widely for the next twenty years, including solo flights across the Atlantic in her seventies and eighties. Born in 1891, she was the first woman to graduate in chemical engineering from MIT."
+  },
+  {
+   "id": 3892,
+   "expect": [
+    "RC-12",
+    "85-0148"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-rc-12k/",
+   "description": "RC-12K Guardrail 85-0148, an Army signals-intelligence King Air, displayed in the markings of B Company, 1st Military Intelligence Battalion, at Wiesbaden, Germany."
+  },
+  {
+   "id": 3893,
+   "expect": [
+    "S18",
+    "N55681"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-s18d/",
+   "description": "Beech S18D N55681, displayed in the 1938 colours of Prairie Airways of Moose Jaw, Saskatchewan."
+  },
+  {
+   "id": 3894,
+   "expect": [
+    "2000",
+    "N39TU"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-starship/",
+   "description": "Beechcraft 2000A Starship N39TU, the all-composite canard business turboprop, displayed in the colours of Image America in 2001."
+  },
+  {
+   "id": 3895,
+   "expect": [
+    "T-34",
+    "164172"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-t-34c/",
+   "description": "T-34C Turbo Mentor BuNo 164172, displayed in the markings of Training Air Wing 4 at NAS Corpus Christi in 2011."
+  },
+  {
+   "id": 3896,
+   "expect": [
+    "TC-12",
+    "161510"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-tc-12b/",
+   "description": "TC-12B Huron BuNo 161510 trained Navy multi-engine pilots with VT-35 at Corpus Christi, whose markings it wears. It went into storage at Davis-Monthan in September 2006, was transferred on paper to the State Department in 2008 without ever leaving storage, and was sold to the museum as surplus in January 2016."
+  },
+  {
+   "id": 3897,
+   "expect": [
+    "U-8",
+    "56-3701"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-u-8d/",
+   "description": "U-8D Seminole 56-3701, displayed in the markings of Headquarters Detachment, 19th Aviation Battalion, at Fort Richardson, Alaska, in 1966."
+  },
+  {
+   "id": 3898,
+   "expect": [
+    "UC-45",
+    "39213"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-uc-45j-1/",
+   "description": "UC-45J Expeditor BuNo 39213, displayed in the markings of NAS Los Alamitos, California, in 1967."
+  },
+  {
+   "id": 3899,
+   "expect": [
+    "UC-45",
+    "29646"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/beechcraft-uc-47j-2/",
+   "description": "UC-45J Expeditor BuNo 29646, the Navy's version of the Beech 18, displayed in US Army markings of 1967."
+  },
+  {
+   "id": 3900,
+   "expect": [
+    "AH-1",
+    "70-15985"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-ah-1s/",
+   "description": "AH-1S Cobra 70-15985, displayed in the markings of the Arizona Army National Guard's Western Army Aviation Training Site (WAATS) at Marana in 1996."
+  },
+  {
+   "id": 3901,
+   "expect": [
+    "AH-1",
+    "160825"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-ah-1w-supercobra/",
+   "description": "AH-1W SuperCobra BuNo 160825, displayed in the markings of Marine Light Attack Helicopter Squadron 469 (HMLA-469) at Camp Pendleton."
+  },
+  {
+   "id": 3902,
+   "expect": [
+    "HH-1",
+    "158554"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-hh-1n-iroquois/",
+   "description": "HH-1N Twin Huey BuNo 158554 flew search and rescue for MCAS Yuma, whose 2020 markings it wears. The Marine Corps retired the last of its UH-1N family that year."
+  },
+  {
+   "id": 3903,
+   "expect": [
+    "HTL",
+    "122952"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-htl-2/",
+   "description": "HTL-2 BuNo 122952, displayed in the markings of test squadron VX-3 at NAS San Diego in 1948."
+  },
+  {
+   "id": 3904,
+   "expect": [
+    "HTL",
+    "145842"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-htl-7/",
+   "description": "HTL-7 BuNo 145842 trained Navy helicopter pilots at Ellyson Field in 1958, then flew with utility squadron HU-4 from Lakehurst, deploying aboard the icebreakers USS Edisto, USCGC Eastwind and USCGC Westwind between 1962 and 1965. It wears HU-4's 1965 markings."
+  },
+  {
+   "id": 3905,
+   "expect": [
+    "OH-58",
+    "69-16112"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-oh-58a/",
+   "description": "OH-58A Kiowa 69-16112, displayed in Ohio Army National Guard markings."
+  },
+  {
+   "id": 3906,
+   "expect": [
+    "OH-58",
+    "93-0976"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-oh-58d-1/",
+   "description": "OH-58D Kiowa Warrior 93-0976, displayed in the markings of the 6th Squadron, 6th Cavalry, 10th Combat Aviation Brigade, at Fort Drum, New York, in 2015."
+  },
+  {
+   "id": 3907,
+   "expect": [
+    "OH-58",
+    "95-0015"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-oh-58d-2/",
+   "description": "OH-58D Kiowa Warrior 95-0015, displayed in the markings of the 6th Squadron, 6th Cavalry, 10th Combat Aviation Brigade, at Fort Drum, New York, in 2015. Currently in storage."
+  },
+  {
+   "id": 3908,
+   "expect": [
+    "P-39",
+    "42-18814"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-p-39n/",
+   "description": "P-39N Airacobra 42-18814, displayed in the markings of the 110th Tactical Reconnaissance Squadron in New Guinea in 1944."
+  },
+  {
+   "id": 3909,
+   "expect": [
+    "P-63",
+    "43-11727"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-p-63e/",
+   "description": "P-63E Kingcobra 43-11727, displayed in 1945 Army Air Forces markings."
+  },
+  {
+   "id": 3910,
+   "expect": [
+    "UH-1",
+    "63-13141"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-uh-1f/",
+   "description": "UH-1F 63-13141, displayed in the markings of the Air Force Flight Test Center at Edwards AFB in 1966."
+  },
+  {
+   "id": 3911,
+   "expect": [
+    "UH-1",
+    "64-13895"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-uh-1h/",
+   "description": "UH-1H 64-13895 served in Vietnam from February 1966, first with the 56th Transportation Company and the 2nd Signal Group at Tan Son Nhut. On 17 May 1967 it was hit by small-arms fire on a medical evacuation mission, injuring at least one crewman; after repair by Bell it returned to Vietnam that October. It wears Army medevac markings."
+  },
+  {
+   "id": 3912,
+   "expect": [
+    "UH-1",
+    "65-9430"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bell-uh-1m/",
+   "description": "UH-1M 65-9430, displayed in the markings of the Army's 174th Aviation Company in Vietnam in 1966."
+  },
+  {
+   "id": 3913,
+   "expect": [
+    "14-13",
+    "XB-FOU"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bellanca-14-13-2/",
+   "description": "Bellanca 14-13-2 Cruisair XB-FOU, displayed in the markings of the Carlos Ramirez Company of Mexico City."
+  },
+  {
+   "id": 3914,
+   "expect": [
+    "727",
+    "N7004U"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-727-100/",
+   "description": "The fifth Boeing 727 built and the first delivered to a customer, handed over to United Airlines on 29 October 1963. United flew it until 1991 and donated it to the Smithsonian's National Air and Space Museum, which stored it at Davis-Monthan. Currently in storage."
+  },
+  {
+   "id": 3915,
+   "expect": [
+    "737",
+    "B-2921"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-737-300/",
+   "description": "Boeing 737-300 B-2921, displayed in the colours of China Southern Airlines in 2012."
+  },
+  {
+   "id": 3916,
+   "expect": [
+    "747",
+    "N747GE"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-747-121/",
+   "description": "The 25th Boeing 747 built, N747GE was delivered to Pan American on 21 March 1970 and flew as \"Clipper Star of the Union\" until it was renamed in 1982. General Electric later used it as a flying testbed for new jet engines, and it wears GE Aviation's 2018 colours."
+  },
+  {
+   "id": 3917,
+   "expect": [
+    "747",
+    "N747NA"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-747sp/",
+   "description": "Delivered to Pan Am in 1977 as \"Clipper Lindbergh\" and flown by United Airlines from 1986 to 1995, this 747SP was bought by NASA in 1997 to carry SOFIA, the airborne infrared telescope run with the German Aerospace Center. It is displayed as it flew from NASA Armstrong's Palmdale site in 2022."
+  },
+  {
+   "id": 3918,
+   "expect": [
+    "777",
+    "B-HNL"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-777-200/",
+   "description": "B-HNL is the first Boeing 777 built. Rolled out at Everett on 9 April 1994, it made the type's first flight on 12 June 1994 and took part in the certification programme before going into airline service; it is displayed in the Cathay Pacific colours of 2018."
+  },
+  {
+   "id": 3919,
+   "expect": [
+    "787",
+    "N787EX"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-787-8/",
+   "description": "N787EX is the second 787-8 Dreamliner prototype, built at Everett and delivered on 22 December 2009. It flew in the 787's test and certification programme from late 2009 to 2011, and wears All Nippon Airways and Boeing flight-test markings."
+  },
+  {
+   "id": 3920,
+   "expect": [
+    "A160",
+    "A18"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-a160t/",
+   "description": "A160T Hummingbird A18, Boeing's long-endurance unmanned helicopter, displayed in Boeing Advanced Systems markings of 2012. Currently in storage."
+  },
+  {
+   "id": 3921,
+   "expect": [
+    "B-17",
+    "44-85828"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-b-17g/",
+   "description": "B-17G 44-85828, displayed at the 390th Memorial Museum on the museum grounds in the markings of a 390th Bomb Group Fortress in England."
+  },
+  {
+   "id": 3922,
+   "expect": [
+    "B-29",
+    "44-70016"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-b-29/",
+   "description": "B-29 44-70016 \"Sentimental Journey\", displayed in the markings of the 330th Bomb Group on Guam in 1945."
+  },
+  {
+   "id": 3923,
+   "expect": [
+    "B-52",
+    "52-0003"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-b-52a/",
+   "description": "B-52A 52-0003, the last of only three B-52As built, displayed in the markings of the Air Force Flight Test Center at Edwards AFB in the 1960s, where it carried the X-15 rocket plane."
+  },
+  {
+   "id": 3924,
+   "expect": [
+    "B-52",
+    "55-0067"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-b-52d/",
+   "description": "B-52D 55-0067, one of the \"Big Belly\" B-52Ds modified to carry huge conventional bomb loads, displayed in the markings of the 7th Bombardment Wing at Carswell AFB, Texas, in 1981."
+  },
+  {
+   "id": 3925,
+   "expect": [
+    "B-52",
+    "58-0183"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-b-52g/",
+   "description": "B-52G 58-0183, displayed in the markings of the 596th Bomb Squadron, 2nd Bombardment Wing, at Barksdale AFB in January 1991, as the wing prepared for Desert Storm."
+  },
+  {
+   "id": 3926,
+   "expect": [
+    "C-97",
+    "52-2626"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-c-97g/",
+   "description": "C-97G 52-2626, displayed as one of the Stratofreighters that flew International Red Cross relief into Biafra during the Nigerian civil war in 1970."
+  },
+  {
+   "id": 3927,
+   "expect": [
+    "EB-47",
+    "53-2135"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-eb-47e/",
+   "description": "EB-47E 53-2135, an electronic countermeasures Stratojet, displayed in the markings of the 376th Bombardment Wing at Lockbourne AFB, Ohio, in 1964."
+  },
+  {
+   "id": 3928,
+   "expect": [
+    "EC-135",
+    "63-8057"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-ec-135j/",
+   "description": "EC-135J 63-8057, an airborne command post, displayed in the markings of the 9th Airborne Command and Control Squadron at Hickam AFB, Hawaii, which flew Pacific Command's \"Blue Eagle\" missions."
+  },
+  {
+   "id": 3929,
+   "expect": [
+    "KB-50",
+    "49-0372"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-kb-50j/",
+   "description": "KB-50J 49-0372, a B-50 rebuilt as a three-point hose-and-drogue tanker with two J47 jet pods for extra speed, displayed in the markings of the 4505th Air Refueling Wing at Turner AFB, Georgia, in 1959."
+  },
+  {
+   "id": 3930,
+   "expect": [
+    "KC-135",
+    "63-7998"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-kc-135a/",
+   "description": "KC-135A 63-7998 was delivered to the Air Force in 1963 and flew as a tanker for thirty years before NASA took it over for its Reduced Gravity Research Program. Flying steep parabolic arcs, it gave astronauts and researchers about 25 seconds of weightlessness at a time, which earned it the nickname \"Vomit Comet\". It wears NASA's 2004 markings."
+  },
+  {
+   "id": 3931,
+   "expect": [
+    "KC-97",
+    "53-0151"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-kc-97g/",
+   "description": "KC-97G 53-0151, the most numerous tanker version of the Stratofreighter, displayed in the markings of the 9th Strategic Aerospace Wing at Mountain Home AFB, Idaho."
+  },
+  {
+   "id": 3932,
+   "expect": [
+    "PT-17",
+    "41-8882"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-pt-17/",
+   "description": "Stearman PT-17 Kaydet 41-8882, displayed in 1941 Army Air Forces primary-trainer markings."
+  },
+  {
+   "id": 3933,
+   "expect": [
+    "YC-14",
+    "72-1873"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-yc-14/",
+   "description": "YC-14 72-1873, one of two prototypes Boeing built for the Air Force's Advanced Medium STOL Transport competition, with engines mounted above the wing to blow air over the flaps for very short take-offs and landings. It is displayed as flown at the Air Force Flight Test Center at Edwards AFB in 1977."
+  },
+  {
+   "id": 3934,
+   "expect": [
+    "CH-46",
+    "156469"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/boeing-vertol-ch-46e/",
+   "description": "CH-46E Sea Knight BuNo 156469 served from 1969 with Marine medium helicopter squadrons at New River, North Carolina, and later with HMLA-269. It went to AMARG at Davis-Monthan for storage in September 2010 and is displayed in the markings of HMM-163 at MCAS Miramar."
+  },
+  {
+   "id": 3935,
+   "expect": [
+    "Fly Baby",
+    "N9992"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bowers-fly-baby/",
+   "description": "Bowers Fly Baby 1A N9992, a single-seat homebuilt, flown by Roy McCalden of Tucson and donated to the museum in September 1985."
+  },
+  {
+   "id": 3936,
+   "expect": [
+    "SB2A",
+    "FF443"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/brewster-bermuda/",
+   "description": "One of only two Brewster Bermudas known to survive, this aircraft was found at an airfield in Tullahoma, Tennessee, in the 1970s. Traces of British markings on the fuselage suggest it was one of the aircraft built for Britain but never delivered when Brewster closed. It is currently offsite for restoration."
+  },
+  {
+   "id": 3937,
+   "expect": [
+    "Bolingbroke",
+    "10076"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bristol-bolingbroke/",
+   "description": "A Canadian-built Bristol Blenheim restored from the parts of several aircraft around Bolingbroke 10076, and painted as 9118 of No. 115 Squadron RCAF at Annette Island, Alaska, in 1942. Bolingbroke 9118 was credited with helping to sink the Japanese submarine RO-32 that July."
+  },
+  {
+   "id": 3938,
+   "expect": [
+    "Harrier",
+    "ZD353"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/british-aerospace-harrier-gr-5/",
+   "description": "Harrier GR.5 ZD353 joined No. 1 Squadron at RAF Wittering in November 1988 and was badly damaged by an in-flight fire in July 1991, its crew landing it safely at Wittering. Sold as surplus in 2012 after the Harrier left British service, it was restored by Everett Aero and bought by the museum in 2017. It wears the markings of No. 233 Operational Conversion Unit."
+  },
+  {
+   "id": 3939,
+   "expect": [
+    "Hawk",
+    "XX292"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/british-aerospace-hawk-t-1a/",
+   "description": "Hawk T.1A XX292, displayed in the colours of the Red Arrows, the RAF Aerobatic Team, as at RAF Scampton in 2011. The team has flown the Hawk since 1979."
+  },
+  {
+   "id": 3940,
+   "expect": [
+    "Sea Harrier",
+    "ZH810"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/british-aerospace-sea-harrier-fa2/",
+   "description": "Sea Harrier FA2 ZH810, the radar-equipped air defence version flown by the Royal Navy, displayed in the markings of 899 Naval Air Squadron at Yeovilton in 2005."
+  },
+  {
+   "id": 3941,
+   "expect": [
+    "RB-1",
+    "39307"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/budd-rb-1/",
+   "description": "RB-1 Conestoga BuNo 39307, one of the stainless-steel transports Budd built for the Navy, was stricken in October 1944 and sold off. It flew for Aerovias Azteca in Mexico and for the Flying Tiger Line, returned to Mexico as XB-DUZ, and was later abandoned at Douglas, Arizona, where it was bought at auction in 1972. Ned Robinson donated it to the museum in July 1978; it is awaiting restoration."
+  },
+  {
+   "id": 3942,
+   "expect": [
+    "Mustang II",
+    "N53RM"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/bushby-mustang-ii/",
+   "description": "Bushby Mustang II N53RM, a homebuilt two-seater, built by Richard McMurry of Tucson and donated to the museum in July 1986."
+  },
+  {
+   "id": 3943,
+   "expect": [
+    "Sabre",
+    "23147"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/canadair-sabre-mk-v/",
+   "description": "Canadair Sabre Mk.5 23147, displayed in the markings of No. 416 Squadron RCAF at Grostenquin, France, in 1954."
+  },
+  {
+   "id": 3944,
+   "expect": [
+    "Formula One",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cassutt/",
+   "description": "Cassutt Formula One racer, displayed as owned by Jim and Kathy Haun in 1997."
+  },
+  {
+   "id": 3945,
+   "expect": [
+    "120",
+    "NC4191N"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-120/",
+   "description": "Cessna 120 NC4191N, the simplified version of the Cessna 140 without flaps or rear windows, displayed as owned by Nelson Duarte in 1987. Its original fabric-covered wing has been replaced with an aluminium one."
+  },
+  {
+   "id": 3946,
+   "expect": [
+    "150",
+    "N18588"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-150l/",
+   "description": "Cessna 150L N18588, displayed as owned by Johnnie Anderson in 1983."
+  },
+  {
+   "id": 3947,
+   "expect": [
+    "172",
+    "N12774"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-172m/",
+   "description": "Cessna 172M N12774, displayed in the markings of the US Air Force Aero Club at Holloman AFB, New Mexico, in 2018."
+  },
+  {
+   "id": 3948,
+   "expect": [
+    "310",
+    "N182Z"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-310a/",
+   "description": "A Cessna 310A that went from military service to the US Forest Service, which used it as a lead plane, flying ahead of fire bombers to guide them onto the fire. N182Z is displayed in Forest Service markings of 1971."
+  },
+  {
+   "id": 3949,
+   "expect": [
+    "O-2",
+    "68-6901"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-o-2a/",
+   "description": "O-2A 68-6901, displayed in the markings of the 602nd Tactical Control Wing at Davis-Monthan AFB in 1977."
+  },
+  {
+   "id": 3950,
+   "expect": [
+    "T-37",
+    "57-2267"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-t-37b/",
+   "description": "T-37B 57-2267, displayed in the markings of the 71st Flying Training Wing at Vance AFB, Oklahoma, in 1989."
+  },
+  {
+   "id": 3951,
+   "expect": [
+    "U-3",
+    "58-2107"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-u-3a/",
+   "description": "U-3A 58-2107 is displayed in the markings of the 100th Strategic Reconnaissance Wing at Davis-Monthan AFB in 1974. Because its cockpit sat at almost the same height as the U-2's, the wing used U-3s to train new U-2 pilots and to fly chase on their landings."
+  },
+  {
+   "id": 3952,
+   "expect": [
+    "UC-78",
+    "42-39162"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/cessna-uc-78/",
+   "description": "Cessna UC-78B 42-39162, displayed as the Navy JRC-1 it became at NAS Alameda in 1943."
+  },
+  {
+   "id": 3953,
+   "expect": [
+    "XJL",
+    "31400"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/columbia-xjl-1/",
+   "description": "BuNo 31400 is the last of three XJL-1 amphibian prototypes built by Columbia, accepted by the Navy on 29 October 1947 and tested at Patuxent River. Repeated structural failures ended the programme."
+  },
+  {
+   "id": 3954,
+   "expect": [
+    "B-24",
+    "44-44175"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/consolidated-b-24j/",
+   "description": "B-24J 44-44175 flew postwar with the Indian Air Force, which used refurbished Liberators into the 1960s. It is painted on one side as an Indian Air Force No. 6 Squadron aircraft of 1968 and on the other as a 446th Bomb Group Liberator at Bungay, England, in 1944."
+  },
+  {
+   "id": 3955,
+   "expect": [
+    "PB4Y",
+    "59819"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/consolidated-pb4y-2/",
+   "description": "PB4Y-2 Privateer BuNo 59819, displayed in the markings of patrol bombing squadron VPB-120 on Shemya in the Aleutians in 1945."
+  },
+  {
+   "id": 3956,
+   "expect": [
+    "PBY",
+    "9742"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/consolidated-pby-5a/",
+   "description": "PBY-5A Canso amphibian 9742, displayed in the markings of No. 5 (Bomber Reconnaissance) Squadron, Royal Canadian Air Force, in 1944."
+  },
+  {
+   "id": 3957,
+   "expect": [
+    "B-36",
+    "52-2827"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-b-36j/",
+   "description": "B-36J Peacemaker 52-2827 was the last B-36 built. It is displayed in the markings of the 95th Bomb Wing at Biggs AFB, El Paso, Texas."
+  },
+  {
+   "id": 3958,
+   "expect": [
+    "B-58",
+    "61-2080"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-b-58a/",
+   "description": "B-58A Hustler 61-2080, displayed in the markings of the 305th Bombardment Wing at Grissom AFB, Indiana, in 1969, shortly before the Hustler was retired."
+  },
+  {
+   "id": 3959,
+   "expect": [
+    "C-131",
+    "141017"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-c-131f/",
+   "description": "C-131F BuNo 141017, displayed in the markings of Naval Station Guantanamo Bay, Cuba, in 1986."
+  },
+  {
+   "id": 3960,
+   "expect": [
+    "CV-580",
+    "N580HH"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-cv-580/",
+   "description": "Built as a Convair 440 Metropolitan (constructor's number 500) and later converted to an Allison-powered CV-580, N580HH finished its flying career with Raytheon Missiles & Defense in Tucson, whose 2023 markings it wears."
+  },
+  {
+   "id": 3961,
+   "expect": [
+    "F-102",
+    "56-1393"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-f-102a/",
+   "description": "F-102A Delta Dagger 56-1393, displayed in the markings of the 327th Fighter-Interceptor Squadron at George AFB, California, in 1958."
+  },
+  {
+   "id": 3962,
+   "expect": [
+    "F-106",
+    "59-0003"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-f-106a/",
+   "description": "F-106A Delta Dart 59-0003, displayed in the markings of the 5th Fighter-Interceptor Squadron at Minot AFB, North Dakota, in 1984."
+  },
+  {
+   "id": 3963,
+   "expect": [
+    "T-29",
+    "51-7906"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-t-29b/",
+   "description": "T-29B 51-7906, a navigator trainer based on the Convair 240, displayed in the markings of Navy Training Squadron 29 at NAS Corpus Christi in 1966."
+  },
+  {
+   "id": 3964,
+   "expect": [
+    "TF-102",
+    "54-1366"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/convair-tf-102a/",
+   "description": "TF-102A 54-1366, the side-by-side two-seat trainer version of the Delta Dagger, displayed in the markings of the 525th Fighter-Interceptor Squadron at Bitburg, West Germany, in 1962."
+  },
+  {
+   "id": 3965,
+   "expect": [
+    "PQ-14",
+    "44-21819"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/culver-pq-14b/",
+   "description": "PQ-14B 44-21819, a radio-controlled target drone used to train anti-aircraft gunners, displayed in Army Air Forces markings at Biggs Field, El Paso, in 1945."
+  },
+  {
+   "id": 3966,
+   "expect": [
+    "AT-9",
+    "42-56882"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/curtiss-at-9a/",
+   "description": "AT-9A Jeep 42-56882, a twin-engine advanced trainer, still wearing the remains of its original USAAF markings. Currently in storage."
+  },
+  {
+   "id": 3967,
+   "expect": [
+    "C-46",
+    "44-77635"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/curtiss-c-46d/",
+   "description": "C-46D Commando 44-77635, displayed in the markings of the 5th Combat Cargo Squadron, 2nd Combat Cargo Group, at Townsville, Australia, in 1944."
+  },
+  {
+   "id": 3968,
+   "expect": [
+    "F6C",
+    "A-7404"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/curtiss-f6c-4/",
+   "description": "F6C-4 Hawk A-7404, the radial-engined version of the Curtiss Hawk that the Navy bought in 1927, displayed in the markings of Marine Fighter Squadron 10 at San Diego in 1931."
+  },
+  {
+   "id": 3969,
+   "expect": [
+    "O-52",
+    "40-2746"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/curtiss-o-52/",
+   "description": "O-52 Owl 40-2746, displayed in the markings of the 22nd Observation Squadron at Brooks Field, Texas, around 1942."
+  },
+  {
+   "id": 3970,
+   "expect": [
+    "P-40",
+    "41-25163"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/curtiss-p-40e/",
+   "description": "P-40E Warhawk 41-25163, displayed in the markings of the 9th Fighter Squadron, 49th Fighter Group, in New Guinea in 1942."
+  },
+  {
+   "id": 3971,
+   "expect": [
+    "Etendard",
+    "21"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/dassault-etendard-ivm/",
+   "description": "Etendard IVM number 21, displayed in French Navy markings."
+  },
+  {
+   "id": 3972,
+   "expect": [
+    "HU-25",
+    "2132"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/dassault-hu-25a/",
+   "description": "HU-25A Guardian 2132, displayed in the markings of Coast Guard Air Station Mobile, Alabama, in 2001."
+  },
+  {
+   "id": 3973,
+   "expect": [
+    "Mirage III",
+    "R-2107"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/dassault-mirage-iiirs/",
+   "description": "R-2107 is one of the 18 reconnaissance Mirage IIIRS that F+W Emmen built under licence for Switzerland, with cameras in place of the radar nose. It is shown with Fliegerstaffel 10 at Buochs in 2003, the year the Swiss retired their Mirage IIIs."
+  },
+  {
+   "id": 3974,
+   "expect": [
+    "Mystère IV",
+    "57"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/dassault-mystere-iv/",
+   "description": "Mystere IV A number 57 flew from October 1955 with five French Air Force fighter squadrons, beginning with EC 1/12 \"Parisis\" at Cambrai, whose markings it wears, before training pilots at Tours and Salon-de-Provence. It came to Pima for restoration and display in November 2011 on loan from NMUSAF."
+  },
+  {
+   "id": 3975,
+   "expect": [
+    "Alpha Jet",
+    "0049"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/dassault-breguet-dornier-alpha-jet-a/",
+   "description": "Alpha Jet A 0049, displayed in the markings of the Luftwaffe's Jagdbombergeschwader 49 at Furstenfeldbruck, West Germany, in 1980."
+  },
+  {
+   "id": 3976,
+   "expect": [
+    "DHC-7",
+    "N765MC"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/de-havilland-canada-eo-5c-dhc-7-102-dash-7/",
+   "description": "A de Havilland Canada Dash 7 registered N765MC and displayed in US Army markings of 2011. The Army flew a small fleet of civil-registered Dash 7s as airborne surveillance platforms."
+  },
+  {
+   "id": 3977,
+   "expect": [
+    "Vampire",
+    "A79-661"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/de-havilland-t-35-vampire/",
+   "description": "Vampire T.35 A79-661, one of the Australian-built two-seat trainers, displayed in the markings of the RAAF Telstars aerobatic team of the Central Flying School at East Sale in the mid-1960s."
+  },
+  {
+   "id": 3978,
+   "expect": [
+    "DHA-3",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/de-havilland-australia-dha-3-drover-mk-2/",
+   "description": "DHA-3 Drover Mk.2 (constructor's number 5009), displayed as it flew with the Flying Doctor Service from Broken Hill, New South Wales, in 1952; Drovers served the Service from 1952 into the mid-1960s. It has also carried the registrations VH-EBT, VQ-FAP and VH-ADN."
+  },
+  {
+   "id": 3979,
+   "expect": [
+    "A-20",
+    "43-9436"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-a-20g/",
+   "description": "A-20G Havoc 43-9436, displayed in the markings of the 89th Bombardment Squadron, 3rd Bombardment Group, at Nadzab, New Guinea, in 1944."
+  },
+  {
+   "id": 3980,
+   "expect": [
+    "A-24",
+    "42-54654"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-a-24b/",
+   "description": "A-24B 42-54654, the Army Air Forces' version of the Navy's SBD Dauntless dive bomber, displayed in 1945 USAAF markings."
+  },
+  {
+   "id": 3981,
+   "expect": [
+    "A-26",
+    "43-22494"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-a-26c/",
+   "description": "A-26C Invader 43-22494, displayed in the markings of the 319th Bomb Group on Okinawa in 1945."
+  },
+  {
+   "id": 3982,
+   "expect": [
+    "A-4",
+    "142928"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-a-4b/",
+   "description": "A-4B Skyhawk BuNo 142928, displayed in the markings of Marine Attack Squadron 214 at Kaneohe Bay, Hawaii, in 1962."
+  },
+  {
+   "id": 3983,
+   "expect": [
+    "A-4",
+    "148571"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-a-4c/",
+   "description": "A-4C Skyhawk BuNo 148571, displayed as operated by Flight Systems Inc. of Mojave, California, which flew ex-Navy jets on contract target and test work from 1974 to 1981."
+  },
+  {
+   "id": 3984,
+   "expect": [
+    "AIR-2",
+    "TE-04813"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-air-2/",
+   "description": "AIR-2 Genie unguided nuclear air-to-air rocket TE-04813, displayed with the 87th Fighter-Interceptor Squadron at K. I. Sawyer AFB, Michigan, in 1985."
+  },
+  {
+   "id": 3985,
+   "expect": [
+    "B-18",
+    "38-593"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-b-18b/",
+   "description": "B-18B Bolo 38-593, one of the B-18s fitted with radar for anti-submarine patrol, displayed in the markings of the 4th Antisubmarine Squadron, 25th Antisubmarine Wing, at Langley Field in July 1942. It later flew as N66267."
+  },
+  {
+   "id": 3986,
+   "expect": [
+    "B-23",
+    "39-051"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-b-23/",
+   "description": "B-23 Dragon 39-051, displayed as the executive transport it became for Great Lakes Carbon of New York City in 1950."
+  },
+  {
+   "id": 3987,
+   "expect": [
+    "B-26",
+    "64-17653"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-b-26k/",
+   "description": "B-26K Counter Invader 64-17653, displayed in the markings of the 56th Special Operations Wing at Nakhon Phanom, Thailand, which flew night interdiction missions over Laos in 1968-69."
+  },
+  {
+   "id": 3988,
+   "expect": [
+    "C-124",
+    "52-1004"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-124c/",
+   "description": "C-124C Globemaster II 52-1004, displayed in the markings of the 901st Military Airlift Group at Hanscom AFB in 1972."
+  },
+  {
+   "id": 3989,
+   "expect": [
+    "C-133",
+    "59-0527"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-133b/",
+   "description": "C-133B Cargomaster 59-0527, displayed in the markings of the 60th Military Airlift Wing at Travis AFB, California, in 1970."
+  },
+  {
+   "id": 3990,
+   "expect": [
+    "C-47",
+    "41-7723"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-47/",
+   "description": "C-47 41-7723, displayed in the invasion stripes of a USAAF transport in England on D-Day, 6 June 1944."
+  },
+  {
+   "id": 3991,
+   "expect": [
+    "C-54",
+    "42-72488"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-54d/",
+   "description": "C-54D Skymaster 42-72488, displayed in the markings of the 313th Troop Carrier Group at Fassberg, Germany, which flew coal and supplies into Berlin during the 1948-49 airlift."
+  },
+  {
+   "id": 3992,
+   "expect": [
+    "C-9",
+    "159120"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-c-9b/",
+   "description": "C-9B Skytrain II BuNo 159120, displayed in the markings of Fleet Logistics Support Squadron 56 (VR-56) at NAS Oceana, Virginia."
+  },
+  {
+   "id": 3993,
+   "expect": [
+    "DC-7",
+    "N51701"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-dc-7b/",
+   "description": "DC-7B N51701, displayed as operated as a fire bomber by T&G Aviation of Chandler, Arizona, in 1985."
+  },
+  {
+   "id": 3994,
+   "expect": [
+    "EA-1",
+    "135018"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-ea-1f/",
+   "description": "EA-1F Skyraider BuNo 135018, a four-seat electronic countermeasures version, displayed in the markings of VAW-33 aboard USS America in 1967."
+  },
+  {
+   "id": 3995,
+   "expect": [
+    "F3D",
+    "124629"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-f3d-2/",
+   "description": "F3D-2T2 Skyknight BuNo 124629, a night-fighter converted to train radar intercept crews, displayed in the markings of Marine Night Fighter Training Squadron 20 at Cherry Point."
+  },
+  {
+   "id": 3996,
+   "expect": [
+    "F4D",
+    "134748"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-f4d-1/",
+   "description": "F4D-1 Skyray BuNo 134748, displayed in the markings of Douglas Aircraft's flight test division in 1961."
+  },
+  {
+   "id": 3997,
+   "expect": [
+    "R4D",
+    "50826"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-r4d-8/",
+   "description": "R4D-8 Super Skytrooper BuNo 50826, a C-47 rebuilt with a longer fuselage, new wings and more powerful engines, displayed in the markings of Marine Headquarters and Maintenance Squadron 27 at Cherry Point in 1968."
+  },
+  {
+   "id": 3998,
+   "expect": [
+    "SM-75",
+    "59-2406"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-sm-75/",
+   "description": "SM-75 Thor intermediate-range ballistic missile 59-2406, displayed in 1960 RAF markings; Thors were based in England under joint US-British control. Currently in storage."
+  },
+  {
+   "id": 3999,
+   "expect": [
+    "VC-118",
+    "53-3240"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-vc-118a/",
+   "description": "VC-118A Liftmaster 53-3240, displayed in the markings of the 1254th Air Transport Wing (Special Missions) at Andrews AFB in 1962."
+  },
+  {
+   "id": 4000,
+   "expect": [
+    "WB-66",
+    "55-395"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-wb-66d/",
+   "description": "WB-66D Destroyer 55-0395, a weather reconnaissance version, displayed in the markings of the 363rd Tactical Reconnaissance Wing at Shaw AFB in 1969."
+  },
+  {
+   "id": 4001,
+   "expect": [
+    "A-3",
+    "130361"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/douglas-yea-3a/",
+   "description": "A-3A Skywarrior BuNo 130361, displayed in the markings of the Naval Air Test Center at Patuxent River in 1969."
+  },
+  {
+   "id": 4002,
+   "expect": [
+    "Lightning",
+    "53-692"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/english-electric-lightning/",
+   "description": "Lightning F.53 53-692 was built for the Royal Saudi Air Force and is displayed in the markings of No. 5 Squadron RAF as of 1987."
+  },
+  {
+   "id": 4003,
+   "expect": [
+    "415",
+    "N78X"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/erco-415c/",
+   "description": "ERCO Ercoupe 415C N78X, displayed in the museum's own 2004 scheme."
+  },
+  {
+   "id": 4004,
+   "expect": [
+    "VP-1",
+    "N47188"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/evans-vp-1/",
+   "description": "Evans VP-1 Volksplane N47188, a Volkswagen-engined homebuilt, displayed as owned by James Glaze of Tucson in 1990."
+  },
+  {
+   "id": 4005,
+   "expect": [
+    "A-10",
+    "75-0298"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-a-10a/",
+   "description": "A-10A 75-0298, displayed in the markings of the 358th Tactical Fighter Squadron, 355th Tactical Fighter Wing, at neighbouring Davis-Monthan AFB in 1992."
+  },
+  {
+   "id": 4006,
+   "expect": [
+    "C-119",
+    "49-157"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-c-119c_1/",
+   "description": "C-119C 49-157, displayed in the markings of the 907th Troop Carrier Squadron at Clinton County AFB, Ohio, in 1963. Currently in storage."
+  },
+  {
+   "id": 4007,
+   "expect": [
+    "C-119",
+    "49-132"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-c-119c_2/",
+   "description": "C-119C 49-132 is displayed as \"Tanker 81\", the fire bomber it became with Hemet Valley Flying Service in 1975, fitted with an auxiliary J34 jet engine above the fuselage."
+  },
+  {
+   "id": 4008,
+   "expect": [
+    "C-123",
+    "55-4505"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-c-123b/",
+   "description": "C-123B Provider 55-4505, displayed in the markings of the US Coast Guard at Miami in 1972."
+  },
+  {
+   "id": 4009,
+   "expect": [
+    "C-123",
+    "54-580"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-c-123k/",
+   "description": "C-123K Provider 54-0580, which carried two J85 jet pods beneath the wings, is displayed as converted to a fire tanker by Ryan Air Attack of Hemet, California, in 1989."
+  },
+  {
+   "id": 4010,
+   "expect": [
+    "C-82",
+    "44-23006"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-c-82a/",
+   "description": "C-82A Packet 44-23006, displayed in the markings of the 7th Geodetic Squadron, 55th Strategic Reconnaissance Group, at Forbes AFB, Kansas, in 1949."
+  },
+  {
+   "id": 4011,
+   "expect": [
+    "PT-19",
+    "41-14675"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-pt-19a/",
+   "description": "PT-19A Cornell 41-14675, displayed in the markings of the 301st Elementary Flying Training Detachment at Corsicana Field, Texas, in 1941."
+  },
+  {
+   "id": 4012,
+   "expect": [
+    "PT-26",
+    "10530"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairchild-pt-26/",
+   "description": "Fairchild PT-26 Cornell 10530, displayed in 1943 RCAF markings. Part of its skin has been left off to show the internal structure."
+  },
+  {
+   "id": 4013,
+   "expect": [
+    "Gannet",
+    "XL482"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fairey-gannet/",
+   "description": "Gannet AEW.3 XL482, displayed in Royal Navy markings at Lossiemouth in 1978, the year the AEW Gannet was retired."
+  },
+  {
+   "id": 4014,
+   "expect": [
+    "Fi 103",
+    "121536"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fieseler-fi103/",
+   "description": "Fieseler Fi 103 (V-1) flying bomb 121536, displayed as launched by Luftwaffe Flak-Regiment 155(W) from France in 1944."
+  },
+  {
+   "id": 4015,
+   "expect": [
+    "Scooter",
+    "N6WM"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/flaglor-scooter/",
+   "description": "Flaglor Scooter N6WM, a simple single-seat homebuilt, displayed as owned by Willard Monroe of Tucson in 1977."
+  },
+  {
+   "id": 4016,
+   "expect": [
+    "Model 2",
+    "NC605M"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fleet-model-2/",
+   "description": "Fleet Model 2 NC605M (constructor's number 181), displayed in the colours of Gilpin & Greenway Air Lines of Tucson in 1934."
+  },
+  {
+   "id": 4017,
+   "expect": [
+    "Fw 44",
+    "2827"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/focke-wulf-fw-44j/",
+   "description": "Focke-Wulf Fw 44J Stieglitz 2827, displayed in 1942 Finnish Air Force markings as SZ-19. It later flew as OH-SZH and N133JM."
+  },
+  {
+   "id": 4018,
+   "expect": [
+    "C-31",
+    "85-1607"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fokker-c-31a/",
+   "description": "C-31A 85-1607, one of only two Fokker F27-400Ms bought by the US Army, both for the Golden Knights parachute team. It wears the team's 2018 colours."
+  },
+  {
+   "id": 4019,
+   "expect": [
+    "Gnat",
+    "XM694"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/foland-gnat/",
+   "description": "Gnat T.1 XM694, displayed in RAF flight-test colours of 1961."
+  },
+  {
+   "id": 4020,
+   "expect": [
+    "CM.170",
+    "492"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/fouga-magister/",
+   "description": "Fouga CM.170 Magister jet trainer (constructor's number 492, registered N492FM), displayed as owned by Michael W. Leverington in 2013."
+  },
+  {
+   "id": 4418,
+   "expect": [
+    "DC-10",
+    "N220AU"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-dc-10/",
+   "description": "This DC-10-10 was sold to Orbis International in November 1991 and registered N220AU. Orbis, a non-profit that works to prevent blindness, converted it into a flying eye hospital with an operating theatre and classrooms, and flew it around the world. It wears the Orbis markings of 2016."
+  },
+  {
+   "id": 4419,
+   "expect": [
+    "AV-8",
+    "165574"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-av-8b/",
+   "description": "AV-8B Harrier II BuNo 165574, displayed in US Marine Corps markings. The Harrier II was the Marines' short take-off, vertical-landing attack jet, flown in combat from Desert Storm onwards."
+  },
+  {
+   "id": 4420,
+   "expect": [
+    "F-4",
+    "64-0673"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-4c/",
+   "description": "F-4C 64-0673 flew combat in Southeast Asia from 1966 with wings at Cam Ranh Bay, Ubon, Da Nang and Cam Ranh Bay again. On 20 May 1967, flying with the 433rd Tactical Fighter Squadron of the 8th Tactical Fighter Wing, Maj Philip Combies and Lt Daniel Lafferty shot down a MiG-17 in it, the markings it wears today. It later served in Japan and at George AFB, California."
+  },
+  {
+   "id": 4421,
+   "expect": [
+    "F-4",
+    "66-0329"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-4e/",
+   "description": "F-4E 66-0329 was modified in 1969 for the Thunderbirds, which flew the Phantom from 1969 to 1974, and it wears the team's 1973 colours. It later flew with fighter wings at George and Luke AFB and from 1986 as an NF-4E chase aircraft for cruise missile tests at Edwards AFB. It was retired in 1992 and lent to the museum by NMUSAF in April 1994."
+  },
+  {
+   "id": 4422,
+   "expect": [
+    "F-4",
+    "151497"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-4j/",
+   "description": "BuNo 151497 was kept at the factory in 1964 and converted to YF-4J standard as a development aircraft for the F-4J. It later flew test work at the Naval Air Test Facility at Lakehurst, whose 1974 markings it wears, went into storage in 1975 and was lent to Pima by the National Naval Aviation Museum in October 1982."
+  },
+  {
+   "id": 4423,
+   "expect": [
+    "F-4",
+    "153016"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-4n/",
+   "description": "F-4B BuNo 153016 flew from 1966 with Navy fighter squadrons aboard USS Forrestal and USS Coral Sea before being converted to an F-4N in 1975. As an F-4N it served with VMFA-323 aboard USS Coral Sea, which supported the failed Iran hostage rescue attempt in 1980, and finally with VF-21 aboard USS Ranger, whose 1983 markings it wears."
+  },
+  {
+   "id": 4424,
+   "expect": [
+    "F-15",
+    "74-0118"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-15a/",
+   "description": "F-15A 74-0118 trained Eagle pilots with the 405th Tactical Training Wing at Luke AFB from 1982 and the 325th Tactical Fighter Wing at Tyndall AFB, whose 1992 markings it wears. NMUSAF lent it to the museum in April 1993."
+  },
+  {
+   "id": 4425,
+   "expect": [
+    "F/A-18",
+    "163093"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-18a/",
+   "description": "F/A-18A BuNo 163093, painted as it flew with the Navy's Blue Angels in 2012. The team flew the Hornet for more than 30 years, longer than any other type in its history."
+  },
+  {
+   "id": 4426,
+   "expect": [
+    "ADM-20",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-adm-20c/",
+   "description": "ADM-20C Quail, a decoy missile carried by B-52s to confuse enemy radar. NMUSAF lent it to the museum in 1989."
+  },
+  {
+   "id": 4427,
+   "expect": [
+    "F2H",
+    "125690"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-f2h-2p/",
+   "description": "F2H-2P Banshee BuNo 125690 was a photo-reconnaissance aircraft that flew with Navy composite and reconnaissance squadrons and deployed aboard USS Bennington, Intrepid and Forrestal, finishing with Marine photo squadron VMJ-2 in Japan, whose 1958 markings it wears. From 1958 to 2012 it was displayed at St Louis, Cherry Point and the Wings of Eagles museum in New York; at some point its camera nose was replaced with the gun nose of a standard Banshee."
+  },
+  {
+   "id": 4428,
+   "expect": [
+    "F3H",
+    "145221"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-f3h-2/",
+   "description": "F3H-2 Demon BuNo 145221 flew from 1958 with VF-31 and VF-14, deploying aboard USS Franklin D. Roosevelt, and is displayed in the markings of VF-13 aboard USS Shangri-La in 1963."
+  },
+  {
+   "id": 4429,
+   "expect": [
+    "F-101",
+    "57-0282"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-f-101b/",
+   "description": "F-101B Voodoo 57-0282 flew air defence with interceptor units in California, Michigan, North Dakota and Massachusetts from 1959 before joining the New York Air National Guard's 107th Fighter-Interceptor Group at Niagara Falls, whose 1972 markings it wears."
+  },
+  {
+   "id": 4430,
+   "expect": [
+    "FH-1",
+    "111768"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-fh-1/",
+   "description": "FH-1 Phantom BuNo 111768 joined VMF-122 at Cherry Point in October 1947. Commanded by the ace and test pilot Lt Col Marion Carl, VMF-122 was the first Marine jet squadron and also flew as the Marine Phantoms demonstration team. The aircraft was later sold privately, traded back to the Marine Corps museum at Quantico in 1971, damaged in a Mississippi flood while on loan in St Louis, and lent to Pima by the National Museum of the Marine Corps in July 2016."
+  },
+  {
+   "id": 4431,
+   "expect": [
+    "LBD-1",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-lbd-1/",
+   "description": "LBD-1 Gargoyle, an early radio-guided glide bomb for the Navy. It was probably built for testing and never used, and later passed from the Smithsonian's National Air and Space Museum to Pima in 2012."
+  },
+  {
+   "id": 4432,
+   "expect": [
+    "RF-101",
+    "56-0214"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcdonnell-rf-101c/",
+   "description": "RF-101C 56-0214 served in France with the 66th Tactical Reconnaissance Wing at Laon from 1959, moving with the wing to Upper Heyford in England in 1966. It then flew with the Arkansas and Mississippi Air National Guard until 1979 and was lent to the museum by NMUSAF in February 1982."
+  },
+  {
+   "id": 4433,
+   "expect": [
+    "Bf 109",
+    "13045"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/messerschmitt-bf109f-4/",
+   "description": "In 1942 this Bf 109F-4 flew with 6./JG 5 at Petsamo in Finland. On 22 October 1942, while Lt Theodor Weissenberger was flying it on an escort mission, its engine failed and he force-landed. The wreck was recovered from eastern Finland in the 1990s with several other Bf 109s, and the museum acquired it, partly restored, in August 2016. Currently in storage."
+  },
+  {
+   "id": 4434,
+   "expect": [
+    "MiG-15",
+    "1B-0822"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-15bis/",
+   "description": "A Polish-built Lim-2 (MiG-15bis) that flew with several Polish fighter regiments from 1961 into the 1980s. The US Air Force acquired it in the 1980s and had civilian contractors fly it in research projects for the Defense Test and Evaluation Support Agency at Kirtland AFB. NMUSAF lent it to the museum in July 1992; it is painted as a North Korean MiG-15 of 1952."
+  },
+  {
+   "id": 4435,
+   "expect": [
+    "MiG-15",
+    "1A-06038"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-15uti/",
+   "description": "Built at Mielec as a Lim-1 fighter and delivered to the Polish Air Force on 13 November 1953, this aircraft was later rebuilt as a two-seat Lim-1SB trainer and upgraded to Lim-2SB standard in 1974. It wears Polish markings of around 1974."
+  },
+  {
+   "id": 4436,
+   "expect": [
+    "MiG-17",
+    "1C-1905"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-17f/",
+   "description": "A Polish-built Lim-5 (MiG-17F) that flew with advanced and combat training regiments from the 1960s until 1987. It was later acquired by the US Air Force and lent to the museum by NMUSAF in July 1992; it is painted as a North Vietnamese MiG-17 of around 1968."
+  },
+  {
+   "id": 4437,
+   "expect": [
+    "MiG-17",
+    "1D-0634"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-17pf/",
+   "description": "One of the last Lim-5P fighters built in Poland, around 1959-60, this aircraft was rebuilt as a Lim-6M ground-attack aircraft in 1972 and later fitted with cameras as a Lim-6MR. Like several Polish MiGs it was acquired by the US Air Force for test work, and NMUSAF lent it to the museum in July 1992."
+  },
+  {
+   "id": 4438,
+   "expect": [
+    "MiG-21",
+    "2410"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-21pf/",
+   "description": "The second aircraft of the second production batch of MiG-21PFs, 2410 was delivered to the Polish Air Force on 7 May 1964 and flew with the regiment at Lask until its retirement in March 1989. It came to the United States as N21MF in 1991 and reached the museum by trade in October 1998."
+  },
+  {
+   "id": 4439,
+   "expect": [
+    "MiG-23",
+    "23709"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-23mld/",
+   "description": "MiG-23MLD 23709 is believed to have flown with the 655th Fighter Aviation Regiment during the Soviet war in Afghanistan, then moved with the regiment to Parnu in Estonia. It was retired in 1991 and sold to a group in Finland before reaching the museum."
+  },
+  {
+   "id": 4440,
+   "expect": [
+    "MiG-29",
+    "29605"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mig-29/",
+   "description": "Built in the 1980s for the Soviet Air Force, this MiG-29 flew with the 86th Guards Fighter Aviation Regiment in Moldavia and passed to the new Moldovan Air Force when the Soviet Union broke up. It was one of the Moldovan MiG-29s the United States bought in 1997 to keep them from going to Iran."
+  },
+  {
+   "id": 4441,
+   "expect": [
+    "Mi-24",
+    "B4002"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mil-mi-24d/",
+   "description": "Mi-24D Hind 406 was delivered to the East German Air Force around 1977 and was based at Cottbus when Germany reunified in 1990, after which it passed to the unified German forces. It is displayed in East German markings."
+  },
+  {
+   "id": 4442,
+   "expect": [
+    "B-10",
+    "N4232A"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mitchell-warr-b-10/",
+   "description": "Mitchell B-10 ultralight N4232A, sold to Peter McEvoy of Brea, California, in November 1991 and donated to the museum in December 1993."
+  },
+  {
+   "id": 4443,
+   "expect": [
+    "MS-500",
+    "F-BJQH"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/moraine-saulnier-ms500/",
+   "description": "Built in France around 1947, this Criquet, the French-built version of the Fieseler Storch, served the French Air Force in Vietnam and later flew as F-BJQH. Geert E. Frank imported it to the United States in 1974, and it passed to the Military Aircraft Restoration Corporation a year later. It is painted as an Italian Air Force Storch in North Africa in 1940."
+  },
+  {
+   "id": 4444,
+   "expect": [
+    "BGM-109",
+    "12436C0001"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-dynamics-bgm-109g/",
+   "description": "BGM-109G Gryphon ground-launched cruise missile (serial 12436C0001), displayed in 1983 US Air Force markings. The GLCM was withdrawn and destroyed under the 1987 INF Treaty."
+  },
+  {
+   "id": 4445,
+   "expect": [
+    "F-16",
+    "80-0509"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-16a_1/",
+   "description": "F-16A 80-0509, one of two early-production Fighting Falcons at the museum, displayed in the markings of the 465th Fighter Squadron at Tinker AFB, Oklahoma, in 1992."
+  },
+  {
+   "id": 4446,
+   "expect": [
+    "F-16",
+    "80-0527"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-16a_2/",
+   "description": "F-16A 80-0527, displayed in the markings of the Arizona Air National Guard's 162nd Fighter Wing at Tucson International Airport in 1992."
+  },
+  {
+   "id": 4447,
+   "expect": [
+    "F-16",
+    "78-0077"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-16b/",
+   "description": "Two-seat F-16B 78-0077, displayed in the markings of the South Carolina Air National Guard's 157th Tactical Fighter Squadron at McEntire in 1992."
+  },
+  {
+   "id": 4448,
+   "expect": [
+    "F-111",
+    "68-033"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-111e/",
+   "description": "F-111E 68-0033, displayed in the markings of the 77th Tactical Fighter Squadron, 20th Tactical Fighter Wing, at RAF Upper Heyford in 1992."
+  },
+  {
+   "id": 4449,
+   "expect": [
+    "FM-2",
+    "16161"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-motors-fm-2/",
+   "description": "FM-2 Wildcat BuNo 16161, displayed in the markings of the Carrier Qualification Training Unit at Glenview, Illinois, in 1945."
+  },
+  {
+   "id": 4450,
+   "expect": [
+    "TBM-3",
+    "69472"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-motors-tbm-3e/",
+   "description": "TBM-3E Avenger BuNo 69472, displayed in the markings of Torpedo Squadron 1 aboard USS Bennington in 1945."
+  },
+  {
+   "id": 4451,
+   "expect": [
+    "KD6G",
+    "633"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/globe-kd6g-2/",
+   "description": "Globe KD6G-2 Firefly target drone (serial 633), displayed in 1950s Navy markings."
+  },
+  {
+   "id": 4452,
+   "expect": [
+    "N22",
+    "N6328"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/government-aircraft-factory-n22s/",
+   "description": "GAF Nomad N22S N6328, displayed in the markings of the US Customs Service in 1998."
+  },
+  {
+   "id": 4453,
+   "expect": [
+    "A-6",
+    "155713"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-a-6e/",
+   "description": "A-6E Intruder BuNo 155713, displayed in the markings of VA-165 at NAS Whidbey Island in 1984."
+  },
+  {
+   "id": 4454,
+   "expect": [
+    "AF-2",
+    "N9994Z"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-af-2s/",
+   "description": "AF-2S Guardian N9994Z, a Navy anti-submarine aircraft later converted into a fire bomber, displayed as operated by Aero Union of Chico, California, in 1973."
+  },
+  {
+   "id": 4455,
+   "expect": [
+    "E-1",
+    "147227"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-e-1b/",
+   "description": "E-1B Tracer BuNo 147227, displayed in the markings of reserve early-warning squadron VAW-307 at NAS North Island in 1974."
+  },
+  {
+   "id": 4456,
+   "expect": [
+    "EA-6",
+    "158542"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-ea-6b/",
+   "description": "EA-6B Prowler BuNo 158542, displayed in the markings of Marine electronic warfare squadron VMAQ-3 at Cherry Point in 2016."
+  },
+  {
+   "id": 4457,
+   "expect": [
+    "F7F",
+    "80410"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f7f-3/",
+   "description": "F7F-3 Tigercat BuNo 80410, displayed in the markings of Marine Night Fighter Squadron 533 at Cherry Point in 1952."
+  },
+  {
+   "id": 4458,
+   "expect": [
+    "F9F",
+    "125183"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f9f-4/",
+   "description": "F9F-4 Panther BuNo 125183, displayed in the markings of Marine Fighter Squadron 311 at Pusan, Korea, in 1952."
+  },
+  {
+   "id": 4459,
+   "expect": [
+    "F9F",
+    "141121"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f9f-8b/",
+   "description": "F9F-8 BuNo 141121 flew with fighter squadrons at Alameda and Moffett Field from 1955 and was converted in 1957 to an F9F-8B, able to deliver tactical nuclear weapons. It later trained pilots at Chase Field and Kingsville in Texas and with the Naval Air Reserve at Los Alamitos, and wears the markings of VT-23 at Kingsville in 1969."
+  },
+  {
+   "id": 4460,
+   "expect": [
+    "F9F",
+    "144426"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f9f-8p/",
+   "description": "F9F-8P BuNo 144426, the photo-reconnaissance Cougar with a long camera nose, displayed in the markings of Marine Composite Reconnaissance Squadron 2 (VMCJ-2) at Cherry Point in 1958."
+  },
+  {
+   "id": 4461,
+   "expect": [
+    "F9F",
+    "147397"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f9f-8t/",
+   "description": "Two-seat Cougar BuNo 147397 served from 1960 with Navy units in Japan, including VQ-1 at Atsugi, then trained jet students with VA-126 at Miramar and Training Squadrons 25 and 10 in Texas and Florida. It became a TF-9J in 1962 and wears the markings of VT-10 at Pensacola in 1973."
+  },
+  {
+   "id": 4462,
+   "expect": [
+    "F-11",
+    "141824"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f-11a/",
+   "description": "F11F-1 Tiger BuNo 141824 flew with several Pacific Fleet fighter squadrons in 1958-59, deploying aboard USS Midway and USS Lexington, before joining the Blue Angels at Pensacola. It wears the team's colours."
+  },
+  {
+   "id": 4463,
+   "expect": [
+    "F-14",
+    "160684"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-f-14a/",
+   "description": "F-14A Tomcat BuNo 160684, displayed in the markings of VF-111 \"Sundowners\" aboard USS Kitty Hawk in 1979."
+  },
+  {
+   "id": 4464,
+   "expect": [
+    "G-159",
+    "N4NA"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-g-1/",
+   "description": "Gulfstream I N4NA (constructor's number 151), displayed in NASA Johnson Space Center markings of 2002."
+  },
+  {
+   "id": 4465,
+   "expect": [
+    "G-1159",
+    "N948NA"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-g-2/",
+   "description": "Gulfstream II N948NA (constructor's number 222) was one of NASA's Shuttle Training Aircraft, modified to fly like the Space Shuttle on approach so astronauts could practise landings. It is displayed in its 2007 Johnson Space Center markings."
+  },
+  {
+   "id": 4466,
+   "expect": [
+    "HU-16",
+    "51-0022"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-hu-16a/",
+   "description": "HU-16A Albatross 51-0022, displayed in the markings of the 31st Air Rescue Squadron at Clark AB, Philippines, around 1957."
+  },
+  {
+   "id": 4467,
+   "expect": [
+    "J4F",
+    "32976"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-j4f-2/",
+   "description": "J4F-2 Widgeon BuNo 32976, displayed in the markings of NACA at Langley Field, Virginia, in 1948."
+  },
+  {
+   "id": 4468,
+   "expect": [
+    "OV-1",
+    "61-2724"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-ov-1c/",
+   "description": "OV-1C Mohawk 61-2724, displayed in the markings of the US Army's 1st Infantry Division in Vietnam in 1967."
+  },
+  {
+   "id": 4469,
+   "expect": [
+    "S-2",
+    "136468"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-s-2f/",
+   "description": "S-2F Tracker BuNo 136468, displayed in the markings of Naval Air Station Grosse Ile, Michigan, in 1968."
+  },
+  {
+   "id": 4470,
+   "expect": [
+    "HU-16",
+    "N291TC"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-hu-16b-albatross/",
+   "description": "Converted for private recreational flying, this Albatross carried a jet ski in each of two underwing pods that could be lowered into the water after landing. N291TC is displayed as owned by John Gasho Sr. of Tucson in 2021."
+  },
+  {
+   "id": 4471,
+   "expect": [
+    "C-2",
+    "162166"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/grumman-c-2ar-greyhound/",
+   "description": "A C-2A(R) Greyhound from the batch the Navy re-ordered in the 1980s, later fitted with eight-blade propellers and a glass cockpit. BuNo 162166 wears the markings of VRC-40 Detachment II aboard USS Gerald R. Ford in 2026, as the Navy was replacing the Greyhound with the CMV-22B Osprey."
+  },
+  {
+   "id": 4472,
+   "expect": [
+    "C-20",
+    "165093"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/gulfstream-aerospace-c-20g/",
+   "description": "One of four Gulfstream IVs the Navy bought as C-20G logistics transports, fitted with a large cargo door so they could carry freight, passengers or both. BuNo 165093 is shown with VR-51 at MCAS Kaneohe Bay, Hawaii, in 2018; the Navy retired its C-20Gs by 2020."
+  },
+  {
+   "id": 4473,
+   "expect": [
+    "QH-50",
+    "DS-1045"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/gyrodyne-qh-50c/",
+   "description": "Built by Gyrodyne at St James, New York, on 24 January 1963, this QH-50C is believed to be the oldest surviving DASH, the Navy's remote-controlled anti-submarine drone helicopter. Its shipboard service is not known. The National Naval Aviation Museum lent it to Pima in January 1982."
+  },
+  {
+   "id": 4474,
+   "expect": [
+    "YRON",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/gyrodyne-yron-1-rotorcycle/",
+   "description": "YRON-1 Rotorcycle, Gyrodyne's one-man folding helicopter developed for the Marine Corps, displayed in the markings of Marine experimental squadron HMX-1 at Quantico in 1958."
+  },
+  {
+   "id": 4475,
+   "expect": [
+    "Hunter",
+    "J-4035"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hawker-hunter/",
+   "description": "Hunter Mk.58 J-4035, displayed in the markings of the Swiss Air Force's Fliegerstaffel 5 in 1994, the year the Swiss retired their Hunters."
+  },
+  {
+   "id": 4477,
+   "expect": [
+    "Kestrel",
+    "XS690"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hawker-kestrel/",
+   "description": "Kestrel FGA.1 XS690 (US serial 64-18264) flew in 1965 with the Tripartite Evaluation Squadron at RAF West Raynham, where British, West German and American pilots tested the vertical take-off concept that led to the Harrier. It came to the United States after the trials as an XV-6A."
+  },
+  {
+   "id": 4478,
+   "expect": [
+    "AV-8",
+    "159241"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hawker-siddeley-av-8c/",
+   "description": "AV-8C Harrier BuNo 159241, an upgraded AV-8A, displayed in the markings of VMA-513 at MCAS Yuma, Arizona, in 1985."
+  },
+  {
+   "id": 4479,
+   "expect": [
+    "Harrier",
+    "XV804"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hawker-siddeley-harrier-gr-3/",
+   "description": "Harrier GR.3 XV804, displayed in the markings of No. 4 Squadron RAF at Gutersloh, West Germany, in 1989."
+  },
+  {
+   "id": 4480,
+   "expect": [
+    "TAV-8",
+    "159382"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hawker-siddeley-tav-8a/",
+   "description": "TAV-8A BuNo 159382 is one of only eight two-seat Harrier trainers built by British Aerospace for the Marine Corps in 1975-76. It is displayed in the markings of VMAT-203 aboard USS Roosevelt in 1976."
+  },
+  {
+   "id": 4481,
+   "expect": [
+    "UH-12",
+    "N7725C"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hiller-uh12c/",
+   "description": "Hiller UH-12C N7725C, displayed as owned by C. T. Jensen in 1959."
+  },
+  {
+   "id": 4482,
+   "expect": [
+    "OH-6",
+    "67-16381"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hughes-oh-6a/",
+   "description": "OH-6A Cayuse 67-16381, displayed in the markings of B Troop, 3rd Squadron, 17th Cavalry, in Vietnam in 1970."
+  },
+  {
+   "id": 4483,
+   "expect": [
+    "TH-55",
+    "67-15418"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hughes-th-55a/",
+   "description": "TH-55A Osage 67-15418, the Army's primary training helicopter, displayed in the markings of the Primary Helicopter Training Center at Fort Wolters, Texas, around 1970."
+  },
+  {
+   "id": 4484,
+   "expect": [
+    "Jet Provost",
+    "XM464"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/hunting-jet-provost/",
+   "description": "Jet Provost T.3A XM464, displayed in the markings of No. 1 Flying Training School, Royal Air Force, in 1990."
+  },
+  {
+   "id": 4485,
+   "expect": [
+    "Il-2",
+    "5612"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/ilyushin-il-2/",
+   "description": "Il-2M Shturmovik 5612, displayed in the markings of the Soviet Navy's 7th Guards Assault Aviation Regiment of the Red Banner Baltic Fleet in 1944."
+  },
+  {
+   "id": 4486,
+   "expect": [
+    "HH-43",
+    "62-4531"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/kaman-hh-43f/",
+   "description": "HH-43F Huskie 62-4531, a local base rescue and firefighting helicopter, displayed in the markings of the 42nd Aerospace Rescue and Recovery Squadron at Luke AFB, Arizona, in 1972."
+  },
+  {
+   "id": 4487,
+   "expect": [
+    "SH-2",
+    "150155"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/kaman-sh-2f/",
+   "description": "SH-2F Seasprite BuNo 150155, displayed in the markings of Light Anti-Submarine Helicopter Squadron 31 (HSL-31) at NAS North Island, California."
+  },
+  {
+   "id": 4488,
+   "expect": [
+    "OH-43",
+    "139974"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/kaman-oh-43d/",
+   "description": "Kaman OH-43D Huskie BuNo 139974, displayed in the markings of Marine Helicopter Squadron One (HMX-1) at Quantico, Virginia, in 1962."
+  },
+  {
+   "id": 4489,
+   "expect": [
+    "CQ-24",
+    "A94-0031"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/kaman-cq-24a/",
+   "description": "An unmanned K-MAX cargo helicopter, developed by Kaman and Lockheed Martin to fly supply loads without a crew and tested in Afghanistan resupplying Marine Corps units. Displayed in US Marine Corps markings; it has also carried BuNo 169222 and civil registration N360KA."
+  },
+  {
+   "id": 4490,
+   "expect": [
+    "Viking",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/l-3-unmanned-systems-bai-viking-300/",
+   "description": "L-3/BAI Viking 300, a small fixed-wing unmanned aircraft."
+  },
+  {
+   "id": 4491,
+   "expect": [
+    "95",
+    "N1512H"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/helton-lark/",
+   "description": "Helton Lark 95 N1512H (constructor's number 9512), a light two-seater developed from the Culver Cadet, displayed as owned by Tatnall Hillman in 1989. Currently in storage."
+  },
+  {
+   "id": 4492,
+   "expect": [
+    "23",
+    "N88B"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/learjet-model-23/",
+   "description": "Learjet 23 N88B (constructor's number 23-015), an early example of the first Learjet model, displayed as owned by Louise Timken in 1992."
+  },
+  {
+   "id": 4493,
+   "expect": [
+    "AP-2",
+    "135620"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-ap-2h/",
+   "description": "BuNo 135620 is one of only four SP-2H Neptunes rebuilt as AP-2Hs for TRIM, a Vietnam War project that used forward-looking infrared and low-light television to find and attack supply traffic on the Ho Chi Minh Trail. It is displayed in the markings of VAH-21, which flew them from Sangley Point and Cam Ranh Bay in 1968."
+  },
+  {
+   "id": 4494,
+   "expect": [
+    "C-130",
+    "57-0493"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-c-130d/",
+   "description": "C-130D Hercules 57-0493, one of the ski-equipped Hercules flown on the Greenland ice cap and in Antarctica, displayed in the markings of the New York Air National Guard's 109th Tactical Airlift Group at Schenectady in 1984."
+  },
+  {
+   "id": 4495,
+   "expect": [
+    "C-141",
+    "67-0013"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-c-141b/",
+   "description": "C-141B Starlifter 67-0013, displayed in the markings of the 305th and 514th Air Mobility Wings at McGuire AFB, New Jersey, in 2000."
+  },
+  {
+   "id": 4496,
+   "expect": [
+    "D-21",
+    "533"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-d-21b/",
+   "description": "D-21B article 533, one of the Mach 3 reconnaissance drones launched from B-52s, displayed in the markings of the 4200th Support Squadron at Beale AFB in 1971."
+  },
+  {
+   "id": 4497,
+   "expect": [
+    "EC-121",
+    "53-0554"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-ec-121t/",
+   "description": "EC-121T Warning Star 53-0554, displayed in the markings of the 79th Airborne Warning and Control Squadron at Homestead AFB, Florida, in 1974."
+  },
+  {
+   "id": 4498,
+   "expect": [
+    "F-94",
+    "51-5623"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-f-94c/",
+   "description": "F-94C Starfire 51-5623, displayed in the markings of the 354th Fighter-Interceptor Squadron at Oxnard AFB, California, in 1953."
+  },
+  {
+   "id": 4499,
+   "expect": [
+    "F-104",
+    "57-1323"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-f-104d/",
+   "description": "F-104D 57-1323, a two-seat Starfighter, displayed in the markings of the Puerto Rico Air National Guard's 156th Tactical Fighter Group at San Juan in 1974."
+  },
+  {
+   "id": 4500,
+   "expect": [
+    "L-049",
+    "N90831"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-l-049/",
+   "description": "Lockheed L-049 Constellation N90831, displayed in the colours of Trans World Airlines in 1950."
+  },
+  {
+   "id": 4501,
+   "expect": [
+    "Model 10",
+    "N4963C"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-model-10/",
+   "description": "Lockheed 10A Electra N4963C (constructor's number 1011), displayed in the 1934 colours of Northwest Airlines. In its long career it also served the Army Air Forces as 42-56638 and the Honduran Air Force as FAH-104."
+  },
+  {
+   "id": 4502,
+   "expect": [
+    "Model 18",
+    "12481"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-model-18/",
+   "description": "R5O-5 Lodestar BuNo 12481, the Navy version of the Lockheed Model 18, displayed in the markings of NAS Anacostia, Washington DC, around 1943. After the war it flew on the civil registers of the United States and South Africa."
+  },
+  {
+   "id": 4503,
+   "expect": [
+    "P-2",
+    "150281"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-p-2h/",
+   "description": "P-2H Neptune BuNo 150281, displayed in the markings of Naval Reserve patrol squadron VP-94 at NAS New Orleans in 1976. Currently in storage."
+  },
+  {
+   "id": 4504,
+   "expect": [
+    "P2V",
+    "N14448"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-p2v-7/",
+   "description": "P2V-7 Neptune N14448 (Navy BuNo 135593, later CF-MQW) was converted into an aerial fire tanker, and is displayed as operated by Black Hills Aviation of Alamogordo, New Mexico, in 1975."
+  },
+  {
+   "id": 4505,
+   "expect": [
+    "P-38",
+    "42-12847"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-p-38g/",
+   "description": "P-38G 42-12847 is being restored in the markings of the 39th Fighter Squadron, 35th Fighter Group, at Port Moresby, New Guinea, in 1942."
+  },
+  {
+   "id": 4506,
+   "expect": [
+    "P-80",
+    "45-8612"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-p-80c/",
+   "description": "P-80B Shooting Star 45-8612, displayed in the markings of the 22nd Fighter Bomber Squadron, 36th Fighter Group, at Furstenfeldbruck, Germany, in 1949."
+  },
+  {
+   "id": 4507,
+   "expect": [
+    "S-3",
+    "160604"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-s-3b/",
+   "description": "S-3B Viking BuNo 160604 was the 184th of 187 Vikings built, delivered in 1978. It flew with VS-31 aboard USS Eisenhower during Operation Desert Shield and is displayed in the markings of VS-21 at Atsugi, Japan, in 2004."
+  },
+  {
+   "id": 4508,
+   "expect": [
+    "T-1",
+    "144200"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-t-1a/",
+   "description": "T-1A Seastar BuNo 144200, Lockheed's carrier-capable jet trainer, displayed in the markings of NAS Quonset Point, Rhode Island, in 1970."
+  },
+  {
+   "id": 4509,
+   "expect": [
+    "T-33",
+    "51-16992"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-t-33a_1/",
+   "description": "T-33A 51-16992, displayed in the markings of the 78th Fighter Wing at Hamilton AFB, California, in 1960."
+  },
+  {
+   "id": 4510,
+   "expect": [
+    "T-33",
+    "53-6145"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-t-33a_2/",
+   "description": "T-33A 53-6145, displayed in the markings of the 363rd Tactical Reconnaissance Wing at Shaw AFB in 1974."
+  },
+  {
+   "id": 4511,
+   "expect": [
+    "TV-2",
+    "136810"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-tv-2/",
+   "description": "TV-2 BuNo 136810, the Navy's version of the T-33 trainer, displayed in the markings of the Marine Corps Headquarters flight section at Andrews AFB in 1975."
+  },
+  {
+   "id": 4512,
+   "expect": [
+    "VC-121",
+    "48-614"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-vc-121a/",
+   "description": "This VC-121A was the first of two Constellations assigned to Dwight D. Eisenhower, serving him in the early 1950s while he was Supreme Allied Commander in Europe. Like all of Eisenhower's Connies it was named \"Columbine\". It is displayed in the markings of the 7167th Special Air Missions Squadron at Wiesbaden in 1951."
+  },
+  {
+   "id": 4513,
+   "expect": [
+    "VC-140",
+    "61-2489"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-vc-140/",
+   "description": "VC-140B JetStar 61-2489, displayed in the markings of the 89th Military Airlift Wing (Special Missions) at Andrews AFB in 1966, which flew senior government officials."
+  },
+  {
+   "id": 4514,
+   "expect": [
+    "VP-3",
+    "150511"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-vp-3a/",
+   "description": "VP-3A BuNo 150511, an Orion stripped of its anti-submarine equipment and fitted with passenger seating, galley and baggage space as a VIP transport. It is displayed as it flew with the CINCUSNAVEUR executive transport detachment at NAS Sigonella, Sicily, in 1999."
+  },
+  {
+   "id": 4515,
+   "expect": [
+    "YO-3",
+    "69-18006"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-yo-3a/",
+   "description": "YO-3A 69-18006, one of the ultra-quiet night observation aircraft Lockheed built for the Army to find enemy movements in Vietnam without being heard. It is displayed in the markings of the 73rd Aviation Company in South Vietnam in 1970."
+  },
+  {
+   "id": 4516,
+   "expect": [
+    "PV-2",
+    "37257"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-vega-pv-2/",
+   "description": "PV-2 Harpoon BuNo 37257, displayed in the markings of the Naval Air Reserve at Minneapolis."
+  },
+  {
+   "id": 4517,
+   "expect": [
+    "P-3",
+    "N145CS"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-p-3/",
+   "description": "Built for the Navy as P-3B BuNo 155299, this Orion served the Royal Australian Air Force as A9-299 before being converted to a P-3 AEW&C with a rotodome radar. As N145CS it hunted smuggling aircraft for US Customs and Border Protection's Air and Marine Operations, whose 2023 markings it wears."
+  },
+  {
+   "id": 4518,
+   "expect": [
+    "EP-3",
+    "156511"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/lockheed-ep-3e/",
+   "description": "EP-3E ARIES II BuNo 156511, a signals-intelligence conversion of the P-3 Orion. It is displayed in the markings of Fleet Air Reconnaissance Squadron One (VQ-1) at NAS Whidbey Island in 2024."
+  },
+  {
+   "id": 4519,
+   "expect": [
+    "404",
+    "N462M"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-404/",
+   "description": "Martin 404 airliner N462M (constructor's number 14153, also N462A), displayed as owned by Marvin Janzen in 1975."
+  },
+  {
+   "id": 4520,
+   "expect": [
+    "B-26",
+    "41-31856"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-b-26b/",
+   "description": "B-26B Marauder 41-31856, currently undergoing restoration."
+  },
+  {
+   "id": 4521,
+   "expect": [
+    "B-57",
+    "55-4274"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-b-57e/",
+   "description": "B-57E 55-4274, displayed in the markings of the 363rd Tactical Reconnaissance Wing at Shaw AFB, South Carolina, in 1970."
+  },
+  {
+   "id": 4522,
+   "expect": [
+    "PBM-5",
+    "122071"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-pbm-5a/",
+   "description": "PBM-5A Mariner amphibian BuNo 122071, displayed in the markings of Transport Squadron 21 (VR-21) at NAS Barbers Point, Hawaii, around 1950."
+  },
+  {
+   "id": 4523,
+   "expect": [
+    "WB-57",
+    "N925NA"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-wb-57f/",
+   "description": "WB-57F N925NA, a long-span high-altitude research Canberra with two TF33 turbofans and two auxiliary J60 jets, displayed in NASA's 1975 markings. Currently in storage."
+  },
+  {
+   "id": 4524,
+   "expect": [
+    "JRM",
+    "76820"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/martin-jrm-philippine-mars/",
+   "description": "One of only five production Martin Mars flying boats, the largest flying boats the US Navy put into service. BuNo 76820 is displayed in the Navy transport markings it wore in 1955."
+  },
+  {
+   "id": 4525,
+   "expect": [
+    "HUM-1",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcculloch-hum-1/",
+   "description": "HUM-1 BuNo 133817, a small two-seat helicopter McCulloch built for Navy evaluation, tested at the Naval Air Test Center at Patuxent River from June 1953 and stricken in August 1955. The National Naval Aviation Museum lent it to Pima in October 1974."
+  },
+  {
+   "id": 4526,
+   "expect": [
+    "J-2",
+    "N4039G"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mcculloch-j-2/",
+   "description": "This McCulloch J-2 gyroplane was the first production aircraft delivered to a customer, Winn Air Aviation of Van Nuys, in June 1971. It passed through several owners, ending with Daryl Riva of Tucson, who donated it to the museum in July 1989."
+  },
+  {
+   "id": 4527,
+   "expect": [
+    "MQ-1",
+    "00-3067"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/general-atomics-mq-1b-predator/",
+   "description": "Predator 00-3067 is displayed as it was flown by the Arizona Air National Guard's 214th Reconnaissance Group over Afghanistan in 2012. The Air Force retired its last Predators in 2018."
+  },
+  {
+   "id": 4528,
+   "expect": [
+    "Meteor",
+    "WF877"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/gloster-meteor/",
+   "description": "Two-seat Meteor T.7 WF877, displayed in the markings of the Israeli Air Force's 119 Squadron in 1957."
+  },
+  {
+   "id": 4529,
+   "expect": [
+    "CQ-10",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/mmist-cq-10a/",
+   "description": "CQ-10A Snowgoose, an autonomous powered-parafoil cargo drone that can carry up to 600 lb in six bays and fly a pre-loaded route with no input from a ground controller."
+  },
+  {
+   "id": 5199,
+   "expect": [
+    "Ki-115",
+    "1002"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/nakajima-ki-115/",
+   "description": "A Nakajima Ki-115 Tsurugi (serial 1002), a simple single-seat attack aircraft built late in the war for one-way suicide missions, displayed in Imperial Japanese Army Air Force markings of 1945."
+  },
+  {
+   "id": 5200,
+   "expect": [
+    "Ki-43",
+    "6430"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/nakajima-ki-43/",
+   "description": "Ki-43-IIb Hayabusa 6430, displayed in the markings of the Imperial Japanese Army Air Force's 63rd Sentai at Hollandia, New Guinea, in 1944."
+  },
+  {
+   "id": 5201,
+   "expect": [
+    "N3N",
+    "N45084"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/naval-aircraft-factory-n3n-3/",
+   "description": "Delivered to the Navy in 1941, this N3N-3 trainer was later sold to Jensen Flying Service and modified for aerial firefighting. The US Forest Service lent it to the museum in 1990 under a programme to preserve historic firefighting aircraft, and the museum bought it in 2015."
+  },
+  {
+   "id": 5202,
+   "expect": [
+    "AGM-28",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-agm-28a/",
+   "description": "AGM-28A Hound Dog, a jet-powered nuclear cruise missile carried under the wings of the B-52, displayed in 1960s US Air Force markings. The museum gives serials 59-2866 and 60-2092, so the display appears to be built from two missiles. Currently in storage."
+  },
+  {
+   "id": 5203,
+   "expect": [
+    "B-25",
+    "43-27712"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-b-25j/",
+   "description": "B-25J 43-27712 went to the Eleventh Air Force in Alaska in June 1944. Its wartime role there is uncertain: unit records place it with the 77th Bomb Squadron on Attu, but photographs and the recollections of Maj Gen Harry A. Johnson suggest he used it as a personal transport. It was retired to Davis-Monthan in 1958 and lent to the museum by NMUSAF in 1972."
+  },
+  {
+   "id": 5204,
+   "expect": [
+    "CT-39",
+    "62-4449"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-ct-39a/",
+   "description": "Delivered as a T-39A on 28 December 1962, 62-4449 flew as a staff transport for Air Defense Command, Air University and the 1001st Composite Wing at Andrews AFB before joining the 1402nd Military Airlift Squadron. It became a CT-39A in 1977 and was lent to the museum by NMUSAF in April 1986."
+  },
+  {
+   "id": 5205,
+   "expect": [
+    "F-100",
+    "54-1823"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-f-100c/",
+   "description": "F-100C 54-1823 began with the 322nd Fighter-Day Group at Foster AFB, Texas, in 1955 and went on to train pilots at Nellis and Luke, serve in Korea, and fly with Air National Guard units in Kansas, Ohio and finally Arizona at Tucson. It is displayed in the markings of the 4510th Combat Crew Training Wing at Luke AFB in 1968."
+  },
+  {
+   "id": 5206,
+   "expect": [
+    "F-107",
+    "55-5118"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-f-107a/",
+   "description": "The first of only three F-107As built. 55-5118 made the type's first flight at Edwards AFB in September 1956, flown by North American test pilot Robert Baker, and later flew research with NACA. After years in storage it was lent to the museum by NMUSAF in June 1974."
+  },
+  {
+   "id": 5207,
+   "expect": [
+    "F-86",
+    "50-0600"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-f-86e/",
+   "description": "F-86E 50-0600 went to Korea in December 1951 and flew with the 51st Fighter Interceptor Wing at Suwon until the 1953 armistice, the markings it now wears. It stayed in Japan with Far East units until 1955."
+  },
+  {
+   "id": 5208,
+   "expect": [
+    "F-86",
+    "53-1525"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-f-86h/",
+   "description": "F-86H 53-1525 trained pilots at Nellis AFB before serving with reserve units and the Maryland and New Jersey Air National Guard until 1965. It was lent to the museum by NMUSAF in 1974 and wears the markings of the 474th Fighter Bomber Wing at Clovis AFB, New Mexico, in 1954."
+  },
+  {
+   "id": 5209,
+   "expect": [
+    "F-86",
+    "53-0965"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-f-86l/",
+   "description": "Delivered in June 1955 as an F-86D, 53-0965 was converted to an F-86L in 1957 and flew air defence with the Iowa and then California Air National Guard at Fresno until 1966. It was lent to the museum by NMUSAF in 1974."
+  },
+  {
+   "id": 5210,
+   "expect": [
+    "FJ-4",
+    "139531"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-fj-4b/",
+   "description": "BuNo 139531 is the first FJ-4B Fury built and served as the type's prototype, first flying on 3 December 1956. It later flew with Naval Air Reserve units at Glenview and Atlanta, becoming an AF-1E in 1962, and went into storage in 1965. The National Naval Aviation Museum lent it to Pima in May 1978."
+  },
+  {
+   "id": 5211,
+   "expect": [
+    "NA-64",
+    "N4735G"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-bt-14a/",
+   "description": "Built in 1940 for France and diverted to Canada after France fell, this NA-64 trained RCAF pilots at Camp Borden and wireless operators at RCAF schools. Sold off in 1946, it later came to the United States and was donated to the museum in 1974 by Alvin Broeker and John Jackson."
+  },
+  {
+   "id": 5212,
+   "expect": [
+    "OV-10",
+    "155499"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-ov-10d/",
+   "description": "OV-10D Bronco BuNo 155499 served with Marine Observation Squadron 2 (VMO-2) from 1984, with spells at Patuxent River and with test squadron VX-5 at China Lake, before returning to VMO-2 at Camp Pendleton. It was retired in June 1993 and lent to the museum by the National Museum of the Marine Corps in 1995."
+  },
+  {
+   "id": 5213,
+   "expect": [
+    "P-51",
+    "44-63272"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-p-51d/",
+   "description": "A composite Mustang, about 60 per cent original North American parts with the rest made by Pima's restoration staff and volunteers. It is painted as the P-51D flown by Louis E. Curdes with the 4th Fighter Squadron, 3rd Air Commando Group, at Laoag, Philippines, in 1945."
+  },
+  {
+   "id": 5214,
+   "expect": [
+    "RA-5",
+    "149289"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-ra-5c/",
+   "description": "Built as an A-5A nuclear bomber, BuNo 149289 flew with heavy attack squadrons aboard USS Independence in 1963-64 before North American converted it to an RA-5C reconnaissance aircraft. It then served with several RVAH squadrons from Sanford and Albany, deploying aboard USS America and USS Constellation, and was retired in September 1970."
+  },
+  {
+   "id": 5215,
+   "expect": [
+    "T-28",
+    "140481"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-t-28c/",
+   "description": "T-28C BuNo 140481 trained Navy pilots at NAS Whiting Field, Florida, alternating between Training Squadrons 3 and 6 and the reserve fleet at Pensacola from 1965 until it went into storage at Davis-Monthan in December 1974. The National Naval Aviation Museum lent it to Pima in 1976."
+  },
+  {
+   "id": 5216,
+   "expect": [
+    "T-2",
+    "157050"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-t-2c/",
+   "description": "T-2C Buckeye BuNo 157050 trained Navy jet students with VT-23 at Kingsville, Texas, from 1974 and with VT-10 and VT-4 at Pensacola. The National Naval Aviation Museum lent it to Pima in April 2003."
+  },
+  {
+   "id": 5217,
+   "expect": [
+    "T-6",
+    "49-2908"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/north-american-t-6g/",
+   "description": "Built at Dallas as AT-6B 41-17246 and received in April 1942, this Texan trained fighter pilots at Luke and Ajo in Arizona during the war. It was later rebuilt as T-6G 49-2908 and served Air Training Command until 1956. Lent by NMUSAF in 1972, it wears its 1942 Luke Field markings."
+  },
+  {
+   "id": 5220,
+   "expect": [
+    "F-5",
+    "72-0441"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/northrop-f-5b/",
+   "description": "F-5B 72-0441 trained pilots at Williams AFB, Arizona, from 1972, first with the 58th Tactical Fighter Training Wing and then the 405th Tactical Training Wing. It became a GF-5B ground trainer in 1984, served the Inter-American Air Force Academy in Panama and later Homestead AFB, and was lent to the museum by NMUSAF in May 2001."
+  },
+  {
+   "id": 5221,
+   "expect": [
+    "F-5",
+    "741564"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/northrop-f-5e/",
+   "description": "F-5E Tiger II 74-1564, displayed in the markings of the Navy adversary squadron VFC-13 at NAS Fallon, Nevada, around 1996."
+  },
+  {
+   "id": 5222,
+   "expect": [
+    "F-89",
+    "53-2674"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/northrop-f-89j/",
+   "description": "F-89 53-2674 flew with interceptor squadrons in California before Northrop converted it to an F-89J in 1957 and sent it to the 449th Fighter Interceptor Squadron at Ladd AFB, Alaska, whose markings it wears. It ended its career with the Oregon Air National Guard at Portland, went to Davis-Monthan in February 1965 and was lent to the museum by NMUSAF in 1985."
+  },
+  {
+   "id": 5223,
+   "expect": [
+    "T-38",
+    "61-0854"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/northrop-t-38a/",
+   "description": "T-38A 61-0854 joined the 3560th Pilot Training Wing at Webb AFB, Texas, in 1963. After a spell at Kelly AFB and storage at Davis-Monthan from 1976, it went to Taiwan in 1977-78 for advanced pilot training, was dropped from the inventory in 1981 and was lent to the museum by NMUSAF in June 1982."
+  },
+  {
+   "id": 5224,
+   "expect": [
+    "YC-125",
+    "48-636"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/northrop-yc-125a/",
+   "description": "One of the small number of YC-125 Raiders built for the Air Force, 48-636 spent its service life from May 1951 as a ground instructional airframe at Sheppard AFB, Texas. It was sold as N2573B in 1955 and in 1956 went to the Mexican timber firm Triplay y Maderas de Durango as XB-GEY, where it flew until it was grounded for lack of spares in 1960."
+  },
+  {
+   "id": 5225,
+   "expect": [
+    "Model 89",
+    "KM2514"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/pacific-airwave-kiss/",
+   "description": "A Pacific Airwave Model 89 hang glider, shown in the maker's 1991 scheme."
+  },
+  {
+   "id": 5226,
+   "expect": [
+    "Tornado",
+    "43+74"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/panavia-tornado/",
+   "description": "Tornado IDS 43+74, displayed in the markings of the German Navy's Marinefliegergeschwader 1 at Jagel in 1993."
+  },
+  {
+   "id": 5227,
+   "expect": [
+    "E-III",
+    "1"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/pentecost-hoppicopter/",
+   "description": "The Hoppicopter, a strap-on, backpack-style helicopter built by Horace Pentecost in 1945, displayed in his own markings."
+  },
+  {
+   "id": 5228,
+   "expect": [
+    "Osprey",
+    "N17EH"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/pereira-osprey/",
+   "description": "Ernest Hummel built this Osprey 2 amphibian, finishing it in 1986, partly from parts salvaged from an earlier Osprey of his that had been destroyed in an accident. He donated it to the museum in 1988."
+  },
+  {
+   "id": 5229,
+   "expect": [
+    "CH-21",
+    "56-2159"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/piasecki-ch-21c/",
+   "description": "CH-21C Shawnee 56-2159, displayed in the markings of the 93rd Transportation Company in South Vietnam in 1962, one of the first US Army helicopter units sent to the war."
+  },
+  {
+   "id": 5230,
+   "expect": [
+    "HUP",
+    "147595"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/piasecki-hup-3/",
+   "description": "HUP-3 Retriever BuNo 147595 (also carried as Army serial 51-16608), displayed in the markings of Utility Helicopter Squadron 1 (HU-1) at Atsugi, Japan, in 1961."
+  },
+  {
+   "id": 5231,
+   "expect": [
+    "J-4",
+    "NC22783"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/piper-j-4a/",
+   "description": "Piper J-4A Cub Coupe NC22783, painted in Piper's 1939 delivery scheme."
+  },
+  {
+   "id": 5232,
+   "expect": [
+    "PA-48",
+    "N481PE"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/piper-pa-48/",
+   "description": "Piper's PA-48 Enforcer, a light attack aircraft that Piper redesigned almost entirely from Cavalier's turboprop Mustang concept, powered by a Lycoming T55. N481PE is shown as it was at Piper's Lakeland, Florida, plant in 1983; the Air Force never ordered the type."
+  },
+  {
+   "id": 5233,
+   "expect": [
+    "U-11",
+    "149067"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/piper-u-11a/",
+   "description": "Navy U-11A BuNo 149067, the military version of the Piper Aztec, went to NAS Alameda in October 1960 and to NAS North Island in March 1976, and was retired to Davis-Monthan that November. The National Naval Aviation Museum lent it to Pima in December 1982."
+  },
+  {
+   "id": 5234,
+   "expect": [
+    "S-1",
+    "N6119"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/pitts-special/",
+   "description": "Pitts S-1C aerobatic biplane N6119, shown as flown in competition by John Marek in 1994."
+  },
+  {
+   "id": 5235,
+   "expect": [
+    "AN-2",
+    "CCCP-32682"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/pzl-mielec-antonov-an-2r/",
+   "description": "A Polish-built An-2R agricultural biplane (constructor's number 1G211-41), displayed in 1985 Aeroflot markings as CCCP-32682. It later flew as N75AN and HR-ARR. Currently in storage."
+  },
+  {
+   "id": 5236,
+   "expect": [
+    "OQ-19",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/radioplane-oq-19d/",
+   "description": "Radioplane OQ-19D (later MQM-33B) target drone, displayed in US Army markings of the 1970s."
+  },
+  {
+   "id": 5237,
+   "expect": [
+    "OQ-3",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/radioplane-oq-3/",
+   "description": "Radioplane OQ-3 target drone, displayed in 1945 US Army markings."
+  },
+  {
+   "id": 5238,
+   "expect": [
+    "MQM-57",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/radioplane-mqm-57/",
+   "description": "Radioplane MQM-57 Falconer, a battlefield reconnaissance drone, displayed in 1956 US Army markings."
+  },
+  {
+   "id": 5239,
+   "expect": [
+    "F-105",
+    "61-0086"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-f-105d/",
+   "description": "F-105D 61-0086, displayed as it flew with the 44th Tactical Fighter Squadron, 355th Tactical Fighter Wing, from Takhli, Thailand, in 1969."
+  },
+  {
+   "id": 5240,
+   "expect": [
+    "F-105",
+    "62-4427"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-f-105g/",
+   "description": "F-105G Wild Weasel 62-4427, shown as it flew with the 35th Tactical Fighter Wing at George AFB, California, in 1979."
+  },
+  {
+   "id": 5241,
+   "expect": [
+    "F-84",
+    "47-1433"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-f-84c/",
+   "description": "F-84C Thunderjet 47-1433, in the markings of the 33rd Fighter Group at Walker AFB, New Mexico, in 1948."
+  },
+  {
+   "id": 5242,
+   "expect": [
+    "F-84",
+    "52-6563"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-f-84f/",
+   "description": "F-84F 52-6563 wears the 1956 colours of the Thunderbirds, the Air Force demonstration team that flew Thunderstreaks in its early years."
+  },
+  {
+   "id": 5243,
+   "expect": [
+    "P-47",
+    "42-8130"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-p-47d/",
+   "description": "P-47D 42-8130 is being restored in the markings of the 341st Fighter Squadron, 348th Fighter Group, at Port Moresby, New Guinea, in 1943."
+  },
+  {
+   "id": 5244,
+   "expect": [
+    "RF-84",
+    "51-1944"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/republic-rf-84f/",
+   "description": "RF-84F Thunderflash 51-1944, displayed in the markings of the Nebraska Air National Guard's 155th Tactical Reconnaissance Group at Lincoln."
+  },
+  {
+   "id": 5245,
+   "expect": [
+    "SD 1400",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/rhurstahl-fritz-x/",
+   "description": "Ruhrstahl SD 1400 X \"Fritz X\", a radio-guided armour-piercing bomb. Its greatest success was sinking the Italian battleship Roma in September 1943, after Italy had surrendered to the Allies."
+  },
+  {
+   "id": 5246,
+   "expect": [
+    "RAF 2000",
+    "N7234U"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/rotary-air-force-raf-2000-gtx/",
+   "description": "Charles Feil III bought this gyroplane kit at the Oshkosh airshow in 1995 and built it for his aerial photography business, naming it \"Rooty Kazooty\". It is displayed as it was in Bisbee, Arizona, in 2022."
+  },
+  {
+   "id": 5247,
+   "expect": [
+    "Model 32",
+    "N31WW"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/rutan-model-32/",
+   "description": "Built by Ken E. Winter in Tulsa from 1978 and first flown in July 1982, this VariViggen later passed to Charles B. Spinelli of Phoenix, who had helped build it. Burt Rutan sold over 600 sets of VariViggen plans, but only about a dozen were completed."
+  },
+  {
+   "id": 5248,
+   "expect": [
+    "Model 61",
+    "N82ST"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/rutan-long-ez/",
+   "description": "John R. Stitt of San Diego built this Long-EZ between 1981 and 1983 and flew it for more than 200 hours until his death in 1986. His family donated it to the museum the following year."
+  },
+  {
+   "id": 5249,
+   "expect": [
+    "Quickie",
+    "N80EB"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/rutan-quickie/",
+   "description": "Edgar B. Weaver of Anaheim, California, finished building this Quickie in 1980 and donated it to the museum in 1987."
+  },
+  {
+   "id": 5250,
+   "expect": [
+    "PT-22",
+    "41-15736"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/ryan-pt-22/",
+   "description": "Ryan PT-22 Recruit 41-15736, in 1941 Army Air Corps primary-trainer markings."
+  },
+  {
+   "id": 5251,
+   "expect": [
+    "D-16",
+    "N5128K"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/ryan-temco-d-16/",
+   "description": "A Twin Navion: a single-engine Ryan Navion rebuilt with a Lycoming engine on each wing and a baggage compartment in the nose. Just over 100 were converted between 1954 and 1957. N5128K is displayed as owned by W. E. Hinton of Springtown, Pennsylvania."
+  },
+  {
+   "id": 5252,
+   "expect": [
+    "RF-35",
+    "N116XD"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/saab-35-draken/",
+   "description": "A Danish reconnaissance Draken, one of the camera-nosed RF-35s bought by the Royal Danish Air Force, displayed in the markings of Eskadrille 729. It later came to the United States as N116XD."
+  },
+  {
+   "id": 5253,
+   "expect": [
+    "Bergfalke",
+    "N111MG"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/scheibe-iiib/",
+   "description": "Scheibe sailplane N111MG (formerly D-8514), shown as owned by Robert H. Tornquist in 1982."
+  },
+  {
+   "id": 5254,
+   "expect": [
+    "SHK",
+    "N7732G"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/schemmp-hirth-shk-1/",
+   "description": "Schempp-Hirth SHK-1 sailplane N7732G, displayed as owned by Paul and Lisa Jackson in 1986. Currently in storage."
+  },
+  {
+   "id": 5255,
+   "expect": [
+    "TG-3",
+    "42-52935"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/schweizer-tg-3/",
+   "description": "Schweizer TG-3A training glider 42-52935, in 1942 Army Air Forces markings."
+  },
+  {
+   "id": 5256,
+   "expect": [
+    "Jaguar",
+    "XZ396"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sepecat-jaguar/",
+   "description": "Jaguar GR3A XZ396, displayed in the markings of No. 6 Squadron RAF in Bahrain in 1990, as the RAF deployed for the Gulf War."
+  },
+  {
+   "id": 5257,
+   "expect": [
+    "Jaguar",
+    "XX150"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sepecat-jaguar-t4/",
+   "description": "Two-seat Jaguar T4 XX150, shown as it served with No. 41 Squadron at RAF Coltishall in 2005, two years before the RAF retired the Jaguar."
+  },
+  {
+   "id": 5258,
+   "expect": [
+    "J-6",
+    "0301"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/shenyang-j-6a/",
+   "description": "This J-6A served with China's People's Liberation Army Air Force before the Military Aircraft Restoration Corporation imported it in the 1990s. After several years on display at the March AFB museum it was lent to Pima in 2004 for restoration, and the museum bought it in 2015. It is painted as an Egyptian Air Force F-6 of around 2000."
+  },
+  {
+   "id": 5259,
+   "expect": [
+    "Tucano",
+    "ZF513"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/short-t1-tucano/",
+   "description": "Short Tucano T1 ZF513 taught RAF and Royal Navy students basic fast-jet flying before they moved on to the Hawk. It wears the markings of No. 72 (Reserve) Squadron at RAF Linton-on-Ouse in 2019, the year the RAF retired the Tucano."
+  },
+  {
+   "id": 5260,
+   "expect": [
+    "C-23",
+    "94-0310"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/shorts-c-23b-sherpa/",
+   "description": "One of the second-hand Shorts 360s the US Army bought and rebuilt as C-23B+ Sherpas, with the twin tail and rear cargo ramp of the new-build C-23Bs. The Army used its Sherpas to move troops and cargo inside Iraq during Operation Iraqi Freedom. Serial 94-0310 is displayed in US Army markings of 2013."
+  },
+  {
+   "id": 5261,
+   "expect": [
+    "UH-60",
+    "06-20017"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-uh-60mu-black-hawk/",
+   "description": "UH-60MU Black Hawk 06-20017, one of two UH-60Ms given further upgrades to UH-60MU standard, displayed in US Army markings of 2018."
+  },
+  {
+   "id": 5262,
+   "expect": [
+    "CH-37",
+    "58-1005"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-ch-37b/",
+   "description": "CH-37B Mojave 58-1005, displayed as it served with the 90th Transportation Company at Illesheim, West Germany, in 1965."
+  },
+  {
+   "id": 5263,
+   "expect": [
+    "CH-54",
+    "68-18437"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-ch-54a/",
+   "description": "CH-54A Tarhe 68-18437, displayed in the markings of the 273rd Aviation Company at Long Binh, Vietnam, in 1968."
+  },
+  {
+   "id": 5264,
+   "expect": [
+    "H-5",
+    "48-0548"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-h-5g/",
+   "description": "Sikorsky H-5G 48-0548, shown as it served with the 6th Air Rescue Squadron at Goose Bay, Labrador, in 1949."
+  },
+  {
+   "id": 5265,
+   "expect": [
+    "HH-3",
+    "1476"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-hh-3f/",
+   "description": "Coast Guard HH-3F Pelican 1476, displayed in the markings of Air Station Borinquen, Puerto Rico, in 1984."
+  },
+  {
+   "id": 5266,
+   "expect": [
+    "HH-52",
+    "1450"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-hh-52a/",
+   "description": "Coast Guard HH-52A Seaguard 1450, displayed as based at Air Station Houston around 1985."
+  },
+  {
+   "id": 5267,
+   "expect": [
+    "HH-60",
+    "90-26227"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-hh-60g/",
+   "description": "HH-60G Pave Hawk 90-26227, built in 1990 (constructor's number 70-1551) and accepted by Air Force Reserve Command for combat search and rescue. Displayed in Reserve Command markings."
+  },
+  {
+   "id": 5268,
+   "expect": [
+    "HO3S",
+    "N4925E"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-ho3s-1g/",
+   "description": "Coast Guard HO3S-1G (serial 232, later N4925E), displayed in the markings of Coast Guard Station Brooklyn in 1946, the service's first helicopter base."
+  },
+  {
+   "id": 5269,
+   "expect": [
+    "MH-53",
+    "73-1649"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-mh-53m/",
+   "description": "MH-53M Pave Low IV 73-1649 flew special operations missions with the 20th Special Operations Squadron. It is shown as it was at Hurlburt Field, Florida, in 2008, the year the Pave Low was retired."
+  },
+  {
+   "id": 5270,
+   "expect": [
+    "S-43",
+    "NC16934"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-s-43/",
+   "description": "Sikorsky S-43 amphibian NC16934, displayed in the markings of Marine utility squadron VMJ-2 at San Diego around 1939."
+  },
+  {
+   "id": 5271,
+   "expect": [
+    "SH-60",
+    "162134"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-sh-60b-seahawk/",
+   "description": "SH-60B Seahawk BuNo 162134, displayed in the markings of Light Anti-Submarine Helicopter Squadron 49 (HSL-49) at NAS North Island in 2011."
+  },
+  {
+   "id": 5272,
+   "expect": [
+    "UH-19",
+    "52-7537"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-uh-19b-chickasaw/",
+   "description": "UH-19B Chickasaw 52-7537, displayed in the markings of the 534th Air Defense Group at Kinross AFB, Michigan."
+  },
+  {
+   "id": 5273,
+   "expect": [
+    "VH-34",
+    "57-1684"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sikorsky-vh-34c-choctaw/",
+   "description": "VH-34C Choctaw 57-1684, displayed in the markings of the Army's Executive Flight Detachment at Fort Belvoir, Virginia, in 1960, the unit that flew President Eisenhower by helicopter."
+  },
+  {
+   "id": 5274,
+   "expect": [
+    "S-2",
+    "N3695F"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/snow-s-2a/",
+   "description": "Snow S-2A N3695F, an early crop duster designed by Leland Snow, displayed in the museum's 2012 scheme."
+  },
+  {
+   "id": 5275,
+   "expect": [
+    "Camel",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sopwith-camel-f-1/",
+   "description": "One of two Sopwith Camel F.1 reproductions built from original drawings by the Englishman John Shaw. When the first, F-AZZC, was badly damaged on its maiden flight, he judged it quicker to finish the second than to repair it; the museum acquired that unfinished second Camel from him in 2018 and has been completing it since. It is painted as a No. 45 Squadron Camel in Italy in 1918."
+  },
+  {
+   "id": 5276,
+   "expect": [
+    "Bumble Bee",
+    "N83WS"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/starr-bumble-bee/",
+   "description": "The Starr Bumble Bee N83WS, a tiny single-seat biplane that Robert Starr of Marana, Arizona, built in pursuit of the title of world's smallest piloted aircraft, displayed as it was in 1984."
+  },
+  {
+   "id": 5277,
+   "expect": [
+    "Skybolt",
+    "N13CD"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/steen-skybolt/",
+   "description": "Steen Skybolt N13CD, a homebuilt aerobatic biplane, displayed as owned by Dennis L. Jones of Tucson in 2016. Currently in storage."
+  },
+  {
+   "id": 5278,
+   "expect": [
+    "L-5",
+    "44-16907"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/stinson-l-5b-sentinel/",
+   "description": "L-5B Sentinel 44-16907, displayed in the markings of the Civil Air Patrol's Arizona Wing at Tucson in 1956."
+  },
+  {
+   "id": 5279,
+   "expect": [
+    "SE-210",
+    "N1001U"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/sud-aviation-se-210-caravelle-vi-r/",
+   "description": "Caravelle N1001U, displayed as operated by Aero Service Corporation of Houston in 1990."
+  },
+  {
+   "id": 5280,
+   "expect": [
+    "Spitfire",
+    "MT847"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/supermarine-spitfire-fr-xive/",
+   "description": "Spitfire FR.XIVe MT847, a Griffon-engined Mark XIV with a five-blade propeller, displayed in 1945 Royal Air Force markings."
+  },
+  {
+   "id": 5281,
+   "expect": [
+    "L-2",
+    "43-26110"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/taylorcraft-l-2m-grasshopper/",
+   "description": "Taylorcraft L-2M Grasshopper 43-26110, displayed as owned by Robert J. Kuhlow in 1969."
+  },
+  {
+   "id": 5282,
+   "expect": [
+    "TG-6",
+    "42-58662"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/taylorcraft-tg-6/",
+   "description": "TG-6 42-58662, a Taylorcraft light plane rebuilt as a training glider, displayed in the markings of the 17th Elementary Flying Training Detachment at Twentynine Palms, California, in 1942."
+  },
+  {
+   "id": 5283,
+   "expect": [
+    "BC-12",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/taylorcraft-bc-12d/",
+   "description": "Taylorcraft BC-12D, displayed in the 1946 colours of Gilpin & Greenway Airlines of Tucson."
+  },
+  {
+   "id": 5284,
+   "expect": [
+    "AQM-34",
+    "69-0432"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/teledyne-ryan-aqm-34l-firebee/",
+   "description": "AQM-34L Firebee reconnaissance drone 69-0432, displayed in the markings of the 432nd Tactical Drone Group at Davis-Monthan AFB in 1978."
+  },
+  {
+   "id": 5285,
+   "expect": [
+    "Space Shuttle SRB",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/thiokol-space-shuttle-solid-rocket-booster/",
+   "description": "A Space Shuttle solid rocket booster assembled from real and replica parts. Two of its four main sections are standard steel casings; the other two are experimental filament-wound composite sections made for Shuttle launches from Vandenberg AFB, which were cancelled before they were used. The nose and tail are display mock-ups. It was previously shown at the Kennedy Space Center."
+  },
+  {
+   "id": 5286,
+   "expect": [
+    "Stream",
+    "N34RJ"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/tl-ultralight-stream/",
+   "description": "A TL-Ultralight Stream, a Czech-designed composite light sport aircraft. N34RJ is displayed as owned by Richard Jones of Payson, Arizona, in 2021."
+  },
+  {
+   "id": 5287,
+   "expect": [
+    "RoadAir",
+    "N6892C"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/trautmann-roadair/",
+   "description": "A home-built flying car. During taxi tests at Ryan Field near Hemet, California, the RoadAir lifted a few feet off the runway with its wings deployed, proved hard to control and damaged its nose on landing. In 2016 the Trautmann family traced a retired pilot who said he had flown it to about 100 feet near San Bernardino in the early 1960s, the only evidence that it ever truly flew."
+  },
+  {
+   "id": 5288,
+   "expect": [
+    "ASM-N-2",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/u-s-navy-asm-n-2-bat/",
+   "description": "ASM-N-2 Bat, a Navy radar-guided glide bomb, displayed in 1946 Navy markings."
+  },
+  {
+   "id": 5289,
+   "expect": [
+    "Viscount",
+    "CF-TGI"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vickers-viscount-model-744/",
+   "description": "Vickers Viscount 744 CF-TGI, displayed in the colours of Viscount Air Services in 1991."
+  },
+  {
+   "id": 5290,
+   "expect": [
+    "A-7",
+    "70-973"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vought-a-7d-corsair-ii/",
+   "description": "A-7D Corsair II 70-0973, displayed in the markings of the Arizona Air National Guard's 162nd Tactical Fighter Training Wing at Tucson in 1990."
+  },
+  {
+   "id": 5291,
+   "expect": [
+    "A-7",
+    "160713"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vought-a-7e-corsair-ii/",
+   "description": "A-7E Corsair II BuNo 160713, displayed in the markings of VA-46 aboard USS John F. Kennedy in 1991. The bomb symbols under the cockpit record the bombs it actually dropped, not the missions it flew."
+  },
+  {
+   "id": 5292,
+   "expect": [
+    "DF-8",
+    "144427"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vought-ltv-df-8f-f8u-1-f-8a-crusader/",
+   "description": "DF-8F Crusader BuNo 144427, a drone-control conversion, displayed in the markings of Utility Squadron 8 (VU-8) at NAS Roosevelt Roads, Puerto Rico, in 1964."
+  },
+  {
+   "id": 5293,
+   "expect": [
+    "F4U",
+    "97142"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vought-f4u-4-corsair/",
+   "description": "F4U-4 Corsair BuNo 97142, displayed in US Marine Corps markings of 1952."
+  },
+  {
+   "id": 5294,
+   "expect": [
+    "BT-13",
+    "42-42353"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/vultee-bt-13a-valiant/",
+   "description": "BT-13A Valiant 42-42353, displayed in the markings of the 14th Elementary Flying Training Detachment, Polaris Flight Academy, at Lancaster, California."
+  },
+  {
+   "id": 5295,
+   "expect": [
+    "RNF",
+    "NC11206"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/waco-rnf/",
+   "description": "Waco RNF NC11206, displayed as owned by Robert E. Eby of New Rochelle, New York, in 1990."
+  },
+  {
+   "id": 5296,
+   "expect": [
+    "UPF-7",
+    "NC30135"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/waco-upf-7/",
+   "description": "Waco UPF-7 NC30135, displayed in the 1944 colours of Gilpin & Greenway Airlines of Tucson."
+  },
+  {
+   "id": 5297,
+   "expect": [
+    "ZKS-6",
+    "NC16523"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/waco-zks-6/",
+   "description": "Waco ZKS-6 cabin biplane NC16523, displayed in Waco's 1936 factory scheme."
+  },
+  {
+   "id": 5298,
+   "expect": [
+    "Gazelle",
+    "XX384"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/westland-gazelle-ah-1/",
+   "description": "Westland-built Gazelle AH.1 XX384, displayed in British Army Air Corps markings of around 2005. The Gazelle was a Franco-British design built under licence by Westland for the British forces."
+  },
+  {
+   "id": 5299,
+   "expect": [
+    "Lynx",
+    "XZ185"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/westland-lynx-ah-7/",
+   "description": "Lynx AH.7 XZ185, the upgraded Army version of the Lynx with new engines, gearbox and a larger tail rotor, displayed in British Army Air Corps markings of around 2012."
+  },
+  {
+   "id": 5300,
+   "expect": [
+    "Lynx",
+    "XZ722"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/westland-lynx-hma-8/",
+   "description": "Lynx HMA.8 XZ722, the Royal Navy's ship-based anti-submarine and anti-surface Lynx, displayed in Royal Navy markings of 2014."
+  },
+  {
+   "id": 5301,
+   "expect": [
+    "Lysander",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/westland-lysander-mk-iii/",
+   "description": "Westland Lysander Mk.III, awaiting restoration. Currently in storage."
+  },
+  {
+   "id": 5302,
+   "expect": [
+    "Flyer",
+    null
+   ],
+   "url": "https://pimaair.org/museum-aircraft/wright-1903-flyer/",
+   "description": "A reproduction of the Wright brothers' 1903 Flyer, displayed as it was at Kitty Hawk, North Carolina, on 17 December 1903."
+  },
+  {
+   "id": 5303,
+   "expect": [
+    "MXY7",
+    "62"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/yokosuka-mxy7-okha-model-43-k-1-kai/",
+   "description": "Ohka Model 43 K-1 Kai number 62, a two-seat training version of the Ohka in which the warhead was replaced by a seat for a student pilot, displayed in 1945 Imperial Japanese Navy markings."
+  },
+  {
+   "id": 5304,
+   "expect": [
+    "MXY7",
+    "1174"
+   ],
+   "url": "https://pimaair.org/museum-aircraft/yokosuka-mxy7-ohka-model-11/",
+   "description": "Built by the First Naval Air Depot at Kasumigaura in December 1944, this Ohka piloted flying bomb was one of four shipped to Britain for evaluation in 1945. It is on loan to the museum."
+  }
+ ]
+}
