@@ -35,7 +35,44 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from airplane_api import AirplaneClient  # noqa: E402
+from airplane_api import AirplaneClient, ApiError  # noqa: E402
+
+# The API allows 120 requests a minute per client. Each record costs up to
+# four calls (check, patch, read sources, write sources), so pace every call
+# and back off on a 429 instead of dying half-way through a museum.
+MIN_INTERVAL = 0.6          # seconds between calls -> 100/min, under the cap
+RETRY_429 = 6
+
+
+class Paced:
+    def __init__(self, client):
+        self._c = client
+        self._last = 0.0
+        self.api_key = client.api_key
+
+    def _call(self, fn, *a, **kw):
+        for attempt in range(RETRY_429 + 1):
+            wait = MIN_INTERVAL - (time.monotonic() - self._last)
+            if wait > 0:
+                time.sleep(wait)
+            self._last = time.monotonic()
+            try:
+                return fn(*a, **kw)
+            except ApiError as e:
+                if getattr(e, "status", None) != 429 or attempt == RETRY_429:
+                    raise
+                print(f"  rate limited; waiting 30s (retry {attempt + 1})",
+                      file=sys.stderr)
+                time.sleep(30)
+
+    def get(self, *a, **kw):
+        return self._call(self._c.get, *a, **kw)
+
+    def patch(self, *a, **kw):
+        return self._call(self._c.patch, *a, **kw)
+
+    def put(self, *a, **kw):
+        return self._call(self._c.put, *a, **kw)
 
 
 
@@ -83,7 +120,7 @@ def main():
 
     spec = json.loads(Path(args.data).read_text(encoding="utf-8"))
     slug, date = spec["source_slug"], spec["source_date"]
-    client = AirplaneClient()
+    client = Paced(AirplaneClient())
 
     if args.apply and not client.api_key:
         print("error: --apply needs AIRPLANE_API_KEY (readwrite)", file=sys.stderr)
@@ -139,7 +176,6 @@ def main():
         except Exception as e:  # keep going; report at the end
             failed += 1
             print(f"  FAIL {path}: {type(e).__name__}: {e}", file=sys.stderr)
-        time.sleep(0.2)
     print(f"\napplied {len(plan) - failed}/{len(plan)}")
     return 1 if failed else 0
 
