@@ -1,0 +1,542 @@
+{
+ "_note": "Polish Aviation Museum, Krakow - identities filled in from the museum's own exhibit pages (muzeumlotnictwa.pl, English 'eksponaty' feed), Dec 2026. Only values the museum gives for its own exhibited aircraft; blank fields only, nothing overwritten.",
+ "museum_id": 4611,
+ "aircraft_patches": [
+  {
+   "id": 29918,
+   "expect": [
+    "S-13",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-AXT",
+    "construction_number": "9-3505"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/css-s-13-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29923,
+   "expect": [
+    "C.V",
+    null
+   ],
+   "set": {
+    "tail_number": "17077/17"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/dfw-c-v-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29924,
+   "expect": [
+    "MD.454",
+    null
+   ],
+   "set": {
+    "tail_number": "146"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/dassault-md-454-mystere-iva-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29945,
+   "expect": [
+    "Jak-11",
+    null
+   ],
+   "set": {
+    "construction_number": "64236"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-11-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29958,
+   "expect": [
+    "F-104",
+    null
+   ],
+   "set": {
+    "tail_number": "MM6876"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/lockheed-f-104s-asa-m-starfighter-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29959,
+   "expect": [
+    "F-4",
+    null
+   ],
+   "set": {
+    "tail_number": "67-0260"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/mcdonnell-f-4e-phantom-ii-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29960,
+   "expect": [
+    "Bf 109",
+    null
+   ],
+   "set": {
+    "construction_number": "163306"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/messerschmitt-bf-109g-6-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29984,
+   "expect": [
+    "M-4",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-PAK",
+    "construction_number": "I/3"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pzl-m-4-tarpan-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29987,
+   "expect": [
+    "PZL-104",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-WEC",
+    "construction_number": "61134"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pzl-104-wilga-35a-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29990,
+   "expect": [
+    "PZL-106",
+    null
+   ],
+   "set": {
+    "construction_number": "05005"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pzl-106-kruk-prototyp-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29991,
+   "expect": [
+    "PZL-106",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-KFB",
+    "construction_number": "07810131"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pzl-106ar-kruk-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29994,
+   "expect": [
+    "L-4",
+    null
+   ],
+   "set": {
+    "tail_number": "43-29233"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/piper-l-4a-grasshopper-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29997,
+   "expect": [
+    "RWD-21",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-AKG"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/rwd-21-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30000,
+   "expect": [
+    "F-105",
+    null
+   ],
+   "set": {
+    "tail_number": "59-1822"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/republic-f-105d-thunderchief-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30001,
+   "expect": [
+    "F-84",
+    null
+   ],
+   "set": {
+    "tail_number": "52-7157"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/republic-f-84f-thunderstreak-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30004,
+   "expect": [
+    "Jaguar",
+    null
+   ],
+   "set": {
+    "tail_number": "XX730"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/sepecat-jaguar-gr-1-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30007,
+   "expect": [
+    "L-5",
+    null
+   ],
+   "set": {
+    "tail_number": "42-98643"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/stinson-l-5-sentinel-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30037,
+   "expect": [
+    "Z-42",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-GHD",
+    "construction_number": "0119"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/zlin-z-42-m-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30041,
+   "expect": [
+    "CH-136",
+    null
+   ],
+   "set": {
+    "tail_number": "136255"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/bell-ch-136-kiowa-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30044,
+   "expect": [
+    "Mi-24",
+    null
+   ],
+   "set": {
+    "construction_number": "220717"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/mil-mi-24w-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30046,
+   "expect": [
+    "Mi-4",
+    null
+   ],
+   "set": {
+    "tail_number": "617"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/mil-mi-4me-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30047,
+   "expect": [
+    "Mi-8",
+    null
+   ],
+   "set": {
+    "tail_number": "635",
+    "construction_number": "10635"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/mil-mi-8-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30062,
+   "expect": [
+    "Weihe",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-029",
+    "construction_number": "000316"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/dfs-weihe-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30073,
+   "expect": [
+    "SZD-12",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-1463",
+    "construction_number": "95"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/szd-12-mucha-100-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30077,
+   "expect": [
+    "SZD-22",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-2292",
+    "construction_number": "F-607"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/szd-22c-mucha-standard-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30078,
+   "expect": [
+    "SZD-24",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-2451",
+    "construction_number": "W-234"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/szd-24-4a-foka-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30081,
+   "expect": [
+    "SZD-30",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-2503",
+    "construction_number": "W-290"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/szd-30-pirat-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30082,
+   "expect": [
+    "SZD-43",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-2365",
+    "construction_number": "X-13"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/szd-43-orion-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30085,
+   "expect": [
+    "SF-27",
+    null
+   ],
+   "set": {
+    "tail_number": "D-1790",
+    "construction_number": "6054"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/scheibe-sf-27a-zugvogel-v-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29906,
+   "expect": [
+    "L-60",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-FXA",
+    "construction_number": "150723"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/aero-l-60e-brigadyr-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29917,
+   "expect": [
+    "Bü 131",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-AFO",
+    "construction_number": "13.113"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/bucker-bu-131-b-jungmann-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29915,
+   "expect": [
+    "C.III",
+    null
+   ],
+   "set": {
+    "tail_number": "C12250/17"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/aviatik-c-iii-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29936,
+   "expect": [
+    "CL.II",
+    null
+   ],
+   "set": {
+    "tail_number": "15459/17"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/halberstadt-cl-ii-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29937,
+   "expect": [
+    "Harrier",
+    null
+   ],
+   "set": {
+    "tail_number": "XW919"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/hawker-siddeley-harrier-gr-3-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29927,
+   "expect": [
+    "DH.112",
+    null
+   ],
+   "set": {
+    "tail_number": "XG613"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/de-havilland-dh-112-sea-venom-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29922,
+   "expect": [
+    "Hawk II",
+    null
+   ],
+   "set": {
+    "construction_number": "H-81"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/curtiss-hawk-ii-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30066,
+   "expect": [
+    "IS-A",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-322",
+    "construction_number": "003"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/is-a-salamandra-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29941,
+   "expect": [
+    "J-1",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-0002"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/j-1-przasniczka-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29942,
+   "expect": [
+    "J-2",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-048"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/j-2b-polonez-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29993,
+   "expect": [
+    "Kukułka",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-PHN"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pieniazek-kukulka-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29910,
+   "expect": [
+    "H1",
+    null
+   ],
+   "set": {
+    "construction_number": "10114"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/albatros-h1-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29951,
+   "expect": [
+    "Roland",
+    null
+   ],
+   "set": {
+    "tail_number": "2225/18"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/lfg-roland-d-vib-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29995,
+   "expect": [
+    "Po-2",
+    "4"
+   ],
+   "set": {
+    "construction_number": "641-646"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/polikarpow-po-2lnb-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30070,
+   "expect": [
+    "PW-5",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-8005",
+    "construction_number": "K-01"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/pw-5-smyk-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30091,
+   "expect": [
+    "Wrona bis",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-127"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/wws-wrona-bis-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 30092,
+   "expect": [
+    "WWS-2",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-167"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/wws-2-zaba-2/ states this for the exhibited aircraft."
+  },
+  {
+   "id": 29903,
+   "expect": [
+    "VIPER",
+    null
+   ],
+   "set": {
+    "tail_number": "SP-YBV"
+   },
+   "why": "Museum page https://muzeumlotnictwa.pl/en/exhibits/acro-viper-2/ states this for the exhibited aircraft."
+  }
+ ],
+ "exhibit_patches": [],
+ "deletes": []
+}

@@ -1,0 +1,665 @@
+{
+ "_note": "Descriptions for the Polish Aviation Museum, Krakow (museum id 4611), Dec 2026, replacing one-line stubs (<100 chars) with the airframe history from the museum's English exhibit pages. Pages giving only type history were skipped.",
+ "museum_id": 4611,
+ "source_slug": "museum-4611",
+ "source_date": "2026-12",
+ "records": [
+  {
+   "id": 29903,
+   "expect": [
+    "VIPER",
+    "SP-YBV"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/acro-viper-2/",
+   "description": "The Acro Viper, a composite competition aerobatic aircraft meant to rival the Extra 300, sponsored by the Polish-American doctor and pilot Pawel Kwiecinski. Wieslaw Cena first flew it as SP-PAV in 2001; its handling was poor, it was rebuilt from a mid-wing to a low-wing layout as SP-YBV, and never flew in that form. Kwiecinski donated it to the museum in 2022."
+  },
+  {
+   "id": 29906,
+   "expect": [
+    "L-60",
+    "SP-FXA"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/aero-l-60e-brigadyr-2/",
+   "description": "L-60E Brigadyr SP-FXA, factory number 150723, bought in 1957 and flown as an air ambulance until 1974."
+  },
+  {
+   "id": 29910,
+   "expect": [
+    "H1",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/albatros-h1-2/",
+   "description": "The only surviving SSW D.IV airframe, rebuilt after the First World War by the German Experimental Aviation Institute in Berlin as the Albatros H.1 (factory number 10114). Displayed in Berlin until the war, it was found in Poland in 1945 and reached the museum 18 years later as a badly damaged fuselage without wings."
+  },
+  {
+   "id": 29911,
+   "expect": [
+    "L.101",
+    "D-EKYQ"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/albatros-l-101-2/",
+   "description": "Albatros L.101 serial number 245, registered D-EKYQ."
+  },
+  {
+   "id": 29913,
+   "expect": [
+    "An-26",
+    "1508"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/antonow-an-26-2/",
+   "description": "An-26 tactical transport 1508 of the Polish Air Force. Poland bought 12 An-26s in 1972, flown by the 13th Transport Aviation Regiment (later squadron) at Krakow-Balice until early 2009."
+  },
+  {
+   "id": 29915,
+   "expect": [
+    "C.III",
+    "C12250/17"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/aviatik-c-iii-2/",
+   "description": "The fuselage of Aviatik C.III C12250/17, an all-wooden two-seat biplane built in 1917 and the only one of its kind left anywhere. Seven Aviatiks were seized by the Polish military in Greater Poland in 1919, three of them going to the pilots' school at Poznan-Lawica."
+  },
+  {
+   "id": 29916,
+   "expect": [
+    "XI",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/bleriot-xi-replika-2/",
+   "description": "A Bleriot XI replica built in 1967 by Pawel Zolotow and transferred to the museum in October 1968."
+  },
+  {
+   "id": 29917,
+   "expect": [
+    "Bü 131",
+    "SP-AFO"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/bucker-bu-131-b-jungmann-2/",
+   "description": "Bu 131B Jungmann, factory number 13.113, seized by the Poles in 1945. After overhaul in Poznan it flew with the Poznan Aero Club as SP-AFO from 1946 to 1955, and entered the Krakow museum's collection in 1963."
+  },
+  {
+   "id": 29918,
+   "expect": [
+    "S-13",
+    "SP-AXT"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/css-s-13-2/",
+   "description": "CSS S-13 9-3505, SP-AXT, the enclosed-cabin air ambulance version of the Polish-built Po-2. It flew with the Medical Aviation Unit in Krakow until 1966 and was then donated to the museum. Only 54 S-13s were built, in 1954-55."
+  },
+  {
+   "id": 29920,
+   "expect": [
+    "A-37",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/cessna-a-37b-dragonfly-2/",
+   "description": "A US-built A-37B Dragonfly light attack jet, acquired for the museum's NATO 1949-2009 collection. Several hundred A-37Bs went to South Vietnam, and many were later passed on as military aid to other air forces."
+  },
+  {
+   "id": 29922,
+   "expect": [
+    "Hawk II",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/curtiss-hawk-ii-2/",
+   "description": "One of two Curtiss Hawk IIs (factory numbers H-80 and H-81) bought as unarmed civil aircraft for Germany, which the Versailles Treaty barred from having an air force; they were registered D-IRIS and D-IRIK. This is the second of them, H-81."
+  },
+  {
+   "id": 29924,
+   "expect": [
+    "MD.454",
+    "146"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/dassault-md-454-mystere-iva-2/",
+   "description": "Mystere IVA serial 146, built in 1956, on deposit from the North East Aviation Museum in Sunderland, England."
+  },
+  {
+   "id": 29925,
+   "expect": [
+    "Mirage 5",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/dassault-mirage-5-ba-2/",
+   "description": "A Mirage 5BA that served with the Belgian Air Force, which with Libya was the largest user of the Mirage 5."
+  },
+  {
+   "id": 29926,
+   "expect": [
+    "DH.100",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/de-havilland-dh-100-vampire-fb-6-2/",
+   "description": "A Vampire FB.6 built under licence in Switzerland and flown by the Swiss Air Force."
+  },
+  {
+   "id": 29927,
+   "expect": [
+    "DH.112",
+    "XG613"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/de-havilland-dh-112-sea-venom-2/",
+   "description": "Sea Venom XG613 spent its whole career as a test aircraft: from 1956 with de Havilland and from 1958 on drop-tank trials at the Aeroplane and Armament Experimental Establishment. Two Polish engineers in exile, Stanislaw Prauss and Wsiewolod Jakimiuk, worked on the Venom design."
+  },
+  {
+   "id": 29928,
+   "expect": [
+    "DH.82",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/de-havilland-tiger-moth-mk-ii-2/",
+   "description": "A Tiger Moth Mk.II painted as it would have looked in June 1941 at No. 25 (Polish) Elementary Flying Training School, Hucknall, where Polish pilots trained in Britain."
+  },
+  {
+   "id": 29933,
+   "expect": [
+    "Taube",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/friedrich-etrich-taube-replika-historyczna-2/",
+   "description": "A historical replica of Friedrich's Etrich Taube D-EFRI, which flew from Berlin to Insterburg in East Prussia with only two stops and took part in air shows until 1936 before entering the German Aviation Collection."
+  },
+  {
+   "id": 29934,
+   "expect": [
+    "Möwe IV",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/geest-mowe-iv-2/",
+   "description": "The Geest Mowe IV, the only surviving design of the German pioneer Dr Waldemar Geest, who was the only one of Germany's aviation pioneers to receive the 35,000 marks raised by public subscription to reward their work."
+  },
+  {
+   "id": 29936,
+   "expect": [
+    "CL.II",
+    "15459/17"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/halberstadt-cl-ii-2/",
+   "description": "Halberstadt CL.II 15459/17, a First World War two-seat escort aircraft that served the commander of the German Air Force. It was displayed in the German Aviation Collection in Berlin until 1943, abandoned in occupied Poland and found there in 1945. The museum restored it on the old Krakow-Rakowice airfield, where another CL.II had flown liaison duties after the war."
+  },
+  {
+   "id": 29937,
+   "expect": [
+    "Harrier",
+    "XW919"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/hawker-siddeley-harrier-gr-3-2/",
+   "description": "Harrier GR.3 XW919 first flew on 23 July 1971 and joined No. 1 Squadron RAF that September; it later served with No. 4 Squadron at Gutersloh in Germany. The UK Defence Academy at Shrivenham donated it to the museum."
+  },
+  {
+   "id": 29941,
+   "expect": [
+    "J-1",
+    "SP-0002"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/j-1-przasniczka-2/",
+   "description": "The J-1 Przasniczka, an amateur-built single-seater registered as a motor glider SP-0002 on 8 June 1976 after years of delay over stress calculations. It was restored by the museum's conservation department."
+  },
+  {
+   "id": 29942,
+   "expect": [
+    "J-2",
+    "SP-048"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/j-2b-polonez-2/",
+   "description": "J-2B Polonez SP-048, built by Andrzej Fiuk of the Grudziadz Aero Club from 1986 and first flown in 1991 with a Trabant engine. Its purchase for the museum was co-funded by the Ministry of Culture and National Heritage."
+  },
+  {
+   "id": 29945,
+   "expect": [
+    "Jak-11",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-11-2/",
+   "description": "A Yak-11 trainer built in the USSR (factory number 64236). After the 1964 aviation exhibition for the 20th anniversary of the People's Republic of Poland it was transferred to the museum."
+  },
+  {
+   "id": 29947,
+   "expect": [
+    "Jak-17",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-17uti-jak-17w-2/",
+   "description": "A two-seat Yak-17W jet trainer that flew with the Institute of Aviation in Warsaw as SP-GLM, flown by test pilot Andrzej Ablamowicz; parts of a scrapped Yak-17W were used in its overhaul. The Yak-17W served in Polish training units from 1951 to 1955."
+  },
+  {
+   "id": 29948,
+   "expect": [
+    "Jak-18",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-18-2/",
+   "description": "Yak-18 EM 005 was built in 1956 by the Sports Equipment Factory at Esztergom in Hungary and delivered to Poland for aero club flying in August 1957."
+  },
+  {
+   "id": 29949,
+   "expect": [
+    "Jak-23",
+    "16"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-23-2/",
+   "description": "Yak-23 16, one of 90 delivered to the Polish Air Force in 1951. It went to the Institute of Aviation in Warsaw, where in November 1957 a Yak-23 set an international rate-of-climb record; it carried the civil registration SP-GLK."
+  },
+  {
+   "id": 29951,
+   "expect": [
+    "Roland",
+    "2225/18"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/lfg-roland-d-vib-2/",
+   "description": "Roland D.VIb 2225/18 took part in the second fighter competition at Adlershof in 1918. After the war it went to the German Aviation Collection in Berlin, and it was found, damaged, in Poland in 1945."
+  },
+  {
+   "id": 29957,
+   "expect": [
+    "Li-2",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/lisunow-li-2-lic-dc-3-2/",
+   "description": "A Li-2, the Soviet licence-built DC-3, from the 1943 production series. After the war it went to the Polish Air Force and served the Officers' Aviation School from 1950 to 1974, reaching the museum in 1984."
+  },
+  {
+   "id": 29958,
+   "expect": [
+    "F-104",
+    "MM6876"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/lockheed-f-104s-asa-m-starfighter-2/",
+   "description": "F-104S ASA-M Starfighter MM6876, donated by the Italian Air Force. Italy flew the ASA-M, the final avionics upgrade of the Starfighter, into the 2000s while it waited for the Eurofighter."
+  },
+  {
+   "id": 29959,
+   "expect": [
+    "F-4",
+    "67-0260"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mcdonnell-f-4e-phantom-ii-2/",
+   "description": "F-4E Phantom II 67-0260 (block F-4E-34-MC) served with US Air Force units in the United States and Europe. It is on deposit from the National Museum of the US Air Force, and the museum announced it as a new exhibit in January 2023."
+  },
+  {
+   "id": 29960,
+   "expect": [
+    "Bf 109",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/messerschmitt-bf-109g-6-2/",
+   "description": "Bf 109G-6 \"red three\", Werknummer 163306. On the early morning of 28 May 1944 Feldwebel Ernst Pleins took off in it on a training flight."
+  },
+  {
+   "id": 29963,
+   "expect": [
+    "MiG-21",
+    "9204"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mikojan-guriewicz-mig-21-bis-2/",
+   "description": "MiG-21bis 9204 (factory number 75089204) was built at Gorky and delivered on 14 July 1981, one of 72 MiG-21bis Poland received in 1980-81. It flew with the 26th (from 1989 the 9th) Fighter Aviation Regiment at Zegrze Pomorskie and finished its service with the 3rd Tactical Aviation Squadron at Poznan-Krzesiny."
+  },
+  {
+   "id": 29967,
+   "expect": [
+    "MiG-21",
+    "9107"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mikojan-guriewicz-mig-21mf-9107-2/",
+   "description": "MiG-21MF 9107, in special commemorative markings, was the aircraft of the commander of the 10th Fighter Aviation Regiment at Lask. Poland bought 120 MiG-21MFs between 1972 and 1975."
+  },
+  {
+   "id": 29974,
+   "expect": [
+    "MiG-21",
+    "9349"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mikojan-guriewicz-mig-21um-2/",
+   "description": "MiG-21UM 9349 (serial number 516999349) was delivered to the Polish Air Force in 1981, one of 54 two-seat UMs Poland bought from 1971. It was shown in the static display at the Radom International Airshow in 2003."
+  },
+  {
+   "id": 29978,
+   "expect": [
+    "T-6",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/north-american-t-6g-texan-2/",
+   "description": "T-6G Texan built in 1949 that flew combat with the French Air Force in Algeria between 1954 and 1961. It joined the museum in 1993."
+  },
+  {
+   "id": 29979,
+   "expect": [
+    "F-5",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/northrop-f-5e-tiger-ii-2/",
+   "description": "An F-5E Tiger II that the Vietnamese government gave to Poland in the late 1970s. It came to the museum in 1992."
+  },
+  {
+   "id": 29984,
+   "expect": [
+    "M-4",
+    "SP-PAK"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pzl-m-4-tarpan-2/",
+   "description": "PZL M-4 Tarpan I/3, SP-PAK, a lightened example considered as Poland's entry for the 1966 world championships. The Mielec Aero Club donated it to the museum in 1971."
+  },
+  {
+   "id": 29985,
+   "expect": [
+    "P.11",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pzl-p-11c-2/",
+   "description": "The museum's most valuable exhibit and the only surviving Polish fighter of the September 1939 campaign: a PZL P.11c that flew with the 121st Squadron of the 2nd Air Regiment in Krakow."
+  },
+  {
+   "id": 29987,
+   "expect": [
+    "PZL-104",
+    "SP-WEC"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pzl-104-wilga-35a-2/",
+   "description": "Wilga 35A SP-WEC, serial number 61134, built in 1972 and flown by the Kielce Aero Club. The museum bought it in May 2023."
+  },
+  {
+   "id": 29990,
+   "expect": [
+    "PZL-106",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pzl-106-kruk-prototyp-2/",
+   "description": "PZL-106 Kruk 05005, one of seven aircraft from the prototype series with a T-tail. EADS PZL Warszawa-Okecie donated it to the museum on 7 October 2007."
+  },
+  {
+   "id": 29991,
+   "expect": [
+    "PZL-106",
+    "SP-KFB"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pzl-106ar-kruk-2/",
+   "description": "PZL-106AR Kruk 07810131, built in 1981 in the seventh production series at Warszawa-Okecie. Until 1992 WSK PZL Rzeszow flew it as SP-KFB to test PZL-3S and 3SR engines, then donated it to the museum."
+  },
+  {
+   "id": 29993,
+   "expect": [
+    "Kukułka",
+    "SP-PHN"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pieniazek-kukulka-2/",
+   "description": "Eugeniusz Pieniazek's Kukulka, the first amateur-built aircraft registered in communist Poland (SP-PHN, test-flown in spring 1971). In 1971 he flew it to Yugoslavia. It was later re-registered SP-FKU before its original marks were restored, and on 13 September 2005, the 34th anniversary of the flight, Pieniazek donated it to the museum."
+  },
+  {
+   "id": 29994,
+   "expect": [
+    "L-4",
+    "43-29233"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/piper-l-4a-grasshopper-2/",
+   "description": "Piper L-4A 43-29233 served with the Ninth Air Force in Africa and Italy from 1943 to 1945. Bought by Poland as surplus, it flew as SP-AFP, first as a liaison aircraft for the Aviation Experimental Workshops in Lodz; its last user, the Swidnik Workers' Aero Club, donated it to the museum in 1976."
+  },
+  {
+   "id": 29995,
+   "expect": [
+    "Po-2",
+    "4"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/polikarpow-po-2lnb-2/",
+   "description": "Po-2LNB, factory number 641-646, built in 1944. At the end of the war it flew with the 2nd Night Bomber Regiment \"Krakow\". After it was struck off charge it went to the Museum of Communications, which transferred it to the Krakow aviation museum in 1963."
+  },
+  {
+   "id": 29997,
+   "expect": [
+    "RWD-21",
+    "SP-AKG"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/rwd-21-2/",
+   "description": "The RWD-21 returned from Romania after the war and flew with the Warsaw Aero Club as SP-AKG until 1950. It went to the Transport Museum and then, by way of Wroclaw, to Krakow; since 1995 it has been shown in its pre-war colours."
+  },
+  {
+   "id": 29998,
+   "expect": [
+    "RWD-8",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/rwd-8-replika-2/",
+   "description": "A replica of the RWD-8 trainer, built in the museum's own workshops."
+  },
+  {
+   "id": 30000,
+   "expect": [
+    "F-105",
+    "59-1822"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/republic-f-105d-thunderchief-2/",
+   "description": "F-105D 59-1822, a Thunderchief with a distinguished Vietnam War record, on permanent deposit from the National Museum of the US Air Force."
+  },
+  {
+   "id": 30001,
+   "expect": [
+    "F-84",
+    "52-7157"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/republic-f-84f-thunderstreak-2/",
+   "description": "F-84F Thunderstreak 52-7157, donated by the Royal Museum of the Armed Forces and Military History in Brussels."
+  },
+  {
+   "id": 30003,
+   "expect": [
+    "J 35",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/saab-j-35j-draken-2/",
+   "description": "A Saab J 35J Draken donated by the Swedish Air Force in 1998, which flew itself to Krakow."
+  },
+  {
+   "id": 30004,
+   "expect": [
+    "Jaguar",
+    "XX730"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/sepecat-jaguar-gr-1-2/",
+   "description": "Jaguar GR.1 XX730 was built in 1974 and flew with No. 6 Squadron RAF until 1985, then became an instructional airframe at RAF Cosford. It joined the museum in February 2010."
+  },
+  {
+   "id": 30007,
+   "expect": [
+    "L-5",
+    "42-98643"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/stinson-l-5-sentinel-2/",
+   "description": "The fuselage framework and fin of Stinson L-5 Sentinel 42-98643."
+  },
+  {
+   "id": 30015,
+   "expect": [
+    "Spitfire",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/supermarine-spitfire-lf-mk-xvie-2/",
+   "description": "A Spitfire LF.XVIe built in 1944 and flown by No. 421 Squadron, Royal Canadian Air Force, as AU-Y. It is displayed as TB995 ZF-O of No. 308 (Krakow) Polish Fighter Squadron, which received that aircraft on 15 March 1945."
+  },
+  {
+   "id": 30030,
+   "expect": [
+    "MD-12",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/wsk-md-12f-2/",
+   "description": "An MD-12F, a version of the Polish four-engined MD-12, which flew in to the museum in 1967."
+  },
+  {
+   "id": 30037,
+   "expect": [
+    "Z-42",
+    "SP-GHD"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/zlin-z-42-m-2/",
+   "description": "Zlin Z-42M SP-GHD, serial number 0119, built in 1977 and flown by the Agrolot centre and then the Mielec Aero Club. The museum bought it in 2025."
+  },
+  {
+   "id": 30040,
+   "expect": [
+    "BŻ-4",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/bz-4-zuk-2/",
+   "description": "The only completed prototype of the BZ-4 Zuk helicopter. It came to the museum stripped of many parts, including the engine, part of the cabin glazing and the instrument panel."
+  },
+  {
+   "id": 30041,
+   "expect": [
+    "CH-136",
+    "136255"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/bell-ch-136-kiowa-2/",
+   "description": "Bell CH-136 Kiowa 136255 (manufacturer's serial 71-20920), donated to the museum by the Canadian Armed Forces in 2010."
+  },
+  {
+   "id": 30042,
+   "expect": [
+    "JK-1",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/jk-1-trzmiel-2/",
+   "description": "The last prototype of the JK-1 Trzmiel, a small helicopter driven by tip jets: fuel was pumped through the rotor blades to engines at their tips. It was donated to the museum."
+  },
+  {
+   "id": 30044,
+   "expect": [
+    "Mi-24",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mil-mi-24w-2/",
+   "description": "Mi-24W 220717, flown by the Hungarian Air Force and on deposit from the Hungarian Ministry of Defence's Institute and Museum of Military History."
+  },
+  {
+   "id": 30046,
+   "expect": [
+    "Mi-4",
+    "617"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/mil-mi-4me-2/",
+   "description": "Mi-4ME 617 (originally 6), one of only four of this naval version that Poland bought, delivered to naval aviation units in 1961-62."
+  },
+  {
+   "id": 30050,
+   "expect": [
+    "BŻ-1",
+    "SP-GIL"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/sp-gil-2/",
+   "description": "The BZ-1 Gil, the first Polish-designed helicopter. It never received an official designation or name, only the civil registration SP-GIL; its cabin was built for two, but in practice only one person flew in it."
+  },
+  {
+   "id": 30051,
+   "expect": [
+    "Skeeter",
+    "XL767"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/saunders-roe-skeeter-aop-12-2/",
+   "description": "Skeeter AOP.12 XL767, built in 1959. The Skeeter was the first helicopter operated by the British Army."
+  },
+  {
+   "id": 30055,
+   "expect": [
+    "Mi-2",
+    "0105"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/wsk-mi-2m2-2/",
+   "description": "Mi-2M2 0105, a re-engined Mi-2 development that flew worse and weighed more than the standard helicopter, and whose GTD-350P engines gave trouble; it never entered series production. From 1977 it was kept at the Military University of Technology in Warsaw, which passed it to the museum in 2007."
+  },
+  {
+   "id": 30062,
+   "expect": [
+    "Weihe",
+    "SP-029"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/dfs-weihe-2/",
+   "description": "DFS Weihe SP-029, serial number 000316, built in 1943. After retirement it went to the NOT Museum of Technology in Warsaw, which gave it to the Krakow museum on 1 October 1963."
+  },
+  {
+   "id": 30063,
+   "expect": [
+    "Pegaz",
+    "SP-590"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/hwl-pegaz-2/",
+   "description": "HWL Pegaz SP-590, donated to the museum by the Warsaw Aero Club in 1964."
+  },
+  {
+   "id": 30066,
+   "expect": [
+    "IS-A",
+    "SP-322"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/is-a-salamandra-2/",
+   "description": "IS-A Salamandra SP-322, serial number 003, the third aircraft of the first production series built in Bielsko-Biala in 1946. The museum's team restored it in 2022, and it is shown in the Wings and People of the 20th Century exhibition."
+  },
+  {
+   "id": 30069,
+   "expect": [
+    "PW-4",
+    "SP-8050"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pw-4-pelikan-2/",
+   "description": "PW-4 Pelikan SP-8050, repaired after an accident before joining the museum."
+  },
+  {
+   "id": 30070,
+   "expect": [
+    "PW-5",
+    "SP-8005"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/pw-5-smyk-2/",
+   "description": "The PW-5 Smyk prototype, serial number K-01, registered SP-P575 and later SP-8005, designed and built at Warsaw University of Technology. It won the international competition to choose the World Class glider, whose final was held in October 1992."
+  },
+  {
+   "id": 30078,
+   "expect": [
+    "SZD-24",
+    "SP-2451"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/szd-24-4a-foka-2/",
+   "description": "SZD-24-4A Foka SP-2451, factory number W-234, built in 1964 at the sports aviation works in Wroclaw."
+  },
+  {
+   "id": 30081,
+   "expect": [
+    "SZD-30",
+    "SP-2503"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/szd-30-pirat-2/",
+   "description": "SZD-30 Pirat SP-2503, serial number W-290, the second prototype, first flown on 5 August 1966. The museum bought it from the PLL LOT Aero Club in November 2020."
+  },
+  {
+   "id": 30083,
+   "expect": [
+    "SZD-6",
+    null
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/szd-6x-nietoperz-2/",
+   "description": "The SZD-6X Nietoperz flying-wing glider, towed during its tests by another museum exhibit, the PWS-26 flown by Tadeusz Gora, the first Polish recipient of the Lilienthal Medal. Flight tests ran until 1959, after which it went to the Museum of Technology in Warsaw."
+  },
+  {
+   "id": 30085,
+   "expect": [
+    "SF-27",
+    "D-1790"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/scheibe-sf-27a-zugvogel-v-2/",
+   "description": "Scheibe SF-27A Zugvogel V serial number 6054, D-1790, built in 1966 and donated to the museum by Piotr Goliasz in June 2024."
+  },
+  {
+   "id": 30091,
+   "expect": [
+    "Wrona bis",
+    "SP-127"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/wws-wrona-bis-2/",
+   "description": "The only surviving Wrona-bis in Poland, built at the Military Glider Workshops in Krakow, displayed under its post-war registration SP-127. Another Wrona survives at the Israeli Air Force Museum at Hatzerim."
+  },
+  {
+   "id": 30092,
+   "expect": [
+    "WWS-2",
+    "SP-167"
+   ],
+   "url": "https://muzeumlotnictwa.pl/en/exhibits/wws-2-zaba-2/",
+   "description": "WWS-2 Zaba SP-1265, which survived the war in Krosno and was registered SP-167 after overhaul. It joined the museum after the 1964 exhibition for the 20th anniversary of the People's Republic of Poland."
+  }
+ ]
+}
