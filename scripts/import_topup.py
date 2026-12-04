@@ -10,8 +10,8 @@ bulk_import, so a second run would create those items again.
 Usage:
     export AIRPLANE_BASE_URL=https://airplane.museum
     export AIRPLANE_API_KEY=amt_your_admin_key
-    python3 scripts/import_topup.py --csv data/arizona/pima_topup_dec2026.csv
-    python3 scripts/import_topup.py --csv data/arizona/pima_topup_dec2026.csv --apply
+    python3 scripts/import_topup.py --csv data/arizona/pima_topup_dec2026_aircraft.csv
+    python3 scripts/import_topup.py --csv data/arizona/pima_topup_dec2026_aircraft.csv --apply
 """
 from __future__ import annotations
 

@@ -19,7 +19,7 @@ One automatic match was wrong (the Drover page paired with F-16A 80-0509 on a
 weak tie-break) and was corrected by hand; every match was then re-checked for
 serial agreement.
 
-**Missing from the DB** — `pima_topup_dec2026.csv`, import once:
+**Missing from the DB** — `pima_topup_dec2026_aircraft.csv`, import once:
 - PGM-11 Redstone (on loan from the US Army)
 - NASA Mini-Sniffer II
 
@@ -77,8 +77,8 @@ citation per aircraft. Dry run against live data: 358 to write, 0 skipped.
 .venv/bin/python scripts/fix_pima_dec2026.py                      # dry run
 .venv/bin/python scripts/fix_pima_dec2026.py --apply              # patches
 .venv/bin/python scripts/fix_pima_dec2026.py --apply --delete     # + deletions (admin)
-.venv/bin/python scripts/import_topup.py --csv data/arizona/pima_topup_dec2026.csv           # dry run
-.venv/bin/python scripts/import_topup.py --csv data/arizona/pima_topup_dec2026.csv --apply   # ONCE (admin)
+.venv/bin/python scripts/import_topup.py --csv data/arizona/pima_topup_dec2026_aircraft.csv           # dry run
+.venv/bin/python scripts/import_topup.py --csv data/arizona/pima_topup_dec2026_aircraft.csv --apply   # ONCE (admin)
 .venv/bin/python scripts/apply_museum_descriptions.py --data data/arizona/pima_descriptions_dec2026.json
 .venv/bin/python scripts/apply_museum_descriptions.py --data data/arizona/pima_descriptions_dec2026.json --apply
 ```

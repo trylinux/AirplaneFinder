@@ -1,0 +1,68 @@
+{
+ "_note": "Espace Air Passion corrections from the Dec 2026 website check (musee-aviation-angers.fr collection pages).",
+ "museum_id": 2260,
+ "aircraft_patches": [
+  {
+   "id": 18851,
+   "expect": [
+    "S-18",
+    null
+   ],
+   "set": {
+    "manufacturer": "Spalinger",
+    "model": "S.18",
+    "variant": "III",
+    "aliases": [
+     "S.18",
+     "S18",
+     "S18-III",
+     "Spalinger S18",
+     "Spalinger S.18 III"
+    ]
+   },
+   "why": "Museum's planeurs mythiques page: a 1951 Spalinger S18-III (Swiss gull-wing glider). Stored as 'Sablier S-18'."
+  },
+  {
+   "id": 18749,
+   "expect": [
+    "C.431",
+    "F-PJHB"
+   ],
+   "set": {
+    "model": "C.430",
+    "aliases": [
+     "C.430",
+     "C430",
+     "Rafale",
+     "Caudron Rafale"
+    ]
+   },
+   "why": "Museum: 'la réplique unique du C.430' in Hélène Boucher's colours; F-P registration confirms an amateur-built reproduction. Stored as C.431."
+  }
+ ],
+ "exhibit_patches": [
+  {
+   "aircraft_id": 18826,
+   "expect": [
+    "NC.858",
+    null
+   ],
+   "set": {
+    "display_status": "in_storage"
+   },
+   "why": "Museum page: 'Avion non exposé actuellement'."
+  },
+  {
+   "aircraft_id": 18761,
+   "expect": [
+    "UC-78",
+    null
+   ],
+   "set": {
+    "display_status": "under_restoration"
+   },
+   "why": "Listed under the museum's current restorations (Adoptez un avion appeal)."
+  }
+ ],
+ "deletes": []
+}

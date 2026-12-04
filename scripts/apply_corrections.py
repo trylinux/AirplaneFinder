@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Apply reviewed corrections for one museum from a JSON file.
+
+Generic successor to the per-museum fix_*.py scripts. The data file holds:
+
+  museum_id         the museum every record must still be linked to
+  aircraft_patches  [{id, expect: [model, tail], set: {...}, why}]
+  exhibit_patches   [{aircraft_id, expect: [model, tail], set: {...}, why}]
+                    (display_status / notes on the aircraft-museum link)
+  deletes           [{id, expect: [model, tail], why}]
+
+Every change is guarded: the record must still be linked to the museum and
+still match "expect", or it is reported and skipped. Dry run by default;
+--apply writes patches; deletions also need --delete (admin key).
+
+Usage:
+    python3 scripts/apply_corrections.py --data data/france/espace_air_passion_corrections_dec2026.json
+    python3 scripts/apply_corrections.py --data ... --apply [--delete]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from airplane_api import AirplaneClient, ApiError  # noqa: E402
+
+
+def norm(v):
+    return (v or "").strip() or None
+
+
+def guard(client, aid, expect, museum_id):
+    d = client.get(f"/api/v1/aircraft/{aid}")
+    a = d["aircraft"]
+    link = next((m for m in d.get("museums", []) if m["id"] == museum_id), None)
+    model, tail = expect
+    ok = (link is not None and a.get("model") == model
+          and norm(a.get("tail_number")) == norm(tail))
+    return ok, a, link
+
+
+def call(fn, *a):
+    for attempt in range(6):
+        try:
+            time.sleep(0.6)
+            return fn(*a)
+        except ApiError as e:
+            if e.status != 429 or attempt == 5:
+                raise
+            time.sleep(30)
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--data", required=True)
+    p.add_argument("--apply", action="store_true")
+    p.add_argument("--delete", action="store_true")
+    args = p.parse_args()
+    spec = json.loads(Path(args.data).read_text(encoding="utf-8"))
+    mid = spec["museum_id"]
+    client = AirplaneClient()
+    plan = []
+
+    for c in spec.get("aircraft_patches", []):
+        ok, a, _ = guard(client, c["id"], c["expect"], mid)
+        print(f"  PATCH aircraft {c['id']:>6} {a.get('model')} "
+              f"{a.get('variant') or ''} {a.get('tail_number') or '-'} -> {c['set']}"
+              f"\n        {c['why']}" + ("" if ok else "\n        ** SKIP: changed since review"))
+        if ok:
+            plan.append(("patch", f"/api/v1/aircraft/{c['id']}", c["set"]))
+    for c in spec.get("exhibit_patches", []):
+        ok, a, link = guard(client, c["aircraft_id"], c["expect"], mid)
+        lid = link and link.get("link_id")
+        cur = link and link.get("display_status")
+        print(f"  PATCH exhibit  {lid} ({a.get('model')} {a.get('tail_number') or '-'}) "
+              f"{cur} -> {c['set']}\n        {c['why']}"
+              + ("" if ok and lid else "\n        ** SKIP: changed since review"))
+        if ok and lid:
+            plan.append(("patch", f"/api/v1/exhibits/{lid}", c["set"]))
+    for c in spec.get("deletes", []):
+        ok, a, _ = guard(client, c["id"], c["expect"], mid)
+        print(f"  DELETE aircraft {c['id']:>5} {a.get('model')} "
+              f"{a.get('tail_number') or '-'}: {c['why']}"
+              + ("" if ok else "\n        ** SKIP: changed since review"))
+        if ok:
+            plan.append(("delete", f"/api/v1/aircraft/{c['id']}", None))
+
+    if not args.apply:
+        print("\nDry run - nothing written.")
+        return 0
+    if not client.api_key:
+        print("error: --apply needs AIRPLANE_API_KEY", file=sys.stderr)
+        return 2
+    failed = 0
+    for kind, path, payload in plan:
+        if kind == "delete" and not args.delete:
+            continue
+        try:
+            if kind == "patch":
+                call(client.patch, path, payload)
+            else:
+                call(client.delete, path)
+            print(f"  ok   {kind} {path}")
+        except Exception as e:
+            failed += 1
+            print(f"  FAIL {kind} {path}: {type(e).__name__}: {e}", file=sys.stderr)
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
