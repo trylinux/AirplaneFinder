@@ -8,6 +8,7 @@ Generic successor to the per-museum fix_*.py scripts. The data file holds:
   exhibit_patches   [{aircraft_id, expect: [model, tail], set: {...}, why}]
                     (display_status / notes on the aircraft-museum link)
   deletes           [{id, expect: [model, tail], why}]
+  museum_patch      {expect: {field: value}, set: {...}, why}   (optional)
 
 Every change is guarded: the record must still be linked to the museum and
 still match "expect", or it is reported and skipped. Dry run by default;
@@ -65,6 +66,17 @@ def main():
     mid = spec["museum_id"]
     client = AirplaneClient()
     plan = []
+
+    mp = spec.get("museum_patch")
+    if mp:
+        m = client.get(f"/api/v1/museums/{mid}")["museum"]
+        ok = all((m.get(k) or None) == (v or None) for k, v in mp["expect"].items())
+        print(f"  PATCH museum   {mid} {m.get('name')}: "
+              + ", ".join(f"{k} {m.get(k)!r} -> {v!r}" for k, v in mp["set"].items())
+              + f"\n        {mp['why']}"
+              + ("" if ok else "\n        ** SKIP: museum record changed since review"))
+        if ok:
+            plan.append(("patch", f"/api/v1/museums/{mid}", mp["set"]))
 
     for c in spec.get("aircraft_patches", []):
         ok, a, _ = guard(client, c["id"], c["expect"], mid)

@@ -1,0 +1,18 @@
+{
+ "_note": "Belgrade Aeronautical Museum, Dec 2026 website check. The museum's old site (muzejvazduhoplovstva.org.rs) returns a database error on every page; the museum now publishes at muzejvazduhoplovstva.mod.gov.rs, which gives collection counts but no per-aircraft list.",
+ "museum_id": 4727,
+ "museum_patch": {
+  "expect": {
+   "website": "http://www.muzejvazduhoplovstva.org.rs/",
+   "access_type": "public"
+  },
+  "set": {
+   "website": "https://www.muzejvazduhoplovstva.mod.gov.rs/eng",
+   "access_type": "appointment"
+  },
+  "why": "Old site dead (MySQL access-denied on every page). New MoD site, Information for visitors: 'Visits are scheduled on weekdays from 8.00 to 15.00'. The museum has been closed to general visitors for several years pending reconstruction (b92, 19 Feb 2026)."
+ },
+ "aircraft_patches": [],
+ "exhibit_patches": [],
+ "deletes": []
+}
