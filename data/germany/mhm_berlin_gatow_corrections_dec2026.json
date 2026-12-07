@@ -1,0 +1,30 @@
+{
+  "museum_id": 2107,
+  "aircraft_patches": [
+    {
+      "id": 17081,
+      "expect": [
+        "An-2",
+        "52+09"
+      ],
+      "set": {
+        "model": "An-26",
+        "variant": "T",
+        "aliases": [
+          "An-2",
+          "An2",
+          "Colt",
+          "Kukuruznik",
+          "PZL An-2",
+          "Y-5",
+          "An26T",
+          "An-26T"
+        ]
+      },
+      "why": "The museum shows an An-26T outdoors; the record's own description already says An-26."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

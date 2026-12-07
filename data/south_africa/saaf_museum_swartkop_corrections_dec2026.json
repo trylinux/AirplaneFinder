@@ -1,0 +1,41 @@
+{
+  "museum_id": 691,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 38210,
+      "expect": [
+        "S-51",
+        "A1"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.fsaafm.com/_files/ugd/47c9ee_f3bd4a42849145808dbb4b80281d9637.pdf)."
+    },
+    {
+      "aircraft_id": 38219,
+      "expect": [
+        "XTP-1",
+        "190"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.fsaafm.com/fsaafm-projects-swartkop)."
+    },
+    {
+      "aircraft_id": 38425,
+      "expect": [
+        "S-51",
+        "A-1"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.fsaafm.com/_files/ugd/47c9ee_f3bd4a42849145808dbb4b80281d9637.pdf)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

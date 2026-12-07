@@ -1,0 +1,141 @@
+{
+  "museum_id": 41,
+  "aircraft_patches": [
+    {
+      "id": 24885,
+      "expect": [
+        "U-10",
+        "63-13096"
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "Museum page designates 63-13096 a U-10B."
+    },
+    {
+      "id": 24905,
+      "expect": [
+        "RQ-4",
+        "02-2011"
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "Museum page designates 02-2011 an RQ-4A."
+    },
+    {
+      "id": 24923,
+      "expect": [
+        "C-7",
+        "63-9756"
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "Museum page designates 63-9756 a C-7A."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24924,
+      "expect": [
+        "C-46",
+        "42-101198"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/c-46d-commando/)."
+    },
+    {
+      "aircraft_id": 24925,
+      "expect": [
+        "F-80",
+        "45-8357"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/f-80c-shooting-star/)."
+    },
+    {
+      "aircraft_id": 24926,
+      "expect": [
+        "T-28",
+        "51-3612"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/t-28a-trojan/)."
+    },
+    {
+      "aircraft_id": 24927,
+      "expect": [
+        "B-26",
+        "44-34610"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/vb-26b-invader/)."
+    },
+    {
+      "aircraft_id": 24929,
+      "expect": [
+        "CH-21",
+        "52-8685"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/ch-21b-workhorse/)."
+    },
+    {
+      "aircraft_id": 24944,
+      "expect": [
+        "UH-19",
+        "55-3228"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/uh-19d-chickasaw/)."
+    },
+    {
+      "aircraft_id": 24957,
+      "expect": [
+        "B-57",
+        "52-1551"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/b-57b-canberra/)."
+    },
+    {
+      "aircraft_id": 24959,
+      "expect": [
+        "TM-61",
+        "52-1891"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/tm-61a-matador/)."
+    },
+    {
+      "aircraft_id": 24960,
+      "expect": [
+        "MGM-13",
+        "58-1465"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://museumofaviation.org/portfolio/mgm-13a-mace/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

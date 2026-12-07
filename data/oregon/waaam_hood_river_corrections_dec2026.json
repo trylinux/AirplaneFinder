@@ -1,0 +1,162 @@
+{
+  "museum_id": 768,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 10496,
+      "expect": [
+        "Flyabout",
+        "N11076"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10512,
+      "expect": [
+        "195",
+        "N1071D"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10524,
+      "expect": [
+        "CW-12",
+        "N496W"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10529,
+      "expect": [
+        "Bathtub",
+        "N538"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10553,
+      "expect": [
+        "Twin 60",
+        "N343"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10557,
+      "expect": [
+        "L-13",
+        "N688JA"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10562,
+      "expect": [
+        "BT-120",
+        "N33900"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10564,
+      "expect": [
+        "90",
+        "N18166"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10571,
+      "expect": [
+        "P-1",
+        "N952K"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10585,
+      "expect": [
+        "PA-22",
+        "N7108D"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/460-piper-aircraft)."
+    },
+    {
+      "aircraft_id": 10612,
+      "expect": [
+        "Model R",
+        "N4472N"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10620,
+      "expect": [
+        "TP",
+        "N8755T"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10629,
+      "expect": [
+        "9000",
+        "N3791"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    },
+    {
+      "aircraft_id": 10635,
+      "expect": [
+        "BSO",
+        "N8543"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}
