@@ -1,0 +1,151 @@
+{
+  "museum_id": 101,
+  "aircraft_patches": [
+    {
+      "id": 5484,
+      "expect": [
+        "MiG-21",
+        "93"
+      ],
+      "set": {
+        "tail_number": "92",
+        "construction_number": "95210102"
+      },
+      "why": "Bort 92, c/n 95210102 per the museum's own article; DB had 93."
+    },
+    {
+      "id": 5495,
+      "expect": [
+        "MiG-29",
+        "70"
+      ],
+      "set": {
+        "variant": null,
+        "construction_number": "2960710835",
+        "aliases": [
+          "MiG29",
+          "MiG29K",
+          "Baaz",
+          "Fulcrum",
+          "Fulcrum-A",
+          "Fulcrum-C",
+          "Fulcrum-D",
+          "MiG-29K"
+        ]
+      },
+      "why": "Museum: a standard land-based MiG-29, c/n 2960710835, not a MiG-29K per the museum's own article."
+    },
+    {
+      "id": 5576,
+      "expect": [
+        "Tu-124",
+        "CCCP-45825"
+      ],
+      "set": {
+        "tail_number": "CCCP-45025",
+        "construction_number": "2350705"
+      },
+      "why": "Registration CCCP-45025, c/n 2350705 per the museum's own article; DB had CCCP-45825."
+    },
+    {
+      "id": 5588,
+      "expect": [
+        "Yak-130",
+        "01"
+      ],
+      "set": {
+        "tail_number": "RA-43130",
+        "construction_number": "01"
+      },
+      "why": "Registration RA-43130; '01' is the factory number per the museum's own article."
+    },
+    {
+      "id": 5570,
+      "expect": [
+        "Tu-95",
+        null
+      ],
+      "set": {
+        "variant": null,
+        "construction_number": "4807",
+        "aliases": [
+          "Tu95",
+          "Tu95LL",
+          "Bear",
+          "Bear-H",
+          "Tu-142",
+          "Tu-95LL"
+        ]
+      },
+      "why": "Museum shows a Tu-95 (izdeliye V), c/n 4807 per the museum's own article."
+    },
+    {
+      "id": 5509,
+      "expect": [
+        "Mi-10",
+        null
+      ],
+      "set": {
+        "variant": "K",
+        "construction_number": "8680604K"
+      },
+      "why": "Crane version Mi-10K, c/n 8680604K per the museum's own article."
+    },
+    {
+      "id": 5568,
+      "expect": [
+        "Tu-22M",
+        null
+      ],
+      "set": {
+        "tail_number": "33",
+        "construction_number": "5019029"
+      },
+      "why": "Bort 33, c/n 5019029 per the museum's own article."
+    },
+    {
+      "id": 5505,
+      "expect": [
+        "Mi-6",
+        null
+      ],
+      "set": {
+        "variant": "VKP",
+        "tail_number": "39",
+        "construction_number": "0454",
+        "aliases": [
+          "Mi6",
+          "Mi6AYa",
+          "Hook",
+          "Mi-6AYa"
+        ]
+      },
+      "why": "Museum identifies it as the Mi-6VKP command post, bort 39, c/n 0454 per the museum's own article."
+    },
+    {
+      "id": 11691,
+      "expect": [
+        "Yak-18",
+        null
+      ],
+      "set": {
+        "tail_number": "10"
+      },
+      "why": "Bort 10 per the museum's own article."
+    },
+    {
+      "id": 11681,
+      "expect": [
+        "Ka-15",
+        null
+      ],
+      "set": {
+        "construction_number": "01"
+      },
+      "why": "c/n 01 per the museum's own article."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
