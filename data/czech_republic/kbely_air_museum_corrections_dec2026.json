@@ -1,0 +1,140 @@
+{
+  "museum_id": 4032,
+  "aircraft_patches": [
+    {
+      "id": 27953,
+      "expect": [
+        "Fw 190",
+        "V-35/A"
+      ],
+      "set": {
+        "model": "CS-92",
+        "aliases": [
+          "CS-92",
+          "CS92",
+          "S-92",
+          "S92",
+          "Fw 190",
+          "Fw190",
+          "Me 262",
+          "Me 262B"
+        ]
+      },
+      "why": "Exhibit V-35 is the Avia CS-92, the Czech-built two-seat Me 262 B (c/n 5), not an Fw 190 per the museum's own page."
+    },
+    {
+      "id": 27961,
+      "expect": [
+        "DH.82",
+        "R5148"
+      ],
+      "set": {
+        "tail_number": "PG627",
+        "construction_number": "4613",
+        "aliases": [
+          "DH-82",
+          "DH82",
+          "Tiger Moth",
+          "R5148",
+          "Jackaroo",
+          "TigerMoth"
+        ]
+      },
+      "why": "Real serial PG627 (c/n 4613); R5148 '35' is the paint scheme per the museum's own page."
+    },
+    {
+      "id": 28042,
+      "expect": [
+        "Z-326",
+        "0610"
+      ],
+      "set": {
+        "tail_number": "OK-OTE",
+        "construction_number": "0610"
+      },
+      "why": "Registration OK-OTE; 0610 is the c/n per the museum's own page."
+    },
+    {
+      "id": 28020,
+      "expect": [
+        "L-4",
+        null
+      ],
+      "set": {
+        "variant": "H",
+        "construction_number": "12234"
+      },
+      "why": "L-4H, c/n 12234 (ex SP-AHB) per the museum's own page."
+    },
+    {
+      "id": 28023,
+      "expect": [
+        "TS-11",
+        null
+      ],
+      "set": {
+        "construction_number": "3H1212"
+      },
+      "why": "c/n per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 27933,
+      "expect": [
+        "L-29",
+        "0108"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.vhu.cz/exhibit/aero-l-29-delfin/)."
+    },
+    {
+      "aircraft_id": 27940,
+      "expect": [
+        "L-39",
+        "5019"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.vhu.cz/exhibit/aero-l-39-za-albatros-duchon/)."
+    },
+    {
+      "aircraft_id": 27944,
+      "expect": [
+        "An-2",
+        "OK-KIS"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.vhu.cz/exhibit/antonov-an-2-r/)."
+    },
+    {
+      "aircraft_id": 28001,
+      "expect": [
+        "MiG-23",
+        "3646"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.vhu.cz/exhibit/mikojan-gurjevic-mig-23-mf-cert/)."
+    },
+    {
+      "aircraft_id": 28042,
+      "expect": [
+        "Z-326",
+        "0610"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.vhu.cz/exhibit/zlin-z-326-m-trener-master/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

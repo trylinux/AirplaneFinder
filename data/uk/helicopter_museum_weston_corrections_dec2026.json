@@ -1,0 +1,41 @@
+{
+  "museum_id": 272,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15021,
+      "expect": [
+        "206",
+        "MM80927"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://helimuseum.com/heli.php?ident=jetrangerc)."
+    },
+    {
+      "aircraft_id": 15086,
+      "expect": [
+        "Whirlwind",
+        "XR486"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://helimuseum.com/heli.php?ident=whirlwind-mk12)."
+    },
+    {
+      "aircraft_id": 15087,
+      "expect": [
+        "WS-55",
+        "G-ANFH"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://helimuseum.com/heli.php?ident=ws55-1)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

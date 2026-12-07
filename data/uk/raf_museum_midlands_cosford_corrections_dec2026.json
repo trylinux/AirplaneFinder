@@ -1,0 +1,116 @@
+{
+  "museum_id": 1806,
+  "aircraft_patches": [
+    {
+      "id": 15915,
+      "expect": [
+        "Chinook",
+        "ZA718"
+      ],
+      "set": {
+        "variant": "HC.6A",
+        "aliases": [
+          "Chinook HC4",
+          "Bravo November",
+          "BN",
+          "HC.4",
+          "Chinook HC6A"
+        ]
+      },
+      "why": "Collections Online lists ZA718 as a Chinook HC.6A."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15831,
+      "expect": [
+        "Hart",
+        "K4972"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-18624/)."
+    },
+    {
+      "aircraft_id": 15849,
+      "expect": [
+        "Me 410",
+        "420430"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-18888/)."
+    },
+    {
+      "aircraft_id": 15871,
+      "expect": [
+        "Buccaneer",
+        "XN962"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-18946/)."
+    },
+    {
+      "aircraft_id": 15900,
+      "expect": [
+        "BV 246",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-42678/)."
+    },
+    {
+      "aircraft_id": 15904,
+      "expect": [
+        "X-4",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-39687/)."
+    },
+    {
+      "aircraft_id": 15906,
+      "expect": [
+        "Fireflash",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-43947/)."
+    },
+    {
+      "aircraft_id": 15908,
+      "expect": [
+        "STV",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-39755/)."
+    }
+  ],
+  "relinks": [
+    {
+      "aircraft_id": 15920,
+      "from_museum_id": 1806,
+      "to_museum_id": 33,
+      "expect": [
+        "F.9/40",
+        "DG202"
+      ],
+      "display_status": "on_display",
+      "why": "RAF Museum individual history for DG202 records its move to Hendon (RAF Museum London) in 2011."
+    }
+  ],
+  "deletes": []
+}

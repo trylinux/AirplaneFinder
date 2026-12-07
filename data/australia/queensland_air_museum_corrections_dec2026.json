@@ -1,0 +1,30 @@
+{
+  "museum_id": 2878,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22086,
+      "expect": [
+        "UH-1",
+        "64-13925"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (http://www.qldairmuseum.au/qam-content/aircraft/iroquois-UH-1B/N781CC.htm)."
+    },
+    {
+      "aircraft_id": 22156,
+      "expect": [
+        "R44",
+        "VH-RMN"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (http://www.qldairmuseum.au/qam-content/aircraft/robinson-44/VH-RMN.htm)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

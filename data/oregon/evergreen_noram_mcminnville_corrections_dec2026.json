@@ -1,0 +1,107 @@
+{
+  "museum_id": 49,
+  "aircraft_patches": [
+    {
+      "id": 6382,
+      "expect": [
+        "F-117",
+        null
+      ],
+      "set": {
+        "tail_number": "85-0816"
+      },
+      "why": "Serial per the museum's Nov 2026 aircraft guide."
+    },
+    {
+      "id": 6353,
+      "expect": [
+        "AT-6",
+        "42-43973"
+      ],
+      "set": {
+        "model": "SNJ",
+        "variant": "4",
+        "tail_number": "27780",
+        "aliases": [
+          "AT6",
+          "AT6C",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Texan",
+          "Wirraway",
+          "AT-6C",
+          "42-43973",
+          "SNJ4"
+        ]
+      },
+      "why": "The museum's aircraft is SNJ-4 BuNo 27780 per the museum's Nov 2026 aircraft guide."
+    },
+    {
+      "id": 6349,
+      "expect": [
+        "FJ-4",
+        "136119"
+      ],
+      "set": {
+        "variant": "3",
+        "aliases": [
+          "F-1E",
+          "USMC",
+          "FJ4",
+          "F1E",
+          "FJ4B",
+          "Fury",
+          "FJ-3",
+          "FJ3"
+        ]
+      },
+      "why": "Museum lists an FJ-3; BuNo 136119 is in the FJ-3 block per the museum's Nov 2026 aircraft guide."
+    },
+    {
+      "id": 6303,
+      "expect": [
+        "EA-1",
+        "132534"
+      ],
+      "set": {
+        "model": "AD",
+        "variant": "5N",
+        "aliases": [
+          "EA1",
+          "EA1F",
+          "Sky Raider",
+          "Skyraider",
+          "EA-1F",
+          "AD-5N",
+          "AD5N"
+        ]
+      },
+      "why": "Museum lists an AD-5N; BuNo 132534 is an AD-5N per the museum's Nov 2026 aircraft guide."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 6382,
+      "expect": [
+        "F-117",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://noramaerospace.org/exhibit/lockheed-f-117-nighthawk/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://noramaerospace.org"
+    },
+    "why": "evergreenmuseum.org now redirects to noramaerospace.org (museum rebranded as NORAM)."
+  }
+}

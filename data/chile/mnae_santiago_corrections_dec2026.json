@@ -1,0 +1,30 @@
+{
+  "museum_id": 1180,
+  "aircraft_patches": [
+    {
+      "id": 12842,
+      "expect": [
+        "Bo 105",
+        null
+      ],
+      "set": {
+        "tail_number": "CC-CKC"
+      },
+      "why": "Registration per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 12847,
+      "expect": [
+        "Specht",
+        null
+      ],
+      "set": {
+        "tail_number": "OE-0420"
+      },
+      "why": "Registration per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
