@@ -30,6 +30,26 @@ function escHtml(s) {
  *   air_to_air, etc. → "Air-to-Air"        (military convention is hyphens, not spaces)
  * Anything not in this map falls through to the default prettifier below.
  */
+// Mirrors AIRFRAME_COMPLETENESS_LABELS in models.py.
+var COMPLETENESS_LABELS = {
+    complete: 'Complete airframe',
+    cockpit: 'Cockpit / nose section',
+    fuselage: 'Fuselage only',
+    section: 'Partial section',
+    wreckage: 'Wreckage / remains'
+};
+
+// "(Replica)", "(Cockpit / nose section)", "(Replica · Fuselage only)" --
+// or nothing, for an ordinary complete airframe.
+function extentTag(a) {
+    var parts = [];
+    if (a.is_replica) parts.push('Replica');
+    if (a.completeness && a.completeness !== 'complete') {
+        parts.push(COMPLETENESS_LABELS[a.completeness] || prettyEnum(a.completeness));
+    }
+    return parts.length ? ' <span class="muted">(' + escHtml(parts.join(' · ')) + ')</span>' : '';
+}
+
 var PRETTY_ENUM_OVERRIDES = {
     missile_rocket:  'Missile / Rocket',
     air_to_air:      'Air-to-Air',
@@ -211,7 +231,8 @@ function renderAircraftResults(results, total, container, page, pages, viewAllUr
             '<td><a class="row-link" href="' + href + '">' +
                 (a.manufacturer ? '<span class="muted">' + escHtml(a.manufacturer) + '</span> ' : '') +
                 '<strong>' + escHtml(a.full_designation || a.model) + '</strong></a>' +
-                (a.model_name ? ' <span class="muted">' + escHtml(a.model_name) + '</span>' : '') + '</td>' +
+                (a.model_name ? ' <span class="muted">' + escHtml(a.model_name) + '</span>' : '') +
+                extentTag(a) + '</td>' +
             '<td>' + (a.aircraft_name ? '<i>' + escHtml(a.aircraft_name) + '</i>' : '') + '</td>' +
             '<td class="mono">' + escHtml(a.tail_number || '') + '</td>' +
             '<td>' + (a.role_type ? escHtml(prettyEnum(a.role_type)) : '') + '</td>' +

@@ -91,11 +91,11 @@ $(function() {
             title: 'Aircraft format',
             csv:
                 'manufacturer,model,variant,tail_number,model_name,aircraft_name,' +
-                'aircraft_type,wing_type,military_civilian,role_type,year_built,description,aliases,' +
+                'aircraft_type,wing_type,military_civilian,role_type,year_built,completeness,is_replica,description,aliases,' +
                 'museum_name,display_status\n' +
-                'Lockheed,C-130,H,55-0014,Hercules,,fixed_wing,,military,transport,1965,' +
+                'Lockheed,C-130,H,55-0014,Hercules,,fixed_wing,,military,transport,1965,,,' +
                 '"Combat Talon variant","Herc;Hercules",Castle Air Museum,on_display\n' +
-                'Boeing,B-29,,44-86292,Superfortress,Bockscar,fixed_wing,,military,bomber,1944,' +
+                'Boeing,B-29,,44-86292,Superfortress,Bockscar,fixed_wing,,military,bomber,1944,,,' +
                 '"Dropped Fat Man on Nagasaki",,,',
             json: JSON.stringify([
                 {
@@ -108,7 +108,11 @@ $(function() {
                 }
             ], null, 2),
             note:
-                'Optional link columns: museum_id OR museum_name (not both) attaches '
+                'completeness and is_replica are optional: blank means an original, '
+                + 'complete airframe. Use cockpit, fuselage, section or wreckage for a '
+                + 'partial one and is_replica=true for a replica or mock-up; either is '
+                + 'listed but never counted as a surviving aircraft. '
+                + 'Optional link columns: museum_id OR museum_name (not both) attaches '
                 + 'each aircraft to a museum as it is created. The museum must already '
                 + 'exist — import museums first. display_status defaults to on_display '
                 + '(also: in_storage, under_restoration).'

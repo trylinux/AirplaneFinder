@@ -50,6 +50,7 @@ from models import (
     AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
     Source, AircraftCitation, MuseumCitation,
     join_designation, split_designations,
+    AIRFRAME_COMPLETENESS_VALUES, AIRFRAME_COMPLETENESS_DEFAULT,
 )
 from geocoder import resolve_location
 from email_service import EmailDeliveryError, email_is_configured, send_transactional_email
@@ -1063,9 +1064,12 @@ def _airframe_key_rows():
     if use_cache and _TYPE_MATCH_CACHE["rows"] is not None and now - _TYPE_MATCH_CACHE["at"] < _TYPE_MATCH_TTL:
         return _TYPE_MATCH_CACHE["rows"]
     rows = [
-        (aid, type_match_key(model), type_match_key(model, variant), manufacturer)
-        for aid, model, variant, manufacturer in db.session.query(
-            Aircraft.id, Aircraft.model, Aircraft.variant, Aircraft.manufacturer)
+        (aid, type_match_key(model), type_match_key(model, variant), manufacturer,
+         # "partial" below: not an original, complete airframe.
+         bool(is_replica) or (completeness or _COMPLETENESS_DEFAULT) != _COMPLETENESS_DEFAULT)
+        for aid, model, variant, manufacturer, completeness, is_replica in db.session.query(
+            Aircraft.id, Aircraft.model, Aircraft.variant, Aircraft.manufacturer,
+            Aircraft.completeness, Aircraft.is_replica)
     ]
     if use_cache:
         _TYPE_MATCH_CACHE.update(at=now, rows=rows)
@@ -1084,11 +1088,19 @@ def _type_key_index(types):
     return index
 
 
-def _type_airframe_ids(types):
-    """{type_id: [aircraft_id, ...]} for the given types."""
+def _type_airframe_ids(types, include_partial=True):
+    """{type_id: [aircraft_id, ...]} for the given types.
+
+    ``include_partial=False`` leaves out everything that is not an original,
+    complete airframe: nose sections, fuselage sections, wrecks and replicas
+    (see Aircraft.counts_as_airframe). Anything that COUNTS airframes wants
+    that; anything that LISTS them wants the default.
+    """
     index = _type_key_index(types)
     out = {}
-    for aid, model_key, full_key, manufacturer in _airframe_key_rows():
+    for aid, model_key, full_key, manufacturer, partial in _airframe_key_rows():
+        if partial and not include_partial:
+            continue
         seen = set()
         for key in {model_key, full_key}:
             for type_id, scope in index.get(key, ()):
@@ -1141,11 +1153,17 @@ def _learn_types_for(aircraft_list):
                   key=lambda tn: (-tn[1], tn[0].designation))
 
 
+def _complete_type_airframe_ids(types):
+    return _type_airframe_ids(types, include_partial=False)
+
+
 def _type_airframe_counts():
-    return {tid: len(ids) for tid, ids in _type_airframe_ids(_published_types()).items()}
+    """{type_id: n} -- original, complete airframes only; a nose section or
+    a replica is not one."""
+    return {tid: len(ids) for tid, ids in _complete_type_airframe_ids(_published_types()).items()}
 
 
-def _airframe_ids_for_keys(keys):
+def _airframe_ids_for_keys(keys, include_partial=True):
     """Aircraft ids whose model, or model+variant, has one of these match keys.
 
     The same two keys the type library joins on, so a designation reaches
@@ -1154,8 +1172,9 @@ def _airframe_ids_for_keys(keys):
     keys = set(k for k in keys if k)
     if not keys:
         return []
-    return [aid for aid, model_key, full_key, _ in _airframe_key_rows()
-            if model_key in keys or full_key in keys]
+    return [aid for aid, model_key, full_key, _, partial in _airframe_key_rows()
+            if (model_key in keys or full_key in keys)
+            and (include_partial or not partial)]
 
 
 def _fact_link(fact, published=None, type_index=None):
@@ -1182,13 +1201,13 @@ def _fact_link(fact, published=None, type_index=None):
             if scope and len(type_index.get(key, ())) > 1:
                 continue
             if t is not None and t.is_published:
-                count = len(_type_airframe_ids([t]).get(t.id, []))
+                count = len(_complete_type_airframe_ids([t]).get(t.id, []))
                 from learn import published_history
                 h = published_history(t)
                 return {"kind": "type", "url": f"/types/{t.slug}",
                         "label": t.display_name, "airframe_count": count,
                         "learn_url": f"/learn/{t.slug}" if h is not None else None}
-    count = len(_airframe_ids_for_keys(keys))
+    count = len(_airframe_ids_for_keys(keys, include_partial=False))
     if not count:
         return None
     names = fact.designation_list()
@@ -1247,9 +1266,14 @@ def type_detail_page(slug):
         (r["link"].museum.name or "").lower() if r["link"] else "",
         r["aircraft"].tail_number or "~",
     ))
-    countries = sorted({r["link"].museum.country for r in rows if r["link"] and r["link"].museum.country})
+    # Replicas and partial airframes are listed, after the real ones, but
+    # every figure in the header describes original, complete airframes only.
+    rows.sort(key=lambda r: not r["aircraft"].counts_as_airframe)
+    whole = [r for r in rows if r["aircraft"].counts_as_airframe]
+    countries = sorted({r["link"].museum.country for r in whole if r["link"] and r["link"].museum.country})
     return render_template("type_detail.html", t=t, rows=rows, countries=countries,
-                           viewable=sum(1 for r in rows if r["link"]))
+                           complete_count=len(whole), partial_count=len(rows) - len(whole),
+                           viewable=sum(1 for r in whole if r["link"]))
 
 
 # ══════════════════════════════════════════════
@@ -1820,6 +1844,23 @@ def api_aircraft_search():
         keys = [type_match_key(d) for d in split_designations(designation)]
         ids = _airframe_ids_for_keys(keys)
         query = query.filter(Aircraft.id.in_(ids) if ids else false())
+    # ?replica=true|false, and ?completeness=complete (or cockpit, fuselage,
+    # section, wreckage) or =partial for everything that is not whole.
+    replica = request.args.get("replica", "").strip().lower()
+    if replica in _FLAG_TRUE:
+        query = query.filter(Aircraft.is_replica.is_(True))
+    elif replica and replica in _FLAG_FALSE:
+        query = query.filter(Aircraft.is_replica.is_(False))
+    elif replica:
+        return jsonify({"error": "replica must be true or false"}), 400
+    completeness = request.args.get("completeness", "").strip().lower()
+    if completeness == "partial":
+        query = query.filter(Aircraft.completeness != _COMPLETENESS_DEFAULT)
+    elif completeness in _COMPLETENESS_VALUES:
+        query = query.filter(Aircraft.completeness == completeness)
+    elif completeness:
+        return jsonify({"error": "completeness must be 'partial' or one of "
+                                 f"{sorted(_COMPLETENESS_VALUES)}"}), 400
     # Honor ?sort_by=field&sort_dir=asc|desc; default ordering otherwise.
     query = _apply_sort(
         query, _AIRCRAFT_SORT_COLUMNS,
@@ -2323,6 +2364,11 @@ _AIRCRAFT_TYPE_VALUES = {
     "missile_rocket",
 }
 _WING_TYPE_VALUES = {"monoplane", "biplane", "triplane"}
+# How much of the airframe is there -- see AIRFRAME_COMPLETENESS_LABELS in
+# models.py. Anything but the default is listed but never counted as a
+# surviving aircraft.
+_COMPLETENESS_VALUES = AIRFRAME_COMPLETENESS_VALUES
+_COMPLETENESS_DEFAULT = AIRFRAME_COMPLETENESS_DEFAULT
 _MILITARY_CIVILIAN_VALUES = {"military", "civilian"}
 # display_status is a visitor-perspective field: "can I see this aircraft
 # at this museum right now?" The old `on_loan` value was ambiguous (it
@@ -2448,6 +2494,7 @@ def _catalog_payload_errors(data, model):
     for field, allowed in (
         ('aircraft_type', _AIRCRAFT_TYPE_VALUES), ('wing_type', _WING_TYPE_VALUES),
         ('military_civilian', _MILITARY_CIVILIAN_VALUES), ('access_type', _ACCESS_TYPE_VALUES),
+        ('completeness', _COMPLETENESS_VALUES),
     ):
         value = data.get(field)
         if value not in (None, '') and (not isinstance(value, str) or value.strip() and value.strip().lower() not in allowed):
@@ -2462,6 +2509,23 @@ def _catalog_payload_errors(data, model):
 
 _OPERATOR_COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
 
+_FLAG_TRUE = {"true", "yes", "y", "1"}
+_FLAG_FALSE = {"false", "no", "n", "0", ""}
+
+
+def _coerce_flag(value, field, errors):
+    """A boolean column that also arrives as CSV text. Blank/absent is False."""
+    if value is None or isinstance(value, bool):
+        return bool(value)
+    if isinstance(value, str):
+        v = value.strip().lower()
+        if v in _FLAG_TRUE:
+            return True
+        if v in _FLAG_FALSE:
+            return False
+    errors.append({"field": field, "message": "must be true or false"})
+    return False
+
 
 def _validate_aircraft_row(row):
     """Return (clean_dict, errors). clean_dict is None if errors is non-empty."""
@@ -2470,8 +2534,9 @@ def _validate_aircraft_row(row):
         "manufacturer", "model", "variant", "model_name", "aircraft_name",
         "aircraft_type", "wing_type", "military_civilian", "role_type",
         "description", "museum_name", "display_status",
-        "construction_number", "operator_country",
+        "construction_number", "operator_country", "completeness",
     ), errors)
+    is_replica = _coerce_flag(row.get("is_replica"), "is_replica", errors)
     # Trim every string field for safety.
     g = lambda k: (row.get(k) or "").strip() if isinstance(row.get(k), str) else row.get(k)
 
@@ -2498,6 +2563,14 @@ def _validate_aircraft_row(row):
                        "message": f"must be one of {sorted(_MILITARY_CIVILIAN_VALUES)}"})
 
     year_built = _coerce_int(row.get("year_built"), "year_built", errors)
+
+    # Blank/absent means a complete airframe, so a CSV written before the
+    # column existed imports unchanged.
+    completeness = (g("completeness") or _COMPLETENESS_DEFAULT)
+    completeness = completeness.lower() if isinstance(completeness, str) else completeness
+    if completeness not in _COMPLETENESS_VALUES:
+        errors.append({"field": "completeness",
+                       "message": f"must be one of {sorted(_COMPLETENESS_VALUES)}"})
 
     # Part of the uniqueness key, so it is a controlled code and not free
     # text: ISO 3166-1 alpha-2, uppercased, or blank for unknown. Shape only
@@ -2547,6 +2620,8 @@ def _validate_aircraft_row(row):
         "military_civilian": mil_civ,
         "role_type": g("role_type") or None,
         "year_built": year_built,
+        "completeness": completeness,
+        "is_replica": is_replica,
         "description": g("description") or None,
         "aliases": _split_aliases(row.get("aliases")),
         # Link fields — popped off before the Aircraft(**clean) construction.
@@ -3194,6 +3269,8 @@ def api_create_aircraft():
         military_civilian=data.get("military_civilian", "military"),
         role_type=data.get("role_type") or None,
         year_built=data.get("year_built"),
+        completeness=data.get("completeness") or _COMPLETENESS_DEFAULT,
+        is_replica=bool(data.get("is_replica")),
         description=data.get("description"),
     )
     db.session.add(aircraft)
@@ -3278,10 +3355,14 @@ def api_update_aircraft(aircraft_id):
                    "manufacturer", "model", "variant",
                    "construction_number", "operator_country",
                    "aircraft_type", "wing_type", "military_civilian", "role_type",
-                   "year_built", "description"]:
+                   "year_built", "completeness", "is_replica", "description"]:
         if field in data:
             if field == "tail_number":
                 val = _normalize_tail_number(data[field])
+            elif field == "completeness":
+                val = data[field] or _COMPLETENESS_DEFAULT   # NOT NULL column
+            elif field == "is_replica":
+                val = bool(data[field])                      # NOT NULL column
             else:
                 val = data[field] if data[field] else None  # treat empty string as None
             setattr(aircraft, field, val)
@@ -5010,7 +5091,7 @@ def _resolve_location(location_str):
 
 from learn import register_learn
 register_learn(app, api_auth_required, _get_effective_user, _increment_contribution,
-               _caller_is_staff, _type_airframe_ids, _facts_dicts, _museums_for_airframes)
+               _caller_is_staff, _complete_type_airframe_ids, _facts_dicts, _museums_for_airframes)
 
 from exploration import register_exploration
 

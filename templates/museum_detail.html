@@ -31,8 +31,8 @@
             {% for link in links %}
             {% set a = link.aircraft %}
             <tr class="d-item" data-href="/aircraft/{{ a.id }}"
-                data-search="{{ [a.manufacturer, a.full_designation, a.model, a.model_name, a.aircraft_name, a.tail_number] | select | join(' ') | lower }}">
-                <td><a class="d-item-title" href="/aircraft/{{ a.id }}">{% if a.manufacturer %}<span class="muted">{{ a.manufacturer }}</span> {% endif %}{{ a.full_designation or a.model }}</a>{% if a.model_name %} <span class="muted">{{ a.model_name }}</span>{% endif %}</td>
+                data-search="{{ [a.manufacturer, a.full_designation, a.model, a.model_name, a.aircraft_name, a.tail_number, a.extent_label] | select | join(' ') | lower }}">
+                <td><a class="d-item-title" href="/aircraft/{{ a.id }}">{% if a.manufacturer %}<span class="muted">{{ a.manufacturer }}</span> {% endif %}{{ a.full_designation or a.model }}</a>{% if a.model_name %} <span class="muted">{{ a.model_name }}</span>{% endif %}{% if a.extent_label %}<span class="loc">{{ a.extent_label }}</span>{% endif %}</td>
                 <td>{% if a.aircraft_name %}<i>{{ a.aircraft_name }}</i>{% endif %}</td>
                 <td class="mono">{{ a.tail_number or '' }}</td>
                 <td class="num">{{ a.year_built or '' }}</td>
