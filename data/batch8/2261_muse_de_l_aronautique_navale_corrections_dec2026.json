@@ -1,0 +1,28 @@
+{
+  "museum_id": 2261,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 18341,
+      "expect": [
+        "1050",
+        "15"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://museeaeronaval.com/?page_id=37)."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.anaman.fr"
+    },
+    "set": {
+      "website": "https://museeaeronaval.com"
+    },
+    "why": "anaman.fr now serves a casino site; the museum's own site is museeaeronaval.com."
+  }
+}

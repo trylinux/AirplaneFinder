@@ -1,0 +1,75 @@
+{
+  "museum_id": 4203,
+  "aircraft_patches": [
+    {
+      "id": 28614,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "model": "Mi-9",
+        "construction_number": "340003"
+      },
+      "why": "Mi-9, W.N. 340003, per the museum's own page."
+    },
+    {
+      "id": 28586,
+      "expect": [
+        "Javelin",
+        null
+      ],
+      "set": {
+        "tail_number": "XH768"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28595,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "MG-128"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28598,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "tail_number": "MM53042"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28604,
+      "expect": [
+        "RF-84",
+        null
+      ],
+      "set": {
+        "tail_number": "MM27459"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28615,
+      "expect": [
+        "NH-500",
+        null
+      ],
+      "set": {
+        "tail_number": "GF-102"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

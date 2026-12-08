@@ -1,0 +1,52 @@
+{
+  "museum_id": 2975,
+  "aircraft_patches": [
+    {
+      "id": 22802,
+      "expect": [
+        "Model 50",
+        null
+      ],
+      "set": {
+        "tail_number": "LN-DBE"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 22803,
+      "expect": [
+        "MFI-15",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-XCB"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 22804,
+      "expect": [
+        "D.H.60",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-AGF"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 22805,
+      "expect": [
+        "BHT-1",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-ANX"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

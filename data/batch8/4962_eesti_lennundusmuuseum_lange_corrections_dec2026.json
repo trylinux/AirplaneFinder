@@ -1,0 +1,52 @@
+{
+  "museum_id": 4962,
+  "aircraft_patches": [
+    {
+      "id": 32048,
+      "expect": [
+        "MiG-21",
+        "9011"
+      ],
+      "set": {
+        "variant": "bis"
+      },
+      "why": "Variant per the museum's own page."
+    },
+    {
+      "id": 32054,
+      "expect": [
+        "Yak-28",
+        "52"
+      ],
+      "set": {
+        "variant": "PP"
+      },
+      "why": "Variant per the museum's own page."
+    },
+    {
+      "id": 32063,
+      "expect": [
+        "An-2",
+        "YL-LEB"
+      ],
+      "set": {
+        "variant": "P"
+      },
+      "why": "Variant per the museum's own page."
+    },
+    {
+      "id": 32064,
+      "expect": [
+        "An-2",
+        "ES-BAB"
+      ],
+      "set": {
+        "variant": "TD"
+      },
+      "why": "Variant per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

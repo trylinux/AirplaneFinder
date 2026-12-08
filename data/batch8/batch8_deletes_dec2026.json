@@ -1,0 +1,124 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 8 duplicates and scrapped airframes. Opt-in: review, then run with --apply --delete.",
+  "deletes": [
+    {
+      "id": 21467,
+      "expect": [
+        "DH-82",
+        "4947"
+      ],
+      "museum_id": 2834,
+      "why": "Tiger Moth RCAF 4947 moved from Vintage Wings to Canadian Warplane Heritage in March 2015 (CWH's own page); CWH record 20710 is current."
+    },
+    {
+      "id": 771,
+      "expect": [
+        "F-86",
+        "FU-608"
+      ],
+      "museum_id": 86,
+      "why": "Duplicate of 38491: both are JF-86F 52-4608 (Estrella's own page). FU-608 is the buzz number."
+    },
+    {
+      "id": 25324,
+      "expect": [
+        "35",
+        null
+      ],
+      "museum_id": 21,
+      "why": "Duplicate of 5749: same Bonanza 'Waikiki Beech' N80040, NASM A19500080000."
+    },
+    {
+      "id": 25327,
+      "expect": [
+        "23",
+        null
+      ],
+      "museum_id": 21,
+      "why": "Duplicate of 5833: same Lear Jet 23 N802L, NASM A19780122000."
+    },
+    {
+      "id": 15442,
+      "expect": [
+        "Cadet",
+        "WT917"
+      ],
+      "museum_id": 1885,
+      "why": "Tangmere lists WT913 and WT917 as one composite exhibit (WT913 fuselage, WT917 wings); 15410 is that exhibit."
+    },
+    {
+      "id": 22771,
+      "expect": [
+        "Tp 84",
+        "843"
+      ],
+      "museum_id": 2975,
+      "why": "Tp 84 843 was scrapped (Aeroseum news post, 8 May 2026); the Hercules kept is 841."
+    },
+    {
+      "id": 25334,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 21,
+      "why": "Duplicate of 5757: same UH-1H 'Smokey III' 65-10126 (NASM A19960005000); 5757 moves to the Mall, see relinks."
+    },
+    {
+      "id": 25333,
+      "expect": [
+        "F-86",
+        null
+      ],
+      "museum_id": 21,
+      "why": "Duplicate of 7270: same F-86F 52-4689 (NASM A20240001000, acquired 2024); 7270 moves to the Mall, see relinks."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 38491,
+      "museum_id": 86,
+      "expect": [
+        "F-86",
+        "52-4608"
+      ],
+      "set": {
+        "aliases": [
+          "JF-86F",
+          "N57963",
+          "FU-608",
+          "FU608"
+        ]
+      },
+      "requires_delete": 771,
+      "why": "Survivor takes the buzz number alias from 771."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 5757,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "UH-1",
+        "65-10126"
+      ],
+      "display_status": "on_display",
+      "why": "NASM's own page: Smokey III is on display in the Modern Military Aviation gallery on the Mall (opened 11 Nov 2026)."
+    },
+    {
+      "aircraft_id": 7270,
+      "from_museum_id": 166,
+      "to_museum_id": 21,
+      "expect": [
+        "F-86",
+        "52-4689"
+      ],
+      "display_status": "on_display",
+      "why": "NASM's own page: F-86F 52-4689 is NASM A20240001000, on display in the Modern Military Aviation gallery. Check that Vintage Flying Museum no longer shows it before applying."
+    }
+  ]
+}

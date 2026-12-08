@@ -1,0 +1,109 @@
+{
+  "museum_id": 3343,
+  "aircraft_patches": [
+    {
+      "id": 25155,
+      "expect": [
+        "L-4",
+        null
+      ],
+      "set": {
+        "variant": "H",
+        "tail_number": "43-30426",
+        "construction_number": "11717"
+      },
+      "why": "L-4H 43-30426, msn 11717, per the museum's own page."
+    },
+    {
+      "id": 25138,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "tail_number": "BR601"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25145,
+      "expect": [
+        "FM-2",
+        null
+      ],
+      "set": {
+        "tail_number": "86680"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25146,
+      "expect": [
+        "F6F",
+        null
+      ],
+      "set": {
+        "tail_number": "41476"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25153,
+      "expect": [
+        "SBD",
+        null
+      ],
+      "set": {
+        "tail_number": "36177"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25156,
+      "expect": [
+        "P-38",
+        null
+      ],
+      "set": {
+        "tail_number": "44-53186"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25162,
+      "expect": [
+        "Ju 87",
+        null
+      ],
+      "set": {
+        "tail_number": "131587"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25163,
+      "expect": [
+        "P-47",
+        null
+      ],
+      "set": {
+        "tail_number": "45-49167"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25165,
+      "expect": [
+        "PT-19",
+        null
+      ],
+      "set": {
+        "tail_number": "43-31512"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,201 @@
+{
+  "museum_id": 86,
+  "aircraft_patches": [
+    {
+      "id": 766,
+      "expect": [
+        "T-37",
+        "EN 322"
+      ],
+      "set": {
+        "tail_number": "58-2322",
+        "aliases": [
+          "T-37",
+          "Tweet",
+          "T37",
+          "T37B",
+          "Dragonfly",
+          "Super Tweet",
+          "SuperTweet",
+          "Tweety Bird",
+          "TweetyBird",
+          "EN 322"
+        ]
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (EN 322)."
+    },
+    {
+      "id": 770,
+      "expect": [
+        "T-28",
+        "8303"
+      ],
+      "set": {
+        "tail_number": "138303",
+        "aliases": [
+          "T-28",
+          "Trojan",
+          "T28",
+          "T28B",
+          "Fennec",
+          "Nomair",
+          "8303"
+        ]
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (8303)."
+    },
+    {
+      "id": 772,
+      "expect": [
+        "F-86",
+        "FU-758"
+      ],
+      "set": {
+        "tail_number": "52-4758",
+        "aliases": [
+          "F-86",
+          "RF-86F",
+          "Sabre",
+          "F86",
+          "RF86F",
+          "F86F",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre Dog",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "FU-758"
+        ]
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (FU-758)."
+    },
+    {
+      "id": 777,
+      "expect": [
+        "L-5",
+        "17944"
+      ],
+      "set": {
+        "tail_number": "44-17944"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (17944)."
+    },
+    {
+      "id": 785,
+      "expect": [
+        "F-8",
+        "6931"
+      ],
+      "set": {
+        "tail_number": "146931"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (6931)."
+    },
+    {
+      "id": 786,
+      "expect": [
+        "F-5",
+        "741537"
+      ],
+      "set": {
+        "tail_number": "74-1537"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (741537)."
+    },
+    {
+      "id": 787,
+      "expect": [
+        "F-4",
+        "5890"
+      ],
+      "set": {
+        "tail_number": "155890"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (5890)."
+    },
+    {
+      "id": 788,
+      "expect": [
+        "F-16",
+        "089"
+      ],
+      "set": {
+        "tail_number": "78-0089"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (089)."
+    },
+    {
+      "id": 793,
+      "expect": [
+        "F-14",
+        "2911"
+      ],
+      "set": {
+        "tail_number": "162911"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (2911)."
+    },
+    {
+      "id": 795,
+      "expect": [
+        "A-6",
+        "4171"
+      ],
+      "set": {
+        "tail_number": "154171"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (4171)."
+    },
+    {
+      "id": 796,
+      "expect": [
+        "A-4",
+        "7826"
+      ],
+      "set": {
+        "tail_number": "137826"
+      },
+      "why": "Full serial per the museum's own page; DB held a fragment (7826)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 760,
+      "expect": [
+        "OH-13",
+        "N33507"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://ewarbirds.org/exhibits/aircraft/oh-13g/)."
+    },
+    {
+      "aircraft_id": 761,
+      "expect": [
+        "UH-1",
+        "65-10054"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://ewarbirds.org/exhibits/aircraft/uh-1d/)."
+    },
+    {
+      "aircraft_id": 779,
+      "expect": [
+        "35",
+        "AR-106"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://ewarbirds.org/exhibits/aircraft/rf-35/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

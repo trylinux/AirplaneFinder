@@ -1,0 +1,51 @@
+{
+  "museum_id": 142,
+  "aircraft_patches": [
+    {
+      "id": 6841,
+      "expect": [
+        "Reliant",
+        null
+      ],
+      "set": {
+        "tail_number": "42-46713",
+        "variant": "V-77",
+        "aliases": [
+          "AT-19",
+          "Gull-wing Reliant",
+          "Gullwing",
+          "Reliant",
+          "Stinson Reliant",
+          "StinsonReliant",
+          "V-77",
+          "FK887"
+        ]
+      },
+      "why": "USAAF 42-46713 / RN FK887, V-77 (AT-19), per the museum's own newsletter."
+    },
+    {
+      "id": 6855,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "construction_number": "2042",
+        "aliases": [
+          "J3",
+          "Cub",
+          "Flitfire",
+          "Grasshopper",
+          "L-4",
+          "Piper Cub",
+          "PiperCub",
+          "N20242"
+        ]
+      },
+      "why": "c/n 2042, originally N20242, per the museum's own newsletter."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

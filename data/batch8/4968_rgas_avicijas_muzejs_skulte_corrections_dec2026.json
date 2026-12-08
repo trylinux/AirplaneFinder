@@ -1,0 +1,55 @@
+{
+  "museum_id": 4968,
+  "aircraft_patches": [
+    {
+      "id": 32209,
+      "expect": [
+        "Yak-28",
+        "22"
+      ],
+      "set": {
+        "variant": "R",
+        "construction_number": "7960808"
+      },
+      "why": "Variant and c/n per the museum's own page."
+    },
+    {
+      "id": 32185,
+      "expect": [
+        "An-14",
+        "01"
+      ],
+      "set": {
+        "variant": "A",
+        "construction_number": "902614"
+      },
+      "why": "Variant and c/n per the museum's own page."
+    },
+    {
+      "id": 32204,
+      "expect": [
+        "Su-7",
+        "27"
+      ],
+      "set": {
+        "variant": "BKL",
+        "construction_number": "5710"
+      },
+      "why": "Variant and c/n per the museum's own page."
+    },
+    {
+      "id": 32177,
+      "expect": [
+        "Mi-1",
+        "17"
+      ],
+      "set": {
+        "variant": "MU"
+      },
+      "why": "Variant per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,101 @@
+{
+  "museum_id": 1885,
+  "aircraft_patches": [
+    {
+      "id": 15400,
+      "expect": [
+        "F-86",
+        "16171"
+      ],
+      "set": {
+        "tail_number": "6171",
+        "aliases": [
+          "F86",
+          "F-86D",
+          "F86D",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "Sabre Dog",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "51-6171"
+        ]
+      },
+      "why": "Greek serial 6171 (USAF 51-6171) per the museum's own page; 16171 was malformed."
+    },
+    {
+      "id": 15414,
+      "expect": [
+        "Sea Venom",
+        "XG680"
+      ],
+      "set": {
+        "variant": "FAW.22"
+      },
+      "why": "Sea Venom FAW.22 (converted 1959-60) per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15405,
+      "expect": [
+        "Anson",
+        "TX213"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.nelsam.org.uk/Exhibits/Hangar3/)."
+    },
+    {
+      "aircraft_id": 15420,
+      "expect": [
+        "Sea Vixen",
+        "XN696"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.nelsam.org.uk/Exhibits/Navy/)."
+    },
+    {
+      "aircraft_id": 15433,
+      "expect": [
+        "J/1",
+        "G-APKM"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nelsam.org.uk/Exhibits/)."
+    },
+    {
+      "aircraft_id": 15434,
+      "expect": [
+        "Lone Ranger",
+        "G-MBDL"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nelsam.org.uk/Exhibits/)."
+    },
+    {
+      "aircraft_id": 15436,
+      "expect": [
+        "MS.100S",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nelsam.org.uk/Exhibits/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

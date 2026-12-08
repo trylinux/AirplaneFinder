@@ -1,0 +1,96 @@
+{
+  "museum_id": 2257,
+  "aircraft_patches": [
+    {
+      "id": 18163,
+      "expect": [
+        "SA 340",
+        "01"
+      ],
+      "set": {
+        "tail_number": "F-WZRA",
+        "aliases": [
+          "SA340",
+          "SA 340-01",
+          "Gazelle",
+          "002"
+        ]
+      },
+      "why": "Prototype 002, F-WZRA, per the museum's own page."
+    },
+    {
+      "id": 18165,
+      "expect": [
+        "1100",
+        null
+      ],
+      "set": {
+        "model": "1101",
+        "tail_number": "88"
+      },
+      "why": "Nord 1101 n°88 per the museum's own page; 8 is the livery number."
+    },
+    {
+      "id": 18158,
+      "expect": [
+        "A300",
+        "F-WUAB"
+      ],
+      "set": {
+        "aliases": [
+          "A300B4",
+          "MSN238",
+          "F-WUAB"
+        ]
+      },
+      "why": "Beluga/Super Transporter belong to the A300-600ST, not this A300B4."
+    },
+    {
+      "id": 18171,
+      "expect": [
+        "337",
+        null
+      ],
+      "set": {
+        "tail_number": "337-0995"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18172,
+      "expect": [
+        "SA226",
+        null
+      ],
+      "set": {
+        "tail_number": "AT-031"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18175,
+      "expect": [
+        "J 35",
+        null
+      ],
+      "set": {
+        "tail_number": "351402"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18176,
+      "expect": [
+        "WA-28",
+        null
+      ],
+      "set": {
+        "tail_number": "117"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

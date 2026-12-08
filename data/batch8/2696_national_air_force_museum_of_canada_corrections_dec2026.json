@@ -1,0 +1,31 @@
+{
+  "museum_id": 2696,
+  "aircraft_patches": [
+    {
+      "id": 20995,
+      "expect": [
+        "CH-136",
+        null
+      ],
+      "set": {
+        "tail_number": "136204"
+      },
+      "why": "Serial 136204 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20978,
+      "expect": [
+        "CT-114",
+        "CF-LTW-X"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://airforcemuseum.ca/aircraft/ct-114-tutor-2/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

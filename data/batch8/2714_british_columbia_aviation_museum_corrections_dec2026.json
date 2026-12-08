@@ -1,0 +1,46 @@
+{
+  "museum_id": 2714,
+  "aircraft_patches": [
+    {
+      "id": 20512,
+      "expect": [
+        "Quickie",
+        "C-GTDV"
+      ],
+      "set": {
+        "variant": null,
+        "aliases": [
+          "Quickie"
+        ]
+      },
+      "why": "Original single-seat Quickie (25 hp Onan, 1978) per the museum's own page, not a Q2."
+    },
+    {
+      "id": 20503,
+      "expect": [
+        "E-2",
+        "CF-ASY"
+      ],
+      "set": {
+        "variant": null,
+        "model_name": "Sea Rover"
+      },
+      "why": "E-2 Sea Rover per the museum's own page; the name had been split across variant and name."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20509,
+      "expect": [
+        "AMF-S14",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://bcam.net/falconar-amf-s14-maranda/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

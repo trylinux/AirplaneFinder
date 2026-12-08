@@ -1,0 +1,131 @@
+{
+  "museum_id": 21,
+  "aircraft_patches": [
+    {
+      "id": 25319,
+      "expect": [
+        "5-AT",
+        null
+      ],
+      "set": {
+        "variant": "B",
+        "tail_number": "NC9683"
+      },
+      "why": "Ford 5-AT-B NC9683 per the museum's own page."
+    },
+    {
+      "id": 25301,
+      "expect": [
+        "F.1",
+        null
+      ],
+      "set": {
+        "tail_number": "B6291"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25304,
+      "expect": [
+        "D.Va",
+        null
+      ],
+      "set": {
+        "tail_number": "D.7161/17"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25305,
+      "expect": [
+        "Type 8",
+        null
+      ],
+      "set": {
+        "tail_number": "4640"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25308,
+      "expect": [
+        "NYP",
+        null
+      ],
+      "set": {
+        "tail_number": "N-X-211"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25309,
+      "expect": [
+        "Vega",
+        null
+      ],
+      "set": {
+        "tail_number": "NR7952"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25320,
+      "expect": [
+        "4A",
+        null
+      ],
+      "set": {
+        "tail_number": "NC11Y"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25329,
+      "expect": [
+        "X-1",
+        null
+      ],
+      "set": {
+        "tail_number": "46-062"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25331,
+      "expect": [
+        "X-15",
+        null
+      ],
+      "set": {
+        "tail_number": "56-6670"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25337,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "tail_number": "44-74939"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25335,
+      "expect": [
+        "MQ-1",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://airandspace.si.edu/collection-objects/x/nasm_A20040180000)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,30 @@
+{
+  "museum_id": 3043,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23144,
+      "expect": [
+        "Bf 109",
+        "14055"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.jaermuseet.no/flyhistorisk/en/messerschmitt-bf-109-g-1/)."
+    },
+    {
+      "aircraft_id": 23149,
+      "expect": [
+        "Ca.310",
+        "501"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.jaermuseet.no/flyhistorisk/en/caproni-ca-310-libeccio-2/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

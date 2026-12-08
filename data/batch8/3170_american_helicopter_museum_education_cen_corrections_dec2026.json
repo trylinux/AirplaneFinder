@@ -1,0 +1,30 @@
+{
+  "museum_id": 3170,
+  "aircraft_patches": [
+    {
+      "id": 23914,
+      "expect": [
+        "J-2",
+        null
+      ],
+      "set": {
+        "tail_number": "N4353G"
+      },
+      "why": "Registration per the museum's own page."
+    },
+    {
+      "id": 23907,
+      "expect": [
+        "F-28",
+        null
+      ],
+      "set": {
+        "construction_number": "5"
+      },
+      "why": "Serial #5 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

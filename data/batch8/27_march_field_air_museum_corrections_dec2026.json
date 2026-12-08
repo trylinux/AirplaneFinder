@@ -1,0 +1,43 @@
+{
+  "museum_id": 27,
+  "aircraft_patches": [
+    {
+      "id": 184,
+      "expect": [
+        "L-5",
+        null
+      ],
+      "set": {
+        "tail_number": "42-15046",
+        "construction_number": "76-249"
+      },
+      "why": "42-15046, Vultee c/n 76-249, per the museum's own page."
+    },
+    {
+      "id": 126,
+      "expect": [
+        "C-7",
+        "63-9757"
+      ],
+      "set": {
+        "construction_number": "220"
+      },
+      "why": "c/n 220 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 188,
+      "expect": [
+        "AT-11",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.marchfield.org/beech-at-11-kansan/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

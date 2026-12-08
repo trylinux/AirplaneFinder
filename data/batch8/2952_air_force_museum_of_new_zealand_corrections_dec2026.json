@@ -1,0 +1,41 @@
+{
+  "museum_id": 2952,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22434,
+      "expect": [
+        "727",
+        "NZ7272"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://airforcemuseum.co.nz/aircraft/boeing-727-100c/)."
+    },
+    {
+      "aircraft_id": 22441,
+      "expect": [
+        "DH.115",
+        "NZ5710"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://airforcemuseum.co.nz/aircraft/de-havilland-d-h-115-vampire-t-mk-11/)."
+    },
+    {
+      "aircraft_id": 22451,
+      "expect": [
+        "P-3",
+        "NZ4203"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://airforcemuseum.co.nz/aircraft/p-3k2-orion-nz4203/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

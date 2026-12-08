@@ -1,0 +1,96 @@
+{
+  "museum_id": 3435,
+  "aircraft_patches": [
+    {
+      "id": 25700,
+      "expect": [
+        "415",
+        null
+      ],
+      "set": {
+        "tail_number": "N3180H"
+      },
+      "why": "Identifier per the museum's own page."
+    },
+    {
+      "id": 25695,
+      "expect": [
+        "7ECA",
+        null
+      ],
+      "set": {
+        "tail_number": "N11074"
+      },
+      "why": "Identifier per the museum's own page."
+    },
+    {
+      "id": 25690,
+      "expect": [
+        "150",
+        null
+      ],
+      "set": {
+        "tail_number": "N19253"
+      },
+      "why": "Identifier per the museum's own page."
+    },
+    {
+      "id": 25688,
+      "expect": [
+        "230",
+        null
+      ],
+      "set": {
+        "tail_number": "N230HL"
+      },
+      "why": "Identifier per the museum's own page."
+    },
+    {
+      "id": 25713,
+      "expect": [
+        "Regulus",
+        null
+      ],
+      "set": {
+        "tail_number": "1147"
+      },
+      "why": "Identifier per the museum's own page."
+    },
+    {
+      "id": 25714,
+      "expect": [
+        "N2S",
+        null
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "Biplane; wing_type was set to monoplane."
+    },
+    {
+      "id": 25719,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "Biplane; wing_type was set to monoplane."
+    },
+    {
+      "id": 25720,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "Biplane; wing_type was set to monoplane."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

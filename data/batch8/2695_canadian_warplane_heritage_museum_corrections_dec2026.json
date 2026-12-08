@@ -1,0 +1,52 @@
+{
+  "museum_id": 2695,
+  "aircraft_patches": [
+    {
+      "id": 20697,
+      "expect": [
+        "CF-100",
+        "18785"
+      ],
+      "set": {
+        "variant": "Mk 5D"
+      },
+      "why": "Mk 5 converted to Mk 5D per the museum's own page."
+    },
+    {
+      "id": 20706,
+      "expect": [
+        "DHC-5",
+        null
+      ],
+      "set": {
+        "tail_number": "811",
+        "construction_number": "85",
+        "aliases": [
+          "DHC5",
+          "DHC-5",
+          "CC-115",
+          "CC115",
+          "Buffalo",
+          "115461",
+          "SAF 811"
+        ]
+      },
+      "why": "Sudanese AF 811, c/n 85, painted as CAF 115461, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20738,
+      "expect": [
+        "Norseman",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.warplane.com/aircraft/collection/details.aspx?aircraftId=55)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

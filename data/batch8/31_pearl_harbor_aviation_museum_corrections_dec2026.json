@@ -1,0 +1,31 @@
+{
+  "museum_id": 31,
+  "aircraft_patches": [
+    {
+      "id": 7984,
+      "expect": [
+        "CH-46",
+        "153965"
+      ],
+      "set": {
+        "construction_number": "2316"
+      },
+      "why": "c/n 2316 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7953,
+      "expect": [
+        "B-17",
+        "41-2446"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.pearlharboraviationmuseum.org/visit/experiences/our-collection/b-17e-flying-fo)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}
