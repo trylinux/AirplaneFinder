@@ -1,0 +1,69 @@
+{
+  "museum_id": 1884,
+  "aircraft_patches": [
+    {
+      "id": 16253,
+      "expect": [
+        "IA 58",
+        "ZD485"
+      ],
+      "set": {
+        "variant": "A",
+        "aliases": [
+          "IA58",
+          "IA-58",
+          "Pucara",
+          "Pucará",
+          "A-515",
+          "IA-58A"
+        ]
+      },
+      "why": "IA-58A, ex A-515 per the museum's own page."
+    },
+    {
+      "id": 16254,
+      "expect": [
+        "IA 58",
+        "ZD486"
+      ],
+      "set": {
+        "variant": "A",
+        "aliases": [
+          "IA58",
+          "IA-58",
+          "Pucara",
+          "Pucará",
+          "A-533",
+          "IA-58A"
+        ]
+      },
+      "why": "IA-58A cockpit, ex A-533 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16189,
+      "expect": [
+        "Meteor",
+        "WA662"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southyorkshireaircraftmuseum.org.uk/restorations)."
+    },
+    {
+      "aircraft_id": 16230,
+      "expect": [
+        "Lightning",
+        "XP706"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southyorkshireaircraftmuseum.org.uk/restorations)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

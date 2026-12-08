@@ -1,0 +1,49 @@
+{
+  "museum_id": 2927,
+  "aircraft_patches": [
+    {
+      "id": 22239,
+      "expect": [
+        "P-3",
+        "A9-751"
+      ],
+      "set": {
+        "model": "AP-3",
+        "aliases": [
+          "P3",
+          "P3C",
+          "Orion",
+          "Arcturus",
+          "Aurora",
+          "Electra",
+          "P-3C",
+          "AP3C"
+        ]
+      },
+      "why": "The RAAF Museum designates A9-751 an AP-3C."
+    },
+    {
+      "id": 22241,
+      "expect": [
+        "F-4",
+        "67-0237"
+      ],
+      "set": {
+        "aliases": [
+          "F4",
+          "F4E",
+          "Phantom",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom II",
+          "PhantomII",
+          "69-7208"
+        ]
+      },
+      "why": "Painted as 69-7208, the last RAAF Phantom mission aircraft."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

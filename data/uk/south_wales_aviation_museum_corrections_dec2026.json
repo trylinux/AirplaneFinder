@@ -1,0 +1,85 @@
+{
+  "museum_id": 2088,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16102,
+      "expect": [
+        "Bulldog",
+        "FM1224"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    },
+    {
+      "aircraft_id": 16110,
+      "expect": [
+        "Meteor",
+        "WL405"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    },
+    {
+      "aircraft_id": 16123,
+      "expect": [
+        "Wessex",
+        "XM833"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/under-restortation)."
+    },
+    {
+      "aircraft_id": 16129,
+      "expect": [
+        "VC10",
+        "XV104"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    },
+    {
+      "aircraft_id": 16130,
+      "expect": [
+        "VC10",
+        "XV109"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    },
+    {
+      "aircraft_id": 16132,
+      "expect": [
+        "Phantom",
+        "XV499"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    },
+    {
+      "aircraft_id": 16161,
+      "expect": [
+        "747",
+        "G-BDXH"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.southwalesaviationmuseum.com/to-be-restored)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

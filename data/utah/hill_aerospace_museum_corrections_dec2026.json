@@ -1,0 +1,30 @@
+{
+  "museum_id": 28,
+  "aircraft_patches": [
+    {
+      "id": 10649,
+      "expect": [
+        "B-1",
+        "83-0070"
+      ],
+      "set": {
+        "construction_number": null
+      },
+      "why": "'7' came from the nickname '7 Wishes', not a construction number."
+    },
+    {
+      "id": 6503,
+      "expect": [
+        "Model F",
+        null
+      ],
+      "set": {
+        "tail_number": "69115"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

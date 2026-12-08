@@ -1,0 +1,35 @@
+{
+  "museum_id": 1960,
+  "aircraft_patches": [
+    {
+      "id": 15271,
+      "expect": [
+        "Fl 282",
+        "28200020"
+      ],
+      "set": {
+        "tail_number": "28368",
+        "variant": "V-20",
+        "aliases": [
+          "GF+YF",
+          "28200020"
+        ]
+      },
+      "why": "Midland lists the Kolibri as V-20, serial 28368."
+    },
+    {
+      "id": 15297,
+      "expect": [
+        "Cadet",
+        null
+      ],
+      "set": {
+        "tail_number": "BGA.804"
+      },
+      "why": "Identifier per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

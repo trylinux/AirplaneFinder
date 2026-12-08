@@ -1,0 +1,46 @@
+{
+  "museum_id": 4201,
+  "aircraft_patches": [
+    {
+      "id": 28667,
+      "expect": [
+        "AB.206",
+        "MM80931"
+      ],
+      "set": {
+        "variant": "B-1",
+        "aliases": [
+          "AB206",
+          "AB-206A-1",
+          "JetRanger",
+          "CC-46",
+          "CC46",
+          "Jet Ranger"
+        ]
+      },
+      "why": "Upgraded to AB-206B-1 standard in 1989 per the museum's own page."
+    },
+    {
+      "id": 28688,
+      "expect": [
+        "DH.100",
+        "F-AZHJ"
+      ],
+      "set": {
+        "aliases": [
+          "DH100",
+          "Vampire FB.6",
+          "J-1159",
+          "FB.52A",
+          "Sea Vampire",
+          "SeaVampire",
+          "Vampire"
+        ]
+      },
+      "why": "Original Swiss serial J-1159 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

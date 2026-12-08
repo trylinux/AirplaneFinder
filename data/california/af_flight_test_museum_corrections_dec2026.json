@@ -1,0 +1,379 @@
+{
+  "museum_id": 67,
+  "aircraft_patches": [
+    {
+      "id": 832,
+      "expect": [
+        "F-104",
+        "56-756"
+      ],
+      "set": {
+        "tail_number": "56-0760",
+        "aliases": [
+          "NF-104A",
+          "F104",
+          "NF104A",
+          "F104A",
+          "Eiko",
+          "Star Fighter",
+          "Starfighter"
+        ]
+      },
+      "why": "The NF-104A on the Test Pilot School pole is 56-0760 per the museum's own page."
+    },
+    {
+      "id": 806,
+      "expect": [
+        "B-47",
+        "46-0066"
+      ],
+      "set": {
+        "model": "XB-47",
+        "variant": null,
+        "aliases": [
+          "XB-47",
+          "Stratojet",
+          "B47",
+          "XB47",
+          "B47A",
+          "B-47"
+        ]
+      },
+      "why": "46-0066 is the XB-47 prototype per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 802,
+      "expect": [
+        "C-135",
+        "60-0377"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/boeing-nc-135a-stratolifter/)."
+    },
+    {
+      "aircraft_id": 803,
+      "expect": [
+        "C-135",
+        "61-2669"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/boeing-c-135c-stratolifter-s-n-61-2669-speckled-tro)."
+    },
+    {
+      "aircraft_id": 805,
+      "expect": [
+        "Phantom Eye",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/https-www-edwards-af-mil-news-display-article-92642)."
+    },
+    {
+      "aircraft_id": 806,
+      "expect": [
+        "B-47",
+        "46-0066"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/boeing-xb-47-stratojet/)."
+    },
+    {
+      "aircraft_id": 811,
+      "expect": [
+        "B-58",
+        "55-665"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 812,
+      "expect": [
+        "C-7",
+        "63-9765"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/dehavilland-c-7b-caribou-s-n-63-9765/)."
+    },
+    {
+      "aircraft_id": 813,
+      "expect": [
+        "A-26",
+        "44-34165"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/douglas-a-26-invader-s-n-44-34165/)."
+    },
+    {
+      "aircraft_id": 814,
+      "expect": [
+        "A-3",
+        "135434"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/douglas-a3d-1/)."
+    },
+    {
+      "aircraft_id": 815,
+      "expect": [
+        "C-53",
+        "41-20093"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 816,
+      "expect": [
+        "F-10",
+        "125850"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/douglas-f-10b-skyknight-buno-125850/)."
+    },
+    {
+      "aircraft_id": 818,
+      "expect": [
+        "T-46",
+        "84-0492"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/fairchild-t-46a/)."
+    },
+    {
+      "aircraft_id": 824,
+      "expect": [
+        "F-111",
+        "63-9778"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/general-dynamics-nf-111a-aardvark-s-n-63-9778/)."
+    },
+    {
+      "aircraft_id": 828,
+      "expect": [
+        "C-140",
+        "59-5962"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 829,
+      "expect": [
+        "F-80",
+        "44-85123"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/lockheed-martin-ef-80-shooting-star-s-n-44-85123/)."
+    },
+    {
+      "aircraft_id": 831,
+      "expect": [
+        "C-141",
+        "61-2779"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/lockheed-nc-141a-starlifter/)."
+    },
+    {
+      "aircraft_id": 837,
+      "expect": [
+        "F-94",
+        "48-356"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/lockheed-martin-yf-94-starfire/)."
+    },
+    {
+      "aircraft_id": 838,
+      "expect": [
+        "F-117",
+        "79-10783"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/https-flighttestmuseum-org-f-117/)."
+    },
+    {
+      "aircraft_id": 841,
+      "expect": [
+        "B-57",
+        "52-1576"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/martin-rb-57b/)."
+    },
+    {
+      "aircraft_id": 842,
+      "expect": [
+        "Model 845",
+        "01454"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/martin-marietta-mmc-845/)."
+    },
+    {
+      "aircraft_id": 854,
+      "expect": [
+        "F-100",
+        "52-5760"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/north-american-f-100a-super-sabre-s-n-52-5760/)."
+    },
+    {
+      "aircraft_id": 859,
+      "expect": [
+        "F-89",
+        "52-1959"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 861,
+      "expect": [
+        "X-21",
+        "55-408"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/northrop-x-21-s-n-55-408/)."
+    },
+    {
+      "aircraft_id": 862,
+      "expect": [
+        "X-21",
+        "55-410"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 864,
+      "expect": [
+        "YA-9",
+        "71-1367"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/northrop-ya-9a-s-n-71-1367/)."
+    },
+    {
+      "aircraft_id": 865,
+      "expect": [
+        "H-21",
+        "52-8623"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/piasecki-h-21b-workhorse-s-n-52-8623/)."
+    },
+    {
+      "aircraft_id": 870,
+      "expect": [
+        "B-1",
+        "84-0049"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/rockwell-b-1b-lancer/)."
+    },
+    {
+      "aircraft_id": 871,
+      "expect": [
+        "VariEze",
+        "N309V"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/rutan-varieze-s-n-n309v/)."
+    },
+    {
+      "aircraft_id": 873,
+      "expect": [
+        "Model 133",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/scaled-composites-attt-model-133/)."
+    },
+    {
+      "aircraft_id": 874,
+      "expect": [
+        "Model 226",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/scaled-composites-d-2-model-226/)."
+    },
+    {
+      "aircraft_id": 878,
+      "expect": [
+        "A-7",
+        "71-0344"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://flighttestmuseum.org/portfolio/ling-temco-vought-ya-7f-corsair/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

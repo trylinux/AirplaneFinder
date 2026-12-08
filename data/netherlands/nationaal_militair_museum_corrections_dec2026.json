@@ -1,0 +1,174 @@
+{
+  "museum_id": 3939,
+  "aircraft_patches": [
+    {
+      "id": 29755,
+      "expect": [
+        "B-339",
+        null
+      ],
+      "set": {
+        "tail_number": "B-3107"
+      },
+      "why": "Replica marked B-3107 per the museum catalogue."
+    },
+    {
+      "id": 29749,
+      "expect": [
+        "D.VII",
+        "266"
+      ],
+      "set": {
+        "construction_number": "2528"
+      },
+      "why": "Werknummer 2528 per the museum catalogue; DB had 2523."
+    },
+    {
+      "id": 29728,
+      "expect": [
+        "F-84",
+        "P-226"
+      ],
+      "set": {
+        "model_name": "Thunderstreak"
+      },
+      "why": "The F-84F is the Thunderstreak (catalogue)."
+    },
+    {
+      "id": 29729,
+      "expect": [
+        "F-84",
+        "P-134"
+      ],
+      "set": {
+        "model_name": "Thunderstreak"
+      },
+      "why": "The F-84F is the Thunderstreak (catalogue)."
+    },
+    {
+      "id": 29730,
+      "expect": [
+        "F-84",
+        "P-254"
+      ],
+      "set": {
+        "model_name": "Thunderstreak"
+      },
+      "why": "The F-84F is the Thunderstreak (catalogue)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29742,
+      "expect": [
+        "Hunter",
+        "N-144"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471223/)."
+    },
+    {
+      "aircraft_id": 29744,
+      "expect": [
+        "T-33",
+        "M-5"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/470767/)."
+    },
+    {
+      "aircraft_id": 29761,
+      "expect": [
+        "L-12",
+        "L2-38"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471782/)."
+    },
+    {
+      "aircraft_id": 29762,
+      "expect": [
+        "DH.82",
+        "A-10"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/470542/)."
+    },
+    {
+      "aircraft_id": 29774,
+      "expect": [
+        "Br.1150",
+        "250"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471766/)."
+    },
+    {
+      "aircraft_id": 29781,
+      "expect": [
+        "SE 3160",
+        "H-20"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471267/)."
+    },
+    {
+      "aircraft_id": 29783,
+      "expect": [
+        "S-58",
+        "134"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471244/)."
+    },
+    {
+      "aircraft_id": 29786,
+      "expect": [
+        "Bo 105",
+        "B-37"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471232/)."
+    },
+    {
+      "aircraft_id": 29788,
+      "expect": [
+        "KD2R",
+        "KL-40"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/471266/)."
+    },
+    {
+      "aircraft_id": 29789,
+      "expect": [
+        "Sperwer",
+        "Z061"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collectie.nmm.nl/nl/collectie/detail/571627/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

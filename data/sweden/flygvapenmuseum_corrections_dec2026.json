@@ -1,0 +1,117 @@
+{
+  "museum_id": 2989,
+  "aircraft_patches": [
+    {
+      "id": 22898,
+      "expect": [
+        "S 14",
+        "3815"
+      ],
+      "set": {
+        "tail_number": "3812"
+      },
+      "why": "Serial 3812 per the museum's digitaltmuseum record; DB had 3815."
+    },
+    {
+      "id": 22910,
+      "expect": [
+        "M.7",
+        "945"
+      ],
+      "set": {
+        "tail_number": "951"
+      },
+      "why": "Serial 951 per the museum's digitaltmuseum record; DB had 945."
+    },
+    {
+      "id": 22920,
+      "expect": [
+        "Sk 10",
+        "536"
+      ],
+      "set": {
+        "tail_number": "101"
+      },
+      "why": "Serial 101 per the museum's digitaltmuseum record; DB had 536."
+    },
+    {
+      "id": 22924,
+      "expect": [
+        "A 21",
+        "21364"
+      ],
+      "set": {
+        "model": "J 21",
+        "variant": "A",
+        "aliases": [
+          "Saab 21",
+          "Saab21",
+          "A21",
+          "A21A-3",
+          "A21-A-3",
+          "A 21",
+          "A 21A-3",
+          "J21A"
+        ]
+      },
+      "why": "21364 is designated J 21A per the museum's digitaltmuseum record."
+    },
+    {
+      "id": 22925,
+      "expect": [
+        "A 21",
+        "21286"
+      ],
+      "set": {
+        "model": "J 21",
+        "aliases": [
+          "Saab 21",
+          "Saab21",
+          "A21",
+          "A21R(A21A-3)",
+          "A21-R(A21A-3)",
+          "A 21R",
+          "J21R"
+        ]
+      },
+      "why": "21286 is a J 21R, rebuilt from a J 21A per the museum's digitaltmuseum record."
+    },
+    {
+      "id": 22939,
+      "expect": [
+        "JA 37",
+        "37449"
+      ],
+      "set": {
+        "variant": "DI",
+        "aliases": [
+          "Viggen",
+          "Saab 37",
+          "Saab37",
+          "JA37",
+          "JA37C",
+          "JA37-C",
+          "JA 37C",
+          "JA 37DI",
+          "JA37DI"
+        ]
+      },
+      "why": "37449 is a JA 37DI per the museum's digitaltmuseum record."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22918,
+      "expect": [
+        "Tp 83",
+        "83008"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://digitaltmuseum.se/011023009091/flygplan)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}
