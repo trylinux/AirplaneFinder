@@ -1,0 +1,126 @@
+{
+  "museum_id": 2265,
+  "aircraft_patches": [
+    {
+      "id": 18514,
+      "expect": [
+        "M.25",
+        null
+      ],
+      "set": {
+        "manufacturer": "SNCAC",
+        "model": "NC.702",
+        "tail_number": "282",
+        "aliases": [
+          "M25",
+          "M.25",
+          "Martinet",
+          "F-ZJBN",
+          "Siebel Si 204"
+        ]
+      },
+      "why": "SNCAC NC.702 Martinet n°282, F-ZJBN (not a Miles M.25), per the museum's own page."
+    },
+    {
+      "id": 18509,
+      "expect": [
+        "SNJ",
+        "81"
+      ],
+      "set": {
+        "tail_number": "43981",
+        "variant": "7"
+      },
+      "why": "SNJ-7, French Navy 43981, per the museum's own page."
+    },
+    {
+      "id": 18504,
+      "expect": [
+        "SV-4",
+        null
+      ],
+      "set": {
+        "tail_number": "322",
+        "aliases": [
+          "SV4C",
+          "SV-4C",
+          "Stampe",
+          "SV4",
+          "F-BCON",
+          "F-BBON"
+        ]
+      },
+      "why": "n°322, F-BCON/F-BBON, per the museum's own page."
+    },
+    {
+      "id": 18515,
+      "expect": [
+        "337",
+        null
+      ],
+      "set": {
+        "tail_number": "62",
+        "variant": "FTB337G",
+        "aliases": [
+          "Cessna 337",
+          "Skymaster",
+          "Push-Pull",
+          "O-2",
+          "Sky Master",
+          "Super Skymaster",
+          "SuperSkymaster",
+          "F-ZAGU"
+        ]
+      },
+      "why": "Reims FTB337G n°62, F-ZAGU, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 18514,
+      "expect": [
+        "M.25",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Reassembled and shown per the museum's own page."
+    },
+    {
+      "aircraft_id": 18509,
+      "expect": [
+        "SNJ",
+        "81"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration at the Marcheprime workshop per the museum's own page."
+    },
+    {
+      "aircraft_id": 18489,
+      "expect": [
+        "1203",
+        "F-BIFU"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Awaiting restoration in hangar HM2 per the museum's own page."
+    },
+    {
+      "aircraft_id": 18506,
+      "expect": [
+        "H-34",
+        "149"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration still under way (2026) per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

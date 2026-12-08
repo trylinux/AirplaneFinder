@@ -1,0 +1,30 @@
+{
+  "museum_id": 89,
+  "aircraft_patches": [
+    {
+      "id": 2596,
+      "expect": [
+        "A-101",
+        "NC7172"
+      ],
+      "set": {
+        "construction_number": "283"
+      },
+      "why": "s/n 283 per the museum's own page."
+    },
+    {
+      "id": 2608,
+      "expect": [
+        "UH-12",
+        null
+      ],
+      "set": {
+        "model_name": null
+      },
+      "why": "Raven is the military OH-23 name; the museum's is a civil UH-12E4."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

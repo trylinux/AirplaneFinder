@@ -1,0 +1,191 @@
+{
+  "museum_id": 231,
+  "aircraft_patches": [
+    {
+      "id": 7497,
+      "expect": [
+        "PT-19",
+        "N464BC"
+      ],
+      "set": {
+        "variant": "B",
+        "aliases": [
+          "PT19",
+          "Cornell",
+          "Fairchild M-62",
+          "PT-23A"
+        ]
+      },
+      "why": "PT-19B, built as a PT-23A, per the museum's own page."
+    },
+    {
+      "id": 7495,
+      "expect": [
+        "UPF",
+        null
+      ],
+      "set": {
+        "tail_number": "NC32071"
+      },
+      "why": "1941 UPF-7 NC32071 per the museum's own page."
+    },
+    {
+      "id": 7473,
+      "expect": [
+        "B4000",
+        null
+      ],
+      "set": {
+        "tail_number": "NC13906"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7474,
+      "expect": [
+        "Model 1",
+        null
+      ],
+      "set": {
+        "tail_number": "NC607M"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7476,
+      "expect": [
+        "CSO",
+        null
+      ],
+      "set": {
+        "tail_number": "NC265M"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7477,
+      "expect": [
+        "KR-21",
+        null
+      ],
+      "set": {
+        "tail_number": "NC235V"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7478,
+      "expect": [
+        "RNF",
+        null
+      ],
+      "set": {
+        "tail_number": "NC140Y"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7480,
+      "expect": [
+        "Air Camper",
+        null
+      ],
+      "set": {
+        "tail_number": "NX898H"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7488,
+      "expect": [
+        "YKS",
+        null
+      ],
+      "set": {
+        "tail_number": "NC16576"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 7499,
+      "expect": [
+        "120",
+        null
+      ],
+      "set": {
+        "tail_number": "N6968"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7473,
+      "expect": [
+        "B4000",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1929-travel-air-b4000)."
+    },
+    {
+      "aircraft_id": 7476,
+      "expect": [
+        "CSO",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1929-waco-cso)."
+    },
+    {
+      "aircraft_id": 7485,
+      "expect": [
+        "YMF",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1935-waco-ymf-5)."
+    },
+    {
+      "aircraft_id": 7488,
+      "expect": [
+        "YKS",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1936-waco-yks-6)."
+    },
+    {
+      "aircraft_id": 7489,
+      "expect": [
+        "ZPF",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1936-waco-zpf-6)."
+    },
+    {
+      "aircraft_id": 7500,
+      "expect": [
+        "Parrakeet",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://thecaldwellcollection.org/aircraft/1972-rose-rhinehart-parrakeet)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

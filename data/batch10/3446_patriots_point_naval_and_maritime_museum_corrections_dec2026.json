@@ -1,0 +1,39 @@
+{
+  "museum_id": 3446,
+  "aircraft_patches": [
+    {
+      "id": 25835,
+      "expect": [
+        "TB-25",
+        "N2XD"
+      ],
+      "set": {
+        "aliases": [
+          "B-25B",
+          "TB25",
+          "TB25D",
+          "B25B",
+          "Mitchell",
+          "41-29784",
+          "Ruptured Duck"
+        ]
+      },
+      "why": "AAF serial 41-29784 per the museum's own archive record."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25818,
+      "expect": [
+        "A-4",
+        "149623"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says the Skyhawk is currently under refurbishment."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,113 @@
+{
+  "museum_id": 3346,
+  "aircraft_patches": [
+    {
+      "id": 25197,
+      "expect": [
+        "C.V",
+        "N439FK"
+      ],
+      "set": {
+        "model": "C.IV",
+        "variant": "a",
+        "aliases": [
+          "C-4",
+          "C4",
+          "C.IVa"
+        ]
+      },
+      "why": "Fokker C.IVa per the museum's own page."
+    },
+    {
+      "id": 25196,
+      "expect": [
+        "PT-17",
+        "N75980"
+      ],
+      "set": {
+        "model": "N2S",
+        "aliases": [
+          "B75N1",
+          "PT17",
+          "Boeing-Stearman",
+          "Kaydet",
+          "Model 75",
+          "Stearman",
+          "B75N-1",
+          "PT-17"
+        ]
+      },
+      "why": "Boeing B75N-1 (Navy N2S family) per the museum's own page."
+    },
+    {
+      "id": 25205,
+      "expect": [
+        "B",
+        "N78TJ"
+      ],
+      "set": {
+        "model": "Monocoque",
+        "aliases": [
+          "replica",
+          "Gordon Bennett racer"
+        ]
+      },
+      "why": "Deperdussin Monocoque (Gordon Bennett racer) replica per the museum's own page."
+    },
+    {
+      "id": 25192,
+      "expect": [
+        "PA-7",
+        "N13158"
+      ],
+      "set": {
+        "model_name": "Sport Mailwing",
+        "aliases": [
+          "PA7",
+          "PA7S",
+          "Super Mailwing",
+          "SuperMailwing",
+          "Sport Mailwing"
+        ]
+      },
+      "why": "Sport Mailwing per the museum's own page."
+    },
+    {
+      "id": 25194,
+      "expect": [
+        "UBF",
+        "N13442"
+      ],
+      "set": {
+        "variant": "2"
+      },
+      "why": "UBF-2, 1932, per the museum's own page."
+    },
+    {
+      "id": 25201,
+      "expect": [
+        "Pup",
+        "N5138"
+      ],
+      "set": {
+        "construction_number": null
+      },
+      "why": "'1916' is a year, not a c/n."
+    },
+    {
+      "id": 25213,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "variant": "C-65",
+        "year_built": 1946
+      },
+      "why": "J3C-65, 1946, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

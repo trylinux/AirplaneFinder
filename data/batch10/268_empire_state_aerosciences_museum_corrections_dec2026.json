@@ -1,0 +1,53 @@
+{
+  "museum_id": 268,
+  "aircraft_patches": [
+    {
+      "id": 24356,
+      "expect": [
+        "F-101",
+        "59-0413"
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "F-101B per the museum's own page."
+    },
+    {
+      "id": 24384,
+      "expect": [
+        "Scout",
+        null
+      ],
+      "set": {
+        "model": "17",
+        "model_name": "Nieuport 17",
+        "aliases": [
+          "Nieuport Scout",
+          "Nieuport 17",
+          "replica"
+        ]
+      },
+      "why": "Nieuport 17 replica per the museum's own page."
+    },
+    {
+      "id": 24379,
+      "expect": [
+        "10",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Electra 10E",
+          "Electra",
+          "Electra 10",
+          "replica",
+          "Earhart Electra replica"
+        ]
+      },
+      "why": "Replica of Amelia Earhart's Electra per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,41 @@
+{
+  "museum_id": 2955,
+  "aircraft_patches": [
+    {
+      "id": 22468,
+      "expect": [
+        "421",
+        "ZK-KBF"
+      ],
+      "set": {
+        "construction_number": "421B-0943"
+      },
+      "why": "c/n 421B-0943 per the museum's own page."
+    },
+    {
+      "id": 22480,
+      "expect": [
+        "269",
+        "ZK-HHY"
+      ],
+      "set": {
+        "construction_number": "44-0293"
+      },
+      "why": "c/n 44-0293 per the museum's own page."
+    },
+    {
+      "id": 22481,
+      "expect": [
+        "AT-6",
+        "NZ1012"
+      ],
+      "set": {
+        "construction_number": "88-9269"
+      },
+      "why": "c/n 88-9269 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

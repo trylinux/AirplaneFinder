@@ -1,0 +1,99 @@
+{
+  "museum_id": 2263,
+  "aircraft_patches": [
+    {
+      "id": 19249,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "A6M",
+          "Zero",
+          "Zeke",
+          "Hamp",
+          "Rei-sen",
+          "Reisen",
+          "Rufe",
+          "Zero-sen",
+          "NA-64",
+          "replica"
+        ]
+      },
+      "why": "North American NA-64 converted to Zero appearance per the museum's own page."
+    },
+    {
+      "id": 19251,
+      "expect": [
+        "MT",
+        null
+      ],
+      "set": {
+        "manufacturer": "Hirth",
+        "model": "Hi 27",
+        "model_name": "Acrostar",
+        "aliases": [
+          "Akrostar",
+          "Akrostar MT",
+          "HB-MSA"
+        ]
+      },
+      "why": "Hirth Hi 27 Acrostar per the museum's own page."
+    },
+    {
+      "id": 19242,
+      "expect": [
+        "Bü 131",
+        null
+      ],
+      "set": {
+        "manufacturer": "CASA",
+        "aliases": [
+          "Bu131",
+          "Bü 131",
+          "Jungmann",
+          "CASA 1.131"
+        ]
+      },
+      "why": "Spanish-built CASA 1.131 per the museum's own page."
+    },
+    {
+      "id": 19243,
+      "expect": [
+        "MS.317",
+        null
+      ],
+      "set": {
+        "tail_number": "F-BCNL"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19252,
+      "expect": [
+        "AD-4",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Major inspection under way, per the museum's newsletter."
+    },
+    {
+      "aircraft_id": 19241,
+      "expect": [
+        "DH.89",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration reached first engine runs (March 2026), per the museum's newsletter."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

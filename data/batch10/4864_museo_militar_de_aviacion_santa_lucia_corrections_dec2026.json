@@ -1,0 +1,16 @@
+{
+  "museum_id": 4864,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.gob.mx/sedena/acciones-y-programas/atencion-al-publico-museo-militar-de-aviacion-b-a-m-no-1-sta-lucia-edo-mex"
+    },
+    "set": {
+      "website": "https://www.gob.mx/defensa/acciones-y-programas/museo-militar-de-aviacion-base-aerea-militar-no-1-santa-lucia-edo-mex"
+    },
+    "why": "The listed SEDENA URL is dead; this is the current official museum page (6 Aug 2026)."
+  }
+}

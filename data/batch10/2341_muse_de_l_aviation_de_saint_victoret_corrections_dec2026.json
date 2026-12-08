@@ -1,0 +1,42 @@
+{
+  "museum_id": 2341,
+  "aircraft_patches": [
+    {
+      "id": 19171,
+      "expect": [
+        "Deltaplane",
+        null
+      ],
+      "set": {
+        "manufacturer": "Rithner"
+      },
+      "why": "Maker Rithner per the museum's own page."
+    },
+    {
+      "id": 19172,
+      "expect": [
+        "Deltaplane",
+        null
+      ],
+      "set": {
+        "manufacturer": "Tecma Sport",
+        "variant": "147"
+      },
+      "why": "Tecma Sport model 147 per the museum's own page."
+    },
+    {
+      "id": 19150,
+      "expect": [
+        "S-2",
+        "F-ZBAU"
+      ],
+      "set": {
+        "construction_number": "009"
+      },
+      "why": "c/n 009 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

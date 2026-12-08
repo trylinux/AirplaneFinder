@@ -1,0 +1,50 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 10 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 18490,
+      "expect": [
+        "1200",
+        null
+      ],
+      "museum_id": 2265,
+      "why": "CAEA describes one Norécrin (F-BIFU, 18489); its Nord 1200 pages are the type history and the 2018 repaint of the same aircraft."
+    },
+    {
+      "id": 11502,
+      "expect": [
+        "T-28",
+        "1-A-250"
+      ],
+      "museum_id": 1032,
+      "why": "Same airframe as 11500: MUAN says T-28 0624/3-A-204 wore 1-A-250 as a monument at the Necochea naval school."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 11500,
+      "museum_id": 1032,
+      "expect": [
+        "T-28",
+        "3-A-204"
+      ],
+      "set": {
+        "aliases": [
+          "Fennec",
+          "Trojan",
+          "0624",
+          "T28",
+          "T28F",
+          "Nomair",
+          "1-A-250"
+        ]
+      },
+      "requires_delete": 11502,
+      "why": "Survivor takes the 1-A-250 monument marking."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

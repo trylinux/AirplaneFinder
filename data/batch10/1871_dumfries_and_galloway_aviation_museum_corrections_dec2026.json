@@ -1,0 +1,19 @@
+{
+  "museum_id": 1871,
+  "aircraft_patches": [
+    {
+      "id": 14748,
+      "expect": [
+        "CG-4A",
+        null
+      ],
+      "set": {
+        "tail_number": "241079"
+      },
+      "why": "Marked 241079 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

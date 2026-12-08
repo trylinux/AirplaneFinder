@@ -1,0 +1,102 @@
+{
+  "museum_id": 2697,
+  "aircraft_patches": [
+    {
+      "id": 20632,
+      "expect": [
+        "SR-9",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-BGN"
+      },
+      "why": "CF-BGN per the museum's own page."
+    },
+    {
+      "id": 20612,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "variant": "D-1",
+        "aliases": [
+          "Bell 47",
+          "47D",
+          "H-13",
+          "Sioux",
+          "H13",
+          "Ranger",
+          "CF-ODM",
+          "CFT-ODM"
+        ]
+      },
+      "why": "Bell 47D-1 displayed as CF-ODM per the museum's own page."
+    },
+    {
+      "id": 20624,
+      "expect": [
+        "F.VIIb",
+        null
+      ],
+      "set": {
+        "tail_number": "NX4204",
+        "aliases": [
+          "FVIIb",
+          "F.VII",
+          "Fokker Trimotor",
+          "replica",
+          "Friendship"
+        ]
+      },
+      "why": "Full-scale model of the 'Friendship' built for the 2009 film Amelia, marked NX4204, per the museum's own page."
+    },
+    {
+      "id": 20611,
+      "expect": [
+        "C-45",
+        "CF-MJY"
+      ],
+      "set": {
+        "variant": "H"
+      },
+      "why": "C-45H per the museum's own page."
+    },
+    {
+      "id": 20616,
+      "expect": [
+        "172",
+        "C-FUGE"
+      ],
+      "set": {
+        "variant": "G"
+      },
+      "why": "172G per the museum's own page."
+    },
+    {
+      "id": 20608,
+      "expect": [
+        "11",
+        "C-FNGV"
+      ],
+      "set": {
+        "construction_number": "189"
+      },
+      "why": "Maker's #189 per the museum's own page."
+    },
+    {
+      "id": 20628,
+      "expect": [
+        "Norseman",
+        "CF-BFT"
+      ],
+      "set": {
+        "construction_number": "17"
+      },
+      "why": "Serial #17 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

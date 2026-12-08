@@ -1,0 +1,83 @@
+{
+  "museum_id": 2904,
+  "aircraft_patches": [
+    {
+      "id": 22306,
+      "expect": [
+        "DH.60",
+        null
+      ],
+      "set": {
+        "tail_number": "VH-ULJ"
+      },
+      "why": "VH-ULJ per the museum's own page."
+    },
+    {
+      "id": 22312,
+      "expect": [
+        "F27",
+        "VH-CAT"
+      ],
+      "set": {
+        "variant": "109"
+      },
+      "why": "F27-109 per the museum's own page."
+    },
+    {
+      "id": 22301,
+      "expect": [
+        "BAe 146",
+        "VH-NJL"
+      ],
+      "set": {
+        "construction_number": "3213",
+        "aliases": [
+          "BAe146",
+          "BAe146-300",
+          "BAe 146-300",
+          "146-300",
+          "Avro RJ",
+          "Avro RJ100",
+          "Avro RJ85",
+          "AvroRJ",
+          "Whisperjet",
+          "G-BVPE"
+        ]
+      },
+      "why": "c/n 3213, ex G-BVPE, per the museum's own page."
+    },
+    {
+      "id": 22307,
+      "expect": [
+        "DH.100",
+        "A79-202"
+      ],
+      "set": {
+        "construction_number": "4039"
+      },
+      "why": "c/n 4039 per the museum's own page."
+    },
+    {
+      "id": 22319,
+      "expect": [
+        "PA-24",
+        "VH-DOL"
+      ],
+      "set": {
+        "aliases": [
+          "PA24",
+          "PA24250",
+          "PA24-250",
+          "Comanche",
+          "Twin Comanche",
+          "TwinComanche",
+          "N6230P"
+        ]
+      },
+      "why": "Ex N6230P per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

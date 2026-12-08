@@ -1,0 +1,64 @@
+{
+  "museum_id": 2710,
+  "aircraft_patches": [
+    {
+      "id": 20889,
+      "expect": [
+        "DH.82",
+        "3866"
+      ],
+      "set": {
+        "tail_number": "3886",
+        "variant": "C",
+        "construction_number": "1547",
+        "aliases": [
+          "DH82A",
+          "Tiger Moth",
+          "DH.82A",
+          "CF-CJO",
+          "Jackaroo",
+          "TigerMoth",
+          "3866"
+        ]
+      },
+      "why": "RCAF 3886, DH.82C, c/n 1547, per the museum's own page."
+    },
+    {
+      "id": 20875,
+      "expect": [
+        "7AC",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-KOL"
+      },
+      "why": "CF-KOL per the museum's own page."
+    },
+    {
+      "id": 20888,
+      "expect": [
+        "140",
+        null
+      ],
+      "set": {
+        "tail_number": "C-FOGD"
+      },
+      "why": "C-FOGD per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20886,
+      "expect": [
+        "T-50",
+        "2361"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Fuselage shown disassembled in the tent hangar per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

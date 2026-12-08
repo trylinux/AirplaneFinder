@@ -1,0 +1,26 @@
+{
+  "museum_id": 3173,
+  "aircraft_patches": [
+    {
+      "id": 24176,
+      "expect": [
+        "PA-47",
+        null
+      ],
+      "set": {
+        "tail_number": "N360PJ",
+        "construction_number": "4798E001",
+        "aliases": [
+          "PiperJet",
+          "PA47",
+          "Piper Jet",
+          "PA-47-2400J"
+        ]
+      },
+      "why": "N360PJ, s/n 4798E001, the flown proof-of-concept PiperJet, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
