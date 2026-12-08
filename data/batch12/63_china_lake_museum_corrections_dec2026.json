@@ -1,0 +1,19 @@
+{
+  "museum_id": 63,
+  "aircraft_patches": [
+    {
+      "id": 2761,
+      "expect": [
+        "F11F",
+        null
+      ],
+      "set": {
+        "tail_number": "138647"
+      },
+      "why": "BuNo 138647, the surviving second F11F-1F prototype, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

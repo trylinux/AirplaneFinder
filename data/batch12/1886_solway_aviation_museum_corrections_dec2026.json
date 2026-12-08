@@ -1,0 +1,56 @@
+{
+  "museum_id": 1886,
+  "aircraft_patches": [
+    {
+      "id": 16077,
+      "expect": [
+        "Hunter",
+        "E-425"
+      ],
+      "set": {
+        "aliases": [
+          "Hunter",
+          "XG190"
+        ]
+      },
+      "why": "Also shown as XG190 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16092,
+      "expect": [
+        "Sea King",
+        "XV659"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed under 'Aircraft in Progress' on the museum's aircraft page."
+    },
+    {
+      "aircraft_id": 16096,
+      "expect": [
+        "Sea Harrier",
+        "ZE697"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed under 'Aircraft in Progress' on the museum's aircraft page."
+    },
+    {
+      "aircraft_id": 16084,
+      "expect": [
+        "Vampire",
+        "WZ515"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the main display collection on the museum's aircraft page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

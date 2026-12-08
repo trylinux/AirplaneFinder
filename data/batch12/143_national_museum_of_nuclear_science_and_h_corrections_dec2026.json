@@ -1,0 +1,43 @@
+{
+  "museum_id": 143,
+  "aircraft_patches": [
+    {
+      "id": 6748,
+      "expect": [
+        "A-7",
+        "154407"
+      ],
+      "set": {
+        "model": "TA-7",
+        "aliases": [
+          "A7",
+          "A7C",
+          "Corsair II",
+          "CorsairII",
+          "SLUF",
+          "TA-7C"
+        ]
+      },
+      "why": "TA-7C BuNo 154407 per the museum's own page."
+    },
+    {
+      "id": 6763,
+      "expect": [
+        "S-75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "S75",
+          "SA-2 Guideline",
+          "V-750",
+          "V-750 Dvina"
+        ]
+      },
+      "why": "The museum identifies the missile as a V-750 Dvina (S-75 system)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

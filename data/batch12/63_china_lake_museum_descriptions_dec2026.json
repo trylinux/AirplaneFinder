@@ -1,0 +1,35 @@
+{
+  "_note": "Descriptions for China Lake Museum (museum id 63), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 63,
+  "source_slug": "museum-63",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 2759,
+      "expect": [
+        "T-39",
+        null
+      ],
+      "url": "https://www.chinalakemuseum.org/t39",
+      "description": "This Sabreliner flew with China Lake's VX-31 developmental test squadron from 1973 until 2018, serving both as a captive-carry test bed for seekers, fuzes and radars and as a VIP transport. It was retired when spare parts could no longer be obtained."
+    },
+    {
+      "id": 2760,
+      "expect": [
+        "F/A-18",
+        null
+      ],
+      "url": "https://www.chinalakemuseum.org/hornet1",
+      "description": "Known as 'Hornet 1', this airframe is presented by the museum as the first Hornet off the production line, and the type has been central to weapons-integration testing at China Lake."
+    },
+    {
+      "id": 2761,
+      "expect": [
+        "F11F",
+        "138647"
+      ],
+      "url": "https://www.chinalakemuseum.org/f11",
+      "description": "The second of only two F11F-1F Super Tiger prototypes built, and the only one that survives. It was retired on 10 January 1961, used for ground training, and later placed on display."
+    }
+  ]
+}

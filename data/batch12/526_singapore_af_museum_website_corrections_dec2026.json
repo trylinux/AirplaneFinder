@@ -1,0 +1,18 @@
+{
+  "museum_id": 526,
+  "source_date": "2026-12",
+  "note": "Singapore AF Museum: website moved.",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://defencecollectivesg.com/singapore-air-force-museum"
+    },
+    "set": {
+      "website": "https://defencecollectivesg.com/air-force-museum/"
+    },
+    "why": "The listed URL now redirects to the museum's current page."
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "museum_id": 2120,
+  "aircraft_patches": [
+    {
+      "id": 17592,
+      "expect": [
+        "OV-10",
+        "99+21"
+      ],
+      "set": {
+        "construction_number": "338-06"
+      },
+      "why": "c/n 338-06 per the museum's own page."
+    },
+    {
+      "id": 17593,
+      "expect": [
+        "C-127",
+        "31-06"
+      ],
+      "set": {
+        "construction_number": "36"
+      },
+      "why": "c/n 36 per the museum's own page."
+    },
+    {
+      "id": 17594,
+      "expect": [
+        "F-104",
+        "26+51"
+      ],
+      "set": {
+        "construction_number": "7311"
+      },
+      "why": "c/n 7311 per the museum's own page."
+    },
+    {
+      "id": 17595,
+      "expect": [
+        "MiG-21",
+        "838"
+      ],
+      "set": {
+        "construction_number": "75051378",
+        "aliases": [
+          "MiG21",
+          "MiG21bis",
+          "Fishbed",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B",
+          "24+18"
+        ]
+      },
+      "why": "c/n 75051378 / Bundeswehr 24+18 per the museum's own page."
+    },
+    {
+      "id": 17596,
+      "expect": [
+        "MiG-21",
+        "623"
+      ],
+      "set": {
+        "construction_number": "741916"
+      },
+      "why": "c/n 741916 per the museum's own page."
+    },
+    {
+      "id": 17598,
+      "expect": [
+        "MiG-21",
+        "784"
+      ],
+      "set": {
+        "construction_number": "96002170",
+        "aliases": [
+          "MiG21",
+          "MiG21MF",
+          "Fishbed",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B",
+          "23+49"
+        ]
+      },
+      "why": "c/n 96002170 / Bundeswehr 23+49 per the museum's own page."
+    },
+    {
+      "id": 17599,
+      "expect": [
+        "MiG-21",
+        "545"
+      ],
+      "set": {
+        "construction_number": "7215",
+        "aliases": [
+          "MiG21",
+          "MiG21SPS",
+          "Fishbed",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B",
+          "22+21"
+        ]
+      },
+      "why": "c/n 7215 / Bundeswehr 22+21 per the museum's own page."
+    },
+    {
+      "id": 17602,
+      "expect": [
+        "MiG-21",
+        "236"
+      ],
+      "set": {
+        "construction_number": "5685134",
+        "aliases": [
+          "MiG21",
+          "MiG21US",
+          "Mongol",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol-B",
+          "24+07"
+        ]
+      },
+      "why": "c/n 5685134 / Bundeswehr 24+07 per the museum's own page."
+    },
+    {
+      "id": 17603,
+      "expect": [
+        "L-29",
+        "339"
+      ],
+      "set": {
+        "construction_number": "692061"
+      },
+      "why": "c/n 692061 per the museum's own page."
+    },
+    {
+      "id": 17604,
+      "expect": [
+        "L-29",
+        "313"
+      ],
+      "set": {
+        "construction_number": "692054"
+      },
+      "why": "c/n 692054 per the museum's own page."
+    },
+    {
+      "id": 17605,
+      "expect": [
+        "L-39",
+        "143"
+      ],
+      "set": {
+        "construction_number": "ZD-731005"
+      },
+      "why": "c/n ZD-731005 per the museum's own page."
+    },
+    {
+      "id": 17606,
+      "expect": [
+        "CS-102",
+        "140"
+      ],
+      "set": {
+        "construction_number": "722651"
+      },
+      "why": "c/n 722651 per the museum's own page."
+    },
+    {
+      "id": 17607,
+      "expect": [
+        "MiG-17",
+        "300"
+      ],
+      "set": {
+        "construction_number": "1C06-30"
+      },
+      "why": "c/n 1C06-30 per the museum's own page."
+    },
+    {
+      "id": 17608,
+      "expect": [
+        "MiG-19",
+        "335"
+      ],
+      "set": {
+        "construction_number": "65929"
+      },
+      "why": "c/n 65929 per the museum's own page."
+    },
+    {
+      "id": 17609,
+      "expect": [
+        "MiG-23",
+        "689"
+      ],
+      "set": {
+        "construction_number": "393211085",
+        "aliases": [
+          "MiG23",
+          "MiG23BN",
+          "Flogger",
+          "Flogger-B",
+          "Flogger-E",
+          "Flogger-H",
+          "Flogger-K",
+          "20+38"
+        ]
+      },
+      "why": "c/n 393211085 / Bundeswehr 20+38 per the museum's own page."
+    },
+    {
+      "id": 17610,
+      "expect": [
+        "Su-22",
+        "757"
+      ],
+      "set": {
+        "construction_number": "26817",
+        "aliases": [
+          "Su22",
+          "Su22M4",
+          "Fitter",
+          "Fitter-F",
+          "Fitter-J",
+          "Fitter-K",
+          "25+42"
+        ]
+      },
+      "why": "c/n 26817 / Bundeswehr 25+42 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

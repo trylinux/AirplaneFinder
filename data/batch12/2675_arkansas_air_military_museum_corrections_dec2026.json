@@ -1,0 +1,26 @@
+{
+  "museum_id": 2675,
+  "aircraft_patches": [
+    {
+      "id": 20123,
+      "expect": [
+        "Air Camper",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "B4-A Aircamper",
+          "Air Camper",
+          "AirCamper",
+          "Sky Scout",
+          "SkyScout",
+          "replica"
+        ]
+      },
+      "why": "The museum describes it as a replica of the Air Camper design."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

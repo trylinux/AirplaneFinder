@@ -1,0 +1,64 @@
+{
+  "museum_id": 5087,
+  "aircraft_patches": [
+    {
+      "id": 32548,
+      "expect": [
+        "Su-24",
+        null
+      ],
+      "set": {
+        "variant": "M"
+      },
+      "why": "Variant per the museum's site."
+    },
+    {
+      "id": 32557,
+      "expect": [
+        "Mi-2",
+        "81"
+      ],
+      "set": {
+        "variant": "U"
+      },
+      "why": "Variant per the museum's site."
+    },
+    {
+      "id": 32558,
+      "expect": [
+        "Mi-6",
+        null
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "Variant per the museum's site."
+    },
+    {
+      "id": 32552,
+      "expect": [
+        "L-39",
+        "53"
+      ],
+      "set": {
+        "variant": "C"
+      },
+      "why": "Variant per the museum's site."
+    },
+    {
+      "id": 32553,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "55",
+        "construction_number": "15СТ03"
+      },
+      "why": "Bort 55, c/n 15СТ03, per the museum's news post."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

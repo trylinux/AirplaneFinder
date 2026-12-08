@@ -1,0 +1,41 @@
+{
+  "museum_id": 109,
+  "aircraft_patches": [
+    {
+      "id": 5661,
+      "expect": [
+        "T-34",
+        "N168AF"
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "T-34A per the museum's own page."
+    },
+    {
+      "id": 5659,
+      "expect": [
+        "MiG-21",
+        "5409"
+      ],
+      "set": {
+        "construction_number": "94A5409"
+      },
+      "why": "c/n 94A5409 per the museum's own page."
+    },
+    {
+      "id": 5674,
+      "expect": [
+        "S-1A",
+        "NC37266"
+      ],
+      "set": {
+        "construction_number": "109"
+      },
+      "why": "c/n 109 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

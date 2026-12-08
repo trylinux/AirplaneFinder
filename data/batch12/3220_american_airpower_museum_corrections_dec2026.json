@@ -1,0 +1,106 @@
+{
+  "museum_id": 3220,
+  "aircraft_patches": [
+    {
+      "id": 24252,
+      "expect": [
+        "B-25",
+        "NL2825B"
+      ],
+      "set": {
+        "variant": null,
+        "tail_number": "40-2168",
+        "aircraft_name": "Miss Hap",
+        "aliases": [
+          "Mitchell",
+          "RB-25",
+          "B25",
+          "RB25",
+          "NL2825B"
+        ]
+      },
+      "why": "The museum identifies it as 'Miss Hap', 40-2168, an original no-suffix B-25."
+    },
+    {
+      "id": 24254,
+      "expect": [
+        "T-28",
+        null
+      ],
+      "set": {
+        "tail_number": "49-1496",
+        "model_name": "Nomad"
+      },
+      "why": "USAF 49-1496, AT-28D-5 Nomad, per the museum's own page."
+    },
+    {
+      "id": 24246,
+      "expect": [
+        "SNJ",
+        "N26862"
+      ],
+      "set": {
+        "model": "AT-6",
+        "variant": "D",
+        "aliases": [
+          "AT-6D",
+          "Texan",
+          "SNJ5",
+          "AT-6",
+          "Harvard",
+          "SNJ",
+          "T-6",
+          "SNJ-5"
+        ]
+      },
+      "why": "AT-6D per the museum's own page (and per its FAA registration)."
+    },
+    {
+      "id": 24250,
+      "expect": [
+        "P-40",
+        "NX1232N"
+      ],
+      "set": {
+        "aliases": [
+          "Warhawk",
+          "Kittyhawk III",
+          "P40",
+          "P40M",
+          "Kitty Hawk",
+          "Kittyhawk",
+          "Tomahawk",
+          "War Hawk",
+          "AK845"
+        ]
+      },
+      "why": "RCAF AK845 per the museum's own page."
+    },
+    {
+      "id": 24248,
+      "expect": [
+        "D-45",
+        "N4028E"
+      ],
+      "set": {
+        "model_name": "Mentor"
+      },
+      "why": "Civil D-45 is the T-34 Mentor; model_name was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24244,
+      "expect": [
+        "PBY",
+        "N7057C"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.americanairpowermuseum.com/consolidated-pby-6a-catalina/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

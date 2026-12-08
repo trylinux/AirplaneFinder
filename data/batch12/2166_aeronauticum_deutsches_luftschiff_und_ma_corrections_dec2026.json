@@ -1,0 +1,26 @@
+{
+  "museum_id": 2166,
+  "aircraft_patches": [
+    {
+      "id": 16547,
+      "expect": [
+        "Do 28",
+        "59+19"
+      ],
+      "set": {
+        "aliases": [
+          "Do28",
+          "Do 28D-2",
+          "Skyservant",
+          "D2Skyservant",
+          "Sky Servant",
+          "Do 28 D-2/OU"
+        ]
+      },
+      "why": "The museum describes the oil-pollution surveillance version."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

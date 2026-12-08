@@ -1,0 +1,19 @@
+{
+  "museum_id": 85,
+  "aircraft_patches": [
+    {
+      "id": 1894,
+      "expect": [
+        "F-16",
+        "78-0105"
+      ],
+      "set": {
+        "aircraft_name": "Old Salty"
+      },
+      "why": "'Old Salty' per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,23 @@
+{
+  "museum_id": 4446,
+  "aircraft_patches": [
+    {
+      "id": 29413,
+      "expect": [
+        "Koken-ki",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Koken-ki",
+          "航研機",
+          "Gasuden Koken"
+        ]
+      },
+      "why": "The museum names it 'Gasuden Koken'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

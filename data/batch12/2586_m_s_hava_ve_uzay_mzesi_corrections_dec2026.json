@@ -1,0 +1,61 @@
+{
+  "museum_id": 2586,
+  "aircraft_patches": [
+    {
+      "id": 19770,
+      "expect": [
+        "DH.82",
+        "D-ESYS"
+      ],
+      "set": {
+        "aliases": [
+          "DH.82A",
+          "DH82A",
+          "DH.82",
+          "DH82",
+          "Tiger Moth",
+          "83900",
+          "Jackaroo",
+          "TigerMoth",
+          "T7471"
+        ]
+      },
+      "why": "RAF T7471 per the museum's own page."
+    },
+    {
+      "id": 19779,
+      "expect": [
+        "UH-1",
+        "N78NW"
+      ],
+      "set": {
+        "aliases": [
+          "UH-1H",
+          "UH1H",
+          "UH-1",
+          "UH1",
+          "Iroquois",
+          "Huey",
+          "Bell 205",
+          "9266",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey",
+          "66-17072"
+        ]
+      },
+      "why": "US Army 66-17072 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

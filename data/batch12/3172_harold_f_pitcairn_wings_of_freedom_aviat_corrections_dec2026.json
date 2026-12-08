@@ -1,0 +1,77 @@
+{
+  "museum_id": 3172,
+  "aircraft_patches": [
+    {
+      "id": 24212,
+      "expect": [
+        "F7U",
+        "129642"
+      ],
+      "set": {
+        "variant": "3"
+      },
+      "why": "F7U-3 per the museum's own page."
+    },
+    {
+      "id": 24213,
+      "expect": [
+        "UH-34",
+        "145694"
+      ],
+      "set": {
+        "variant": "D",
+        "aliases": [
+          "Seahorse",
+          "SH-34J",
+          "HSS-1N",
+          "7W-301",
+          "UH34",
+          "SH34J",
+          "HSS1N",
+          "Choctaw",
+          "Seabat",
+          "Wessex",
+          "UH-34D",
+          "Marine-1"
+        ]
+      },
+      "why": "UH-34D Seahorse, now painted as 'Marine-1', per the museum's own page."
+    },
+    {
+      "id": 24228,
+      "expect": [
+        "QH-50",
+        null
+      ],
+      "set": {
+        "tail_number": "DS-1289"
+      },
+      "why": "Bureau #DS-1289 per the museum's own page."
+    },
+    {
+      "id": 24232,
+      "expect": [
+        "T-34",
+        null
+      ],
+      "set": {
+        "tail_number": "143990"
+      },
+      "why": "BuNo 143990 per the museum's own page."
+    },
+    {
+      "id": 24218,
+      "expect": [
+        "PA-8",
+        "NC10751"
+      ],
+      "set": {
+        "construction_number": "162"
+      },
+      "why": "Serial #162 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
