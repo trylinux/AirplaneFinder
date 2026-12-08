@@ -78,6 +78,21 @@
             <div class="form-group"><label>Model Name</label><input type="text" name="model_name" placeholder="e.g. Cobra, Hercules, Mustang"></div>
             <div class="form-group"><label>Aircraft Name</label><input type="text" name="aircraft_name" placeholder="e.g. Daisy Duke, Bockscar"></div>
             <div class="form-group"><label>Year Built</label><input type="number" name="year_built" placeholder="e.g. 1965"></div>
+            <div class="form-group"><label>Airframe Extent</label>
+                <select name="completeness">
+                    <option value="complete">Complete airframe</option>
+                    <option value="cockpit">Cockpit / nose section</option>
+                    <option value="fuselage">Fuselage only</option>
+                    <option value="section">Partial section</option>
+                    <option value="wreckage">Wreckage / remains</option>
+                </select>
+            </div>
+            <div class="form-group"><label>Replica / Mock-up</label>
+                <select name="is_replica">
+                    <option value="false">No, an original airframe</option>
+                    <option value="true">Yes, a replica</option>
+                </select>
+            </div>
             <div class="form-group"><label>Aircraft Type *</label>
                 <select name="aircraft_type" required class="aircraft-type-select">
                     <option value="fixed_wing">Fixed Wing</option>

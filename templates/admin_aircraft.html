@@ -175,6 +175,10 @@ $(function() {
                 {name:'model_name', label:'Model Name', val: a.model_name || ''},
                 {name:'aircraft_name', label:'Aircraft Name', val: a.aircraft_name || ''},
                 {name:'year_built', label:'Year Built', val: a.year_built || '', type:'number'},
+                // Anything but Complete is listed but never counted as a survivor.
+                {name:'completeness', label:'Airframe Extent', val: a.completeness || 'complete', select: [{v:'complete', l:'Complete airframe'}, {v:'cockpit', l:'Cockpit / nose section'}, {v:'fuselage', l:'Fuselage only'}, {v:'section', l:'Partial section'}, {v:'wreckage', l:'Wreckage / remains'}]},
+                {name:'is_replica', label:'Replica / Mock-up', val: a.is_replica ? 'true' : 'false', select: [
+                    {v:'false', l:'No, an original airframe'}, {v:'true', l:'Yes, a replica'}]},
                 {name:'aircraft_type', label:'Aircraft Type', val: a.aircraft_type || 'fixed_wing', select: [
                     {v:'fixed_wing', l:'Fixed Wing'}, {v:'rotary_wing', l:'Rotary Wing'},
                     {v:'lighter_than_air', l:'Lighter Than Air'}, {v:'spacecraft', l:'Spacecraft'},

@@ -162,10 +162,21 @@ CREATE TABLE IF NOT EXISTS aircraft (
                     -- Civilian: commercial_transport, freighter, private, experimental,
                     --           utility, space, other
     year_built      INT          DEFAULT NULL,
+    -- How much of the airframe is there, and whether it is a replica. Two
+    -- separate questions: a wooden full-scale Concorde is a complete replica,
+    -- a museum's nose section is a partial original. Only an original,
+    -- complete airframe is counted as a surviving aircraft; everything else
+    -- is listed in the register but left out of the counts. See
+    -- AIRFRAME_COMPLETENESS_LABELS in models.py and
+    -- migrate_airframe_completeness.sql.
+    completeness    ENUM('complete','cockpit','fuselage','section','wreckage')
+                     NOT NULL DEFAULT 'complete',
+    is_replica      BOOLEAN NOT NULL DEFAULT FALSE,
     description     TEXT         DEFAULT NULL,
     created_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     INDEX idx_tail       (tail_number),
+    INDEX idx_completeness (completeness, is_replica),
     INDEX idx_model      (model),
     INDEX idx_variant    (variant),
     INDEX idx_full_desig (full_designation),

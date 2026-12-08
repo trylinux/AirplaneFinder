@@ -36,12 +36,17 @@
         {% if aircraft.tail_number %}<div><dt>Serial</dt><dd class="mono">{{ aircraft.tail_number }}</dd></div>{% endif %}
         {% if aircraft.construction_number %}<div><dt>Construction no.</dt><dd class="mono">{{ aircraft.construction_number }}</dd></div>{% endif %}
         {% if aircraft.year_built %}<div><dt>Built</dt><dd>{{ aircraft.year_built }}</dd></div>{% endif %}
+        {% if aircraft.extent_label %}<div><dt>Extent</dt><dd class="text" id="airframe-extent">{{ aircraft.extent_label }}</dd></div>{% endif %}
         {% if aircraft.operator_country %}<div><dt>Operator</dt><dd>{{ aircraft.operator_country }}</dd></div>{% endif %}
         {% if aircraft.role_type %}<div><dt>Role</dt><dd class="text">{{ aircraft.role_type | pretty_enum }}</dd></div>{% endif %}
         <div><dt>Type</dt><dd class="text">{{ aircraft.aircraft_type | pretty_enum }}</dd></div>
         {% if aircraft.wing_type %}<div><dt>Wing</dt><dd class="text">{{ aircraft.wing_type | pretty_enum }}</dd></div>{% endif %}
         <div><dt>Class</dt><dd class="text">{{ aircraft.military_civilian | pretty_enum }}</dd></div>
     </dl>
+
+    {% if not aircraft.counts_as_airframe %}
+    <p class="d-note" id="partial-airframe-note">{% if aircraft.is_replica and aircraft.is_partial %}This is a replica of part of the aircraft ({{ aircraft.completeness_label | lower }}), not an original airframe.{% elif aircraft.is_replica %}This is a replica, not an original airframe.{% else %}This is a partial airframe ({{ aircraft.completeness_label | lower }}), not a complete aircraft.{% endif %} It is listed in the register but not counted as a surviving aircraft of its type.</p>
+    {% endif %}
 
     {% if aircraft.description %}
     <section class="d-section">

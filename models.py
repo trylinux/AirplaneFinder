@@ -423,6 +423,33 @@ _FULL_DESIGNATION_SQL = (
 )
 
 
+# How much of the airframe is actually there. A museum's nose section or a
+# recovered fuselage is a real exhibit and belongs in the register, but it is
+# not a surviving aircraft: counting it as one is how the Concorde page came
+# to read 19 survivors of a type with 18. 'complete' is the default and means
+# "a whole airframe, or nothing recorded to the contrary".
+#
+#   cockpit   nose, cockpit or forward-fuselage section
+#   fuselage  the fuselage without wings and/or tail
+#   section   any other part: a fuselage barrel, a wing, a fin
+#   wreckage  recovered wreck or remains, however much of it
+#
+# Whether the exhibit is a replica is a different question with its own
+# column, Aircraft.is_replica: Hermeskeil's wooden Concorde is a COMPLETE
+# replica, and a replica nose is is_replica + completeness 'cockpit'. Only
+# an original, complete airframe counts as a surviving aircraft -- see
+# Aircraft.counts_as_airframe.
+AIRFRAME_COMPLETENESS_DEFAULT = "complete"
+AIRFRAME_COMPLETENESS_LABELS = {
+    "complete": "Complete airframe",
+    "cockpit": "Cockpit / nose section",
+    "fuselage": "Fuselage only",
+    "section": "Partial section",
+    "wreckage": "Wreckage / remains",
+}
+AIRFRAME_COMPLETENESS_VALUES = frozenset(AIRFRAME_COMPLETENESS_LABELS)
+
+
 class Aircraft(db.Model):
     __tablename__ = "aircraft"
     __table_args__ = (db.UniqueConstraint('full_designation', 'tail_number', 'operator_country', name='uq_airframe'),)
@@ -453,6 +480,15 @@ class Aircraft(db.Model):
     military_civilian = db.Column(db.String(10), nullable=False, default="military")
     role_type = db.Column(db.String(30))             # bomber, transport, fighter, etc.
     year_built = db.Column(db.Integer)
+    # See AIRFRAME_COMPLETENESS_LABELS above. NOT NULL with a default so a
+    # row written before the column existed reads as a complete airframe.
+    completeness = db.Column(db.String(20), nullable=False,
+                             default=AIRFRAME_COMPLETENESS_DEFAULT,
+                             server_default=AIRFRAME_COMPLETENESS_DEFAULT)
+    # A replica, reproduction or mock-up rather than an airframe the
+    # manufacturer built. Listed, never counted as a survivor.
+    is_replica = db.Column(db.Boolean, nullable=False, default=False,
+                           server_default=db.false())
     description = db.Column(db.Text)
 
     # See note on Museum.aircraft_links — same reason. Without these, deleting
@@ -477,6 +513,30 @@ class Aircraft(db.Model):
     # instances have it populated by the database; unflushed new instances see
     # None, which is acceptable since callers serialize only after commit.
 
+    @property
+    def is_partial(self):
+        return (self.completeness or AIRFRAME_COMPLETENESS_DEFAULT) != AIRFRAME_COMPLETENESS_DEFAULT
+
+    @property
+    def completeness_label(self):
+        return AIRFRAME_COMPLETENESS_LABELS.get(
+            self.completeness or AIRFRAME_COMPLETENESS_DEFAULT, self.completeness)
+
+    @property
+    def counts_as_airframe(self):
+        """True for an original, complete airframe -- the only kind that is
+        counted as a surviving aircraft of its type."""
+        return not self.is_partial and not self.is_replica
+
+    @property
+    def extent_label(self):
+        """What to print beside an entry that is not a whole original
+        airframe: 'Replica', 'Cockpit / nose section', 'Replica · Cockpit /
+        nose section'. None for an ordinary airframe."""
+        parts = (["Replica"] if self.is_replica else []) + \
+                ([self.completeness_label] if self.is_partial else [])
+        return " · ".join(parts) or None
+
     def to_dict(self):
         return {
             "id": self.id,
@@ -498,6 +558,8 @@ class Aircraft(db.Model):
             "military_civilian": self.military_civilian,
             "role_type": self.role_type,
             "year_built": self.year_built,
+            "completeness": self.completeness or AIRFRAME_COMPLETENESS_DEFAULT,
+            "is_replica": bool(self.is_replica),
             "description": self.description,
             "aliases": [a.alias for a in self.aliases],
         }
