@@ -1,0 +1,22 @@
+{
+  "museum_id": 124,
+  "aircraft_patches": [
+    {
+      "id": 6612,
+      "expect": [
+        "P-64",
+        "N64NA"
+      ],
+      "set": {
+        "aliases": [
+          "P64",
+          "replica"
+        ]
+      },
+      "why": "The museum's P-64 is a replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

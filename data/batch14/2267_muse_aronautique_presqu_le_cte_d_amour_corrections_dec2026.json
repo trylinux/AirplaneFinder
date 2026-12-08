@@ -1,0 +1,58 @@
+{
+  "museum_id": 2267,
+  "aircraft_patches": [
+    {
+      "id": 19014,
+      "expect": [
+        "Bulldog",
+        null
+      ],
+      "set": {
+        "variant": "T.Mk 1"
+      },
+      "why": "Bulldog T.Mk 1 per the museum's own page."
+    },
+    {
+      "id": 19017,
+      "expect": [
+        "NA-64",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "NA64",
+          "NA-64",
+          "Yale",
+          "NAA-64-P2"
+        ]
+      },
+      "why": "NAA-64-P2 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19005,
+      "expect": [
+        "120",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration per the museum."
+    },
+    {
+      "aircraft_id": 19006,
+      "expect": [
+        "S.903",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration (about 65%) per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

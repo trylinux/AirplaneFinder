@@ -1,0 +1,363 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Merge museum 2724 into Shearwater Aviation Museum 2705. Run with --apply --delete, then DELETE /api/v1/museums/2724 once it has no aircraft.",
+  "deletes": [
+    {
+      "id": 20309,
+      "expect": [
+        "CT-133",
+        "133038"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21416 in museum 2705."
+    },
+    {
+      "id": 20312,
+      "expect": [
+        "CT-114",
+        "114075"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21409 in museum 2705."
+    },
+    {
+      "id": 20313,
+      "expect": [
+        "Swordfish",
+        "HS469"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21411 in museum 2705."
+    },
+    {
+      "id": 20314,
+      "expect": [
+        "Firefly",
+        "PP462"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21410 in museum 2705."
+    },
+    {
+      "id": 20315,
+      "expect": [
+        "F2H",
+        "126402"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21417 in museum 2705."
+    },
+    {
+      "id": 20317,
+      "expect": [
+        "TBM",
+        "53610"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21414 in museum 2705."
+    },
+    {
+      "id": 20318,
+      "expect": [
+        "CS2F",
+        "1501"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21412 in museum 2705."
+    },
+    {
+      "id": 20319,
+      "expect": [
+        "CP-121",
+        "12157"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21413 in museum 2705."
+    },
+    {
+      "id": 20320,
+      "expect": [
+        "CH-124",
+        "4001"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21421 in museum 2705."
+    },
+    {
+      "id": 20321,
+      "expect": [
+        "CH-124",
+        "4031"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21420 in museum 2705."
+    },
+    {
+      "id": 20323,
+      "expect": [
+        "HO4S",
+        "55891"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21422 in museum 2705."
+    },
+    {
+      "id": 20324,
+      "expect": [
+        "Harvard",
+        "2777"
+      ],
+      "museum_id": 2724,
+      "why": "Duplicate in museum 2724, a second record of Shearwater Aviation Museum; kept as 21418 in museum 2705."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 21416,
+      "museum_id": 2705,
+      "expect": [
+        "CT-133",
+        null
+      ],
+      "set": {
+        "tail_number": "133038"
+      },
+      "requires_delete": 20309,
+      "why": "Identity from the duplicate 20309 (museum 2724)."
+    },
+    {
+      "id": 21409,
+      "museum_id": 2705,
+      "expect": [
+        "CT-114",
+        null
+      ],
+      "set": {
+        "tail_number": "114075"
+      },
+      "requires_delete": 20312,
+      "why": "Identity from the duplicate 20312 (museum 2724)."
+    },
+    {
+      "id": 21411,
+      "museum_id": 2705,
+      "expect": [
+        "Swordfish",
+        null
+      ],
+      "set": {
+        "tail_number": "HS469"
+      },
+      "requires_delete": 20313,
+      "why": "Identity from the duplicate 20313 (museum 2724)."
+    },
+    {
+      "id": 21410,
+      "museum_id": 2705,
+      "expect": [
+        "Firefly",
+        null
+      ],
+      "set": {
+        "tail_number": "PP462"
+      },
+      "requires_delete": 20314,
+      "why": "Identity from the duplicate 20314 (museum 2724)."
+    },
+    {
+      "id": 21417,
+      "museum_id": 2705,
+      "expect": [
+        "F2H",
+        null
+      ],
+      "set": {
+        "tail_number": "126402"
+      },
+      "requires_delete": 20315,
+      "why": "Identity from the duplicate 20315 (museum 2724)."
+    },
+    {
+      "id": 21414,
+      "museum_id": 2705,
+      "expect": [
+        "TBM",
+        null
+      ],
+      "set": {
+        "tail_number": "53610",
+        "aliases": [
+          "TBM",
+          "TBM-3",
+          "Avenger",
+          "TBF",
+          "TBM3",
+          "Tarpon",
+          "Turkey",
+          "C-FIMR"
+        ]
+      },
+      "requires_delete": 20317,
+      "why": "Identity from the duplicate 20317 (museum 2724)."
+    },
+    {
+      "id": 21412,
+      "museum_id": 2705,
+      "expect": [
+        "CP-121",
+        null
+      ],
+      "set": {
+        "tail_number": "1501"
+      },
+      "requires_delete": 20318,
+      "why": "Identity from the duplicate 20318 (museum 2724)."
+    },
+    {
+      "id": 21413,
+      "museum_id": 2705,
+      "expect": [
+        "CP-121",
+        null
+      ],
+      "set": {
+        "tail_number": "12157",
+        "aliases": [
+          "CS2F",
+          "CP-121",
+          "CP121",
+          "Tracker",
+          "S-2",
+          "S2",
+          "Trader",
+          "1557"
+        ]
+      },
+      "requires_delete": 20319,
+      "why": "Identity from the duplicate 20319 (museum 2724)."
+    },
+    {
+      "id": 21421,
+      "museum_id": 2705,
+      "expect": [
+        "CH-124",
+        null
+      ],
+      "set": {
+        "tail_number": "12401",
+        "aliases": [
+          "CH124",
+          "CH-124",
+          "Sea King",
+          "S-61",
+          "SH-3",
+          "S61",
+          "SH3",
+          "SeaKing",
+          "4001"
+        ]
+      },
+      "requires_delete": 20320,
+      "why": "Identity from the duplicate 20320 (museum 2724)."
+    },
+    {
+      "id": 21420,
+      "museum_id": 2705,
+      "expect": [
+        "CH-124",
+        "12431"
+      ],
+      "set": {
+        "aliases": [
+          "CH124",
+          "CH-124",
+          "Sea King",
+          "S-61",
+          "SH-3",
+          "S61",
+          "SH3",
+          "SeaKing",
+          "4031",
+          "CH-124A",
+          "CH124A"
+        ]
+      },
+      "requires_delete": 20321,
+      "why": "Identity from the duplicate 20321 (museum 2724)."
+    },
+    {
+      "id": 21422,
+      "museum_id": 2705,
+      "expect": [
+        "HO4S",
+        null
+      ],
+      "set": {
+        "tail_number": "55891"
+      },
+      "requires_delete": 20323,
+      "why": "Identity from the duplicate 20323 (museum 2724)."
+    },
+    {
+      "id": 21418,
+      "museum_id": 2705,
+      "expect": [
+        "Harvard",
+        null
+      ],
+      "set": {
+        "tail_number": "2777"
+      },
+      "requires_delete": 20324,
+      "why": "Identity from the duplicate 20324 (museum 2724)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 20310,
+      "from_museum_id": 2724,
+      "to_museum_id": 2705,
+      "expect": [
+        "CT-133",
+        "133618"
+      ],
+      "display_status": "on_display",
+      "why": "Museum 2724 duplicates Shearwater Aviation Museum (2705); no matching record there, so moved. Not confirmed on the museum's own list - review."
+    },
+    {
+      "aircraft_id": 20311,
+      "from_museum_id": 2724,
+      "to_museum_id": 2705,
+      "expect": [
+        "CF-116",
+        "116832"
+      ],
+      "display_status": "in_storage",
+      "why": "Museum 2724 duplicates Shearwater Aviation Museum (2705); no matching record there, so moved. Not confirmed on the museum's own list - review."
+    },
+    {
+      "aircraft_id": 20316,
+      "from_museum_id": 2724,
+      "to_museum_id": 2705,
+      "expect": [
+        "TBM",
+        "85861"
+      ],
+      "display_status": "on_display",
+      "why": "Museum 2724 duplicates Shearwater Aviation Museum (2705); no matching record there, so moved. Not confirmed on the museum's own list - review."
+    },
+    {
+      "aircraft_id": 20322,
+      "from_museum_id": 2724,
+      "to_museum_id": 2705,
+      "expect": [
+        "CH-124",
+        "4044"
+      ],
+      "display_status": "on_display",
+      "why": "Museum 2724 duplicates Shearwater Aviation Museum (2705); no matching record there, so moved. Not confirmed on the museum's own list - review."
+    }
+  ]
+}

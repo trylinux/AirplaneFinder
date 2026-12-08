@@ -1,0 +1,44 @@
+{
+  "museum_id": 4454,
+  "aircraft_patches": [
+    {
+      "id": 28894,
+      "expect": [
+        "F-2",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F2",
+          "F-2B mockup",
+          "F2B",
+          "replica"
+        ]
+      },
+      "why": "The museum's F-2B is a wooden mock-up."
+    },
+    {
+      "id": 28897,
+      "expect": [
+        "VP-1",
+        null
+      ],
+      "set": {
+        "operator_country": "JP"
+      },
+      "why": "Japanese-registered homebuilt per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.pref.ishikawa.lg.jp/aviation/"
+    },
+    "set": {
+      "website": "https://www.pref.ishikawa.lg.jp/shink/aviation/"
+    },
+    "why": "The old museum URL redirects to the prefecture's page."
+  }
+}

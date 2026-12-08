@@ -1,0 +1,180 @@
+{
+  "museum_id": 2126,
+  "aircraft_patches": [
+    {
+      "id": 17054,
+      "expect": [
+        "An-2",
+        "HA-MDS"
+      ],
+      "set": {
+        "construction_number": "1G16185-47"
+      },
+      "why": "c/n 1G16185-47 per the museum's own page."
+    },
+    {
+      "id": 17055,
+      "expect": [
+        "Atlantic",
+        "61+12"
+      ],
+      "set": {
+        "construction_number": "163"
+      },
+      "why": "c/n 163 per the museum's own page."
+    },
+    {
+      "id": 17056,
+      "expect": [
+        "CL-13",
+        "D-9539"
+      ],
+      "set": {
+        "aliases": [
+          "CL13",
+          "Sabre",
+          "F-86",
+          "F86",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "BB-377"
+        ]
+      },
+      "why": "Former Luftwaffe code BB-377 per the museum's own page."
+    },
+    {
+      "id": 17058,
+      "expect": [
+        "IS-29",
+        "D-2428"
+      ],
+      "set": {
+        "construction_number": "23"
+      },
+      "why": "c/n 23 per the museum's own page."
+    },
+    {
+      "id": 17060,
+      "expect": [
+        "TF-104",
+        "BB+374"
+      ],
+      "set": {
+        "construction_number": "5061",
+        "aliases": [
+          "TF104",
+          "F104F",
+          "Starfighter",
+          "TF104F",
+          "Eiko",
+          "Star Fighter",
+          "29+11"
+        ]
+      },
+      "why": "c/n 5061, later coded 29+11, per the museum's own page."
+    },
+    {
+      "id": 17061,
+      "expect": [
+        "MiG-21",
+        "60"
+      ],
+      "set": {
+        "aliases": [
+          "MiG21",
+          "MiG21SMT",
+          "Fishbed",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B",
+          "blue 60",
+          "N50022121"
+        ]
+      },
+      "why": "Blue 60, serial N50022121, per the museum's own page."
+    },
+    {
+      "id": 17062,
+      "expect": [
+        "MiG-21",
+        "22+27"
+      ],
+      "set": {
+        "construction_number": "94A4303"
+      },
+      "why": "c/n 94A4303 per the museum's own page."
+    },
+    {
+      "id": 17063,
+      "expect": [
+        "Mi-2",
+        "DDR-VGI"
+      ],
+      "set": {
+        "construction_number": "563150103",
+        "aliases": [
+          "Mi2",
+          "Hoplite",
+          "401",
+          "D-HZPM"
+        ]
+      },
+      "why": "c/n 563150103; also 401 and D-HZPM, per the museum's own page."
+    },
+    {
+      "id": 17064,
+      "expect": [
+        "S-58",
+        "D-HAUD"
+      ],
+      "set": {
+        "construction_number": "58-388",
+        "aliases": [
+          "S58",
+          "H-34",
+          "H34",
+          "B-12",
+          "S58C",
+          "B12",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "OO-SHL"
+        ]
+      },
+      "why": "c/n 58-388; displayed as OO-SHL, per the museum's own page."
+    },
+    {
+      "id": 17069,
+      "expect": [
+        "Z-37",
+        "DM-SNN"
+      ],
+      "set": {
+        "aliases": [
+          "Z37",
+          "Cmelak",
+          "Agro Turbo",
+          "AgroTurbo",
+          "Z-37 Cmelak",
+          "Čmelák",
+          "DDR-SNN",
+          "06-18",
+          "D-EOON"
+        ]
+      },
+      "why": "DDR-SNN / 06-18 / D-EOON per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

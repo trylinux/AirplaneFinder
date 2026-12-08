@@ -1,0 +1,164 @@
+{
+  "museum_id": 2138,
+  "aircraft_patches": [
+    {
+      "id": 17713,
+      "expect": [
+        "Normalsegelapparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Normalsegelapparat",
+          "LilienthalGlider",
+          "Normal Glider",
+          "Normal Soaring Apparatus",
+          "NormalGlider",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17714,
+      "expect": [
+        "Derwitzer Apparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Derwitzer Apparat",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17715,
+      "expect": [
+        "Maihöhe Rhinow Apparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Rhinow Apparat",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17716,
+      "expect": [
+        "Vorflügelapparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Vorfluegelapparat",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17717,
+      "expect": [
+        "Großer Doppeldecker",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Grosser Doppeldecker",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17718,
+      "expect": [
+        "Kleiner Doppeldecker",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Kleiner Doppeldecker",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17719,
+      "expect": [
+        "Sturmflügelapparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Sturmfluegel",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17720,
+      "expect": [
+        "Kleiner Schlagflügelapparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Schlagfluegelapparat",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17721,
+      "expect": [
+        "Südende Apparat",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lilienthal glider",
+          "Suedende Apparat",
+          "replica"
+        ]
+      },
+      "why": "The museum catalogue lists this glider as a reproduction."
+    },
+    {
+      "id": 17726,
+      "expect": [
+        "PZL-106",
+        "DDR-TED"
+      ],
+      "set": {
+        "tail_number": "D-FOED",
+        "variant": "BR",
+        "aliases": [
+          "PZL106",
+          "Kruk",
+          "DDR-TED"
+        ]
+      },
+      "why": "PZL-106BR D-FOED (ex DDR-TED) per the museum's online catalogue."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

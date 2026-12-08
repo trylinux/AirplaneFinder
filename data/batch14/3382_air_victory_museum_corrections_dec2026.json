@@ -1,0 +1,74 @@
+{
+  "museum_id": 3382,
+  "aircraft_patches": [
+    {
+      "id": 25444,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer",
+          "replica"
+        ]
+      },
+      "why": "The museum's Wright Flyer is a reproduction."
+    },
+    {
+      "id": 25445,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Bf 109G",
+          "Me 109",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek",
+          "replica"
+        ]
+      },
+      "why": "The museum's Bf 109G is a replica."
+    },
+    {
+      "id": 25441,
+      "expect": [
+        "F-80",
+        "44-85391"
+      ],
+      "set": {
+        "aliases": [
+          "F-80A",
+          "F80",
+          "F80A",
+          "Shooting Star",
+          "ShootingStar",
+          "P-80A"
+        ]
+      },
+      "why": "P-80A per the museum's own page."
+    },
+    {
+      "id": 25448,
+      "expect": [
+        "Navion",
+        null
+      ],
+      "set": {
+        "year_built": 1948
+      },
+      "why": "Built 1948 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

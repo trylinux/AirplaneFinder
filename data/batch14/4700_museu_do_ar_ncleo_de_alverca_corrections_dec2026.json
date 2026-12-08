@@ -1,0 +1,23 @@
+{
+  "museum_id": 4700,
+  "aircraft_patches": [
+    {
+      "id": 30325,
+      "expect": [
+        "MF.4",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MF4",
+          "Farman MF.4",
+          "replica"
+        ]
+      },
+      "why": "The museum's only MF.4 is the 1971 OGMA-built replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

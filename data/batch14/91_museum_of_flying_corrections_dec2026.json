@@ -1,0 +1,66 @@
+{
+  "museum_id": 91,
+  "aircraft_patches": [
+    {
+      "id": 2849,
+      "expect": [
+        "DC-3",
+        "41-20107"
+      ],
+      "set": {
+        "aliases": [
+          "DC-3",
+          "C-53",
+          "R4D-3",
+          "DC3",
+          "C53",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Skytrain",
+          "Skytrooper",
+          "05075",
+          "N60R",
+          "NC1075M"
+        ]
+      },
+      "why": "Navy 05075, later N60R / NC1075M, per the museum's own page."
+    },
+    {
+      "id": 2853,
+      "expect": [
+        "Vega",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Vega",
+          "replica"
+        ]
+      },
+      "why": "The museum's Vega is a replica."
+    },
+    {
+      "id": 2861,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Wright Flyer",
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer",
+          "replica"
+        ]
+      },
+      "why": "The museum's Wright Flyer is a reproduction."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

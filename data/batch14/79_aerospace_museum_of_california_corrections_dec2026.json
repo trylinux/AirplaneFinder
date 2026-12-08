@@ -1,0 +1,62 @@
+{
+  "museum_id": 79,
+  "aircraft_patches": [
+    {
+      "id": 711,
+      "expect": [
+        "F-104",
+        "57-1303"
+      ],
+      "set": {
+        "aliases": [
+          "F104",
+          "Starfighter",
+          "F104B",
+          "Eiko",
+          "Star Fighter",
+          "N819NA"
+        ]
+      },
+      "why": "Flew as NASA N819NA per the museum's own page."
+    },
+    {
+      "id": 714,
+      "expect": [
+        "F-100",
+        "56-3288"
+      ],
+      "set": {
+        "aliases": [
+          "F100",
+          "Super Sabre",
+          "Hun",
+          "F100D",
+          "SuperSabre",
+          "55-3777"
+        ]
+      },
+      "why": "Painted as 55-3777 'Miss Riviera' per the museum's own page."
+    },
+    {
+      "id": 712,
+      "expect": [
+        "F-102",
+        "56-1140"
+      ],
+      "set": {
+        "aliases": [
+          "F102",
+          "Delta Dagger",
+          "Deuce",
+          "F102A",
+          "DeltaDagger",
+          "55-431"
+        ]
+      },
+      "why": "Painted as 55-431 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

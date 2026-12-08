@@ -1,0 +1,41 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 14 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 17727,
+      "expect": [
+        "RK-9",
+        null
+      ],
+      "museum_id": 2138,
+      "why": "Lilienthal Museum's own catalogue says its RK 9a Grasmücke D-1519 (c/n 353) is on display at the Deutsches Technikmuseum Berlin, which already lists it (16880, D-1519)."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 16880,
+      "museum_id": 2115,
+      "expect": [
+        "RK 9",
+        "D-1519"
+      ],
+      "set": {
+        "construction_number": "353",
+        "aliases": [
+          "RK 9",
+          "RK9",
+          "Grasmuecke",
+          "Grasmucke",
+          "Grasmücke",
+          "RK 9a"
+        ]
+      },
+      "requires_delete": 17727,
+      "why": "c/n 353, RK 9a per the Otto-Lilienthal-Museum catalogue (its owner); carried over from the duplicate 17727."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}
