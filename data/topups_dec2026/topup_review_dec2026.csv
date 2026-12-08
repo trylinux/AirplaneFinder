@@ -1,5 +1,28 @@
 museum_id,museum,manufacturer,model,variant,name,serial,status,why,url
 1806,Royal Air Force Museum Midlands,British Aerospace,Skyflash,,,,on_display,a second identical unserialled row for this type; confirm the museum holds two,https://collections.rafmuseum.org.uk/collection/object/object-228103/
+3340,New England Air Museum,Zephyr,ZAL,,,,in_storage,"excluded: Cannot identify: NEAM lists only 'Zephyr ZAL' in storage with no description; no matching aircraft, glider or balloon found (Pacific Kites made a 'Zephyr' hang glider but no ZAL).",https://neam.org/pages/aircraft
+656,US Army Aviation Museum,Unknown,RTV-2,,Boomer II,6,in_storage,"excluded: Cannot identify: museum lists only 'Drone, RTV-2, Boomer II, SN 6' in non-public storage; no builder or type found in searches",https://www.armyaviationmuseum.org/the-museum/our-collection/
+157,White Sands Missile Range Museum,Martin,M712,,Copperhead,,on_display,"excluded: Copperhead is a guided artillery shell, not an aircraft",
+56,Hiller Aviation Museum,Thaddeus Kerns,Glider,,,,on_display,excluded: Object is a 1998 sculpture of aviator Thaddeus Kerns holding a c.1910 hang glider (by John Chauncey Roll) outside the Hiller museum; not an identifiable aircraft type.,https://www.hiller.org/kerns/
+2111,Luftfahrtmuseum Wernigerode,Zorn,Tragschrauber,,,,on_display,"excluded: Unidentified home-built gyroplane listed only by builder surname in the museum's exhibit list; no source found for builder, date or design. Revisit if the museum publishes details (possibly the secretly built GDR gyroplane the museum mentions).",https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
+1960,Midland Air Museum,Royal Ordnance / AWRE,WE.177,,,,on_display,"excluded: a free-fall nuclear bomb, not an aircraft",https://midlandairmuseum.uk/exhibits/
+22,Steven F. Udvar-Hazy Center,NASA / Goddard,Spartan 201,,,,on_display,excluded: a free-flying satellite carrier,https://airandspace.si.edu/collection-objects/x/nasm_A20040121000
+303,Wings Over the Rockies Air and Space Museum,Boom Supersonic,XB-1,full-size mockup,,,on_display,excluded: a full-size mock-up of a flying prototype that is not in this museum,https://wingsmuseum.org/exhibits/boom-supersonic-xb-1-full-size-mockup/
+4201,Volandia Parco e Museo del Volo,Cevoli,Hovercraft C-16,,,,on_display,excluded: a hovercraft,https://volandia.it/velivolo/hovercraft-c-16/
+36,Musee de l'Air et de l'Espace,Lavochkin,Lunokhod 1,,,,on_display,"excluded: a lunar rover, not an aircraft or spacecraft launcher",https://www.museeairespace.fr/aller-plus-haut/collections/vehicule-lunaire-telepilote-lunakhod-1/
+39,San Diego Air and Space Museum,North American Rockwell,Apollo Service Module,,mock-up,,on_display,excluded: a mock-up of a spacecraft module,https://sandiegoairandspace.org/collection/item/apollo-service-module-mock-up
+24,Museum of Flight,da Vinci (interpretation),Il Cigno ornithopter,,Il Cigno,,on_display,"excluded: a modern interpretation of a drawing, not an aircraft type",https://www.museumofflight.org/Exhibits-and-Events/Aircraft/da-vinci-il-cigno-interpretation
+22,Steven F. Udvar-Hazy Center,NASA JPL,Mars Pathfinder lander,prototype,,,on_display,excluded: a planetary lander prototype,https://airandspace.si.edu/collection-objects/x/nasm_A19990073000
+22,Steven F. Udvar-Hazy Center,Lavochkin / IKI,Vega probe bus and landing apparatus,engineering model,,,on_display,excluded: a planetary probe engineering model,https://airandspace.si.edu/collection-objects/x/nasm_A19960108000
+24,Museum of Flight,Academy of Sciences of the USSR,Sputnik 1,,,,on_display,excluded: a satellite (catalogue holds it elsewhere only as replicas; review separately),https://www.museumofflight.org/Exhibits-and-Events/spacecraft/sputnik
+4444,Gifu-Kakamigahara Air and Space Museum,JAXA,Mio (MMO),thermal test model,水星磁気圏探査機「みお」熱試験モデル,,on_display,excluded: a satellite thermal test model,https://www.sorahaku.net/exhibition/special/japan_europe_space_exhibition/
+303,Wings Over the Rockies Air and Space Museum,Martin Marietta,Space Station Freedom core module mockup (CASIS),,,,on_display,"excluded: a station module mock-up, not a vehicle",https://wingsmuseum.org/exhibits/casis/
+2110,Flugausstellung Hermeskeil,Learjet,Learjet,,,,on_display,excluded: model unknown; identify the Learjet variant at Hermeskeil first,https://www.flugausstellung.de/neuzugang-2023-lear-jet/
+4931,Национален музей на авиацията Крумово,various,gliders (unspecified),,,,on_display,excluded: placeholder,https://airmuseum-bg.com/kolektsii/letatelni-aparati/samoleti/
+4931,Национален музей на авиацията Крумово,Mil/Kamov (unspecified),additional helicopters,,,,on_display,excluded: placeholder,https://airmuseum-bg.com/en/collections/flying-machines/helicopters/
+49,Evergreen Aviation Museum,generic,FPV drone,Mark 4 7in,,,on_display,excluded: placeholder: no identifiable type,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=114
+2111,Luftfahrtmuseum Wernigerode,Unknown,Gyrocopter DF02,,,,on_display,excluded: unidentified builder,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
+656,US Army Aviation Museum,Unknown,H-1,,Scorpion,LWL-H-2,in_storage,excluded: unidentified: 'Scorpion' at USAAMM needs identifying before a type exists,https://www.armyaviationmuseum.org/the-museum/our-collection/
 22,Steven F. Udvar-Hazy Center,,Double Eagle II gondola,,Double Eagle II,,on_display,manufacturer or model missing,https://airandspace.si.edu/collection-objects/x/nasm_A19790532000
 26,National Naval Aviation Museum,,Boilerplate capsule,,Recovery training capsule,,on_display,manufacturer or model missing,https://navalaviationmuseum.org/aircraft_exhibits/lunar-module/
 157,White Sands Missile Range Museum,,SAGMI,,Surface Attack Guided Missile,,on_display,manufacturer or model missing,https://wsmrmuseum.com/2026/10/02/missile-park-2/47/
@@ -120,6 +143,7 @@ museum_id,museum,manufacturer,model,variant,name,serial,status,why,url
 5248,Aviapark Oreshkovo -- Vorotynsk,Antonov,A-40 (KT),,Flying tank T-60,,on_display,"not an airframe, or the note is hedged",https://aviaparkoreshkovo.ru/exhibits/letayushchij-tank-t-60
 2110,Flugausstellung Hermeskeil,Mil,Mi-2,,Hoplite,555 (as listed),on_display,same designation and serial already recorded at museum 2111; the importer would link that record here,https://www.flugausstellung.de/
 2258,Ailes Anciennes Toulouse,Dassault,Mirage III,C,Mirage III,90,under_restoration,same designation and serial already recorded at museum 2257; the importer would link that record here,https://aatlse.org/fr/appareils/mirage-iiic-alu/
+2989,Flygvapenmuseum,Saab,Saab 39-2,,Saab 39 Gripen,39-2,unknown,same designation and serial already recorded at museum 2975; the importer would link that record here,https://digitaltmuseum.se/011023008222/flygplan
 1878,Ulster Aviation Society,Shorts / Bombardier,Learjet 45,test airframe,,TA05,on_display,serial already recorded at museum 1031 (aircraft 11583): possible relink,https://www.ulsteraviationsociety.org/learjet-testing-airframe
 4032,Letecké muzeum Kbely,Mil,Mi-8,S (PS-11),,0834 (c/n 10834),on_display,serial already recorded at museum 1032 (aircraft 11480): possible relink,https://www.vhu.cz/exhibit/mil-mi-8-s/
 2110,Flugausstellung Hermeskeil,Scheibe,L-Spatz 55,,Spatz,D-1691 (glider registration),on_display,serial already recorded at museum 1430 (aircraft 13351): possible relink,https://www.flugausstellung.de/
@@ -143,255 +167,6 @@ museum_id,museum,manufacturer,model,variant,name,serial,status,why,url
 2107,Militärhistorisches Museum der Bundeswehr – Flugplatz Berlin-Gatow,Airbus,A340,-313 (A340-300),Konrad Adenauer,16+01 (Luftwaffe code),in_storage,serial already recorded at museum 564 (aircraft 9331): possible relink,https://gatow.mhmbw.de/de/sachgebiete/sammlungsgebiet-luftstreitkraefte
 4699,Museu do Ar -- Sintra,de Havilland Canada,DHC-1,Mk.20,Chipmunk,1309,on_display,serial already recorded at museum 601 (aircraft 9501): possible relink,https://www.museudoar.pt/pagina-006.043
 4032,Letecké muzeum Kbely,Mikoyan-Gurevich,MiG-21,U,,4916,in_storage,serial already recorded at museum 880 (aircraft 10955): possible relink,https://www.vhu.cz/exhibit/mikojan-gurjevic-mig-21-u/
-22,Steven F. Udvar-Hazy Center,Rockwell International,Space Shuttle Orbiter,OV-103,Discovery,,on_display,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A20120325000
-22,Steven F. Udvar-Hazy Center,VanDersarl,Bleriot XI,,VanDersarl Bleriot,,on_display,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A20170104000
-22,Steven F. Udvar-Hazy Center,Lincoln-Standard,Tourabout,(modified Standard J-1),,,under_restoration,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A19640620000
-22,Steven F. Udvar-Hazy Center,NASA / Goddard,Spartan 201,,,,on_display,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A20040121000
-22,Steven F. Udvar-Hazy Center,Lavochkin / IKI,Vega probe bus and landing apparatus,engineering model,,,on_display,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A19960108000
-22,Steven F. Udvar-Hazy Center,NASA JPL,Mars Pathfinder lander,prototype,,,on_display,type not in the database; metadata would be guessed,https://airandspace.si.edu/collection-objects/x/nasm_A19990073000
-24,Museum of Flight,da Vinci (interpretation),Il Cigno ornithopter,,Il Cigno,,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/da-vinci-il-cigno-interpretation
-24,Museum of Flight,Task Research,Silhouette,,,TR601 / N84TR,in_storage,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/task-silhouette
-24,Museum of Flight,MacCready,Gossamer Albatross II,,,GA-II,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/maccready-gossamer-albatross-ii
-24,Museum of Flight,McAllister,Yakima Clipper,,Yakima Clipper,N10655,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/mcallister-yakima-clipper-glider
-24,Museum of Flight,RKK Energia,Soyuz TMA-14 Descent Module,TMA,,TMA-14,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/spacecraft/soyuz-tma-14-descent-module
-24,Museum of Flight,Academy of Sciences of the USSR,Sputnik 1,,,,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/spacecraft/sputnik
-24,Museum of Flight,Stephens,Akro,,,434 / N78JN,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/stephens-akro
-24,Museum of Flight,Stinson,SR Reliant,,,8732 / N13477,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/stinson-sr-reliant
-24,Museum of Flight,Swallow,Commercial,OX-5,,968 / N6070,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/swallow-commercial
-24,Museum of Flight,Wright,1903 Flyer,,,,on_display,type not in the database; metadata would be guessed,https://www.museumofflight.org/Exhibits-and-Events/Aircraft/wright-1903-flyer-replica
-30,EAA Aviation Museum,Thomas-Morse,Scout,S4C,Tommy,N38899 (USAAS 38899; ex NC3991),on_display,type not in the database; metadata would be guessed,https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/1918-thomas-morse-scout-s4c
-30,EAA Aviation Museum,Meyers,OTW-145,,,N34357 (s/n 102),on_display,type not in the database; metadata would be guessed,https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/1944-meyers-otw-145---n34357
-30,EAA Aviation Museum,Herron/Keech,Little Wing,LW-5,Woodstock,N100MK,on_display,type not in the database; metadata would be guessed,https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/2000-herron-keech-little-wing-lw-5-autogyro---n100mk
-30,EAA Aviation Museum,Moody,Icarus,II,,,on_display,type not in the database; metadata would be guessed,https://www.eaa.org/eaa/about-eaa/eaa-media-room/eaa-news-releases/six-new-aircraft
-32,Canada Aviation and Space Museum,Sikorsky,Sea King,,Sea King,,on_display,type not in the database; metadata would be guessed,https://ingenium.ca/aviation/en/exhibitions/vertical-flight/
-36,Musee de l'Air et de l'Espace,Pescara,Experimental helicopter,,,,on_display,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/pescara/
-36,Musee de l'Air et de l'Espace,Renard,Helicopter,,,,on_display,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/renard-helicoptere/
-36,Musee de l'Air et de l'Espace,Solution F,Electric helicopter (experimental),,,,on_display,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/helicoptere-electrique-experimental/
-36,Musee de l'Air et de l'Espace,DJI,Phantom 1,,APAD No. 1,APAD No. 1,in_storage,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/drone-apad-1/
-36,Musee de l'Air et de l'Espace,Barré,EA 41,,,,on_display,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/fusee-ea-41/
-36,Musee de l'Air et de l'Espace,Lavochkin,Lunokhod 1,,,,on_display,type not in the database; metadata would be guessed,https://www.museeairespace.fr/aller-plus-haut/collections/vehicule-lunaire-telepilote-lunakhod-1/
-39,San Diego Air and Space Museum,Mercury Air,Special,,Shoestring,,on_display,type not in the database; metadata would be guessed,https://sandiegoairandspace.org/visit/museum-map/museum-map
-39,San Diego Air and Space Museum,Wee Bee,Wee Bee,,Wee Bee,,on_display,type not in the database; metadata would be guessed,https://sandiegoairandspace.org/visit/museum-map/museum-map
-39,San Diego Air and Space Museum,North American Rockwell,Apollo Service Module,,mock-up,,on_display,type not in the database; metadata would be guessed,https://sandiegoairandspace.org/collection/item/apollo-service-module-mock-up
-39,San Diego Air and Space Museum,Hughes,H-1,,Racer (reproduction),,under_restoration,type not in the database; metadata would be guessed,https://sandiegoairandspace.org/collection/item/hughes-h-1-racer
-40,Air Zoo,Hovey,Whing Ding,,Whing Ding,,on_display,type not in the database; metadata would be guessed,https://www.airzoo.org/aircraft-spacecraft
-40,Air Zoo,Wolf,W-11,,Boredom Fighter,N90553,on_display,type not in the database; metadata would be guessed,https://www.airzoo.org/aircraft-spacecraft
-41,Museum of Aviation -- Robins Air Force Base,Boeing,E-8,C,Joint STARS,,on_display,type not in the database; metadata would be guessed,https://museumofaviation.org/visit/campus-map/
-49,Evergreen Aviation Museum,Boeing / Diamond,HK36,Super Dimona,Fuel-cell demonstrator,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=29
-49,Evergreen Aviation Museum,Handley,Raven,,Raven,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=79
-49,Evergreen Aviation Museum,Hiller,Model 1031,(replica),Flying Platform,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=80
-49,Evergreen Aviation Museum,Insitu,A-20,,InSight,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=94
-49,Evergreen Aviation Museum,IAI,Mastiff,III,,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=95
-49,Evergreen Aviation Museum,Lockheed Martin,P-791,,Airship,N791LM,in_storage,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=110
-49,Evergreen Aviation Museum,McDonnell,KDD-1,,Katydid,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=123
-49,Evergreen Aviation Museum,Quickie,Q2,,,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=158
-49,Evergreen Aviation Museum,Wright,1903 Flyer,(replica),,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=180
-49,Evergreen Aviation Museum,ZALA,Lancet,3,,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=97
-49,Evergreen Aviation Museum,HESA,Shahed-136,,Geran-2,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=167
-49,Evergreen Aviation Museum,Houthi/Iran,Qasef,1,,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=157
-49,Evergreen Aviation Museum,generic,FPV drone,Mark 4 7in,,,on_display,type not in the database; metadata would be guessed,https://noramaerospace.org/wp-content/uploads/2026/11/NORAM-AIRCRAFT-COLLECTION-v.1.pdf#page=114
-56,Hiller Aviation Museum,J.C. Irvine,Aerocycloid,,,,on_display,type not in the database; metadata would be guessed,https://www.hiller.org/aerocycloid/
-56,Hiller Aviation Museum,Thaddeus Kerns,Glider,,,,on_display,type not in the database; metadata would be guessed,https://www.hiller.org/kerns/
-101,Central Air Force Museum,Yakovlev,Yak-32,,,,on_display,type not in the database; metadata would be guessed,https://cmvvs.ru/ekspozitsiya/zaly-i-angary/angar-7-uchebnye-i-sportivnye-samolety-vertolety-i-reaktivnye-dvigateli.html
-157,White Sands Missile Range Museum,General Electric,Hermes,A-1,RV-A-5 Hermes A-1,,on_display,type not in the database; metadata would be guessed,
-157,White Sands Missile Range Museum,Ryan,XM-21,,Firebee (Army prototype),,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/64/
-157,White Sands Missile Range Museum,Northrop/Radioplane,MQM-42,,Redhead/Roadrunner,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/44/
-157,White Sands Missile Range Museum,Martin,M712,,Copperhead,,on_display,type not in the database; metadata would be guessed,
-157,White Sands Missile Range Museum,Utica/Aerophysics,SSM-A-23,,Dart,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/9/
-157,White Sands Missile Range Museum,Physical Science Laboratory,Pogo-Hi,,Pogo-Hi,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/40/
-157,White Sands Missile Range Museum,Raytheon,RIM-66/67,,Standard Missile 2,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/54/
-157,White Sands Missile Range Museum,Raytheon,RIM-174,,Standard Missile 6,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/55/
-157,White Sands Missile Range Museum,Nord,MGM-21,,SS-10,,on_display,type not in the database; metadata would be guessed,https://wsmrmuseum.com/2026/10/02/missile-park-2/56/
-270,National Museum of Flight,Albatross Sail Gliders,ASG.21,,,,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,British Aerospace,Dragonfly,2,,G-BDFU,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Cameron,O-65,,,G-BCFN,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,DJI,Phantom 2 Vision,,,,on_display,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Electra Flyer,Floater,,,,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
 270,National Museum of Flight,Eurowing,Catto CP-16,,,G-MJEN,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Firebird,Sierra,,,,on_display,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Goldmarque,Gyr,,,,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Hiway,Chordwise Cloudbase,,,,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Hiway,Super Scorpion,,,G-MBJX,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Mainair,Tri-Flyer,Solar Wings Typhoon,,G-MMLI,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-270,National Museum of Flight,Solar Wings,Typhoon,,,,in_storage,type not in the database; metadata would be guessed,https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location
-272,The Helicopter Museum,Certo,SkyFalcon,,SkyFalcon,,on_display,type not in the database; metadata would be guessed,https://helimuseum.com/heli.php?ident=skyfalcon
-303,Wings Over the Rockies Air and Space Museum,Boom Supersonic,XB-1,full-size mockup,,,on_display,type not in the database; metadata would be guessed,https://wingsmuseum.org/exhibits/boom-supersonic-xb-1-full-size-mockup/
-303,Wings Over the Rockies Air and Space Museum,Link,Link Trainer,,,,on_display,type not in the database; metadata would be guessed,https://wingsmuseum.org/exhibits/link-trainer/
-303,Wings Over the Rockies Air and Space Museum,Unknown,Skyote biplane,,,,on_display,type not in the database; metadata would be guessed,https://wingsmuseum.org/events/cockpit-demo-day/
-303,Wings Over the Rockies Air and Space Museum,Goddard,1926 liquid-fuelled rocket,full-size replica,,,on_display,type not in the database; metadata would be guessed,https://wingsmuseum.org/exhibits/goddard-1926-liquid-fueled-rocket-replica/
-303,Wings Over the Rockies Air and Space Museum,Martin Marietta,Space Station Freedom core module mockup (CASIS),,,,on_display,type not in the database; metadata would be guessed,https://wingsmuseum.org/exhibits/casis/
-656,US Army Aviation Museum,Unknown,Aquiline Mk.II,,Batwing,,on_display,type not in the database; metadata would be guessed,https://www.armyaviationmuseum.org/the-museum/our-collection/
-656,US Army Aviation Museum,Goodyear,YAO-3,G,Inflatoplane,57-6535,in_storage,type not in the database; metadata would be guessed,https://www.armyaviationmuseum.org/the-museum/our-collection/
-656,US Army Aviation Museum,Unknown,RTV-2,,Boomer II,6,in_storage,type not in the database; metadata would be guessed,https://www.armyaviationmuseum.org/the-museum/our-collection/
-656,US Army Aviation Museum,Unknown,H-1,,Scorpion,LWL-H-2,in_storage,type not in the database; metadata would be guessed,https://www.armyaviationmuseum.org/the-museum/our-collection/
-768,Western Antique Aeroplane & Automobile Museum,PZL Bielsko,SZD-42-2,Jantar 2B,Jantar 2B,,on_display,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/713-pdps-pzl-bielsko-biala-szd-42-2-jantar-2b-glider
-768,Western Antique Aeroplane & Automobile Museum,Avian,Skyhawk,,Hot Air Balloon,,on_display,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/680-avian-skyhawk-hot-air-balloon
-768,Western Antique Aeroplane & Automobile Museum,Avian,Skyhawk,,Hot Air Balloon (1977),,under_restoration,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year
-768,Western Antique Aeroplane & Automobile Museum,Bellanca,7ACA,Champ,Champ,,in_storage,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/469-other-aircraft
-768,Western Antique Aeroplane & Automobile Museum,Fleetwings,XBT-12,,,,under_restoration,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/339-airplanes-by-year
-768,Western Antique Aeroplane & Automobile Museum,Stinson,L-9,,,,under_restoration,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/464-stinson-aircraft
-768,Western Antique Aeroplane & Automobile Museum,Piper,PA-20-135,,Pacer,,under_restoration,type not in the database; metadata would be guessed,https://www.waaamuseum.org/collections/airplanes/460-piper-aircraft
-858,Museu Aeroespacial,Aero Boero,AB-180,,,,on_display,type not in the database; metadata would be guessed,https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=688
-1031,Museo Nacional de Aeronáutica,FMA,I.Ae. 41,,Urubú,,under_restoration,type not in the database; metadata would be guessed,https://mna.ar/notas/industria_nacional/industria_nacional.html
-1031,Museo Nacional de Aeronáutica,Iriarte,Ladrillo,,Ladrillo,LV-X-114 (c/n 01),on_display,type not in the database; metadata would be guessed,https://mna.ar/notas/industria_nacional/industria_nacional.html
-1415,UMMC Museum Complex (Battle Glory of the Urals) -- Verkhnyaya Pyshma,Chetverikov,Che-2,,,,on_display,type not in the database; metadata would be guessed,https://mkugmk.ru/news/shakhmatnii-turnir-v-muzeinom-komplekse-xvpt63pvyqzwnlqydlle239c
-1806,Royal Air Force Museum Midlands,Henschel,Hs 298,,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-42651/
-1806,Royal Air Force Museum Midlands,Henschel,Hs 117,Schmetterling,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-42666/
-1806,Royal Air Force Museum Midlands,Rheinmetall-Borsig,Rheintochter,R3,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-53167/
-1806,Royal Air Force Museum Midlands,MBDA,ALARM,,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-197120/
-1806,Royal Air Force Museum Midlands,MBDA,Sea Wolf,,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-209022/
-1806,Royal Air Force Museum Midlands,MBDA,Sea Dart,,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-209018/
-1806,Royal Air Force Museum Midlands,British Aerospace,Sea Eagle,,,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-259138/
-1806,Royal Air Force Museum Midlands,Hawker Siddeley,AJ.168,TV Martel,Martel,,on_display,type not in the database; metadata would be guessed,https://collections.rafmuseum.org.uk/collection/object/object-43865/
-1819,Shuttleworth Collection,Pilcher,Bat,,Pilcher Bat replica,Not registered,on_display,type not in the database; metadata would be guessed,https://www.shuttleworth.org/discover/collection/aircraft/pilcher-bat-replica
-1819,Shuttleworth Collection,Wallbro,Monoplane,,Wallbro All-British replica,G-BFIP (civil reg),on_display,type not in the database; metadata would be guessed,https://www.shuttleworth.org/discover/collection/aircraft/wallbro-all-british-replica
-1878,Ulster Aviation Society,McCandless,Gyroplane,,,,on_display,type not in the database; metadata would be guessed,https://www.ulsteraviationsociety.org/aircraft-collection
-1883,Yorkshire Air Museum and Allied Air Forces Memorial,BAE Systems,Herti,,High Endurance Rapid Technology Insertion UAV,,on_display,type not in the database; metadata would be guessed,https://yorkshireairmuseum.org/bae_systems_herti/
-1884,South Yorkshire Aircraft Museum,Auster,J/1N Alpha,,,G-AHHP,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Austin,Whippet,,,K.158 (BAPC.207),on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Beagle,A.109 Airedale,,,G-ARYZ,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Mainair,Triflyer,,,G-MMDK,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Slingsby,Dart,15,,BGA.1268 '404',on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Stolp,Starduster Too,,,G-BNNA,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Whittaker,MW5,K,,G-MVNT,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Whittaker,MW8,,,G-MYJX,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Beagle,A.109 Airedale,,,G-ARXB,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Slingsby,Swallow,,BJP,BGA.1008,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Bleriot,XI,,DELAGRANGE,,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1884,South Yorkshire Aircraft Museum,Beagle,B.121 Pup,160,,HB-NAV,on_display,type not in the database; metadata would be guessed,https://www.southyorkshireaircraftmuseum.org.uk/our-aircraft
-1960,Midland Air Museum,Royal Ordnance / AWRE,WE.177,,,,on_display,type not in the database; metadata would be guessed,https://midlandairmuseum.uk/exhibits/
-2083,Boscombe Down Aviation Collection,Auster,B.4,replica,,'XA177/G-AMKL' BAPC.645,on_display,type not in the database; metadata would be guessed,https://drive.google.com/open?id=1o-QxuhxRUYDa4kx_p-ed3abD-JN9R53n
-2083,Boscombe Down Aviation Collection,Meggitt,Banshee,400,,3150,on_display,type not in the database; metadata would be guessed,https://drive.google.com/open?id=1o-QxuhxRUYDa4kx_p-ed3abD-JN9R53n
-2083,Boscombe Down Aviation Collection,Meggitt,Jet Banshee,80,,7033,on_display,type not in the database; metadata would be guessed,https://drive.google.com/open?id=1o-QxuhxRUYDa4kx_p-ed3abD-JN9R53n
-2106,Deutsches Museum,Extra,300L,,,,on_display,type not in the database; metadata would be guessed,https://digital.deutsches-museum.de/item/2019-582
-2110,Flugausstellung Hermeskeil,Grade,Monoplan,,Grade Eindecker,,on_display,type not in the database; metadata would be guessed,https://www.flugausstellung.de/
-2110,Flugausstellung Hermeskeil,Horten,XV,c,,,on_display,type not in the database; metadata would be guessed,https://www.flugausstellung.de/
-2110,Flugausstellung Hermeskeil,Learjet,Learjet,,,,on_display,type not in the database; metadata would be guessed,https://www.flugausstellung.de/neuzugang-2023-lear-jet/
 2111,Luftfahrtmuseum Wernigerode,Jatho,Motorflugzeug,,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2111,Luftfahrtmuseum Wernigerode,Platzer,Kiebitz,,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2111,Luftfahrtmuseum Wernigerode,Unknown,Gyrocopter DF02,,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2111,Luftfahrtmuseum Wernigerode,Zorn,Tragschrauber,,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2111,Luftfahrtmuseum Wernigerode,Uetz,U2V,,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2111,Luftfahrtmuseum Wernigerode,Swearingen,Merlin,SA226-AT Merlin IV,,,on_display,type not in the database; metadata would be guessed,https://luftfahrtmuseum-wernigerode.de/wp-content/uploads/2024/10/202401_LFMW-Grossexponate.pdf
-2113,Hubschraubermuseum Bückeburg,Derschmidt,Tragschrauber,,,,on_display,type not in the database; metadata would be guessed,https://www.hubschraubermuseum.de/index.php/de/exponate/tragschrauber?view=article&id=90:derschmidt-tragschrauber&catid=12
-2113,Hubschraubermuseum Bückeburg,NASA/JPL,Ingenuity,,Mars Helicopter (replica),,on_display,type not in the database; metadata would be guessed,https://www.hubschraubermuseum.de/index.php/de/exponate/mehrrotorige-hubschrauber
-2119,Flugplatzmuseum Cottbus,Zlin,Z-37,A,Cmelak,DM-SVB,on_display,type not in the database; metadata would be guessed,
-2240,Deutsches Segelflugmuseum mit Modellflug,Schempp-Hirth,Phoebus,CW,,,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109525
-2240,Deutsches Segelflugmuseum mit Modellflug,Lemke (LSD),Ornith,,,D-0740,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109531
-2240,Deutsches Segelflugmuseum mit Modellflug,FVA Aachen,Blaue Maus,,,,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109534
-2240,Deutsches Segelflugmuseum mit Modellflug,Gomolzig,Baby,V,,D-7346,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109536
-2240,Deutsches Segelflugmuseum mit Modellflug,Kuffner,WK-1,,,D-KEWK,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109540
-2240,Deutsches Segelflugmuseum mit Modellflug,Raab,Motorraab,,,D-KALP,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109541
-2240,Deutsches Segelflugmuseum mit Modellflug,Watzlawek / Neumann,M 76,,,D-KWAT,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109542
-2240,Deutsches Segelflugmuseum mit Modellflug,Basten,B4,V1,,,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109544
-2240,Deutsches Segelflugmuseum mit Modellflug,Riedel,PR II,,,,on_display,type not in the database; metadata would be guessed,https://hessen.museum-digital.de/object/109550
-2258,Ailes Anciennes Toulouse,Vector,610,,,,on_display,type not in the database; metadata would be guessed,https://aatlse.org/fr/appareils/vector-600/
-2929,Australian Gliding Museum,Geoff Richardson,Golden Eagle,,Golden Eagle,'FC' nose lettering (no VH reg),in_storage,type not in the database; metadata would be guessed,
-2929,Australian Gliding Museum,Edmund Schneider,ES.56,,Nymph,VH-GFE,on_display,type not in the database; metadata would be guessed,
-2989,Flygvapenmuseum,Caproni,B 16,,Caproni Ca 313,,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011023009086/flygplan
-2989,Flygvapenmuseum,MBB,HKP 9A,,MBB BO 105 CBS,09202,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214724673/helikopter
-2989,Flygvapenmuseum,MBB,HKP 9A,,MBB BO 105 CBS,09212,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021028465952/helikopter
-2989,Flygvapenmuseum,MBB,HKP 9A,,MBB BO 105 CBS,09215,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214724674/helikopter
-2989,Flygvapenmuseum,MBB,HKP 9A,,MBB BO 105 CBS,09217,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026469481/helikopter
-2989,Flygvapenmuseum,MBB,HKP 9A,,MBB BO 105 CBS,09220,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021027026205/helikopter
-2989,Flygvapenmuseum,Douglas Aircraft Company,Douglas Skyraider AD 4 W,,Douglas Aircraft Company,SE-EBI,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214690987/flygplan
-2989,Flygvapenmuseum,Mitsubishi Heavy Industries,Mitsubishi MU-2F,,Mitsubishi Heavy Industries,SE-GHA,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210213193830/flygplan
-2989,Flygvapenmuseum,Government Aircraft Factories,Målrobot Robot 01 Jindivik,,Government Aircraft Factories,11,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021027975833/malrobot
-2989,Flygvapenmuseum,Nord Aviation,Målrobot Robot 02 (CT 20),,Nord Aviation CT20,S 526,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021027975818/malrobot
-2989,Flygvapenmuseum,Jesper von Segebaden / FOA,RPV Skatan,,Jesper von Segebaden / FOA,D5,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026209833/dronare
-2989,Flygvapenmuseum,Saab,SHARK TD,,Saab,BS-001,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210211852747/flygplan
-2989,Flygvapenmuseum,Sagem Défense Sécurité,UAV 01 Ugglan,,Sagem Défense Sécurité,109,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210213963661/uav
-2989,Flygvapenmuseum,Elbit Systems,UAV 02 Falken /T,,Elbit Systems Ltd.,118,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026436584/spaningsflygplan
-2989,Flygvapenmuseum,Elbit Systems,UAV 02 Falken /T,,Elbit Systems Ltd.,121,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026436373/spaningsflygplan
-2989,Flygvapenmuseum,Saab,Saab 210,,Saab 210,,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011022998217/flygplan
-2989,Flygvapenmuseum,Saab,Saab 35-5,,Saab 35 Draken,35-5,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021028465721/flygplan
-2989,Flygvapenmuseum,Saab,Saab 37-61,,Saab 37 Viggen,37-61,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214691115/flygplan
-2989,Flygvapenmuseum,Saab,Saab 39-2,,Saab 39 Gripen,39-2,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011023008222/flygplan
-2989,Flygvapenmuseum,Saab,B3LA,,Saab 38 B3LA,,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021028465818/flygplan
-2989,Flygvapenmuseum,Centrala Verkstaden Malmslätt (CVM),Flygande Loppan,,Mignet HM-14 Pou-du-Ciel (built by CVM),,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214705681/flygplan
-2989,Flygvapenmuseum,Georg Holmberg,Holmberg GH Racer,,Georg Holmberg GH Racer,6436,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021027100614/flygplan
-2989,Flygvapenmuseum,Nyrop,Aeroplanet N:r 1,,Nyrop N:r 3,,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210213196262/flygplan
-2989,Flygvapenmuseum,Bréguet,B 1,,Bréguet C.U 1,53,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011022998250/flygplan
-2989,Flygvapenmuseum,AB Kockums Flygindustri,DFS Olympia Meise,,AB Kockums Flygindustri,SE-SDL,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214691806/segelflygplan
-2989,Flygvapenmuseum,Schneider,G 101,,SG 38,80,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210213990768/flygplan
-2989,Flygvapenmuseum,DFS,Se 104,,DFS Weihe A-3,"8313, SE-STP",unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/0210214687841/segelflygplan
-2989,Flygvapenmuseum,DFS,Se 104,,DFS Weihe A-3,8316,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011022998244/flygplan
-2989,Flygvapenmuseum,De Havilland,Sk 9,,De Havilland DH 60T Moth Trainer,5558,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011022998257/flygplan
-2989,Flygvapenmuseum,North American,Sk 14,,North American NA 16-4M,,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011023008224/flygplan
-2989,Flygvapenmuseum,Supermarine,S 31,,Spitfire PR Mk XIX,31051,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/011022998255/flygplan
-2989,Flygvapenmuseum,Beechcraft,Tp 45,,Beechcraft 18,C/nr Nov 2052 D,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026579660/flygplan
-2989,Flygvapenmuseum,Grumman,Tp 81,,Grumman G-21A Goose,N 79901,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026867739/flygplan
-2989,Flygvapenmuseum,Rockwell International,TP 86,,Rockwell International Sabreliner 40A,86002,unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026579586/flygplan
-2989,Flygvapenmuseum,Saab,Tp 91,,Saab 91 Safir,"91104, SE-AYC",unknown,type not in the database; metadata would be guessed,https://digitaltmuseum.se/021026469391/flygplan
-2989,Flygvapenmuseum,Northrop,Målrobot Robot 03 Humlan,,Northrop KD2R-5 target drone,106,unknown,type not in the database; metadata would be guessed,
-3041,Norsk Luftfartsmuseum,Hønningstad,C5 Polar,,Polar,LN-DBW,on_display,type not in the database; metadata would be guessed,https://www.luftfartsmuseum.no/sivile-fly/honningstad-c5-polar
-3041,Norsk Luftfartsmuseum,I.V.L.,Sääski II,,Måsen,,on_display,type not in the database; metadata would be guessed,https://www.luftfartsmuseum.no/sivile-fly/maasen
-3041,Norsk Luftfartsmuseum,Pipistrel,Alpha Electro,,,,on_display,type not in the database; metadata would be guessed,https://www.luftfartsmuseum.no/sivile-fly/pipistrel-alpha-electro
-3041,Norsk Luftfartsmuseum,Rans,S-9,S-9B,Chaos,LN-SNI,on_display,type not in the database; metadata would be guessed,https://www.luftfartsmuseum.no/sivile-fly/rans-s-9b-chaos
-3041,Norsk Luftfartsmuseum,Reinfjell,Experimental helicopter,,,,on_display,type not in the database; metadata would be guessed,https://www.luftfartsmuseum.no/sivile-fly/reinfjell-experimental
-3067,Danmarks Flymuseum,Taylorcraft/Auster,Auster V,J/1 Autocrat (prototype),Autocrat,G-AFWN (civil reg),in_storage,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/auster-v-j%2Fi-autocrat-(prototype)
-3067,Danmarks Flymuseum,SAI,KZ I,,KZ I,OY-KZI (civil reg),on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/kz-i
-3067,Danmarks Flymuseum,SAI,KZ IX,,Ellehammer 1909 replica,OY-ACE (civil reg),under_restoration,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/kz-ix-ellehammer-1909-(replika)
-3067,Danmarks Flymuseum,SAI,KZ G1,,KZ G1,OY-ASX (civil reg),on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/kz-g1
-3067,Danmarks Flymuseum,Høgslund/Traugott-Olsen,2G,,2G,OY-BLX (civil reg),on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/h%C3%B8gslund-%2F-traugott-olsen-2g
-3067,Danmarks Flymuseum,Polyteknisk Flyvegruppe,Polyt V,,Polyt V,OY-DHP (civil reg),on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/polyt-v
-3067,Danmarks Flymuseum,Stevnhoved,Hummel Bird,,Hummel Bird,OY-VSG (civil reg),on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/hummel-bird
-3067,Danmarks Flymuseum,Ellehammer,Helicopter,,Ellehammer helikopter,,on_display,type not in the database; metadata would be guessed,https://www.flymuseum.dk/fly/ellehammer-helikopter
-3067,Danmarks Flymuseum,Farman,Henri Farman,,Glenten,,on_display,type not in the database; metadata would be guessed,
-3091,Suomen Ilmailumuseo,Atol,Atol 450,,,U165 (photo caption; not confirmed as collection airframe),on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/atol/
-3091,Suomen Ilmailumuseo,DFS,108-70 Olympia,,,OH-OAA (civil reg),on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/d-f-s-108-70-olympia/
-3091,Suomen Ilmailumuseo,Kaseva,VK 3-1 hot-air balloon,,,,on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/kuumailmapallo-vk-3-1/
-3091,Suomen Ilmailumuseo,PIK,PIK-11,,Tumppu,,on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/pik-11-tumppu/
-3091,Suomen Ilmailumuseo,Saab,91D Safir,D,Safir,SF-9 (photo caption; not confirmed as collection airframe),on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/saab-91d-safir/
-3091,Suomen Ilmailumuseo,SZD,SZD-9bis 1c Bocian,bis 1c,Bocian,OH-177 (civil reg); ex OH-KBZ,on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/szd-9bis-1c-bocian/
-3091,Suomen Ilmailumuseo,Valmet,Tuuli III,III,Tuuli,TL-1 (Finnish AF code); later OH-XTL,on_display,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/valmet-tuuli-iii/
-3091,Suomen Ilmailumuseo,Valmet,Vihuri,,Vihuri,VH-25 (Finnish AF code),under_restoration,type not in the database; metadata would be guessed,https://ilmailumuseo.fi/kokoelma/valmet-vihuri/
-3092,Suomen Ilmavoimamuseo,Thulin,Typ D,,Original fuselage remains,F.1 / object no. 327,on_display,type not in the database; metadata would be guessed,https://ilmavoimamuseo.fi/thulinin-reproduktio/
-3219,Cradle of Aviation Museum,Fairchild,AUM-N-2,,Petrel,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/exploring_space/fairfield_aum-n-2_petrel.html
-3219,Cradle of Aviation Museum,Grumman,XSSM-N-6,,Rigel,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/exploring_space/grumman_xssm-n-6_rigel.html
-3219,Cradle of Aviation Museum,Republic,Terrapin,,Terrapin,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/exploring_space/republic_terrapin.html
-3219,Cradle of Aviation Museum,Goddard,A-series rocket,,,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/exploring_space/goddard_a-series_rocket.html
-3219,Cradle of Aviation Museum,Maxson,AGM-12,C,Bullpup,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/the_jet_age/maxson_agm-12c_ballpup.html
-3219,Cradle of Aviation Museum,Maxson,AQM-37,A,target missile,,on_display,type not in the database; metadata would be guessed,https://www.cradleofaviation.org/history/exhibits/exhibit-galleries/the_jet_age/maxson_aqm-37a_target_missle.html
-3340,New England Air Museum,Corben,E,,Junior Ace (Reed),,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Dyndiuk,Sport,,,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Douglas,SAM-A-7,,Nike Ajax,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Harmening,High Flyer,,powered parachute,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Lazor-Rautenstrauch,LR-1A,,Nick's Special,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Mead,Primary Glider,,replica,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,National Ballooning,358,AX-8,Montgolfier,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Nixon,Special,,Nixon Special,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Piccard,AX-1,,Jonathan,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Raven,S-40,,Vulcoon,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Ultralight Products,Mosquito,166,,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
-3340,New England Air Museum,Zephyr,ZAL,,,,in_storage,type not in the database; metadata would be guessed,https://neam.org/pages/aircraft
 3942,Luchtvaartmuseum Aviodrome,Van Berkel,WA,,,W57 (MLD),on_display,type not in the database; metadata would be guessed,https://www.aviodrome.nl/nieuws/expositie-100-jaar-marine-luchtvaartdienst-aviodrome-geopend
-3942,Luchtvaartmuseum Aviodrome,Fokker,S.IV,,,108 (LVA),under_restoration,type not in the database; metadata would be guessed,https://www.aviodrome.nl/over-ons/historie/stichting-collectie-aviodrome/projecten
-3942,Luchtvaartmuseum Aviodrome,Douglas,DC-3 / C-47,,,,on_display,type not in the database; metadata would be guessed,https://www.aviodrome.nl/nieuws/dakota-weer-terug-bij-aviodrome-na-jaren-bij-musical-soldaat-van-oranje
-4032,Letecké muzeum Kbely,Aero,A-18,,,c/n 5,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/ceskoslovensky-stihaci-letoun-aero-a-18-vyr-c-5/
-4032,Letecké muzeum Kbely,Aero,A-18,C,,,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/zavodni-letoun-aero-a-18-c/
-4032,Letecké muzeum Kbely,Aero,XL-29,-2,Delfín,,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/letoun-xl-29-2/
-4032,Letecké muzeum Kbely,Avia,CB-33,,,5271 (c/n 271),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/avia-cb-33/
-4032,Letecké muzeum Kbely,Praga,E-114,M,Air Baby,OK-BGL (c/n 125),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/letoun-praga-e-114-m-vyr-c-125/
-4032,Letecké muzeum Kbely,Zlín,Z-23,,Honza,OK-5629 (c/n 28),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/zlin-z-23-honza/
-4032,Letecké muzeum Kbely,Zlín,Z-25,,Šohaj,OK-8853 (c/n 62),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/zlin-z-25-sohaj/
-4032,Letecké muzeum Kbely,Zlín,Z-130,,Kmotr,OK-1240 (c/n 11),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/zlin-z-130-kmotr/
-4032,Letecké muzeum Kbely,Zlín,Z-135,,Heli Trenér,,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/zlin-z-135-heli-trener/
-4032,Letecké muzeum Kbely,BAK,BAK-01,,,,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/letoun-bak-01/
-4032,Letecké muzeum Kbely,VZLÚ,L-21,,Spartak,OK-6702 (c/n 02),on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/vzlu-l-21-spartak/
-4032,Letecké muzeum Kbely,Primoco,One 150,,,c/n 03,on_display,type not in the database; metadata would be guessed,https://www.vhu.cz/exhibit/bezpilotni-letoun-primoco-one-150/
-4035,Air Park Zruč u Plzně,Mráz/Orličan,MD-311,,Kos (?),,in_storage,type not in the database; metadata would be guessed,http://airpark.wz.cz/?page_id=594&lang=cs
-4035,Air Park Zruč u Plzně,Vyškov/Orličan,VSO-10,,Gradient,,in_storage,type not in the database; metadata would be guessed,http://airpark.wz.cz/?page_id=594&lang=cs
-4200,Museo Storico dell'Aeronautica Militare -- Vigna di Valle,Reggiane,Re.2000,catapult version,Falco,MM8281,on_display,type not in the database; metadata would be guessed,https://www.aeronautica.difesa.it/experiences/museo-am/hangar-badoni/media/popup_F425C414_E4FB_AF9C_41D2_F625C29534F0_it_0_0.jpg
-4200,Museo Storico dell'Aeronautica Militare -- Vigna di Valle,Eurofighter,F-2000,DA7 prototype,Typhoon,MM X603,on_display,type not in the database; metadata would be guessed,https://www.aeronautica.difesa.it/experiences/museo-am/hangar-100/media/popup_DF90B9D5_FD74_F950_41DB_76D1586C1DD8_it_0_0.jpg
-4201,Volandia Parco e Museo del Volo,Cevoli,Hovercraft C-16,,,,on_display,type not in the database; metadata would be guessed,https://volandia.it/velivolo/hovercraft-c-16/
-4444,Gifu-Kakamigahara Air and Space Museum,NAL/NASDA,HOPE,automatic landing preliminary test vehicle,「HOPE」自動着陸予備実験機,,in_storage,type not in the database; metadata would be guessed,https://www.sorahaku.net/event/siryo-ex-fy-2023-spr/
-4444,Gifu-Kakamigahara Air and Space Museum,JAXA,Mio (MMO),thermal test model,水星磁気圏探査機「みお」熱試験モデル,,on_display,type not in the database; metadata would be guessed,https://www.sorahaku.net/exhibition/special/japan_europe_space_exhibition/
-4643,Museo de Aeronáutica y Astronáutica -- Cuatro Vientos,Dornier,Wal,,Plus Ultra,,on_display,type not in the database; metadata would be guessed,https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/hangar1.html
-4643,Museo de Aeronáutica y Astronáutica -- Cuatro Vientos,Caudron,C.272,Luciole,,,on_display,type not in the database; metadata would be guessed,https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/hangar3.html
-4643,Museo de Aeronáutica y Astronáutica -- Cuatro Vientos,Fiat,CR.32,,Chirri,,on_display,type not in the database; metadata would be guessed,https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/hangar3.html
-4643,Museo de Aeronáutica y Astronáutica -- Cuatro Vientos,Rans,S-7,Courier,,,on_display,type not in the database; metadata would be guessed,https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/novedades.html
-4771,Hellenic Air Force Museum -- Dekelia/Tatoi,Cavka,glider,,,,under_restoration,type not in the database; metadata would be guessed,https://www.haf.gr/en/history/museum/collection/
-4931,Национален музей на авиацията Крумово,Poposki (Nikolay Popovski),N11V1 (Н11В1) helicopter,,first Bulgarian helicopter,,on_display,type not in the database; metadata would be guessed,https://airmuseum-bg.com/ekspozicii/vanshna-ekspozicia/
-4931,Национален музей на авиацията Крумово,various,gliders (unspecified),,,,on_display,type not in the database; metadata would be guessed,https://airmuseum-bg.com/kolektsii/letatelni-aparati/samoleti/
-4931,Национален музей на авиацията Крумово,Mil/Kamov (unspecified),additional helicopters,,,,on_display,type not in the database; metadata would be guessed,https://airmuseum-bg.com/en/collections/flying-machines/helicopters/

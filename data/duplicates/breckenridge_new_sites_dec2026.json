@@ -1,0 +1,27 @@
+{
+  "source_date": "2026-12-07",
+  "note": "Three Minnesota/North Dakota park aircraft were filed under Veterans Memorial Park -- Breckenridge (3766) by the generic-name bug. Their own descriptions name the right parks, which had no museum record. Creates the three parks if absent, then moves each aircraft.",
+  "museums": [
+    {"key": "fosston", "name": "Veterans Memorial Park -- Fosston", "city": "Fosston", "state_province": "Minnesota",
+     "country": "United States", "region": "North America", "address": "Melland Park, US 2 and Hilligoss Blvd SE",
+     "postal_code": "56542", "access_type": "public", "latitude": 47.571878, "longitude": -95.742896,
+     "why": "City of Fosston veterans memorial in Melland Park; AH-1F 68-15000 is in the city's custody there (Living History Registry, TACOM ADPO list Sept 2024)."},
+    {"key": "shakopee", "name": "Veterans Memorial Park -- Shakopee", "city": "Shakopee", "state_province": "Minnesota",
+     "country": "United States", "region": "North America", "address": "County Highway 101 and Sarazin Street",
+     "postal_code": "55379", "access_type": "public", "latitude": 44.8022556, "longitude": -93.4988222,
+     "why": "City of Shakopee memorial park; AH-1F 70-16032 is in the city's custody there (Living History Registry, Warbird Registry)."},
+    {"key": "valley_city", "name": "Veterans Memorial Park -- Valley City", "city": "Valley City", "state_province": "North Dakota",
+     "country": "United States", "region": "North America", "address": "125 East Main Street",
+     "postal_code": "58072", "website": "https://www.vcparks.com/veteranspark", "access_type": "public",
+     "latitude": 46.9236083, "longitude": -98.002325,
+     "why": "Valley City Parks' own page lists an F-104C among the park's static displays; F-104C 56-0926 moved there from NDSU Fargo by 2002."}
+  ],
+  "relinks": [
+    {"aircraft_id": 27108, "from_museum_id": 3766, "to_museum_key": "fosston", "expect": ["AH-1", "68-15000"],
+     "why": "Its own text: 'A Cobra in the Fosston veterans memorial park.'"},
+    {"aircraft_id": 27111, "from_museum_id": 3766, "to_museum_key": "shakopee", "expect": ["AH-1", "70-16032"],
+     "why": "Its own text: 'A Cobra in the Shakopee veterans memorial park.'"},
+    {"aircraft_id": 27112, "from_museum_id": 3766, "to_museum_key": "valley_city", "expect": ["F-104", "56-0926"],
+     "why": "Its own text: 'A Starfighter in the Valley City veterans memorial park', confirmed by the park's own page."}
+  ]
+}

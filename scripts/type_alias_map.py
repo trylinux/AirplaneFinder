@@ -191,6 +191,11 @@ CONFIRMED = [
     ("EC-135",   "Boeing", "KC-135", "", "airborne command post conversion"),
     ("FB-111",   "", "F-111",  "", "Strategic Air Command's F-111"),
     ("EF-111",   "", "F-111",  "", "the Raven, converted from F-111As"),
+
+    # ── Swedish Air Force designations of imported types (Dec 2026 top-ups). ──
+    ("Tp 45",    "", "C-45",   "", "Swedish Air Force designation for the Beech 18"),
+    # Scoped: "S 31" is a short string, and only a Supermarine should match.
+    ("S 31",     "Supermarine", "Spitfire", "", "Swedish Air Force designation for the Spitfire PR Mk XIX"),
 ]
 
 # Real relationships that are NOT the same aeroplane. Each of these would
