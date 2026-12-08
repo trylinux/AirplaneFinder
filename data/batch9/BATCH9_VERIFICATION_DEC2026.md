@@ -1,6 +1,6 @@
 # Website verification, batch 9 (45 museums) — Dec 2026
 
-There are files for 33 museums: `data/batch9/<id>_<name>_corrections_dec2026.json` and `data/batch9/<id>_<name>_descriptions_dec2026.json`. Apply the corrections first, then the descriptions: 27 description records expect a serial or variant that the corrections set.
+There are files for 34 museums: `data/batch9/<id>_<name>_corrections_dec2026.json` and `data/batch9/<id>_<name>_descriptions_dec2026.json`. Apply the corrections first, then the descriptions: 27 description records expect a serial or variant that the corrections set.
 
 The opt-in file `batch9_deletes_dec2026.json` holds 2 deletes:
 - **Kunovice ZX-1 "STEALTH" (28079):** the museum's April Fools' exhibit, not an airframe.
