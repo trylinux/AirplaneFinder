@@ -1,0 +1,90 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-07",
+  "note": "OPT-IN. Records hit by the An-2/Mi-2 type-truncation import bug (An-26 and Mi-24 stored as An-2/Mi-2). Each record's own description already names the true type; the identity details come from photo databases (airhistory.net, abpic, flugzeuginfo.net) and Wikipedia, not from the museums' own pages, so run this only if you accept that evidence. Guarded on museum link, model and tail.",
+  "aircraft_patches": [
+    {
+      "id": 17922,
+      "museum_id": 2108,
+      "expect": [
+        "An-2",
+        "52+04"
+      ],
+      "set": {
+        "model": "An-26",
+        "variant": null,
+        "model_name": "Curl",
+        "role_type": "transport",
+        "construction_number": "10409",
+        "aliases": [
+          "An-26",
+          "An26",
+          "Curl",
+          "Curl-A",
+          "375",
+          "52 04"
+        ]
+      },
+      "why": "Import bug: An-26 stored as An-2. The record's own text says An-26; 52+04 is the Luftwaffe code of ex-NVA An-26 375, c/n 10409, at Speyer (airhistory.net, flugzeuginfo.net)."
+    },
+    {
+      "id": 17966,
+      "museum_id": 2108,
+      "expect": [
+        "Mi-2",
+        null
+      ],
+      "set": {
+        "model": "Mi-24",
+        "variant": "P",
+        "model_name": "Hind",
+        "role_type": "ground_attack",
+        "tail_number": "98+34",
+        "construction_number": "340337",
+        "aliases": [
+          "Mi-24",
+          "Mi24",
+          "Mi-24P",
+          "Mi24P",
+          "Hind",
+          "Hind-F",
+          "Crocodile",
+          "Krokodil",
+          "9834",
+          "96+47",
+          "442",
+          "13"
+        ]
+      },
+      "why": "Import bug: Mi-24P stored as Mi-2. The record's own text says Mi-24P; Speyer's Mi-24P is 98+34, c/n 340337, ex 96+47, ex NVA 442, painted '13' (flugzeuginfo.net, airhistory.net). The Mi-8T 17964 also carries 98+34 and is flagged."
+    },
+    {
+      "id": 17189,
+      "museum_id": 2107,
+      "expect": [
+        "Mi-2",
+        "5211"
+      ],
+      "set": {
+        "model": "Mi-24",
+        "variant": "D",
+        "model_name": "Hind",
+        "role_type": "ground_attack",
+        "tail_number": "521",
+        "construction_number": "110171",
+        "aliases": [
+          "Mi-24",
+          "Mi24",
+          "Mi-24D",
+          "Mi24D",
+          "Hind",
+          "Hind-D",
+          "Crocodile",
+          "Krokodil",
+          "5211"
+        ]
+      },
+      "why": "Import bug: Mi-24D stored as Mi-2. The record's own text says 'Ex-NVA Mi-24D, East German 521'; it wears the code 5211, c/n 110171 (abpic, airhistory.net, Wikipedia)."
+    }
+  ]
+}

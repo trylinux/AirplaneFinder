@@ -14,6 +14,12 @@ Generic successor to the per-museum fix_*.py scripts. The data file holds:
                     (museum_id overrides the file-level guard museum)
   museum_patch      {expect: {field: value}, set: {...}, why}   (optional)
 
+  museum_id may be null for a cross-museum file (e.g. the duplicate review);
+  then every entry must carry its own museum_id. An aircraft patch may name
+  requires_delete: <aircraft id>; it then runs only if that delete is in the
+  plan and --delete is given, because it typically hands the deleted record's
+  serial to the survivor and would otherwise hit the unique key.
+
 Every change is guarded: the record must still be linked to the museum and
 still match "expect", or it is reported and skipped. Dry run by default;
 --apply writes patches; deletions also need --delete (admin key).
@@ -67,7 +73,15 @@ def main():
     p.add_argument("--delete", action="store_true")
     args = p.parse_args()
     spec = json.loads(Path(args.data).read_text(encoding="utf-8"))
-    mid = spec["museum_id"]
+    mid = spec.get("museum_id")
+    if mid is None:
+        keyed = [*spec.get("aircraft_patches", []), *spec.get("deletes", [])]
+        if (any("museum_id" not in c for c in keyed) or spec.get("exhibit_patches")
+                or spec.get("museum_patch")):
+            print("error: museum_id is null, so every aircraft patch and delete needs "
+                  "its own museum_id (and exhibit/museum patches are not allowed)",
+                  file=sys.stderr)
+            return 2
     client = AirplaneClient()
     plan = []
 
@@ -82,13 +96,16 @@ def main():
         if ok:
             plan.append(("patch", f"/api/v1/museums/{mid}", mp["set"]))
 
+    patches = []
     for c in spec.get("aircraft_patches", []):
         ok, a, _ = guard(client, c["id"], c["expect"], c.get("museum_id", mid))
+        dep = c.get("requires_delete")
         print(f"  PATCH aircraft {c['id']:>6} {a.get('model')} "
               f"{a.get('variant') or ''} {a.get('tail_number') or '-'} -> {c['set']}"
-              f"\n        {c['why']}" + ("" if ok else "\n        ** SKIP: changed since review"))
+              f"\n        {c['why']}" + (f" [after delete {dep}]" if dep else "")
+              + ("" if ok else "\n        ** SKIP: changed since review"))
         if ok:
-            plan.append(("patch", f"/api/v1/aircraft/{c['id']}", c["set"]))
+            patches.append((dep, ("patch", f"/api/v1/aircraft/{c['id']}", c["set"])))
     for c in spec.get("exhibit_patches", []):
         ok, a, link = guard(client, c["aircraft_id"], c["expect"], mid)
         lid = link and link.get("link_id")
@@ -120,6 +137,16 @@ def main():
               + ("" if ok else "\n        ** SKIP: changed since review"))
         if ok:
             plan.append(("delete", f"/api/v1/aircraft/{c['id']}", None))
+    planned_deletes = {int(step[1].rsplit("/", 1)[1]) for step in plan
+                       if step[0] == "delete" and "/aircraft/" in step[1]}
+    for dep, step in patches:
+        if dep is None:
+            plan.append(step)
+        elif dep in planned_deletes and args.delete:
+            plan.append(step)
+        else:
+            why = "its delete was skipped" if dep not in planned_deletes else "needs --delete"
+            print(f"  hold {step[1]} until aircraft {dep} is deleted ({why})")
     # Aircraft deletes run first: a duplicate must be gone before its serial is
     # given to the surviving record (unique full_designation + tail + country).
     plan.sort(key=lambda step: 0 if step[0] == "delete" and "/aircraft/" in step[1] else 1)
