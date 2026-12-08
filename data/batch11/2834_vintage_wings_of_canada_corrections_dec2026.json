@@ -1,0 +1,59 @@
+{
+  "museum_id": 2834,
+  "aircraft_patches": [
+    {
+      "id": 21452,
+      "expect": [
+        "Spitfire",
+        "5519"
+      ],
+      "set": {
+        "tail_number": "TE294",
+        "aliases": [
+          "Spitfire",
+          "C-GYQQ",
+          "5519"
+        ]
+      },
+      "why": "RAF TE294 (ex SAAF 5519), C-GYQQ, per the museum's own page."
+    },
+    {
+      "id": 21464,
+      "expect": [
+        "DH-83",
+        null
+      ],
+      "set": {
+        "construction_number": "4033",
+        "aliases": [
+          "DH83",
+          "Fox Moth",
+          "CF-YPM",
+          "FoxMoth",
+          "G-ACAJ"
+        ]
+      },
+      "why": "c/n 4033 ex G-ACAJ per the museum's own page."
+    },
+    {
+      "id": 21471,
+      "expect": [
+        "PT-27",
+        "42-15736"
+      ],
+      "set": {
+        "aliases": [
+          "PT27",
+          "Stearman",
+          "Kaydet",
+          "C-GKUE",
+          "FJ875"
+        ]
+      },
+      "why": "RCAF FJ875 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

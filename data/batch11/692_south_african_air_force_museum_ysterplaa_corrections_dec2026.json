@@ -1,0 +1,41 @@
+{
+  "museum_id": 692,
+  "aircraft_patches": [
+    {
+      "id": 10090,
+      "expect": [
+        "C-47",
+        "6832"
+      ],
+      "set": {
+        "aliases": [
+          "C-47A",
+          "C47A",
+          "DC-3",
+          "DC3",
+          "Dakota",
+          "6832/OD-K",
+          "OD-K",
+          "ODK",
+          "C47",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "KOD"
+        ]
+      },
+      "why": "Code KOD per the museum friends' project page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

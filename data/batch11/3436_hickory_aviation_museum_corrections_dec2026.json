@@ -1,0 +1,64 @@
+{
+  "museum_id": 3436,
+  "aircraft_patches": [
+    {
+      "id": 25733,
+      "expect": [
+        "F-4",
+        "148480"
+      ],
+      "set": {
+        "tail_number": "148400"
+      },
+      "why": "BuNo 148400 per the museum's own page."
+    },
+    {
+      "id": 25744,
+      "expect": [
+        "DHC-3",
+        null
+      ],
+      "set": {
+        "variant": "NU-1B",
+        "tail_number": "144672"
+      },
+      "why": "NU-1B BuNo 144672 per the museum's own page."
+    },
+    {
+      "id": 25725,
+      "expect": [
+        "EA-6",
+        null
+      ],
+      "set": {
+        "tail_number": "163033"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25729,
+      "expect": [
+        "TF-101",
+        null
+      ],
+      "set": {
+        "tail_number": "56-0243"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25742,
+      "expect": [
+        "FM-2",
+        null
+      ],
+      "set": {
+        "tail_number": "16278"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

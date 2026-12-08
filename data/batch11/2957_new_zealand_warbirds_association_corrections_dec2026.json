@@ -1,0 +1,93 @@
+{
+  "museum_id": 2957,
+  "aircraft_patches": [
+    {
+      "id": 22682,
+      "expect": [
+        "PT-22",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Recruit",
+          "PT22",
+          "ST-3KR",
+          "ST3KR",
+          "N5795"
+        ]
+      },
+      "why": "Ex N5795 per the museum's own page."
+    },
+    {
+      "id": 22674,
+      "expect": [
+        "B.E.2",
+        null
+      ],
+      "set": {
+        "variant": "e",
+        "aliases": [
+          "BE2",
+          "BE2c",
+          "BE 2",
+          "BE2e",
+          "replica"
+        ]
+      },
+      "why": "B.E.2e reproduction per the museum's own page."
+    },
+    {
+      "id": 22680,
+      "expect": [
+        "Model 75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Stearman",
+          "Kaydet",
+          "PT-17",
+          "PT17",
+          "PT-13D"
+        ]
+      },
+      "why": "PT-13D per the museum's own page."
+    },
+    {
+      "id": 22681,
+      "expect": [
+        "DH.82",
+        null
+      ],
+      "set": {
+        "tail_number": "NZ1448"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 22685,
+      "expect": [
+        "J/5",
+        null
+      ],
+      "set": {
+        "tail_number": "NZ1702"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 22690,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "tail_number": "NZ3702"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

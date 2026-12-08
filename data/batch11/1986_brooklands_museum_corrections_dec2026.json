@@ -1,0 +1,83 @@
+{
+  "museum_id": 1986,
+  "aircraft_patches": [
+    {
+      "id": 14477,
+      "expect": [
+        "Hawk",
+        "ZA101"
+      ],
+      "set": {
+        "variant": "50",
+        "aliases": [
+          "G-HAWK",
+          "GHAWK",
+          "Hawk100",
+          "Hawk",
+          "Hawk 50"
+        ]
+      },
+      "why": "The museum identifies ZA101 as the first Hawk Mk 50, later used for Hawk 100 development."
+    },
+    {
+      "id": 14473,
+      "expect": [
+        "Hurricane",
+        "Z2389"
+      ],
+      "set": {
+        "aliases": [
+          "XR-J",
+          "XRJ",
+          "Hurricane"
+        ]
+      },
+      "why": "Sea Hurricane/Hurricat/CCF names belong to other Hurricane variants; the museum says Z2389 is a Kingston-built Mk IIA."
+    },
+    {
+      "id": 14475,
+      "expect": [
+        "Harrier",
+        "XV741"
+      ],
+      "set": {
+        "aliases": [
+          "Harrier"
+        ]
+      },
+      "why": "Matador is the Spanish AV-8S name; it does not apply to this RAF Harrier."
+    },
+    {
+      "id": 14476,
+      "expect": [
+        "Harrier",
+        "ZA250"
+      ],
+      "set": {
+        "aliases": [
+          "G-VTOL",
+          "GVTOL",
+          "Harrier"
+        ]
+      },
+      "why": "Matador is the Spanish AV-8S name; it does not apply to this RAF Harrier."
+    },
+    {
+      "id": 14483,
+      "expect": [
+        "Fury",
+        "K5673"
+      ],
+      "set": {
+        "aliases": [
+          "Fury replica",
+          "Fury"
+        ]
+      },
+      "why": "Sea Fury and Nimrod are different Hawker types."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

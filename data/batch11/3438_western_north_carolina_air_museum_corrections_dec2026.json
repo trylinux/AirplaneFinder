@@ -1,0 +1,75 @@
+{
+  "museum_id": 3438,
+  "aircraft_patches": [
+    {
+      "id": 25767,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "set": {
+        "variant": "D",
+        "tail_number": "N40313"
+      },
+      "why": "N40313, variant D, per the museum's own page."
+    },
+    {
+      "id": 25766,
+      "expect": [
+        "Type N",
+        null
+      ],
+      "set": {
+        "tail_number": "N189AT"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25770,
+      "expect": [
+        "Parasol",
+        null
+      ],
+      "set": {
+        "tail_number": "N47529"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25771,
+      "expect": [
+        "Robin",
+        null
+      ],
+      "set": {
+        "tail_number": "NC563N"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25775,
+      "expect": [
+        "J-5",
+        null
+      ],
+      "set": {
+        "tail_number": "NC38499"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 25786,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "tail_number": "N37835"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

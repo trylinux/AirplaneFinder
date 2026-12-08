@@ -1,0 +1,174 @@
+{
+  "museum_id": 2124,
+  "aircraft_patches": [
+    {
+      "id": 17444,
+      "expect": [
+        "L-39",
+        "12"
+      ],
+      "set": {
+        "tail_number": "139",
+        "construction_number": "ZD-731001",
+        "aliases": [
+          "L39",
+          "Albatros",
+          "Albatross",
+          "28+01"
+        ]
+      },
+      "why": "NVA 139, c/n ZD-731001, later Bw 28+01, per the museum's own page."
+    },
+    {
+      "id": 17445,
+      "expect": [
+        "An-2",
+        "D-FONB"
+      ],
+      "set": {
+        "construction_number": "1G180-41",
+        "aliases": [
+          "An2",
+          "Colt",
+          "799",
+          "An2TD",
+          "Kukuruznik",
+          "PZL An-2",
+          "Y-5",
+          "DDR-SKB",
+          "D-FOMB"
+        ]
+      },
+      "why": "c/n 1G180-41, presented as 799 ex DDR-SKB per the museum's own page."
+    },
+    {
+      "id": 17453,
+      "expect": [
+        "MiG-17",
+        "009"
+      ],
+      "set": {
+        "variant": null,
+        "tail_number": "402",
+        "construction_number": "54211959",
+        "aliases": [
+          "MiG17",
+          "Fresco",
+          "Chengdu F-5",
+          "Lim-5",
+          "Lim-6",
+          "S-104",
+          "Shenyang J-5",
+          "009"
+        ]
+      },
+      "why": "Plain MiG-17 (no afterburner) 402, c/n 54211959, gate-guard number 009, per the museum's own page."
+    },
+    {
+      "id": 17457,
+      "expect": [
+        "MiG-21",
+        "825"
+      ],
+      "set": {
+        "variant": "PF",
+        "construction_number": "0606",
+        "aliases": [
+          "MiG21",
+          "Fishbed",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B"
+        ]
+      },
+      "why": "MiG-21PF c/n 0606 per the museum's own page."
+    },
+    {
+      "id": 17458,
+      "expect": [
+        "MiG-23",
+        "20+10"
+      ],
+      "set": {
+        "construction_number": "0390324623",
+        "aliases": [
+          "MiG23",
+          "MiG23ML",
+          "Flogger",
+          "Flogger-B",
+          "Flogger-E",
+          "Flogger-H",
+          "Flogger-K",
+          "329",
+          "03-54"
+        ]
+      },
+      "why": "NVA 329, c/n 0390324623, per the museum's own page."
+    },
+    {
+      "id": 17459,
+      "expect": [
+        "Mi-8",
+        "93+86"
+      ],
+      "set": {
+        "construction_number": "10581",
+        "aliases": [
+          "Mi8",
+          "Mi8TB",
+          "Hip",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171",
+          "764"
+        ]
+      },
+      "why": "NVA 764, c/n 10581, per the museum's own page."
+    },
+    {
+      "id": 17465,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "set": {
+        "tail_number": "91"
+      },
+      "why": "Yellow 91 (red 07 as a monument) per the museum's own page."
+    },
+    {
+      "id": 17467,
+      "expect": [
+        "Z-37",
+        "D-ESLW"
+      ],
+      "set": {
+        "manufacturer": "Let"
+      },
+      "why": "Built by Let per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 17445,
+      "expect": [
+        "An-2",
+        "D-FONB"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Wings and tail still to be restored per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

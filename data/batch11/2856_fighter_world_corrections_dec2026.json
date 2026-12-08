@@ -1,0 +1,56 @@
+{
+  "museum_id": 2856,
+  "aircraft_patches": [
+    {
+      "id": 21881,
+      "expect": [
+        "CT-4",
+        null
+      ],
+      "set": {
+        "tail_number": "VH-YCA",
+        "aliases": [
+          "CT4",
+          "CT4B",
+          "Airtrainer",
+          "ZK-FXJ"
+        ]
+      },
+      "why": "VH-YCA ex ZK-FXJ per the museum's own page."
+    },
+    {
+      "id": 21872,
+      "expect": [
+        "F/A-18",
+        "A21-23"
+      ],
+      "set": {
+        "tail_number": "A21-023"
+      },
+      "why": "Written A21-023 per the museum's own page."
+    },
+    {
+      "id": 21880,
+      "expect": [
+        "A75N1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Stearman",
+          "Kaydet",
+          "PT-17",
+          "PT17",
+          "Model 75",
+          "Stearman Kaydet",
+          "StearmanKaydet",
+          "replica"
+        ]
+      },
+      "why": "About 1/3-scale replica per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,85 @@
+{
+  "museum_id": 3733,
+  "aircraft_patches": [
+    {
+      "id": 26866,
+      "expect": [
+        "F6F",
+        null
+      ],
+      "set": {
+        "tail_number": "72534"
+      },
+      "why": "BuNo 72534 per the museum's own page."
+    },
+    {
+      "id": 26867,
+      "expect": [
+        "SB2C",
+        null
+      ],
+      "set": {
+        "tail_number": "83393"
+      },
+      "why": "BuNo 83393 per the museum's own page."
+    },
+    {
+      "id": 26868,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "set": {
+        "tail_number": "3858",
+        "aliases": [
+          "Zeke",
+          "Hamp",
+          "Rei-sen",
+          "Reisen",
+          "Rufe",
+          "Zero",
+          "Zero-sen",
+          "N553TT"
+        ]
+      },
+      "why": "Serial 3858, N553TT, per the museum's own page."
+    },
+    {
+      "id": 26869,
+      "expect": [
+        "P-39",
+        null
+      ],
+      "set": {
+        "tail_number": "41-6951",
+        "aircraft_name": "Erminie"
+      },
+      "why": "41-6951 'Erminie' per the museum's own page."
+    },
+    {
+      "id": 26859,
+      "expect": [
+        "SNJ",
+        "27234"
+      ],
+      "set": {
+        "aircraft_name": "Bundle Buggy"
+      },
+      "why": "'Bundle Buggy' per the museum's own page."
+    },
+    {
+      "id": 26863,
+      "expect": [
+        "PT-26",
+        "FH950"
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "PT-26A per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

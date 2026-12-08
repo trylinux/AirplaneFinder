@@ -1,0 +1,79 @@
+{
+  "museum_id": 2006,
+  "aircraft_patches": [
+    {
+      "id": 14303,
+      "expect": [
+        "Bf 109",
+        "3579"
+      ],
+      "set": {
+        "variant": "E-4",
+        "aliases": [
+          "Bf109",
+          "Me 109",
+          "G-CIPB",
+          "White 14",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek",
+          "E-1",
+          "CF-EML"
+        ]
+      },
+      "why": "Built 1939 as an E-1, upgraded to E-4 in 1940, per the museum's own page."
+    },
+    {
+      "id": 14302,
+      "expect": [
+        "Harvard",
+        "3064"
+      ],
+      "set": {
+        "manufacturer": "Noorduyn",
+        "variant": "II"
+      },
+      "why": "Noorduyn-built Harvard II (RCAF 3064), painted as Harvard IIB FE788, per the museum's own page."
+    },
+    {
+      "id": 14317,
+      "expect": [
+        "Spitfire",
+        "ML295"
+      ],
+      "set": {
+        "variant": "T.9"
+      },
+      "why": "Two-seat T.9 conversion of a Mk IX per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14324,
+      "expect": [
+        "Spitfire",
+        "TE356"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://flyaspitfire.com/aircraft/1945-spitfire-xvi-te356/)."
+    },
+    {
+      "aircraft_id": 14325,
+      "expect": [
+        "Spitfire",
+        "X4276"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed by the Spitfire Company as awaiting/undergoing restoration, per the museum's own site."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

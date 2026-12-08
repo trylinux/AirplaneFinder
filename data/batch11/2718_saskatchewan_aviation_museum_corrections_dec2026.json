@@ -1,0 +1,52 @@
+{
+  "museum_id": 2718,
+  "aircraft_patches": [
+    {
+      "id": 21395,
+      "expect": [
+        "C-47",
+        "C-FCQT"
+      ],
+      "set": {
+        "aliases": [
+          "C47",
+          "C-47A",
+          "Dakota",
+          "DC-3",
+          "C47A",
+          "DC3",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "Lynda Jean",
+          "VH-AFA",
+          "42-23951"
+        ]
+      },
+      "why": "'Lynda Jean', ex RAAF/Qantas VH-AFA, 42-23951, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21395,
+      "expect": [
+        "C-47",
+        "C-FCQT"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://saskaviation.ca/1943-douglas-c-47a-35-dl-dakota-lynda-jean-c-fcqt-a-storied-icon-o)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

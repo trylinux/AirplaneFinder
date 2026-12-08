@@ -1,0 +1,22 @@
+{
+  "museum_id": 4445,
+  "source_date": "2026-12",
+  "note": "Tokorozawa: DB-internal fix only; museum closed until May 2027, nothing verified.",
+  "aircraft_patches": [
+    {
+      "id": 29597,
+      "museum_id": 4445,
+      "expect": [
+        "Ki-11",
+        "c/n 237"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'c/n 237' is the construction number (already in that field), not a tail number."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,91 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 11 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 17450,
+      "expect": [
+        "Z-37",
+        "DM-SLW"
+      ],
+      "museum_id": 2124,
+      "why": "Same airframe as 17467 (Z-37A c/n 15-12): IVLN shows it as D-ESLW, ex DM-SLW/DDR-SLW; DM-SLW was its first registration."
+    },
+    {
+      "id": 38382,
+      "expect": [
+        "Shackleton",
+        "1720"
+      ],
+      "museum_id": 692,
+      "why": "Shackleton 1720 was scrapped at Ysterplaat on 13 March 2013 per the SAAF Museum friends' airframe-history e-book (rev. Oct 2026)."
+    },
+    {
+      "id": 38384,
+      "expect": [
+        "CL-13",
+        "372"
+      ],
+      "museum_id": 692,
+      "why": "Duplicate of 38258: both are Canadair Sabre Mk 6 serial 372 (c/n 1481) at Ysterplaat."
+    },
+    {
+      "id": 38387,
+      "expect": [
+        "AT-6",
+        "7293"
+      ],
+      "museum_id": 692,
+      "why": "Duplicate of 38263: both carry Harvard serial 7293 at Ysterplaat (Harvard IIA = AT-6C)."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 17467,
+      "museum_id": 2124,
+      "expect": [
+        "Z-37",
+        "D-ESLW"
+      ],
+      "set": {
+        "aliases": [
+          "Z37",
+          "Cmelak",
+          "Agro Turbo",
+          "AgroTurbo",
+          "Z-37 Cmelak",
+          "Čmelák",
+          "DM-SLW",
+          "DDR-SLW"
+        ]
+      },
+      "requires_delete": 17450,
+      "why": "Survivor takes the earlier registrations."
+    },
+    {
+      "id": 38258,
+      "museum_id": 692,
+      "expect": [
+        "Sabre",
+        "372"
+      ],
+      "set": {
+        "aliases": [
+          "Sabre Mk.6",
+          "CL-13B",
+          "F-86",
+          "CL13B",
+          "F86",
+          "Sabre",
+          "601",
+          "1481"
+        ]
+      },
+      "requires_delete": 38384,
+      "why": "Survivor takes the duplicate's identifiers."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

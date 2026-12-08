@@ -1,0 +1,83 @@
+{
+  "museum_id": 2716,
+  "aircraft_patches": [
+    {
+      "id": 20797,
+      "expect": [
+        "16",
+        null
+      ],
+      "set": {
+        "variant": "16R",
+        "tail_number": "238",
+        "aliases": [
+          "Finch",
+          "Fleet Finch",
+          "Fleet 16",
+          "FleetFinch",
+          "C-GTOB",
+          "Finch I"
+        ]
+      },
+      "why": "Finch I (Model 16R), c/n 238, C-GTOB per the museum's own page; the 16B is the museum's second Finch."
+    },
+    {
+      "id": 20792,
+      "expect": [
+        "DH.82",
+        null
+      ],
+      "set": {
+        "tail_number": "DE465",
+        "construction_number": "85461",
+        "aliases": [
+          "DH82A",
+          "Tiger Moth",
+          "DH.82A",
+          "Jackaroo",
+          "TigerMoth",
+          "C-FJNF",
+          "G-ANOS"
+        ]
+      },
+      "why": "RAF DE465, c/n 85461, C-FJNF ex G-ANOS, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20811,
+      "expect": [
+        "T-50",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://airmuseum.ca/collections/our-aircraft/cessna-crane/)."
+    },
+    {
+      "aircraft_id": 20813,
+      "expect": [
+        "NA-64",
+        "3390"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Listed only among disassembled aircraft in storage per the museum's own page."
+    },
+    {
+      "aircraft_id": 20815,
+      "expect": [
+        "Lysander",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Listed only among disassembled aircraft in storage; no restoration stated per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

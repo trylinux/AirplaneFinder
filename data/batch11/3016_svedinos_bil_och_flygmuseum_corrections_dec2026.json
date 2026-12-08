@@ -1,0 +1,28 @@
+{
+  "museum_id": 3016,
+  "aircraft_patches": [
+    {
+      "id": 23082,
+      "expect": [
+        "J 35",
+        "35576"
+      ],
+      "set": {
+        "variant": "J",
+        "aliases": [
+          "Draken",
+          "Saab 35",
+          "Saab35",
+          "J35",
+          "J35F",
+          "J35-F",
+          "J35J"
+        ]
+      },
+      "why": "The museum lists its Draken as a 1969 J 35J."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

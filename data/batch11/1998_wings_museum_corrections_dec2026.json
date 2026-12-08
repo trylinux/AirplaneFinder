@@ -1,0 +1,40 @@
+{
+  "museum_id": 1998,
+  "aircraft_patches": [
+    {
+      "id": 16454,
+      "expect": [
+        "TB-25",
+        "44-30861"
+      ],
+      "set": {
+        "construction_number": "108-34136",
+        "aliases": [
+          "TB25",
+          "TB25J",
+          "B-25",
+          "B25",
+          "Mitchell",
+          "G-BKXW",
+          "TB-25N"
+        ]
+      },
+      "why": "NAA c/n 108-34136, G-BKXW, converted TB-25N, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16467,
+      "expect": [
+        "SB2C",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed as a long-term restoration (cockpit) per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

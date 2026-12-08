@@ -1,0 +1,33 @@
+{
+  "museum_id": 1889,
+  "aircraft_patches": [
+    {
+      "id": 14436,
+      "expect": [
+        "Yak-52",
+        "899907"
+      ],
+      "set": {
+        "tail_number": "G-TYAK",
+        "construction_number": "899907",
+        "aircraft_name": "Betsy"
+      },
+      "why": "G-TYAK, c/n 899907, 'Betsy', per the museum's 2 Dec 2026 post; the tail field held the c/n."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14436,
+      "expect": [
+        "Yak-52",
+        "899907"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.realaero.com/2026/12/02/a-yak-called-betsy/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}
