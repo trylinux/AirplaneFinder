@@ -1,0 +1,260 @@
+{
+  "museum_id": 270,
+  "aircraft_patches": [
+    {
+      "id": 15543,
+      "expect": [
+        "Vulcan",
+        "XM597"
+      ],
+      "set": {
+        "variant": "B.2A"
+      },
+      "why": "Vulcan B.2A per the museum's own page."
+    },
+    {
+      "id": 15553,
+      "expect": [
+        "Twin Pioneer",
+        "G-BBVF"
+      ],
+      "set": {
+        "variant": "3"
+      },
+      "why": "Twin Pioneer Series 3 per the museum's own page."
+    },
+    {
+      "id": 15578,
+      "expect": [
+        "Harrier",
+        "XV277"
+      ],
+      "set": {
+        "variant": "DB.3",
+        "aliases": [
+          "Harrier GR1",
+          "P.1127",
+          "Kestrel",
+          "Harrier",
+          "Matador",
+          "GR.1"
+        ]
+      },
+      "why": "Harrier DB.3 per the museum's own page."
+    },
+    {
+      "id": 15581,
+      "expect": [
+        "Jaguar",
+        "XZ119"
+      ],
+      "set": {
+        "variant": "GR.1A"
+      },
+      "why": "Jaguar GR1A per the museum's own page."
+    },
+    {
+      "id": 15593,
+      "expect": [
+        "T.21",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-SHK"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 15594,
+      "expect": [
+        "Gull",
+        null
+      ],
+      "set": {
+        "tail_number": "G-ALPA"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15544,
+      "expect": [
+        "Nimrod",
+        "XV241"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15566,
+      "expect": [
+        "Goldwing",
+        "G-MBPM"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15568,
+      "expect": [
+        "Beaufighter",
+        "RD220"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15571,
+      "expect": [
+        "Provost",
+        "WV493"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15585,
+      "expect": [
+        "Skeeter",
+        "XL762"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15589,
+      "expect": [
+        "18A",
+        "G-BVWK"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15590,
+      "expect": [
+        "CG-4A",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15591,
+      "expect": [
+        "T.8",
+        "TS291"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15593,
+      "expect": [
+        "T.21",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15599,
+      "expect": [
+        "18/50",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15601,
+      "expect": [
+        "77",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    },
+    {
+      "aircraft_id": 15602,
+      "expect": [
+        "2M",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location)."
+    }
+  ],
+  "relinks": [
+    {
+      "aircraft_id": 15557,
+      "from_museum_id": 270,
+      "to_museum_id": 1875,
+      "expect": [
+        "Tiger Moth",
+        "G-AOEL"
+      ],
+      "display_status": "on_display",
+      "why": "National Museums Scotland places it in the National Museum of Scotland, Edinburgh."
+    },
+    {
+      "aircraft_id": 15587,
+      "from_museum_id": 270,
+      "to_museum_id": 1875,
+      "expect": [
+        "Gyroplane",
+        "G-ACVA"
+      ],
+      "display_status": "on_display",
+      "why": "National Museums Scotland places it in the National Museum of Scotland, Edinburgh."
+    },
+    {
+      "aircraft_id": 15594,
+      "from_museum_id": 270,
+      "to_museum_id": 1875,
+      "expect": [
+        "Gull",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "National Museums Scotland places it in the National Museum of Scotland, Edinburgh."
+    },
+    {
+      "aircraft_id": 15598,
+      "from_museum_id": 270,
+      "to_museum_id": 1875,
+      "expect": [
+        "Hawk",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "National Museums Scotland places it in the National Museum of Scotland, Edinburgh."
+    }
+  ],
+  "deletes": []
+}

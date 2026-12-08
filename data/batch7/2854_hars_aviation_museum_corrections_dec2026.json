@@ -1,0 +1,64 @@
+{
+  "museum_id": 2854,
+  "aircraft_patches": [
+    {
+      "id": 21969,
+      "expect": [
+        "F.VIIa",
+        null
+      ],
+      "set": {
+        "tail_number": "VH-USU"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21965,
+      "expect": [
+        "C-54",
+        "VH-EAY"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://hars.org.au/display/douglas-dc-4/)."
+    },
+    {
+      "aircraft_id": 21974,
+      "expect": [
+        "S-2",
+        "N12-153600"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://hars.org.au/display/grumman-s-2g-tracker/)."
+    },
+    {
+      "aircraft_id": 21976,
+      "expect": [
+        "S-2",
+        "N12-152333"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://hars.org.au/display/grumman-s-2g-tracker/)."
+    },
+    {
+      "aircraft_id": 21988,
+      "expect": [
+        "Twin Pioneer",
+        "VH-SYS"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://hars.org.au/display/scottish-aviation-twin-pioneer/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

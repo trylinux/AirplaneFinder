@@ -1,0 +1,162 @@
+# Website verification, batch 7 (45 museums) — Dec 2026
+
+Files for 39 museums: `data/batch7/<id>_<name>_corrections_dec2026.json` and `_descriptions_dec2026.json`.
+Apply the corrections first, then the descriptions. Use `--delete` for the relinks:
+- National Museum of Flight → National Museum of Scotland: 4 aircraft.
+- Deutsches Museum → Flugwerft: the original Lilienthal glider.
+
+Policy as in batch 6:
+- Only changes the museum's own pages support at high confidence.
+- A serial fill is refused when another record of the same type already holds that serial.
+- Serials read off photos, and sites checked only through secondary sources, give flags, not changes.
+
+## Not checkable or no files
+- **HARM St. Louis (352):** site blocked. The site says 49 aircraft; the DB has 66.
+- **Istanbul (2659):** CAPTCHA.
+- **Patriot Park (1317), Hellenic AF Museum (4771), Dirgantara Mandala (447):** type-level evidence only.
+- **Luhansk (5089):** not attempted; the museum has no website.
+
+## Duplicates and bad seed records (for the combined delete review)
+- **Schleissheim:**
+  - 68 Bf 109 G is bogus. The real airframe is Deutsches Museum 16694, W.Nr 790 (the DB has 2804).
+  - Ka 6 D-9099: 16719 (Deutsches Museum) duplicates 17777 (Schleissheim).
+  - Ar 66: 16731 duplicates 17830.
+- **Deutsches Museum:**
+  - 16709 "UH-1D" mixes the UH-1D with the S-55 (55-4458).
+  - 16732 "Do J Wal" has a hang-glider description.
+- **Bückeburg:**
+  - 16657 Mi-24 is not held (An-2/Mi-2 import bug) and likely duplicates Mi-2 16656.
+  - 16667 duplicates the Fa 330 (16640).
+  - UH-1D 70+51 is not listed.
+  - Third Alouette II.
+- **Finnish Aviation Museum:** Saab 35A 23600 (Finland flew no 35A); Tuisku TU-169 23640 (the museum says TU-178 is the only survivor); UTU OH-368.
+- **Cottbus:** MiG-21MF 584 (the number belongs to MiG-23MF 17016); MiG-23UB 104 = 20+62 (17018).
+- **Pflumm:** An-2T "2613" may be the import bug.
+- **Wasserkuppe:** Kranich II pair 16786/16842; Minimoa pair 16795/16814.
+- **Hiller:** a second Rotorcycle is missing, and the Del Mar pair needs checking.
+- **Air Zoo, Speyer, SAAF, RMAF, Evergreen:** see the earlier batch docs.
+- **Palm Springs:** three J-3 Cubs where the museum lists one.
+- **Mid America:**
+  - Five T-34C-1s are not on the site.
+  - The Travel Air (7118) and Staggerwing (7134) records are the wrong airframes.
+- **Cradle:** F-14A 160899; Piper cockpit N92972 (Skyranger's registration).
+- **Danmarks Flymuseum:** Draken 23336/23337.
+- **Aviodrome:** S-51/WS-51 pair; F-104G pair.
+- **Hellenic AF Museum:** 4 Sabres vs 3; 6 Starfighters vs 4.
+- **Sintra:** 2 F-86, 3 T-37 and 2 C-47 vs one each; serial 111 on two records.
+- **Australian Gliding Museum:** H 17 pair; Bocian pair.
+- **Valiant Air Command:** F-11 pair.
+- **Oreshkovo:** L-39C pair.
+- **MEAC Montélimar:** MS.733; F-8A 149210.
+- **Wernigerode:** Ae-45 18100 = 18069; Lim-2 18108 = 18115; 18122 is built into 18121.
+- **Gardermoen:** CF-104 818/886 vs the museum's 801.
+
+## Identity and serial flags (not applied)
+- **Palm Springs:**
+  - A-6E 154162 (206): the museum lists an A-6 on loan with no BuNo; moving it from March Field still needs that serial.
+  - P-51 "Bunny" 44-74908.
+  - F-16N.
+  - B-17 "Miss Angela".
+- **Cuatro Vientos:**
+  - Breguet 19 records 30696/30697 have their variants swapped.
+  - HA-1112 C.4J-10.
+  - Cierva C.30 is a replica.
+  - T-6D.
+- **Argentina:**
+  - Canberra B-109 is ex-WH875.
+  - Mirage C-712 arrived in 1992.
+  - Fleet 16B.
+  - MiG-15UTI is a CS-102.
+  - Fairchild 82D ex-152.
+- **NMF East Fortune:**
+  - Buccaneer XT228.
+  - "MiG-15UTI 309" is an SBLim-2 forward fuselage, serial 3309.
+  - Six records are sections only.
+- **Wernigerode:**
+  - Sabre JB+112 and T-33 95+20 (both carry false marks).
+  - G.91 R/3 and R/4 are swapped.
+  - About 8 variants (Hunter F.4, Mirage IIIRS, Do 28 D-1, Vampire T.11, Jet Provost T.5 and others).
+- **Pflumm:**
+  - Sabre BB+239.
+  - MiG-21 1225.
+  - Sea Hawk VB+136.
+  - Do 27s.
+  - OV-10B probably gone.
+- **Finnish AF Museum:** Saab 35FS; Gourdou B.3; Tiira is a homebuilt; Brewster on loan from NNAM.
+- **Shuttleworth:**
+  - G-HURI is confirmed at Shuttleworth (privately owned by HAC), second marking P9254.
+  - Comet G-ACSS K5084 is under restoration after a 2026 incident.
+  - Dove reproduction.
+- **Kakamigahara:** YS-11A-500R; the Curiosity description is wrong (Expo 2005).
+- **Kyiv:** bort numbers from photos.
+- **Hiller:** "VZ-1" 3181 is the Model 1031 Flying Platform (ONR).
+- **Cradle:**
+  - Spirit of St. Louis is an original 1928 Ryan sister ship.
+  - "T-46A" is the 62%-scale demonstrator.
+  - CM-002 is a flight test capsule (A-004).
+- **Norway (Bodø):**
+  - "PT-26B 261" is PT-19A 163.
+  - Harvard T-6J 52-8570.
+  - Tiger Moth c/n 88210.
+  - Gladiator HE-G.
+  - Safir airworthy as LN-LMU.
+  - Ju 52 is a composite replica.
+- **HARS:**
+  - Morava VH-EMV.
+  - Turana #22.
+  - Catalina is ex-USN (A24-362 is paint).
+  - Auster is a civil aircraft (A11-300 is paint).
+- **Yorkshire:**
+  - Dakota KN353 / G-AMYJ.
+  - Argus Mk II.
+  - Hurricane IIc replica.
+  - 10 replicas not flagged.
+- **Danmarks Flymuseum:** F-100D G-183; Meteor B-499; Firefly 629; KZ II Kupé; HT-1 is a light twin.
+- **Aviodrome:**
+  - DC-2 and C-54 are paint schemes.
+  - DH.9 is a replica.
+  - F.VIIa single-engine.
+- **Australian National Aviation Museum:**
+  - Beaufort Mk V.
+  - Lincoln 2 (museum pages conflict).
+  - Viscount 816.
+  - HM.293 Flea.
+  - 5 partial airframes.
+- **Australian Gliding Museum:** Ka-8 VH-GMA, Ka-2 VH-GHO, Wallaby VH-GLL; VH-GAQ was reissued.
+- **Gardermoen:**
+  - B.E.2e A1380.
+  - C-47 c/n 13479.
+  - H-19 HA-D.
+- **White Sands:** Hermes II is really the Hermes A-1.
+- **Combat Air Museum:**
+  - F3D-2T2.
+  - MiG-21PF 4315.
+  - JN-4D R101 vs N101JN.
+- **Ulster:**
+  - Lynx AH.7.
+  - Wildcat FM-1.
+  - Tucano is a fuselage.
+- **Valiant Air Command:**
+  - A-7 BuNo 154632 vs 153135 (unresolved).
+  - B-25 44-86697.
+
+## Top-up candidates (not added)
+- **San Diego:** about 35 aircraft at Gillespie Field annex.
+- **Danmarks Flymuseum:** 26.
+- **Cuatro Vientos:** 24.
+- **Australian National Aviation Museum:** 17.
+- **Norway:** 14.
+- **Wernigerode:** 13.
+- **White Sands:** 13.
+- **Wasserkuppe:** 12.
+- **Finnish Aviation Museum:** 10.
+- **Ulster:** 10.
+- **Aviodrome:** 9.
+- **Hiller:** 8.
+- **Cradle:** 8.
+- **Australian Gliding Museum:** 8.
+- **Pflumm:** 8.
+- **Kakamigahara:** 4.
+- **Mid America:** 4.
+- **Deutsches Museum:** 4.
+- **Others:** under 4 each.

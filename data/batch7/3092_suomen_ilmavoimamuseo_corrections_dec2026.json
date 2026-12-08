@@ -1,0 +1,30 @@
+{
+  "museum_id": 3092,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23658,
+      "expect": [
+        "Bf 109",
+        "MT-507"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://ilmavoimamuseo.fi/museoesineet/messerschmitt-bf-109-g-6-mt-507/)."
+    },
+    {
+      "aircraft_id": 23679,
+      "expect": [
+        "DH.60",
+        "OH-EJA"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://ilmavoimamuseo.fi/museoesineet/de-havilland-d-h-60-moth-oh-eja/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

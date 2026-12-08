@@ -1,0 +1,30 @@
+{
+  "museum_id": 3041,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23252,
+      "expect": [
+        "Bf 109",
+        "14649"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.luftfartsmuseum.no/militaere-fly/messerschmitt-bf-109-gul-3)."
+    },
+    {
+      "aircraft_id": 23281,
+      "expect": [
+        "UC-64",
+        "LN-PAB"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.luftfartsmuseum.no/sivile-fly/noorduyn-norseman)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

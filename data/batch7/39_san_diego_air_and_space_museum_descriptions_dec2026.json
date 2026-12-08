@@ -1,0 +1,530 @@
+{
+  "_note": "Descriptions for San Diego Air and Space Museum (museum id 39), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 39,
+  "source_slug": "museum-39",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 98,
+      "expect": [
+        "Apollo 9 Command Module",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/apollo-9-command-module",
+      "description": "Flown Apollo 9 command module 'Gumdrop' (March 1969 lunar module test mission), moved from the Michigan Space and Science Center in 2004 and shown in the Rotunda on loan from the Smithsonian NASM."
+    },
+    {
+      "id": 100,
+      "expect": [
+        "A-12",
+        "60-6933"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/lockheed-a-12-blackbird",
+      "description": "The tenth A-12 built; flew CIA operational missions over Southeast Asia before retirement in 1969 and storage at Palmdale. Restored by museum and Convair volunteers and mounted outside the museum in 1991."
+    },
+    {
+      "id": 101,
+      "expect": [
+        "YF2Y-1",
+        "135763"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/convair-yf2y-1-sea-dart",
+      "description": "Third Sea Dart produced, first flown 4 March 1955. Donated by Convair in 1963, it sat on Convair's lot for two decades before restoration and pedestal mounting outside the Ford Building in June 1984."
+    },
+    {
+      "id": 102,
+      "expect": [
+        "A-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/curtiss-a-1-triad",
+      "description": "Reproduction built at Montgomery Field by Henry Wheeler and volunteers over three years; it flew off San Diego Bay in January 1984 before being donated and hung in the Rotunda. It replaced an earlier A-1 lost in the 1978 fire."
+    },
+    {
+      "id": 103,
+      "expect": [
+        "MQ-1",
+        "0018"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/general-atomics-rq-1k-predator",
+      "description": "The eighteenth Predator built, first flown 24 October 1997, and deployed over the former Yugoslavia in 1999-2000. On loan from the National Museum of the USAF."
+    },
+    {
+      "id": 2185,
+      "expect": [
+        "PBY",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/consolidated-pby-5a-catalina",
+      "description": "Built in San Diego and delivered to the Navy on 31 Dec 1943 as the 1,985th Catalina; patrolled from Johnston Island, then served the Coast Guard to 1956. Later appeared in 'The Devil at Four O'Clock', was donated in 1986 and craned into the Pavilion of Flight in 1988."
+    },
+    {
+      "id": 2186,
+      "expect": [
+        "B-1",
+        "329"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/curtiss-b-1-robin",
+      "description": "Serial 329, built 1929 and restored 1969-72 by Jack Lysdale; acquired from Johan Larsen in 1978. Listed on the Gillespie Field annex aircraft map, not on the Balboa Park map."
+    },
+    {
+      "id": 2187,
+      "expect": [
+        "SBD",
+        "06900"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/douglas-sbd-4-dauntless",
+      "description": "BuNo 06900 sank in Lake Michigan on 26 June 1943 after an engine failure while training from USS Sable; recovered in 1993 and loaned by NMNA in 1994. Four-year volunteer restoration in VB-16 (USS Lexington, 1943) markings."
+    },
+    {
+      "id": 2188,
+      "expect": [
+        "5-AT",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/ford-trimotor-5-at",
+      "description": "The eleventh 5-AT built, first owned by Pan American in 1928, then flown by Cubana, TACA, a Dominican operator and a Mexican mining company. Donated by Scenic Airlines in 1983 and restored over ~15 years to 1928 Pan Am configuration."
+    },
+    {
+      "id": 2190,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/mercury-spacecraft-mock-up",
+      "description": "Full-size model representing Wally Schirra's Sigma 7, the third US orbital Mercury flight (Oct 1962)."
+    },
+    {
+      "id": 2191,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/mikoyan-gurevich-mig-17",
+      "description": "Believed Polish-built, retired by Egypt around 1980 and bought by the museum in 1986; restored at Gillespie Field and posed in a dogfight with the F-4 in the Pavilion of Flight."
+    },
+    {
+      "id": 2192,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/mcdonnell-douglas-f-4j-s-phantom-ii",
+      "description": "Navy/Marine Phantom retired in 1988 and prepared at NADEP North Island; painted as it appeared with VF-96 in 1972, honoring the Cunningham/Driscoll MiG kills credited to this airframe. Installed in the courtyard (now Pavilion of Flight) in 1990."
+    },
+    {
+      "id": 2193,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/bell-ah-1e-cobra-helicopter",
+      "description": "Built 1977, delivered to the Army in 1978, served in Grenada (1983) and with the 7th Light Infantry Division at Fort Ord; donated by the Army in 1993."
+    },
+    {
+      "id": 2194,
+      "expect": [
+        "A-4",
+        "142905"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/douglas-a-4b-skyhawk",
+      "description": "BuNo 142905 flew with VA-15 in the early 1960s; on indefinite loan from the US Navy."
+    },
+    {
+      "id": 2195,
+      "expect": [
+        "F/A-18",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/f-a-18-a-hornet-blue-angel-1",
+      "description": "Ex-Blue Angels Hornet repainted by Boeing and Leading Edge, arriving Feb 2009 with Cdr Greg McWherter's name; on loan from NMNA in the Modern Jet & Space Age Gallery."
+    },
+    {
+      "id": 2197,
+      "expect": [
+        "P-26",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/boeing-p-26-peashooter-reproduction",
+      "description": "Volunteer-built reproduction whose construction spanned more than 11 years."
+    },
+    {
+      "id": 2198,
+      "expect": [
+        "229",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/horton-229-v3-mock-up",
+      "description": "Full-size model built by Northrop Grumman for the National Geographic documentary 'Hitler's Stealth Fighter' and radar-tested in the Mojave; hangs in the WWII Gallery."
+    },
+    {
+      "id": 2199,
+      "expect": [
+        "N2S",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/newsletters/article/featured-artifact-stearman-kaydet",
+      "description": "Built by Boeing-Stearman at Wichita in 1943, painted in Navy yellow and blue, and said to have been flown by Greg 'Pappy' Boyington; bought flyable from William Rennie in 1979."
+    },
+    {
+      "id": 2204,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/mitsubishi-a6m7-zero-sen",
+      "description": "Built 1945 and assigned to the Yokosuka Air Group; shipped to the US aboard USS Wasp, later NASM-owned and loaned to San Diego in 1981 in boxes. Volunteers spent 12,000+ hours restoring it; displayed since 1984."
+    },
+    {
+      "id": 2205,
+      "expect": [
+        "F6F",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/grumman-f6f-3-hellcat",
+      "description": "Never saw combat; served as the first variable-stability test aircraft at Patuxent River and Moffett Field. Presented to the museum in 1979 and shown in USS Yorktown (CV-10) markings."
+    },
+    {
+      "id": 2206,
+      "expect": [
+        "F4F",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/grumman-f4f-4-wildcat",
+      "description": "Crashed into Lake Michigan from USS Wolverine on 23 Nov 1942, recovered 1995 and restored by volunteers in VMF-223 markings; on loan from NMNA."
+    },
+    {
+      "id": 2208,
+      "expect": [
+        "PT-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/consolidated-pt-1-trusty",
+      "description": "Served the Army Air Corps 1928-32 at several fields including Rockwell Field; donated by Atlas Hotels and one of only two complete PT-1s known."
+    },
+    {
+      "id": 2209,
+      "expect": [
+        "C-3",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/aeronca-c-3-collegian",
+      "description": "Donated in 1983 by Jim and Gwen Dewey of Santa Paula, California."
+    },
+    {
+      "id": 2210,
+      "expect": [
+        "Model 2",
+        "C600M"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/fleet-model-2",
+      "description": "Built 1929 in Buffalo; finished blue and yellow with registration C600M on wings and rudder. Donated in 1978 by Preston 'Sandy' Fleet, son of Reuben Fleet."
+    },
+    {
+      "id": 2211,
+      "expect": [
+        "M-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/ryan-m-1-replica",
+      "description": "Replica built in 1979 by volunteers led by Harold Hawkins after the 1978 fire destroyed an earlier one; never certified, so it carries no serial or registration."
+    },
+    {
+      "id": 2212,
+      "expect": [
+        "Vega",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/lockheed-vega-5b-mock-up-from-movie-amelia",
+      "description": "Full-scale prop built for the film 'Amelia' and donated by Avalon Pictures in 2010."
+    },
+    {
+      "id": 2213,
+      "expect": [
+        "SP-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/bowlus-sp-1-reproduction",
+      "description": "Scratch-built by museum volunteers starting in 1988, replicating the Albatross Bowlus flew to an American soaring record in 1929."
+    },
+    {
+      "id": 2214,
+      "expect": [
+        "STA",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/ryan-sta",
+      "description": "Bought by T. Claude Ryan in 1979 to help rebuild the collection after the 1978 fire; formally donated by his estate in 1982."
+    },
+    {
+      "id": 2215,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/piper-j-3-cub",
+      "description": "1939 J-3C-65 donated airworthy in 1978 by Ed Norris with 3,008 airframe hours."
+    },
+    {
+      "id": 2216,
+      "expect": [
+        "S-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/pitts-special",
+      "description": "180 hp symmetrical-airfoil S-1S, purchased by the museum in 1980."
+    },
+    {
+      "id": 2217,
+      "expect": [
+        "B-5",
+        "NC731M"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/ryan-b-5-brougham",
+      "description": "Original 1931 Brougham painted to represent sister ship 'Ecuador' flown by Theodore Gildred Sr. to Quito; restored in 1980 and donated by South Shore Bank."
+    },
+    {
+      "id": 2218,
+      "expect": [
+        "R44",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/robinson-r44-helicopter",
+      "description": "Donated after a minor 2008 mishap at Montgomery Field and restored by Gillespie volunteers; visitors may sit in it."
+    },
+    {
+      "id": 2219,
+      "expect": [
+        "Dr.I",
+        "477/18"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/fokker-dr-I-reproduction",
+      "description": "Flyable reproduction powered by a rare 120 hp Le Rhone rotary, finished as Richthofen's Dr.I 477/18."
+    },
+    {
+      "id": 2220,
+      "expect": [
+        "D.Va",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/albatros-d-va-reproduction",
+      "description": "Built by Jim and Zona Appleby of Antique Aero and bought in 1980; Hall-Scott L-6 powered, in Joachim von Hippel's Jasta 5 markings."
+    },
+    {
+      "id": 2221,
+      "expect": [
+        "E III",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/fokker-e-iii-eindecker-reproduction",
+      "description": "Flyable reproduction built by volunteers led by Bob Greenaway from 1992, unveiled August 1997, replacing an E.III lost in the 1978 fire."
+    },
+    {
+      "id": 2222,
+      "expect": [
+        "VII",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/spad-vii",
+      "description": "Built in Norwich, England, in 1917; bought at auction from Wings and Wheels in 1981 and restored from 1990 with the Applebys and Gillespie volunteers, revealing wartime graffiti under the wing."
+    },
+    {
+      "id": 2223,
+      "expect": [
+        "28",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/nieuport-28",
+      "description": "Restoration by George Hunt of an ex-Mantz/Tallman film aircraft (used in 'The Dawn Patrol'); bought 1979 and marked for 94th Aero Squadron CO Ken Marr."
+    },
+    {
+      "id": 2224,
+      "expect": [
+        "11",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/nieuport-11",
+      "description": "Reproduction built in 1962 by Walter Addems and Joseph Pfiefer at Porterville; Addems flew it 600+ hours before donating it in 1982."
+    },
+    {
+      "id": 2225,
+      "expect": [
+        "Ornithopter",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/leonardo-da-vinci-ornithopter-mock-up",
+      "description": "Model built by John Lichtenburg from one of Leonardo's ornithopter designs."
+    },
+    {
+      "id": 2226,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/cayley-glider-reproduction",
+      "description": "Built by Cdr James Sproule from Cayley's 1849-53 drawings and flown at Brompton Dale; donated 1994."
+    },
+    {
+      "id": 2227,
+      "expect": [
+        "No. 11",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/lilienthal-glider-reproduction",
+      "description": "Reproduction of Lilienthal's 1896 glider #11 by John Litchenburg from the original drawings."
+    },
+    {
+      "id": 2228,
+      "expect": [
+        "Evergreen",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/montgomery-evergreen-glider",
+      "description": "Restored using many original parts with Security Pacific Bank sponsorship; shown in the early-flight area."
+    },
+    {
+      "id": 2229,
+      "expect": [
+        "1902 Glider",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/1902-wright-glider-reproduction",
+      "description": "Built 2002-03 by Mike Aten, Ben Barackman and Karen and Scott Hazel, donated December 2003 for the flight centennial."
+    },
+    {
+      "id": 2230,
+      "expect": [
+        "Little Looper",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/beachey-little-looper-reproduction",
+      "description": "Built in 1948 by Albert Dudek in Cleveland, later refinished and flown before donation in 1979."
+    },
+    {
+      "id": 2231,
+      "expect": [
+        "Type Militaire",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/deperdussin-1911-type-militaire",
+      "description": "Formerly in the Jean Salis Collection in Paris, then Wings and Wheels in Orlando; bought in 1981 with foundation and Ryan family donations."
+    },
+    {
+      "id": 2233,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/chanute-glider-reproduction",
+      "description": "Completed in 1980 by John Litchenburg, reproducing the 1903-04 Chanute glider built by Avery."
+    },
+    {
+      "id": 2234,
+      "expect": [
+        "BQM-34",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/ryan-bqm-34f-firebee-ii",
+      "description": "Built 1970 and flown by the USAF; donated by Teledyne Ryan in 1980."
+    },
+    {
+      "id": 2235,
+      "expect": [
+        "NYP",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/nyp-3-spirit-of-st.-louis-flying-replica",
+      "description": "Spirit III flew from Gillespie Field over San Diego Bay to Lindbergh Field and back on 16 Aug 2003, then was re-covered and returned to the Rotunda in Nov 2006."
+    },
+    {
+      "id": 2236,
+      "expect": [
+        "Pup",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/sopwith-pup",
+      "description": "Reproduction built by volunteers at Gillespie Field, completed 2003."
+    },
+    {
+      "id": 2237,
+      "expect": [
+        "X-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/bell-x-1-mock-up",
+      "description": "Full-size replica built by the museum starting in 2011."
+    },
+    {
+      "id": 2238,
+      "expect": [
+        "MQ-8",
+        "FS-001"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/mq-8B-fire-scout",
+      "description": "FS-001, the first MQ-8B prototype, derived from a Schweizer helicopter."
+    },
+    {
+      "id": 2239,
+      "expect": [
+        "BA-100",
+        "11"
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/bowlus-ba-100",
+      "description": "Kit number 11, flown from Torrey Pines Gliderport in 1951; on loan from Wayne Spani."
+    },
+    {
+      "id": 2240,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/1903-wright-flyer-reproduction",
+      "description": "Built by Valentine Aero of San Luis Obispo and installed in 1980; after damage it was restored at Gillespie Field with uncovered wings and rehung in the Rotunda in Feb 2024."
+    },
+    {
+      "id": 2241,
+      "expect": [
+        "EX",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/the-vin-fiz",
+      "description": "Reproduction built in 1961 by Peter Bowers, hung in the Rotunda."
+    },
+    {
+      "id": 2242,
+      "expect": [
+        "Pitts Special",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/modified-pitts-type-biplane-sundancer",
+      "description": "Reno Formula One-style racer donated by builder Dr. White in December 1986, displayed in a three-racer pylon-turn scene."
+    },
+    {
+      "id": 2243,
+      "expect": [
+        "DG-1",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/gilbert-dg-1-miss-b-haven",
+      "description": "Reno Formula One racer donated in 2007, hung in race formation in the Pavilion of Flight."
+    },
+    {
+      "id": 2244,
+      "expect": [
+        "XI",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/bleriot-xi",
+      "description": "One of two Bleriot XIs rebuilt from a collection of original parts; sold to the museum in 1990."
+    },
+    {
+      "id": 2245,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "url": "https://sandiegoairandspace.org/collection/item/curtiss-jn-4-jenny",
+      "description": "Built 1917 and donated by Johan Larsen in 1978 to replace a Jenny lost in the fire."
+    }
+  ]
+}

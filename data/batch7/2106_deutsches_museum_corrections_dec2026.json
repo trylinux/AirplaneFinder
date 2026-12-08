@@ -1,0 +1,43 @@
+{
+  "museum_id": 2106,
+  "aircraft_patches": [
+    {
+      "id": 16707,
+      "expect": [
+        "F-104",
+        null
+      ],
+      "set": {
+        "tail_number": "29+03"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16729,
+      "expect": [
+        "Bü 131",
+        "E.3B-555"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://digital.deutsches-museum.de/item/1986-708)."
+    }
+  ],
+  "relinks": [
+    {
+      "aircraft_id": 16721,
+      "from_museum_id": 2106,
+      "to_museum_id": 35,
+      "expect": [
+        "Normalsegelapparat",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Original Lilienthal glider is in the Flugwerft Schleissheim workshop (returns to Museumsinsel 2028)."
+    }
+  ],
+  "deletes": []
+}

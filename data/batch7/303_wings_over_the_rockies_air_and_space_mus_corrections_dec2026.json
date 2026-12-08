@@ -1,0 +1,19 @@
+{
+  "museum_id": 303,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 8163,
+      "expect": [
+        "F-16",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://wingsmuseum.org/exhibits/the-thunderbird-f16d/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

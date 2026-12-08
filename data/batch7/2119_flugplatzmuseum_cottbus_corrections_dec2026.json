@@ -1,0 +1,19 @@
+{
+  "museum_id": 2119,
+  "aircraft_patches": [
+    {
+      "id": 17042,
+      "expect": [
+        "PZL-106",
+        null
+      ],
+      "set": {
+        "tail_number": "DDR-TCA"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

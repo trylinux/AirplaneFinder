@@ -1,0 +1,46 @@
+{
+  "museum_id": 2083,
+  "aircraft_patches": [
+    {
+      "id": 14349,
+      "expect": [
+        "Jindivik",
+        "A92-664"
+      ],
+      "set": {
+        "tail_number": "A92-466",
+        "aliases": [
+          "Jindivik 103A",
+          "Jindivik",
+          "A92-466",
+          "A92-664"
+        ]
+      },
+      "why": "The collection's June 2026 exhibit list gives A92-466 (built from parts of several drones)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14384,
+      "expect": [
+        "Hawk",
+        "XX343"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://drive.google.com/open?id=1o-QxuhxRUYDa4kx_p-ed3abD-JN9R53n)."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.bdac.co.uk"
+    },
+    "set": {
+      "website": "https://boscombedownaviationcollection.co.uk/"
+    },
+    "why": "bdac.co.uk is an angling club; the collection's own site is boscombedownaviationcollection.co.uk."
+  }
+}
