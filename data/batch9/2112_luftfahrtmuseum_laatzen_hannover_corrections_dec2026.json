@@ -1,0 +1,52 @@
+{
+  "museum_id": 2112,
+  "aircraft_patches": [
+    {
+      "id": 17504,
+      "expect": [
+        "11",
+        null
+      ],
+      "set": {
+        "model": "17"
+      },
+      "why": "Nieuport 17 (replica) per the museum's own page, not a Nieuport 11."
+    },
+    {
+      "id": 17514,
+      "expect": [
+        "Alouette II",
+        "75+02"
+      ],
+      "set": {
+        "variant": "SA 318C"
+      },
+      "why": "SA 318 C (Astazou) per the museum's own page."
+    },
+    {
+      "id": 17502,
+      "expect": [
+        "Bf 109",
+        "14753"
+      ],
+      "set": {
+        "variant": "G-2"
+      },
+      "why": "Bf 109 G-2 per the museum's own page."
+    },
+    {
+      "id": 17498,
+      "expect": [
+        "Kl 25",
+        null
+      ],
+      "set": {
+        "variant": "D"
+      },
+      "why": "Kl 25 D per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

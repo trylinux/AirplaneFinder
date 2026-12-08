@@ -1,0 +1,34 @@
+{
+  "museum_id": 25,
+  "aircraft_patches": [
+    {
+      "id": 24443,
+      "expect": [
+        "Concorde",
+        "G-BOAD"
+      ],
+      "set": {
+        "aliases": [
+          "Alpha Delta",
+          "Concorde",
+          "100-010"
+        ]
+      },
+      "why": "Serial 100-010 per the museum's own page."
+    },
+    {
+      "id": 24442,
+      "expect": [
+        "Space Shuttle",
+        null
+      ],
+      "set": {
+        "tail_number": "OV-101"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

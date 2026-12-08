@@ -1,0 +1,278 @@
+{
+  "museum_id": 4644,
+  "aircraft_patches": [
+    {
+      "id": 30642,
+      "expect": [
+        "DH.60",
+        "G-EBXU"
+      ],
+      "set": {
+        "tail_number": "EC-KCY",
+        "construction_number": "627",
+        "aliases": [
+          "DH60",
+          "Moth",
+          "GEBXU",
+          "Cirrus Moth",
+          "CirrusMoth",
+          "Genet Moth",
+          "GenetMoth",
+          "Gipsy Moth",
+          "GipsyMoth",
+          "Moth Major",
+          "MothMajor",
+          "G-EBXU"
+        ],
+        "variant": "X"
+      },
+      "why": "Now registered EC-KCY, c/n 627, per the museum's own page; G-EBXU is a former registration."
+    },
+    {
+      "id": 30646,
+      "expect": [
+        "Fleet",
+        "LV-ZCM"
+      ],
+      "set": {
+        "tail_number": "EC-KHC",
+        "construction_number": "115",
+        "aliases": [
+          "Fleet 10",
+          "LVZCM",
+          "Finch",
+          "Fleet",
+          "Husky Junior",
+          "HuskyJunior",
+          "LV-ZCM",
+          "LV-KHC"
+        ]
+      },
+      "why": "Now registered EC-KHC, c/n 115, per the museum's own page; LV-ZCM is a former registration."
+    },
+    {
+      "id": 30648,
+      "expect": [
+        "Fw 44",
+        "LV-YZP"
+      ],
+      "set": {
+        "tail_number": "EC-JSE",
+        "construction_number": "143",
+        "aliases": [
+          "Fw44",
+          "Stieglitz",
+          "LVYZP",
+          "LV-YZP"
+        ]
+      },
+      "why": "Now registered EC-JSE, c/n 143, per the museum's own page; LV-YZP is a former registration."
+    },
+    {
+      "id": 30650,
+      "expect": [
+        "Eagle",
+        "G-AFAX"
+      ],
+      "set": {
+        "tail_number": "EC-KVR",
+        "construction_number": "138",
+        "aliases": [
+          "Eagle 2",
+          "GAFAX",
+          "G-AFAX"
+        ]
+      },
+      "why": "Now registered EC-KVR, c/n 138, per the museum's own page; G-AFAX is a former registration."
+    },
+    {
+      "id": 30643,
+      "expect": [
+        "Po-2",
+        null
+      ],
+      "set": {
+        "tail_number": "EC-LSV",
+        "construction_number": "80518"
+      },
+      "why": "EC-LSV, c/n 80518, per the museum's own page."
+    },
+    {
+      "id": 30645,
+      "expect": [
+        "Swift",
+        "EC-AAT"
+      ],
+      "set": {
+        "tail_number": "EC-HAM",
+        "construction_number": "S.32/5",
+        "aliases": [
+          "CLA.7",
+          "ECAAT",
+          "EC-AAT",
+          "G-ABUU"
+        ]
+      },
+      "why": "Registered EC-HAM (c/n S.32/5, ex G-ABUU), painted as EC-AAT, per the museum's own page."
+    },
+    {
+      "id": 30654,
+      "expect": [
+        "Bü 131",
+        "EC-DAO"
+      ],
+      "set": {
+        "tail_number": "EC-DAV",
+        "aliases": [
+          "Bu131",
+          "Jungmann",
+          "CASA 1.131",
+          "ECDAV"
+        ]
+      },
+      "why": "EC-DAV per the museum's own page."
+    },
+    {
+      "id": 30658,
+      "expect": [
+        "Falcon",
+        null
+      ],
+      "set": {
+        "tail_number": "EC-ACB"
+      },
+      "why": "EC-ACB per the museum's own page."
+    },
+    {
+      "id": 30660,
+      "expect": [
+        "J-3",
+        "EC-AJY"
+      ],
+      "set": {
+        "model": "L-4",
+        "construction_number": "12965",
+        "aliases": [
+          "J3",
+          "Cub",
+          "ECAJY",
+          "Flitfire",
+          "Grasshopper",
+          "L-4",
+          "Piper Cub",
+          "PiperCub",
+          "44-80669",
+          "J-3"
+        ]
+      },
+      "why": "L-4 44-80669, c/n 12965, per the museum's own page."
+    },
+    {
+      "id": 30661,
+      "expect": [
+        "18",
+        "EC-ASJ"
+      ],
+      "set": {
+        "model": "C-45",
+        "variant": "H",
+        "construction_number": "4191",
+        "aliases": [
+          "Beech 18",
+          "Twin Beech",
+          "ECASJ",
+          "Expeditor",
+          "Kansan",
+          "Navigator",
+          "Super 18",
+          "TwinBeech",
+          "AF-752",
+          "AT-7"
+        ]
+      },
+      "why": "C-45H (ex AT-7, c/n 4191, rebuilt as AF-752) per the museum's own page."
+    },
+    {
+      "id": 30673,
+      "expect": [
+        "Do 27",
+        "EC-CFN"
+      ],
+      "set": {
+        "manufacturer": "Dornier",
+        "construction_number": "129"
+      },
+      "why": "German-built Do 27 (1957, c/n 129) per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 30642,
+      "expect": [
+        "DH.60",
+        "G-EBXU"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2019/03/27/havilland-dh-60-moth-192/)."
+    },
+    {
+      "aircraft_id": 30644,
+      "expect": [
+        "Fleet",
+        "EC-EYD"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2019/03/27/consolidated-fleet-2-1928-2/)."
+    },
+    {
+      "aircraft_id": 30650,
+      "expect": [
+        "Eagle",
+        "G-AFAX"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2025/04/10/1934-british-eagle-2/)."
+    },
+    {
+      "aircraft_id": 30663,
+      "expect": [
+        "T-6",
+        "EC-DUM"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2019/03/27/north-american-t-6-texan-dum-1938-2/)."
+    },
+    {
+      "aircraft_id": 30666,
+      "expect": [
+        "108",
+        "EC-ADY"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2019/03/27/stinson-108-voyager-ady/)."
+    },
+    {
+      "aircraft_id": 30672,
+      "expect": [
+        "I-11",
+        "EC-BKF"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://fio.es/2019/03/27/aisa-i-11b-bkf/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

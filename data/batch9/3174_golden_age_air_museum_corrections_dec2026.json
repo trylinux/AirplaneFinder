@@ -1,0 +1,86 @@
+{
+  "museum_id": 3174,
+  "aircraft_patches": [
+    {
+      "id": 23991,
+      "expect": [
+        "E-2",
+        null
+      ],
+      "set": {
+        "construction_number": "54"
+      },
+      "why": "c/n 54 per the museum's own page."
+    },
+    {
+      "id": 23976,
+      "expect": [
+        "Dr.I",
+        "replica"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'replica' is not an identifier; the replica status is already in the aliases."
+    },
+    {
+      "id": 23983,
+      "expect": [
+        "Bathtub",
+        "replica"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'replica' is not an identifier; the replica status is already in the aliases."
+    },
+    {
+      "id": 23987,
+      "expect": [
+        "Messenger",
+        "replica"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'replica' is not an identifier; the replica status is already in the aliases."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23958,
+      "expect": [
+        "2000",
+        "N1081"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://goldenageair.org/collection.htm)."
+    },
+    {
+      "aircraft_id": 23983,
+      "expect": [
+        "Bathtub",
+        "replica"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://goldenageair.org/collection.htm)."
+    },
+    {
+      "aircraft_id": 23989,
+      "expect": [
+        "Cavalier",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://goldenageair.org/collection/1929starb.htm)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,28 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 9 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 28079,
+      "expect": [
+        "ZX-1",
+        null
+      ],
+      "museum_id": 4033,
+      "why": "ZX-1 'STEALTH' is the Kunovice museum's April Fools' exhibit (data 'top secret', moved in on 1 April 2018), not an airframe."
+    },
+    {
+      "id": 23981,
+      "expect": [
+        "Cadet",
+        null
+      ],
+      "museum_id": 3174,
+      "why": "Golden Age lists a 1938 Culver Dart, already 23964; no Culver Cadet on the site."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

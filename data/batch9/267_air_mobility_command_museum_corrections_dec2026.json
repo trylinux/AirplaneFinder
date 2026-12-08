@@ -1,0 +1,56 @@
+{
+  "museum_id": 267,
+  "aircraft_patches": [
+    {
+      "id": 40,
+      "expect": [
+        "B-17",
+        "44-83624"
+      ],
+      "set": {
+        "aircraft_name": "Sleepy Time Gal",
+        "aliases": [
+          "B17G",
+          "B17",
+          "Flying Fortress",
+          "Flying Fort",
+          "FlyingFort",
+          "FlyingFortress",
+          "Fortress",
+          "Sleepy Time Gal",
+          "DB-17G",
+          "MB-17G"
+        ]
+      },
+      "why": "44-83624 replaced Shoo Shoo Baby in 1989 and is painted as 'Sleepy Time Gal' per the museum's own page."
+    },
+    {
+      "id": 25380,
+      "expect": [
+        "C-121",
+        null
+      ],
+      "set": {
+        "tail_number": "N1005C",
+        "aliases": [
+          "N1005C",
+          "L-1049",
+          "C121",
+          "C121C",
+          "Columbine",
+          "Connie",
+          "Constellation",
+          "Super Constellation",
+          "SuperConstellation",
+          "Warning Star",
+          "WarningStar",
+          "L-1049E"
+        ]
+      },
+      "why": "N1005C, a civil L-1049E shown in C-121C markings, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

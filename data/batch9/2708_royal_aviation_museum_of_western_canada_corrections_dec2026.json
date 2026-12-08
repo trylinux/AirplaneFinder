@@ -1,0 +1,33 @@
+{
+  "museum_id": 2708,
+  "aircraft_patches": [
+    {
+      "id": 21345,
+      "expect": [
+        "Super Universal",
+        "CF-AAM"
+      ],
+      "set": {
+        "aliases": [
+          "Super Universal",
+          "Fokker Standard Universal"
+        ]
+      },
+      "why": "G-CASK belongs to a different airframe."
+    },
+    {
+      "id": 21372,
+      "expect": [
+        "F-11",
+        null
+      ],
+      "set": {
+        "tail_number": "C-GCYV"
+      },
+      "why": "C-GCYV per the museum's news post; held only as an alias."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

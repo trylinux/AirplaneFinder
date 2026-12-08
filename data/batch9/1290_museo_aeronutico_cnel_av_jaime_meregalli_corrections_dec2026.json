@@ -1,0 +1,106 @@
+{
+  "museum_id": 1290,
+  "aircraft_patches": [
+    {
+      "id": 13268,
+      "expect": [
+        "DHC-1",
+        "G-ANOW"
+      ],
+      "set": {
+        "variant": "21",
+        "construction_number": "C1/0972",
+        "aliases": [
+          "DHC1",
+          "Chipmunk 22",
+          "Chipmunk"
+        ]
+      },
+      "why": "Chipmunk Mk 21, c/n C1/0972, per the museum's own page."
+    },
+    {
+      "id": 13269,
+      "expect": [
+        "AE-1",
+        "S-503"
+      ],
+      "set": {
+        "construction_number": "5-1453"
+      },
+      "why": "c/n 5-1453 per the museum's own page."
+    },
+    {
+      "id": 13280,
+      "expect": [
+        "Bo 105",
+        null
+      ],
+      "set": {
+        "tail_number": "061",
+        "construction_number": "6091",
+        "aliases": [
+          "Bo105",
+          "Bo-105P",
+          "Bo105P",
+          "BO-105 P1",
+          "BO-105",
+          "Boelkow 105",
+          "Bolkow 105",
+          "ARMADA 061"
+        ]
+      },
+      "why": "Uruguayan Navy ARMADA 061, c/n 6091, per the museum's own page."
+    },
+    {
+      "id": 13284,
+      "expect": [
+        "Viscount",
+        "CX-BJA"
+      ],
+      "set": {
+        "aliases": [
+          "V.827",
+          "V827",
+          "Viscount 800",
+          "Viscount",
+          "PP-SFR"
+        ]
+      },
+      "why": "Earlier Brazilian registration PP-SFR per the museum's own page."
+    },
+    {
+      "id": 13287,
+      "expect": [
+        "DH.82",
+        null
+      ],
+      "set": {
+        "construction_number": "3619"
+      },
+      "why": "c/n 3619 per the museum's own page."
+    },
+    {
+      "id": 13260,
+      "expect": [
+        "B-25",
+        "FAU 156"
+      ],
+      "set": {
+        "aliases": [
+          "B25J",
+          "FAB 5087",
+          "G3-158",
+          "G3-160",
+          "156",
+          "B25",
+          "Mitchell",
+          "43-27847"
+        ]
+      },
+      "why": "US serial 43-27847 per the museum's own page; painted as FAU 156 'Charrua'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

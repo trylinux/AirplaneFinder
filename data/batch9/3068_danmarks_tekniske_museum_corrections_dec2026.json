@@ -1,0 +1,41 @@
+{
+  "museum_id": 3068,
+  "aircraft_patches": [
+    {
+      "id": 23402,
+      "expect": [
+        "C-47",
+        "K-681"
+      ],
+      "set": {
+        "aircraft_name": "Sven Viking",
+        "aliases": [
+          "C47",
+          "9664",
+          "42-23802",
+          "C47A",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "OY-DDA",
+          "Sven Viking",
+          "LN-IAP",
+          "68-681"
+        ]
+      },
+      "why": "Displayed as DC-3 'OY-DDA Sven Viking' (a false marking) per the museum; same airframe c/n 9664."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

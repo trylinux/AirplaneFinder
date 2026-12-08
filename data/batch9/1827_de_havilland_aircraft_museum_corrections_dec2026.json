@@ -1,0 +1,53 @@
+{
+  "museum_id": 1827,
+  "aircraft_patches": [
+    {
+      "id": 14702,
+      "expect": [
+        "Comet",
+        "XK695"
+      ],
+      "set": {
+        "variant": "2R"
+      },
+      "why": "Comet 2R per the museum's own page."
+    },
+    {
+      "id": 14710,
+      "expect": [
+        "DH.114",
+        "G-AOTI"
+      ],
+      "set": {
+        "variant": "2D"
+      },
+      "why": "Heron 2D per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14695,
+      "expect": [
+        "Vampire",
+        "XJ772"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh115-vampire-t-11/)."
+    },
+    {
+      "aircraft_id": 14705,
+      "expect": [
+        "Sea Venom",
+        "XG730"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh112-sea-venom-faw-22/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

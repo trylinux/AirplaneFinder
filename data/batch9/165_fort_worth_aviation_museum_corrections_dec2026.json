@@ -1,0 +1,30 @@
+{
+  "museum_id": 165,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 6969,
+      "expect": [
+        "AV-8",
+        "158387"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://fortworthaviationmuseum.com/av-8a-harrier/)."
+    },
+    {
+      "aircraft_id": 6970,
+      "expect": [
+        "CH-53",
+        "153715"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://fortworthaviationmuseum.com/ch-53-sea-stallion/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

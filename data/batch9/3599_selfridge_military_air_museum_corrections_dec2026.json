@@ -1,0 +1,129 @@
+{
+  "museum_id": 3599,
+  "aircraft_patches": [
+    {
+      "id": 26415,
+      "expect": [
+        "FG",
+        null
+      ],
+      "set": {
+        "tail_number": "92085"
+      },
+      "why": "Serial per the museum's own page."
+    },
+    {
+      "id": 26416,
+      "expect": [
+        "O-2",
+        null
+      ],
+      "set": {
+        "tail_number": "67-21340"
+      },
+      "why": "Serial per the museum's own page."
+    },
+    {
+      "id": 26417,
+      "expect": [
+        "U-3",
+        null
+      ],
+      "set": {
+        "tail_number": "58-2111"
+      },
+      "why": "Serial per the museum's own page."
+    },
+    {
+      "id": 26418,
+      "expect": [
+        "C-45",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "C45",
+          "C45B",
+          "Expediter",
+          "Expeditor",
+          "Kansan",
+          "Model 18",
+          "Navigator",
+          "Twin Beech",
+          "TwinBeech",
+          "Voyager",
+          "42-37511",
+          "AT-11"
+        ]
+      },
+      "why": "Ex-AT-11 42-37511 restored as a C-45B, per the museum's own page."
+    },
+    {
+      "id": 26407,
+      "expect": [
+        "A-26",
+        "44-35986"
+      ],
+      "set": {
+        "aliases": [
+          "N6382T",
+          "A26",
+          "A26C",
+          "Counter Invader",
+          "CounterInvader",
+          "Invader",
+          "44-35884"
+        ]
+      },
+      "why": "Painted as 44-35884 per the museum's own page."
+    },
+    {
+      "id": 26401,
+      "expect": [
+        "F-86",
+        "49-1095"
+      ],
+      "set": {
+        "aliases": [
+          "F86",
+          "F86A",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "Sabre Dog",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "52-4387"
+        ]
+      },
+      "why": "Painted as 52-4387 per the museum's own page."
+    },
+    {
+      "id": 26419,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "tail_number": "27842",
+        "aliases": [
+          "T6",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Texan",
+          "Wirraway",
+          "SNJ-4",
+          "42-8227"
+        ]
+      },
+      "why": "Built as SNJ-4 BuNo 27842, displayed as 42-8227, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
