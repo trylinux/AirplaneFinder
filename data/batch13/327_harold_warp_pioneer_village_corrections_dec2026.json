@@ -1,0 +1,38 @@
+{
+  "museum_id": 327,
+  "aircraft_patches": [
+    {
+      "id": 8229,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a replica (built in Kobe, 1962)."
+    },
+    {
+      "id": 8221,
+      "expect": [
+        "PA-23",
+        "N1030P"
+      ],
+      "set": {
+        "aliases": [
+          "PA23",
+          "Apache"
+        ]
+      },
+      "why": "Aztec is a different, later PA-23 model."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

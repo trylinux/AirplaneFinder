@@ -1,0 +1,29 @@
+{
+  "museum_id": 4615,
+  "aircraft_patches": [
+    {
+      "id": 30229,
+      "expect": [
+        "MiG-29",
+        "4111"
+      ],
+      "set": {
+        "aliases": [
+          "MiG29",
+          "MiG-29G",
+          "Fulcrum",
+          "MiG29G",
+          "Baaz",
+          "Fulcrum-A",
+          "Fulcrum-C",
+          "Fulcrum-D",
+          "41 elt"
+        ]
+      },
+      "why": "MiG-29G from 41 elt Malbork per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

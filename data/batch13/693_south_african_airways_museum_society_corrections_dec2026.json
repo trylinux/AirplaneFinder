@@ -1,0 +1,43 @@
+{
+  "museum_id": 693,
+  "aircraft_patches": [
+    {
+      "id": 38264,
+      "expect": [
+        "707",
+        "ZS-SAI"
+      ],
+      "set": {
+        "aircraft_name": "East London",
+        "aliases": [
+          "B707",
+          "B-707",
+          "707-344C",
+          "ZSSAI",
+          "Intercontinental",
+          "Jet Stratoliner",
+          "JetStratoliner",
+          "Re'em",
+          "Reem",
+          "Stratoliner",
+          "1421"
+        ]
+      },
+      "why": "Named 'East London' per the museum; later SAAF 1421."
+    },
+    {
+      "id": 38266,
+      "expect": [
+        "DC-4",
+        "ZS-AUB"
+      ],
+      "set": {
+        "variant": "1009"
+      },
+      "why": "DC-4 1009 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

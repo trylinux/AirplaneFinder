@@ -1,0 +1,46 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 13 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 38265,
+      "expect": [
+        "DC-3",
+        "ZS-BXF"
+      ],
+      "museum_id": 693,
+      "why": "SAA Museum lists one DC-3, ZS-BXF 'Klapperkop' (38376); this DC-3 record repeats it."
+    },
+    {
+      "id": 38267,
+      "expect": [
+        "Viking",
+        "ZS-AFA"
+      ],
+      "museum_id": 693,
+      "why": "Not a Vickers Viking: ZS-AFA c/n 164 is the CASA 352L (Ju 52/3m) 'Jan van Riebeeck', already 38379."
+    },
+    {
+      "id": 38268,
+      "expect": [
+        "L-18",
+        "ZS-ASN"
+      ],
+      "museum_id": 693,
+      "why": "Not a Piper L-18: ZS-ASN is the Lockheed 18 Lodestar 'Andries Pretorius', already 38378."
+    },
+    {
+      "id": 23509,
+      "expect": [
+        "Muna-Harakka",
+        null
+      ],
+      "museum_id": 3096,
+      "why": "Karhula's complete list has no separate Muna-Harakka: per the museum it is a detachable egg-shaped cockpit fitted to the Harakka II H-57 (23504)."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

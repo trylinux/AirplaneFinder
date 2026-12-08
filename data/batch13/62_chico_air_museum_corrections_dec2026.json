@@ -1,0 +1,19 @@
+{
+  "museum_id": 62,
+  "aircraft_patches": [
+    {
+      "id": 1875,
+      "expect": [
+        "L-29",
+        "38"
+      ],
+      "set": {
+        "variant": "V"
+      },
+      "why": "L-29V per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

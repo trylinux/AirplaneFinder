@@ -1,0 +1,96 @@
+{
+  "museum_id": 2961,
+  "aircraft_patches": [
+    {
+      "id": 22649,
+      "expect": [
+        "C-60",
+        "VH-XUS"
+      ],
+      "set": {
+        "tail_number": "ZK-XUS",
+        "aliases": [
+          "Lodestar",
+          "C60",
+          "C60A",
+          "42-55951",
+          "VH-XUS"
+        ]
+      },
+      "why": "ZK-XUS per the museum's own page; VH-XUS was its Australian registration."
+    },
+    {
+      "id": 22651,
+      "expect": [
+        "S.E.5",
+        null
+      ],
+      "set": {
+        "tail_number": "ZK-SET",
+        "aliases": [
+          "SE5",
+          "SE5a",
+          "B4863",
+          "S.E.5a",
+          "SE-5",
+          "replica",
+          "7/10 scale"
+        ]
+      },
+      "why": "1970 7/10th-scale replica ZK-SET per the museum's collection list."
+    },
+    {
+      "id": 22652,
+      "expect": [
+        "Max",
+        "ZK-DJW"
+      ],
+      "set": {
+        "tail_number": "ZK-JDW"
+      },
+      "why": "ZK-JDW per the museum's own page (DB had ZK-DJW)."
+    },
+    {
+      "id": 22655,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "tail_number": "VH-LHP"
+      },
+      "why": "VH-LHP per the museum's own page."
+    },
+    {
+      "id": 22657,
+      "expect": [
+        "S-55",
+        null
+      ],
+      "set": {
+        "tail_number": "VH-ORA"
+      },
+      "why": "VH-ORA per the museum's own page."
+    },
+    {
+      "id": 22659,
+      "expect": [
+        "DH.82",
+        "ZK-TTM"
+      ],
+      "set": {
+        "aliases": [
+          "Tiger Moth",
+          "DH82A",
+          "Jackaroo",
+          "TigerMoth",
+          "replica"
+        ]
+      },
+      "why": "Listed by the museum as a replica DH.82 Tiger Moth."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

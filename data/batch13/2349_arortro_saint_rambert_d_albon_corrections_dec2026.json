@@ -1,0 +1,35 @@
+{
+  "museum_id": 2349,
+  "aircraft_patches": [
+    {
+      "id": 18151,
+      "expect": [
+        "GY-80",
+        null
+      ],
+      "set": {
+        "tail_number": "F-BMUB",
+        "construction_number": "86"
+      },
+      "why": "F-BMUB, s/n 86, per the museum's PDF."
+    },
+    {
+      "id": 18155,
+      "expect": [
+        "Demoiselle",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Demoiselle",
+          "Santos-Dumont",
+          "replica"
+        ]
+      },
+      "why": "Reproduction per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

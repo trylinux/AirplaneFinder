@@ -1,0 +1,22 @@
+{
+  "museum_id": 1335,
+  "aircraft_patches": [
+    {
+      "id": 12367,
+      "expect": [
+        "Yak-3",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Yak3",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a full-size mock-up (макет)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

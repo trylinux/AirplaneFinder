@@ -1,0 +1,41 @@
+{
+  "museum_id": 2292,
+  "aircraft_patches": [
+    {
+      "id": 18420,
+      "expect": [
+        "Yak-9",
+        "14"
+      ],
+      "set": {
+        "aliases": [
+          "Yak9",
+          "Yak-9D",
+          "Yak9D",
+          "Normandie-Niemen",
+          "Frank",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a full-scale maquette."
+    },
+    {
+      "id": 18421,
+      "expect": [
+        "Nieuport 17",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Nieuport17",
+          "Ni.17",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a réplique."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

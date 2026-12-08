@@ -1,0 +1,126 @@
+{
+  "museum_id": 3341,
+  "aircraft_patches": [
+    {
+      "id": 25121,
+      "expect": [
+        "T-38",
+        "60-0900"
+      ],
+      "set": {
+        "tail_number": "61-0900"
+      },
+      "why": "61-0900 per the museum's own page (a 1961 T-38A)."
+    },
+    {
+      "id": 25119,
+      "expect": [
+        "T-33",
+        "57-6558"
+      ],
+      "set": {
+        "aliases": [
+          "TV-2",
+          "T33",
+          "T33B",
+          "TV2",
+          "CT-133",
+          "Shooting Star",
+          "Shooting-Star",
+          "ShootingStar",
+          "Silver Star",
+          "SilverStar",
+          "T-Bird",
+          "138034"
+        ]
+      },
+      "why": "Navy BuNo 138034 per the museum's own page."
+    },
+    {
+      "id": 25125,
+      "expect": [
+        "150",
+        null
+      ],
+      "set": {
+        "tail_number": "N7021G"
+      },
+      "why": "N7021G per the museum's own page."
+    },
+    {
+      "id": 25130,
+      "expect": [
+        "S-58",
+        null
+      ],
+      "set": {
+        "tail_number": "147173",
+        "model_name": "Seahorse",
+        "aliases": [
+          "S58",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "UH-34D"
+        ]
+      },
+      "why": "UH-34D Seahorse BuNo 147173 per the museum's own page."
+    },
+    {
+      "id": 25133,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "variant": "G",
+        "aliases": [
+          "Bell 47",
+          "Ranger",
+          "Sioux",
+          "H-13E",
+          "47G"
+        ]
+      },
+      "why": "Bell 47G / H-13E per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25128,
+      "expect": [
+        "S-55",
+        "52-7573"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.ctairandspace.org/s-55)."
+    },
+    {
+      "aircraft_id": 25131,
+      "expect": [
+        "S-60",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ctairandspace.org/s-60)."
+    },
+    {
+      "aircraft_id": 25133,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ctairandspace.org/bell47)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

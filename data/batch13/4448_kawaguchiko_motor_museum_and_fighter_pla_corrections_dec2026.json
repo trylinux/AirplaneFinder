@@ -1,0 +1,75 @@
+{
+  "museum_id": 4448,
+  "aircraft_patches": [
+    {
+      "id": 29347,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "construction_number": "6750"
+      },
+      "why": "c/n 6750 per the museum's own page."
+    },
+    {
+      "id": 29351,
+      "expect": [
+        "C6N",
+        null
+      ],
+      "set": {
+        "construction_number": "1290"
+      },
+      "why": "c/n 1290 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29347,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Restoration completed July 2020 and on display, per the museum."
+    },
+    {
+      "aircraft_id": 29348,
+      "expect": [
+        "G4M",
+        "12017"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Shown as a completed airframe per the museum (forward fuselage new-build, finished 2012)."
+    },
+    {
+      "aircraft_id": 29353,
+      "expect": [
+        "F-86",
+        "02-7962"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the museum's courtyard display."
+    },
+    {
+      "aircraft_id": 29354,
+      "expect": [
+        "T-33",
+        "51-5639"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the museum's courtyard display."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

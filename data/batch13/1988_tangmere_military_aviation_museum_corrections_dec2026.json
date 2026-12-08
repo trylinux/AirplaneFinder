@@ -1,0 +1,25 @@
+{
+  "museum_id": 1988,
+  "aircraft_patches": [
+    {
+      "id": 16305,
+      "expect": [
+        "Hunter",
+        "WB188"
+      ],
+      "set": {
+        "variant": "Mk 3",
+        "aliases": [
+          "7154M",
+          "Hunter",
+          "P.1067",
+          "Hunter Mk3"
+        ]
+      },
+      "why": "First P.1067 prototype, converted to the one-off Hunter Mk 3, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

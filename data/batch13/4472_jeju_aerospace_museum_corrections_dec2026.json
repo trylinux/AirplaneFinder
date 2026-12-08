@@ -1,0 +1,19 @@
+{
+  "museum_id": 4472,
+  "aircraft_patches": [
+    {
+      "id": 30513,
+      "expect": [
+        "RF-5",
+        null
+      ],
+      "set": {
+        "model": "F-5"
+      },
+      "why": "The museum presents it as an F-5A Freedom Fighter; RF-5A came from namu.wiki."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

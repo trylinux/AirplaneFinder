@@ -1,0 +1,149 @@
+{
+  "museum_id": 84,
+  "aircraft_patches": [
+    {
+      "id": 882,
+      "expect": [
+        "A-3",
+        "147666"
+      ],
+      "set": {
+        "aliases": [
+          "A-3",
+          "Skywarrior",
+          "Whale",
+          "A3",
+          "A3B",
+          "KA-3B"
+        ]
+      },
+      "why": "KA-3B per the museum's own page."
+    },
+    {
+      "id": 883,
+      "expect": [
+        "A-4",
+        "154332"
+      ],
+      "set": {
+        "aliases": [
+          "A-4",
+          "Skyhawk",
+          "A4",
+          "A4J",
+          "Ahit",
+          "Sky Hawk",
+          "Skyhawk II",
+          "SkyhawkII",
+          "Super Skyhawk",
+          "SuperSkyhawk",
+          "NTA-4J"
+        ]
+      },
+      "why": "NTA-4J per the museum's own page."
+    },
+    {
+      "id": 886,
+      "expect": [
+        "A-6",
+        "152910"
+      ],
+      "set": {
+        "aliases": [
+          "A-6",
+          "Intruder",
+          "A6",
+          "A6D",
+          "Electric Intruder",
+          "ElectricIntruder",
+          "Prowler",
+          "KA-6D"
+        ]
+      },
+      "why": "KA-6D per the museum's own page."
+    },
+    {
+      "id": 888,
+      "expect": [
+        "AV-8",
+        "701"
+      ],
+      "set": {
+        "aliases": [
+          "AV-8",
+          "Harrier",
+          "AV8",
+          "AV8A",
+          "Harrier II",
+          "HarrierII",
+          "Matador",
+          "TAV-8A"
+        ]
+      },
+      "why": "TAV-8A per the museum's own page."
+    },
+    {
+      "id": 894,
+      "expect": [
+        "T-3",
+        "NX6497C"
+      ],
+      "set": {
+        "aliases": [
+          "T-3B",
+          "Thorp",
+          "T3",
+          "T3B",
+          "NX21726"
+        ]
+      },
+      "why": "NX21726 per the museum's own page."
+    },
+    {
+      "id": 884,
+      "expect": [
+        "415",
+        "N2172H"
+      ],
+      "set": {
+        "variant": "C"
+      },
+      "why": "415-C per the museum's own page."
+    },
+    {
+      "id": 879,
+      "expect": [
+        "EX",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Vin Fiz",
+          "Wright EX",
+          "VinFiz",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a 1972 replica."
+    },
+    {
+      "id": 892,
+      "expect": [
+        "MJ-7",
+        "N751JR"
+      ],
+      "set": {
+        "aliases": [
+          "MJ-7",
+          "Gnatsum",
+          "MJ7",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it a 3/4-scale P-51B replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

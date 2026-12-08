@@ -1,0 +1,41 @@
+{
+  "museum_id": 2857,
+  "aircraft_patches": [
+    {
+      "id": 22337,
+      "expect": [
+        "CA-16",
+        "A20-653"
+      ],
+      "set": {
+        "construction_number": "1105"
+      },
+      "why": "c/n 1105 per the museum's own page."
+    },
+    {
+      "id": 22342,
+      "expect": [
+        "DH.115",
+        "A79-617"
+      ],
+      "set": {
+        "construction_number": "4139"
+      },
+      "why": "c/n 4139 per the museum's own page."
+    },
+    {
+      "id": 22348,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "set": {
+        "tail_number": "21491"
+      },
+      "why": "Military S/N 21491 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

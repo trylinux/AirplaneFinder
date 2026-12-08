@@ -1,0 +1,53 @@
+{
+  "_note": "Descriptions for Chico Air Museum (museum id 62), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 62,
+  "source_slug": "museum-62",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 1871,
+      "expect": [
+        "An-2",
+        "RA-07618"
+      ],
+      "url": "https://www.chicoairmuseum.org",
+      "description": "One of the museum's first two donated aircraft, accepted in 2004 when the museum was founded."
+    },
+    {
+      "id": 1876,
+      "expect": [
+        "AF",
+        "123088"
+      ],
+      "url": "https://www.chicoairmuseum.org",
+      "description": "Described by the museum as one of only six surviving Guardians in the world."
+    },
+    {
+      "id": 1877,
+      "expect": [
+        "P-2",
+        "147968"
+      ],
+      "url": "https://www.chicoairmuseum.org",
+      "description": "One of the museum's first two donated aircraft, accepted in 2004."
+    },
+    {
+      "id": 1886,
+      "expect": [
+        "Titch",
+        null
+      ],
+      "url": "https://www.chicoairmuseum.org",
+      "description": "Flown as a Formula 1 class racer at Reno, per the museum's listing."
+    },
+    {
+      "id": 1887,
+      "expect": [
+        "BT-13",
+        null
+      ],
+      "url": "https://www.chicoairmuseum.org",
+      "description": "Presented as a WWII trainer type tied to Chico Army Airfield; a secondary source says it is on loan and the museum's only airworthy aircraft."
+    }
+  ]
+}
