@@ -1,0 +1,41 @@
+{
+  "museum_id": 2752,
+  "aircraft_patches": [
+    {
+      "id": 21513,
+      "expect": [
+        "CV-580",
+        null
+      ],
+      "set": {
+        "tail_number": "N580HW"
+      },
+      "why": "Registration N580HW per the museum."
+    },
+    {
+      "id": 21515,
+      "expect": [
+        "DHC-1",
+        null
+      ],
+      "set": {
+        "construction_number": "C1-0887"
+      },
+      "why": "Serial C1-0887 per the museum (UK-built 1953)."
+    },
+    {
+      "id": 21510,
+      "expect": [
+        "DH.98",
+        "VR796"
+      ],
+      "set": {
+        "year_built": 1947
+      },
+      "why": "Built 1947 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

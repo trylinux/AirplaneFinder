@@ -1,0 +1,30 @@
+{
+  "museum_id": 3069,
+  "aircraft_patches": [
+    {
+      "id": 23324,
+      "expect": [
+        "F-35",
+        "A-010"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum's 2025 object catalogue lists the Draken A-010 nose section (AaFG 1404)."
+    },
+    {
+      "id": 23328,
+      "expect": [
+        "Meteor",
+        "51-504"
+      ],
+      "set": {
+        "manufacturer": "Armstrong Whitworth"
+      },
+      "why": "Built by Armstrong Whitworth per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

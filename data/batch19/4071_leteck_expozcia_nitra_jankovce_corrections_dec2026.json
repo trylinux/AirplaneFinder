@@ -1,0 +1,114 @@
+{
+  "museum_id": 4071,
+  "aircraft_patches": [
+    {
+      "id": 30407,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "tail_number": "3652",
+        "construction_number": "613652"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30408,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "set": {
+        "tail_number": "404",
+        "construction_number": "1J 0404",
+        "aliases": [
+          "MiG-17F",
+          "MiG17F",
+          "Fresco",
+          "MiG17",
+          "Chengdu F-5",
+          "Lim-5",
+          "Lim-6",
+          "S-104",
+          "Shenyang J-5",
+          "Lim-6bis"
+        ]
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30409,
+      "expect": [
+        "MiG-19",
+        null
+      ],
+      "set": {
+        "tail_number": "1048",
+        "construction_number": "651048"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30410,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "1112",
+        "construction_number": "961112"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30411,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "set": {
+        "tail_number": "5021",
+        "variant": "BM"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30412,
+      "expect": [
+        "Su-22",
+        null
+      ],
+      "set": {
+        "tail_number": "3312"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30413,
+      "expect": [
+        "L-39",
+        null
+      ],
+      "set": {
+        "tail_number": "1701",
+        "construction_number": "031701"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    },
+    {
+      "id": 30414,
+      "expect": [
+        "Mi-2",
+        null
+      ],
+      "set": {
+        "tail_number": "OM-PIS"
+      },
+      "why": "Per the museum's exhibit list (aeroslovakia.sk)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

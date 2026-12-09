@@ -1,0 +1,42 @@
+{
+  "museum_id": 2703,
+  "aircraft_patches": [
+    {
+      "id": 20961,
+      "expect": [
+        "FC-2",
+        "G-CAIH"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a reproduction built by its volunteers."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20962,
+      "expect": [
+        "Bolingbroke",
+        "9066"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed by the museum as an active restoration project."
+    },
+    {
+      "aircraft_id": 20968,
+      "expect": [
+        "CF-104",
+        "104704"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed by the museum as a restoration in progress."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

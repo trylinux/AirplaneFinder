@@ -1,0 +1,53 @@
+{
+  "museum_id": 2884,
+  "aircraft_patches": [
+    {
+      "id": 21627,
+      "expect": [
+        "Wessex",
+        null
+      ],
+      "set": {
+        "tail_number": "N7-214"
+      },
+      "why": "Serial N7-214 per the museum."
+    },
+    {
+      "id": 21625,
+      "expect": [
+        "Beaufort",
+        "A9-141"
+      ],
+      "set": {
+        "variant": "Mk VII"
+      },
+      "why": "Beaufort Mk VII per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21626,
+      "expect": [
+        "DHC-4",
+        "A4-228"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Largely restored and on static display, per the museum."
+    },
+    {
+      "aircraft_id": 21627,
+      "expect": [
+        "Wessex",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration since July 2017, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

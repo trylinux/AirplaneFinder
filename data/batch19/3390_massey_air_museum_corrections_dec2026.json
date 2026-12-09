@@ -1,0 +1,30 @@
+{
+  "museum_id": 3390,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25566,
+      "expect": [
+        "14-13",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Disassembled and awaiting hangar space, per the museum's newsletters."
+    },
+    {
+      "aircraft_id": 25567,
+      "expect": [
+        "GN-1",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Being covered, first flight planned 2026, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 3868,
+  "aircraft_patches": [
+    {
+      "id": 27311,
+      "expect": [
+        "V-77",
+        "N60924"
+      ],
+      "set": {
+        "aircraft_name": "Peter Pan"
+      },
+      "why": "Named 'Peter Pan' per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

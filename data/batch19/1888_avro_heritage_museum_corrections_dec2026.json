@@ -1,0 +1,19 @@
+{
+  "museum_id": 1888,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14267,
+      "expect": [
+        "Canberra",
+        "WK118"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum says this cockpit is currently in storage."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

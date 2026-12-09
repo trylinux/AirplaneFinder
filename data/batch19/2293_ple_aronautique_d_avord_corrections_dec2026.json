@@ -1,0 +1,42 @@
+{
+  "museum_id": 2293,
+  "aircraft_patches": [
+    {
+      "id": 19221,
+      "expect": [
+        "Alouette II",
+        "341"
+      ],
+      "set": {
+        "tail_number": "1306"
+      },
+      "why": "Alouette II n°1306 per the museum (the DB's '341' came from the unit name CIEH 341)."
+    },
+    {
+      "id": 19230,
+      "expect": [
+        "Fox",
+        null
+      ],
+      "set": {
+        "tail_number": "679"
+      },
+      "why": "Number 679 per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19226,
+      "expect": [
+        "Mirage III",
+        "214"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Moved off its plinth in autumn 2025 for restoration ahead of display in 2028, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

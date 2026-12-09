@@ -1,0 +1,22 @@
+{
+  "museum_id": 127,
+  "aircraft_patches": [
+    {
+      "id": 6626,
+      "expect": [
+        "Swee' Pea",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "V-tail",
+          "Sky Baby"
+        ]
+      },
+      "why": "Later renamed 'Sky Baby', per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

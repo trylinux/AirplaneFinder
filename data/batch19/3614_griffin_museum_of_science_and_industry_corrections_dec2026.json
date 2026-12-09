@@ -1,0 +1,31 @@
+{
+  "museum_id": 3614,
+  "aircraft_patches": [
+    {
+      "id": 26589,
+      "expect": [
+        "Flyer",
+        "N203WF"
+      ],
+      "set": {
+        "is_replica": true,
+        "aircraft_name": "The Spirit of Glen Ellyn"
+      },
+      "why": "The museum classes it as a replica, 'The Spirit of Glen Ellyn' (Wright Redux Association, 2003)."
+    },
+    {
+      "id": 26585,
+      "expect": [
+        "40",
+        "N288"
+      ],
+      "set": {
+        "variant": "B-2"
+      },
+      "why": "Boeing 40B-2 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

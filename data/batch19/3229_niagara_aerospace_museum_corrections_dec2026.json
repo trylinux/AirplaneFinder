@@ -1,0 +1,43 @@
+{
+  "museum_id": 3229,
+  "aircraft_patches": [
+    {
+      "id": 24587,
+      "expect": [
+        "P-39",
+        null
+      ],
+      "set": {
+        "tail_number": "44-9211",
+        "completeness": "fuselage"
+      },
+      "why": "SN 44-9211 per the museum; shown as the recovered fuselage only."
+    },
+    {
+      "id": 24591,
+      "expect": [
+        "D",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a replica (on loan from Old Rhinebeck)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24592,
+      "expect": [
+        "JN-4",
+        "N3409D"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Restoration finished (museum post, Oct 2023), now on view."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

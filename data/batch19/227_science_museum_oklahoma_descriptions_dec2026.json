@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Science Museum Oklahoma (museum id 227), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 227,
+  "source_slug": "museum-227",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 7523,
+      "expect": [
+        "108",
+        "N435D"
+      ],
+      "url": "https://www.sciencemuseumok.org/exhibits/",
+      "description": "A 1946 Stinson Voyager, a postwar four-seat light plane, is one of the vintage aircraft shown in the museum's Aviation Gallery."
+    },
+    {
+      "id": 7528,
+      "expect": [
+        "Sport",
+        null
+      ],
+      "url": "https://www.sciencemuseumok.org/exhibits/",
+      "description": "A Mong Sport, a small sport biplane of Tulsa design, is exhibited among the vintage aircraft in the Aviation Gallery."
+    }
+  ]
+}
