@@ -1,0 +1,32 @@
+{
+  "museum_id": 3171,
+  "aircraft_patches": [
+    {
+      "id": 23872,
+      "expect": [
+        "L-21",
+        "54-2533"
+      ],
+      "set": {
+        "construction_number": "18-3733",
+        "aliases": [
+          "N10365",
+          "54-2533",
+          "U-7A",
+          "PA-18",
+          "L21",
+          "L21B",
+          "U7A",
+          "PA18",
+          "Super Cub",
+          "SuperCub",
+          "E.I. 235"
+        ]
+      },
+      "why": "c/n 18-3733, Italian E.I. 235, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

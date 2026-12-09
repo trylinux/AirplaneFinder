@@ -1,0 +1,37 @@
+{
+  "museum_id": 195,
+  "aircraft_patches": [
+    {
+      "id": 7385,
+      "expect": [
+        "AH-1",
+        "68-15153"
+      ],
+      "set": {
+        "variant": "S"
+      },
+      "why": "Converted from AH-1G to AH-1S in the late 1970s, per the museum's article."
+    },
+    {
+      "id": 7388,
+      "expect": [
+        "H-34",
+        "71726"
+      ],
+      "set": {
+        "aliases": [
+          "H34",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "VH-34"
+        ]
+      },
+      "why": "The former 'Army One' VH-34, per the Texas Military Department."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

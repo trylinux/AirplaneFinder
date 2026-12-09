@@ -1,0 +1,19 @@
+{
+  "museum_id": 2715,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20823,
+      "expect": [
+        "DH.100",
+        "17031"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Moved into the Vampire Pavilion, opened 1 Apr 2026, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

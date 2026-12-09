@@ -1,0 +1,95 @@
+{
+  "museum_id": 2346,
+  "aircraft_patches": [
+    {
+      "id": 18606,
+      "expect": [
+        "Mi-1",
+        "3009"
+      ],
+      "set": {
+        "tail_number": "403009"
+      },
+      "why": "Serial 403009 per CELAG's serial table (DB had 3009)."
+    },
+    {
+      "id": 18608,
+      "expect": [
+        "H-19",
+        "4525"
+      ],
+      "set": {
+        "tail_number": "55-957",
+        "aliases": [
+          "H19",
+          "H-19D",
+          "H19D",
+          "Chickasaw",
+          "S-55",
+          "S55",
+          "Whirlwind"
+        ]
+      },
+      "why": "55-957 per CELAG (DB had 4525); 'RHC' was the regiment it guarded, not a code."
+    },
+    {
+      "id": 18609,
+      "expect": [
+        "Alouette II",
+        "57"
+      ],
+      "set": {
+        "tail_number": "1071"
+      },
+      "why": "Serial 1071 per CELAG; 57/JL is its code."
+    },
+    {
+      "id": 18611,
+      "expect": [
+        "Alouette II",
+        "488"
+      ],
+      "set": {
+        "tail_number": "1488"
+      },
+      "why": "Serial 1488 per CELAG (DB had 488)."
+    },
+    {
+      "id": 18617,
+      "expect": [
+        "Alouette III",
+        "2112"
+      ],
+      "set": {
+        "variant": "SA 319B"
+      },
+      "why": "SA 319B per CELAG."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 18618,
+      "expect": [
+        "SO.1221",
+        "FC-1"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (http://celag.free.fr/museum/so1221/so1221_0.htm)."
+    },
+    {
+      "aircraft_id": 18611,
+      "expect": [
+        "Alouette II",
+        "488"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration per CELAG."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

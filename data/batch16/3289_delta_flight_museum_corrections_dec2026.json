@@ -1,0 +1,122 @@
+{
+  "museum_id": 3289,
+  "aircraft_patches": [
+    {
+      "id": 24807,
+      "expect": [
+        "757",
+        "N608DA"
+      ],
+      "set": {
+        "tail_number": "N608DL"
+      },
+      "why": "N608DL per the museum (DB had N608DA)."
+    },
+    {
+      "id": 24808,
+      "expect": [
+        "DC-3",
+        null
+      ],
+      "set": {
+        "tail_number": "NC28341",
+        "model_name": null
+      },
+      "why": "NC28341 per the museum; the model_name field held the registration."
+    },
+    {
+      "id": 24815,
+      "expect": [
+        "10",
+        null
+      ],
+      "set": {
+        "tail_number": "NC4576",
+        "aliases": [
+          "Waco 125",
+          "Northwest Waco",
+          "GXE",
+          "Waco 10",
+          "Waco GXE",
+          "WacoGXE",
+          "NC4576"
+        ]
+      },
+      "why": "NC4576 per the museum (alias had NC4546)."
+    },
+    {
+      "id": 24806,
+      "expect": [
+        "747",
+        "N661US"
+      ],
+      "set": {
+        "aliases": [
+          "Ship 6301",
+          "747-451",
+          "Jumbo",
+          "Jumbo Jet",
+          "JumboJet",
+          "N401PW"
+        ]
+      },
+      "why": "Earlier N401PW per the museum; it was never a Shuttle Carrier Aircraft."
+    },
+    {
+      "id": 24814,
+      "expect": [
+        "6",
+        "N8878"
+      ],
+      "set": {
+        "aliases": [
+          "Travel Air 6000",
+          "477W"
+        ]
+      },
+      "why": "First registered 477W per the museum."
+    },
+    {
+      "id": 24811,
+      "expect": [
+        "L-1011",
+        "N1011"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum shows the forward fuselage only (now a conference room)."
+    },
+    {
+      "id": 24812,
+      "expect": [
+        "880",
+        "N880AJ"
+      ],
+      "set": {
+        "completeness": "cockpit",
+        "aliases": [
+          "CV-880-22-1",
+          "N801TW",
+          "N8489H",
+          "N871TW"
+        ]
+      },
+      "why": "Cockpit only; N801TW, N8489H, N871TW per the museum."
+    },
+    {
+      "id": 24817,
+      "expect": [
+        "Duster",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a full-scale model."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
