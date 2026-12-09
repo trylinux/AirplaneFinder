@@ -1,0 +1,301 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Duplicate-museum merges (tier A). Review DUPLICATE_MUSEUMS_DEC2026.md, run with --apply --delete, then DELETE each emptied museum listed there.",
+  "deletes": [
+    {
+      "id": 37864,
+      "expect": [
+        "Jetstream",
+        "B-HRS"
+      ],
+      "museum_id": 6269,
+      "why": "Duplicate: museum 6269 (Kai Tak Runway Park Jetstream Display) is a second record of museum 4015 (Kai Tak Runway Park Jetstream 41 -- Hong Kong), 0.0 km apart; this airframe is kept as 27785."
+    },
+    {
+      "id": 37984,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "museum_id": 6053,
+      "why": "Duplicate: museum 6053 (Musée et Monument des Martyrs -- Tizi Ouzou) is a second record of museum 810 (Musee et Monument des Martyrs de Tizi Ouzou), 0.0 km apart; this airframe is kept as 10788."
+    },
+    {
+      "id": 37910,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "museum_id": 6079,
+      "why": "Duplicate: museum 6079 (Lycee Ibn Khaldoun T-6 Display -- Mtorrech) is a second record of museum 844 (Lycee Ibn Khaldoun Aircraft Display), 0.0 km apart; this airframe is kept as 10779."
+    },
+    {
+      "id": 37945,
+      "expect": [
+        "65",
+        null
+      ],
+      "museum_id": 6100,
+      "why": "Duplicate: museum 6100 (Mang'u High School Aircraft Display -- Thika) is a second record of museum 798 (Mang'u High School), 0.001 km apart; this airframe is kept as 10698."
+    },
+    {
+      "id": 37573,
+      "expect": [
+        "D.9",
+        "5Y-ALI"
+      ],
+      "museum_id": 6103,
+      "why": "Duplicate: museum 6103 (Aero Club of East Africa Jodel D.9 -- Nairobi Wilson) is a second record of museum 795 (Aero Club of East Africa), 0.001 km apart; this airframe is kept as 10681."
+    },
+    {
+      "id": 37964,
+      "expect": [
+        "Su-17",
+        null
+      ],
+      "museum_id": 6044,
+      "why": "Duplicate: museum 6044 (Mersa Matruh Air Base Su-17 Gate Guard) is a second record of museum 830 (Mersa Matruh Su-17 Monument), 0.0 km apart; this airframe is kept as 10784."
+    },
+    {
+      "id": 37671,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "museum_id": 6042,
+      "why": "Duplicate: museum 6042 (Beni Suef Air Base Su-7 Gate Guard) is a second record of museum 812 (Beni Suef Su-7 Monument), 0.0 km apart; this airframe is kept as 10713."
+    },
+    {
+      "id": 37834,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "museum_id": 6248,
+      "why": "Duplicate: museum 6248 (Ho Huu Tiep B-52 Wreck -- Hanoi) is a second record of museum 639 (Huu Tiep Lake B-52 Wreck Site), 0.004 km apart; this airframe is kept as 9555."
+    },
+    {
+      "id": 37872,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "museum_id": 6255,
+      "why": "Duplicate: museum 6255 (Khe Sanh Combat Base / San bay Ta Con) is a second record of museum 642 (Ta Con Airfield Historic Site (Khe Sanh Combat Base)), 0.047 km apart; this airframe is kept as 9567."
+    },
+    {
+      "id": 37873,
+      "expect": [
+        "CH-47",
+        null
+      ],
+      "museum_id": 6255,
+      "why": "Duplicate: museum 6255 (Khe Sanh Combat Base / San bay Ta Con) is a second record of museum 642 (Ta Con Airfield Historic Site (Khe Sanh Combat Base)), 0.047 km apart; this airframe is kept as 9569."
+    },
+    {
+      "id": 37874,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6255,
+      "why": "Duplicate: museum 6255 (Khe Sanh Combat Base / San bay Ta Con) is a second record of museum 642 (Ta Con Airfield Historic Site (Khe Sanh Combat Base)), 0.047 km apart; this airframe is kept as 9570."
+    },
+    {
+      "id": 37860,
+      "expect": [
+        "737",
+        null
+      ],
+      "museum_id": 6284,
+      "why": "Duplicate: museum 6284 (ITE College Central Boeing 737 Trainer -- Singapore) is a second record of museum 531 (ITE College Central), 0.006 km apart; this airframe is kept as 8848."
+    },
+    {
+      "id": 37974,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "museum_id": 6045,
+      "why": "Duplicate: museum 6045 (Minya Air Base L-29 Gate Guard) is a second record of museum 831 (Minya L-29 Monument), 0.0 km apart; this airframe is kept as 10785."
+    },
+    {
+      "id": 37798,
+      "expect": [
+        "CM.170",
+        null
+      ],
+      "museum_id": 6218,
+      "why": "Duplicate: museum 6218 (Franceville Fouga Magister Display) is a second record of museum 1794 (Monument Fouga Magister de Mvengue), 0.001 km apart; this airframe is kept as 14130."
+    },
+    {
+      "id": 38270,
+      "expect": [
+        "PA-31",
+        null
+      ],
+      "museum_id": 6106,
+      "why": "Duplicate: museum 6106 (Stanley's Haven Piper Navajo Playground -- Murang'a) is a second record of museum 801 (Stanley's Haven), 0.0 km apart; this airframe is kept as 10704."
+    },
+    {
+      "id": 37906,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "museum_id": 6048,
+      "why": "Duplicate: museum 6048 (Luxor Airport Road Aircraft Monuments) is a second record of museum 828 (Luxor Military Aircraft Display), 0.0 km apart; this airframe is kept as 10776."
+    },
+    {
+      "id": 37907,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6048,
+      "why": "Duplicate: museum 6048 (Luxor Airport Road Aircraft Monuments) is a second record of museum 828 (Luxor Military Aircraft Display), 0.0 km apart; this airframe is kept as 10777."
+    },
+    {
+      "id": 37908,
+      "expect": [
+        "Su-17",
+        null
+      ],
+      "museum_id": 6048,
+      "why": "Duplicate: museum 6048 (Luxor Airport Road Aircraft Monuments) is a second record of museum 828 (Luxor Military Aircraft Display), 0.0 km apart; this airframe is kept as 10778."
+    },
+    {
+      "id": 37609,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "museum_id": 6247,
+      "why": "Duplicate: museum 6247 (Bao tang Chien thang B52 (B-52 Victory Museum) -- Hanoi) is a second record of museum 638 (B-52 Victory Museum), 0.03 km apart; this airframe is kept as 9534."
+    },
+    {
+      "id": 37608,
+      "expect": [
+        "MiG-21",
+        "5033"
+      ],
+      "museum_id": 6247,
+      "why": "Duplicate: museum 6247 (Bao tang Chien thang B52 (B-52 Victory Museum) -- Hanoi) is a second record of museum 638 (B-52 Victory Museum), 0.03 km apart; this airframe is kept as 9535."
+    },
+    {
+      "id": 37765,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "museum_id": 6251,
+      "why": "Duplicate: museum 6251 (Dinh Doc Lap (Independence Palace) Aircraft Displays -- Ho Chi Minh City) is a second record of museum 650 (Independence Palace), 0.011 km apart; this airframe is kept as 9556."
+    },
+    {
+      "id": 37766,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6251,
+      "why": "Duplicate: museum 6251 (Dinh Doc Lap (Independence Palace) Aircraft Displays -- Ho Chi Minh City) is a second record of museum 650 (Independence Palace), 0.011 km apart; this airframe is kept as 9557."
+    },
+    {
+      "id": 38188,
+      "expect": [
+        "H-19",
+        null
+      ],
+      "museum_id": 6203,
+      "why": "Duplicate: museum 6203 (Sikorsky H-19 Display -- Aburi) is a second record of museum 852 (Aburi Botanical Gardens), 0.0 km apart; this airframe is kept as 10824."
+    },
+    {
+      "id": 37675,
+      "expect": [
+        "HA-200",
+        null
+      ],
+      "museum_id": 6050,
+      "why": "Duplicate: museum 6050 (Bilbays Air Base Preserved Trainers) is a second record of museum 813 (Bilbeis Air Force Academy Display), 0.0 km apart; this airframe is kept as 10715."
+    },
+    {
+      "id": 37674,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "museum_id": 6050,
+      "why": "Duplicate: museum 6050 (Bilbays Air Base Preserved Trainers) is a second record of museum 813 (Bilbeis Air Force Academy Display), 0.0 km apart; this airframe is kept as 10714."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 10779,
+      "museum_id": 844,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "construction_number": "197-98"
+      },
+      "requires_delete": 37910,
+      "why": "Identity carried over from the duplicate 37910 (museum 6079)."
+    },
+    {
+      "id": 10681,
+      "museum_id": 795,
+      "expect": [
+        "D.9",
+        null
+      ],
+      "set": {
+        "tail_number": "5Y-ALI",
+        "construction_number": "527"
+      },
+      "requires_delete": 37573,
+      "why": "Identity carried over from the duplicate 37573 (museum 6103)."
+    },
+    {
+      "id": 9555,
+      "museum_id": 639,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "set": {
+        "variant": "G"
+      },
+      "requires_delete": 37834,
+      "why": "Identity carried over from the duplicate 37834 (museum 6248)."
+    },
+    {
+      "id": 9535,
+      "museum_id": 638,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "5033"
+      },
+      "requires_delete": 37608,
+      "why": "Identity carried over from the duplicate 37608 (museum 6247)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 37909,
+      "from_museum_id": 6048,
+      "to_museum_id": 828,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Museum 6048 duplicates museum 828; no matching record there, so moved."
+    }
+  ]
+}
