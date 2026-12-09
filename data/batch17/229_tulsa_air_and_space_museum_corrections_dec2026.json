@@ -1,0 +1,19 @@
+{
+  "museum_id": 229,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7560,
+      "expect": [
+        "A-10",
+        "78-0591"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Displayed on the museum grounds (repaint planned), per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

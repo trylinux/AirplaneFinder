@@ -1,0 +1,31 @@
+{
+  "museum_id": 2986,
+  "aircraft_patches": [
+    {
+      "id": 22843,
+      "expect": [
+        "J 35",
+        "35597"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum's climb-in Draken cockpit section."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22842,
+      "expect": [
+        "S 32",
+        "32940"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "On display in the museum hangar (rebuilt from three Lansens), per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

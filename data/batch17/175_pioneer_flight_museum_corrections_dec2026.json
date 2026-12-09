@@ -1,0 +1,63 @@
+{
+  "museum_id": 175,
+  "aircraft_patches": [
+    {
+      "id": 7174,
+      "expect": [
+        "XI",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Blériot XI replica, per the museum."
+    },
+    {
+      "id": 7175,
+      "expect": [
+        "Valkyrie",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "ASL Valkyrie replica, per the museum."
+    },
+    {
+      "id": 7176,
+      "expect": [
+        "Penguin",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Breese Penguin replica, per the museum."
+    },
+    {
+      "id": 7177,
+      "expect": [
+        "2T-1",
+        "NC318Y"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Wilcox-built replica (first flown 1976), per the museum."
+    },
+    {
+      "id": 7180,
+      "expect": [
+        "Bathtub",
+        "N14HD"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Dahler-built reproduction (first flown 1983), per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

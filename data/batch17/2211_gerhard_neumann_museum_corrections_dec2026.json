@@ -1,0 +1,30 @@
+{
+  "museum_id": 2211,
+  "aircraft_patches": [
+    {
+      "id": 17234,
+      "expect": [
+        "MiG-21",
+        "1874"
+      ],
+      "set": {
+        "operator_country": "HU"
+      },
+      "why": "Given by the Hungarian Air Force (ex 'Sky Hussars'), per the museum."
+    },
+    {
+      "id": 17233,
+      "expect": [
+        "Lampyridae",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's Lampyridae is the 4:5-scale wind-tunnel model, not a full-size airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

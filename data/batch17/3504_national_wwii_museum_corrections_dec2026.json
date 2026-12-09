@@ -1,0 +1,40 @@
+{
+  "museum_id": 3504,
+  "aircraft_patches": [
+    {
+      "id": 26015,
+      "expect": [
+        "B-24",
+        null
+      ],
+      "set": {
+        "variant": "D",
+        "completeness": "cockpit",
+        "aliases": [
+          "B24",
+          "Liberator",
+          "Liberator Express",
+          "LiberatorExpress",
+          "Privateer",
+          "B24D"
+        ]
+      },
+      "why": "B-24D forward fuselage 'Over Exposed' per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26008,
+      "expect": [
+        "TBM",
+        "69374"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Removed from display for restoration (due back late 2026), per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,87 @@
+{
+  "museum_id": 2821,
+  "aircraft_patches": [
+    {
+      "id": 20643,
+      "expect": [
+        "Harvard",
+        "20422"
+      ],
+      "set": {
+        "aliases": [
+          "AT-6",
+          "AT6",
+          "T-6",
+          "T6",
+          "Texan",
+          "Harvard",
+          "CCF-4-213",
+          "CF-RZW",
+          "Mosquito",
+          "SNJ",
+          "C-FRZW"
+        ]
+      },
+      "why": "Current registration C-FRZW per the association."
+    },
+    {
+      "id": 20644,
+      "expect": [
+        "Harvard",
+        "20436"
+      ],
+      "set": {
+        "aliases": [
+          "AT-6",
+          "AT6",
+          "T-6",
+          "T6",
+          "Texan",
+          "Harvard",
+          "CCF-4-227",
+          "C-FWLH",
+          "Mosquito",
+          "SNJ",
+          "CF-WWI",
+          "N436WL"
+        ]
+      },
+      "why": "Earlier CF-WWI and N436WL per the association."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20636,
+      "expect": [
+        "Harvard",
+        "3191"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Out of service since 2005 for a full restoration, per the association."
+    },
+    {
+      "aircraft_id": 20641,
+      "expect": [
+        "Harvard",
+        "20304"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration to flying condition 'almost complete', per the association."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://www.harvards.com/"
+    },
+    "why": "The association's own site; the record had none."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "museum_id": 237,
+  "aircraft_patches": [
+    {
+      "id": 7571,
+      "expect": [
+        "B-52",
+        "56-0695"
+      ],
+      "set": {
+        "aircraft_name": "Early Riser"
+      },
+      "why": "Named 'Early Riser' per Tinker AFB."
+    },
+    {
+      "id": 7574,
+      "expect": [
+        "F-4",
+        "66-7518"
+      ],
+      "set": {
+        "aircraft_name": "Miss Piggy"
+      },
+      "why": "Named 'Miss Piggy' per Tinker AFB."
+    },
+    {
+      "id": 7577,
+      "expect": [
+        "EA-6",
+        "158034"
+      ],
+      "set": {
+        "aircraft_name": "USS Constellation"
+      },
+      "why": "Named 'USS Constellation' per Tinker AFB."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

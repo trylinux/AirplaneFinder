@@ -1,0 +1,83 @@
+{
+  "museum_id": 4002,
+  "aircraft_patches": [
+    {
+      "id": 27770,
+      "expect": [
+        "Citation V",
+        "B-7022"
+      ],
+      "set": {
+        "model": "Citation VI",
+        "aliases": [
+          "Citation",
+          "B7022",
+          "Flight-inspection aircraft",
+          "Citation VI",
+          "650",
+          "B-4106"
+        ]
+      },
+      "why": "Cessna 650 Citation VI (ex B-4106) per the museum."
+    },
+    {
+      "id": 27768,
+      "expect": [
+        "A310",
+        "B-2301"
+      ],
+      "set": {
+        "variant": "200",
+        "aliases": [
+          "A310",
+          "B2301"
+        ]
+      },
+      "why": "A310-200 per the museum."
+    },
+    {
+      "id": 27767,
+      "expect": [
+        "BAe 146",
+        "B-2701"
+      ],
+      "set": {
+        "variant": "100"
+      },
+      "why": "BAe 146-100 per the museum."
+    },
+    {
+      "id": 27766,
+      "expect": [
+        "HS-121",
+        "B-2207"
+      ],
+      "set": {
+        "aliases": [
+          "HS121",
+          "HS-121",
+          "Trident",
+          "B2207",
+          "DH.121",
+          "B-294"
+        ]
+      },
+      "why": "Formerly B-294 per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 27768,
+      "expect": [
+        "A310",
+        "B-2301"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Cabin being converted to a classroom (from 25 Jun 2025, due by Mar 2027), per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

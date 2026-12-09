@@ -1,0 +1,65 @@
+{
+  "museum_id": 4009,
+  "aircraft_patches": [
+    {
+      "id": 27799,
+      "expect": [
+        "701",
+        null
+      ],
+      "set": {
+        "manufacturer": "Harbin"
+      },
+      "why": "Built by Harbin State Factory 122 (copy of the Bell 47G-3); NUAA only received it, per the museum."
+    },
+    {
+      "id": 27801,
+      "expect": [
+        "AS350",
+        null
+      ],
+      "set": {
+        "manufacturer": "Eurocopter"
+      },
+      "why": "Eurocopter AS350B3 per the museum."
+    },
+    {
+      "id": 27800,
+      "expect": [
+        "AC313",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "AC313",
+          "AC-313",
+          "Z-8",
+          "Z8",
+          "Z-8F100"
+        ]
+      },
+      "why": "Z-8F100 per the museum."
+    },
+    {
+      "id": 27796,
+      "expect": [
+        "CK-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "CK1",
+          "CK-1",
+          "长空一号",
+          "Chang Kong-1",
+          "ChangKong-1",
+          "Ba-5"
+        ]
+      },
+      "why": "Military designation Ba-5 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,43 @@
+{
+  "museum_id": 2862,
+  "aircraft_patches": [
+    {
+      "id": 21843,
+      "expect": [
+        "F-111",
+        "A8-147"
+      ],
+      "set": {
+        "variant": "C"
+      },
+      "why": "F-111C A8-147 per the museum (A8-147 is in the F-111C block)."
+    },
+    {
+      "id": 21849,
+      "expect": [
+        "652",
+        null
+      ],
+      "set": {
+        "tail_number": "MG422",
+        "variant": "Mk I"
+      },
+      "why": "Anson Mk I MG422 per the museum's linked AMNN page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21849,
+      "expect": [
+        "652",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://ehham.org.au/the-collection/#anson)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

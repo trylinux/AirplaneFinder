@@ -1,0 +1,28 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 17 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 28778,
+      "expect": [
+        "F-15",
+        null
+      ],
+      "museum_id": 4343,
+      "why": "Daikeien: both F-15J nose records describe the same nose from the 1995 accidental shoot-down; this one has no serial (kept: 28770, 52-8846)."
+    },
+    {
+      "id": 18907,
+      "expect": [
+        "129",
+        "F-BBSK"
+      ],
+      "museum_id": 2332,
+      "why": "Le Grenier closed in 2019; Mauboussin 129 F-BBSK is on display at Morbihan Aéro Musée, which already lists it (19106)."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

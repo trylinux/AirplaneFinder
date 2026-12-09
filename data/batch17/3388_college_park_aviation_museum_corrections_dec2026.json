@@ -1,0 +1,85 @@
+{
+  "museum_id": 3388,
+  "aircraft_patches": [
+    {
+      "id": 25523,
+      "expect": [
+        "Model B",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Wright Model B reproduction (Ken Hyde), per the museum."
+    },
+    {
+      "id": 25524,
+      "expect": [
+        "D",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Curtiss Model D reproduction, museum-built 2010, per the museum."
+    },
+    {
+      "id": 25525,
+      "expect": [
+        "XI",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Blériot XI reproduction, museum-built 2002, per the museum."
+    },
+    {
+      "id": 25526,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "set": {
+        "year_built": 1916
+      },
+      "why": "1916 per the museum."
+    },
+    {
+      "id": 25529,
+      "expect": [
+        "J-2",
+        "NC16769"
+      ],
+      "set": {
+        "construction_number": "771"
+      },
+      "why": "c/n 771 per the museum."
+    },
+    {
+      "id": 25530,
+      "expect": [
+        "BL-65",
+        "N23624"
+      ],
+      "set": {
+        "construction_number": "1349"
+      },
+      "why": "c/n 1349 per the museum."
+    },
+    {
+      "id": 25533,
+      "expect": [
+        "415",
+        "N99182"
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "The museum's 'half Ercoupe' cutaway."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
