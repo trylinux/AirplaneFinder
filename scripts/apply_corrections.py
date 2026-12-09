@@ -46,13 +46,24 @@ def norm(v):
 
 
 def guard(client, aid, expect, museum_id):
-    d = client.get(f"/api/v1/aircraft/{aid}")
+    try:
+        d = client.get(f"/api/v1/aircraft/{aid}")
+    except ApiError as e:
+        if e.status != 404:
+            raise
+        # Already gone (e.g. a re-run after its delete succeeded): never matches.
+        return False, {"_gone": True}, None
     a = d["aircraft"]
     link = next((m for m in d.get("museums", []) if m["id"] == museum_id), None)
     model, tail = expect
     ok = (link is not None and a.get("model") == model
           and norm(a.get("tail_number")) == norm(tail))
     return ok, a, link
+
+
+def why_skip(a):
+    return "\n        ** SKIP: " + ("record no longer exists" if a.get("_gone")
+                                    else "changed since review")
 
 
 def call(fn, *a):
@@ -103,7 +114,7 @@ def main():
         print(f"  PATCH aircraft {c['id']:>6} {a.get('model')} "
               f"{a.get('variant') or ''} {a.get('tail_number') or '-'} -> {c['set']}"
               f"\n        {c['why']}" + (f" [after delete {dep}]" if dep else "")
-              + ("" if ok else "\n        ** SKIP: changed since review"))
+              + ("" if ok else why_skip(a)))
         if ok:
             patches.append((dep, ("patch", f"/api/v1/aircraft/{c['id']}", c["set"])))
     for c in spec.get("exhibit_patches", []):
@@ -112,7 +123,7 @@ def main():
         cur = link and link.get("display_status")
         print(f"  PATCH exhibit  {lid} ({a.get('model')} {a.get('tail_number') or '-'}) "
               f"{cur} -> {c['set']}\n        {c['why']}"
-              + ("" if ok and lid else "\n        ** SKIP: changed since review"))
+              + ("" if ok and lid else why_skip(a)))
         if ok and lid:
             plan.append(("patch", f"/api/v1/exhibits/{lid}", c["set"]))
     for c in spec.get("relinks", []):
@@ -122,7 +133,7 @@ def main():
         print(f"  RELINK aircraft {c['aircraft_id']:>5} {a.get('model')} "
               f"{a.get('variant') or ''} {a.get('tail_number') or '-'}: museum {src} -> {dst}"
               f" ({c.get('display_status', 'on_display')})\n        {c['why']}"
-              + ("" if ok and lid else "\n        ** SKIP: changed since review"))
+              + ("" if ok and lid else why_skip(a)))
         if ok and lid:
             body = {"aircraft_id": c["aircraft_id"], "museum_id": dst,
                     "display_status": c.get("display_status", "on_display")}
@@ -130,8 +141,13 @@ def main():
                 body["notes"] = c["notes"]
             plan.append(("link", "/api/v1/exhibits", body))
             plan.append(("delete", f"/api/v1/exhibits/{lid}", None))
+    already_deleted = set()
     for c in spec.get("deletes", []):
         ok, a, _ = guard(client, c["id"], c["expect"], c.get("museum_id", mid))
+        if a.get("_gone"):
+            already_deleted.add(c["id"])
+            print(f"  DELETE aircraft {c['id']:>5}: already deleted - skip")
+            continue
         print(f"  DELETE aircraft {c['id']:>5} {a.get('model')} "
               f"{a.get('tail_number') or '-'}: {c['why']}"
               + ("" if ok else "\n        ** SKIP: changed since review"))
@@ -139,6 +155,7 @@ def main():
             plan.append(("delete", f"/api/v1/aircraft/{c['id']}", None))
     planned_deletes = {int(step[1].rsplit("/", 1)[1]) for step in plan
                        if step[0] == "delete" and "/aircraft/" in step[1]}
+    planned_deletes |= already_deleted
     for dep, step in patches:
         if dep is None:
             plan.append(step)

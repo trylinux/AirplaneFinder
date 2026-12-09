@@ -25,6 +25,8 @@ class FakeClient:
 
     def get(self, path):
         aid = int(path.rsplit("/", 1)[1])
+        if aid not in self.db:
+            raise self.ApiError(404, {"error": "not found"}, path)
         a, mid = self.db[aid]
         return {"aircraft": a, "museums": [{"id": mid, "link_id": aid + 1000}]}
 
@@ -48,6 +50,7 @@ def run(tmp_path, monkeypatch):
 
     def _run(spec, *flags):
         client = FakeClient(db)
+        client.ApiError = mod.ApiError
         monkeypatch.setattr(mod, "AirplaneClient", lambda: client)
         f = tmp_path / "spec.json"
         f.write_text(json.dumps(spec))
@@ -95,3 +98,35 @@ def test_independent_patch_unaffected(run):
         {"id": 3, "expect": ["T-33", "X"], "set": {"variant": "A"}, "why": "v"}]}
     rc, calls = run(spec, "--apply")
     assert calls == [("patch", "/api/v1/aircraft/3")]
+
+
+def test_rerun_after_delete_skips_missing_record(run, capsys):
+    """A delete that already happened (404) must not crash the re-run; the
+    survivor patch it guards is still planned (its own guard decides)."""
+    spec = json.loads(json.dumps(SPEC))
+    spec["deletes"][0]["id"] = 99
+    spec["aircraft_patches"][0]["requires_delete"] = 99
+    rc, calls = run(spec, "--apply", "--delete")
+    assert rc == 0
+    assert calls == [("patch", "/api/v1/aircraft/2")]
+    assert "already deleted - skip" in capsys.readouterr().out
+
+
+def test_patch_on_missing_record_is_skipped(run, capsys):
+    spec = {"museum_id": 30, "aircraft_patches": [
+        {"id": 99, "expect": ["T-33", "X"], "set": {"variant": "A"}, "why": "v"}]}
+    rc, calls = run(spec, "--apply")
+    assert rc == 0 and calls == []
+    assert "record no longer exists" in capsys.readouterr().out
+
+
+def test_other_api_errors_still_raise(run, monkeypatch):
+    spec = {"museum_id": 30, "aircraft_patches": [
+        {"id": 3, "expect": ["T-33", "X"], "set": {"variant": "A"}, "why": "v"}]}
+
+    def boom(self, path):
+        raise self.ApiError(500, {"error": "x"}, path)
+    monkeypatch.setattr(FakeClient, "get", boom)
+    with pytest.raises(Exception) as ei:
+        run(spec, "--apply")
+    assert getattr(ei.value, "status", None) == 500
