@@ -1,0 +1,22 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 11902,
+      "museum_id": 1356,
+      "expect": [
+        "Yak-9",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a reproduction (Gatchina)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,40 @@
+{
+  "museum_id": 718,
+  "aircraft_patches": [
+    {
+      "id": 10342,
+      "expect": [
+        "Blackhawk",
+        null
+      ],
+      "set": {
+        "year_built": 1929
+      },
+      "why": "'1929 Butler Blackhawk' per the museum."
+    },
+    {
+      "id": 10336,
+      "expect": [
+        "E-2",
+        null
+      ],
+      "set": {
+        "year_built": 1930,
+        "aliases": [
+          "N10547",
+          "E2",
+          "Cub",
+          "Piper Cub",
+          "PiperCub",
+          "Taylor Cub",
+          "TaylorCub",
+          "Cub #1"
+        ]
+      },
+      "why": "'1930 Taylor E-2 \"Cub #1\"' per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
