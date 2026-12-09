@@ -1,0 +1,81 @@
+{
+  "museum_id": 3601,
+  "aircraft_patches": [
+    {
+      "id": 26457,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a replica."
+    },
+    {
+      "id": 26465,
+      "expect": [
+        "NYP",
+        "N7209"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a replica (a B-1 Brougham reworked for the 1957 film)."
+    },
+    {
+      "id": 26458,
+      "expect": [
+        "40",
+        "N285"
+      ],
+      "set": {
+        "variant": "B-2"
+      },
+      "why": "40-B2 per the museum."
+    },
+    {
+      "id": 26461,
+      "expect": [
+        "JN-4",
+        "38428"
+      ],
+      "set": {
+        "variant": "D"
+      },
+      "why": "JN-4D 'Canuck' per the museum."
+    },
+    {
+      "id": 26463,
+      "expect": [
+        "Vega",
+        "N965Y"
+      ],
+      "set": {
+        "variant": "5B"
+      },
+      "why": "Vega 5B per the museum."
+    },
+    {
+      "id": 26464,
+      "expect": [
+        "SB-1",
+        "NC857"
+      ],
+      "set": {
+        "model": "SM-1",
+        "aircraft_name": "Pride of Detroit",
+        "wing_type": "monoplane",
+        "aliases": [
+          "Detroiter",
+          "SM-1",
+          "SM1"
+        ]
+      },
+      "why": "SM-1 Detroiter monoplane 'Pride of Detroit' (NC857) per the museum; SB-1 is the biplane."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

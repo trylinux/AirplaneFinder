@@ -1,0 +1,59 @@
+{
+  "museum_id": 2000,
+  "aircraft_patches": [
+    {
+      "id": 14846,
+      "expect": [
+        "Harrier",
+        "XW934"
+      ],
+      "set": {
+        "construction_number": "212017"
+      },
+      "why": "c/n 212017 per the museum's own page."
+    },
+    {
+      "id": 14841,
+      "expect": [
+        "Scout",
+        "XP848"
+      ],
+      "set": {
+        "construction_number": "F.9474"
+      },
+      "why": "c/n F.9474 per the museum's own page."
+    },
+    {
+      "id": 14840,
+      "expect": [
+        "Gnat",
+        "XP516"
+      ],
+      "set": {
+        "aliases": [
+          "8580M",
+          "Ajeet",
+          "Gnat",
+          "Sabre Slayer",
+          "SabreSlayer",
+          "XP532"
+        ]
+      },
+      "why": "Composite: rear fuselage from XP532, per the museum."
+    },
+    {
+      "id": 14837,
+      "expect": [
+        "Canberra",
+        "WT309"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum shows the cockpit and nose section only."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

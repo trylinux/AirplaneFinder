@@ -1,0 +1,57 @@
+{
+  "museum_id": 2725,
+  "aircraft_patches": [
+    {
+      "id": 20333,
+      "expect": [
+        "CH-127",
+        "9592"
+      ],
+      "set": {
+        "aliases": [
+          "CH127",
+          "Workhorse",
+          "H-21",
+          "H21",
+          "H-44A"
+        ]
+      },
+      "why": "The museum calls it an H-44A."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20335,
+      "expect": [
+        "Anson",
+        "7135"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Restoration finished in 2009; on display indoors per the museum."
+    },
+    {
+      "aircraft_id": 20333,
+      "expect": [
+        "CH-127",
+        "9592"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the museum's Air Park."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://www.gmam.ca"
+    },
+    "why": "The museum's own site; the record had none."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "museum_id": 1809,
+  "aircraft_patches": [
+    {
+      "id": 15387,
+      "expect": [
+        "Swordfish",
+        "W5856"
+      ],
+      "set": {
+        "variant": "Mk I",
+        "aliases": [
+          "G-BMGC",
+          "Stringbag",
+          "Swordfish"
+        ]
+      },
+      "why": "Mk I per the museum."
+    },
+    {
+      "id": 15393,
+      "expect": [
+        "Chipmunk",
+        "WB657"
+      ],
+      "set": {
+        "aircraft_name": "Spirit of Hill Street"
+      },
+      "why": "Named 'Spirit of Hill Street' per Navy Wings."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15390,
+      "expect": [
+        "Sea Hawk",
+        "WV908"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "In the Yeovilton heritage hangar for return to flight since 2022, per Navy Wings."
+    },
+    {
+      "aircraft_id": 15393,
+      "expect": [
+        "Chipmunk",
+        "WB657"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Restoration finished; unveiled Aug 2024, per Navy Wings."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

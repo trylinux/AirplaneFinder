@@ -1,0 +1,152 @@
+{
+  "museum_id": 2269,
+  "aircraft_patches": [
+    {
+      "id": 19098,
+      "expect": [
+        "H-34",
+        "705"
+      ],
+      "set": {
+        "construction_number": "SA.29",
+        "aliases": [
+          "H34",
+          "H-34",
+          "HSS",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "58-705"
+        ]
+      },
+      "why": "H-34A c/n SA.29, 58-705, per the museum's own page."
+    },
+    {
+      "id": 19106,
+      "expect": [
+        "120",
+        null
+      ],
+      "set": {
+        "tail_number": "F-BBSK",
+        "construction_number": "191",
+        "aliases": [
+          "Mauboussin 120",
+          "Corsaire",
+          "M.129"
+        ]
+      },
+      "why": "M.129 no. 191, F-BBSK, per the museum's own page."
+    },
+    {
+      "id": 19107,
+      "expect": [
+        "HM.14",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "HM14",
+          "HM.14",
+          "Pou-du-Ciel",
+          "Flying Flea",
+          "FlyingFlea",
+          "Pou du Ciel",
+          "Sky Louse",
+          "SkyLouse",
+          "HM.360"
+        ]
+      },
+      "why": "The museum identifies it as an HM.360 (donated by MAPICA)."
+    },
+    {
+      "id": 19097,
+      "expect": [
+        "C-160",
+        null
+      ],
+      "set": {
+        "tail_number": "R202",
+        "variant": "R"
+      },
+      "why": "C-160R R202 per the museum's own page."
+    },
+    {
+      "id": 19096,
+      "expect": [
+        "2501",
+        null
+      ],
+      "set": {
+        "construction_number": "160"
+      },
+      "why": "No. 160 per the museum's own page."
+    },
+    {
+      "id": 19103,
+      "expect": [
+        "MS.733",
+        null
+      ],
+      "set": {
+        "construction_number": "45"
+      },
+      "why": "No. 45 per the museum's own page."
+    },
+    {
+      "id": 19105,
+      "expect": [
+        "SG 38",
+        null
+      ],
+      "set": {
+        "construction_number": "124",
+        "aliases": [
+          "SG38",
+          "SG 38",
+          "Schulgleiter",
+          "Schulgleiter 38",
+          "Schulgleiter SG 38",
+          "R-318"
+        ]
+      },
+      "why": "No. 124 (ex R-318) per the museum's own page."
+    },
+    {
+      "id": 19108,
+      "expect": [
+        "C.800",
+        null
+      ],
+      "set": {
+        "tail_number": "F-CAHF"
+      },
+      "why": "F-CAHF per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19098,
+      "expect": [
+        "H-34",
+        "705"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Shown on outdoor display beside the Nord 2501 per the museum; no restoration mentioned."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://morbihan-aero-musee.com"
+    },
+    "set": {
+      "website": "https://www.morbihan-aero-musee.fr"
+    },
+    "why": "The old site announces the move to the new address."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "museum_id": 3396,
+  "aircraft_patches": [
+    {
+      "id": 25584,
+      "expect": [
+        "DH.82",
+        "N82CZ"
+      ],
+      "set": {
+        "construction_number": "C1238",
+        "aliases": [
+          "N82CZ",
+          "DH-82C",
+          "DH82C",
+          "Jackaroo",
+          "Tiger Moth",
+          "TigerMoth",
+          "CF-CLH"
+        ]
+      },
+      "why": "c/n C1238, ex CF-CLH, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25583,
+      "expect": [
+        "UC-78",
+        "43-32644"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says it is going through its second restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

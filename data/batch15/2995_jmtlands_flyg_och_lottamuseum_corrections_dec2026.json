@@ -1,0 +1,16 @@
+{
+  "museum_id": 2995,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://www.flygolotta.se/"
+    },
+    "why": "The museum's own site; the record had none."
+  }
+}

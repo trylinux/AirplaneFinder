@@ -1,0 +1,63 @@
+{
+  "museum_id": 3023,
+  "aircraft_patches": [
+    {
+      "id": 23100,
+      "expect": [
+        "J 33",
+        "33015"
+      ],
+      "set": {
+        "aliases": [
+          "DH.112",
+          "DH112",
+          "D.H.112",
+          "Venom",
+          "J33",
+          "SE-DCA"
+        ]
+      },
+      "why": "Later SE-DCA per the museum's own page."
+    },
+    {
+      "id": 23109,
+      "expect": [
+        "DHC-1",
+        null
+      ],
+      "set": {
+        "construction_number": "C1/0756"
+      },
+      "why": "c/n C1/0756 per the museum's own page."
+    },
+    {
+      "id": 23110,
+      "expect": [
+        "PA-23",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-CBL",
+        "aliases": [
+          "PA23",
+          "Apache"
+        ]
+      },
+      "why": "SE-CBL per the museum; Aztec is a different PA-23 model."
+    },
+    {
+      "id": 23113,
+      "expect": [
+        "Anfänger",
+        null
+      ],
+      "set": {
+        "tail_number": "SE-20"
+      },
+      "why": "SE-20 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,41 @@
+{
+  "museum_id": 3515,
+  "aircraft_patches": [
+    {
+      "id": 26110,
+      "expect": [
+        "GC-1",
+        "N217LP"
+      ],
+      "set": {
+        "aliases": [
+          "GC1",
+          "GC1B",
+          "Swift",
+          "LoPresti Fury",
+          "N80907"
+        ]
+      },
+      "why": "The museum's LoPresti Fury conversion of s/n 310 (ex N80907)."
+    },
+    {
+      "id": 26111,
+      "expect": [
+        "GC-1",
+        "N1CY"
+      ],
+      "set": {
+        "aliases": [
+          "GC1",
+          "GC1B",
+          "Swift",
+          "N3872K"
+        ]
+      },
+      "why": "Originally N3872K per the museum's registry."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

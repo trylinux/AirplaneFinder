@@ -1,0 +1,70 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 15 opt-in deletes (DB-internal duplicates, no museum source). Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 38343,
+      "expect": [
+        "DH.82",
+        "SR26"
+      ],
+      "museum_id": 6165,
+      "why": "Duplicate within Zimbabwe Military Museum: Tiger Moth SR26 is also 10820, which has the fuller record."
+    },
+    {
+      "id": 10823,
+      "expect": [
+        "205",
+        null
+      ],
+      "museum_id": 6165,
+      "why": "Duplicate within Zimbabwe Military Museum: AB.205A 6082 is also 38346 (same marking and c/n 4037 per both descriptions)."
+    },
+    {
+      "id": 34893,
+      "expect": [
+        "Mi-2",
+        "CCCP-20019"
+      ],
+      "museum_id": 5249,
+      "why": "Duplicate within Perm monuments: CCCP-20019 are the painted marks of Mi-2 RA-20782 (34898), per that record's own description."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 10820,
+      "museum_id": 6165,
+      "expect": [
+        "Tiger Moth",
+        "SR26"
+      ],
+      "set": {
+        "model": "DH.82",
+        "variant": "A"
+      },
+      "requires_delete": 38343,
+      "why": "Normalise model/variant (was 'Tiger Moth' / 'DH.82A') once the duplicate DH.82A SR26 is gone."
+    },
+    {
+      "id": 34898,
+      "museum_id": 5249,
+      "expect": [
+        "Mi-2",
+        "RA-20782"
+      ],
+      "set": {
+        "aliases": [
+          "Mi2",
+          "Hoplite",
+          "PZL Mi-2",
+          "CCCP-20019"
+        ]
+      },
+      "requires_delete": 34893,
+      "why": "Carries the painted marks CCCP-20019 (from the deleted duplicate)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

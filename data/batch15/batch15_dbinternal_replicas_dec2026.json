@@ -1,0 +1,46 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 26961,
+      "museum_id": 3743,
+      "expect": [
+        "17",
+        "N170RM"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Its own description calls it a replica (Iowa Aviation Museum)."
+    },
+    {
+      "id": 2002,
+      "museum_id": 76,
+      "expect": [
+        "1902 Glider",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Its own description says 'A reproduction.' (California Science Center)."
+    },
+    {
+      "id": 6777,
+      "museum_id": 144,
+      "expect": [
+        "X-37",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Its own description says the museum calls it a mock-up (NM Museum of Space History)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

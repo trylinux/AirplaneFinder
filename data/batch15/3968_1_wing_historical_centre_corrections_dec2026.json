@@ -1,0 +1,113 @@
+{
+  "museum_id": 3968,
+  "aircraft_patches": [
+    {
+      "id": 27472,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "24+29",
+        "construction_number": "N75033205",
+        "aliases": [
+          "MiG21",
+          "MiG-21bis",
+          "Fishbed",
+          "MiG21bis",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol",
+          "Mongol-B",
+          "874"
+        ]
+      },
+      "why": "24+29 (ex East German 874), c/n N75033205, per the museum's own page."
+    },
+    {
+      "id": 27474,
+      "expect": [
+        "CM-170",
+        null
+      ],
+      "set": {
+        "tail_number": "MT-35"
+      },
+      "why": "MT-35 per the museum's own page (MT-48 is a second Magister, not in the DB)."
+    },
+    {
+      "id": 27475,
+      "expect": [
+        "Alpha Jet",
+        null
+      ],
+      "set": {
+        "tail_number": "AT-32",
+        "construction_number": "B32-1149"
+      },
+      "why": "AT-32, c/n B32-1149, per the museum's own page."
+    },
+    {
+      "id": 27476,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "FT-24"
+      },
+      "why": "FT-24 per the museum's own page."
+    },
+    {
+      "id": 27477,
+      "expect": [
+        "Mirage 5",
+        null
+      ],
+      "set": {
+        "tail_number": "BR-10"
+      },
+      "why": "BR-10 per the museum's own page."
+    },
+    {
+      "id": 27478,
+      "expect": [
+        "RF-84",
+        null
+      ],
+      "set": {
+        "tail_number": "FR-32"
+      },
+      "why": "FR-32 per the museum's own page."
+    },
+    {
+      "id": 27480,
+      "expect": [
+        "RQ-5",
+        null
+      ],
+      "set": {
+        "tail_number": "281"
+      },
+      "why": "281 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://1winghistoricalcentre.be/"
+    },
+    "why": "The centre's own site; the record had none."
+  }
+}

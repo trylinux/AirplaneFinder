@@ -1,0 +1,58 @@
+{
+  "museum_id": 3095,
+  "aircraft_patches": [
+    {
+      "id": 23529,
+      "expect": [
+        "Mi-4",
+        "HR-2"
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "The museum lists the Mi-4 fuselage (runko)."
+    },
+    {
+      "id": 23525,
+      "expect": [
+        "Nieuport 17",
+        "1.D.453"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Nieuport17",
+          "OH-U323",
+          "7/8 scale"
+        ]
+      },
+      "why": "7/8-scale replica per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23516,
+      "expect": [
+        "An-2",
+        "RA-70623"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the museum's permanent exhibition."
+    },
+    {
+      "aircraft_id": 23529,
+      "expect": [
+        "Mi-4",
+        "HR-2"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed (fuselage) in the museum's permanent exhibition."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

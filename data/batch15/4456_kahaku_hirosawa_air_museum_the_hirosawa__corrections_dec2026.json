@@ -1,0 +1,40 @@
+{
+  "museum_id": 4456,
+  "aircraft_patches": [
+    {
+      "id": 29318,
+      "expect": [
+        "YS-11",
+        "JA8610"
+      ],
+      "set": {
+        "construction_number": "2003"
+      },
+      "why": "c/n 2003 per the National Museum of Nature and Science (owner)."
+    },
+    {
+      "id": 29319,
+      "expect": [
+        "S-58",
+        "JA7201"
+      ],
+      "set": {
+        "aliases": [
+          "S58",
+          "S-58",
+          "H-34",
+          "Choctaw",
+          "H34",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "HSS-1"
+        ]
+      },
+      "why": "S-58 (HSS-1) per the National Museum of Nature and Science."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
