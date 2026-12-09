@@ -1,0 +1,19 @@
+{
+  "museum_id": 4232,
+  "aircraft_patches": [
+    {
+      "id": 28908,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "A memorial model per JASDF Ashiya's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

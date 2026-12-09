@@ -1,0 +1,82 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 24803,
+      "museum_id": 3292,
+      "expect": [
+        "B5N",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: the unit's museum page calls it a replica torpedo bomber (Tora! Tora! Tora! BT-13 conversion)."
+    },
+    {
+      "id": 19840,
+      "museum_id": 2510,
+      "expect": [
+        "F-102",
+        "53392"
+      ],
+      "set": {
+        "construction_number": "8-10-101"
+      },
+      "why": "Own description: 'Construction number 8-10-101'."
+    },
+    {
+      "id": 19841,
+      "museum_id": 2510,
+      "expect": [
+        "CF-104",
+        "63-873"
+      ],
+      "set": {
+        "construction_number": "683A-1173"
+      },
+      "why": "Own description: 'Construction number 683A-1173'."
+    },
+    {
+      "id": 19842,
+      "museum_id": 2510,
+      "expect": [
+        "T-33",
+        "53106"
+      ],
+      "set": {
+        "construction_number": "580-9676"
+      },
+      "why": "Own description: 'Construction number 580-9676'."
+    },
+    {
+      "id": 19843,
+      "museum_id": 2510,
+      "expect": [
+        "T-33",
+        "35062"
+      ],
+      "set": {
+        "construction_number": "580-8401"
+      },
+      "why": "Own description: 'Construction number 580-8401'."
+    },
+    {
+      "id": 19845,
+      "museum_id": 2510,
+      "expect": [
+        "F-104",
+        "7051"
+      ],
+      "set": {
+        "construction_number": "683D-7051"
+      },
+      "why": "Own description: 'Construction number 683D-7051'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

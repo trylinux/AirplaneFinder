@@ -1,0 +1,16 @@
+{
+  "museum_id": 591,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://wing46.rtaf.mi.th/"
+    },
+    "why": "Wing 46's official site (its aircraft-memorial page covers the display)."
+  }
+}

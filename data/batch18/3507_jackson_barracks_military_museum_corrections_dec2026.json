@@ -1,0 +1,30 @@
+{
+  "museum_id": 3507,
+  "aircraft_patches": [
+    {
+      "id": 26038,
+      "expect": [
+        "B-26",
+        "846"
+      ],
+      "set": {
+        "tail_number": "44-35937",
+        "operator_country": "US",
+        "aliases": [
+          "A-26",
+          "B26",
+          "B26D",
+          "A26",
+          "Counter Invader",
+          "CounterInvader",
+          "Invader",
+          "846"
+        ]
+      },
+      "why": "USAF 44-35937 per the museum; 846 was its later Chilean Air Force number."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

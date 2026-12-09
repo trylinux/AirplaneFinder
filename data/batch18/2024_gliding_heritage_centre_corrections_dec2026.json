@@ -1,0 +1,30 @@
+{
+  "museum_id": 2024,
+  "aircraft_patches": [
+    {
+      "id": 14985,
+      "expect": [
+        "Sedbergh",
+        "WB990"
+      ],
+      "set": {
+        "construction_number": "MH017"
+      },
+      "why": "Licence-built by Martin Hearn Ltd, works no MH017, per the museum."
+    },
+    {
+      "id": 14988,
+      "expect": [
+        "Cadet",
+        "XN243"
+      ],
+      "set": {
+        "construction_number": "1182"
+      },
+      "why": "c/n 1182 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

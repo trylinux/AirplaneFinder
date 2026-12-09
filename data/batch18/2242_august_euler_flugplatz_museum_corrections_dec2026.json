@@ -1,0 +1,75 @@
+{
+  "museum_id": 2242,
+  "aircraft_patches": [
+    {
+      "id": 16604,
+      "expect": [
+        "Nr. 33",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a 1:1 static model."
+    },
+    {
+      "id": 16605,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a Nachbau (reproduction)."
+    },
+    {
+      "id": 16606,
+      "expect": [
+        "Gleiter",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a Nachbau of the Normalsegelapparat."
+    },
+    {
+      "id": 16607,
+      "expect": [
+        "NYP",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a Nachbau (reproduction)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16601,
+      "expect": [
+        "DH.89",
+        "D-IGUN"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "To be reassembled and restored later in a museum hall, per the museum."
+    },
+    {
+      "aircraft_id": 16608,
+      "expect": [
+        "1101",
+        "D-EACF"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Moved into a Nissen hut for partial restoration, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

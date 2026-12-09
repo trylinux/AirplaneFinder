@@ -1,0 +1,19 @@
+{
+  "museum_id": 2167,
+  "aircraft_patches": [
+    {
+      "id": 17477,
+      "expect": [
+        "DFS 230",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a Nachbau (reproduction) built with some original parts."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

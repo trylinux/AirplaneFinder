@@ -1,0 +1,95 @@
+{
+  "museum_id": 173,
+  "aircraft_patches": [
+    {
+      "id": 7199,
+      "expect": [
+        "F8F",
+        null
+      ],
+      "set": {
+        "manufacturer": "Speed",
+        "model": "Bearcat",
+        "model_name": null,
+        "aircraft_name": "Beer Cat",
+        "tail_number": "N1924F",
+        "aliases": [
+          "Bear Cat",
+          "Bearcat",
+          "Beer Cat",
+          "Bobby Speed Bearcat"
+        ]
+      },
+      "why": "Bobby Speed's homebuilt single-seat biplane racer N1924F ('Beer Cat'), per the museum; not a Grumman F8F."
+    },
+    {
+      "id": 7201,
+      "expect": [
+        "T-34",
+        null
+      ],
+      "set": {
+        "tail_number": "N20783",
+        "construction_number": "BG-73"
+      },
+      "why": "N20783, c/n BG-73, per the museum."
+    },
+    {
+      "id": 7196,
+      "expect": [
+        "OH-13",
+        "63-9085"
+      ],
+      "set": {
+        "aliases": [
+          "OH13",
+          "OH13S",
+          "Bell 47",
+          "HTL",
+          "HUL",
+          "Model 47",
+          "Sioux",
+          "N9263Z"
+        ]
+      },
+      "why": "Civil N9263Z per the museum (on loan from Amarillo College)."
+    },
+    {
+      "id": 7197,
+      "expect": [
+        "G-1159",
+        "N946NA"
+      ],
+      "set": {
+        "year_built": 1976
+      },
+      "why": "Built 1976 per the museum."
+    },
+    {
+      "id": 7193,
+      "expect": [
+        "DC-3",
+        "N34"
+      ],
+      "set": {
+        "aliases": [
+          "DC3",
+          "DC3C",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Skytrain",
+          "Skytrooper",
+          "44-77027",
+          "99856"
+        ]
+      },
+      "why": "Built as TC-47B 44-77027, later Navy BuNo 99856, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
