@@ -1,0 +1,606 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Merge the OpenStreetMap-seeded Vietnam duplicates (6245, 6246, 6249, 6253, 6256) and Great War Flying Museum 2823 into their older records. Review VIETNAM_MERGES_DEC2026.md, then --apply --delete, then DELETE the six emptied museums.",
+  "deletes": [
+    {
+      "id": 37648,
+      "expect": [
+        "A-1",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9601."
+    },
+    {
+      "id": 37646,
+      "expect": [
+        "A-37",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9603."
+    },
+    {
+      "id": 37650,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9605."
+    },
+    {
+      "id": 37649,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9599."
+    },
+    {
+      "id": 37651,
+      "expect": [
+        "Firebee",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9606."
+    },
+    {
+      "id": 37640,
+      "expect": [
+        "J-6",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9597."
+    },
+    {
+      "id": 37643,
+      "expect": [
+        "Ka-25",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9595."
+    },
+    {
+      "id": 37642,
+      "expect": [
+        "Mi-24",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9594."
+    },
+    {
+      "id": 37641,
+      "expect": [
+        "Mi-6",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9592."
+    },
+    {
+      "id": 37636,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9598."
+    },
+    {
+      "id": 37637,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9588."
+    },
+    {
+      "id": 37638,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9587."
+    },
+    {
+      "id": 37647,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9604."
+    },
+    {
+      "id": 37644,
+      "expect": [
+        "TL-1",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9607."
+    },
+    {
+      "id": 37645,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6245,
+      "why": "Museum 6245 is a second (OpenStreetMap-seeded) record of museum 636; this airframe is kept as 9600."
+    },
+    {
+      "id": 37631,
+      "expect": [
+        "A-37",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second (OpenStreetMap-seeded) record of museum 637; this airframe is kept as 9577."
+    },
+    {
+      "id": 37633,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second (OpenStreetMap-seeded) record of museum 637; this airframe is kept as 9582."
+    },
+    {
+      "id": 37629,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second (OpenStreetMap-seeded) record of museum 637; this airframe is kept as 9580."
+    },
+    {
+      "id": 37626,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second (OpenStreetMap-seeded) record of museum 637; this airframe is kept as 9575."
+    },
+    {
+      "id": 37628,
+      "expect": [
+        "Su-22",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second (OpenStreetMap-seeded) record of museum 637; this airframe is kept as 9576."
+    },
+    {
+      "id": 37634,
+      "expect": [
+        "Transport aircraft",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second record of museum 637. Unidentified 'transport aircraft' placeholder; 637 already holds its An-26 and C-130."
+    },
+    {
+      "id": 37635,
+      "expect": [
+        "Transport aircraft",
+        null
+      ],
+      "museum_id": 6246,
+      "why": "Museum 6246 is a second record of museum 637. Second unidentified 'transport aircraft' placeholder; 637 already holds its An-26 and C-130."
+    },
+    {
+      "id": 38312,
+      "expect": [
+        "CJ-6",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9532."
+    },
+    {
+      "id": 38310,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9523."
+    },
+    {
+      "id": 38309,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9528."
+    },
+    {
+      "id": 38308,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9533. OSM \"MiG-17\" = the J-5 (Chinese MiG-17)."
+    },
+    {
+      "id": 38306,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9529."
+    },
+    {
+      "id": 38307,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9530."
+    },
+    {
+      "id": 38313,
+      "expect": [
+        "U-17",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9527."
+    },
+    {
+      "id": 38315,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9524."
+    },
+    {
+      "id": 38314,
+      "expect": [
+        "U-206",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9526. Inferred: OSM \"U-206\" taken as the T-41D (both high-wing Cessnas; 11 nodes vs 11 airframes)."
+    },
+    {
+      "id": 38316,
+      "expect": [
+        "Jet aircraft",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9525. Inferred: unnamed OSM \"jet\" taken as the A-37 (count match)."
+    },
+    {
+      "id": 38311,
+      "expect": [
+        "L-39",
+        null
+      ],
+      "museum_id": 6256,
+      "why": "Museum 6256 is a second (OpenStreetMap-seeded) record of museum 645; this airframe is kept as 9531. Inferred: OSM \"L-39\" has no L-39 in 645; taken as the remaining MiG-21 (count match). Review."
+    },
+    {
+      "id": 37612,
+      "expect": [
+        "A-1",
+        null
+      ],
+      "museum_id": 6249,
+      "why": "Museum 6249 is a second (OpenStreetMap-seeded) record of museum 647; this airframe is kept as 9618."
+    },
+    {
+      "id": 37613,
+      "expect": [
+        "A-37",
+        null
+      ],
+      "museum_id": 6249,
+      "why": "Museum 6249 is a second (OpenStreetMap-seeded) record of museum 647; this airframe is kept as 9617."
+    },
+    {
+      "id": 37611,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "museum_id": 6249,
+      "why": "Museum 6249 is a second (OpenStreetMap-seeded) record of museum 647; this airframe is kept as 9616."
+    },
+    {
+      "id": 37610,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6249,
+      "why": "Museum 6249 is a second (OpenStreetMap-seeded) record of museum 647; this airframe is kept as 9620."
+    },
+    {
+      "id": 37614,
+      "expect": [
+        "Military aircraft",
+        null
+      ],
+      "museum_id": 6249,
+      "why": "Museum 6249 is a second record of museum 647. Unidentified 'military aircraft' placeholder; 647 holds 6 identified airframes vs 5 OSM nodes."
+    },
+    {
+      "id": 37654,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6253,
+      "why": "Museum 6253 is a second (OpenStreetMap-seeded) record of museum 643; this airframe is kept as 9623."
+    },
+    {
+      "id": 37655,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 6253,
+      "why": "Museum 6253 is a second (OpenStreetMap-seeded) record of museum 643; this airframe is kept as 9624."
+    },
+    {
+      "id": 37652,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6253,
+      "why": "Museum 6253 is a second (OpenStreetMap-seeded) record of museum 643; this airframe is kept as 9625."
+    },
+    {
+      "id": 37653,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 6253,
+      "why": "Museum 6253 is a second record of museum 643. Second UH-1 was an 'inferred split' of a plural guidebook mention; 643 records one UH-1H."
+    },
+    {
+      "id": 37656,
+      "expect": [
+        "Military aircraft",
+        null
+      ],
+      "museum_id": 6253,
+      "why": "Museum 6253 is a second record of museum 643. Unidentified 'military aircraft' placeholder."
+    },
+    {
+      "id": 20867,
+      "expect": [
+        "1 1/2 Strutter",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20865."
+    },
+    {
+      "id": 20872,
+      "expect": [
+        "28",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20862."
+    },
+    {
+      "id": 20868,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20859."
+    },
+    {
+      "id": 20869,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20860."
+    },
+    {
+      "id": 20870,
+      "expect": [
+        "S.E.5",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20863."
+    },
+    {
+      "id": 20871,
+      "expect": [
+        "S.E.5",
+        null
+      ],
+      "museum_id": 2823,
+      "why": "Museum 2823 is a second (OpenStreetMap-seeded) record of museum 2700; this airframe is kept as 20864."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 9582,
+      "museum_id": 637,
+      "expect": [
+        "B-52",
+        null
+      ],
+      "set": {
+        "variant": "G"
+      },
+      "requires_delete": 37633,
+      "why": "Identity carried over from the duplicate 37633."
+    },
+    {
+      "id": 20859,
+      "museum_id": 2700,
+      "expect": [
+        "Dr.I",
+        "C-GFJK"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20860,
+      "museum_id": 2700,
+      "expect": [
+        "Dr.I",
+        "C-GDRI"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20861,
+      "museum_id": 2700,
+      "expect": [
+        "D.VII",
+        "C-GWWI"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20862,
+      "museum_id": 2700,
+      "expect": [
+        "28",
+        "C-FEWL"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20863,
+      "museum_id": 2700,
+      "expect": [
+        "S.E.5a",
+        "C-GRJC"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20864,
+      "museum_id": 2700,
+      "expect": [
+        "S.E.5a",
+        "C-FQGM"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20865,
+      "museum_id": 2700,
+      "expect": [
+        "1 1/2 Strutter",
+        "C-FSOP"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    },
+    {
+      "id": 20866,
+      "museum_id": 2700,
+      "expect": [
+        "F.1",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: modern flying replica (the museum flies replicas only)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 37639,
+      "from_museum_id": 6245,
+      "to_museum_id": 636,
+      "expect": [
+        "J-5",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Museum 6245 duplicates museum 636; no matching record there, so moved. Review: 636's MiG-17F (9598) notes its number is also attributed to a J-5, so this may be the same airframe."
+    },
+    {
+      "aircraft_id": 37630,
+      "from_museum_id": 6246,
+      "to_museum_id": 637,
+      "expect": [
+        "A-1",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Museum 6246 duplicates museum 637; no matching record there, so moved. Skyraider, not yet in 637."
+    },
+    {
+      "aircraft_id": 37627,
+      "from_museum_id": 6246,
+      "to_museum_id": 637,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Museum 6246 duplicates museum 637; no matching record there, so moved. Outdoor MiG-21, distinct from the two indoor national treasures (4324, 5121)."
+    },
+    {
+      "aircraft_id": 37632,
+      "from_museum_id": 6246,
+      "to_museum_id": 637,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "Museum 6246 duplicates museum 637; no matching record there, so moved. Captured UH-1H, not yet in 637."
+    }
+  ]
+}
