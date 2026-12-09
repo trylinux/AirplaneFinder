@@ -1,0 +1,1358 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Replica-alias migration: sets is_replica on records marked only by a replica alias. Flagged records are left untouched (see REPLICA_MIGRATION_DEC2026.md).",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 879,
+      "museum_id": 84,
+      "expect": [
+        "EX",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Vin Fiz",
+          "Wright EX",
+          "VinFiz"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 892,
+      "museum_id": 84,
+      "expect": [
+        "MJ-7",
+        "N751JR"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "MJ-7",
+          "Gnatsum",
+          "MJ7"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 1937,
+      "museum_id": 97,
+      "expect": [
+        "Montgomery Glider",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Montgomery"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 2853,
+      "museum_id": 91,
+      "expect": [
+        "Vega",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Vega"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 2861,
+      "museum_id": 91,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Wright Flyer",
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 5713,
+      "museum_id": 111,
+      "expect": [
+        "CW-1",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "CW1",
+          "Junior"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 6612,
+      "museum_id": 124,
+      "expect": [
+        "P-64",
+        "N64NA"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "P64"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 8229,
+      "museum_id": 327,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 9166,
+      "museum_id": 561,
+      "expect": [
+        "14",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 9237,
+      "museum_id": 561,
+      "expect": [
+        "Fantrainer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 9250,
+      "museum_id": 561,
+      "expect": [
+        "Boripatra",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 9251,
+      "museum_id": 561,
+      "expect": [
+        "Boripatra",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12227,
+      "museum_id": 1318,
+      "expect": [
+        "Il-2",
+        "151"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Il2",
+          "Bark",
+          "Flying Tank",
+          "FlyingTank",
+          "Ilyusha",
+          "Shturmovik",
+          "Stormovik",
+          "Sturmovik"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12230,
+      "museum_id": 1318,
+      "expect": [
+        "I-16",
+        "91"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "I16",
+          "Ishak",
+          "Mosca",
+          "Rata"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12231,
+      "museum_id": 1318,
+      "expect": [
+        "La-5",
+        "15"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "La5"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12232,
+      "museum_id": 1318,
+      "expect": [
+        "LaGG-3",
+        "24"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "LaGG3",
+          "LaGG-3"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12233,
+      "museum_id": 1318,
+      "expect": [
+        "Yak-3",
+        "7"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Yak3"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12234,
+      "museum_id": 1318,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Bf109",
+          "Bf109F",
+          "Me 109",
+          "Me109",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12241,
+      "museum_id": 1318,
+      "expect": [
+        "Su-2",
+        "27"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Su2"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12242,
+      "museum_id": 1318,
+      "expect": [
+        "DI-6",
+        "3"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "DI6"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12243,
+      "museum_id": 1318,
+      "expect": [
+        "I-15bis",
+        "14"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "I15bis",
+          "I-15",
+          "I15"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12244,
+      "museum_id": 1318,
+      "expect": [
+        "Po-2",
+        "14"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Po2",
+          "U-2",
+          "U2",
+          "Kukuruznik",
+          "Mule",
+          "Po-2"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 12367,
+      "museum_id": 1335,
+      "expect": [
+        "Yak-3",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Yak3"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 13291,
+      "museum_id": 1290,
+      "expect": [
+        "50hp",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 13338,
+      "museum_id": 1315,
+      "expect": [
+        "Ariane 5",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 13623,
+      "museum_id": 1552,
+      "expect": [
+        "Tejas",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 13624,
+      "museum_id": 1552,
+      "expect": [
+        "Dhruv",
+        "IN701"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 13987,
+      "museum_id": 1750,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 14108,
+      "museum_id": 1782,
+      "expect": [
+        "Wapiti",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 14109,
+      "museum_id": 1782,
+      "expect": [
+        "DH.9",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 14482,
+      "museum_id": 1986,
+      "expect": [
+        "Vimy",
+        "NX71MY"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 14483,
+      "museum_id": 1986,
+      "expect": [
+        "Fury",
+        "K5673"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17714,
+      "museum_id": 2138,
+      "expect": [
+        "Derwitzer Apparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Derwitzer Apparat"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17715,
+      "museum_id": 2138,
+      "expect": [
+        "Maihöhe Rhinow Apparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Rhinow Apparat"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17716,
+      "museum_id": 2138,
+      "expect": [
+        "Vorflügelapparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Vorfluegelapparat"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17717,
+      "museum_id": 2138,
+      "expect": [
+        "Großer Doppeldecker",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Grosser Doppeldecker"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17718,
+      "museum_id": 2138,
+      "expect": [
+        "Kleiner Doppeldecker",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Kleiner Doppeldecker"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17719,
+      "museum_id": 2138,
+      "expect": [
+        "Sturmflügelapparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Sturmfluegel"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17720,
+      "museum_id": 2138,
+      "expect": [
+        "Kleiner Schlagflügelapparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Schlagfluegelapparat"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 17721,
+      "museum_id": 2138,
+      "expect": [
+        "Südende Apparat",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lilienthal glider",
+          "Suedende Apparat"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 18007,
+      "museum_id": 2130,
+      "expect": [
+        "F 13",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "F13",
+          "Junkers F13"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 18008,
+      "museum_id": 2130,
+      "expect": [
+        "J 1",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "J1",
+          "Junkers J1",
+          "Blechesel"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 18155,
+      "museum_id": 2349,
+      "expect": [
+        "Demoiselle",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Demoiselle",
+          "Santos-Dumont"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 18420,
+      "museum_id": 2292,
+      "expect": [
+        "Yak-9",
+        "14"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Yak9",
+          "Yak-9D",
+          "Yak9D",
+          "Normandie-Niemen",
+          "Frank"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 18421,
+      "museum_id": 2292,
+      "expect": [
+        "Nieuport 17",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Nieuport17",
+          "Ni.17"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 21504,
+      "museum_id": 2717,
+      "expect": [
+        "J-3",
+        "CF-LBE"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "J3",
+          "J-3",
+          "J3C-65",
+          "Cub",
+          "Flitfire",
+          "Grasshopper",
+          "L-4",
+          "Piper Cub",
+          "PiperCub"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 21880,
+      "museum_id": 2856,
+      "expect": [
+        "A75N1",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Stearman",
+          "Kaydet",
+          "PT-17",
+          "PT17",
+          "Model 75",
+          "Stearman Kaydet",
+          "StearmanKaydet"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 22651,
+      "museum_id": 2961,
+      "expect": [
+        "S.E.5",
+        "ZK-SET"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "SE5",
+          "SE5a",
+          "B4863",
+          "S.E.5a",
+          "SE-5",
+          "7/10 scale"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 22659,
+      "museum_id": 2961,
+      "expect": [
+        "DH.82",
+        "ZK-TTM"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Tiger Moth",
+          "DH82A",
+          "Jackaroo",
+          "TigerMoth"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 22674,
+      "museum_id": 2957,
+      "expect": [
+        "B.E.2",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "BE2",
+          "BE2c",
+          "BE 2",
+          "BE2e"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23496,
+      "museum_id": 3129,
+      "expect": [
+        "Viri",
+        "OH-IIK"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23888,
+      "museum_id": 3170,
+      "expect": [
+        "CH-47",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23920,
+      "museum_id": 3170,
+      "expect": [
+        "AW139",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "AW139 mockup"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23963,
+      "museum_id": 3174,
+      "expect": [
+        "Rumpler",
+        "N1915E"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23967,
+      "museum_id": 3174,
+      "expect": [
+        "XIII",
+        "N4489"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23969,
+      "museum_id": 3174,
+      "expect": [
+        "Pup",
+        "N6183"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23976,
+      "museum_id": 3174,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23983,
+      "museum_id": 3174,
+      "expect": [
+        "Bathtub",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 23987,
+      "museum_id": 3174,
+      "expect": [
+        "Messenger",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24003,
+      "museum_id": 3169,
+      "expect": [
+        "Model B",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24004,
+      "museum_id": 3169,
+      "expect": [
+        "Model D",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24133,
+      "museum_id": 3169,
+      "expect": [
+        "P-51",
+        "N836PD"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24157,
+      "museum_id": 3173,
+      "expect": [
+        "PA-8",
+        "replica"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24233,
+      "museum_id": 3268,
+      "expect": [
+        "Camel",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24379,
+      "museum_id": 268,
+      "expect": [
+        "10",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Electra 10E",
+          "Electra",
+          "Electra 10",
+          "Earhart Electra replica"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24384,
+      "museum_id": 268,
+      "expect": [
+        "17",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Nieuport Scout",
+          "Nieuport 17"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24579,
+      "museum_id": 3226,
+      "expect": [
+        "D.VII",
+        "N7756J"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": []
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 24580,
+      "museum_id": 3226,
+      "expect": [
+        "Dr.I",
+        "N1923B"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Dr.I Triplane",
+          "Dreidecker",
+          "Fokker Triplane",
+          "FokkerTriplane",
+          "Triplane"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 25205,
+      "museum_id": 3346,
+      "expect": [
+        "Monocoque",
+        "N78TJ"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Gordon Bennett racer"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 25365,
+      "museum_id": 21,
+      "expect": [
+        "New Horizons",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 25444,
+      "museum_id": 3382,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "1903 Flyer",
+          "Flyer",
+          "Kitty Hawk Flyer"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 25445,
+      "museum_id": 3382,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Bf 109G",
+          "Me 109",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 26578,
+      "museum_id": 3613,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "P40",
+          "Kitty Hawk",
+          "Kittyhawk",
+          "Tomahawk",
+          "War Hawk",
+          "Warhawk"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 26579,
+      "museum_id": 3613,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "P51",
+          "P51D",
+          "Mustang"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 26580,
+      "museum_id": 3613,
+      "expect": [
+        "P-47",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "P47",
+          "P47D",
+          "Jug",
+          "Thunderbolt"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 26581,
+      "museum_id": 3613,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Me 109",
+          "Mezek"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 27013,
+      "museum_id": 3750,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 27014,
+      "museum_id": 3750,
+      "expect": [
+        "Fw 190",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 28894,
+      "museum_id": 4454,
+      "expect": [
+        "F-2",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "F2",
+          "F-2B mockup",
+          "F2B"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 29602,
+      "museum_id": 4445,
+      "expect": [
+        "81",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 30325,
+      "museum_id": 4700,
+      "expect": [
+        "MF.4",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "MF4",
+          "Farman MF.4"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 32083,
+      "museum_id": 4963,
+      "expect": [
+        "184",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 32114,
+      "museum_id": 4982,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Spitfire cockpit replica",
+          "Spitfire"
+        ],
+        "completeness": "cockpit"
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 32228,
+      "museum_id": 4977,
+      "expect": [
+        "CH-300",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Lituanica replica",
+          "VK-6",
+          "VK6",
+          "Bellanca Pacemaker",
+          "CH300",
+          "BellancaPacemaker",
+          "Pacemaker"
+        ]
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 38797,
+      "museum_id": 24,
+      "expect": [
+        "Pup",
+        "NX6018"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 38805,
+      "museum_id": 24,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 39006,
+      "museum_id": 3942,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 39070,
+      "museum_id": 4643,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    },
+    {
+      "id": 39120,
+      "museum_id": 49,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Marked as a replica by alias only (batches 9-14, before is_replica existed); its own description confirms it. Moves the mark into is_replica and drops the bare marker alias."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}
