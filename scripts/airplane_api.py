@@ -41,6 +41,7 @@ Exporting either pair is enough.
 from __future__ import annotations
 
 import os
+import time
 from typing import Iterator, Optional
 
 import requests
@@ -93,6 +94,7 @@ class AirplaneClient:
         base_url: Optional[str] = None,
         api_key: Optional[str] = None,
         timeout: float = 30.0,
+        max_retries: int = 6,
     ):
         # Accept either naming. The shell scripts in this directory use
         # AIRPLANE_HOST / AIRPLANE_KEY; the Python ones grew up with
@@ -110,6 +112,10 @@ class AirplaneClient:
                         or os.environ.get("AIRPLANE_API_KEY")
                         or os.environ.get("AIRPLANE_KEY"))
         self.timeout = timeout
+        # The live API rate-limits (120 requests/minute). A 429 means the
+        # request was not processed, so retrying it is safe for writes too.
+        self.max_retries = max_retries
+        self._sleep = time.sleep
         self._session = requests.Session()
         if self.api_key:
             self._session.headers["Authorization"] = f"Bearer {self.api_key}"
@@ -122,7 +128,11 @@ class AirplaneClient:
         # surface them rather than hang. Override per-call if you really
         # need to (e.g. on a 5000-row bulk import over a slow link).
         kwargs.setdefault("timeout", self.timeout)
-        resp = self._session.request(method, url, **kwargs)
+        for attempt in range(self.max_retries + 1):
+            resp = self._session.request(method, url, **kwargs)
+            if resp.status_code != 429 or attempt == self.max_retries:
+                break
+            self._sleep(self._retry_delay(resp, attempt))
         if not resp.ok:
             try:
                 payload = resp.json()
@@ -132,6 +142,17 @@ class AirplaneClient:
         if resp.status_code == 204 or not resp.content:
             return None
         return resp.json()
+
+    @staticmethod
+    def _retry_delay(resp, attempt: int) -> float:
+        """Seconds to wait after a 429: Retry-After if given, else backoff."""
+        ra = (getattr(resp, "headers", None) or {}).get("Retry-After")
+        try:
+            if ra is not None:
+                return min(max(float(ra), 1.0), 120.0)
+        except (TypeError, ValueError):
+            pass
+        return float(min(5 * 2 ** attempt, 60))
 
     def get(self, path, **params):
         return self._request("GET", path, params=params)
