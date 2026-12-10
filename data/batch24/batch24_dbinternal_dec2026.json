@@ -1,0 +1,145 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 11177,
+      "museum_id": 864,
+      "expect": [
+        "H-1",
+        "8684"
+      ],
+      "set": {
+        "aliases": [
+          "UH-1H",
+          "Huey",
+          "H1H",
+          "UH1H",
+          "H1",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not this UH-1H."
+    },
+    {
+      "id": 8960,
+      "museum_id": 556,
+      "expect": [
+        "UH-1",
+        "16125"
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH1H",
+          "Huey",
+          "16125",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not this UH-1H."
+    },
+    {
+      "id": 27247,
+      "museum_id": 3855,
+      "expect": [
+        "UH-1",
+        "65-7953"
+      ],
+      "set": {
+        "aliases": [
+          "Huey",
+          "UH1",
+          "UH1F",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not this UH-1H."
+    },
+    {
+      "id": 27249,
+      "museum_id": 3855,
+      "expect": [
+        "LGM-30",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "LGM30",
+          "Minuteman",
+          "Minuteman IA",
+          "Minuteman I",
+          "LGM30A"
+        ]
+      },
+      "why": "This is the LGM-30A Minuteman IA; the Minuteman II/III aliases belong to later variants (they had been swapped with record 27250)."
+    },
+    {
+      "id": 27250,
+      "museum_id": 3855,
+      "expect": [
+        "LGM-30",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "LGM30",
+          "Minuteman",
+          "Minuteman III",
+          "MinutemanIII",
+          "LGM30G"
+        ]
+      },
+      "why": "This is the LGM-30G Minuteman III; the Minuteman IA aliases belong to record 27249 and Minuteman II is the LGM-30F."
+    },
+    {
+      "id": 15004,
+      "museum_id": 1922,
+      "expect": [
+        "MS.406",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "BAPC.524",
+          "MS406"
+        ]
+      },
+      "why": "HM14 / Flying Flea is the Mignet HM.14, not this MS.406."
+    },
+    {
+      "id": 12095,
+      "museum_id": 1383,
+      "expect": [
+        "Mi-6",
+        "RA-21887"
+      ],
+      "set": {
+        "construction_number": "7683107V"
+      },
+      "why": "Own description gives c/n 7683107V; the field was blank."
+    },
+    {
+      "id": 13912,
+      "museum_id": 1695,
+      "expect": [
+        "TS-11",
+        "W1789"
+      ],
+      "set": {
+        "construction_number": "3H-1604"
+      },
+      "why": "Own description and aliases give c/n 3H-1604; the field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

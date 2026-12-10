@@ -1,0 +1,56 @@
+{
+ "13880": {
+  "url": "https://pec.ac.in/events/pec-to-get-mig-21-aircraft-signs-mou-with-indian-air-force",
+  "serial": null,
+  "variant_site": "Auster Aiglet",
+  "status": "elsewhere",
+  "f": "PEC's heritage Auster Aiglet was one of two vintage aircraft the college agreed, under an MoU with the Indian Air Force, to hand over in exchange for a MiG-21; the IAF planned to restore it for display at its Palam museum in New Delhi.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; PEC news item records an MoU transferring the Aiglet to the IAF Museum, Palam, in exchange for a MiG-21)",
+   "MoU page is undated (PEC University of Technology era, director Prof. Manoj K Arora); completion of the handover is inferred from the Aiglet's absence from the current Airframe & Instruments Lab page",
+   "serial VT-DYU not confirmed by museum site",
+   "DB description (kept in aero labs) appears outdated"
+  ],
+  "confidence": "medium"
+ },
+ "13878": {
+  "url": "https://pec.ac.in/events/pec-to-get-mig-21-aircraft-signs-mou-with-indian-air-force",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire (mark not given)",
+  "status": "elsewhere",
+  "f": "PEC's heritage Spitfire was traded to the Indian Air Force under an MoU in return for a MiG-21 airframe and engine, with the IAF intending to refurbish it and exhibit it at the Air Force Museum, Palam.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; PEC news item records an MoU transferring the Spitfire to the IAF Museum, Palam)",
+   "MoU page is undated; completion of the handover is inferred from the Spitfire's absence from the current Airframe & Instruments Lab page",
+   "serial HS674 / variant FR.XVIII not confirmed by museum site (no mark or serial given)",
+   "DB description (kept indoors at PEC) appears outdated; record may need to move to IAF Museum Palam (check for possible duplicate there)"
+  ],
+  "confidence": "medium"
+ },
+ "13881": {
+  "url": "https://pec.ac.in/aero/airframe-instruments-lab",
+  "serial": null,
+  "variant_site": "MiG-21 (variant not given)",
+  "status": "on_display",
+  "f": "A MiG-21 airframe is housed in PEC's Aircraft Instruments & Airframe Lab as an instructional airframe; it arrived from the Indian Air Force, together with an engine, under the MoU that sent the college's Spitfire and Auster Aiglet to Palam.",
+  "issues": [
+   "museum confirms a MiG-21 airframe on site but gives no variant or serial: variant M and serial C1560 unverified",
+   "kept inside a teaching lab rather than on public display; DB status on_display may be generous",
+   "DB description says presence not photo-verified; PEC's own pages confirm a MiG-21 airframe exists",
+   "a MiG-21 engine with afterburner is also listed separately in the Aircraft Engine Lab"
+  ],
+  "confidence": "medium"
+ },
+ "13879": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "PEC site mentions only a Mi-8 helicopter engine in the Aircraft Engine Lab, not the airframe; serial Z1381 unverified"
+  ],
+  "confidence": "low"
+ }
+}

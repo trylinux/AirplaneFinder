@@ -1,0 +1,59 @@
+{
+  "museum_id": 358,
+  "aircraft_patches": [
+    {
+      "id": 8318,
+      "expect": [
+        "L-3",
+        null
+      ],
+      "set": {
+        "variant": "E",
+        "tail_number": "N36681",
+        "aliases": [
+          "L3",
+          "Defender",
+          "Grasshopper",
+          "L3E",
+          "L-3E"
+        ]
+      },
+      "why": "The wing's page and CAF HQ: Aeronca L-3E N36681 (built 1941 as a Model 65TAC Defender), not an L-3S."
+    },
+    {
+      "id": 8317,
+      "expect": [
+        "TBM",
+        null
+      ],
+      "set": {
+        "tail_number": "N5264V",
+        "aliases": [
+          "TBM3E",
+          "Avenger",
+          "Grumman Avenger",
+          "GrummanAvenger",
+          "TBF",
+          "Tarpon",
+          "Turkey",
+          "53353"
+        ]
+      },
+      "why": "CAF HQ: TBM-3E N5264V; the wing's page gives BuNo 53353."
+    },
+    {
+      "id": 8319,
+      "expect": [
+        "PT-17",
+        null
+      ],
+      "set": {
+        "tail_number": "N1631M"
+      },
+      "why": "CAF HQ lists the Missouri Wing PT-17 as N1631M."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

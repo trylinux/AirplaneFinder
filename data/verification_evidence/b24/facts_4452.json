@@ -1,0 +1,62 @@
+{
+ "29574": {
+  "url": "https://tachiarai-heiwa.jp/2026/02/20/%E3%80%8C%E9%9B%B6%E5%BC%8F%E8%89%A6%E4%B8%8A%E6%88%A6%E9%97%98%E6%A9%9F%E4%B8%89%E4%BA%8C%E5%9E%8B%E3%80%8D%E6%A9%9F%E4%BD%93%E5%86%85%E9%83%A8%E3%82%92%E7%89%B9%E5%88%A5%E5%85%AC%E9%96%8B%EF%BC%81/",
+  "serial": null,
+  "variant_site": "Mitsubishi A6M3 Type 32 (零式艦上戦闘機三二型)",
+  "status": "on_display",
+  "f": "A Navy Zero Type 32 that served with the 252nd Kokutai, abandoned in the jungle of Taroa Island in the Marshall Islands and brought back to Japan in March 1983 through the efforts of the Fukuoka Aerospace Association. It has been on permanent display since the museum opened and underwent a condition survey and reinforcement in February 2026, when its interior was briefly shown to visitors.",
+  "issues": [
+   "serial: museum does not publish a manufacturer's number; DB 3148 unconfirmed",
+   "mismatch vs DB: history - museum says found on Taroa (Marshall Is.) and returned March 1983; DB says found on Saipan Dec 1979, imported Oct 1982",
+   "serial conflict: Pacific Wrecks (stored copy) lists A6M3 c/n 3148 (ex Y2-128) as recovered from Taroa in 1991 and taken to the USA (Legend Flyers), i.e. not this airframe; DB serial 3148 and possibly Y2-128 marking likely wrong",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "29576": {
+  "url": "https://tachiarai-heiwa.jp/planned_exhibition/%E3%80%8C%E9%9C%87%E9%9B%BB-j7w1%E3%80%8D%E5%AE%9F%E7%89%A9%E5%A4%A7%E6%A8%A1%E5%9E%8B%E3%82%92%E5%B8%B8%E8%A8%AD%E5%B1%95%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/",
+  "serial": null,
+  "variant_site": "Kyushu J7W1 Shinden - full-scale model",
+  "status": "on_display",
+  "f": "A full-size replica of the canard Shinden interceptor, used in the filming of Godzilla Minus One, on permanent display since 6 July 2022. Part of its purchase and installation was paid for by a 2022 crowdfunding campaign.",
+  "issues": [
+   "replica: DB description notes it is a full-scale model, but model/variant fields (J7W / 1) do not flag it as a replica",
+   "JPY 22 million price not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "29573": {
+  "url": "https://tachiarai-heiwa.jp/planned_exhibition/%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%8E%E8%98%87%E3%81%A3%E3%81%9F%E4%B9%9D%E4%B8%83%E5%BC%8F%E6%88%A6%E9%97%98%E6%A9%9F%E3%80%8F%EF%BD%9E%E4%BF%AE%E5%BE%A9%E6%99%82/",
+  "serial": null,
+  "variant_site": "Nakajima Ki-27 Type 97 Fighter (九七式戦闘機)",
+  "status": "on_display",
+  "f": "An Army Type 97 fighter found in September 1996 during reclamation work in Hakata Bay, 51 years after it ditched there. Items recovered inside showed it belonged to the 105th Shinbu special-attack unit and was flown by 2nd Lt Watanabe Toshihiro, who survived the ditching but died on a sortie from Chiran eight days later. It was restored under Fuchigami Muneshige and is one of the three aircraft visitors may photograph.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "29575": {
+  "url": "https://tachiarai-heiwa.jp/wp-content/themes/tachiarai/pdf/pamphlet/kannaimap.pdf",
+  "serial": null,
+  "variant_site": "blue/white helicopter (MH2000 type not named by museum)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text never mentions the MH2000; only an undated exterior photo in the visitor guide PDF shows a blue-and-white helicopter outside the building",
+   "serial JA003M not verifiable (photo only)",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "medium"
+ },
+ "29572": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "possible wrong museum: DB description places this T-33A at the Tachiarai Retro Station (old Tachiarai station building), a separate site, not at the Peace Memorial Museum"
+  ],
+  "confidence": "low"
+ }
+}

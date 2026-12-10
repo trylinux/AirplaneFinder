@@ -1,0 +1,51 @@
+{
+ "13250": {
+  "url": "https://eta.fau.mil.uy/media/public/2026/09/4f8166f401f0411ba65fc9853919c4ba.pdf",
+  "serial": "FAU 286",
+  "variant_site": "Cessna A-37B Dragonfly",
+  "status": "on_display",
+  "f": "Supplied by Brigada Aérea II at Durazno as a swap for the school's long-time AT-6D FAU 350, which went back to Durazno. The jet has stood in the front gardens of the ETA on Ruta 102 since 12 June 2025, keeping up the school's static display.",
+  "issues": [
+   "source: ETA's own Revista Álabes 2025 (article 'Volviendo a casa' by the ETA director, plus director's year-end speech); no dedicated aircraft page exists"
+  ],
+  "confidence": "high"
+ },
+ "13253": {
+  "url": "https://eta.fau.mil.uy/media/public/2026/09/8ce4f6ca04094dccac5c9db885d2bfba.pdf",
+  "serial": "FAU 201",
+  "variant_site": "Lockheed T-33 \"T-Bird\"",
+  "status": "on_display",
+  "f": "Shown on the cover of the school's 2018 yearbook magazine standing at the entrance gate of the ETA, carrying FAU serial 201.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; DB description suggests FAU 211 as a candidate; ETA's Álabes 2018 cover caption identifies it as FAU 201)",
+   "variant not stated by site (DB T-33A plausible)",
+   "source dated 2018; no newer ETA mention of the T-33 found, presence in 2026 not re-confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "13251": {
+  "url": "https://eta.fau.mil.uy/media/public/2026/09/00684d1bff0f4fb291bd9e9452c31640.pdf",
+  "serial": "FAU 080 (ex-RAF XV721)",
+  "variant_site": "Westland Wessex HC Mk2",
+  "status": "on_display",
+  "f": "One of the ex-RAF Wessex HC.2s that reached Uruguay in July 2003, it entered RAF service on 31 January 1968 and flew with Escuadrón Aéreo N.º 5 until the type was retired in December 2005. Moved to the ETA in 2012 for teaching use, it now stands as a static exhibit on the school grounds.",
+  "issues": [
+   "DB lacks the RAF serial XV721 (site gives it); DB c/n WA616 and 'built 1967' not stated by site (site gives RAF entry into service 31 Jan 1968) — not contradicted",
+   "source dated 2016 (Álabes 2016) with 2012 transfer note in Álabes 2012; current presence not re-confirmed in 2025 issues"
+  ],
+  "confidence": "medium"
+ },
+ "13252": {
+  "url": "https://eta.fau.mil.uy/media/public/2026/09/00684d1bff0f4fb291bd9e9452c31640.pdf",
+  "serial": "FAU 079 (ex-RAF XT676) per site",
+  "variant_site": "Westland Wessex HC Mk2",
+  "status": "in_storage",
+  "f": "The school's second Wessex is kept behind the instructional hangar and used to train aircraft technicians rather than shown to the public. It served with Escuadrón Aéreo N.º 5 until mid-2004 and was the subject of a student structural rebuild project in 2018.",
+  "issues": [
+   "mismatch vs DB: serial — ETA sources (Álabes 2012, 2016, 2018) name the ETA's two Wessex as FAU 080 and FAU 079 (ex-XT676); FAU 078 (ex-XT668) is mentioned only as arriving in Uruguay in 2003 with them, never as being at the ETA. DB record FAU 078 / WA536 is probably a misidentification of FAU 079",
+   "matched to site FAU 079 by type + role (instructional, not on public view)",
+   "source dated 2016/2018"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "29793": {
+  "url": "https://www.oorlogsmuseum.nl/en/the-museum/exhibitions/military-vehicle-collection-overloon/horsa-glider/",
+  "serial": null,
+  "variant_site": "Airspeed Horsa glider (replica)",
+  "status": "on_display",
+  "f": "A reproduction Horsa assault glider assembled using period hardware, since no complete wartime Horsa survives. It represents the type flown by British airborne forces in Market Garden and Varsity.",
+  "issues": [
+   "replica not noted: museum describes it as a replica built with original hardware; DB does not flag it"
+  ],
+  "confidence": "high"
+ },
+ "29792": {
+  "url": "https://www.oorlogsmuseum.nl/en/the-museum/exhibitions/military-vehicle-collection-overloon/b-25-mitchell/",
+  "serial": "FR193 (code /L)",
+  "variant_site": "North American B-25 Mitchell (sub-variant not given; RAF Mitchell identity)",
+  "status": "on_display",
+  "f": "Displayed in the markings of the Dutch-manned No. 320 Squadron RAF, with orange-triangle national insignia and D-Day invasion stripes. The museum states the airframe served with that squadron and wears its original RAF serial FR193, coded L.",
+  "issues": [
+   "mismatch vs DB: serial — museum gives FR193/L; DB tail_number empty and description says no serial published",
+   "variant: museum does not state the B-25 sub-variant (FR-serial Mitchells were Mk II / B-25D/J class); not independently verified"
+  ],
+  "confidence": "high"
+ },
+ "29794": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — collection index page is truncated server-side; no Dakota/C-47 page found on museum site via direct URL guesses or site-restricted search"
+  ],
+  "confidence": "low"
+ },
+ "29795": {
+  "url": "https://www.oorlogsmuseum.nl/nl/het-museum/tentoonstellingen/lancaster-paviljoen-uniek-in-de-wereld/",
+  "serial": "NN775",
+  "variant_site": "Avro Lancaster (wreck reconstruction, NN775)",
+  "status": "on_display",
+  "f": "Over two thousand recovered fragments of RAF Lancaster NN775, which crashed in 1945, are laid out in a dedicated pavilion to form the bomber's full-size outline. It serves as a memorial to its seven-man crew, with an accompanying exhibition, film and an AR app showing the aircraft as built.",
+  "issues": [
+   "mismatch vs DB: serial — museum identifies it as NN775; DB tail_number empty",
+   "DB description says remains lie in the museum park and cites a Glabbeek (Belgium) crash from Wikipedia; museum site gives a 1945 crash and a dedicated Lancaster Pavilion but does not name the crash site — Glabbeek unconfirmed",
+   "wreck/partial remains, not a complete airframe — DB should note this"
+  ],
+  "confidence": "high"
+ },
+ "29791": {
+  "url": "https://www.oorlogsmuseum.nl/en/the-museum/exhibitions/military-vehicle-collection-overloon/supermarine-spitfire-mk-xiv/",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire Mk. XIV",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic (Mk XIV history, Rudy Burgwal of 322 Sqn); no serial or airframe history given; authenticity (original vs replica) not stated"
+  ],
+  "confidence": "medium"
+ }
+}

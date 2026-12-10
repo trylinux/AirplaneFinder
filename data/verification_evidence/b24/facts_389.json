@@ -1,0 +1,45 @@
+{
+ "8441": {
+  "url": "https://www.armstrongmuseum.org/airfield-of-dreams-where-armstrong-learned-to-fly",
+  "serial": null,
+  "variant_site": "Aeronca Champion (Champ); variant not given",
+  "status": "on_display",
+  "f": "The museum presents this Champ as the actual aeroplane in which Armstrong earned his pilot's licence at the Port Koneta grass strip as a teenager, rather than merely a representative of the type. It is shown indoors and features on the museum's guided piloting-career tour.",
+  "issues": [
+   "mismatch vs DB: identity claim - museum article states this is the Champ Armstrong earned his licence in (and Exhibitions says four craft on site were flown by Armstrong), whereas DB description calls it only the type he learned on; DB description should be revised",
+   "serial: none published by museum; 7AC model not stated on site"
+  ],
+  "confidence": "medium"
+ },
+ "8439": {
+  "url": "https://www.armstrongmuseum.org/exhibitions",
+  "serial": null,
+  "variant_site": "Douglas F5D Skylancer",
+  "status": "on_display",
+  "f": "One of two surviving Skylancers, flown by Armstrong while working out the launch-abort manoeuvre for the Dyna-Soar spaceplane programme. It greets visitors outside the museum.",
+  "issues": [
+   "serial 142350 not published by museum (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "8438": {
+  "url": "https://www.armstrongmuseum.org/exhibitions",
+  "serial": "Gemini VIII",
+  "variant_site": "Gemini VIII spacecraft",
+  "status": "on_display",
+  "f": "The capsule in which Armstrong and David Scott achieved the first crewed orbital docking with an Agena target on 16 March 1966, before a stuck thruster forced an emergency return. It is shown in the Early Space Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8440": {
+  "url": "https://www.armstrongmuseum.org/exhibitions",
+  "serial": "28-001",
+  "variant_site": "Learjet 28 Longhorn",
+  "status": "on_display",
+  "f": "Serial 28-001, in which Armstrong set five aviation world records in February 1979; it was the first business jet to fly with winglets. It is displayed outside the museum.",
+  "issues": [
+   "registration N128LR not published by museum (not contradicted)"
+  ],
+  "confidence": "high"
+ }
+}

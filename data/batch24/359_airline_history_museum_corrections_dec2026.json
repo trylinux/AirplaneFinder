@@ -1,0 +1,30 @@
+{
+  "museum_id": 359,
+  "aircraft_patches": [
+    {
+      "id": 8307,
+      "expect": [
+        "DC-3",
+        "NC1945"
+      ],
+      "set": {
+        "construction_number": "3294"
+      },
+      "why": "The museum: DC-3 NC1945, msn 3294."
+    },
+    {
+      "id": 8308,
+      "expect": [
+        "4-0-4",
+        "N145S"
+      ],
+      "set": {
+        "construction_number": "14142"
+      },
+      "why": "The museum: Martin 404 N145S, msn 14142."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

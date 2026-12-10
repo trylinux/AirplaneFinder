@@ -1,0 +1,65 @@
+{
+ "29105": {
+  "url": "https://www.mod.go.jp/gsdf/eae/prcenter/exhibition/index.html",
+  "serial": null,
+  "variant_site": "AH-1S",
+  "status": "on_display",
+  "f": "Shown indoors on the ground floor of the Rikkun Land PR center; the GSDF describes it as the first AH-1S brought in from the United States.",
+  "issues": [
+   "stored copy",
+   "museum page gives no serial; 73401 not confirmed",
+   "mismatch vs DB: manufacturer - museum calls it the first unit imported from the US (i.e. Bell-built), DB says Fuji",
+   "DB website path /rikkunland/ is Cloudflare-blocked; live site is /gsdf/eae/prcenter/",
+   "museum shows it indoors (館内1階), DB description implies outdoor coordinates"
+  ],
+  "confidence": "medium"
+ },
+ "29106": {
+  "url": "https://www.mod.go.jp/gsdf/eae/prcenter/exhibition/index.html",
+  "serial": null,
+  "variant_site": "UH-1 (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "museum lists a UH-1 in outdoor display area 1 with no variant or serial; matched by designation only, 41672 not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "29107": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB describes it as a camp training airframe, not a museum exhibit; museum lists only one UH-1 (assigned to 29106)"
+  ],
+  "confidence": "low"
+ },
+ "29108": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB describes it as a training airframe inside Camp Asaka visible from the road, not a Rikkun Land exhibit; on_display status questionable"
+  ],
+  "confidence": "low"
+ },
+ "29109": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "FFOS not mentioned on museum exhibition page"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "15001": {
+  "url": "https://spitfirevisitorcentre.co.uk/spitfire-display-team",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire Mk IX (replica, nicknamed 'Lucy')",
+  "status": "on_display",
+  "f": "The display team's centrepiece Mark IX replica, known as 'Lucy', has been refitted over roughly a decade with many original cockpit instruments and controls plus added sound and lighting effects. Visitors can pay to sit in its cockpit for souvenir photos, and it also travels to events and has appeared in Foyle's War.",
+  "issues": [
+   "serial: museum gives no serial/markings; DB BAPC.268 not confirmed by museum",
+   "secondary source (aviationjournal.co.uk BAPC register, 200-299 page) lists BAPC.268 as a Spitfire replica 'PL279/ZF-Z' stored at St Mawgan, not Blackpool - BAPC.268 attribution to 'Lucy' needs checking",
+   "possible duplicate: DB 15002 (Spitfire cockpit section) is described as the photo-sitting cockpit, which the museum attributes to this Mk IX",
+   "status: museum has no complete aircraft list; aircraft also tours events"
+  ],
+  "confidence": "medium"
+ },
+ "15002": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site never mentions a separate Spitfire cockpit section; the photo sit-in is attributed to the Mk IX 'Lucy' (DB 15001) - possible duplicate/conflation",
+   "serial BAPC.523 (Spitfire cockpit reproduction, Lytham Spitfire Display Team, Hangar 42) supported only by secondary source aviationjournal.co.uk BAPC register 500-599 page - stored copy"
+  ],
+  "confidence": "low"
+ },
+ "15003": {
+  "url": "https://spitfirevisitorcentre.co.uk/about",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 109E (replica; site describes it as full scale)",
+  "status": "on_display",
+  "f": "A Bf 109E replica that the centre says is being restored using original wartime parts, shown alongside its Spitfires and Hurricane. It is also offered for film hire and was used in the BBC drama SAS Rogue Heroes.",
+  "issues": [
+   "mismatch vs DB: variant - museum specifies Bf 109E; DB variant empty",
+   "mismatch vs DB: museum calls it a full-scale Bf109e available for film work, DB describes only a cockpit section (BAPC.525) - either the DB record is incomplete or the BAPC cockpit is a separate item (possible additional full airframe missing)",
+   "serial BAPC.525 (Bf 109 cockpit reproduction, Hangar 42) from secondary source aviationjournal.co.uk BAPC register - stored copy; museum gives no serial",
+   "aliases 'Avia S-199', 'Buchon', 'Buch\u00f3n', 'Mezek', 'Gustav' inappropriate for an E-model replica"
+  ],
+  "confidence": "medium"
+ },
+ "15004": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum site and 2026 leaflet never mention a Morane-Saulnier",
+   "serial BAPC.524 (MS.406 cockpit reproduction, Lytham Spitfire Display Team, Hangar 42) supported only by secondary source aviationjournal.co.uk BAPC register 500-599 page - stored copy",
+   "bad aliases: 'HM14' and 'Flying Flea' are the Mignet HM.14 Pou-du-Ciel, a different aircraft"
+  ],
+  "confidence": "low"
+ }
+}

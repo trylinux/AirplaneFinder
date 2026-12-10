@@ -1,0 +1,63 @@
+{
+ "32428": {
+  "url": "https://cosmosmuseum.info/ekspozicija-kosmos/",
+  "serial": "Soyuz-27",
+  "variant_site": "Soyuz (Союз-27) descent module; variant not stated",
+  "status": "on_display",
+  "f": "The real descent capsule of Soyuz-27 is a centrepiece of the Kosmos hall. Georgy Grechko, who rode it back to Earth with Yuri Romanenko on 16 March 1978, signed the capsule when he revisited Zhytomyr in May 2011.",
+  "issues": [
+   "DB description names the launch crew (Dzhanibekov/Makarov); the museum stresses the landing crew (Romanenko/Grechko) - both correct because of the crew swap, consider mentioning both",
+   "7K-T variant not stated by museum (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "32429": {
+  "url": "https://cosmosmuseum.info/ekspozicija-kosmos/",
+  "serial": null,
+  "variant_site": "Vostok descent module (Gagarin's Vostok), full-size mockup",
+  "status": "on_display",
+  "f": "A life-size model of the descent sphere from Gagarin's Vostok stands in the Kosmos hall next to the Lunokhod-2 model.",
+  "issues": [
+   "replica not noted: museum calls it a full-size mockup (макет) but DB is_replica=false",
+   "3KA variant not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "32426": {
+  "url": "https://cosmosmuseum.info/11885-2/",
+  "serial": null,
+  "variant_site": "R-5V (Р-5В), Korolev design",
+  "status": "on_display",
+  "f": "A Korolev-designed R-5V rocket stands outdoors to the left of the museum's main entrance.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it R-5V (Р-5В, the geophysical vertical-launch version); DB variant 8A62 is the base R-5 index",
+   "source is a museum news post, not a collection page; not stated whether it is flight hardware or a mockup"
+  ],
+  "confidence": "medium"
+ },
+ "32427": {
+  "url": "https://cosmosmuseum.info/11885-2/",
+  "serial": null,
+  "variant_site": "unnamed rocket designed by Yangel (OKB/KB Pivdenne); designation not given",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: R-12 designation not confirmed on museum site - the only mention is a second standing rocket by Korolev's rival Yangel near the R-5V",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "32430": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); site searches for Луна-9 returned no exhibit page",
+   "museum highlights page shows a 1:2 Luna-1 model instead - check whether the DB Luna-9/Luna-3 display is correctly identified",
+   "replica not noted: DB description says mockup but is_replica=false"
+  ],
+  "confidence": "low"
+ }
+}

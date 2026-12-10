@@ -1,0 +1,50 @@
+{
+ "12095": {
+  "url": "https://aeromochische.ru/ob-aerodrome/muzej/",
+  "serial": null,
+  "variant_site": "Mi-6 (helicopter)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page names a Mi-6 as a finished exhibition example but gives no registration/serial; RA-21887 not confirmable from the museum site",
+   "DB inconsistency: description gives c/n 7683107V while construction_number field is null"
+  ],
+  "confidence": "medium"
+ },
+ "12097": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "An-2 not mentioned anywhere on museum page, exhibit pages or post sitemap"
+  ],
+  "confidence": "low"
+ },
+ "12096": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "An-30 not mentioned anywhere on museum page, exhibit pages or post sitemap"
+  ],
+  "confidence": "low"
+ },
+ "12098": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Su-24M not mentioned on museum page, exhibit pages or 2026 festival news posts (only Su-34 flying display mentioned)"
+  ],
+  "confidence": "low"
+ }
+}

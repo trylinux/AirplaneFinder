@@ -1,0 +1,16 @@
+{
+  "museum_id": 1761,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "http://www.mod.gov.om/en-US/RAFO/AirForceTechnicalCollege"
+    },
+    "set": {
+      "website": "https://www.mod.gov.om/Home/RAFO"
+    },
+    "why": "The stored college URL now redirects to the ministry's 404 page; the live RAFO page on mod.gov.om is the operator's current page and covers the college."
+  }
+}

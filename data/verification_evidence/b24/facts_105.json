@@ -1,0 +1,49 @@
+{
+ "5610": {
+  "url": "https://militarymuseumtt.com/index.php/about-us/6-about-us",
+  "serial": null,
+  "variant_site": "Lockheed TriStar (variant not stated)",
+  "status": "on_display",
+  "f": "The museum describes its grounds as holding a TriStar airliner, which it bills as the only one displayed away from an airport; a homepage gallery photo shows it parked among the outdoor exhibits in a teal airline-style scheme.",
+  "issues": [
+   "serial 9Y-TGN / c/n 1191 and variant -500 not confirmed by museum site (type-only mention + photo with no readable registration)"
+  ],
+  "confidence": "medium"
+ },
+ "38364": {
+  "url": "https://militarymuseumtt.com/",
+  "serial": null,
+  "variant_site": "Cessna (model not stated; photo only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "homepage gallery photo (cessna-01.jpg, EXIF 2005) shows a camouflaged high-wing Cessna on the grounds; model/registration not readable, so link to Cessna 150 unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "38363": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Thrush 9Y-522 not mentioned anywhere on museum site"
+  ],
+  "confidence": "low"
+ },
+ "38362": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Gazelle not mentioned on museum site; serial NS1 already flagged low confidence in DB"
+  ],
+  "confidence": "low"
+ }
+}

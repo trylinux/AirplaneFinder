@@ -1,0 +1,47 @@
+{
+  "museum_id": 3962,
+  "aircraft_patches": [
+    {
+      "id": 29792,
+      "expect": [
+        "B-25",
+        null
+      ],
+      "set": {
+        "tail_number": "FR193",
+        "aliases": [
+          "B25",
+          "B-25",
+          "Mitchell",
+          "L"
+        ]
+      },
+      "why": "The museum: RAF Mitchell FR193, code L, of 320 (Dutch) Squadron."
+    },
+    {
+      "id": 29795,
+      "expect": [
+        "Lancaster",
+        null
+      ],
+      "set": {
+        "tail_number": "NN775"
+      },
+      "why": "The museum: Lancaster NN775. The museum shows about 2,000 wreck pieces of NN775 laid out in its Lancaster Pavilion, not an airframe."
+    },
+    {
+      "id": 29793,
+      "expect": [
+        "AS.51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls its Horsa a replica built with original hardware."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

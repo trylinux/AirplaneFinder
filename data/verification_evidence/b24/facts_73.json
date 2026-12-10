@@ -1,0 +1,58 @@
+{
+ "3804": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum's listed website (history.army.mil fieldMuseums page) unreachable by curl; WebFetch returned only a stored copy with no aircraft listed",
+   "army.mil/home.army.mil pages (Cone Heritage Center page; 2021 reopening article) list no aircraft; 2014 army.mil article mentions an Air Cavalry Troop helicopter displayed with Vietnam-era vehicles but no type/serial",
+   "alias list contains UH-1 names (Huey, Iroquois, Twin Huey) - seed alias noise"
+  ],
+  "confidence": "low"
+ },
+ "3807": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum's listed website (history.army.mil fieldMuseums page) unreachable by curl; WebFetch returned only a stored copy with no aircraft listed",
+   "army.mil/home.army.mil pages (Cone Heritage Center page; 2021 reopening article) list no aircraft; 2014 army.mil article mentions an Air Cavalry Troop helicopter displayed with Vietnam-era vehicles but no type/serial",
+   "serial format suspect: '54-007' looks truncated, and OH-23G production postdates FY54 serials - check source"
+  ],
+  "confidence": "low"
+ },
+ "3805": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum's listed website (history.army.mil fieldMuseums page) unreachable by curl; WebFetch returned only a stored copy with no aircraft listed",
+   "army.mil/home.army.mil pages (Cone Heritage Center page; 2021 reopening article) list no aircraft; 2014 army.mil article mentions an Air Cavalry Troop helicopter displayed with Vietnam-era vehicles but no type/serial",
+   "alias list contains Cobra/JUH-1H names that do not fit a UH-1H - seed alias noise"
+  ],
+  "confidence": "low"
+ },
+ "3806": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum's listed website (history.army.mil fieldMuseums page) unreachable by curl; WebFetch returned only a stored copy with no aircraft listed",
+   "army.mil/home.army.mil pages (Cone Heritage Center page; 2021 reopening article) list no aircraft; 2014 army.mil article mentions an Air Cavalry Troop helicopter displayed with Vietnam-era vehicles but no type/serial",
+   "alias list contains Cobra names that do not fit a UH-1H - seed alias noise"
+  ],
+  "confidence": "low"
+ }
+}

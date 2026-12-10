@@ -1,0 +1,67 @@
+{
+ "27251": {
+  "url": "https://www.warren.af.mil/About-Us/Fact-Sheets/Display/Article/2869085/martin-marietta-lgm-118a-peacekeeper/",
+  "serial": null,
+  "variant_site": "Martin Marietta LGM-118A Peacekeeper",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "base fact sheet (warren.af.mil) is type-generic; links back to the Missile Gallery but gives no serial or location",
+   "museum site warrenmuseum.com unreachable (curl reset; WebFetch robots unreachable)"
+  ],
+  "confidence": "medium"
+ },
+ "27249": {
+  "url": "https://www.warren.af.mil/About-Us/Fact-Sheets/Display/Article/2869116/boeing-lgm-30a-minuteman-ia/",
+  "serial": null,
+  "variant_site": "Boeing LGM-30A Minuteman IA",
+  "status": "on_display",
+  "f": "This first-generation Minuteman arrived at the Warren museum in 1971 and sits in its Missile Gallery. It stands in for the 150 Minuteman IA missiles the 341st Strategic Missile Wing fielded at Malmstrom AFB during the 1960s.",
+  "issues": [
+   "stored copy",
+   "no serial published",
+   "DB aliases list Minuteman III/LGM30G (belongs to record 27250) - alias cross-contamination"
+  ],
+  "confidence": "medium"
+ },
+ "27250": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "warren.af.mil LGM-30G fact sheet (Article 2869080) could not be read (client error twice); that sheet may describe the operational weapon rather than a museum exhibit",
+   "DB aliases list Minuteman IA/LGM30A (belongs to record 27249) - alias cross-contamination"
+  ],
+  "confidence": "low"
+ },
+ "27248": {
+  "url": "https://www.warren.af.mil/About-Us/Fact-Sheets/Display/Article/2869198/convair-sm-65-atlas/",
+  "serial": null,
+  "variant_site": "Convair SM-65 Atlas (spec block is for Atlas D; exhibit variant not stated)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (base Featured Accessions sheet says the Atlas is currently in storage; DB says on_display)",
+   "stored copy",
+   "variant not confirmed for this example"
+  ],
+  "confidence": "medium"
+ },
+ "27247": {
+  "url": null,
+  "serial": "65-7953",
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no first-party page found for the UH-1F or serial 65-7953; museum site unreachable",
+   "DB aliases include Cobra/Huey Cobra/Sea Cobra/King Cobra/Twin Huey - wrong types for a UH-1F"
+  ],
+  "confidence": "low"
+ }
+}
