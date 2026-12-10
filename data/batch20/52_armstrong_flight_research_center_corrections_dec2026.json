@@ -1,0 +1,53 @@
+{
+  "museum_id": 52,
+  "aircraft_patches": [
+    {
+      "id": 3125,
+      "expect": [
+        "X-29",
+        "82-0049"
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "NASA calls it an X-29A."
+    },
+    {
+      "id": 236,
+      "expect": [
+        "TF-8",
+        "NASA 810"
+      ],
+      "set": {
+        "aliases": [
+          "V8",
+          "Crusader",
+          "SCW",
+          "TF8",
+          "F8U",
+          "141353"
+        ]
+      },
+      "why": "Navy BuNo 141353 per NASA's fact sheet; 'Crusader II' is the unrelated F8U-3."
+    },
+    {
+      "id": 237,
+      "expect": [
+        "F-8",
+        "NASA 802"
+      ],
+      "set": {
+        "aliases": [
+          "F8C",
+          "DFBW",
+          "F8",
+          "145546"
+        ]
+      },
+      "why": "Navy BuNo 145546 per NASA's fact sheet."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

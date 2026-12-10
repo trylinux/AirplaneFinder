@@ -1,0 +1,30 @@
+{
+  "museum_id": 3735,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26885,
+      "expect": [
+        "L-17",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The wing's L-17 page is marked 'In Restoration!'."
+    },
+    {
+      "aircraft_id": 26887,
+      "expect": [
+        "N2S",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The wing's N2S-1 page is marked 'In Restoration!'."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

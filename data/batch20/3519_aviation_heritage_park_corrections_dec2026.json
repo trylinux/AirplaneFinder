@@ -1,0 +1,30 @@
+{
+  "museum_id": 3519,
+  "aircraft_patches": [
+    {
+      "id": 26155,
+      "expect": [
+        "T-38",
+        "N5951"
+      ],
+      "set": {
+        "tail_number": "66-8381"
+      },
+      "why": "USAF serial 66-8381 (NASA 901) per the museum; N5951 is not supported."
+    },
+    {
+      "id": 26158,
+      "expect": [
+        "SH-3",
+        null
+      ],
+      "set": {
+        "tail_number": "156501"
+      },
+      "why": "BuNo 156501 per the museum's Sea King page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

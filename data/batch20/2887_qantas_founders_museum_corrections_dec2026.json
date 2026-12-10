@@ -1,0 +1,59 @@
+{
+  "museum_id": 2887,
+  "aircraft_patches": [
+    {
+      "id": 22071,
+      "expect": [
+        "504",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls its Avro 504K one of two replicas built by Qantas engineers and apprentices."
+    },
+    {
+      "id": 22072,
+      "expect": [
+        "DH.50",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum describes its DH.50 as a replica."
+    },
+    {
+      "id": 22073,
+      "expect": [
+        "DH.61",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum describes its DH.61 Giant Moth 'Apollo' as a replica."
+    },
+    {
+      "id": 22066,
+      "expect": [
+        "747",
+        "VH-EBQ"
+      ],
+      "set": {
+        "aircraft_name": "City of Bunbury",
+        "aliases": [
+          "747",
+          "747238B",
+          "Jumbo",
+          "Jumbo Jet",
+          "JumboJet"
+        ]
+      },
+      "why": "Named 'City of Bunbury' per the museum; Shuttle Carrier aliases do not apply to this 747-238B."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

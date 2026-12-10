@@ -1,0 +1,30 @@
+{
+  "museum_id": 185,
+  "aircraft_patches": [
+    {
+      "id": 6937,
+      "expect": [
+        "AT-6",
+        null
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "The wing lists it as an AT-6A, 'Ace in the Hole'."
+    },
+    {
+      "id": 6938,
+      "expect": [
+        "N3N",
+        null
+      ],
+      "set": {
+        "variant": "3"
+      },
+      "why": "The wing lists it as an N3N-3."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

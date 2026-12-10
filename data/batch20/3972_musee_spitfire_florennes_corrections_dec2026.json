@@ -1,0 +1,19 @@
+{
+  "museum_id": 3972,
+  "aircraft_patches": [
+    {
+      "id": 27607,
+      "expect": [
+        "Mirage 5",
+        null
+      ],
+      "set": {
+        "tail_number": "BR04"
+      },
+      "why": "Serial BR04 per the museum's 2024 news page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

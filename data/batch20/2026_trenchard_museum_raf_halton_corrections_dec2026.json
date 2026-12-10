@@ -1,0 +1,19 @@
+{
+  "museum_id": 2026,
+  "aircraft_patches": [
+    {
+      "id": 16339,
+      "expect": [
+        "Chipmunk",
+        "WB626"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum exhibits WB626 as a Chipmunk cockpit visitors can sit in."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
