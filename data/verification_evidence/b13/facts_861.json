@@ -1,0 +1,209 @@
+{
+ "11179": {
+  "url": "https://museumilitarpanambi.com.br/boing-737-300/",
+  "serial": null,
+  "variant_site": "Boeing 737-300 (VASP)",
+  "status": "on_display",
+  "f": "A Boeing 737-300 shown in VASP colours, presented as a reminder of VASP's role as the first Brazilian operator of the 737-300. It stands on display stands with a plate reading 'US 23740'.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives no registration; PP-SFJ is unconfirmed, and airport-data.com lists PP-SFJ as c/n 24212 (later CS-TIF), which does not match the 'US 23740' plate on this aircraft",
+   "mismatch vs DB: history - the 2010 TAP purchase and November 2010 road move belong to the museum's other 737 (ex-KD Avia, plate US 23315), not to the VASP-liveried one",
+   "museum does not say which 737 is the cinema/library and which is the FEB exhibition hall"
+  ],
+  "confidence": "medium"
+ },
+ "11180": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-boeing-737-300/",
+  "serial": "N393US",
+  "variant_site": "Boeing 737-300 (737-3B7 per secondary source)",
+  "status": "on_display",
+  "f": "A 1986-built 737-300 that flew for Kaliningrad-based KD Avia from 2008 to 2010, so it still has Russian-language markings. After a final flight to Porto Alegre in May 2010, it was bought from TAP in October 2010 and moved to Panambi by road on two extended trailers in November 2010. It is now painted in the museum's association livery.",
+  "issues": [
+   "serial: museum gives no registration; its display plate reads 'US 23315', and airport-data.com lists c/n 23315 as the 1986 Boeing 737-3B7 N393US, so the DB registration is supported by a secondary source",
+   "mismatch vs DB: history - museum says this aircraft was acquired from TAP in Oct 2010 and trucked in Nov 2010 (DB says 2012) and that its last operator was KD Avia (DB says 'KLD/Kalitta')",
+   "DB 11179 and 11180 have their histories swapped"
+  ],
+  "confidence": "medium"
+ },
+ "11181": {
+  "url": null,
+  "serial": "PR-TTP",
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not in the museum's acervo posts (the aircraft arrived in Nov 2025 and may not have been posted yet)"
+  ],
+  "confidence": "low"
+ },
+ "11182": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-buffalo-c-115/",
+  "serial": "2368",
+  "variant_site": "de Havilland Canada C-115 Buffalo",
+  "status": "on_display",
+  "f": "A camouflaged FAB C-115 Buffalo that was once used for paratroop drops, displayed complete on low stands with '68' on its nose. The museum records its final flight as 19 April 2007.",
+  "issues": [
+   "serial: museum text gives none; the nose number '68' in the museum photo fits 2368"
+  ],
+  "confidence": "high"
+ },
+ "11183": {
+  "url": null,
+  "serial": "2369",
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum has only one Buffalo post, and the homepage names one Buffalo; the second Buffalo fuselage is unconfirmed (possible bad seed)"
+  ],
+  "confidence": "low"
+ },
+ "11184": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-embraer-bandeirante-c-95/",
+  "serial": null,
+  "variant_site": "Embraer EMB-110 Bandeirante (C-95)",
+  "status": "on_display",
+  "f": "A complete C-95 Bandeirante in dark green and grey camouflage, mounted on pylons outdoors beside a hangar. It carries '16' on the nose and the post added in January 2026 introduces it.",
+  "issues": [
+   "serial: not published; the nose number reads '16' (full FAB serial not readable)"
+  ],
+  "confidence": "medium"
+ },
+ "11185": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-bandeirante-c-95/",
+  "serial": null,
+  "variant_site": "Embraer EMB-110 Bandeirante (C-95)",
+  "status": "on_display",
+  "f": "A C-95 Bandeirante in green and grey camouflage with an ETA transport squadron badge and a red cross on the fuselage, mounted on pylons. Its nose number is '81'.",
+  "issues": [
+   "mismatch vs DB: museum photos show a complete airframe with wings and engines, not a fuselage only",
+   "serial: not published; the nose number reads '81' (full FAB serial not readable)"
+  ],
+  "confidence": "medium"
+ },
+ "11186": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-emb-111-bandeirante-patrulha-p-95-bandeirulha-fab/",
+  "serial": "7052",
+  "variant_site": "Embraer EMB-111 Bandeirante Patrulha P-95 (sub-variant not stated)",
+  "status": "on_display",
+  "f": "A light-grey FAB maritime patrol Bandeirulha with a radome nose, mounted high on pylons in front of the vehicle sheds. The nose number '52' is visible.",
+  "issues": [
+   "serial: museum text gives none; the nose number '52' fits 7052",
+   "variant: museum says P-95 only; the A suffix is not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "11187": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-embraer-xavante-at-26/",
+  "serial": "4616",
+  "variant_site": "Embraer AT-26 Xavante",
+  "status": "on_display",
+  "f": "A camouflaged AT-26 Xavante mounted on a single pylon in a climbing attitude above the tank park. It carries '16' on the nose.",
+  "issues": [
+   "serial: museum gives none; the nose number '16' fits 4616 (the full number cannot be read)",
+   "possible duplicate: DB also records 4616 at the Paulo Bento monument; one of the two marks is probably painted on"
+  ],
+  "confidence": "medium"
+ },
+ "11188": {
+  "url": "https://museumilitarpanambi.com.br/helicoptero-bell-uh-1h/",
+  "serial": "8654",
+  "variant_site": "Bell UH-1H (FAB H-1H)",
+  "status": "on_display",
+  "f": "The museum won this ex-FAB UH-1H hulk at auction in November 2018 and got US approval to transfer it in September 2019. It joined the FAB on 25 October 1972 and was retired at PAMA-SP on 15 March 2007. It is displayed on a round plinth with '54' on the nose.",
+  "issues": [
+   "serial: museum text gives none; the nose number '54' fits 8654"
+  ],
+  "confidence": "high"
+ },
+ "11189": {
+  "url": "https://museumilitarpanambi.com.br/helicoptero-bell-uh-1h-2/",
+  "serial": "8660",
+  "variant_site": "Bell UH-1H (FAB H-1H)",
+  "status": "on_display",
+  "f": "A second UH-1H in overall olive drab, posted in December 2024. It sits on a painted helipad pad with its cabin open to show the engine and seating, and '60' on the nose.",
+  "issues": [
+   "serial: museum text gives none; the nose number '60' suggests 8660 (DB tail blank; previously read '8?60')"
+  ],
+  "confidence": "medium"
+ },
+ "11190": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum has only two UH-1H posts; a third example is unconfirmed (possible bad seed)"
+  ],
+  "confidence": "low"
+ },
+ "11191": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-neiva-t-25/",
+  "serial": "1875",
+  "variant_site": "Neiva T-25 Universal",
+  "status": "on_display",
+  "f": "A white and orange T-25 Universal on trestles behind a chain barrier, with a damaged engine and bent propeller set out in front of it.",
+  "issues": [
+   "serial: not visible in the museum photos; matched to 1875 only by elimination (the other post shows '26')"
+  ],
+  "confidence": "low"
+ },
+ "11192": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-neiva-t-25-2/",
+  "serial": "1926",
+  "variant_site": "Neiva T-25 Universal",
+  "status": "on_display",
+  "f": "A white and orange T-25 Universal hung from the roof trusses of a covered walkway near the visitor facilities. It has '26' on the cowling.",
+  "issues": [
+   "serial: museum text gives none; the nose number '26' fits 1926"
+  ],
+  "confidence": "medium"
+ },
+ "11193": {
+  "url": null,
+  "serial": "1939",
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "11194": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-learjet-r-35a/",
+  "serial": "6002",
+  "variant_site": "Learjet R-35A",
+  "status": "on_display",
+  "f": "A grey FAB R-35A survey and reconnaissance jet with a red-painted nose cone and '02' on the nose. It rests on metal trestles among the helicopters.",
+  "issues": [
+   "serial: museum text gives none; the nose number '02' fits 6002",
+   "identity conflict with the scrapyard fuselage '6002' remains open"
+  ],
+  "confidence": "medium"
+ },
+ "11195": {
+  "url": "https://museumilitarpanambi.com.br/aeronave-acidentada-2/",
+  "serial": "5656",
+  "variant_site": "AMX A-1B (two-seat)",
+  "status": "on_display",
+  "f": "Wreckage of a two-seat FAB A-1B, FAB 5656 of the 3rd/10th GAv Centauro squadron. It came down in March 2002 in the southern sector of Santa Maria air base, and both pilots ejected safely. The crushed fuselage and engine parts are stacked up as an accident display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "11196": {
+  "url": null,
+  "serial": "PT-ATW",
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

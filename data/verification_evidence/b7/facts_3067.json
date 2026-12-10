@@ -1,0 +1,616 @@
+{
+ "23336": {
+  "url": "https://www.flymuseum.dk/fly/saab-rf-35-draken-(a-109)",
+  "serial": "A-009 (RDAF serial)",
+  "variant_site": "Saab F-35 Draken (list and hall page); item page titled 'SAAB RF-35 Draken (A-109)'",
+  "status": "on_display",
+  "f": "Danish Draken displayed in the air force hall. The museum's page ties it to ESK 729 and number 109, while its collection list and hall page give the serial A-009.",
+  "issues": [
+   "museum inconsistent: list/hall page show F-35 A-009, item page says RF-35 '(A-109)' / no. 109 of ESK 729",
+   "Wikipedia surviving-Draken list (secondary) places F-35 A-009 at Stauning; AR-109 not placed there",
+   "possible duplicate with 23337"
+  ],
+  "confidence": "medium"
+ },
+ "23337": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum shows only one Draken (A-009)",
+   "possible duplicate of 23336 (museum page's 'A-109/ESK 729' wording likely source)",
+   "Wikipedia (secondary) does not place AR-109 at Stauning; it lists RF-35 AR-118 as gate guard outside, which the museum does not list"
+  ],
+  "confidence": "medium"
+ },
+ "23338": {
+  "url": "https://www.flymuseum.dk/fly/general-dynamics-f-16a%2Fb-%E2%80%9Cfighting-falcon%E2%80%9D",
+  "serial": "E-174 (RDAF serial)",
+  "variant_site": "General Dynamics F-16A Fighting Falcon",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum says F-16A, DB 'AM' (MLU) - minor"
+  ],
+  "confidence": "high"
+ },
+ "23339": {
+  "url": "https://www.flymuseum.dk/fly/lockheed-f-104g-starfighter",
+  "serial": "R-888 (RDAF serial)",
+  "variant_site": "Lockheed F-104G Starfighter (hall page: CF-104)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum inconsistent F-104G vs CF-104; DB description says Canadair CF-104 - variant ambiguous"
+  ],
+  "confidence": "high"
+ },
+ "23340": {
+  "url": "https://www.flymuseum.dk/fly/republic-f-84g-thunderjet",
+  "serial": "KP-X (museum code); A-665 contributes forward fuselage per secondary",
+  "variant_site": "Republic F-84G Thunderjet (being rebuilt as RF-84G)",
+  "status": "under_restoration",
+  "f": "Composite Thunderjet being rebuilt by the museum's Jagergruppen. Its basis is the former gate guard KP-X, which the museum took over in 1979; per Vintage Aviation News the forward fuselage comes from RF-84G A-665 and the jet will be finished as reconnaissance aircraft KA-C.",
+  "issues": [
+   "museum lists this airframe as KP-X, not A-665 (identity link from vintageaviationnews.com, secondary)",
+   "status: DB in_storage vs under restoration",
+   "consider re-identifying as composite KP-X/A-665"
+  ],
+  "confidence": "medium"
+ },
+ "23341": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum lists only F-84G KP-K and KP-X"
+  ],
+  "confidence": "medium"
+ },
+ "23342": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no cockpit section A-047 on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "23343": {
+  "url": "https://www.flymuseum.dk/fly/republic-f-84g-thunderjet",
+  "serial": "KP-K (code)",
+  "variant_site": "Republic F-84G Thunderjet",
+  "status": "on_display",
+  "f": "Thunderjet restored over several years by air force retirees at Karup and delivered to the museum in March 2017.",
+  "issues": [
+   "DB tail_number empty: museum shows KP-K",
+   "hall page also lists a 1952 F-84G 'K-PK' - apparent typo duplicate of KP-K"
+  ],
+  "confidence": "high"
+ },
+ "23344": {
+  "url": "https://www.flymuseum.dk/fly/republic-rf-84f-thunderflash",
+  "serial": "C-264 (RDAF serial)",
+  "variant_site": "Republic RF-84F Thunderflash",
+  "status": "on_display",
+  "f": "Photo-reconnaissance Thunderflash on loan from the Air Force Historical Collection, restored by the retirees' group at Karup air base.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23345": {
+  "url": "https://www.flymuseum.dk/fly/north-american-f-86d-sabre",
+  "serial": "F-421 (RDAF serial)",
+  "variant_site": "North American F-86D Sabre",
+  "status": "on_display",
+  "f": "All-weather Sabre lent to the museum by the Air Force Historical Collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23346": {
+  "url": "https://www.flymuseum.dk/fly/north-american-f-100d-super-sabre",
+  "serial": "G-183 (RDAF serial as displayed)",
+  "variant_site": "North American F-100D Super Sabre (hall page: F-100F)",
+  "status": "on_display",
+  "f": "Super Sabre in Danish markings as G-183, rebuilt for display by air force retirees at Skrydstrup.",
+  "issues": [
+   "serial: DB tail 55-2739 vs museum G-183 (museum does not mention ex-French origin)",
+   "hall page says F-100F - apparent typo"
+  ],
+  "confidence": "medium"
+ },
+ "23347": {
+  "url": "https://www.flymuseum.dk/fly/hawker-hunter-f.mk.51",
+  "serial": "401 (RDAF serial, DB E-401)",
+  "variant_site": "Hawker Hunter F.Mk.51",
+  "status": "on_display",
+  "f": "Hunter F.51 on loan from the Air Force Historical Collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23348": {
+  "url": "https://www.flymuseum.dk/fly/gloster-meteor-f.-mk.-8",
+  "serial": "B-499 (list) / 499 (page) - RDAF serial",
+  "variant_site": "Gloster Meteor F.Mk.8",
+  "status": "on_display",
+  "f": "Meteor F.8 number 499, brought back to static display condition by young people from Videbæk Ungdomsskole; work completed April 2000.",
+  "issues": [
+   "serial format: DB 44-499 vs museum B-499"
+  ],
+  "confidence": "medium"
+ },
+ "23349": {
+  "url": "https://www.flymuseum.dk/fly/lockheed-t-33a-%22t-bird%22%2C-dt-102",
+  "serial": "DT-102 (RDAF serial)",
+  "variant_site": "Lockheed T-33A",
+  "status": "on_display",
+  "f": "T-33A restored by Team Tordenjet at Skrydstrup air base.",
+  "issues": [
+   "DB description of 23350 (Skrydstrup restoration) actually fits DT-102"
+  ],
+  "confidence": "high"
+ },
+ "23350": {
+  "url": "https://www.flymuseum.dk/fly/lockheed-t-33a-%22t-bird%22%2C-dt-884",
+  "serial": "DT-884 (RDAF serial)",
+  "variant_site": "Lockheed T-33A",
+  "status": "elsewhere",
+  "f": "T-33A given to the museum in 1978 and trucked in during winter 1979; restoration finished 2022. It is currently lent to Værløse Flyhistoriske Hangar.",
+  "issues": [
+   "status: museum page says on loan to Værløse Flyhistoriske Hangar (DB on_display; list still flags it on display)",
+   "DB description (Skrydstrup restoration) belongs to DT-102"
+  ],
+  "confidence": "medium"
+ },
+ "23351": {
+  "url": "https://www.flymuseum.dk/fly/consolidated-pby-6a-catalina",
+  "serial": "L-861 (RDAF serial)",
+  "variant_site": "Consolidated PBY-6A Catalina",
+  "status": "on_display",
+  "f": "One of two surviving Danish PBY-6As; long shown at Teknisk Museum before joining the air force collection here, and repainted by the Jagergruppen volunteers.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23352": {
+  "url": "https://www.flymuseum.dk/fly/douglas-c-47a-dakota",
+  "serial": "K-687 (RDAF serial)",
+  "variant_site": "Douglas C-47A Dakota",
+  "status": "on_display",
+  "f": "The only RDAF C-47 to fly in Greenland fitted with skis. It arrived in 2002 and was restored by volunteers, finished in 2009.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23353": {
+  "url": "https://www.flymuseum.dk/fly/sikorsky-s-61a-sea-king",
+  "serial": "U-240 (RDAF serial)",
+  "variant_site": "Sikorsky S-61A Sea King",
+  "status": "on_display",
+  "f": "Rescue helicopter allocated to the museum as the type was withdrawn from Danish service.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23354": {
+  "url": "https://www.flymuseum.dk/fly/sikorsky-s-55c",
+  "serial": "S-884 (RDAF serial)",
+  "variant_site": "Sikorsky S-55C",
+  "status": "on_display",
+  "f": "Owned by the Air Force Historical Collection and lent to Stauning; restored by Videbæk Ungdomsskole, finished 2006.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23355": {
+  "url": "https://www.flymuseum.dk/fly/hughes-500m-cayuse",
+  "serial": "H-245 (Army serial)",
+  "variant_site": "Hughes 500M Cayuse",
+  "status": "on_display",
+  "f": "Army light helicopter transferred to Tøjhusmuseet on retirement and exhibited in the air force hall.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23356": {
+  "url": "https://www.flymuseum.dk/fly/supermarine-spitfire-hf-mk.-ixe",
+  "serial": "MA298 (RAF serial; DB RDAF 41-401)",
+  "variant_site": "Spitfire HF Mk.IXe (list) / L.F.Mk.IXc (hall page)",
+  "status": "on_display",
+  "f": "Ex-RAF Spitfire MA298 from the postwar Danish fleet, lent by Statens Forsvarshistoriske Museum.",
+  "issues": [
+   "variant: museum inconsistent (HF IXe vs LF IXc) vs DB LF Mk.IX",
+   "museum does not show 41-401"
+  ],
+  "confidence": "medium"
+ },
+ "23357": {
+  "url": "https://www.flymuseum.dk/fly/north-american-harvard",
+  "serial": "306 (RDAF serial; DB 31-306)",
+  "variant_site": "Noorduyn Harvard IIB",
+  "status": "on_display",
+  "f": "Harvard 306 (ex-RAF FH114, USAF 42-12501) was owned by architect Jørn Utzon as a toy for his children and given to the museum in 1978. It passed to the Air Force Historical Collection in 1998; display restoration completed March 2003.",
+  "issues": [
+   "manufacturer: museum hall page says Noorduyn, DB North American"
+  ],
+  "confidence": "high"
+ },
+ "23358": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Sk 16 / 16126 on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "23359": {
+  "url": "https://www.flymuseum.dk/fly/avro-504n-(l.b.i)",
+  "serial": "110 (Army serial)",
+  "variant_site": "Avro 504N (L.B.I)",
+  "status": "on_display",
+  "f": "Licence-built trainer no. 110, which went to Tøjhusmuseet in 1935; on loan from Statens Forsvarshistoriske Museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23360": {
+  "url": "https://www.flymuseum.dk/fly/hawker-dankok-(l.b.-ii)",
+  "serial": "158 (military serial)",
+  "variant_site": "Hawker Dankok (L.B. II)",
+  "status": "on_display",
+  "f": "Danish-built Dankok no. 158 on loan from Statens Forsvarshistoriske Museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23361": {
+  "url": "https://www.flymuseum.dk/fly/fouga-cm.170-magister",
+  "serial": "OY-FGA (Danish civil reg)",
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": "Built September 1959, it logged 8,312 hours with French units (last code 2-HA) before becoming F-GLMO in 1996. Bought in 2000, it became the first fully operational ex-military jet on the Danish register and was given to the museum in 2015.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23362": {
+  "url": "https://www.flymuseum.dk/fly/de-havilland-d.h.c.-i-chipmunk",
+  "serial": "OY-FLV (Danish civil reg)",
+  "variant_site": "de Havilland DHC-1 Chipmunk",
+  "status": "on_display",
+  "f": "Museum-owned Chipmunk restored to flying condition by a Copenhagen-area group (completed 2002) and back at Stauning since 2007; still airworthy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23363": {
+  "url": "https://www.flymuseum.dk/fly/de-havilland-d.h.-82a-tiger-moth",
+  "serial": "OY-ECH (Danish civil reg)",
+  "variant_site": "de Havilland D.H.82A Tiger Moth",
+  "status": "on_display",
+  "f": "Restored by an earlier private owner, then lent to the museum for years by Vestas Aircoil; now museum-owned and airworthy.",
+  "issues": [
+   "museum list also wrongly gives OY-ECH to the Himmellus"
+  ],
+  "confidence": "high"
+ },
+ "23364": {
+  "url": "https://www.flymuseum.dk/fly/de-havilland-d.h.-87b-hornet-moth",
+  "serial": "OY-DEZ (Danish civil reg)",
+  "variant_site": "de Havilland D.H.87B Hornet Moth",
+  "status": "on_display",
+  "f": "Built 1935 and first delivered to a flying club in Kuala Lumpur; shown at Stauning since the museum opened and purchased by it in March 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23365": {
+  "url": "https://www.flymuseum.dk/fly/de-havilland-d.h.-dove",
+  "serial": "OY-DHZ (Danish civil reg)",
+  "variant_site": "de Havilland D.H.104 Dove 6",
+  "status": "on_display",
+  "f": "Dove 6 c/n 04476 from 1956 (ex G-AOUF, D-IBYW) that flew the Stauning-Kastrup route in the late 1960s. Cimber handed it over in 1979; lent by Teknisk Museum and restored by volunteers by 2013.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23366": {
+  "url": "https://www.flymuseum.dk/fly/piper-cub-j%2F3-f-50",
+  "serial": "OY-ABT (Danish civil reg)",
+  "variant_site": "Piper Cub J/3-F-50",
+  "status": "on_display",
+  "f": "Assembled at Lundtofte in 1939 but not registered until 1948 because of the war; donated by a former board chairman when the museum was founded in 1975. Airworthy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23367": {
+  "url": "https://www.flymuseum.dk/fly/piper-pa-16-'clipper'",
+  "serial": "OY-AKM (Danish civil reg)",
+  "variant_site": "Piper PA-16 Clipper",
+  "status": "on_display",
+  "f": "Left to the museum in the will of a Herning slaughterhouse worker; airworthy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23368": {
+  "url": "https://www.flymuseum.dk/fly/piper-pa-23-aztec-b",
+  "serial": "OY-DCC (Danish civil reg)",
+  "variant_site": "Piper PA-23 Aztec B",
+  "status": "on_display",
+  "f": "Aztec B c/n 27-2473 from 1963, imported in 1964 as a business aircraft for the LEGO group.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23369": {
+  "url": "https://www.flymuseum.dk/fly/taylorcraft-plus-d",
+  "serial": "OY-DSH (Danish civil reg)",
+  "variant_site": "Taylorcraft Plus D",
+  "status": "on_display",
+  "f": "Airworthy Taylorcraft donated by museum co-founder Magnus Pedersen.",
+  "issues": [
+   "museum page narrates c/n 124 G-AFWN history, conflicting with OY-DSH and with the separately listed Auster G-AFWN; DB c/n 228 unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "23370": {
+  "url": "https://www.flymuseum.dk/fly/druine-d.-31-turbulent",
+  "serial": "OY-AMG (Danish civil reg)",
+  "variant_site": "Druine D.31 Turbulent",
+  "status": "on_display",
+  "f": "Homebuilt in 1962 by Poul Holst of Odense and later donated to the collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23371": {
+  "url": "https://www.flymuseum.dk/fly/stampe-s.v.-4b",
+  "serial": "OY-DBC (Danish civil reg)",
+  "variant_site": "Stampe S.V.4B",
+  "status": "on_display",
+  "f": "Built 1955 and flown by the Belgian Air Force as V62 until 1976; came to Denmark in 1977 and flew again after full restoration in 1987. Owned by 'Toft Air Force' and lent for display.",
+  "issues": [
+   "museum page text misspells it OY-DCB; airhistory.net (secondary) confirms OY-DBC c/n 1204"
+  ],
+  "confidence": "high"
+ },
+ "23372": {
+  "url": "https://www.flymuseum.dk/fly/aerospatiale-sn.601-corvette",
+  "serial": "OY-SBR (Danish civil reg)",
+  "variant_site": "Aerospatiale SN.601 Corvette",
+  "status": "on_display",
+  "f": "c/n 23 built 1975; flew in Denmark from 1980 for Sterling Airways and later North Flying as a corporate, taxi and ambulance jet. Deregistered 2004 and delivered to the museum by trailer in January 2013.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23373": {
+  "url": "https://www.flymuseum.dk/fly/enstrom-f-28a",
+  "serial": "SE-HFX (Swedish civil reg)",
+  "variant_site": "Enstrom F-28A",
+  "status": "on_display",
+  "f": "1972 helicopter handed over in June 2008; after rotor and tail damage from a landing accident was repaired it went on display in July 2009.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23374": {
+  "url": "https://www.flymuseum.dk/fly/fairey-firefly-t.t.-mk.1",
+  "serial": "629 (as displayed)",
+  "variant_site": "Fairey Firefly T.T.Mk.1",
+  "status": "on_display",
+  "f": "Borrowed from the Swedish Air Force Museum at Linköping; never flew in Denmark but is the same target-tug version, and went on display in November 2016 after full refurbishment.",
+  "issues": [
+   "serial: museum shows 629, DB SE-CAW - not reconciled on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "23375": {
+  "url": "https://www.flymuseum.dk/fly/transavia-pl-12-airtruk",
+  "serial": "OY-DVZ (Danish civil reg)",
+  "variant_site": "Transavia PL-12 Airtruk",
+  "status": "in_storage",
+  "f": "Built in Australia in 1973 and registered in Denmark the same year; used by Korn- og Foderstof Kompagniet until 1988.",
+  "issues": [
+   "status: museum list flags it as not in the exhibition (DB on_display)"
+  ],
+  "confidence": "medium"
+ },
+ "23376": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Bestmann/Sk 25 OY-AVZ"
+  ],
+  "confidence": "medium"
+ },
+ "23377": {
+  "url": "https://www.flymuseum.dk/fly/kz-ii-kup%C3%A9",
+  "serial": "OY-AEA (Danish civil reg)",
+  "variant_site": "KZ II Kupé",
+  "status": "on_display",
+  "f": "Untested when Denmark was occupied in 1940, which spared it; it went to Sweden in 1944 (SE-ANR), then Finland (OH-SPJ, OH-KZT), and returned to the Danish register in 1959.",
+  "issues": [
+   "variant: museum KZ II Kupé, DB 'Sport'"
+  ],
+  "confidence": "high"
+ },
+ "23378": {
+  "url": "https://www.flymuseum.dk/fly/kz-ii-sport",
+  "serial": "OY-DOU (Danish civil reg)",
+  "variant_site": "KZ II Sport",
+  "status": "on_display",
+  "f": "The only surviving KZ II Sport; Swedish-registered as SE-ANM 1947-65. Owned by Teknisk Museum and lent to Stauning.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23379": {
+  "url": "https://www.flymuseum.dk/fly/kz-ii-tr%C3%A6ner",
+  "serial": "OY-FAK (Danish civil reg)",
+  "variant_site": "KZ II Træner",
+  "status": "on_display",
+  "f": "One of only two KZ IIT trainers still active; museum-owned and airworthy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23380": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum's only KZ III is OY-DZA"
+  ],
+  "confidence": "medium"
+ },
+ "23381": {
+  "url": "https://www.flymuseum.dk/fly/kz-iii-ambulance",
+  "serial": "OY-DZA (Danish civil reg)",
+  "variant_site": "KZ III Ambulance",
+  "status": "on_display",
+  "f": "One of four KZ IIIs built as stretcher-carrying ambulances; its last ambulance flight was a Hesselø-Holbæk patient transfer for Zone-Redningskorpset, after which it reached the museum via the KZ & Veteranfly Klubben. Airworthy.",
+  "issues": [
+   "DB description 'two-seat tourer' - museum: ambulance version"
+  ],
+  "confidence": "high"
+ },
+ "23382": {
+  "url": "https://www.flymuseum.dk/fly/kz-iv-ambulance",
+  "serial": "OY-DIZ (Danish civil reg)",
+  "variant_site": "KZ IV Ambulance",
+  "status": "on_display",
+  "f": "First flew 4 May 1944; named 'Folke Bernadotte' in 1949 because the count used it as a courier in 1945. Rebuilt to airworthy, original 1944 ambulance appearance at a cost of over DKK 825,000.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23383": {
+  "url": "https://www.flymuseum.dk/fly/kz-vii",
+  "serial": "OY-AAD (Danish civil reg)",
+  "variant_site": "KZ VII",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum's KZ VII page is shared and covers OY-AAU; U-4 variant unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "23384": {
+  "url": "https://www.flymuseum.dk/fly/kz-vii",
+  "serial": "OY-ATJ (Danish civil reg)",
+  "variant_site": "KZ VII",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "23385": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: KZ VIIs listed are OY-AAU, OY-AAD, OY-ATJ"
+  ],
+  "confidence": "medium"
+ },
+ "23386": {
+  "url": "https://www.flymuseum.dk/fly/kz-viii-(acrobatic)",
+  "serial": "OY-DRR (Danish civil reg)",
+  "variant_site": "KZ VIII (replica)",
+  "status": "on_display",
+  "f": "Replica of the Sylvest Jensen air-circus KZ VIII, fitted with a 180 hp injection engine and constant-speed propeller. In Denmark since 1972, bought by kai dige bach a-s in 1989, lent to the museum and later donated. Airworthy.",
+  "issues": [
+   "replica not noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "23387": {
+  "url": "https://www.flymuseum.dk/fly/kz-x",
+  "serial": "OY-AOL (Danish civil reg)",
+  "variant_site": "KZ X (prototype)",
+  "status": "on_display",
+  "f": "The only surviving KZ X, the prototype, with lengthened wings and steel-tube tail; flying again since October 1994 after 16 years grounded and restored.",
+  "issues": [
+   "DB variant Mk.2 unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "23388": {
+  "url": "https://www.flymuseum.dk/fly/m%C3%BC-13e-bergfalke-1",
+  "serial": "OY-AXS (Danish civil reg)",
+  "variant_site": "Scheibe Bergfalke II",
+  "status": "elsewhere",
+  "f": "Bergfalke II c/n 01 built at Dachau in 1954 and registered in Denmark in April 1955 by Odense Svæveflyveklub. Replaced at the museum by OY-XES and transferred to Dansk Svæveflyvehistorisk Klub, Arnborg.",
+  "issues": [
+   "status: transferred away (DB on_display)",
+   "variant: Bergfalke II, not Mu 13E"
+  ],
+  "confidence": "high"
+ },
+ "23389": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum's only Bergfalke is OY-XES",
+   "possibly bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "23390": {
+  "url": "https://www.flymuseum.dk/fly/scheibe-spatz-b",
+  "serial": "OY-AXU (Danish civil reg)",
+  "variant_site": "Scheibe Spatz B",
+  "status": "on_display",
+  "f": "c/n 524, registered 26 March 1954, the first of 16 Spatz in Denmark; delivered as an uncovered kit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23391": {
+  "url": "https://www.flymuseum.dk/fly/schneider-grunau-baby-iib",
+  "serial": "OY-AUX (Danish civil reg)",
+  "variant_site": "Schneider Grunau Baby IIB",
+  "status": "on_display",
+  "f": "Built in 1947 by Polyteknisk Flyvegruppe, Copenhagen, c/n PFG-8.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23392": {
+  "url": "https://www.flymuseum.dk/fly/doppel-raab-4",
+  "serial": "OY-XIT (Danish civil reg)",
+  "variant_site": "Doppel Raab 4",
+  "status": "on_display",
+  "f": "Formerly D-6351; came to Denmark in 1977, flew at Stauning, and was donated by its owner Povl Toft in 1981.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23393": {
+  "url": "https://www.flymuseum.dk/fly/ht-1-(hollschmidt-222)",
+  "serial": "OY-FAI (Danish civil reg)",
+  "variant_site": "HT-1 (Hollschmidt 222)",
+  "status": "on_display",
+  "f": "Light twin designed by Harald Thyregod and built by Arne Hollænder and Aksel Smidt; drawings went to the aviation authority in 1958 and it flew on dispensation for its first decade.",
+  "issues": [
+   "DB description calls it a glider - museum: light twin-engine aircraft"
+  ],
+  "confidence": "high"
+ },
+ "23394": {
+  "url": "https://www.flymuseum.dk/fly/ellehammer-1906-(replika)",
+  "serial": "none",
+  "variant_site": "Ellehammer 1906 (replica)",
+  "status": "on_display",
+  "f": "Replica built by Arvid Ligaard Sørensen and donated to the collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23395": {
+  "url": "https://www.flymuseum.dk/fly/b-%26-s-monoplan-iii-(berg-%26-storm)",
+  "serial": "none",
+  "variant_site": "B & S Monoplan III (Berg & Storm)",
+  "status": "on_display",
+  "f": "On loan from Statens Forsvarshistoriske Museum.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

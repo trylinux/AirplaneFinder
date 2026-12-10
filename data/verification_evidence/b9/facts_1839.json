@@ -1,0 +1,389 @@
+{
+ "15604": {
+  "url": "https://nasam-flixton.com/aircraft/t28c-trojan/",
+  "serial": "14629 / FG289",
+  "variant_site": "North American T-28C Trojan",
+  "status": "on_display",
+  "f": "Began service in 1957 as a US Navy carrier-qualification trainer, flying practice landings aboard USS Lexington. It was later passed to the Congolese air arm for light-attack work during the Congo Crisis and flew combat from Kamina after the country became Zaire. Now displayed outside.",
+  "issues": [
+   "mismatch vs DB: variant (site T-28C, DB AT-28D)",
+   "mismatch vs DB: serial (site BuNo 14629, DB 146289; site value looks truncated, 146289 is the valid T-28C BuNo \u2014 DB likely correct)",
+   "partial airframe: DB says fuselage only; site does not state this"
+  ],
+  "confidence": "medium"
+ },
+ "15605": {
+  "url": "https://nasam-flixton.com/aircraft/mig-15/",
+  "serial": "623794 (Czech AF 3794)",
+  "variant_site": "Mikoyan-Gurevich MiG-15bis",
+  "status": "on_display",
+  "f": "First flown in September 1956, it served with the Czechoslovak 1st Fighter Air Regiment as 3794 until 1968. Displayed outside.",
+  "issues": [
+   "mismatch vs DB: variant (site MiG-15bis; DB variant blank and description calls it an Aero S-102, the licence MiG-15 not bis)",
+   "site gives 623794 as registration and c/n 5630022; DB tail 3794 is the Czech AF number"
+  ],
+  "confidence": "medium"
+ },
+ "15606": {
+  "url": "https://nasam-flixton.com/aircraft/boeing-stearman/",
+  "serial": "42-15662 / FJ801",
+  "variant_site": "Boeing Stearman PT-27 Kaydet",
+  "status": "on_display",
+  "f": "A composite built around the fuselage frame of RAF/RCAF FJ801 with parts from other Stearmans, shown in Ken Wallis Hall.",
+  "issues": [
+   "partial/composite airframe (site confirms)"
+  ],
+  "confidence": "high"
+ },
+ "15607": {
+  "url": "https://nasam-flixton.com/aircraft/north-americansuper-sabre/",
+  "serial": "54-2196",
+  "variant_site": "North American F-100D Super Sabre",
+  "status": "on_display",
+  "f": "Served with the USAF from about 1954 and then the French Air Force, including units in Morocco and Djibouti. It is painted in the colours of the USAF Skyblazers team as 42196 and stands outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15608": {
+  "url": "https://nasam-flixton.com/aircraft/t33-a-shooting-star/",
+  "serial": "55-443",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Flew with the USAF 20th and 803rd Fighter-Bomber Groups in the mid-1950s, then went to the French Air Force under MDAP from 1956 to 1978. Displayed outside.",
+  "issues": [
+   "mismatch vs DB: serial (site 55-443, DB 55-4433; site value appears truncated \u2014 DB likely correct)"
+  ],
+  "confidence": "high"
+ },
+ "15609": {
+  "url": "https://nasam-flixton.com/aircraft/mystere-iva/",
+  "serial": "79 / 2-EG",
+  "variant_site": "Dassault Mystere IVA",
+  "status": "on_display",
+  "f": "Originally with 5e Escadre de Chasse at Orange, it was retired in 1978 to RAF Sculthorpe and later placed with the museum on long-term loan. Displayed outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15610": {
+  "url": "https://nasam-flixton.com/aircraft/fma-1a-58-pucara-toto-juan/",
+  "serial": "A-528",
+  "variant_site": "FMA IA 58A Pucara \"Toto Juan\"",
+  "status": "on_display",
+  "f": "Built in 1979 for the Argentine Air Force 3rd and 9th Air Brigades, it was flown in the 1982 Falklands War by the commander of the Pucara airmobile squadron. Displayed outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15611": {
+  "url": "https://nasam-flixton.com/aircraft/felixstowe-f-5-cockpit/",
+  "serial": null,
+  "variant_site": "Felixstowe F.5 (cockpit/nose)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "partial airframe: nose/cockpit section only (site page titled cockpit)",
+   "replica not noted on site \u2014 DB says replica nose BAPC.390; site does not say replica or give BAPC number"
+  ],
+  "confidence": "medium"
+ },
+ "15612": {
+  "url": "https://nasam-flixton.com/aircraft/hunter/",
+  "serial": "XE531 / ET272",
+  "variant_site": "Hawker Hunter T.12 / T.53",
+  "status": "on_display",
+  "f": "Actually a Royal Danish Air Force T.53, ET272, but painted as RAE Hunter T.12 XE531. The cockpit came to the museum from the Boulton and Paul Association in 2015.",
+  "issues": [
+   "partial airframe: cockpit section only (site confirms)",
+   "site places it Outside; DB description says indoors",
+   "DB variant T.53 correct; displayed marks XE531 (T.12) not in DB aliases"
+  ],
+  "confidence": "high"
+ },
+ "15613": {
+  "url": "https://nasam-flixton.com/raf-bomber-command-museum/",
+  "serial": "L4288",
+  "variant_site": "Vickers Wellington I",
+  "status": "on_display",
+  "f": "Substantial wreckage of a No. 9 Squadron Wellington I lost in a mid-air collision near Honington on 30 October 1939, recovered from marshland at Sapiston in 1982-83. Centre fuselage, nacelles, spars and a restored Pegasus engine form the centrepiece of the Bomber Command building.",
+  "issues": [
+   "partial airframe: recovered wreck/components (site confirms)",
+   "listed on Bomber Command museum page, not in the aircraft collection list"
+  ],
+  "confidence": "high"
+ },
+ "15614": {
+  "url": null,
+  "serial": "P3708",
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (not in aircraft collection, Bomber Command page or any other page checked; one site-restricted search found nothing) \u2014 could be stored/workshop project or bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "15615": {
+  "url": "https://nasam-flixton.com/aircraft/avro-anson/",
+  "serial": "VL349",
+  "variant_site": "Avro Anson C.19",
+  "status": "on_display",
+  "f": "Entered service in January 1947 and retired in 1968; bought in 1974 as the museum's first airframe and fully rebuilt for display in the Boulton & Paul Hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15616": {
+  "url": "https://nasam-flixton.com/aircraft/beagle-terrier/",
+  "serial": "VX123 / G-ARLP",
+  "variant_site": "Beagle Terrier T10 (ex Auster AOP.6)",
+  "status": "on_display",
+  "f": "Built as Auster AOP.6 VX123 and sold by the MoD in 1961, after which the manufacturer converted it to a civil Terrier registered G-ARLP. Shown in Ken Wallis Hall.",
+  "issues": [
+   "minor variant wording: site 'T10', DB 'Terrier 1'"
+  ],
+  "confidence": "high"
+ },
+ "15617": {
+  "url": "https://nasam-flixton.com/aircraft/valetta-c-2/",
+  "serial": "VX580",
+  "variant_site": "Vickers Valetta C.2",
+  "status": "on_display",
+  "f": "Built at Weybridge in 1950 and used as a VIP transport in Malta, Egypt and Cyprus; retired in 1968 and at the museum since 1982. Displayed outside.",
+  "issues": [
+   "site has two pages for VX580 (valetta-c-2, vickers-valetta) \u2014 site-side duplicate only"
+  ],
+  "confidence": "high"
+ },
+ "15618": {
+  "url": "https://nasam-flixton.com/aircraft/dhc-1-chipmunk/",
+  "serial": "WB627",
+  "variant_site": "de Havilland Canada DHC-1 Chipmunk T.10",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "partial airframe: DB says fuselage only; site does not state this"
+  ],
+  "confidence": "high"
+ },
+ "15619": {
+  "url": "https://nasam-flixton.com/aircraft/sea-prince-t1/",
+  "serial": "WF128",
+  "variant_site": "Hunting Percival Sea Prince T.1",
+  "status": "on_display",
+  "f": "A Fleet Air Arm multi-engine trainer with 750 Squadron at RNAS Culdrose until 1976, then a maintenance airframe at RAF Honington before arriving at the museum in 1981. Displayed outside.",
+  "issues": [
+   "site also has a cockpit-access page for WF128 \u2014 same airframe"
+  ],
+  "confidence": "high"
+ },
+ "15620": {
+  "url": "https://nasam-flixton.com/aircraft/gloster-meteor-ftt-8/",
+  "serial": "WF643",
+  "variant_site": "Gloster Meteor F(TT).8",
+  "status": "on_display",
+  "f": "Built by Armstrong Whitworth at Baginton in 1951, it flew with 56, 1 and 611 Squadrons before moving to the Nicosia Flight in 1960, where 43 Squadron used it as a hack and target tug until 1963. Displayed outside.",
+  "issues": [
+   "variant: site F(TT).8 vs DB F.8 (DB aliases already cover F(TT).8)"
+  ],
+  "confidence": "high"
+ },
+ "15621": {
+  "url": "https://nasam-flixton.com/aircraft/canberra-b-2-6/",
+  "serial": "WG789",
+  "variant_site": "English Electric Canberra B.2/6",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "partial airframe: cockpit/nose section (site page tagged Cockpit)",
+   "variant: site B.2/6, DB B.2"
+  ],
+  "confidence": "high"
+ },
+ "15622": {
+  "url": "https://nasam-flixton.com/aircraft/english-electric-canberra-1-t-4/",
+  "serial": "WH840",
+  "variant_site": "English Electric Canberra T.4",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "15623": {
+  "url": "https://nasam-flixton.com/aircraft/provost-t-1/",
+  "serial": "WV605",
+  "variant_site": "Percival Provost T.1",
+  "status": "on_display",
+  "f": "An RAF basic trainer of the early 1950s, displayed in Hangar 1.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15624": {
+  "url": "https://nasam-flixton.com/aircraft/hawker-sea-hawk-cockpit/",
+  "serial": "WV838",
+  "variant_site": "Hawker Sea Hawk FGA.6",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "partial airframe: cockpit section (site page slug 'cockpit'); site also has a second page for WV838 (sea-hawk) \u2014 same airframe"
+  ],
+  "confidence": "high"
+ },
+ "15625": {
+  "url": "https://nasam-flixton.com/aircraft/grasshopper/",
+  "serial": "XA226",
+  "variant_site": "Slingsby Grasshopper TX.1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (site lists it in the Boulton & Paul Hangar; DB in_storage)"
+  ],
+  "confidence": "medium"
+ },
+ "15626": {
+  "url": "https://nasam-flixton.com/aircraft/hawker-hunter/",
+  "serial": "XG254",
+  "variant_site": "Hawker Hunter FGA.9",
+  "status": "on_display",
+  "f": "Built as an F.6 and issued to 54 Squadron at Odiham in January 1957, it was converted to FGA.9 that July. Bought in 2002 by the museum's former chairman and moved to Flixton.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15627": {
+  "url": "https://nasam-flixton.com/aircraft/english-electric-lightning/",
+  "serial": "XG329",
+  "variant_site": "English Electric Lightning DB/F.1 (P.1B development)",
+  "status": "on_display",
+  "f": "A P.1B development airframe first flown in April 1959 and used for cannon, missile and F.3-fin trials, plus TSR.2 chase work at Boscombe Down. Retired in 1970 and bought by the former chairman in 1990; displayed in Hangar 1.",
+  "issues": [
+   "variant: site DB/F.1 (development batch), DB F.1"
+  ],
+  "confidence": "high"
+ },
+ "15628": {
+  "url": "https://nasam-flixton.com/aircraft/bristol-sycamore/",
+  "serial": "XG518",
+  "variant_site": "Bristol Sycamore HR.14",
+  "status": "on_display",
+  "f": "Fitted for air-sea rescue and first assigned to the Middle East Air Force. Displayed in the Boulton & Paul Hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15629": {
+  "url": "https://nasam-flixton.com/aircraft/bristol-sycamore-cockpit/",
+  "serial": "XG523",
+  "variant_site": "Bristol Sycamore HR.14 (cockpit flight simulator)",
+  "status": "on_display",
+  "f": "Joined the Joint Experimental Helicopter Unit at Middle Wallop in January 1956 for nav-aid training, casevac and trooping, coded 5 and later V. Now set up as a cockpit simulator visitors can try.",
+  "issues": [
+   "partial airframe: cockpit section (site confirms)"
+  ],
+  "confidence": "high"
+ },
+ "15630": {
+  "url": "https://nasam-flixton.com/aircraft/gloster-javelin/",
+  "serial": "XH892",
+  "variant_site": "Gloster Javelin FAW.9R",
+  "status": "on_display",
+  "f": "Built as an FAW.7 and stored at Kemble 1958-59 before conversion to FAW.9R. Joined 23 Squadron at Coltishall in 1960, where it practised air refuelling with 214 Squadron Valiants.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15631": {
+  "url": "https://nasam-flixton.com/aircraft/sea-vixen-faw-1/",
+  "serial": "XJ482",
+  "variant_site": "de Havilland Sea Vixen FAW.1",
+  "status": "on_display",
+  "f": "The ninth production Sea Vixen from Christchurch, it joined 700Y Flight at Yeovilton in 1958, went through cold-chamber trials and later led the 'Fred's Five' station aerobatic team until 1967. Displayed outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15632": {
+  "url": "https://nasam-flixton.com/aircraft/vampire-t1/",
+  "serial": "XK624",
+  "variant_site": "de Havilland Vampire T.11",
+  "status": "on_display",
+  "f": "Entered service with 7 FTS at Linton-on-Ouse in 1956 and was the last T.11 in RAF use, flying with the Vintage Pair alongside a Meteor T.7. Bought by the museum in 1980.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15633": {
+  "url": "https://nasam-flixton.com/aircraft/skeeter/",
+  "serial": "XL739",
+  "variant_site": "Saro Skeeter AOP.12",
+  "status": "on_display",
+  "f": "On long-term loan from the Norfolk Tank Museum since 2026, restored substantially before going on display.",
+  "issues": [
+   "note: site says loaned in 2026 (DB description does not mention loan)"
+  ],
+  "confidence": "high"
+ },
+ "15634": {
+  "url": "https://nasam-flixton.com/aircraft/canberra-bi-8/",
+  "serial": "XM279",
+  "variant_site": "English Electric Canberra B(I).8",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "partial airframe: cockpit/nose section (site page tagged Cockpit)"
+  ],
+  "confidence": "high"
+ },
+ "15635": {
+  "url": "https://nasam-flixton.com/aircraft/whirlwind-has-7/",
+  "serial": "XN304",
+  "variant_site": "Westland Whirlwind HAS.7",
+  "status": "on_display",
+  "f": "First flown in December 1959 and served with 848 Squadron Royal Navy on commando operations; at Flixton since 1982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15636": {
+  "url": "https://nasam-flixton.com/aircraft/jet-provost-t-3a/",
+  "serial": "XN500",
+  "variant_site": "Hunting Jet Provost T.3A",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "15637": {
+  "url": "https://nasam-flixton.com/aircraft/lightning-cockpit/",
+  "serial": "XP473 (site field) / XP743 (site text)",
+  "variant_site": "English Electric Lightning F.3",
+  "status": "on_display",
+  "f": "Flew with several RAF squadrons including 56 Squadron at Wattisham, whose markings it wears. The cockpit is nearly complete and is being refitted with instruments.",
+  "issues": [
+   "partial airframe: cockpit section (site confirms)",
+   "site registration field reads XP473 but its own text says XP743 \u2014 site typo; DB XP743 correct",
+   "site has two pages for it (lightning, lightning-cockpit)"
+  ],
+  "confidence": "high"
+ },
+ "15638": {
+  "url": "https://nasam-flixton.com/aircraft/whirlwind-har-10/",
+  "serial": "XR485",
+  "variant_site": "Westland Whirlwind HAR.10",
+  "status": "on_display",
+  "f": "First flew in May 1963 and appeared at that year's Paris Air Show, then served the RAF in search and rescue into the 1980s. Displayed outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15639": {
+  "url": "https://nasam-flixton.com/aircraft/phantom-fgr-2/",
+  "serial": "XV497",
+  "variant_site": "McDonnell Douglas Phantom FGR.2",
+  "status": "on_display",
+  "f": "Served the RAF for 22 years (1970-1992) in strike, reconnaissance and air-defence roles, including a Falklands deployment. Displayed outside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15640": {
+  "url": "https://nasam-flixton.com/aircraft/jaguar/",
+  "serial": "XX108",
+  "variant_site": "SEPECAT Jaguar GR.1B",
+  "status": "on_display",
+  "f": "The first production GR.1, flown in October 1972 and used for trials, weapons clearance and as a show demonstrator (Farnborough 1974, Paris 1979) rather than squadron service; later upgraded to GR.1B.",
+  "issues": [
+   "mismatch vs DB: variant (site GR.1B, DB GR.1)"
+  ],
+  "confidence": "high"
+ }
+}

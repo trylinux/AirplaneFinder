@@ -1,0 +1,94 @@
+{
+ "6927": {
+  "url": "https://www.highlandlakessquadron.com/aircraft/c47",
+  "serial": "44-77109 (N346AB; RAF/RCAF KP224; CF 12905)",
+  "variant_site": "Douglas C-47B Skytrain",
+  "status": "under_restoration",
+  "f": "Oklahoma City-built C-47B that went to the RAF via Lend-Lease and flew with No. 435 Squadron as KP224, later becoming Canadian Forces 12905 before civil use in Canada from 1974 to 1995. Given to the squadron by Karl Ritter, who named it Texas Zephyr, it is legally airworthy but undergoing engine and corrosion restoration in the Burnet hangar.",
+  "issues": [
+   "site internally inconsistent on build date (spec block June 4 1945 vs narrative 'late 1945') and gift year (2019 on aircraft page vs 2020 on history page); DB matches spec block"
+  ],
+  "confidence": "high"
+ },
+ "6930": {
+  "url": "https://www.highlandlakessquadron.com/aircraft/l17",
+  "serial": "N444AC; c/n NAV-4 1463",
+  "variant_site": "Ryan Navion A (presented as North American L-17 Navion)",
+  "status": "on_display",
+  "f": "A civilian Navion A that left Ryan's line in 1948, nearly identical to the military L-17B apart from instrument layout. It was the squadron's first aircraft, received from another CAF unit in 1996, with earlier history unknown.",
+  "issues": [
+   "mismatch vs DB: variant - museum says it was built as a civilian Navion A, not a military L-17; DB model 'L-17' reflects how it is displayed",
+   "site spec block gives mfg date 1946 while narrative says 1948"
+  ],
+  "confidence": "high"
+ },
+ "6929": {
+  "url": "https://www.highlandlakessquadron.com/aircraft/pt19",
+  "serial": "42-65935 (N6072C)",
+  "variant_site": "Fairchild/Fleet PT-26 Cornell, restored as open-cockpit PT-19",
+  "status": "under_restoration",
+  "f": "Built by Fleet in Canada in 1942 as a canopied PT-26 and flown by the RCAF from 1943, it gained a civil certificate in 1956 and last flew in 1989. Moved from CAF headquarters at Midland, where it was a static exhibit, to Burnet in 2005, it has been restored without its canopy and so is presented as a PT-19.",
+  "issues": [
+   "mismatch vs DB: status - museum describes a ~20-year restoration still nearing completion (target first flight 2025, apparently not yet updated), DB says on_display",
+   "mismatch vs DB: variant - built as PT-26 (Fleet, RCAF), displayed as PT-19; DB variant null and model PT-19 with no note",
+   "DB description says 1954 rebuild; museum says civil airworthiness certificate 1956; site spec block mfg date 1939 conflicts with narrative 1942"
+  ],
+  "confidence": "high"
+ },
+ "6928": {
+  "url": "https://www.highlandlakessquadron.com/aircraft/t6",
+  "serial": "88-13517 (NA c/n per museum)",
+  "variant_site": "North American SNJ-4 Texan",
+  "status": "on_display",
+  "f": "A Navy SNJ-4 completed in 1943 and owned by the CAF; it was restored mainly by a squadron member, came to Burnet in 2005 after being run by a sponsor group, and now flies paid rides. Its service history is still being researched.",
+  "issues": [
+   "museum does not publish the N-number; DB tail N7024C not confirmed on site",
+   "aircraft is airworthy and flies rides from Burnet; on_display acceptable"
+  ],
+  "confidence": "high"
+ },
+ "6934": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: squadron's Aircraft tab and Museum History page list only four assigned aircraft (C-47, L-17, PT-19, SNJ-4); A-7D 72-0188 is not among them (possibly an airport/city static display not assigned to the CAF unit, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "6933": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: squadron's Aircraft tab and Museum History page list only four assigned aircraft (C-47, L-17, PT-19, SNJ-4); AT-38B 60-0594 is not among them (possibly an airport/city static display not assigned to the CAF unit, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "6932": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: squadron's Aircraft tab and Museum History page list only four assigned aircraft (C-47, L-17, PT-19, SNJ-4); F-100F 56-3990 is not among them (possibly an airport/city static display not assigned to the CAF unit, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "6931": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: squadron's Aircraft tab and Museum History page list only four assigned aircraft (C-47, L-17, PT-19, SNJ-4); T-37B 59-0383 is not among them (possibly an airport/city static display not assigned to the CAF unit, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ }
+}

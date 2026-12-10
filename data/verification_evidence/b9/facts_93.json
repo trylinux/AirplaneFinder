@@ -1,0 +1,384 @@
+{
+ "899": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/douglas-a-26c-invader/",
+  "serial": "41-39303",
+  "variant_site": "Douglas A-26C Invader (built as A-26B-15, later brought to B-26C standard)",
+  "status": "on_display",
+  "f": "Delivered to the USAAF in October 1944 and sent to the 9th Air Force in Europe, it later served with USAFE bomb and reconnaissance wings in France and Germany in the 1950s. Sold as surplus in 1958, it ended its civil career as a forest-fire water bomber before PCAM acquired it in 1992.",
+  "issues": [
+   "mismatch vs DB: serial (DB tail null; museum gives 41-39303)",
+   "variant nuance: museum says built as A-26B-15 and modified to B-26C standard; displayed as A-26C"
+  ],
+  "confidence": "high"
+ },
+ "900": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/douglas-a-4e-skyhawk/",
+  "serial": null,
+  "variant_site": "Douglas A-4E Skyhawk",
+  "status": "on_display",
+  "f": "Accepted at Long Beach in December 1964, this Skyhawk made Vietnam deployments with VA-164 and VA-56 among others, then spent years with composite and Marine reserve units until 1987. It now wears aggressor-style red-star markings on its fin.",
+  "issues": [
+   "serial not stated on museum site; secondary source ambiguous (lists BuNos 152072/151030/151194)"
+  ],
+  "confidence": "high"
+ },
+ "901": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/a-6e-intruder/",
+  "serial": null,
+  "variant_site": "Grumman A-6E Intruder (TRAM; built as A-6A)",
+  "status": "on_display",
+  "f": "Built as an A-6A and converted to A-6E in 1976 and later TRAM standard, this Intruder flew Vietnam, WestPac and Desert Storm cruises; with VA-155 aboard USS Ranger in 1991 it was credited with 56 tanks and two gunboats, earning the name 'War Eagle'. It was struck in February 1994 and flown to the museum that June.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; secondary source gives BuNo 155595)",
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "902": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/a-7-corsair-ii/",
+  "serial": null,
+  "variant_site": "A-7 Corsair II (no sub-variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB tail 153241 and variant A not confirmed: museum page gives no serial or variant; secondary source lists only modex '401'"
+  ],
+  "confidence": "medium"
+ },
+ "903": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/av-8c-harrier/",
+  "serial": "158959",
+  "variant_site": "McDonnell Douglas/Hawker AV-8C Harrier",
+  "status": "on_display",
+  "f": "BuNo 158959, the 42nd AV-8A built, first flew in May 1973 and joined VMA-542; it was upgraded to AV-8C in 1983 and retired to AMARC in 1985. PCAM brought it to Santa Rosa in 2005 for restoration.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives 158959)",
+   "DB model_name 'Harrier II' is wrong for AV-8C (first-generation Harrier; Harrier II is AV-8B)"
+  ],
+  "confidence": "high"
+ },
+ "904": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/aw109-helicopter/",
+  "serial": null,
+  "variant_site": "Agusta A109 / AgustaWestland AW109",
+  "status": "on_display",
+  "f": "Built in 1978, this A109 flew air-ambulance missions for REACH Air Medical Services from 1990 until April 2014, retiring with more than 10,600 flight hours, reportedly the highest of any HEMS AW109. It was then donated to PCAM.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "905": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/bd-5j-bede/",
+  "serial": "4174 (secondary)",
+  "variant_site": "Bede BD-5J",
+  "status": "on_display",
+  "f": "Arrived at PCAM as a partly completed kit; museum volunteers finished the airframe, which is displayed without an engine.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "906": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/c-1a-trader/",
+  "serial": null,
+  "variant_site": "Grumman C-1A Trader",
+  "status": "on_display",
+  "f": "Donated to PCAM in airworthy condition, this Trader became the founding aircraft of the museum's Flight Wing for operating flyable aircraft.",
+  "issues": [
+   "serial not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "907": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/d-21-drone/",
+  "serial": null,
+  "variant_site": "Lockheed D-21",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "908": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/ea-6b-prowler/",
+  "serial": "158811",
+  "variant_site": "Grumman EA-6B Prowler (EXCAP)",
+  "status": "on_display",
+  "f": "BuNo 158811, production line P-41, was accepted in January 1974 as an EXCAP Prowler and went to VAQ-137; on its first cruise aboard USS Enterprise it supported Operation Frequent Wind, the 1975 evacuation of Saigon.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives 158811)"
+  ],
+  "confidence": "high"
+ },
+ "909": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-105f-thunderchief/",
+  "serial": "63-8331 (secondary)",
+  "variant_site": "Republic F-105F Thunderchief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "910": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-106-delta-dart/",
+  "serial": "59-0086 (secondary)",
+  "variant_site": "Convair F-106 Delta Dart (secondary: F-106A)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site",
+   "museum page does not state sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "911": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-14a-tomcat/",
+  "serial": "160889 (secondary)",
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "Delivered in 1979, this Tomcat spent most of its career with VF-24 out of NAS Miramar, deploying aboard USS Constellation, USS Ranger and USS Kitty Hawk during the 1980s.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "912": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-15-eagle/",
+  "serial": "77-102",
+  "variant_site": "McDonnell Douglas F-15A Eagle",
+  "status": "on_display",
+  "f": "F-15A 77-102 of the 102nd Fighter Wing was among the first fighters to respond on 11 September 2001, flying combat air patrols over New York City; it is on loan to PCAM from the National Museum of the USAF.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives 77-102)",
+   "on loan from National Museum of the USAF (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "913": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-16n-viper/",
+  "serial": "163271 (secondary)",
+  "variant_site": "General Dynamics F-16N",
+  "status": "on_display",
+  "f": "One of 22 Navy F-16Ns used as adversary aircraft at Top Gun, Miramar, painted in Warsaw Pact-style colours; it was one of five allocated to museums and arrived at PCAM in January 1995.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "914": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-4c-phantom-ii/",
+  "serial": "64-0823",
+  "variant_site": "McDonnell F-4C Phantom II",
+  "status": "on_display",
+  "f": "An ex-USAF Phantom that was parked at Sierra Army Depot as a fire-training hulk but never burned; PCAM volunteers dismantled it there in 1994 and reassembled it in Santa Rosa.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; 64-0823 from museum's own image file name, corroborated by secondary source)"
+  ],
+  "confidence": "medium"
+ },
+ "915": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-5e-tiger-ii/",
+  "serial": "72-1387 (secondary)",
+  "variant_site": "Northrop F-5E Tiger II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site",
+   "DB model_name 'Freedom Fighter' is the F-5A name; F-5E is Tiger II"
+  ],
+  "confidence": "high"
+ },
+ "916": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-84f-thunderstreak/",
+  "serial": "52-6475",
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "52-6475 was built in September 1954 and passed through several TAC and Air National Guard units, including a 1961 Berlin Crisis deployment to France, before going to China Lake for weapons testing in 1970. PCAM recovered it in 1997 and put it on display after restoration in 2004.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives 52-6475)",
+   "DB model_name 'Thunderjet' is wrong for F-84F (Thunderstreak)"
+  ],
+  "confidence": "high"
+ },
+ "917": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-86h-sabre-jet/",
+  "serial": "52-4913 (secondary)",
+  "variant_site": "North American F-86H Sabre",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "918": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-8u-crusader/",
+  "serial": "146995 (secondary)",
+  "variant_site": "Vought F-8C (F8U-2) Crusader",
+  "status": "on_display",
+  "f": "This Crusader sat as a playground 'plane in the park' on 19th Avenue in San Francisco for about 20 years until PCAM dismantled and removed it in 1993. Volunteers stripped and restored its exterior with boneyard parts, and it rolled on its own wheels again in 1994.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "919": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/f-a-18a-hornet/",
+  "serial": "163152",
+  "variant_site": "McDonnell Douglas F/A-18A Hornet",
+  "status": "on_display",
+  "f": "BuNo 163152 served from 1987 with Navy and Marine squadrons including VMFA-314, with which it flew in Desert Storm, and finished with VMFAT-101 at Miramar in 2005. After years at the Flying Leatherneck museum it moved to PCAM in March 2022 on loan from the National Naval Aviation Museum, and it carries the name of Lt Gen Frank E. Petersen Jr.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives BuNo 163152)",
+   "on loan from National Naval Aviation Museum (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "920": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/h-34-choctaw-helicopter/",
+  "serial": "57-1708 (secondary)",
+  "variant_site": "Sikorsky H-34 Choctaw (secondary: CH-34C)",
+  "status": "on_display",
+  "f": "Built in 1956, this H-34's number is reported to have been used by Air America; it is painted in the markings of the Army's 36th Transportation Group from 1950s-60s Germany and Italy.",
+  "issues": [
+   "DB tail 57-1708 not on museum page; matches secondary source (silverhawkauthor.com)"
+  ],
+  "confidence": "high"
+ },
+ "921": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/hu-16e-albatross/",
+  "serial": "7245",
+  "variant_site": "Grumman HU-16E Albatross",
+  "status": "on_display",
+  "f": "Coast Guard 7245 came from the USAF in the late 1950s and flew from Biloxi, Quonset Point and finally Cape Cod until 1980. Donated to PCAM in 1999, it was repainted in late-1970s Coast Guard orange and white and is used as a walk-through classroom.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives USCG 7245)"
+  ],
+  "confidence": "high"
+ },
+ "922": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/il-14-crate/",
+  "serial": "N606RR (c/n 43400606)",
+  "variant_site": "Ilyushin Il-14",
+  "status": "on_display",
+  "f": "Built in Tashkent and accepted by the Polish Air Force in 1955, it was leased three times to LOT while keeping military markings and was retired at the end of 1987. It reached the US via Germany, was registered N606RR in 1994 and flown from Stead to Santa Rosa.",
+  "issues": [
+   "mismatch vs DB: serial/construction number (DB null; museum gives N606RR, c/n 43400606)"
+  ],
+  "confidence": "high"
+ },
+ "923": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/lockheed-jetstar/",
+  "serial": "N377SA (c/n 5229)",
+  "variant_site": "Lockheed JetStar",
+  "status": "on_display",
+  "f": "JetStar c/n 5229, N377SA, was a privately operated business jet that made its final flight to the museum on 30 April 2016 and was donated, with plans for an accessible walk-through exhibit.",
+  "issues": [
+   "mismatch vs DB: serial/construction number (DB null; museum gives N377SA, c/n 5229)"
+  ],
+  "confidence": "high"
+ },
+ "924": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/pitts-special-s1/",
+  "serial": "N17J",
+  "variant_site": "Pitts Special S-1 (homebuilt)",
+  "status": "on_display",
+  "f": "N17J was homebuilt from plans by NASA Ames flight-operations director John Manke starting in 1969 and certificated in 1972; last flown in 1984, it was donated in 2006 and reassembled for static display.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; museum gives N17J)"
+  ],
+  "confidence": "high"
+ },
+ "925": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/rf-86f-sabre/",
+  "serial": "6517 (JASDF? secondary); painted as 52-4913",
+  "variant_site": "North American RF-86F Sabre",
+  "status": "on_display",
+  "f": "Built in 1952 as a USAF F-86F, it went to Japan around 1956 and was among the Sabres Mitsubishi converted to RF-86F, flying with the JASDF's 501st reconnaissance squadron into the 1970s. Rescued from China Lake before use as a target drone, it is on permanent loan from the National Naval Aviation Museum and painted in Korean War 4th Fighter Wing colours.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site; secondary says painted as 52-4913, same serial it gives for the F-86H (id 917) -- check",
+   "on permanent loan from National Naval Aviation Museum (not noted in DB)"
+  ],
+  "confidence": "medium"
+ },
+ "926": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/s-2a-tracker-airtanker/",
+  "serial": null,
+  "variant_site": "Grumman S-2A Tracker (CDF airtanker)",
+  "status": "on_display",
+  "f": "This S-2A served as California Department of Forestry Tanker 84, long based at Santa Rosa's fire-bomber base, and was ferried from McClellan back to Santa Rosa for the museum in November 2006.",
+  "issues": [
+   "serial not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "927": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/sh-60f-seahawk/",
+  "serial": null,
+  "variant_site": "Sikorsky SH-60F Seahawk",
+  "status": "on_display",
+  "f": "This SH-60F deployed aboard USS Abraham Lincoln and USS John C. Stennis in the early 2000s, then flew search and rescue at NAS Fallon. Intended for display there, it came to PCAM in November 2016 on loan from the National Naval Aviation Museum.",
+  "issues": [
+   "on loan from National Naval Aviation Museum (not noted in DB)",
+   "serial not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "928": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/t-28c-trojan/",
+  "serial": "146261 / N728C (secondary)",
+  "variant_site": "North American T-28C Trojan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "929": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/t-33-shooting-star/",
+  "serial": "52-9380 (secondary)",
+  "variant_site": "Lockheed T-33 Shooting Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "930": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/t-37-tweet/",
+  "serial": "57-2341 (secondary)",
+  "variant_site": "Cessna T-37 Tweet (secondary: T-37B)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "931": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/t-38-talon/",
+  "serial": "23659 (secondary; likely 62-3659?)",
+  "variant_site": "Northrop T-38 Talon",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "932": {
+  "url": "https://pacificcoastairmuseum.org/aircraft/uh-1h-huey/",
+  "serial": "66-16779 (secondary)",
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": "Delivered to the Army in August 1967, this Huey flew extensively in Vietnam with 1st Cavalry and 101st Airborne units, taking repeated rotor damage, then served with Army Reserve units, in Honduras and with the California National Guard until 1995. It was handed to PCAM in April 1996.",
+  "issues": [
+   "serial from secondary source (silverhawkauthor.com), not stated on museum site"
+  ],
+  "confidence": "high"
+ }
+}

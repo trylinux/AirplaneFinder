@@ -1,0 +1,111 @@
+{
+ "17469": {
+  "url": "https://www.ju52-halle.de/de/exponate/junkers-ju52/flugzeug-ju52",
+  "serial": "DB+RD (Werknummer 6693)",
+  "variant_site": "Junkers Ju 52/3m g4e",
+  "status": "on_display",
+  "f": "Built in 1939 and first used to train aircrew, this g4e was abandoned on the frozen Hartvikvann lake near Narvik in April 1940 during a supply flight and sank when the ice melted. A 1986 salvage team raised it and it was restored with original parts at Wunstorf; it now forms the centrepiece of the hall in DB+RD markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17470": {
+  "url": "https://www.ju52-halle.de/de/exponate/transall-c-160/das-luftfahrzeug",
+  "serial": null,
+  "variant_site": "Transall C-160D",
+  "status": "on_display",
+  "f": "The museum's newest exhibit, an ex-Luftwaffe C-160D parked on the outdoor display area; its cockpit and cargo hold are opened to visitors on Sundays during the season for a small extra charge.",
+  "issues": [
+   "museum site gives no serial; 51+07 corroborated by aviationmuseum.eu and AirHistory.net (c/n D144 per AirHistory.net)"
+  ],
+  "confidence": "high"
+ },
+ "17471": {
+  "url": "https://www.ju52-halle.de/de/exponate/noratlas-n2501",
+  "serial": null,
+  "variant_site": "Nord N2501 Noratlas",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial; GR+248 corroborated by aviationmuseum.eu and AirHistory.net (AirHistory gives N2501F-2, c/n 66, and quotes the code as a painted marking)"
+  ],
+  "confidence": "medium"
+ },
+ "17472": {
+  "url": "https://www.ju52-halle.de/de/exponate/dornier-do-28",
+  "serial": null,
+  "variant_site": "Dornier Do 28 D-2 Skyservant",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic with Wikipedia photos; serial 58+95 and in-hall location only from aviationmuseum.eu"
+  ],
+  "confidence": "medium"
+ },
+ "17473": {
+  "url": "https://www.ju52-halle.de/de/exponate/piaggio-149d",
+  "serial": null,
+  "variant_site": "Piaggio P.149D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial; 90+44 corroborated by aviationmuseum.eu and AirHistory.net (FWP-149D c/n 058); aviationmuseum.eu says outdoors"
+  ],
+  "confidence": "medium"
+ },
+ "17474": {
+  "url": "https://www.ju52-halle.de/de/exponate/bell-uh-1d",
+  "serial": null,
+  "variant_site": "Bell UH-1D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial; 70+68 corroborated by aviationmuseum.eu and AirHistory.net (c/n 8128)"
+  ],
+  "confidence": "medium"
+ },
+ "17475": {
+  "url": "https://www.ju52-halle.de/de/exponate/mil-mi-8",
+  "serial": "93+03 (per secondary sources)",
+  "variant_site": "Mil Mi-8T Hip-C",
+  "status": "on_display",
+  "f": "An ex-East German Mi-8T transport helicopter of the Hip-C version, shown on the museum's outdoor area; it has the round opening cabin windows and the Doppler speed sensor under the tail boom typical of the transport model.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number blank; aviationmuseum.eu gives 93+03 and AirHistory.net 9303 (c/n 10511); museum site itself gives no code"
+  ],
+  "confidence": "medium"
+ },
+ "17476": {
+  "url": "https://www.ju52-halle.de/de/exponate/bristol-171",
+  "serial": null,
+  "variant_site": "Bristol 171 Sycamore Mk 52 (SAR colours)",
+  "status": "on_display",
+  "f": "A Sycamore Mk 52 painted in search-and-rescue colours, photographed by the operating association at Fliegerhorst Wunstorf.",
+  "issues": [
+   "museum has a dedicated page with its own photos, but the Sycamore is omitted from both the Exponate overview list and the homepage exhibit list, and absent from aviationmuseum.eu and AirHistory.net — current presence uncertain",
+   "serial not established"
+  ],
+  "confidence": "low"
+ },
+ "17477": {
+  "url": "https://www.ju52-halle.de/de/exponate/lastensegler-dfs-230",
+  "serial": null,
+  "variant_site": "DFS 230 assault glider (reproduction)",
+  "status": "under_restoration",
+  "f": "A reproduction DFS 230 owned by the museum association and being built in stages for cost reasons, fitted with as many original parts as could be obtained, such as the instrument panel. Currently the forward fuselage is being worked on and is due to return to display.",
+  "issues": [
+   "mismatch vs DB: replica not noted — museum states the glider is a reproduction (Nachbau) incorporating original parts; DB is_replica=false and description calls it a 'wartime' glider"
+  ],
+  "confidence": "high"
+ },
+ "17478": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Schneider SG 38 (per aviationmuseum.eu only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — museum's exhibit pages present only highlights; SG 38 appears only in aviationmuseum.eu"
+  ],
+  "confidence": "low"
+ }
+}

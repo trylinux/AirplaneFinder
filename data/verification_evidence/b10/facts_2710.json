@@ -1,0 +1,338 @@
+{
+ "20874": {
+  "url": "https://thehangarmuseum.ca/our-collections/aea-silver-dart-full-size-replica",
+  "serial": null,
+  "variant_site": "AEA Silver Dart (full-size replica)",
+  "status": "on_display",
+  "f": "Non-flying full-size replica suspended from the museum roof, built by volunteers in about ten months in 2003 under board member Dick Kiser. Most parts were made in-house, with aluminium airfoil stringers, substitute fabric and a scratch-built copy of the Curtiss engine.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20875": {
+  "url": "https://thehangarmuseum.ca/our-collections/aeronca-champion",
+  "serial": "CF-KOL (s/n 7AC770)",
+  "variant_site": "Aeronca 7AC Champion",
+  "status": "on_display",
+  "f": "A 1946-built Champ donated in 2016 by a Medicine Hat-area farming family together with the museum's Cessna 140. It was recovered from its original yellow into a white and red scheme and runs a C-75 engine with an aluminium propeller.",
+  "issues": [
+   "DB tail_number empty: museum gives registration CF-KOL; 7AC770 is the serial (DB has it only in description, construction_number empty)"
+  ],
+  "confidence": "high"
+ },
+ "20876": {
+  "url": "https://thehangarmuseum.ca/our-collections/sa-316319b-aerospatiale-alouette-iii",
+  "serial": null,
+  "variant_site": "Aérospatiale SA 316/319B Alouette III",
+  "status": "elsewhere",
+  "f": "French-built in 1966, this Alouette III flew with the Canadian Coast Guard out of Victoria, BC until 1990 and came to the museum from SAIT's Art Smith Aero Centre. Since 2018 it has been on loan for display at the Calgary Public Library's Seton branch.",
+  "issues": [
+   "mismatch vs DB: status (museum says loaned to Calgary Public Library Seton branch since 2018; DB on_display)",
+   "registration C-FCAZ not stated by museum; unverified"
+  ],
+  "confidence": "high"
+ },
+ "20877": {
+  "url": "https://thehangarmuseum.ca/our-collections/taylorcraft-auster-mk-vii",
+  "serial": "KYB (CF-KYB)",
+  "variant_site": "Taylorcraft Auster Mk VII",
+  "status": "on_display",
+  "f": "Bought new by the RCAF in 1946 and stored after only 1.5 flying hours, then sold to a Calgary-area owner in 1958. Known as \"Owen's Auster\" after volunteer Owen Wright, who flipped it on landing in 1964 and spent two years repairing it; it was damaged again later.",
+  "issues": [
+   "RCAF serial 145/ES not stated by museum; unverified"
+  ],
+  "confidence": "high"
+ },
+ "20878": {
+  "url": "https://thehangarmuseum.ca/our-collections/avro-652-anson-mk-ii",
+  "serial": "RCAF 7401 (representation)",
+  "variant_site": "Avro 652 Anson Mk II",
+  "status": "on_display",
+  "f": "A composite rebuilt by museum volunteers from parts of several incomplete southern Alberta airframes, with a newly built wing whose port side is left unskinned to show the wood-and-metal structure. It is finished as RCAF 7401 of No. 18 SFTS, Vulcan; George Ryning led the long project.",
+  "issues": [
+   "7401 is a representation marking on a composite, not a single original identity"
+  ],
+  "confidence": "high"
+ },
+ "20879": {
+  "url": "https://thehangarmuseum.ca/our-collections/avro-lancaster-mk-x",
+  "serial": "FM136 (build no. 31341)",
+  "variant_site": "Avro (Victory Aircraft) Lancaster Mk X",
+  "status": "on_display",
+  "f": "Victory Aircraft built FM136 in 1945; it never reached an operational squadron in England but later served as a maritime reconnaissance aircraft with 404 and 407 Squadrons (as RX-136) until 1961. It stood on a pedestal at Calgary Airport from 1962, moved to the museum in 1992, is City of Calgary property and was restored and dedicated to Ronnie Jenkins in 2011.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20880": {
+  "url": "https://thehangarmuseum.ca/our-collections/avro-cf-100-canuck",
+  "serial": "18126",
+  "variant_site": "Avro Canada CF-100 Mk IIIB (converted to Mk IIID dual-control trainer)",
+  "status": "under_restoration",
+  "f": "Mk IIIB 18126 flew with 440 Squadron at Bagotville in 1953, was converted in 1955 to a dual-control Mk IIID trainer for 3 OTU North Bay and is among the oldest surviving CF-100s. Long displayed in prototype-style black paint, it is being restored off-site at Wetaskiwin and is due back in historic colours.",
+  "issues": [
+   "mismatch vs DB: variant (museum: Mk IIIB converted to Mk IIID; DB Mk 3A)",
+   "status under_restoration confirmed but off-site at Wetaskiwin, AB"
+  ],
+  "confidence": "high"
+ },
+ "20881": {
+  "url": "https://thehangarmuseum.ca/our-collections/cherokee-ii",
+  "serial": null,
+  "variant_site": "Cherokee II sailplane hybrid (BG-12 fuselage/empennage, modified Cherokee II wings) \"Baggy Joe\"",
+  "status": "on_display",
+  "f": "A homebuilt hybrid glider: the fuselage and tail come from a BG-12 while the wings and ailerons are a modified Cherokee II design. Builder John Jobagy named it \"Baggy Joe\" as a play on his own surname.",
+  "issues": [
+   "mismatch vs DB: variant/identity (museum lists it as a modified Cherokee II, not a BG-12)",
+   "DB manufacturer 'Bryan' doubtful: BG-12 is a Briegleb design; museum gives builder John Jobagy",
+   "no registration given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20882": {
+  "url": "https://thehangarmuseum.ca/our-collections/barkley-grow-t8p-1",
+  "serial": "CF-BQM (c/n 8)",
+  "variant_site": "Barkley-Grow T8P-1",
+  "status": "on_display",
+  "f": "Barkley-Grow no. 8 left the factory in 1940 for Mackenzie Air Service of Edmonton and passed through many Canadian operators including PWA and CP Air. Founding member Roy Staniland recovered it in Quebec and flew it on floats to Chestermere Lake in 1979 before donating it.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20883": {
+  "url": "https://thehangarmuseum.ca/our-collections/beechcraft-d18s-expeditor-mk3nm",
+  "serial": "CF-GXC (museum ref Q/E 92-074)",
+  "variant_site": "Beechcraft D18S Expeditor Mk 3NM",
+  "status": "on_display",
+  "f": "Expeditor CF-GXC served the federal Department of Transport from 1957 until retirement in 1965. The museum restored it to original configuration with funding from the DOT Edmonton region and the Calgary Airport Authority.",
+  "issues": [
+   "mismatch vs DB description: museum gives DOT acquisition 1957 and retirement 1965 (DB 1954/1967)",
+   "RCAF serial 1565 not stated by museum; unverified"
+  ],
+  "confidence": "high"
+ },
+ "20884": {
+  "url": "https://thehangarmuseum.ca/our-collections/bell-47g",
+  "serial": "CF-NHH (unofficial)",
+  "variant_site": "Bell 47G (composite)",
+  "status": "on_display",
+  "f": "Assembled in 1965 by SAIT aircraft maintenance students from collected parts as a training machine; it was never certified or registered, and its CF-NHH marking jokingly means \"No History Helicopter\". SAIT donated it in 1995 and it was repainted in Bullock Helicopters colours in 2004.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20885": {
+  "url": "https://thehangarmuseum.ca/our-collections/bowers-fly-baby",
+  "serial": "C-GWIZ (s/n 258496)",
+  "variant_site": "Bowers Fly Baby",
+  "status": "on_display",
+  "f": "Built in 1978 and flown recreationally until donated in 2013. Unusually for the type it has an enclosed cockpit canopy, and it uses an 85 hp Continental.",
+  "issues": [
+   "variant 1A not stated by museum",
+   "DB construction_number empty: museum gives serial 258496"
+  ],
+  "confidence": "high"
+ },
+ "20886": {
+  "url": "https://thehangarmuseum.ca/our-collections/cessna-t50-crane",
+  "serial": null,
+  "variant_site": "Cessna T-50 Crane",
+  "status": "on_display",
+  "f": "Its fuselage, wing, tail surfaces and other parts were recovered at Bow Island, Alberta in 1982 after long outdoor exposure. The bare fuselage is exhibited disassembled behind the DC-3 in the tent hangar to show the structure, with the one-piece wooden wing nearby; cleanup and part replacement are ongoing.",
+  "issues": [
+   "mismatch vs DB: status (museum shows it disassembled on exhibit in the tent hangar; DB in_storage)",
+   "RCAF 2361 / 43-7502 not stated by museum; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20887": {
+  "url": "https://thehangarmuseum.ca/our-collections/cessna-188-ag-wagon",
+  "serial": "C-GXQM (s/n 0007)",
+  "variant_site": "Cessna 188 AGwagon",
+  "status": "on_display",
+  "f": "Serial 0007 was a Cessna factory demonstrator, apparently hand-built before production tooling. It came to Canada in 1977 and was flown on crop-spraying work across southern Alberta by Greg Scott of Air Support Alberta, who donated it with Leigh Scott.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20888": {
+  "url": "https://thehangarmuseum.ca/our-collections/cessna-140",
+  "serial": "C-FOGD (s/n 10825)",
+  "variant_site": "Cessna 140",
+  "status": "on_display",
+  "f": "Built in 1946 and imported to Canada in the mid-1960s, it was donated in 2016 by a Medicine Hat-area farming family along with the Aeronca Champ.",
+  "issues": [
+   "DB tail_number empty: museum gives registration C-FOGD"
+  ],
+  "confidence": "high"
+ },
+ "20889": {
+  "url": "https://thehangarmuseum.ca/our-collections/de-havilland-dh82c-tiger-moth",
+  "serial": "RCAF 3886 / CF-CJO (c/n 1547)",
+  "variant_site": "de Havilland DH.82C Tiger Moth",
+  "status": "on_display",
+  "f": "Built at Downsview as c/n 1547 and taken on RCAF strength in March 1942, it later flew civil as CF-CJO. The museum obtained its remains from the Reynolds-Alberta Museum in 1998 in exchange for an unrestored Fairey Swordfish, and rebuilt it between 2000 and 2003.",
+  "issues": [
+   "mismatch vs DB: serial (museum: RCAF 3886; DB 3866)",
+   "mismatch vs DB: variant (museum: DH.82C; DB A)"
+  ],
+  "confidence": "high"
+ },
+ "20890": {
+  "url": "https://thehangarmuseum.ca/our-collections/de-havilland-dh100-vampire-f-mk-iii",
+  "serial": "17069 (ex CF-RLK)",
+  "variant_site": "de Havilland DH.100 Vampire F Mk III",
+  "status": "under_restoration",
+  "f": "RCAF 17069 served in eastern Canada until sold into the US in 1958. Calgary lawyer and ex-403 Squadron pilot Milt Harradence later brought it to Calgary as CF-RLK and made it available to the museum.",
+  "issues": [
+   "status not stated by museum; DB under_restoration kept unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20891": {
+  "url": "https://thehangarmuseum.ca/our-collections/de-havilland-canada-dhc-6-twin-otter",
+  "serial": "CF-PAT / C-FPAT (s/n 2)",
+  "variant_site": "de Havilland Canada DHC-6 Twin Otter (pre-production)",
+  "status": "on_display",
+  "f": "The second Twin Otter built, first registered CF-SJB in 1966 for certification flying, later re-registered CF-PAT for Pan-Arctic Oil and flown by Kenn Borek Air from 1978. With over 25,000 hours of northern bush flying it is certified as Canadian cultural property; Rosella Borek presented it in 2003.",
+  "issues": [
+   "DB description 'also recorded as a CC-138' not supported by museum; s/n 2 was a civil pre-production airframe, likely erroneous"
+  ],
+  "confidence": "high"
+ },
+ "20892": {
+  "url": "https://thehangarmuseum.ca/our-collections/douglas-dc-3",
+  "serial": "CF-BZI (s/n 13448)",
+  "variant_site": "Douglas DC-3A",
+  "status": "on_display",
+  "f": "CF-BZI came to Canada in 1956 and flew for Interprovincial Pipelines until 1967, then Northwest Territorial Airways and later Buffalo Airways. It once served as a flying bank for NWT communities without their own branches.",
+  "issues": [
+   "DB construction_number empty: museum gives serial 13448; ex-42-18960 attribution from DB description not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "20893": {
+  "url": "https://thehangarmuseum.ca/our-collections/hawker-hurricane-5389-mk-xii",
+  "serial": "RCAF 5389",
+  "variant_site": "Hawker Hurricane Mk XII (Canadian Car and Foundry)",
+  "status": "on_display",
+  "f": "Built by CanCar at Fort William in 1942, 5389 served with Western Air Command units including 133 and 135 Squadrons, partly hunting Japanese fire balloons. Sold to a Saskatchewan farmer postwar, it was restored at Wetaskiwin from 2012 under the Calgary Mosquito Society and returned to Calgary in November 2019.",
+  "issues": [
+   "alternate number 42024 in DB description not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "20894": {
+  "url": "https://thehangarmuseum.ca/our-collections/link-trainer",
+  "serial": null,
+  "variant_site": "Link Trainer (British-built, 1941)",
+  "status": "on_display",
+  "f": "A British-built 1941 Link instrument trainer first bought by the Cu-Nim Gliding Club in the early 1950s and later used at SAIT's Art Smith Aero Centre. Roy Brown completed its restoration in 1991.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20895": {
+  "url": "https://thehangarmuseum.ca/our-collections/mcdonnell-cf-101b-voodoo",
+  "serial": "101021",
+  "variant_site": "McDonnell CF-101B Voodoo",
+  "status": "on_display",
+  "f": "On loan from DND, 101021 flew with 416 Squadron at Chatham, NB, and on 21 January 1981 was scrambled to intercept a Soviet Tu-95 Bear probing NORAD airspace off the Atlantic coast.",
+  "issues": [
+   "museum notes it is on loan from DND"
+  ],
+  "confidence": "high"
+ },
+ "20896": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from the full 34-item collection list); possibly stored parts or bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "20897": {
+  "url": "https://thehangarmuseum.ca/our-collections/north-american-harvard-mk-iv",
+  "serial": "20273",
+  "variant_site": "Canadian Car and Foundry Harvard Mk IV",
+  "status": "on_display",
+  "f": "CCF-built at Fort William and taken on RCAF strength in April 1952, 20273 served at 4 FTS Penhold until sold as surplus in 1964. Airdrie Aviation Ltd has loaned it to the museum since June 1998.",
+  "issues": [
+   "C-FRUJ and c/n CCF4-64 not stated by museum; unverified"
+  ],
+  "confidence": "high"
+ },
+ "20898": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: collection list has only one Harvard (20273, matched to 20897); possible duplicate/bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "20899": {
+  "url": "https://thehangarmuseum.ca/our-collections/north-american-f-86-sabre",
+  "serial": "47-606 (painted as RCAF 23175)",
+  "variant_site": "North American F-86A (P-86A-1-NA, c/n 151-38433)",
+  "status": "on_display",
+  "f": "Delivered in 1948 as the second production P-86A, 47-606 flew chase at Edwards for X-1 and Skyrocket tests and was flown by Yeager and Everest, later serving with the California ANG and carrying civil registration N57865. The Calgary SPAADS bought its remains from Seattle's Museum of Flight in 1997 and restored it with Canadian Sabre parts as fictitious RCAF 23175, completed in 1999.",
+  "issues": [
+   "DB construction_number empty: museum gives c/n 151-38433"
+  ],
+  "confidence": "high"
+ },
+ "20900": {
+  "url": "https://thehangarmuseum.ca/our-collections/quickie-aircraft-corp-quickie-2",
+  "serial": null,
+  "variant_site": "Quickie Aircraft Corp Quickie 2 (Q2)",
+  "status": "on_display",
+  "f": "First flown at Golden, BC on 5 August 1982 and last flown there on 21 September 1986, logging only 83.7 hours. Brothers Martin and Ken Olson donated it.",
+  "issues": [
+   "registration C-GRNI not stated by museum; unverified",
+   "DB manufacturer 'Rutan': museum credits Quickie Aircraft Corp (Rutan-related design)"
+  ],
+  "confidence": "high"
+ },
+ "20901": {
+  "url": "https://thehangarmuseum.ca/our-collections/sikorsky-s-51-dragonfly-h-5",
+  "serial": "OU-9607",
+  "variant_site": "Sikorsky S-51 / H-5 Dragonfly",
+  "status": "on_display",
+  "f": "This RCAF S-51 served with the Joint Air Training School at Rivers, Manitoba, then passed to the Air Museum of Canada in the 1960s and on to the City of Calgary. It wears yellow rescue colours.",
+  "issues": [
+   "c/n 51166 and VC-GBC not stated by museum; unverified"
+  ],
+  "confidence": "high"
+ },
+ "20902": {
+  "url": "https://thehangarmuseum.ca/our-collections/sikorsky-s-55-horse-h-19-h04s",
+  "serial": "CF-JTI (s/n 55822)",
+  "variant_site": "Sikorsky S-55",
+  "status": "on_display",
+  "f": "CF-JTI worked for Associated Airways in the North and has a civil-spec 550 hp Wasp engine. The museum got it from Buffalo Airways in 1990 in exchange for a spare Norseman, CF-ZMX.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20903": {
+  "url": "https://thehangarmuseum.ca/our-collections/sopwith-triplane",
+  "serial": "N6302 (marking)",
+  "variant_site": "Sopwith Triplane (built from original drawings)",
+  "status": "on_display",
+  "f": "Begun by SAIT aeronautics instructor Stan Green from original plans and finished by museum staff and volunteers in June 2000; its engine has been run. It is painted as the Triplane of Calgarian Nick Carter of 10 (Naval) Squadron.",
+  "issues": [
+   "museum calls it a 'late production model' with the next serial after the last 1916 Triplane rather than a reproduction; DB 'replica' acceptable but note museum's framing"
+  ],
+  "confidence": "high"
+ },
+ "20904": {
+  "url": "https://thehangarmuseum.ca/our-collections/waco-eqc-6-custom-waco-10-cabin-series-1936",
+  "serial": "CF-AZM (s/n 4479)",
+  "variant_site": "Waco EQC-6 Custom",
+  "status": "on_display",
+  "f": "Imported from Woodlake, California in 1983 by Jack Landage, who restored it and obtained the historic CF-AZM registration once carried by Grant McConachie's Yukon Southern Waco lost through the ice at Watson Lake in 1938. Earle Flemming donated it in 1995.",
+  "issues": [
+   "DB construction_number empty: museum gives s/n 4479"
+  ],
+  "confidence": "high"
+ }
+}

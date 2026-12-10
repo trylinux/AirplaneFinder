@@ -1,0 +1,435 @@
+{
+ "20406": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/avro-anson-mk/",
+  "serial": null,
+  "variant_site": "Avro Anson Mk II",
+  "status": "on_display",
+  "f": "The museum restoration team built this Anson Mk II out of the wreckage of several derelict airframes recovered from the prairies, where many surplus BCATP Ansons were abandoned after the war.",
+  "issues": [
+   "museum gives no serial; DB serial conflict (11567 vs 886) not resolvable from museum site"
+  ],
+  "confidence": "high"
+ },
+ "20407": {
+  "url": "https://albertaaviationmuseum.com/interactive-museum-map/",
+  "serial": null,
+  "variant_site": "Avro Canada CF-100 Canuck",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists CF-100 only on interactive map (Outside tarmac), no serial or mark given; Mk 5D / 100476 unverified by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20408": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/barkley-grow-t8p-1/",
+  "serial": "CF-BLV",
+  "variant_site": "Barkley-Grow T8P-1",
+  "status": "on_display",
+  "f": "One of three Barkley-Grows Grant McConachie acquired in 1939 through Canadian Car and Foundry for Yukon Southern Air Transport, reportedly for a $3 down payment with the monthly installments never paid. Its fixed gear let it switch readily between wheels, skis and floats. The museum captions it \"Yukon Queen\".",
+  "issues": [
+   "museum names the aircraft \"Yukon Queen\"; DB aircraft_name null"
+  ],
+  "confidence": "high"
+ },
+ "20409": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/beech-d-18c-45/",
+  "serial": "CF-RSX",
+  "variant_site": "Beechcraft D18S Expeditor 3NM",
+  "status": "on_display",
+  "f": "Ex-RCAF Expeditor bought surplus in 1966 by Walter \"Stubb\" Ross to found Lethbridge Air Service, which flew it as RSX on twice-daily Lethbridge-Calgary return runs.",
+  "issues": [
+   "museum identifies it as CF-RSX; DB tail_number holds RCAF serial 2366 (consistent, not verified on museum site)"
+  ],
+  "confidence": "high"
+ },
+ "20410": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Beechcraft D18S",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)",
+   "possible duplicate of 20409: museum shows only one Beech 18 (CF-RSX); C-FDSV / A-0025 not mentioned anywhere on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "20411": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/bell-47g/",
+  "serial": null,
+  "variant_site": "Bell 47G",
+  "status": "on_display",
+  "f": "Assembled by museum volunteers under Pat Sauriol from a bare frame and surplus parts; it represents the type flown by Associated Helicopters, which brought the first helicopter to Alberta.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20412": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/bell-206-jetranger/",
+  "serial": "C-FQZB",
+  "variant_site": "Bell 206A JetRanger",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum internally inconsistent: collection page says 206A, interactive map says 206B; display markings C-GDXC not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "20413": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/bell-p39-airacobra/",
+  "serial": null,
+  "variant_site": "Bell P-39 Airacobra",
+  "status": "under_restoration",
+  "f": "Restoration project run with the Reynolds Alberta Museum Foundation, incorporating parts of a Lend-Lease P-39 that crashed near Wetaskiwin and was salvaged by Stan Reynolds; it will be finished in that aircraft's Soviet markings from December 1942.",
+  "issues": [
+   "museum says two P-39s are being restored; DB has one record (second added to missing list)"
+  ],
+  "confidence": "high"
+ },
+ "20414": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/boeing-737-200/",
+  "serial": "C-GIPW",
+  "variant_site": "Boeing 737-200",
+  "status": "elsewhere",
+  "f": "Built in 1979 for Pacific Western Airlines and donated in 2005; it was used for police, emergency-response and NAIT avionics training and for events, then flown to Villeneuve Airport shortly before Edmonton City Centre Airport closed in 2013 and has remained there.",
+  "issues": [
+   "status mismatch: DB on_display, museum says aircraft has been at Villeneuve Airport since 2013 (not at museum)",
+   "registration C-GIPW per museum photo filename; resolves DB C-GIPW vs C-GPIW conflict in favour of C-GIPW"
+  ],
+  "confidence": "high"
+ },
+ "20415": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Boeing CIM-10B Bomarc",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ },
+ "20416": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/t-33-mk-3/",
+  "serial": "PP506",
+  "variant_site": "Canadair CT-133 Silver Star Mk 3AT",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum identifies by code PP506 only; inside Main Hangar per map"
+  ],
+  "confidence": "high"
+ },
+ "20417": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/t-33-mk-3/",
+  "serial": "PP533",
+  "variant_site": "Canadair CT-133 Silver Star Mk 3AT",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum identifies by code PP533 only (archive photo caption); Outside tarmac per map; underlying airframe serial (21533 vs 21146) unresolved by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20418": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/canadair-cl-13-sabre-mk1/",
+  "serial": "PX-101",
+  "variant_site": "Canadair Sabre Mk 1",
+  "status": "on_display",
+  "f": "The only Mk 1 Sabre, assembled by Canadair from North American F-86A parts to prove the Montreal factory tooling; it kept the GE J47 engine, became the first aircraft in Canada to go supersonic in 1950, and served as a test aircraft with the NRC and CEPE.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20419": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/cf-104-starfighter/",
+  "serial": "104651",
+  "variant_site": "Lockheed TF-104G (finished as Canadair CF-104D)",
+  "status": "on_display",
+  "f": "A former Dutch TF-104G obtained from a museum in the Netherlands and painted as 417 Squadron CF-104D 104651, a jet lost in June 1980 near Cold Lake after a pelican strike wrecked its engine and both crew ejected.",
+  "issues": [
+   "identity: airframe is a TF-104G painted as CF-104D 104651; DB model/variant CF-104 D reflects markings only"
+  ],
+  "confidence": "high"
+ },
+ "20420": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/de-havilland-dh-60x-moth/",
+  "serial": "G-CYYG",
+  "variant_site": "de Havilland DH.60X Cirrus Moth",
+  "status": "on_display",
+  "f": "Arrived at Blatchford Field in 1928, a year after the airport opened, and was among the first aircraft flown by the Edmonton and Northern Alberta Aero Club.",
+  "issues": [
+   "DB says on loan; museum does not state loan status"
+  ],
+  "confidence": "high"
+ },
+ "20421": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/dehavilland-tiger-moth/",
+  "serial": "C-GDWI",
+  "variant_site": "de Havilland DH.82C Tiger Moth",
+  "status": "on_display",
+  "f": "Bought in 1996 by RAF Wellington navigator veteran Norman Reid, who crossed Canada in it with pilot Ray Scott that year; he flew it another decade and donated it to the museum in 2006.",
+  "issues": [
+   "museum gives only C-GDWI; RCAF serial conflict (241/2114/FE192) unresolved"
+  ],
+  "confidence": "high"
+ },
+ "20422": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/dehavilland-mosquito/",
+  "serial": "CF-HMQ",
+  "variant_site": "de Havilland DH.98 Mosquito FB Mk VI (as displayed)",
+  "status": "on_display",
+  "f": "Ex-RAF Mosquito used by Spartan Air Services for photo survey in Canada and Kenya, later bought by former 418 Squadron CO J. K. Campbell and given to the City of Edmonton, which loans it to the museum. Volunteers restored it as a Russell Bannock fighter-bomber.",
+  "issues": [
+   "variant mismatch: museum labels it FB Mk VI (display markings); DB B.35 VP189 not stated by museum - likely B.35 airframe restored as FB VI, confirm"
+  ],
+  "confidence": "medium"
+ },
+ "20423": {
+  "url": null,
+  "serial": null,
+  "variant_site": "de Havilland Australia Vampire T.35",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ },
+ "20424": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Douglas CC-129 Dakota",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ },
+ "20425": {
+  "url": null,
+  "serial": null,
+  "variant_site": "ERCO Ercoupe 415",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)",
+   "DB already doubts presence; Aerial Visuals records it as departed - candidate for removal"
+  ],
+  "confidence": "medium"
+ },
+ "20426": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/fairchild-71c/",
+  "serial": "CF-ATZ",
+  "variant_site": "Fairchild 71C",
+  "status": "on_display",
+  "f": "17th aircraft off the Longueuil line; flown for Canadian Airways by Punch Dickins on a 13,500 km NWT survey in 1935 and featured in the 1941 film Captains of the Clouds. It was the museum's first major exhibit when it opened in 1991.",
+  "issues": [
+   "DB says built \"from 1929\" at Montreal plant; museum cites Longueuil production line"
+  ],
+  "confidence": "high"
+ },
+ "20427": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Fairchild Argus I",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ },
+ "20428": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/fleet-canuck-model-80/",
+  "serial": "C-FMHW",
+  "variant_site": "Fleet Model 80 Canuck",
+  "status": "on_display",
+  "f": "Flown across Western Canada and the US by Edmontonian Graham Heard in a fanciful RCAF trainer-yellow scheme; his family donated it after his death in 2002.",
+  "issues": [
+   "museum inconsistent: body text \"MHW\" but photo captions read C-FHMW (likely caption typo); DB C-FMHW agrees with body text and oldjets.net (CF-MHW)"
+  ],
+  "confidence": "high"
+ },
+ "20429": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/fokker-universal/",
+  "serial": "G-CAHE",
+  "variant_site": "Fokker Universal",
+  "status": "on_display",
+  "f": "Used by Grant McConachie's United Air Transport from 1933 to fly fish and miners; it struck telephone wires at Peace River in 1939 and was abandoned at Cooking Lake in 1940. The recovered remains are shown as a northern crash-site diorama rather than a restored aircraft.",
+  "issues": [
+   "displayed as unrestored wreck/frame in crash-site diorama; a second Fokker Universal (restoration project) exists - see missing list"
+  ],
+  "confidence": "high"
+ },
+ "20430": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Lockheed Ventura GR.V",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ },
+ "20431": {
+  "url": null,
+  "serial": null,
+  "variant_site": "McDonnell CF-101B Voodoo",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)",
+   "oldjets.net (June 2023 visit) photographed CF-101B painted 17425 outside the museum; absent from 2026 museum map - presence unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "20432": {
+  "url": null,
+  "serial": null,
+  "variant_site": "McDonnell CF-101B Voodoo",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)",
+   "oldjets.net (June 2023) shows CF-101B 101060 (ex-USAF 57-0433) on a pylon in front of museum; absent from 2026 museum map - presence unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "20433": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/noorduyn-norseman-4/",
+  "serial": "CF-EIH",
+  "variant_site": "Noorduyn Norseman Mk IV",
+  "status": "on_display",
+  "f": "Delivered to the RCAF in 1942 and used in Quebec and New Brunswick, then sold via War Assets in 1946 and to Associated Airways in 1947; its civil career ended in a landing crash at Allen Lake, NWT on 25 August 1947.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20434": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/noorduyn-norseman-4/",
+  "serial": "CF-HPY",
+  "variant_site": "Noorduyn Norseman",
+  "status": "on_display",
+  "f": "The museum's second Norseman, mounted on the pedestal outside the building.",
+  "issues": [
+   "museum names CF-HPY only in passing on the Norseman IV page; Mk V variant not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20435": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/b-25-mitchell-bomber/",
+  "serial": null,
+  "variant_site": "North American B-25J (restored as B-25D Mitchell II)",
+  "status": "on_display",
+  "f": "Stripped Mitchell donated in 2002 by Terry Harrold of Northwestern Air Lease and rebuilt over six years and 43,000 volunteer hours with the 418 Squadron Association to represent \"Daisy Mae\", an RCAF Mitchell that crashed into the museum hangar while taxiing.",
+  "issues": [
+   "museum gives no serial; restored as B-25D/Mitchell II \"Daisy Mae\" (DB records FW251 markings, not confirmed by museum)"
+  ],
+  "confidence": "high"
+ },
+ "20436": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/piper-p18-super-cub/",
+  "serial": "C-FPGD",
+  "variant_site": "Piper PA-18-125 Super Cub",
+  "status": "on_display",
+  "f": "A 1950 Super Cub that flew for almost fifty years in Washington and British Columbia until a 1997 accident on Francois Lake; Gordon Hougestol of Camrose bought the wreck, part-restored it and donated it in 2011.",
+  "issues": [
+   "museum map gives PA-18-125"
+  ],
+  "confidence": "high"
+ },
+ "20437": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/stinson-sr-9/",
+  "serial": "CF-OAY",
+  "variant_site": "Stinson SR-9F Reliant",
+  "status": "on_display",
+  "f": "One of ten SR-9s bought by the Ontario Provincial Air Service in 1938; it retired in 1985 and was donated in 1992 by final owner C. J. McConnell, then restored by volunteer Gerry Blacklock.",
+  "issues": [
+   "variant: museum text refers to SR-9F; DB variant FM - confirm"
+  ],
+  "confidence": "medium"
+ },
+ "20438": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/waco/",
+  "serial": "CF-AAW",
+  "variant_site": "Waco UIC",
+  "status": "on_display",
+  "f": "First owned by Champion Spark Plug magnate Duane Stranahan of Toledo; Jack Johnson restored it in 1983, registered it CF-AAW, and donated it in 1996.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20439": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/vickers-viking-4/",
+  "serial": "G-CAEB",
+  "variant_site": "Vickers Viking IV (7/8-scale replica)",
+  "status": "on_display",
+  "f": "A 7/8-scale replica of Laurentide's survey Viking G-CAEB, the first aircraft to land at Cooking Lake, built for the 1992 film Map of the Human Heart and lent by the Bomber Command Museum of Canada in Nanton.",
+  "issues": [
+   "provenance mismatch: DB says flying replica built by museum volunteers; museum says film-built replica on loan from Bomber Command Museum of Canada"
+  ],
+  "confidence": "high"
+ },
+ "20440": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/curtiss-stinson-special/",
+  "serial": null,
+  "variant_site": "Curtiss Stinson Special (replica)",
+  "status": "on_display",
+  "f": "Replica of the one-off aircraft Katherine Stinson flew on her 1917-18 tours, including the first western Canadian airmail flight from Calgary to Edmonton; volunteers spent over 20,000 hours on it from 2002 to 2006 using archival photos and other Curtiss drawings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20441": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/curtiss-jn-4d-jenny/",
+  "serial": "3792",
+  "variant_site": "Curtiss JN-4D Jenny",
+  "status": "on_display",
+  "f": "Acquired in 1977 by Edmonton airline captain Jack Johnson, who restored it to flying condition by 1998 and flew it at airshows until 2009, when it was the oldest flying aircraft in Canada.",
+  "issues": [
+   "serial mismatch: museum shows 3792; DB alias 3793"
+  ],
+  "confidence": "high"
+ },
+ "20442": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/cranwell-cla4/",
+  "serial": "CLA4",
+  "variant_site": "Cranwell CLA.4",
+  "status": "on_display",
+  "f": "Built from purchased plans from 1927 by Alf Want and fellow flying-club students in his basement, then moved to Blatchford Field for trials; it is the last of three built and the oldest surviving Edmonton-built aircraft.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20443": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/fokker-d8/",
+  "serial": null,
+  "variant_site": "Fokker D.VIII (replica)",
+  "status": "on_display",
+  "f": "Replica built by Edmonton pilot Everett Bunnell with a modern Rotec radial and non-original landing gear; he finished it at 91 and gave it to the museum rather than fly it.",
+  "issues": [
+   "replica (DB notes it); builder spelled Bunnell/Bunnel on museum page"
+  ],
+  "confidence": "high"
+ },
+ "20444": {
+  "url": "https://albertaaviationmuseum.com/collection/aircraft-collection/link-trainer/",
+  "serial": null,
+  "variant_site": "Link Trainer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "ground trainer, not an airframe; museum map lists \"Link Trainers\" (plural)"
+  ],
+  "confidence": "high"
+ },
+ "20445": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Ford Trimotor (float only)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from collection pages and from the museum interactive exhibit map (2026)"
+  ],
+  "confidence": "medium"
+ }
+}

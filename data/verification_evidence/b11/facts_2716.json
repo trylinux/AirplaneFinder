@@ -1,0 +1,294 @@
+{
+ "20791": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/de-havilland-tiger-moth/",
+  "serial": null,
+  "variant_site": "de Havilland Tiger Moth DH82C (Canadian version)",
+  "status": "on_display",
+  "f": "Canadian-built Tiger Moth flown by the museum, recognisable by its enclosed canopy and tail wheel; it has taken part in Battle of Britain commemorative flypasts.",
+  "issues": [
+   "unverified: serial 4188 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20792": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/de-havilland-tiger-moth/our-uk-version-tiger-moth/",
+  "serial": "DE465 (RAF); c/n 85461; C-FJNF (ex G-ANOS)",
+  "variant_site": "de Havilland DH82A Tiger Moth (UK version, Morris-built)",
+  "status": "on_display",
+  "f": "Morris-built Tiger Moth that served the RAF as DE465 with elementary flying schools, later flew in Britain as G-ANOS and came to Manitoba in 1972-73 as CF-JNF. It joined the museum in 1986 and keeps its open cockpits, slats and tail skid; it remains airworthy but is no longer flown.",
+  "issues": [
+   "mismatch vs DB: serial (DB tail null; museum gives RAF DE465, c/n 85461, reg C-FJNF)",
+   "DB description says museum offers flights in it; museum says it is no longer flown"
+  ],
+  "confidence": "high"
+ },
+ "20793": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/cornell-pt26/",
+  "serial": null,
+  "variant_site": "Fairchild (Fleet-built) Cornell PT-26, Fleet Model M-62",
+  "status": "on_display",
+  "f": "Cornell recovered from a Saskatchewan pasture in 1985 and completely rebuilt by volunteers from 1986, flying again on 1 October 1988. It is owned and flown by the museum.",
+  "issues": [
+   "unverified: FV725 / C-GATP not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20794": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/north-american-harvard/",
+  "serial": null,
+  "variant_site": "North American Harvard Mk II (1940)",
+  "status": "on_display",
+  "f": "Airworthy 1940 Harvard II bought before US entry into the war, so it was landed in Montana and towed across the border by horses. It served at several wartime stations and later at Gimli, Moose Jaw and Penhold.",
+  "issues": [
+   "unverified: RCAF 2557 / C-FMGZ not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20795": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/",
+  "serial": null,
+  "variant_site": "Harvard (fuselage)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "status: museum lists it under \"Static (Incomplete)\", no restoration mentioned (DB under_restoration)"
+  ],
+  "confidence": "medium"
+ },
+ "20796": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/stinson-model-105-voyager/",
+  "serial": "RCAF 3478; CF-DLM (ex NC22509, CF-BSL)",
+  "variant_site": "Stinson Model 105 Voyager",
+  "status": "on_display",
+  "f": "Ex-NC22509, registered CF-BSL and taken on RCAF strength in August 1940 as 3478 with No. 3 Training Command in Montreal until stored in 1944. After several civil owners it was acquired by the museum in August 1984 and flies as CF-DLM.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20797": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/fleet-finch/",
+  "serial": "c/n 238; C-GTOB",
+  "variant_site": "Fleet Finch I (Model 16R), 7th built, Kinner R-540 engine",
+  "status": "on_display",
+  "f": "The seventh Finch I built at Fort Erie in 1938, it served at Central Flying School/Flying Instructors School until a 1941 accident, then as a ground instructional airframe. Sold to the Mexican Air Force postwar, it later passed through US and Canadian owners (as C-GTOB) before the museum bought it and restored it to flying condition.",
+  "issues": [
+   "mismatch vs DB: variant (DB Fleet 16B; museum says Finch I Model 16R \u2014 the 16B is the newly acquired second Finch)",
+   "mismatch vs DB: serial (DB null; museum gives c/n 238, reg C-GTOB)"
+  ],
+  "confidence": "high"
+ },
+ "20798": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/stearman-kaydet/",
+  "serial": null,
+  "variant_site": "Boeing Stearman Kaydet (1943, civil conversion)",
+  "status": "on_display",
+  "f": "Built in 1943 and later civilianised, it still wears bright orange civil colours pending funding for an RCAF repaint. Donated by Gerry Papp of Winnipeg in 2025 and flown on museum flight days from 2026.",
+  "issues": [
+   "unverified: serial not stated; museum does not specify A75N1/PT-17 sub-variant"
+  ],
+  "confidence": "medium"
+ },
+ "20799": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/noorduyn-norseman/",
+  "serial": null,
+  "variant_site": "Noorduyn Norseman",
+  "status": "on_display",
+  "f": "The flyable one of three Norseman acquired in 2025 with help from Wings Over Kississing and the Royal Aviation Museum of Western Canada; it arrived in the Brandon hangar in September 2026 and awaits a rebuilt engine before joining the flight programme.",
+  "issues": [
+   "status: museum lists it as airworthy and in the hangar for visitors, awaiting rebuilt engine (DB under_restoration)",
+   "serial unresolved: museum shows RCAF Norseman 2456 as \"now located at the CATPM\" but does not say which of its three airframes it is"
+  ],
+  "confidence": "medium"
+ },
+ "20800": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/noorduyn-norseman/",
+  "serial": null,
+  "variant_site": "Noorduyn Norseman (incomplete)",
+  "status": "in_storage",
+  "f": "One of two incomplete Norseman airframes acquired in 2025 that the museum plans to restore eventually as static displays.",
+  "issues": [
+   "museum lists the 2 incomplete Norseman under \"Static (Incomplete)\"; display vs storage unclear",
+   "possible serial 2456 (see 20799)"
+  ],
+  "confidence": "medium"
+ },
+ "20801": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/noorduyn-norseman/",
+  "serial": null,
+  "variant_site": "Noorduyn Norseman (incomplete)",
+  "status": "in_storage",
+  "f": "Second incomplete Norseman from the 2025 acquisition, earmarked for eventual static restoration.",
+  "issues": [
+   "museum lists the 2 incomplete Norseman under \"Static (Incomplete)\"; display vs storage unclear",
+   "possible serial 2456 (see 20799)"
+  ],
+  "confidence": "medium"
+ },
+ "20802": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/avro-anson/",
+  "serial": null,
+  "variant_site": "Avro Anson Mk V",
+  "status": "on_display",
+  "f": "Moulded-plywood Anson V, shown by the museum in its post-restoration state and listed as a visually complete static exhibit.",
+  "issues": [
+   "unverified: RCAF 12125 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20803": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/avro-anson/",
+  "serial": null,
+  "variant_site": "Avro Anson Mk I (incomplete)",
+  "status": "on_display",
+  "f": "Incomplete Anson I displayed with its fuselage structure exposed.",
+  "issues": [
+   "status: museum lists it under \"Static (Incomplete)\" and shows it with structure exposed; no active restoration stated (DB under_restoration)"
+  ],
+  "confidence": "medium"
+ },
+ "20804": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/",
+  "serial": null,
+  "variant_site": "Beech 18 Expeditor",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: serial not stated; no individual page"
+  ],
+  "confidence": "medium"
+ },
+ "20805": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/bristol-fairchild-bolingbroke/",
+  "serial": null,
+  "variant_site": "Bristol/Fairchild Bolingbroke",
+  "status": "on_display",
+  "f": "Restored Bolingbroke displayed as a visually complete static aircraft; the museum owns a second complete example displayed off-site at the Comfort Inn on Highway 1.",
+  "issues": [
+   "unverified: RCAF 9059 not stated; museum does not give mark (DB Mk IVT)"
+  ],
+  "confidence": "medium"
+ },
+ "20806": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/",
+  "serial": "9869",
+  "variant_site": "Bolingbroke fuselage (\"Bolly 9869\")",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "status: museum lists it under \"Static (Incomplete)\", no active restoration stated (DB under_restoration)"
+  ],
+  "confidence": "medium"
+ },
+ "20807": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Bolingbroke (disassembled)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list of stored airframes; it mentions only \"a Bolingbroke\" among disassembled aircraft)",
+   "serial 9883 from silverhawkauthor only",
+   "possible duplicate with 20808 / 2023 field-recovered Bolingbroke sections (no serial)"
+  ],
+  "confidence": "low"
+ },
+ "20808": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Bolingbroke (disassembled)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list of stored airframes)",
+   "serial 10107 from silverhawkauthor only",
+   "possible duplicate with 20807"
+  ],
+  "confidence": "low"
+ },
+ "20809": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/fleet-fort/",
+  "serial": null,
+  "variant_site": "Fleet Fort",
+  "status": "on_display",
+  "f": "Partially restored Fleet Fort shown as a static exhibit, backed by a large stock of Fort parts and fuselage sections including a rare instructor instrument panel.",
+  "issues": [
+   "museum calls it \"partially restored\" though listed as visually complete"
+  ],
+  "confidence": "high"
+ },
+ "20810": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/hawker-hurricane/",
+  "serial": null,
+  "variant_site": "Hawker Hurricane (replica with original parts)",
+  "status": "on_display",
+  "f": "Museum-built Hurricane replica incorporating original Hurricane components, displayed as a visually complete static aircraft.",
+  "issues": [
+   "unverified: 5461 and YO-J/401 Sqn markings not stated by museum; museum calls it a replica (DB description notes this)"
+  ],
+  "confidence": "medium"
+ },
+ "20811": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/cessna-crane/",
+  "serial": null,
+  "variant_site": "Cessna Crane (\"Stubby\", wings cut outboard of engines)",
+  "status": "on_display",
+  "f": "Crane with its wings cut off just outboard of the engines, set up so visitors can climb in and try the controls.",
+  "issues": [
+   "status: museum describes it as a hands-on cockpit exhibit, not under restoration (DB under_restoration)",
+   "museum also holds a separate Crane fuselage awaiting restoration - see missing list"
+  ],
+  "confidence": "high"
+ },
+ "20812": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/fairey-battle/",
+  "serial": null,
+  "variant_site": "Fairey Battle replica (in production)",
+  "status": "under_restoration",
+  "f": "Replica Fairey Battle being built from scratch in the museum workshop by volunteers, who have hand-made every structural component from drawings and research.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "20813": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/",
+  "serial": null,
+  "variant_site": "Yale (disassembled)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum mentions a Yale only among disassembled aircraft in storage)",
+   "unverified: serial 3390 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "20814": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Yale",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list of stored airframes); museum mentions only one Yale",
+   "possible duplicate with 20813"
+  ],
+  "confidence": "low"
+ },
+ "20815": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/",
+  "serial": null,
+  "variant_site": "Lysander (disassembled)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "status: museum mentions Lysander only among disassembled aircraft in storage; no restoration stated (DB under_restoration)"
+  ],
+  "confidence": "medium"
+ },
+ "20816": {
+  "url": "https://airmuseum.ca/collections/our-aircraft/link-trainer/",
+  "serial": null,
+  "variant_site": "Link Trainer",
+  "status": "on_display",
+  "f": "The museum Link Trainer, a ground instrument-flying simulator, is displayed in the hangar and explained by museum pilots.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

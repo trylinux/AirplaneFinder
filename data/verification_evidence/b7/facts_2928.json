@@ -1,0 +1,578 @@
+{
+ "21542": {
+  "url": "https://www.aarg.com.au/wamira.html",
+  "serial": "A23-1001",
+  "variant_site": "AAC A10 Wamira (prototype)",
+  "status": "in_storage",
+  "f": "The A10 Wamira prototype, built for a cancelled RAAF trainer programme, came from the RAAF Museum at Point Cook in August 2019 along with the forward fuselage of the engineering mock-up. It is stored at Moorabbin pending restoration.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21543": {
+  "url": "https://www.aarg.com.au/dauphin.html",
+  "serial": "VH-PVF",
+  "variant_site": "Aerospatiale AS365C1 Dauphin 2",
+  "status": "on_display",
+  "f": "VH-PVF was the first helicopter owned by Victoria Police, serving from 1979 to 2001 on patrol, air ambulance and rescue work including the 1998 Sydney-Hobart race and the 1983 Ash Wednesday fires. A former Air Wing officer bought and funded it, and ownership passed to the museum in September 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21544": {
+  "url": "https://www.aarg.com.au/auster.html",
+  "serial": "VH-ACY",
+  "variant_site": "Auster J/1B Aiglet",
+  "status": "on_display",
+  "f": "VH-ACY came to Australia in 1952, flew campers to Lake Pedder in Tasmania and also served the Tasmanian RFDS. It was retired in 1979, restored to airworthy condition, and obtained by the museum in 1992 in a swap for surplus parts.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21545": {
+  "url": "https://www.aarg.com.au/swallow.html",
+  "serial": "VH-UUM",
+  "variant_site": "BA Swallow II",
+  "status": "on_display",
+  "f": "Imported in 1935, VH-UUM was flown by Lang Hancock from 1943 before passing through several owners and being donated in 1967. Founding president Nelson Wilson rebuilt it, and it returned to Moorabbin in 2020; it is one of two survivors in Australia.",
+  "issues": [
+   "variant: site says Swallow II; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "21546": {
+  "url": "https://www.aarg.com.au/kingfisher.html",
+  "serial": null,
+  "variant_site": "BAE Systems Australia Kingfisher II UAV",
+  "status": "on_display",
+  "f": "One of two Kingfisher II surveillance UAV prototypes, which were used to test BAE's ground control station and sensor payloads rather than in service. BAE Systems Australia donated it in 2015 after the trials ended.",
+  "issues": [
+   "unmanned aerial vehicle; consider noting variant 'II' and UAV type"
+  ],
+  "confidence": "high"
+ },
+ "21547": {
+  "url": "https://www.aarg.com.au/gyrocopter.html",
+  "serial": null,
+  "variant_site": "Bensen Gyrocopter",
+  "status": "in_storage",
+  "f": "A single-seat Bensen autogyro acquired by the museum in 2005 and kept in storage at Moorabbin.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21548": {
+  "url": "https://www.aarg.com.au/b737.html",
+  "serial": "RP-C8006",
+  "variant_site": "Boeing 737-267 (737-200 series), forward fuselage",
+  "status": "on_display",
+  "f": "Forward fuselage of a 737-267 delivered to USAir in 1982, later flown by Air Philippines until 2008 and then used as a TAFE training airframe. When the airframe was scrapped in 2015 the museum saved the flight deck section with some seat rows and two JT8D engines.",
+  "issues": [
+   "partial airframe: forward fuselage/flight deck only, not noted in DB",
+   "variant: site gives sub-series 737-267"
+  ],
+  "confidence": "high"
+ },
+ "21549": {
+  "url": "https://www.aarg.com.au/sycamore.html",
+  "serial": "A91-1",
+  "variant_site": "Bristol Type 171 Sycamore",
+  "status": "under_restoration",
+  "f": "One of two Sycamores the RAAF used at Woomera in 1956. It later went to a civil operator and was donated to the museum in 1967 after a heavy crash.",
+  "issues": [
+   "variant Mk 3 not confirmed by site (site gives no mark)"
+  ],
+  "confidence": "medium"
+ },
+ "21550": {
+  "url": "https://www.aarg.com.au/freighter.html",
+  "serial": "VH-ADL",
+  "variant_site": "Bristol 170 Freighter Mk 31M",
+  "status": "on_display",
+  "f": "Built as a Mk 31M for the Pakistan Air Force (S4438), it reached Australia in 1961 and was registered VH-ADL in 1962. It flew freight charters in Queensland, New Guinea and Bass Strait, made the last Bristol Freighter flight in Australia in August 1979, and came to the museum from Air World Wangaratta in 2004.",
+  "issues": [
+   "variant: site says Mk 31M; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "21551": {
+  "url": "https://www.aarg.com.au/kiowa.html",
+  "serial": "A17-045",
+  "variant_site": "CAC CA-32 Kiowa (Bell 206B-1)",
+  "status": "on_display",
+  "f": "Delivered in 1976, A17-045 served with 161 Reconnaissance Squadron in Darwin until 2005. It arrived in 2017 with A17-055 and is displayed beneath the Bristol Freighter's wing.",
+  "issues": [
+   "site index writes A17-45 (same airframe)"
+  ],
+  "confidence": "high"
+ },
+ "21552": {
+  "url": "https://www.aarg.com.au/kiowa.html",
+  "serial": "A17-055",
+  "variant_site": "CAC CA-32 Kiowa (Bell 206B-1)",
+  "status": "on_display",
+  "f": "The second-last Kiowa built by CAC, delivered in 1976, demonstrated at Avalon in 2003 and flown by 161 Reconnaissance Squadron until 2005. Its 2017 arrival completed the museum's set of Australian-built CAC/DAP/GAF types; it is displayed in the main hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21553": {
+  "url": "https://www.aarg.com.au/wirraway.html",
+  "serial": "A20-10",
+  "variant_site": "CAC CA-1 Wirraway",
+  "status": "on_display",
+  "f": "The eighth CA-1 built and the oldest surviving Wirraway. It flew as a trainer during and after WWII and was sold to CAC for the Ceres project in 1960 but never used. A member acquired it for the museum in 1963, and it was restored to ground-running condition in 2016.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21554": {
+  "url": "https://www.aarg.com.au/wackett.html",
+  "serial": "A3-22",
+  "variant_site": "CAC CA-6 Wackett",
+  "status": "under_restoration",
+  "f": "The 22nd production Wackett and the oldest of four complete examples in Australia. After the war it was a civil aircraft (VH-ALV). It was donated after a 1968 forced landing near Moorabbin and is being fully rebuilt.",
+  "issues": [
+   "ex-civil registration VH-ALV could be added as alias"
+  ],
+  "confidence": "high"
+ },
+ "21555": {
+  "url": "https://www.aarg.com.au/boomerang.html",
+  "serial": "A46-25",
+  "variant_site": "CAC CA-12 Boomerang",
+  "status": "in_storage",
+  "f": "A46-25 entered service in February 1943 with 1 OTU at Mildura and later flew with 83 and 85 Squadrons. It was stored at Oakey in 1946 and broken into components, and Hawker Pacific donated the fuselage in 1994.",
+  "issues": [
+   "partial airframe: fuselage only"
+  ],
+  "confidence": "high"
+ },
+ "21556": {
+  "url": "https://www.aarg.com.au/mustang.html",
+  "serial": "A68-71",
+  "variant_site": "CAC CA-17 Mustang (P-51D)",
+  "status": "under_restoration",
+  "f": "CAC assembled A68-71 from North American parts in early 1946. It served with 78 and 25 Squadrons until a landing accident at Pearce, then was a technical college training aid. It was being restored to airworthiness by a private owner (registered VH-VID) until the museum bought it in July 2016.",
+  "issues": [
+   "civil registration VH-VID could be added as alias"
+  ],
+  "confidence": "high"
+ },
+ "21557": {
+  "url": "https://www.aarg.com.au/winjeel.html",
+  "serial": "A85-418",
+  "variant_site": "CAC CA-25 Winjeel",
+  "status": "in_storage",
+  "f": "The 18th production Winjeel, delivered in March 1956 and flown by 1 BFTS. It was struck off charge in 1979 and went to a private owner before the museum acquired it in 1982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21558": {
+  "url": "https://www.aarg.com.au/sabre.html",
+  "serial": "A94-910",
+  "variant_site": "CAC CA-27 Avon Sabre (mark not stated)",
+  "status": "on_display",
+  "f": "Delivered at Laverton in March 1955 to ARDU for gun installation trials, then served with 81 Wing and 2 OTU. It was stored at the RAAF Museum from 1974 and was a gate guardian at Wagga from 2014. RAAF Heritage gifted it in 2019.",
+  "issues": [
+   "variant: DB says Mk 32 but site gives no mark; A94-910 falls in the early Mk 30/31 serial block (secondary knowledge, unverified), so Mk 32 is likely wrong"
+  ],
+  "confidence": "medium"
+ },
+ "21559": {
+  "url": "https://www.aarg.com.au/ceres.html",
+  "serial": "VH-WOT",
+  "variant_site": "CAC CA-28 Ceres",
+  "status": "in_storage",
+  "f": "A composite rebuilt from three Airland Improvements Ceres (VH-WOT, VH-WHY, VH-WAX) recovered from Cootamundra in 1975. The rebuild took eight years.",
+  "issues": [
+   "composite airframe (VH-WOT/WHY/WAX) not noted"
+  ],
+  "confidence": "high"
+ },
+ "21560": {
+  "url": "https://www.aarg.com.au/ca31.html",
+  "serial": null,
+  "variant_site": "CAC CA-31 jet trainer full-size mockup",
+  "status": "in_storage",
+  "f": "A full-size mockup of CAC's proposed supersonic RAAF lead-in trainer. The project was dropped in 1970 and the mockup was donated to the museum in mid-1974.",
+  "issues": [
+   "mockup not noted in DB: never a flying airframe"
+  ],
+  "confidence": "high"
+ },
+ "21561": {
+  "url": "https://www.aarg.com.au/pazmany.html",
+  "serial": "VH-XAP",
+  "variant_site": "CAC CA-36 (Pazmany PL-4)",
+  "status": "in_storage",
+  "f": "VH-XAP was built by CAC apprentices as the last aircraft completed at CAC and wears the CA-36 identity. The museum acquired it in 2016.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21562": {
+  "url": "https://www.aarg.com.au/cessna.html",
+  "serial": "VH-AER",
+  "variant_site": "Cessna 310B",
+  "status": "in_storage",
+  "f": "Originally ZK-BSY and then VH-UAL on CSIRO rain-making work, it became VH-AER with Masling in 1960. Jack Masling won the 1964 Brisbane-Adelaide race in it and was first to Bankstown in the 1969 London-Sydney race. It was written off on Kangaroo Island in 1981 and is stored awaiting restoration.",
+  "issues": [
+   "variant: site says 310B; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "21563": {
+  "url": "https://www.aarg.com.au/catalina.html",
+  "serial": "A24-88",
+  "variant_site": "Consolidated PBY-5A (converted to flying boat PBY-5A(M))",
+  "status": "in_storage",
+  "f": "A24-88 flew minelaying and bombing missions with 42 'Black Cat' Squadron as RK-A in 1944-45, then joined 11 Squadron. It was stripped after disposal and spent about thirty years as a houseboat at Echuca. It is the only survivor of the Lake Boga amphibian-to-flying-boat conversions.",
+  "issues": [
+   "hull only: engines, wings and tail were removed for its houseboat conversion"
+  ],
+  "confidence": "high"
+ },
+ "21564": {
+  "url": "https://www.aarg.com.au/kittyhawk.html",
+  "serial": "A29-53",
+  "variant_site": "Curtiss P-40E Kittyhawk",
+  "status": "under_restoration",
+  "f": "A29-53 served with 76 and 77 Squadrons. It was donated in 1965 and for years carried P-51 wings as the 'Kittystang'. It is now well into a full restoration.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21565": {
+  "url": "https://www.aarg.com.au/beaufort.html",
+  "serial": "A9-13",
+  "variant_site": "DAP Bristol Beaufort Mk V",
+  "status": "on_display",
+  "f": "Built as the 13th DAP Mk V for an RAF order, it stayed in Australia after Singapore fell and went on RAAF charge. It served with 1 OTU and 8 Communications Unit until a forced landing at Tadji, New Guinea. It was salvaged in 1974, displayed at Oakey, and arrived at Moorabbin in 2014; it is the oldest surviving Beaufort.",
+  "issues": [
+   "variant mismatch: DB Mk VIII, site Mk V (ex-RAF order)"
+  ],
+  "confidence": "high"
+ },
+ "21566": {
+  "url": "https://www.aarg.com.au/beaufighter.html",
+  "serial": "A8-328",
+  "variant_site": "DAP Beaufighter Mk 21",
+  "status": "on_display",
+  "f": "Completed on the last day of WWII and later converted for target towing with 30 Squadron, it went to a children's camp at Portsea in 1956. It became the museum's first donated aircraft in 1962 and is displayed in 31 Squadron markings as EH-K.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21567": {
+  "url": "https://www.aarg.com.au/gipsymoth.html",
+  "serial": "VH-UKV",
+  "variant_site": "de Havilland DH.60 Gipsy Moth",
+  "status": "on_display",
+  "f": "Built in 1929, VH-UKV was named 'Diana' by aviator Nancy Lyle and later flown to New Guinea by Barbara Hitchens. It was impressed as A7-79 with 1 EFTS during the war. Donated in 1965 as the museum's first complete aircraft, it is displayed as 'Diana'.",
+  "issues": [
+   "wartime serial A7-79 could be added as alias"
+  ],
+  "confidence": "high"
+ },
+ "21568": {
+  "url": "https://www.aarg.com.au/tigermoth.html",
+  "serial": "A17-377",
+  "variant_site": "de Havilland Australia DH.82A Tiger Moth",
+  "status": "on_display",
+  "f": "A former RAAF trainer used by TAA as an apprentice maintenance airframe until it was donated in 1985. It was then restored over eight years.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21569": {
+  "url": "https://www.aarg.com.au/dove.html",
+  "serial": "VH-CLD",
+  "variant_site": "de Havilland DH.104 Dove (cockpit section)",
+  "status": "on_display",
+  "f": "VH-CLD came from Britain in 1974 and flew from Moorabbin until corrosion grounded it in 1977. The fuselage was cut forward of the wing and the cockpit restored, and the museum took full ownership in 2007.",
+  "issues": [
+   "partial airframe: cockpit section only, not noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "21570": {
+  "url": "https://www.aarg.com.au/seavenom.html",
+  "serial": "N4-901",
+  "variant_site": "de Havilland Sea Venom FAW.53",
+  "status": "on_display",
+  "f": "Delivered in February 1956, it served with 801, 867, 876 and 875 Squadrons until a heavy landing on HMAS Melbourne in 1970 distorted its main spar. The museum acquired it in 1972.",
+  "issues": [
+   "site detail page misprints serial as 'NA-901'; index uses N4-901",
+   "variant: FAW.53 (type text); DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "21571": {
+  "url": "https://www.aarg.com.au/dc2.html",
+  "serial": "A30-9",
+  "variant_site": "Douglas DC-2",
+  "status": "in_storage",
+  "f": "An ex-Eastern Air Lines DC-2 taken on RAAF charge in 1941 as A30-9. It served with 1 WAGS and 36 Squadron parachute training (also marked VH-CRK), then Marshall Airways. A restoration attempt stopped in 1985 because of corrosion, and it was donated from Tyabb in 2005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21572": {
+  "url": "https://www.aarg.com.au/dc3.html",
+  "serial": "VH-ANH",
+  "variant_site": "Douglas DC-3 (ex-C-47)",
+  "status": "under_restoration",
+  "f": "It joined the RAAF in 1943 and flew with 36 Squadron and Guinea Airways on military contract. After the war ANA converted it to DC-3 standard as VH-ANH, and it logged about 45,000 hours. Ansett-ANA flew it into Moorabbin and donated it in August 1972.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21573": {
+  "url": "https://www.aarg.com.au/volksplane.html",
+  "serial": "VH-DAV",
+  "variant_site": "Evans VP-1 Volksplane",
+  "status": "in_storage",
+  "f": "A locally built Volksplane donated in 2015 and kept in storage.",
+  "issues": [
+   "site calls it a 'PL-1A' (likely site error)"
+  ],
+  "confidence": "high"
+ },
+ "21574": {
+  "url": "https://www.aarg.com.au/firefly.html",
+  "serial": "WD827",
+  "variant_site": "Fairey Firefly (mark not stated)",
+  "status": "on_display",
+  "f": "WD827 joined 817 Squadron at Nowra in December 1950, then 723 Squadron, and became an instructional airframe in 1954. It went to the Australian Air League in 1956 and was acquired by the museum in 1973.",
+  "issues": [
+   "variant AS Mk 6 not confirmed by site"
+  ],
+  "confidence": "high"
+ },
+ "21575": {
+  "url": "https://www.aarg.com.au/gannet.html",
+  "serial": "XG789",
+  "variant_site": "Fairey Gannet AS.4",
+  "status": "on_display",
+  "f": "XG789 (side number 841) was delivered to the RAN in September 1958 and flew from HMAS Melbourne with 724 and 817 Squadrons until it was withdrawn in October 1969. It is one of five RAN Gannets that escaped scrapping.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21576": {
+  "url": "https://www.aarg.com.au/flyingflea.html",
+  "serial": "19-7589",
+  "variant_site": "Mignet HM.293 Flying Flea (modern)",
+  "status": "on_display",
+  "f": "A modern homebuilt Mignet HM.293, built by Philippe Bouillet from 2005 to 2011 to redrawn plans. It first flew at Sunbury in March 2011 and flew until 2017, when it was donated.",
+  "issues": [
+   "model mismatch: DB HM.14, site says HM.293 (modern build)"
+  ],
+  "confidence": "high"
+ },
+ "21577": {
+  "url": "https://www.aarg.com.au/lincoln.html",
+  "serial": "RF342",
+  "variant_site": "Avro 694 Lincoln B.2 (British-built)",
+  "status": "in_storage",
+  "f": "An RAF Lincoln B.2 that became G-APRJ for Napier icing research until 1962 and then flew with Cranfield. It was later displayed at Southend and moved between UK storage sites until it came to Moorabbin in 2007.",
+  "issues": [
+   "manufacturer/variant mismatch: DB says GAF Mk 31, but site describes RF342 as British-built RAF Lincoln 2 (G-APRJ); category page also says 'GAF Mk 30' (inconsistent)",
+   "civil reg G-APRJ could be alias"
+  ],
+  "confidence": "high"
+ },
+ "21578": {
+  "url": "https://www.aarg.com.au/canberra.html",
+  "serial": "A84-226",
+  "variant_site": "GAF Canberra Mk 20",
+  "status": "on_display",
+  "f": "First flown in October 1955, it served with 82 Wing and 2 Squadron and was a training airframe at RAAF Wagga from 1971. RAAF Heritage gifted it in 2016, and it has been restored.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21579": {
+  "url": "https://www.aarg.com.au/mirage.html",
+  "serial": "A3-45",
+  "variant_site": "GAF Mirage IIIO",
+  "status": "on_display",
+  "f": "Delivered in September 1966, it flew with 76 Squadron, 2 OCU and 3, 75, 77 and 79 Squadrons until 1986. It was displayed at GAF and stored at Avalon until the museum acquired it in 1993.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21580": {
+  "url": "https://www.aarg.com.au/nomad.html",
+  "serial": "A18-316",
+  "variant_site": "GAF N22 Nomad (Searchmaster mod, later standard)",
+  "status": "under_restoration",
+  "f": "It was converted to Searchmaster configuration and demonstrated to US Customs as a drug-interdiction aircraft. It then served with ARDU until 1991 and was used for Boeing Australia trials. Gippsland Aeronautics/Mahindra acquired it with the type rights and donated it in 2016.",
+  "issues": [
+   "variant B not stated on site"
+  ],
+  "confidence": "high"
+ },
+ "21581": {
+  "url": "https://www.aarg.com.au/f111.html",
+  "serial": "A8-131",
+  "variant_site": "General Dynamics F-111C (crew escape module)",
+  "status": "on_display",
+  "f": "The crew escape module from F-111C A8-131. It arrived on 28 June 2013 and is on display.",
+  "issues": [
+   "partial airframe: crew module only, not noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "21582": {
+  "url": "https://www.aarg.com.au/meteor.html",
+  "serial": "A77-707",
+  "variant_site": "Gloster Meteor T.7",
+  "status": "on_display",
+  "f": "Delivered in September 1955 and withdrawn in 1959, A77-707 was the last intact aircraft recovered from the Tocumwal scrapping site. It reached Moorabbin in 1965.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21583": {
+  "url": "https://www.aarg.com.au/heronglider.html",
+  "serial": null,
+  "variant_site": "Heron Primary Glider",
+  "status": "on_display",
+  "f": "Probably built in the 1920s, it was found in an Upper Beaconsfield shed in 1943 by young CAC staff, rebuilt, and flown near the future Moorabbin Airport in July 1945. It was restored in 1994 and donated in April 1995.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21584": {
+  "url": "https://www.aarg.com.au/koltaiornithopter.html",
+  "serial": null,
+  "variant_site": "Koltai human-powered ornithopter",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "page is type-generic; museum confirms one unsuccessful human-powered ornithopter in storage"
+  ],
+  "confidence": "medium"
+ },
+ "21585": {
+  "url": "https://www.aarg.com.au/mckenna.html",
+  "serial": null,
+  "variant_site": "Heath Parasol (hybrid)",
+  "status": "in_storage",
+  "f": "A hybrid built from a fuselage donated in 1971 and other parts held in storage.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21586": {
+  "url": "https://www.aarg.com.au/messenger.html",
+  "serial": "VH-AVQ",
+  "variant_site": "Miles M.38 Messenger",
+  "status": "in_storage",
+  "f": "Built in 1947 for Richard Casey (later Governor-General), it arrived in 1953 as VH-AVQ and flew from Berwick until 1962. A member donated it in 1982, restoration finished in 1987, and it returned from loan in 2010.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21587": {
+  "url": "https://www.aarg.com.au/ct4.html",
+  "serial": "VH-CTU",
+  "variant_site": "NZ Aerospace CT-4A Airtrainer",
+  "status": "under_restoration",
+  "f": "An early RAAF CT-4A delivered in May 1975 that served at CFS East Sale and 1 FTS Point Cook. It was sold in 1993 as VH-CTU, used by RMIT, and donated in December 2019.",
+  "issues": [
+   "serial A19-036 not given on site (only VH-CTU); unverified"
+  ],
+  "confidence": "medium"
+ },
+ "21588": {
+  "url": "https://www.aarg.com.au/osprey.html",
+  "serial": "VH-OLC",
+  "variant_site": "Pereira Osprey 2",
+  "status": "on_display",
+  "f": "A locally built Osprey 2 amphibian donated in 2018.",
+  "issues": [
+   "registration from site index only"
+  ],
+  "confidence": "high"
+ },
+ "21589": {
+  "url": "https://www.aarg.com.au/proctor.html",
+  "serial": "VH-AUC",
+  "variant_site": "Percival Proctor I",
+  "status": "on_display",
+  "f": "VH-AUC arrived in 1951 and was donated by Brian Treloar in 1965. After restoration from 1972 to 1979 using parts from other Proctors, it wears RAAF serial A75-1 to represent the Governor-General's Flight Proctor.",
+  "issues": [
+   "displayed as A75-1 (representative markings)",
+   "variant: site says Mk 1; DB empty"
+  ],
+  "confidence": "high"
+ },
+ "21590": {
+  "url": "https://www.aarg.com.au/veenstra.html",
+  "serial": null,
+  "variant_site": "Sanders Veenstra Thermite",
+  "status": "on_display",
+  "f": "The designer Sanders Veenstra's own Thermite ultralight, an example of Australian design.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21591": {
+  "url": "https://www.aarg.com.au/skycraftscout.html",
+  "serial": null,
+  "variant_site": "Skycraft Scout",
+  "status": "in_storage",
+  "f": "Built in 1979 and donated in 1993.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21592": {
+  "url": "https://www.aarg.com.au/ulawombat.html",
+  "serial": null,
+  "variant_site": "ULA Wombat",
+  "status": "on_display",
+  "f": "A Western Australian-built Wombat acquired in 1990.",
+  "issues": [
+   "status conflict on site: index says On Display, detail page says in storage"
+  ],
+  "confidence": "medium"
+ },
+ "21593": {
+  "url": "https://www.aarg.com.au/viscount.html",
+  "serial": "VH-TVR",
+  "variant_site": "Vickers Viscount 816 (800 series)",
+  "status": "on_display",
+  "f": "Built in 1958 for Cubana, it was bought by TAA in 1961, converted to -816 standard and named 'John Murray'. It flew from 1962 to 1970 and was donated in 1971, then spent years at Wobbies World before returning. The interior is restored and exterior work is in progress.",
+  "issues": [
+   "variant mismatch: DB 700, site says 800 series (-816)"
+  ],
+  "confidence": "high"
+ },
+ "21594": {
+  "url": "https://www.aarg.com.au/airtourer.html",
+  "serial": "VH-BWI",
+  "variant_site": "Victa Airtourer 100",
+  "status": "on_display",
+  "f": "VH-BWI flew its whole working life with the Royal Aero Club of South Australia before the museum acquired it in 1989.",
+  "issues": [
+   "variant: site says Airtourer 100; DB alias 'CT/4 Airtrainer' is a different type"
+  ],
+  "confidence": "high"
+ },
+ "21595": {
+  "url": "https://www.aarg.com.au/wessex.html",
+  "serial": "N7-204",
+  "variant_site": "Westland Wessex HAS.31 (sub-mark not stated)",
+  "status": "on_display",
+  "f": "Delivered in 1962, N7-204 flew front-line anti-submarine missions until 1975 and then utility, SAR and Army counter-terrorism support until 1989. It was allocated to RMIT but not used, and was then donated.",
+  "issues": [
+   "variant 31B not confirmed by site (site cites Mk 31A for the order)"
+  ],
+  "confidence": "medium"
+ },
+ "21596": {
+  "url": "https://www.aarg.com.au/cropmaster.html",
+  "serial": "VH-AGL",
+  "variant_site": "Yeoman YA-1 Cropmaster",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "detail page says museum holds remains of several Cropmasters; VH-AGL only on index"
+  ],
+  "confidence": "medium"
+ },
+ "21597": {
+  "url": "https://www.aarg.com.au/cavelier.html",
+  "serial": null,
+  "variant_site": "Cavalier SA102.5",
+  "status": "elsewhere",
+  "f": "An incomplete SA102.5 homebuild donated to the museum and lent to Hallam Secondary College in Melbourne.",
+  "issues": [
+   "status conflict: index says In Storage at Moorabbin, detail page says on loan to Hallam Secondary College"
+  ],
+  "confidence": "medium"
+ }
+}

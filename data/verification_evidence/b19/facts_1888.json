@@ -1,0 +1,98 @@
+{
+ "14265": {
+  "url": "https://www.avroheritagemuseum.co.uk/bts-tour",
+  "serial": null,
+  "variant_site": "Avro Anson (no mark or serial given)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Behind-the-scenes tour page mentions an Anson in the storage area but gives no serial, so TX214 cannot be confirmed from the museum's site"
+  ],
+  "confidence": "low"
+ },
+ "14266": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of TX235 on museum site; the only Anson the site names is cockpit G-AGPG 'Aggy Paggy' (prototype Mk XIX) - check TX235 is not a mis-seed of that exhibit"
+  ],
+  "confidence": "low"
+ },
+ "14267": {
+  "url": "https://www.avroheritagemuseum.co.uk/english-electric-canberra-cockpit",
+  "serial": "WK118",
+  "variant_site": "English Electric Canberra (cockpit; mark not stated)",
+  "status": "in_storage",
+  "f": "One of the 75 Canberras Avro built at Woodford in the 1950s, WK118 served in Germany from 1954 to 1957. Only its cockpit survives at the museum, and that cockpit is currently kept in storage rather than shown.",
+  "issues": [
+   "mismatch vs DB: status (museum says cockpit currently in storage; DB on_display)",
+   "variant TT.18 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "14268": {
+  "url": "https://www.avroheritagemuseum.co.uk/bts-tour",
+  "serial": null,
+  "variant_site": "Avro Shackleton (no mark or serial given)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "museum site has no page for WR960; behind-the-scenes tour page confirms a Shackleton is held in the storage area next to the museum (serial not given)"
+  ],
+  "confidence": "medium"
+ },
+ "14269": {
+  "url": "https://www.avroheritagemuseum.co.uk/bts-tour",
+  "serial": null,
+  "variant_site": "Avro 707C",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "museum site has no page for WZ744; behind-the-scenes tour page confirms the 707C is held in the storage area (serial not given; only one 707C was built, so identity is secure)"
+  ],
+  "confidence": "medium"
+ },
+ "14270": {
+  "url": "https://www.avroheritagemuseum.co.uk/avro-vulcan-xm602-cockpit",
+  "serial": "XM602",
+  "variant_site": "Avro Vulcan B2 (cockpit)",
+  "status": "on_display",
+  "f": "Built at Woodford in 1963, XM602 flew with the V-Force from Coningsby, Cottesmore and Waddington and took part in the USAF 'Giant Voice' bombing competition in 1971. After retirement in 1982 it was scrapped at St Athan in 1993, when the then Avro Heritage Centre saved the nose section. It wears the later low-level camouflage scheme and is open for cockpit tours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14271": {
+  "url": "https://www.avroheritagemuseum.co.uk/avro-vulcan-xm603",
+  "serial": "XM603",
+  "variant_site": "Avro Vulcan B2",
+  "status": "on_display",
+  "f": "XM603 left the Woodford line in 1963 and served with the V-Force until 1982, logging 5,733 flying hours, before its final flight back to Woodford on 12 March 1982. It is the only preserved Vulcan in anti-flash white, was refurbished by 2016, and stands outside the museum while work on its cockpit continues.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14272": {
+  "url": "https://www.avroheritagemuseum.co.uk/vickers-vc10-cockpit",
+  "serial": "XV106",
+  "variant_site": "Vickers VC10 C1K (cockpit)",
+  "status": "on_display",
+  "f": "The cockpit of RAF VC10 XV106, an aircraft that carried VIPs including the Queen and Margaret Thatcher, is on loan from GJD Services at Bruntingthorpe. It is displayed outdoors and opened for guided cockpit tours.",
+  "issues": [
+   "loan item (GJD Services, Bruntingthorpe) - not museum-owned"
+  ],
+  "confidence": "high"
+ },
+ "14273": {
+  "url": "https://www.avroheritagemuseum.co.uk/nimrod-xv235-cockpit",
+  "serial": "XV235",
+  "variant_site": "Hawker Siddeley Nimrod MR2 (converted from MR1)",
+  "status": "on_display",
+  "f": "XV235 began as an MR1 and was upgraded to MR2 standard, serving in both Gulf Wars and in the Arctic, where it met the submarines HMS Trenchant and USS Spadefish at the North Pole. The fuselage is displayed outdoors with cockpit tours available.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

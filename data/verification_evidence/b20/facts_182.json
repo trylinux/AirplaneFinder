@@ -1,0 +1,111 @@
+{
+ "7159": {
+  "url": "https://highskywing.org/",
+  "serial": null,
+  "variant_site": "Beech C-45",
+  "status": "on_display",
+  "f": "The wing's C-45, named Spirit of West Texas, is an airworthy aircraft used to carry passengers on the wing's seasonal Christmas Lights night flights over Midland.",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "serial unverified: no serial/registration published",
+   "status: site presents it as an active flying/ride aircraft rather than a static exhibit; DB on_display kept (no 'flying' status)",
+   "no dedicated aircraft page found"
+  ],
+  "confidence": "medium"
+ },
+ "7154": {
+  "url": "https://highskywing.org/?page_id=4331",
+  "serial": null,
+  "variant_site": "Republic F-105D Thunderchief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "serial unverified: site gives no serial; DB 59-1739 not confirmed",
+   "matched by designation only (single F-105D listed)"
+  ],
+  "confidence": "medium"
+ },
+ "7153": {
+  "url": "https://highskywing.org/?page_id=4241",
+  "serial": "160403",
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "BuNo 160403 flew with VF-41 Black Aces off USS Nimitz and was credited with the first of two Libyan Su-22 kills over the Gulf of Sidra on 19 August 1981, the sole survivor of that engagement. The Flight Deck Veterans Group began restoring it in July 2016 and it was unveiled at AIRSHO 2016 in Midland.",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "7160": {
+  "url": "https://highskywing.org/?page_id=5",
+  "serial": null,
+  "variant_site": "L-17 Navion (CAF list credits North American)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "possible manufacturer mismatch: CAF-owned entry listed as North American L-17, DB says Ryan; member-owned list also has a separate Ryan L-17A and a North American NA-145 Navion - identity ambiguous",
+   "serial unverified: none published",
+   "status: listed as wing-operated aircraft, not explicitly a static exhibit",
+   "individual page not reachable"
+  ],
+  "confidence": "low"
+ },
+ "7158": {
+  "url": "https://highskywing.org/?page_id=4279",
+  "serial": null,
+  "variant_site": "Stinson L-5 Sentinel (page implies L-5G)",
+  "status": "on_display",
+  "f": "The wing describes its Sentinel as one of only 115 L-5G models built; no individual service history is given.",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "possible variant mismatch: site implies L-5G, DB variant null",
+   "serial unverified: N961JW not shown on museum page",
+   "status: wing-operated aircraft, not explicitly static"
+  ],
+  "confidence": "medium"
+ },
+ "7155": {
+  "url": "https://highskywing.org/?page_id=7",
+  "serial": "N49797",
+  "variant_site": "Fairchild PT-19 (model listed as M-62A, built 1945)",
+  "status": "on_display",
+  "f": "N49797 is a Fairchild M-62A, the factory model of the PT-19 family, recorded as built in 1945 with construction number T42-3273.",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "construction number per site: T42-3273 (DB empty)",
+   "variant: site lists M-62A; exact PT-19 sub-variant not stated",
+   "status: wing-operated aircraft, not explicitly static"
+  ],
+  "confidence": "medium"
+ },
+ "7156": {
+  "url": "https://highskywing.org/?page_id=13",
+  "serial": "N101X",
+  "variant_site": "North American SNJ-5 Texan",
+  "status": "on_display",
+  "f": "N101X, painted as SNJ 101, is a circa-1944 SNJ-5 with construction number 88-9450.",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "construction number per site: 88-9450 (DB empty)",
+   "possible duplicate: member-owned list on Aircraft page also shows a 1944 SNJ-5 - may be this airframe",
+   "status: wing-operated flyer, not explicitly static"
+  ],
+  "confidence": "medium"
+ },
+ "7157": {
+  "url": "https://highskywing.org/?page_id=11",
+  "serial": "N70743",
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": "N70743 is a 1949-built T-28A; the wing gives 49-1646 for it (listed as construction number, though it has the form of a USAF serial).",
+  "issues": [
+   "stored copy: WebFetch returned a stored copy (retrieved_at unknown); live site unreachable (HTTPS self-signed cert; robots.txt unreachable), confidence capped at medium",
+   "variant mismatch: site T-28A, DB variant null",
+   "construction number/serial per site: 49-1646 (DB empty)",
+   "status: wing-operated flyer (HSW T-28 Takes Flight post), not explicitly static"
+  ],
+  "confidence": "medium"
+ }
+}

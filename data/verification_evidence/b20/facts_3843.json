@@ -1,0 +1,117 @@
+{
+ "27201": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "EB-57B/E Canberra",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant ambiguous on site: listed as EB-57B/E; DB EB-57B not contradicted; secondary source aviationmuseum.eu (Malmstrom page) agrees EB-57B 52-1505",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27199": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "F-101B Voodoo",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - site says F-101B, DB F-101F (F-101F is the dual-control B; secondary source aviationmuseum.eu (Malmstrom page) gives F-101F 59-0419, supporting DB)",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27202": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "possible serial conflict: secondary source aviationmuseum.eu (Malmstrom page) gives 52-6974/FC-974, DB 52-6969 - unresolved, museum site gives no serial",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27204": {
+  "url": "https://www.malmstrom.af.mil/News/Article-Display/Article/1062191/museum-preserves-malmstrom-heritage/",
+  "serial": null,
+  "variant_site": "KC-97G Stratofreighter (article 349859: KC-97G Stratotanker)",
+  "status": "on_display",
+  "f": "This tanker stands in for the type that flew from Malmstrom in the late 1950s and early 1960s and is one of the seven aircraft in the outdoor park.",
+  "issues": [
+   "mismatch vs DB: variant - both base articles say KC-97G, DB KC-97L (KC-97Ls were converted Gs; secondary source aviationmuseum.eu (Malmstrom page) says KC-97L)",
+   "possible serial conflict: secondary source aviationmuseum.eu (Malmstrom page) gives 52-2638, DB 53-0360 (DB cites NMUSAF loan row 53-360) - unresolved",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27206": {
+  "url": "https://www.malmstrom.af.mil/News/Article-Display/Article/1062191/museum-preserves-malmstrom-heritage/",
+  "serial": null,
+  "variant_site": "LGM-30G Minuteman III",
+  "status": "on_display",
+  "f": "The Minuteman III is a static exhibit at the east end of the air park, shown with a vintage transporter-erector truck, reflecting the base's 341st Missile Wing mission.",
+  "issues": [
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27205": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "T-33 Shooting Star",
+  "status": "on_display",
+  "f": "The T-33 is presented as the same type flown by Col. Einar Malmstrom, the vice wing commander for whom the base is named.",
+  "issues": [
+   "site gives no variant suffix; DB T-33A not contradicted",
+   "possible serial conflict: secondary source aviationmuseum.eu (Malmstrom page) gives T-33A 56-1779, DB 57-0574 - unresolved",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27200": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "B-25J Mitchell",
+  "status": "on_display",
+  "f": "The Mitchell is painted to represent a 490th Bombardment Squadron bomber, recalling the more than 730 B-25s that passed through the field under Lend-Lease.",
+  "issues": [
+   "mismatch vs DB: variant - site says B-25J, DB TB-25N (TB-25Ns were converted Js; secondary source aviationmuseum.eu (Malmstrom page) gives TB-25N 44-30493, matching DB)",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "medium"
+ },
+ "27203": {
+  "url": "https://www.malmstrom.af.mil/News/Features/Display/Article/349859/where-we-were-take-a-trip-back-in-time-today/",
+  "serial": null,
+  "variant_site": "UH-1N Huey",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum's own article 349859 (undated, stored copy) says UH-1N; no malmstrom.af.mil page gives a serial",
+   "secondary sources support DB UH-1F 65-7956: secondary source aviationmuseum.eu (Malmstrom page) lists Bell UH-1F Iroquois 65-7956; mediastorehouse photo title 'Bell UH-1F Iroquois 65-7956' (search snippet only). UH-1N label on base article likely loose usage (40th HS flew both F and N); not settled by museum",
+   "article 1169315 (40th HS display dedication) is a mural, not an airframe - no model or serial",
+   "serial unconfirmed: no malmstrom.af.mil page gives a serial; DB serial kept",
+   "museum landing page (stored copy) has visitor info only, no aircraft list; status taken from undated article 349859 and 2017 article 1062191",
+   "WebFetch returned 'stored copy' (retrieved_at unknown) for landing page and articles 349859/1062191/1169315; confidence capped at medium"
+  ],
+  "confidence": "low"
+ }
+}

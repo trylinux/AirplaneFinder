@@ -1,0 +1,175 @@
+{
+ "6607": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "P-51D Mustang \"Ole Yeller\"",
+  "status": "on_display",
+  "f": "Bob Hoover's former airshow Mustang, now flown by John Bagley from Rexburg. It flew more than a thousand airshow routines across North America and set a piston-aircraft Los Angeles to Daytona Beach speed record of 5 h 20 min in March 1985.",
+  "issues": [
+   "museum page gives no serial/registration; DB serial 44-74739 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "6608": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "F-51D Mormon Mustang",
+  "status": "on_display",
+  "f": "Flown by John Bagley, this Mustang made a forced landing in a highway median at Rexburg after an engine failure in December 2006. It was subsequently rebuilt and returned to airworthy condition.",
+  "issues": [
+   "museum page gives no serial/registration; DB serial 67-22579 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "6609": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": "42-69021 (painted, per museum photo caption)",
+  "variant_site": "P-63C-5 King Cobra",
+  "status": "on_display",
+  "f": "An airworthy Kingcobra the museum counts among only three flying P-63s worldwide; photos show it painted with the number 269021.",
+  "issues": [
+   "museum shows painted marking 269021 only; actual serial 43-11223 not confirmed by museum",
+   "variant: museum specifies P-63C-5 (block), DB P-63C - consistent"
+  ],
+  "confidence": "high"
+ },
+ "6610": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": "c/n 2 (second prototype)",
+  "variant_site": "Caribou DHC-4A",
+  "status": "on_display",
+  "f": "The second DHC-4 prototype, built in 1958 and the oldest Caribou still flying; it later did arctic trials leased to Nordair (1961), smokejumper work (1971) and research flying for the Environmental Research Institute of Michigan (1977). It passed to the Yankee Air Museum in 2007 and was made flightworthy by John Bagley before flying to Rexburg in 2021.",
+  "issues": [
+   "registration N6080 not stated by museum; c/n 002 consistent with museum's 'Serial Number 2'"
+  ],
+  "confidence": "high"
+ },
+ "6611": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "A-4 Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: no variant, BuNo or markings given; DB variant/BuNo remain unknown"
+  ],
+  "confidence": "medium"
+ },
+ "6612": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "P-64 (built 1997 by Robert C. Hansen)",
+  "status": "on_display",
+  "f": "A two-seat P-64 built in 1997 by Robert C. Hansen and shown courtesy of John Bagley.",
+  "issues": [
+   "replica not noted: DB description calls it a replica but is_replica=false; museum page does not say replica either (1997 homebuilt, so is_replica should likely be true)",
+   "registration N64NA not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "6613": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "305A Bird Dog (museum shows two Bird Dogs under one entry)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum lists '305A' (L-19A/O-1A civil model) vs DB O-1E (Cessna 305C); museum does not say which of its two Bird Dogs is the 305A",
+   "museum gives no serials for either Bird Dog; match by count only",
+   "possible variant confusion between 6613 and 6614 (aliases on both say Cessna 305C)"
+  ],
+  "confidence": "medium"
+ },
+ "6614": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "Bird Dog (second museum example, built 1957, museum-owned)",
+  "status": "on_display",
+  "f": "The museum's own Bird Dog, the second of two on site, built in 1957.",
+  "issues": [
+   "variant: museum's shared entry is headed '305A'; DB O-1E unverified",
+   "museum gives no serial/registration; match via 1957 build year and museum ownership (DB year_built 1957, 'owned by the museum')"
+  ],
+  "confidence": "medium"
+ },
+ "6615": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "Grumman S2F-1 Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum says S2F-1 (S-2A), DB model S-2 variant 'F' / full_designation 'S-2F' is malformed - should be S2F-1",
+   "museum gives no BuNo; DB 136719 not confirmed by museum",
+   "museum text is type-generic"
+  ],
+  "confidence": "high"
+ },
+ "6616": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "SNJ-3 (Experimental) T-6",
+  "status": "on_display",
+  "f": "A Texan registered in the Experimental category; photos show it in grey and red with '76 Marines' markings.",
+  "issues": [
+   "museum gives no serial/registration; N676JD / SAAF 7676 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "6617": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "BT-15 Vibrator",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type-generic; no serial/registration given; N128MW not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "6618": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "SNB-5 Twin Beech",
+  "status": "on_display",
+  "f": "An SNB-5 that served with the US Navy from 1944 to 1968, finished in blue.",
+  "issues": [
+   "museum gives no BuNo; DB 23843 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "6619": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "Globe GC-1B Swift",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum says it has 2 Swifts; DB has only this one (see missing_124.json)",
+   "museum gives no registrations; N80924 not confirmed and cannot be tied to a specific one of the two"
+  ],
+  "confidence": "medium"
+ },
+ "6620": {
+  "url": "https://www.rexburg.org/o/legacyflight/page/planes",
+  "serial": null,
+  "variant_site": "Stinson Vultee V-77 Reliant",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type-generic; no serial/registration given; N43YF not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "6621": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Planes page, which lists every aircraft (13 entries) - may have left, be stored, or be a bad seed record"
+  ],
+  "confidence": "medium"
+ }
+}

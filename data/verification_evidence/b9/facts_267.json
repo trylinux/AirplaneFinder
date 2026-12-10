@@ -1,0 +1,361 @@
+{
+ "40": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/b-17g-flying-fortress/",
+  "serial": "44-83624",
+  "variant_site": "B-17G Flying Fortress",
+  "status": "on_display",
+  "f": "Built too late for wartime combat, 44-83624 was used in the post-war radio-controlled flying-bomb trials (MB-17G) and later as a DB-17G drone director at Eglin. It came to Dover from the USAF museum in 1989 as the replacement for 'Shoo Shoo Baby', and after restoration wears the markings of the 381st Bomb Group's 'Sleepy Time Gal'.",
+  "issues": [
+   "mismatch vs DB: aircraft_name 'Shoo Shoo Baby' is wrong for 44-83624; Shoo Shoo Baby (41-24485) was restored at Dover and returned to NMUSAF. This airframe is painted as 'Sleepy Time Gal' (381st BG). Remove 'Shoo Shoo Baby' alias/name.",
+   "DB description 'restored to original condition' is generic; airframe is a drone-program veteran."
+  ],
+  "confidence": "high"
+ },
+ "60": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-5a-galaxy/",
+  "serial": "69-0014",
+  "variant_site": "C-5A Galaxy",
+  "status": "on_display",
+  "f": "This Galaxy made the 1974 air-launch test in which a Minuteman ICBM was dropped from its cargo hold over the Pacific and fired its motor in flight. It was the first factory-new C-5A assigned to Dover in 1973 and became the first C-5 retired to a museum, arriving in 2013.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25367": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-141a-starlifter/",
+  "serial": "61-2775",
+  "variant_site": "C-141A Starlifter",
+  "status": "on_display",
+  "f": "The first Starlifter built, first flown on 17 December 1963, and used throughout its life as a test aircraft. Among its trials was the Eclipse programme, towing a QF-106 on a NASA tether, making it the only known four-engine jet to have towed a glider.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25368": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-141b-starlifter/",
+  "serial": "64-0626",
+  "variant_site": "C-141B Starlifter",
+  "status": "on_display",
+  "f": "A stretched Starlifter that was the final C-141 based at Dover AFB, leaving the base's flying inventory in February 1996.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25369": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-133b-cargomaster/",
+  "serial": "59-0536",
+  "variant_site": "C-133B Cargomaster",
+  "status": "on_display",
+  "f": "The final example of the 50 Cargomasters built, delivered in 1961 and withdrawn in 1971 when the C-5A took over its outsize-cargo role. It is presented as the largest US turboprop aircraft, powered by Pratt & Whitney T34 engines.",
+  "issues": [
+   "site intro writes the serial as 59-536; spec field and history give 59-0536 (consistent with DB)."
+  ],
+  "confidence": "high"
+ },
+ "25370": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-124a-globemaster-ii/",
+  "serial": "49-0258",
+  "variant_site": "C-124A Globemaster II",
+  "status": "on_display",
+  "f": "Described by the museum as the sole surviving A-model 'Old Shaky' among eight remaining C-124s, it served with MATS, SAC, TAC and the reserves. Volunteers and a recovery contractor reassembled its major sections on site around 2005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25371": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-54m-skymaster/",
+  "serial": "44-9030",
+  "variant_site": "C-54M Skymaster",
+  "status": "on_display",
+  "f": "The last remaining C-54M, a Skymaster adapted for hauling coal during the Berlin Airlift. A wartime photograph found during its multi-year restoration let the museum reproduce the Pacific-theatre markings it also carried over Berlin.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25372": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-47a-skytrain/",
+  "serial": "42-92841",
+  "variant_site": "C-47A Skytrain",
+  "status": "on_display",
+  "f": "The aircraft that started the museum in 1986, once judged beyond salvage, now restored in D-Day invasion stripes as flown by the 61st Troop Carrier Squadron. 'Turf & Sport Special' hosted a 1990 reunion of its D-Day pilot, flight engineer and paratroopers it dropped near Sainte-Mere-Eglise.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25373": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/kc-97l-stratofreighter/",
+  "serial": "53-230",
+  "variant_site": "KC-97L Stratofreighter",
+  "status": "on_display",
+  "f": "Joined Strategic Air Command at Westover AFB in 1955; in 1965 it gained two J47 jet pods, was redesignated KC-97L and went to the Tennessee Air National Guard at Knoxville. It was released to museum use in 1980.",
+  "issues": [
+   "serial given by museum as 53-230 (full form 53-0230)."
+  ],
+  "confidence": "high"
+ },
+ "25374": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/kb-50j-superfortress/",
+  "serial": "49-0389",
+  "variant_site": "KB-50J Superfortress",
+  "status": "on_display",
+  "f": "Converted at the Birmingham Modification Center, this B-50 is credited by the museum as the first to become a KB-50J. It flew as a three-point hose-and-drogue tanker with TAC refuelling wings at Turner and Biggs AFB until passing to museum status in 1965.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25375": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/kc-135e-stratotanker/",
+  "serial": "57-1507",
+  "variant_site": "KC-135E Stratotanker",
+  "status": "on_display",
+  "f": "The first all-jet tanker to reach the Air National Guard (April 1975). Serving later with New Jersey's 108th Air Refueling Wing, it flew the final operational KC-135E sortie on 14 July 2009 and was delivered to Dover that August.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25376": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/kc-10a-extender/",
+  "serial": "79-0433",
+  "variant_site": "KC-10A Extender",
+  "status": "on_display",
+  "f": "The first KC-10A built and prototype for the 60-aircraft fleet, it served from Barksdale and then McGuire AFB before retiring to the museum in April 2022 with about 32,560 flight hours.",
+  "issues": [
+   "mismatch vs DB description: museum's history gives retirement to the museum on 28 Apr 2022, DB says 22 April 2022."
+  ],
+  "confidence": "high"
+ },
+ "25377": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/vc-9c/",
+  "serial": "73-1682",
+  "variant_site": "VC-9C",
+  "status": "on_display",
+  "f": "Flown by the 89th Airlift Wing from 1975, this VC-9C was often Air Force Two for Vice Presidents from Mondale to Cheney, carried several First Ladies, and served as Air Force One into smaller airports. It retired to Dover in August 2011.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25378": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-9ac-nightingale/",
+  "serial": "67-22584",
+  "variant_site": "C-9A/C Nightingale (airframe C-9A)",
+  "status": "on_display",
+  "f": "The first C-9A handed to Military Airlift Command (1968), this aeromedical Nightingale served for 37 years, latterly with the reserve 932nd AW at Scott AFB, before retiring to the museum in August 2005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25379": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-130e-hercules/",
+  "serial": "69-6580",
+  "variant_site": "C-130E Hercules",
+  "status": "on_display",
+  "f": "Delivered in December 1969, this Hercules retired from active service on 2 February 2004, making its last flight directly to the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25380": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-121c-constellation/",
+  "serial": "N1005C",
+  "variant_site": "C-121C Super Constellation (displayed); history is civil L-1049E",
+  "status": "on_display",
+  "f": "Never a military aircraft: the museum's own history traces N1005C from a cancelled Braathens order through Cubana, Seaboard & Western, Aer Lingus and Capitol Airways, then decades atop a Penndel, PA restaurant. Amoco donated it in 1997 and it was reassembled and restored at Dover from 2003, finished as a C-121C.",
+  "issues": [
+   "mismatch vs DB: tail_number null though description says registration N1005C is recorded as tail; set tail_number N1005C.",
+   "replica not noted: civil L-1049E presented in C-121C military markings (museum's own history confirms civil-only career); DB variant 'C' is presentational."
+  ],
+  "confidence": "high"
+ },
+ "25381": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-60-lodestar/",
+  "serial": "42-55918",
+  "variant_site": "C-60 Lodestar",
+  "status": "on_display",
+  "f": "Served with the USAAF at Alabama bases from 1943 to 1945, then became a Capitol Airways aircraft and later an executive transport. The USAF Heritage Program displayed it at Robins AFB from 1990 before moving it to Dover in 2014.",
+  "issues": [
+   "variant: museum page says only 'C-60'; DB 'C-60A' is plausible from the serial but not stated by museum."
+  ],
+  "confidence": "medium"
+ },
+ "25382": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-46a-commando/",
+  "serial": "43-47350",
+  "variant_site": "C-46A Commando",
+  "status": "under_restoration",
+  "f": "Delivered from Curtiss's St. Louis plant in May 1945, it flew in China with CNAC as XT-116 and then Civil Air Transport, later passing through US cargo operators to the National Naval Aviation Museum in 1988. It reached Dover from May 2023 for long-term restoration.",
+  "issues": [
+   "museum intro paragraph misprints serial as 43-4750; spec field and history give 43-47350 (matches DB)."
+  ],
+  "confidence": "high"
+ },
+ "25383": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-119c-flying-boxcar/",
+  "serial": "48-0352",
+  "variant_site": "C-119C Flying Boxcar",
+  "status": "on_display",
+  "f": "The 51st C-119 off the Hagerstown line, '352' flew with troop carrier units in Korea before reserve service, then became an Aero Union and Hemet Valley fire bomber (Tanker 87) until 1987. It reached Dover from Edwards AFB in sections from 2016 and represents the Korean War bridge airdrop.",
+  "issues": [
+   "museum page gives first sections arriving Dec 2016 and history table 'Sep 2018 delivered'; display completeness not stated."
+  ],
+  "confidence": "medium"
+ },
+ "25384": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-119g-flying-boxcar/",
+  "serial": "22118",
+  "variant_site": "C-119G Flying Boxcar",
+  "status": "on_display",
+  "f": "Delivered to the Royal Canadian Air Force in 1953 as 22118, it later became Hawkins & Powers fire tanker N3559 with a jet pod and appeared in the film 'Always'. It was flown to Dover in 1991.",
+  "issues": [
+   "museum serial is RCAF 22118; ex-civil N3559 per museum history."
+  ],
+  "confidence": "high"
+ },
+ "25385": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-123k-provider/",
+  "serial": "54-0658",
+  "variant_site": "C-123K Provider",
+  "status": "on_display",
+  "f": "After Vietnam service this Provider was taken on by the State Department for counter-narcotics support in Peru, where it drew hostile fire and was nicknamed 'El Burro' for hauling supplies and casualties to remote strips.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25386": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-7a-caribou/",
+  "serial": "63-9760",
+  "variant_site": "C-7A Caribou",
+  "status": "on_display",
+  "f": "Flown to the museum in 1992, it was based at Cam Ranh Bay in 1969-70 where it turned out to have been flown by museum volunteer Col. Bill Hardie. It later served with the Army's Golden Knights and is shown in Vietnam-era finish.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25387": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-131d-samaritan/",
+  "serial": "55-295",
+  "variant_site": "C-131D Samaritan",
+  "status": "on_display",
+  "f": "Began service as an Air University staff transport at Maxwell AFB and ended it as a South Carolina ANG general's aircraft; it was the museum's first aircraft to arrive in flying condition.",
+  "issues": [
+   "serial given by museum as 55-295 (full form 55-0295)."
+  ],
+  "confidence": "high"
+ },
+ "25388": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/c-45g-expeditor/",
+  "serial": "51-11795",
+  "variant_site": "C-45G Expeditor",
+  "status": "on_display",
+  "f": "Originally AT-11 42-37174, rebuilt by Beech in 1953 as C-45G 51-11795. It later flew for Air America in Southeast Asia as N7950C, went to the Marine Corps museum at Quantico, came to Dover on loan in 1989 and passed to the USAF Heritage Program in 2018.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25389": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/u-3a-blue-canoe/",
+  "serial": "58-2126",
+  "variant_site": "U-3A Blue Canoe",
+  "status": "on_display",
+  "f": "Delivered in July 1958 to Headquarters Command at Bolling AFB, it later served TAC units at James Connally and Luke AFB and then Air National Guard air support groups in Pennsylvania and Michigan before leaving the inventory in 1972.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25390": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/a-26c-invader/",
+  "serial": "44-35523",
+  "variant_site": "A-26C Invader",
+  "status": "on_display",
+  "f": "Served from 1945 in training and later as an RB-26C reconnaissance aircraft with the Mississippi ANG; carried civil registration N3428G. It was dismantled in Fargo, ND in 2008 and flown to Dover by the 512th Airlift Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25391": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/a-10c-thunderbolt-ii/",
+  "serial": "79-0088",
+  "variant_site": "A-10C Thunderbolt II",
+  "status": "on_display",
+  "f": "Entered service in 1980 with the Maryland ANG, later flew from RAF Bentwaters and deployed on Deny Flight and Enduring Freedom, receiving the A-10C precision-engagement upgrade in 2006-08. The museum uses it to illustrate air refuelling as a combat force multiplier.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25392": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/f-101b-voodoo/",
+  "serial": "59-0428",
+  "variant_site": "F-101B Voodoo",
+  "status": "on_display",
+  "f": "Displayed in the markings of Dover's 98th Fighter Interceptor Squadron; the airframe itself served with ADC squadrons at Griffiss and Otis and the New York ANG before becoming a GF-101B ground trainer at Sheppard and reaching Dover in 1988.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25393": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/f-106a-delta-dart/",
+  "serial": "59-0023",
+  "variant_site": "F-106A Delta Dart",
+  "status": "on_display",
+  "f": "Flew with the 95th FIS, stationed at Dover in 1972, and later the New Jersey ANG; it was converted to a QF-106A drone (AD218) in 1993 and flown into the museum in February 1998.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25394": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/t-33a-shooting-star/",
+  "serial": "52-9497",
+  "variant_site": "T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Delivered in 1953 to Air Training Command pilot-training wings at Laughlin and Vance, it became a GT-33A ground instructional airframe at Amarillo in 1965.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25395": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/bt-13-valiant/",
+  "serial": "42-1639",
+  "variant_site": "BT-13 Valiant",
+  "status": "on_display",
+  "f": "Delivered in January 1943 to a training base at Merced, California.",
+  "issues": [
+   "museum lists type only as BT-13 (no variant); consistent with DB."
+  ],
+  "confidence": "high"
+ },
+ "25396": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/pt-17-kaydet/",
+  "serial": "121741 (Replica)",
+  "variant_site": "PT-17 Kaydet",
+  "status": "on_display",
+  "f": "A composite rebuilt by museum volunteers from parts of several airframes plus hand-made replica components, donated by Al Johnson. Its display number 121741 references the date Dover's municipal airfield opened.",
+  "issues": [
+   "DB serial null; museum shows display number '121741 (Replica)' (not a genuine serial). Replica status correctly noted in DB."
+  ],
+  "confidence": "high"
+ },
+ "25397": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/l-2m-grasshopper/",
+  "serial": "43-26753",
+  "variant_site": "L-2M Grasshopper",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "25398": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/uh-1h-iroquois-huey/",
+  "serial": "69-15475",
+  "variant_site": "UH-1H Iroquois (Huey)",
+  "status": "on_display",
+  "f": "Acquired by Dover AFB as a load-training airframe and repainted to represent an Air Force medevac/rescue Huey.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25399": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/hh-43b-huskie/",
+  "serial": "62-4532",
+  "variant_site": "HH-43B Huskie",
+  "status": "on_display",
+  "f": "Served from 1964 with the 58th Air Rescue Squadron at Wheelus AB, Libya, later as a training airframe at Sheppard and Hill AFB until 1973; it represents the single Huskie based at Dover in 1959-62.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25400": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/cg-4a/",
+  "serial": "45-15009",
+  "variant_site": "CG-4A",
+  "status": "on_display",
+  "f": "Restored from original drawings, it is displayed with the right wing omitted and the left wing shortened, and with fuselage skin and wing structure left open to show the woodwork.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25401": {
+  "url": "https://www.amcmuseum.org/at-the-museum/aircraft/laister-kauffman-tg-4a/",
+  "serial": "42-53078",
+  "variant_site": "Laister-Kauffman TG-4A",
+  "status": "on_display",
+  "f": "Joined the museum in May 2004.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

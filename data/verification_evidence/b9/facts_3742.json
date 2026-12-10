@@ -1,0 +1,398 @@
+{
+ "26909": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N50334",
+  "variant_site": "Aeronca L-3",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (museum lists it under Stored Aircraft, DB on_display)",
+   "variant: museum calls it L-3; DB O-58B (O-58B was the pre-1942 designation of the L-3B), consistent"
+  ],
+  "confidence": "high"
+ },
+ "26910": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N5064",
+  "variant_site": "Ryan ST3KR Recruit (PT-22)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - museum list shows N5064, DB/FAA-derived alias N50644; likely a dropped digit on the museum page (FAA registry not reachable to confirm, 403)"
+  ],
+  "confidence": "medium"
+ },
+ "26911": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N18902",
+  "variant_site": "Ryan STA",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26912": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N51570",
+  "variant_site": "Piper L-4",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (Stored Aircraft on museum list)",
+   "mismatch vs DB: variant - museum calls it Piper L-4, DB J-3C-65 (civil type-certificate designation of the L-4; DB lacks military identity)"
+  ],
+  "confidence": "high"
+ },
+ "26913": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page; DB description already notes FAA shows N5526A with a private owner in Colorado Springs, so likely departed - bad/stale seed record"
+  ],
+  "confidence": "medium"
+ },
+ "26914": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N11339",
+  "variant_site": "Great Lakes 2T1A",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26915": {
+  "url": "https://antiqueairfield.com/stinson-junior-restoration-project/",
+  "serial": "NC12165",
+  "variant_site": "Stinson Junior S",
+  "status": "on_display",
+  "f": "This 1931 Junior S was the museum's first acquisition, bought in 1964 from a Massachusetts operator who had flown it commercially since 1932. It has not flown since 1987, and the museum is raising funds for a full return to airworthy condition; logbooks tie it to a 1944 General Electric cargo flight said to have carried atomic-program components.",
+  "issues": [
+   "museum lists it as Display Aircraft; a fundraising campaign for its restoration is underway but work starts only once fully funded - may move to under_restoration"
+  ],
+  "confidence": "high"
+ },
+ "26916": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N27710",
+  "variant_site": "Stinson 10",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (Stored Aircraft)",
+   "DB tail_number is null; registration N27710 only in aliases - should be populated"
+  ],
+  "confidence": "high"
+ },
+ "26917": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC1367G",
+  "variant_site": "Rose Parakeet A-1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - museum shows NC1367G, DB N13677 (FAA-derived); probably a typo on the museum page (FAA registry not reachable, 403)"
+  ],
+  "confidence": "medium"
+ },
+ "26918": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page; museum instead lists a Luscombe 8A N28615 (stored), a different airframe from DB's 8E N1533B c/n 6160 - DB record may be wrong airframe or museum page outdated"
+  ],
+  "confidence": "medium"
+ },
+ "26919": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N15809",
+  "variant_site": "Rearwin Sportster",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26920": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC34370",
+  "variant_site": "Rearwin Skyranger",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - museum shows NC34370, DB N34740 (FAA-derived); looks like a digit transposition on one side (FAA registry not reachable, 403)"
+  ],
+  "confidence": "medium"
+ },
+ "26921": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page; museum lists only one Cloudster (N44533). APM owns the Cloudster factory remains, so this may be a stored/parts airframe or a stale record"
+  ],
+  "confidence": "medium"
+ },
+ "26922": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N44533",
+  "variant_site": "Rearwin Cloudster",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant not given by museum (DB 8135)"
+  ],
+  "confidence": "high"
+ },
+ "26923": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page; museum lists only one Cloudster (N44533)"
+  ],
+  "confidence": "medium"
+ },
+ "26924": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N17007",
+  "variant_site": "American Eagle Eaglet B-31",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26925": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N18000",
+  "variant_site": "Arrow Sport F",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status - museum lists it under Stored Aircraft as on loan to NAAPI (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "26926": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC18743",
+  "variant_site": "Porterfield CP-40 Zephyr",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26927": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC18872",
+  "variant_site": "Aeronca K",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26928": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC3144E",
+  "variant_site": "Aeronca 7AC Champion",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (Stored Aircraft)"
+  ],
+  "confidence": "high"
+ },
+ "26929": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N9138E",
+  "variant_site": "Aeronca 11AC Chief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - museum shows N9138E, DB N9318E (FAA-derived); digit transposition, likely museum typo (FAA registry not reachable, 403)"
+  ],
+  "confidence": "medium"
+ },
+ "26930": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N24134",
+  "variant_site": "Funk Model B",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (Stored Aircraft)",
+   "museum gives no sub-variant (DB B85C)"
+  ],
+  "confidence": "high"
+ },
+ "26931": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N41725",
+  "variant_site": "Culver LFA Cadet (LCA)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum labels it 'LFA Cadet (LCA)'; DB LCA - LFA vs LCA ambiguity, DB/FAA LCA kept"
+  ],
+  "confidence": "high"
+ },
+ "26932": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N204V",
+  "variant_site": "Kreider Reisner KR-21",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26933": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NC20699",
+  "variant_site": "Brewster B-1",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (Stored Aircraft)",
+   "museum credits Brewster; DB manufacturer Fleet (Brewster-built Fleet B-1) - consistent"
+  ],
+  "confidence": "high"
+ },
+ "26934": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N2568",
+  "variant_site": "Eaglerock",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26935": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N5297",
+  "variant_site": "Monocoupe Model 22",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum calls it Model 22; DB alias 'Monocoupe 70' (Aerial Visuals). Model 22 per museum should be recorded"
+  ],
+  "confidence": "medium"
+ },
+ "26936": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page"
+  ],
+  "confidence": "medium"
+ },
+ "26937": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N6311V",
+  "variant_site": "Krier DeHavilland Chipmunk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum identifies it as the Krier Chipmunk (Harold Krier aerobatic airframe); DB name lacks this"
+  ],
+  "confidence": "high"
+ },
+ "26938": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N1087",
+  "variant_site": "L Spatz-55 German Glider",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "26939": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N20WB",
+  "variant_site": "Backstrom Plank",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum names it Backstrom Plank (Backstrom flying-plank design); DB 'White Flying Plank II' (FAA builder name) - same registration, consider aliasing"
+  ],
+  "confidence": "high"
+ },
+ "26940": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page"
+  ],
+  "confidence": "medium"
+ },
+ "26941": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page"
+  ],
+  "confidence": "medium"
+ },
+ "26942": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "NX64573",
+  "variant_site": "Loose Racer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum calls it Loose Racer (NX prefix); DB Loose Special - same airframe"
+  ],
+  "confidence": "high"
+ },
+ "26943": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page"
+  ],
+  "confidence": "medium"
+ },
+ "26944": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Display and Stored aircraft lists on the museum's collection page"
+  ],
+  "confidence": "medium"
+ },
+ "26945": {
+  "url": "https://antiqueairfield.com/museum/our-collection/",
+  "serial": "N6162",
+  "variant_site": "Adkisson Demoiselle",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant/identity - museum calls N6162 an Adkisson Demoiselle (Santos-Dumont Demoiselle reproduction); DB 'Barndoor 1' is the FAA model string",
+   "replica not noted",
+   "mismatch vs DB: status (Stored Aircraft)"
+  ],
+  "confidence": "medium"
+ }
+}

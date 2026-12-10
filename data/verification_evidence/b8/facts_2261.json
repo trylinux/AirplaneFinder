@@ -1,0 +1,446 @@
+{
+ "18338": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "056",
+  "variant_site": "Bell 47 G1",
+  "status": "on_display",
+  "f": "Exhibited in the Dodin hangar; listed by the museum as a 47 G1 carrying number 056.",
+  "issues": [
+   "variant: museum gives 47 G1, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18339": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "4",
+  "variant_site": "Br 1050 Alizé",
+  "status": "on_display",
+  "f": "Alizé no. 4 is part of the indoor display in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18340": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "1",
+  "variant_site": "Br 1050 Alizé",
+  "status": "in_storage",
+  "f": "Alizé no. 1 is kept in the Saint-Trojan hangar, the museum's restoration workshop, rather than on the public route.",
+  "issues": [
+   "museum places it in Saint-Trojan workshop hangar (storage/restoration), not explicitly 'store'"
+  ],
+  "confidence": "medium"
+ },
+ "18341": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "15",
+  "variant_site": "Br 1050 Alizé",
+  "status": "on_display",
+  "f": "Alizé no. 15 is displayed outdoors on the museum grounds.",
+  "issues": [
+   "status mismatch: DB in_storage, museum lists it in the outdoor display"
+  ],
+  "confidence": "high"
+ },
+ "18342": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "1054",
+  "variant_site": "Alouette II",
+  "status": "on_display",
+  "f": "This naval Alouette II, numbered 1054 by the museum, is shown in the Dodin hangar.",
+  "issues": [
+   "serial format: museum 1054 vs DB 54 (naval 4-digit vs short number; same airframe)"
+  ],
+  "confidence": "high"
+ },
+ "18343": {
+  "url": null,
+  "serial": null,
+  "variant_site": "SE.3130 Alouette II",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (only one Alouette II, 1054, listed)",
+   "2025 inventory (secondary: ARDHAN/aeronavale.org Aug 2025 preserved-aircraft inventory) lists no. 41 as a wreck; may be stored hulk"
+  ],
+  "confidence": "medium"
+ },
+ "18344": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "2237",
+  "variant_site": "Alouette III SA 316B",
+  "status": "on_display",
+  "f": "Naval Alouette III numbered 2237, an SA 316B, exhibited in the Dodin hangar.",
+  "issues": [
+   "serial format: museum 2237 vs DB 237",
+   "variant: museum SA 316B, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18345": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "1997",
+  "variant_site": "Alouette III SA 319B",
+  "status": "on_display",
+  "f": "Alouette III numbered 1997 in the Dodin hangar; the museum identifies it as the Astazou-powered SA 319B.",
+  "issues": [
+   "variant/model mismatch: museum SA 319B, DB model SA 316",
+   "serial format: museum 1997 vs DB 997"
+  ],
+  "confidence": "high"
+ },
+ "18346": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "53",
+  "variant_site": "SE 203 Aquilon",
+  "status": "on_display",
+  "f": "Aquilon 203 no. 53 is shown in the Dodin hangar; its restoration earned the Aéro-Club de France heritage prize in 2019.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18347": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "288 (museum list) / 258 (inventory)",
+  "variant_site": "MH 1521 Broussard",
+  "status": "on_display",
+  "f": "Broussard displayed in the Dodin hangar.",
+  "issues": [
+   "serial mismatch: museum list gives 288, DB 258; ARDHAN 2025 inventory and AirHistory.net photos give 258, so museum list likely a typo"
+  ],
+  "confidence": "medium"
+ },
+ "18348": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "205",
+  "variant_site": "Caudron C800 Epervier",
+  "status": "on_display",
+  "f": "The C800 glider no. 205 is part of the Dodin hangar display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18349": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "716",
+  "variant_site": "C 47D Dakota",
+  "status": "on_display",
+  "f": "Dakota no. 716, a C-47D, displayed in the Dodin hangar.",
+  "issues": [
+   "variant: museum C-47D, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18350": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "11",
+  "variant_site": "Crusader F8 E",
+  "status": "on_display",
+  "f": "Crusader no. 11 sits in the Dodin hangar; in November 2026 volunteers restored its sagging landing gear.",
+  "issues": [
+   "variant: museum F-8E, DB E(FN) (consistent)"
+  ],
+  "confidence": "high"
+ },
+ "18351": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "650",
+  "variant_site": "Dewoitine D 520",
+  "status": "on_display",
+  "f": "D.520 no. 650 is exhibited in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18352": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "7",
+  "variant_site": "Etendard IV M",
+  "status": "on_display",
+  "f": "Étendard IV M no. 7 is part of the indoor collection in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18353": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Etendard IV M",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "status mismatch: DB on_display; secondary: ARDHAN/aeronavale.org Aug 2025 preserved-aircraft inventory says no. 01 was handed to the Albert museum (Betrancourt collection) in June 2025"
+  ],
+  "confidence": "medium"
+ },
+ "18354": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "05",
+  "variant_site": "Etendard IV M Proto",
+  "status": "on_display",
+  "f": "Prototype Étendard IV M 05, displayed outdoors.",
+  "issues": [
+   "museum labels it a prototype; DB does not note prototype status"
+  ],
+  "confidence": "high"
+ },
+ "18355": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Etendard IV P (rear section)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (rear-fuselage section only per 2025 inventory)"
+  ],
+  "confidence": "medium"
+ },
+ "18356": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "FR63",
+  "variant_site": "Vertol H21C",
+  "status": "on_display",
+  "f": "H-21C FR63 is displayed in the Dodin hangar.",
+  "issues": [
+   "variant: museum H-21C, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18357": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "150",
+  "variant_site": "Sikorsky HSS 1",
+  "status": "on_display",
+  "f": "HSS-1 no. 150 is shown in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18358": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "25",
+  "variant_site": "Beechcraft JRB 4",
+  "status": "in_storage",
+  "f": "JRB-4 no. 25 is held in the Saint-Trojan workshop hangar, off the main display route.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18359": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "05",
+  "variant_site": "Jaguar M",
+  "status": "on_display",
+  "f": "The sole naval Jaguar M prototype, M05, has been housed at the museum since 1988 and is shown in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18360": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "267",
+  "variant_site": "WG 13 Lynx",
+  "status": "on_display",
+  "f": "Lynx no. 267 is exhibited in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18361": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "04",
+  "variant_site": "WG 13 Lynx",
+  "status": "in_storage",
+  "f": "Lynx no. 04 is listed among the airframes in the Saint-Trojan hangar.",
+  "issues": [
+   "DB note about transfer to EALC Lyon-Corbas: museum still lists it (Nov 2026)"
+  ],
+  "confidence": "high"
+ },
+ "18362": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "294",
+  "variant_site": "MD 312 Flamant M",
+  "status": "under_restoration",
+  "f": "Flamant no. 294 is in the Saint-Trojan restoration hangar.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "18363": {
+  "url": null,
+  "serial": null,
+  "variant_site": "MS 733 Alcyon",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection list and Dodin floor plan); 2025 inventory still lists no. 154"
+  ],
+  "confidence": "medium"
+ },
+ "18364": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "33",
+  "variant_site": "MS 760 Paris",
+  "status": "on_display",
+  "f": "MS 760 Paris no. 33 is part of the Dodin hangar display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18365": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "925",
+  "variant_site": "PA 31 Navajo",
+  "status": "on_display",
+  "f": "Navajo no. 925 is exhibited in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18366": {
+  "url": null,
+  "serial": null,
+  "variant_site": "PBY Catalina",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum; secondary: ARDHAN/aeronavale.org Aug 2025 preserved-aircraft inventory says it should move to the Biscarrosse seaplane museum"
+  ],
+  "confidence": "medium"
+ },
+ "18367": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "688",
+  "variant_site": "P2V-7 Neptune",
+  "status": "on_display",
+  "f": "Neptune no. 688 is shown in the Dodin hangar; the museum runs a Lions Club partnership with students to restore it.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18368": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "43",
+  "variant_site": "N 262 A",
+  "status": "on_display",
+  "f": "Nord 262A no. 43 is displayed inside the Dodin hangar.",
+  "issues": [
+   "DB description says outdoors; museum lists it in the Dodin hangar",
+   "variant: museum N262A, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18369": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "59",
+  "variant_site": "N262 A",
+  "status": "on_display",
+  "f": "Nord 262A no. 59 is part of the outdoor display.",
+  "issues": [
+   "variant: museum N262A, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18370": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "70",
+  "variant_site": "MS 880 Rallye",
+  "status": "on_display",
+  "f": "Rallye no. 70 is exhibited in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18371": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "709",
+  "variant_site": "Beechcraft SNB 5",
+  "status": "on_display",
+  "f": "SNB-5 no. 709 is shown in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18372": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "7",
+  "variant_site": "SV4C Stampe",
+  "status": "on_display",
+  "f": "Stampe SV-4C no. 7 is displayed in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18373": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "8",
+  "variant_site": "Super Etendard Modernisé",
+  "status": "on_display",
+  "f": "Super Étendard no. 8, in modernised (SEM) standard, is exhibited in the Dodin hangar.",
+  "issues": [
+   "variant: museum says Super Étendard Modernisé, DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18374": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Super Étendard (instructional)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "18375": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "02",
+  "variant_site": "Super Etendard Proto",
+  "status": "on_display",
+  "f": "Super Étendard prototype 02 stands outdoors.",
+  "issues": [
+   "museum labels it a prototype; DB does not note it"
+  ],
+  "confidence": "high"
+ },
+ "18376": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "160",
+  "variant_site": "SA 321 G Super Frelon",
+  "status": "on_display",
+  "f": "Super Frelon no. 160 is shown in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18377": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "3820",
+  "variant_site": "Harvard II",
+  "status": "in_storage",
+  "f": "This naval Harvard, numbered 3820 by the museum, is in the Saint-Trojan restoration hangar.",
+  "issues": [
+   "status mismatch: DB on_display, museum lists it in Saint-Trojan workshop hangar",
+   "variant: museum Harvard II vs DB T-6 (no variant)",
+   "serial format: museum 3820 vs DB 820"
+  ],
+  "confidence": "medium"
+ },
+ "18378": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "1",
+  "variant_site": "CM 175 Zéphyr",
+  "status": "in_storage",
+  "f": "Zéphyr no. 1 is held in the Saint-Trojan hangar.",
+  "issues": [
+   "status mismatch: DB on_display, museum lists it in Saint-Trojan workshop hangar"
+  ],
+  "confidence": "medium"
+ },
+ "18379": {
+  "url": "https://museeaeronaval.com/?page_id=37",
+  "serial": "16",
+  "variant_site": "CM 175 Zéphyr",
+  "status": "on_display",
+  "f": "Zéphyr no. 16 is the example on show in the Dodin hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18380": {
+  "url": null,
+  "serial": null,
+  "variant_site": "CM 175 Zéphyr",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (2025 inventory calls it an outdoor wreck)"
+  ],
+  "confidence": "medium"
+ }
+}

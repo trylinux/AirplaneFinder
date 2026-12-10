@@ -1,0 +1,441 @@
+{
+ "28574": {
+  "url": "https://www.museoaviazione.com/portfolio-items/aeritalia-f-104asa/",
+  "serial": null,
+  "variant_site": "Aeritalia F-104 S ASA-M",
+  "status": "on_display",
+  "f": "An upgraded ASA-M standard Starfighter that served with the Italian Air Force before coming to Rimini.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28575": {
+  "url": "https://www.museoaviazione.com/portfolio-items/aermacchi-mb-326h/",
+  "serial": null,
+  "variant_site": "Aermacchi MB.326H",
+  "status": "on_display",
+  "f": "Two-seat jet trainer that was on the strength of 51 Stormo at Istrana.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28576": {
+  "url": "https://www.museoaviazione.com/portfolio-items/embraer/",
+  "serial": null,
+  "variant_site": "Embraer (Aermacchi MB.326) of the Brazilian Air Force",
+  "status": "not_on_site",
+  "f": "Brazilian-built MB.326 (Xavante) that the museum describes as being in an advanced stage of restoration.",
+  "issues": [
+   "status: museum files this page under 'Sono stati qui' (former exhibits), so likely no longer at Rimini; page text (stub, 'scheda in compilazione') says under advanced restoration",
+   "mismatch vs DB: DB status on_display"
+  ],
+  "confidence": "medium"
+ },
+ "28577": {
+  "url": "https://www.museoaviazione.com/portfolio-items/cabina-elicottero-mil-mi-2/",
+  "serial": null,
+  "variant_site": "Antonov An-2 (cabin section only)",
+  "status": "on_display",
+  "f": "Only the cockpit/cabin of an An-2 is referenced, used as a walk-in flight simulator for children.",
+  "issues": [
+   "identity: museum mentions only an An-2 cabin section (in the Mi-2 cabin page), no complete An-2 airframe is listed",
+   "variant R unverifiable",
+   "possible bad seed: DB models it as a complete An-2R; DB description claims a separate cabin as well"
+  ],
+  "confidence": "low"
+ },
+ "28578": {
+  "url": "https://www.museoaviazione.com/portfolio-items/de-havilland-fb-mk4-venom/",
+  "serial": null,
+  "variant_site": "De Havilland FB. Mk4 Venom",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "28579": {
+  "url": "https://www.museoaviazione.com/portfolio-items/douglas-dc-3-dakota/",
+  "serial": "N242AG (civil, Clark Gable 1956-63); last flown 1986 as I-COFR",
+  "variant_site": "Douglas DC-3 'Dakota'",
+  "status": "on_display",
+  "f": "Ex-US Navy Dakota that Hollywood actor Clark Gable owned from 1956 to 1963 as N242AG; its logbooks record flights by numerous celebrities. It last flew in 1986 registered I-COFR and has been repainted in Gable-era colours.",
+  "issues": [
+   "mismatch vs DB serial: museum gives registrations N242AG and I-COFR; DB tail_number null and description says serial not published",
+   "museum calls it DC-3; DB C-47 (ex-USN, so military-built is plausible)"
+  ],
+  "confidence": "high"
+ },
+ "28580": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page in current aircraft/helicopter index, not in 'Sono stati qui' (former exhibits), not mentioned in site narrative text; could be stored, departed, or a bad seed record",
+   "no 'Fairchild Merlin' or C-119 found anywhere on the current site (index, narrative pages, posts, Rivista 39) contrary to DB description"
+  ],
+  "confidence": "medium"
+ },
+ "28581": {
+  "url": "https://www.museoaviazione.com/portfolio-items/fiat-g-91pan/",
+  "serial": "MM6249",
+  "variant_site": "Fiat G.91 PAN",
+  "status": "not_on_site",
+  "f": "Frecce Tricolori jet that flew as No. 2 with Capt. Brovedani; it survived the fatal 2 September 1981 mid-air accident at Rivolto in which Lt Col Gallus died.",
+  "issues": [
+   "status: page sits in 'Sono stati qui' (former exhibits), so probably no longer displayed; DB on_display",
+   "mismatch vs DB serial: museum gives MM6249; DB tail_number null and description says no MM serial"
+  ],
+  "confidence": "medium"
+ },
+ "28582": {
+  "url": "https://www.museoaviazione.com/museo-aviazione/",
+  "serial": null,
+  "variant_site": "Fiat G.91R (narrative mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "only mentioned in the general 'Museo dell'Aviazione' narrative ('G.91 P.A.N., R e T'); no individual page in current index; presence unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "28583": {
+  "url": "https://www.museoaviazione.com/portfolio-items/fiatg-91t-3/",
+  "serial": null,
+  "variant_site": "Fiat G.91T/3",
+  "status": "on_display",
+  "f": "Two-seat trainer formerly assigned to the SVBAA advanced jet school at Amendola, Foggia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28584": {
+  "url": "https://www.museoaviazione.com/portfolio-items/fiat-g-46-3a/",
+  "serial": "MM52805; later civil I-AEKE",
+  "variant_site": "Fiat G.46-3A",
+  "status": "on_display",
+  "f": "Served with the Scuola di Guerra Aerea at Florence from 1951 to late 1959 as MM52805, then entered the civil register as I-AEKE.",
+  "issues": [
+   "mismatch vs DB serial: museum gives MM52805 / I-AEKE; DB tail_number null"
+  ],
+  "confidence": "high"
+ },
+ "28585": {
+  "url": "https://www.museoaviazione.com/portfolio-items/fokker-dr-i/",
+  "serial": null,
+  "variant_site": "Fokker Dr.I (Replica)",
+  "status": "on_display",
+  "f": "A reproduction triplane standing as gate guardian of the museum's historic model-aircraft museum in Rimini.",
+  "issues": [
+   "replica: museum labels it a replica (DB description notes it; no replica flag in record fields)"
+  ],
+  "confidence": "high"
+ },
+ "28586": {
+  "url": "https://www.museoaviazione.com/portfolio-items/gloster-javelin-faw-mk9/",
+  "serial": "XH768",
+  "variant_site": "Gloster Javelin FAW Mk9",
+  "status": "on_display",
+  "f": "Built at Baginton as an FAW.7 and later upgraded to FAW.9, ex-XH768; it wears a markhor-head squadron badge on the fin. The museum has published a post on its restoration.",
+  "issues": [
+   "mismatch vs DB serial: museum gives ex-XH768; DB tail_number null"
+  ],
+  "confidence": "high"
+ },
+ "28587": {
+  "url": "https://www.museoaviazione.com/portfolio-items/grumman/",
+  "serial": null,
+  "variant_site": "Grumman Tracker (S2F)",
+  "status": "on_display",
+  "f": "Part of a batch of Trackers that Italy obtained from the Royal Canadian Navy in 1964.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28588": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page in current aircraft/helicopter index, not in 'Sono stati qui' (former exhibits), not mentioned in site narrative text; could be stored, departed, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "28589": {
+  "url": "https://www.museoaviazione.com/portfolio-items/let-l-410-turbolet/",
+  "serial": null,
+  "variant_site": "Let L-410 Turbolet",
+  "status": "on_display",
+  "f": "Retains the Czechoslovak rampant-lion national insignia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28590": {
+  "url": "https://www.museoaviazione.com/portfolio-items/lockheed-t-33a/",
+  "serial": null,
+  "variant_site": "Lockheed T-33A",
+  "status": "on_display",
+  "f": "Painted in the codes and insignia of the gunnery standardisation centre at Decimomannu, Sardinia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28591": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mcdonnell-f-4-phantom-ii/",
+  "serial": null,
+  "variant_site": "McDonnell F-4 Phantom II (variant not stated)",
+  "status": "on_display",
+  "f": "Flew Linebacker missions from Korat, Thailand, and wears the markings of its later Indiana ANG period at Hulman Field (113th TFS/181st TFG); it subsequently served with the 81st TFS, 52nd TFW.",
+  "issues": [
+   "variant: museum page does not state F-4C (unit history is consistent with F-4C); DB variant C unverified"
+  ],
+  "confidence": "medium"
+ },
+ "28592": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-15-uti-midget/",
+  "serial": null,
+  "variant_site": "MiG-15 UTI 'Midget'",
+  "status": "on_display",
+  "f": "Two-seat trainer that served with East German JG-8 at Marxwalde.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28593": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-17-lim-6-bis-fresco/",
+  "serial": null,
+  "variant_site": "WSK-PZL Mielec Lim-6 bis",
+  "status": "on_display",
+  "f": "A Polish-built Lim-6bis formerly with the 45th training/combat regiment at Babimost.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28594": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-19-shenyang-f-6farmer/",
+  "serial": null,
+  "variant_site": "MiG-19 (Shenyang F-6/J-6 Jia) 'Farmer'",
+  "status": "on_display",
+  "f": "A Chinese-built J-6 of the Pakistan Air Force that saw action in the 1971 war with India.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28595": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-21-mf-fishbed-j/",
+  "serial": "MG-128",
+  "variant_site": "MiG-21bis 'Fishbed-N'",
+  "status": "on_display",
+  "f": "Finnish Air Force MiG-21bis MG-128 of No. 31 Squadron.",
+  "issues": [
+   "mismatch vs DB serial: museum gives MG-128; DB tail_number null and description says not published",
+   "page URL slug still reads mig-21-mf-fishbed-j"
+  ],
+  "confidence": "high"
+ },
+ "28596": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-21-um-mongol-b/",
+  "serial": "c/n 516915011; NVA 231; later Luftwaffe '2832' as printed",
+  "variant_site": "MiG-21 UM 'Mongol-B'",
+  "status": "on_display",
+  "f": "Two-seat trainer with a blind-flying hood inside the canopy, which served as 231 with an East German fighter squadron and was briefly taken on by the unified German air force after reunification.",
+  "issues": [
+   "mismatch vs DB serial: museum gives fuselage no. 231 and c/n 516915011; DB tail_number/construction_number null"
+  ],
+  "confidence": "high"
+ },
+ "28597": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mig-23-bn-flogger-h/",
+  "serial": null,
+  "variant_site": "MiG-23 BN 'Flogger-H'",
+  "status": "on_display",
+  "f": "Wears East German markings; it served with JBG 37 at Drewitz.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28598": {
+  "url": "https://www.museoaviazione.com/portfolio-items/north-american-t-6-texan/",
+  "serial": "MM53042",
+  "variant_site": "North American T-6D 'Texan'",
+  "status": "on_display",
+  "f": "Rebuilt by the USAF to T-6D standard before delivery to Italy; painted as an aircraft of the 358a Squadriglia of the Air Force Academy at Pozzuoli.",
+  "issues": [
+   "mismatch vs DB serial: museum gives MM53042; DB null",
+   "variant: museum says T-6D; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "28599": {
+  "url": "https://www.museoaviazione.com/museo-aviazione/",
+  "serial": null,
+  "variant_site": "Piaggio P.148 (narrative mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "only mentioned in general 'Museo dell'Aviazione' narrative ('Piaggio P.148 e 166'); no page in current index; presence unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "28600": {
+  "url": "https://www.museoaviazione.com/portfolio-items/piaggio-p-166m/",
+  "serial": null,
+  "variant_site": "Piaggio P.166M",
+  "status": "on_display",
+  "f": "Painted in the codes and insignia of 303 Gruppo Autonomo Volo at Guidonia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28601": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page in current aircraft/helicopter index, not in 'Sono stati qui' (former exhibits), not mentioned in site narrative text; could be stored, departed, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "28602": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page in current aircraft/helicopter index, not in 'Sono stati qui' (former exhibits), not mentioned in site narrative text; could be stored, departed, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "28603": {
+  "url": "https://www.museoaviazione.com/portfolio-items/republic-f-84f-thunderstreak/",
+  "serial": null,
+  "variant_site": "Republic F-84F 'Thunderstreak'",
+  "status": "on_display",
+  "f": "The orange aircraft of the 5a Aerobrigata 'Getti Tonanti' display team, flown by Cdr Baschirotto; the five rings on its fin are the team emblem rather than an Olympic reference.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28604": {
+  "url": "https://www.museoaviazione.com/portfolio-items/republic-rf-84f-thunderflash/",
+  "serial": "MM27459",
+  "variant_site": "Republic RF-84F 'Thunderflash'",
+  "status": "on_display",
+  "f": "Reconnaissance jet in 3a Aerobrigata markings from Villafranca di Verona, MM27459.",
+  "issues": [
+   "mismatch vs DB serial: museum gives MM27459; DB null"
+  ],
+  "confidence": "high"
+ },
+ "28605": {
+  "url": "https://www.museoaviazione.com/portfolio-items/saiman-202/",
+  "serial": "MM52161; later civil I-FALK",
+  "variant_site": "Saiman 202/M",
+  "status": "on_display",
+  "f": "Displayed in Regia Aeronautica colours; it served with 41 Stormo as MM52161 and ended its flying career at Rimini-Miramare as I-FALK.",
+  "issues": [
+   "mismatch vs DB serial: museum gives MM52161 / I-FALK; DB null"
+  ],
+  "confidence": "high"
+ },
+ "28606": {
+  "url": "https://www.museoaviazione.com/portfolio-items/siai-marchetti-s-208/",
+  "serial": null,
+  "variant_site": "SIAI-Marchetti S.208",
+  "status": "not_on_site",
+  "f": "Formerly with 4 Stormo at Grosseto.",
+  "issues": [
+   "status: page is in 'Sono stati qui' (former exhibits), so probably no longer at Rimini; DB on_display"
+  ],
+  "confidence": "medium"
+ },
+ "28607": {
+  "url": "https://www.museoaviazione.com/portfolio-items/sukhoi-su-7-bmk-fitter-a/",
+  "serial": null,
+  "variant_site": "Sukhoi Su-7 BMK 'Fitter-A'",
+  "status": "on_display",
+  "f": "Ex-Czechoslovak Air Force aircraft bought from Aero, the firm that maintained the type in that country.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28608": {
+  "url": "https://www.museoaviazione.com/portfolio-items/sukhoi-su-17-um4-fitter-k/",
+  "serial": null,
+  "variant_site": "Sukhoi Su-17 UM4 'Fitter-K' (text describes Su-17M4)",
+  "status": "on_display",
+  "f": "Painted in the codes of the Soviet 20th fighter-bomber regiment at Gross Dölln (Templin), the first unit to get the Su-17M4 in East Germany.",
+  "issues": [
+   "variant ambiguity: page title says UM4 (two-seat) but text discusses the single-seat Su-17M4; DB UM4 unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "28609": {
+  "url": "https://www.museoaviazione.com/portfolio-items/vought-a-7e-corsair-ii/",
+  "serial": "BuNo 158830 (modex 403)",
+  "variant_site": "Vought A-7E Corsair II",
+  "status": "on_display",
+  "f": "Modex 403, BuNo 158830, flew from USS John F. Kennedy with the Sixth Fleet and carries six camel symbols for its Gulf War strike missions.",
+  "issues": [
+   "mismatch vs DB serial: museum gives BuNo 158830; DB null"
+  ],
+  "confidence": "high"
+ },
+ "28610": {
+  "url": "https://www.museoaviazione.com/portfolio-items/agusta-bell-a-b-47g2/",
+  "serial": null,
+  "variant_site": "Agusta Bell A.B. 47G2",
+  "status": "on_display",
+  "f": "Formerly with the helicopter flying school (SVE) at Frosinone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28611": {
+  "url": "https://www.museoaviazione.com/portfolio-items/agusta-bell-a-b-205/",
+  "serial": null,
+  "variant_site": "Agusta Bell A.B. 205",
+  "status": "on_display",
+  "f": "Loaned by the Italian Army staff; it came from 2 Reggimento 'Orione' at Bologna.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28612": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mil-mi-2-pzl-swidnik-hoplite/",
+  "serial": null,
+  "variant_site": "Mil Mi-2 (PZL Swidnik) 'Hoplite'",
+  "status": "on_display",
+  "f": "One of two Mi-2s at the park, in Latvian military colours and codes.",
+  "issues": [
+   "shared page: one museum page covers both Mi-2s (28612, 28613)"
+  ],
+  "confidence": "high"
+ },
+ "28613": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mil-mi-2-pzl-swidnik-hoplite/",
+  "serial": null,
+  "variant_site": "Mil Mi-2 (PZL Swidnik) 'Hoplite'",
+  "status": "on_display",
+  "f": "The second Mi-2, in Polish civil colours.",
+  "issues": [
+   "shared page: one museum page covers both Mi-2s (28612, 28613)"
+  ],
+  "confidence": "high"
+ },
+ "28614": {
+  "url": "https://www.museoaviazione.com/portfolio-items/mil-mi-9-hip-g/",
+  "serial": "W.N. 340003",
+  "variant_site": "Mil Mi-9 'Hip-G'",
+  "status": "on_display",
+  "f": "Mi-9 command/relay variant originally with KHG-3 'Ferdinand von Schill' at Cottbus, one of only eight in East German service.",
+  "issues": [
+   "mismatch vs DB serial: museum gives W.N. 340003; DB construction_number null",
+   "DB model Mi-8 with variant empty; museum designates Mi-9"
+  ],
+  "confidence": "high"
+ },
+ "28615": {
+  "url": "https://www.museoaviazione.com/portfolio-items/nardi-hughes-300/",
+  "serial": "GF-102",
+  "variant_site": "Breda Nardi NH-500 (MC per type text)",
+  "status": "on_display",
+  "f": "Guardia di Finanza helicopter coded GF-102 from the Pratica di Mare air group, displayed since April 2009.",
+  "issues": [
+   "DB tail_number null though code GF-102 is in DB aliases/description"
+  ],
+  "confidence": "high"
+ }
+}

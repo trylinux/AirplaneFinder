@@ -1,0 +1,1323 @@
+{
+ "11020": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11021": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=306",
+  "serial": null,
+  "variant_site": "Embraer AT-26 Xavante",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "ambiguous: DB has three EMB-326 Xavantes (11021 FAB 4462, 11023 FAB 4525 painted as 4462, 11024 FAB 4499) plus Impala 11022; one site page, serial not readable",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "low"
+ },
+ "11022": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11023": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11024": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11025": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11026": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=200",
+  "serial": null,
+  "variant_site": "Aerotec T-23 Uirapuru",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site title is the generic T-23; DB says A-122 prototype PP-ZTT - identity not confirmable from title",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "low"
+ },
+ "11027": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11028": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11029": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11030": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=388",
+  "serial": null,
+  "variant_site": "Bell 47J (H-13J) Ranger",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "status: DB in_storage but museum lists it in its aeronaves-em-exposicao collection pages - possible status mismatch",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11031": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=389",
+  "serial": null,
+  "variant_site": "Bell 47G-2 (H-13H) Sioux",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB has no serial; site serial not readable",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11032": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=204",
+  "serial": null,
+  "variant_site": "Bell 206A (VH-4) JetRanger",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11033": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=699",
+  "serial": null,
+  "variant_site": "Bell 205 (H-1H) Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "ambiguous: DB has two UH-1H (11033 FAB 8668, 11034 FAB 8683); one site page, serial not readable",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "low"
+ },
+ "11034": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11035": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11036": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11037": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11038": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=353",
+  "serial": null,
+  "variant_site": "Boeing-Stearman A76C3",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11039": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11040": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=206",
+  "serial": null,
+  "variant_site": "Bücker Bü 131 Jungmann",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site title gives Bu.131 without D suffix",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11041": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=370",
+  "serial": null,
+  "variant_site": "CAP-4A Paulistinha",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site title says CAP-4A, DB model CAP-4 with no variant",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11042": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11043": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11044": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11045": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11046": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11047": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11048": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11049": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11050": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11051": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=333",
+  "serial": null,
+  "variant_site": "Dassault Mirage III-EBR (F-103E)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11052": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11053": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11054": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11055": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=383",
+  "serial": null,
+  "variant_site": "de Havilland D.H.82 Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site title says D.H.82 without A suffix",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11056": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11057": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=385",
+  "serial": null,
+  "variant_site": "Douglas A-20K Havoc",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11058": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=386",
+  "serial": null,
+  "variant_site": "Douglas A-26B Invader",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "designation: site uses A-26B, DB model is B-26B (A-26B only as alias)",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11059": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=700",
+  "serial": null,
+  "variant_site": "Douglas DC-3 (C-47B) Skytrain",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "ambiguous: site has one C-47B/DC-3 page; DB has C-47B 2009 (11059), C-47B 2015 (11060) and DC-3 PP-AVJ (11061) - serial on page not readable, match by designation only",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "low"
+ },
+ "11060": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11061": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11062": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11063": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=698",
+  "serial": null,
+  "variant_site": "Embraer EMB-100 Bandeirante YC-95 IPD/PAR-6504",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11064": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11065": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=695",
+  "serial": null,
+  "variant_site": "Embraer EMB-111 Bandeirante Patrulha P-95A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site title says P-95A, DB has P-95 with no variant",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11066": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11067": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11068": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11069": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=304",
+  "serial": null,
+  "variant_site": "Embraer A-29A Super Tucano",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11070": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11071": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11072": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11073": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11074": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11075": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11076": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11077": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11078": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11079": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=313",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 44J Stieglitz",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11080": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=312",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 58 B-2 Weihe",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11081": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11082": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11083": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=316",
+  "serial": null,
+  "variant_site": "Gloster G.41K (F-8) Meteor F.Mk.8",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11084": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11085": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11086": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=690",
+  "serial": null,
+  "variant_site": "Grumman G-64 (SA-16A) Albatross",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11087": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11088": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=319",
+  "serial": null,
+  "variant_site": "Grumman G-89 (S2F-3S/S-2E/P-16E) Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11089": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11090": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11091": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11092": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11093": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11094": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11095": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11096": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=327",
+  "serial": null,
+  "variant_site": "Lockheed F-80C Shooting Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11097": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11098": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11099": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11100": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11101": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11102": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11103": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11104": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11105": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11106": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11107": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11108": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=340",
+  "serial": null,
+  "variant_site": "Neiva N-56B (L-6) Paulistinha",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11109": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11110": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11111": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11112": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11113": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11114": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11115": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11116": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11117": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11118": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11119": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11120": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11121": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11122": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11123": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11124": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11125": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11126": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11127": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11128": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11129": {
+  "url": "https://www2.fab.mil.br/musal/index.php/aeronaves-em-exposicao?view=article&catid=55&id=390",
+  "serial": null,
+  "variant_site": "Sikorsky S-61 (SH-3) Sea King",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site title gives SH-3 without D suffix",
+   "matched on page title only; serial/status not confirmable (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available)"
+  ],
+  "confidence": "medium"
+ },
+ "11130": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11131": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11132": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11133": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11134": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11135": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11136": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11137": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ },
+ "11138": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": null,
+  "f": null,
+  "issues": [
+   "UNVERIFIED, not confirmed as not_on_site: no museum page found in the partial title list (museum site unreadable: curl 403, WebFetch client_error on every page; only page titles from site-restricted WebSearch were available); museum index could not be read, so absence is not evidence"
+  ],
+  "confidence": "low"
+ }
+}

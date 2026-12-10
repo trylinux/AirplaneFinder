@@ -1,0 +1,315 @@
+{
+ "14530": {
+  "url": "https://www.cnam.org.uk/discover-the-rj85/",
+  "serial": "EI-RJN",
+  "variant_site": "Avro RJ85",
+  "status": "on_display",
+  "f": "Complete RJ85 airliner in the outdoor park; guided tours of its interior are offered on the day, alongside the Nimrod and Vulcan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14531": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "XM612",
+  "variant_site": "Avro Vulcan",
+  "status": "on_display",
+  "f": "Complete Vulcan airframe in the outdoor display area, open for interior tours on the day.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14532": {
+  "url": "https://www.cnam.org.uk/are-we-being-nosey/",
+  "serial": "XN967",
+  "variant_site": "Blackburn Buccaneer S.1",
+  "status": "on_display",
+  "f": "Buccaneer S.1 nose section shown in the indoor cockpit collection, where visitors can look inside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14533": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-OVNE",
+  "variant_site": "Cessna 401",
+  "status": "on_display",
+  "f": "Complete Cessna 401 light twin exhibited outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14534": {
+  "url": "https://www.cnam.org.uk/lifting-the-lid-on-the-mystere/",
+  "serial": "121",
+  "variant_site": "Dassault Mystere (no sub-variant given)",
+  "status": "on_display",
+  "f": "Complete Mystere displayed outdoors; volunteers have been carrying out restoration work on its cockpit.",
+  "issues": [
+   "museum gives no sub-variant (DB: IVA) - not a conflict"
+  ],
+  "confidence": "high"
+ },
+ "14535": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "WH984",
+  "variant_site": "English Electric Canberra B.15",
+  "status": "on_display",
+  "f": "Canberra B.15 cockpit section exhibited outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14536": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "WJ633",
+  "variant_site": "English Electric Canberra T.17",
+  "status": "elsewhere",
+  "f": "Canberra T.17 cockpit section normally shown outdoors, currently away from the museum.",
+  "issues": [
+   "mismatch vs DB: status - museum list marks it 'temporarily off-site' (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "14537": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "53-686 / 53-700",
+  "variant_site": "English Electric Lightning F.53",
+  "status": "on_display",
+  "f": "Complete ex-Saudi Lightning F.53 in the outdoor park.",
+  "issues": [
+   "serial: museum quotes Saudi serials '53-686 / 53-700' and does not use ZF592 (DB tail ZF592, alias 53-686); consistent with DB, no change needed beyond noting 53-700 as alias"
+  ],
+  "confidence": "high"
+ },
+ "14538": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-BTAZ",
+  "variant_site": "Evans VP-2",
+  "status": "elsewhere",
+  "f": "Homebuilt VP-2 normally displayed indoors, currently away from the museum.",
+  "issues": [
+   "mismatch vs DB: status - museum list marks it 'temporarily off-site' (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "14539": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-BCDN",
+  "variant_site": "Fokker F27-200",
+  "status": "on_display",
+  "f": "Friendship 200 shown outdoors as a fuselage only rather than a complete airframe.",
+  "issues": [
+   "DB description omits that it is a fuselage only (museum list: 'Fuselage')"
+  ],
+  "confidence": "high"
+ },
+ "14540": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-BHMY",
+  "variant_site": "Fokker F27-600P",
+  "status": "on_display",
+  "f": "Complete F27-600P Friendship in the outdoor park.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14541": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "WK654",
+  "variant_site": "Gloster Meteor F.8",
+  "status": "on_display",
+  "f": "Complete Meteor F.8 exhibited outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14542": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "WM267",
+  "variant_site": "Gloster Meteor NF.11",
+  "status": "on_display",
+  "f": "Meteor NF.11 night-fighter cockpit section displayed outdoors.",
+  "issues": [
+   "museum credits manufacturer as Gloster; DB uses Armstrong Whitworth (actual NF.11 builder) - acceptable, no change"
+  ],
+  "confidence": "high"
+ },
+ "14543": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-ASKK",
+  "variant_site": "Handley Page Herald",
+  "status": "on_display",
+  "f": "Complete Dart Herald airliner exhibited outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14544": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not on museum's on-display aircraft list (PDF covers only items currently on display; restoration/stored items such as Wessex XM300 are omitted) and no other site mention"
+  ],
+  "confidence": "low"
+ },
+ "14545": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "E-409 (XE683)",
+  "variant_site": "Hawker Hunter Mk.51",
+  "status": "on_display",
+  "f": "Complete ex-Danish Hunter F.51 in the outdoor park, carrying the RAF identity XE683.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14546": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "XE612",
+  "variant_site": "Hawker Hunter F.6A",
+  "status": "on_display",
+  "f": "Hunter F.6A cockpit section displayed indoors.",
+  "issues": [
+   "mismatch vs DB: serial - museum confirms XE612 (DB tail blank, 'unconfirmed'); set tail XE612",
+   "mismatch vs DB: variant - museum gives F.6A (DB variant blank)"
+  ],
+  "confidence": "high"
+ },
+ "14547": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "XV255",
+  "variant_site": "Hawker Siddeley Nimrod MR.2",
+  "status": "on_display",
+  "f": "Complete Nimrod MR.2 outdoors, with interior tours offered on the day.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14548": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "51-6718",
+  "variant_site": "Lockheed T-33",
+  "status": "on_display",
+  "f": "Complete ex-USAF T-33 exhibited outdoors.",
+  "issues": [
+   "museum gives no sub-variant (DB: T-33A) - not a conflict"
+  ],
+  "confidence": "high"
+ },
+ "14549": {
+  "url": "https://www.cnam.org.uk/are-we-being-nosey/",
+  "serial": "XV426",
+  "variant_site": "McDonnell Douglas Phantom FGR.2",
+  "status": "on_display",
+  "f": "Phantom FGR.2 nose section in the indoor cockpit collection, open for visitors to look inside.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14550": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "G-ASAT",
+  "variant_site": "Socata Rallye MS.880B",
+  "status": "on_display",
+  "f": "Complete Rallye light aircraft displayed outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14551": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "XX109",
+  "variant_site": "Sepecat Jaguar (no mark given)",
+  "status": "on_display",
+  "f": "Complete Jaguar airframe in the outdoor park.",
+  "issues": [
+   "museum gives no mark (DB: GR.1) - not a conflict"
+  ],
+  "confidence": "high"
+ },
+ "14552": {
+  "url": "https://www.cnam.org.uk/are-we-being-nosey/",
+  "serial": "XX830",
+  "variant_site": "Sepecat Jaguar T.2A",
+  "status": "on_display",
+  "f": "Two-seat Jaguar T.2A nose section in the indoor cockpit collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14553": {
+  "url": "https://www.cnam.org.uk/Files/CNAM-Aircraft.pdf",
+  "serial": "XZ375",
+  "variant_site": "Sepecat Jaguar GR.1A",
+  "status": "on_display",
+  "f": "Jaguar GR.1A cockpit section displayed indoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14554": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Oct 2026 aircraft/cockpit list and no site mention; no serial in DB - possible bad seed record or removed exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "14555": {
+  "url": "https://www.cnam.org.uk/whirlwind-on-the-move/",
+  "serial": "XP355",
+  "variant_site": "Westland Whirlwind HAR.10",
+  "status": "on_display",
+  "f": "Whirlwind HAR.10 helicopter in the outdoor park; volunteers relocated it within the compound for a winter of restoration work.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14556": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Piper PA-23 Aztec G-AYMO absent from the Oct 2026 list and site search",
+   "possible mismatch: the only Piper light twin the museum lists is PA-30 Twin Comanche N30NW (added to missing); check whether G-AYMO left the collection or the DB record is mis-identified"
+  ],
+  "confidence": "medium"
+ },
+ "14557": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Vampire T.11 XD434 pod absent from the Oct 2026 list and site search (may be stored or gone)"
+  ],
+  "confidence": "medium"
+ },
+ "14558": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not on museum's on-display aircraft list (PDF covers only items currently on display; restoration/stored items such as Wessex XM300 are omitted) and no other site mention"
+  ],
+  "confidence": "low"
+ },
+ "14559": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not on museum's on-display aircraft list (PDF covers only items currently on display; restoration/stored items such as Wessex XM300 are omitted) and no other site mention"
+  ],
+  "confidence": "low"
+ },
+ "14560": {
+  "url": "https://www.cnam.org.uk/new-arrival/",
+  "serial": "XM300",
+  "variant_site": "Westland Wessex HAS.1",
+  "status": "under_restoration",
+  "f": "The fifth Wessex built and the oldest surviving first-model example; it reached the museum in May 2026 from Amgueddfa Cymru storage after 24 years and is undergoing conservation before restoration for display.",
+  "issues": [
+   "mismatch vs DB: status - museum says it is in conservation/restoration on arrival, not on display (absent from Oct 2026 on-display list); DB description 'displayed outdoors' should be revised"
+  ],
+  "confidence": "high"
+ }
+}

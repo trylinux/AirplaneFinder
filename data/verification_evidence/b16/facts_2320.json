@@ -1,0 +1,150 @@
+{
+ "18708": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18709": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18710": {
+  "url": "https://www.ddaywingsmuseum.com/tarifs",
+  "serial": null,
+  "variant_site": "Mirage 5 (also written Mirage V)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not state sub-variant (5BR) or code BR-08"
+  ],
+  "confidence": "medium"
+ },
+ "18711": {
+  "url": "https://www.ddaywingsmuseum.com/tarifs",
+  "serial": null,
+  "variant_site": "C-47 Dakota",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched by designation only: site names a single boardable 'C-47 Dakota' (also used for its VR cockpit experience) without serial; assigned to the complete airframe rather than cockpit section 18712",
+   "serial 43-49297 / N514AC not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "18712": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)",
+   "possible duplicate of 18711 (second C-47B at same museum, cockpit section marked N2-123); site mentions only one C-47"
+  ],
+  "confidence": "low"
+ },
+ "18713": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18714": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)",
+   "possible duplicate of 18713 (second Typhoon Mk IB, cockpit section only); DB description asserts they are distinct"
+  ],
+  "confidence": "low"
+ },
+ "18715": {
+  "url": "https://www.ddaywingsmuseum.com/tarifs",
+  "serial": null,
+  "variant_site": "Messerschmitt Me 208",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum labels it Messerschmitt Me 208 rather than Nord 1101 Noralpha; same airframe family, DB keeps Nord designation (aliases cover Me 208)",
+   "tail_number '87' vs F-BEEV/code BE not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "18716": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18717": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18718": {
+  "url": "https://www.ddaywingsmuseum.com/tarifs",
+  "serial": null,
+  "variant_site": "Spitfire",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: DB description calls it a full-size replica but is_replica=false; museum page does not say whether it is a replica (it does flag the Fw 190 as a replica)",
+   "mark (IX) and EN398 JE-J markings not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "18719": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "18720": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; museum site publishes only a boarding-price list naming a few aircraft)"
+  ],
+  "confidence": "low"
+ }
+}

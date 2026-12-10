@@ -1,0 +1,118 @@
+{
+ "21843": {
+  "url": "https://ehham.org.au/the-collection/#F111C",
+  "serial": "A8-147",
+  "variant_site": "General Dynamics F-111C",
+  "status": "on_display",
+  "f": "An ex-RAAF strike aircraft that has been with the museum since 2013. It flew with the RAAF from 1973 to 2010 and spent much of that time working over the nearby South Evans Head bombing range.",
+  "issues": [
+   "mismatch vs DB: variant - museum identifies it as an F-111C (nav label 'F111 C 8-147'); DB has F-111G. A8-147 falls in the RAAF F-111C serial block (A8-125..148), F-111Gs were A8-264..281, so DB variant G is wrong"
+  ],
+  "confidence": "high"
+ },
+ "21844": {
+  "url": "https://ehham.org.au/the-collection/#canberra",
+  "serial": null,
+  "variant_site": "English Electric Canberra (no mark given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: no serial, mark or 'cockpit section' noted; DB serial WJ678 and B.2 cockpit identity unverified against museum site"
+  ],
+  "confidence": "medium"
+ },
+ "21845": {
+  "url": "https://ehham.org.au/the-collection/#kiowa",
+  "serial": "A17-018",
+  "variant_site": "Bell OH-58 Kiowa",
+  "status": "on_display",
+  "f": "Army Kiowa A17-018 entered Australian Defence Force service in 1973 and was flown for many years before retirement. The museum obtained it in August 2017.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21846": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: AP-3C Orion A9-752 absent from the collection page and from site search; collection page appears to be the full exhibit list. May still be on site under restoration or not yet added to the website"
+  ],
+  "confidence": "medium"
+ },
+ "21847": {
+  "url": "https://ehham.org.au/the-collection/#caribou",
+  "serial": null,
+  "variant_site": "de Havilland Canada DHC-4 Caribou",
+  "status": "on_display",
+  "f": "An ex-RAAF Caribou that remained in service for around 45 years, well past its planned life. No serial is published by the museum.",
+  "issues": [
+   "no serial published by museum"
+  ],
+  "confidence": "high"
+ },
+ "21848": {
+  "url": "https://ehham.org.au/the-collection/#MiG",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-15 (described as trainer-capable, one or two crew)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial or variant published; museum text describes trainer role, so may be a MiG-15UTI or licence-built JJ-2/Lim variant - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "21849": {
+  "url": "https://ehham.org.au/the-collection/#anson",
+  "serial": "MG422",
+  "variant_site": "Avro Anson Mk I",
+  "status": "on_display",
+  "f": "Ex-RAF/RAAF Anson MG422, which trained pilots at Mallala and flew sea patrols with No.67 Squadron before being sold off in 1953 and left in a Victorian paddock. The museum bought the remains in 2017 and put it on display in 2018, with conservation work to follow.",
+  "issues": [
+   "mismatch vs DB: serial missing - museum's 'More about this aircraft' link (Aviation Museums National Network page, amnn.com.au) gives MG422, Mk I",
+   "status: DB under_restoration; museum/AMNN say placed on display May 2018 pending preservation/conservation - either status defensible"
+  ],
+  "confidence": "high"
+ },
+ "21850": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: GAF Nomad N22 absent from the collection page and site search; collection page appears to be the full exhibit list. Could be stored, loaned or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "21851": {
+  "url": "https://ehham.org.au/the-collection/",
+  "serial": "VH-IUU",
+  "variant_site": "Schleicher K7 (Ka 7) two-seat sailplane",
+  "status": "on_display",
+  "f": "A 1950s German-built two-seater that first flew with the Bottrop club until 1978, then came to Australia as VH-IUU and served Leeton and later Casino gliding clubs until 2002, logging about 3,643 hours. Peter Hinson donated it to the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21852": {
+  "url": "https://ehham.org.au/the-collection/",
+  "serial": "19-4353",
+  "variant_site": "Australian Lightwing SP2000TW",
+  "status": "on_display",
+  "f": "The prototype SP2000, built by Lightwing at Ballina and first flown in 2005 as 19-4353. It began with a Rotax engine and later served as an engine test bed, including a turbocharged Subaru, before the founder's family donated it in 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21853": {
+  "url": "https://ehham.org.au/the-collection/",
+  "serial": null,
+  "variant_site": "Drifter ultralight",
+  "status": "on_display",
+  "f": "A tail-dragger Drifter ultralight with tube-frame and wire-braced construction, donated to the museum by Geoff Johns. No registration is published.",
+  "issues": [
+   "no registration published by museum"
+  ],
+  "confidence": "high"
+ }
+}

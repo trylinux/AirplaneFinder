@@ -1,0 +1,86 @@
+{
+ "6937": {
+  "url": "https://houstonwing.org/at-6-texan/",
+  "serial": null,
+  "variant_site": "North American AT-6A Texan",
+  "status": "on_display",
+  "f": "The wing's Texan is an AT-6A nicknamed \"Ace\", painted with the 'Ace in the Hole' badge of the USAF 111th Fighter Squadron. It is one of the CAF aircraft assigned to and flown by the Houston Wing at West Houston Airport.",
+  "issues": [
+   "mismatch vs DB: variant (site says AT-6A; DB variant empty)",
+   "serial: neither houstonwing.org nor CAF HQ page commemorativeairforce.org/aircraft/80 gives a registration; DB note about deregistered N97907 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "6935": {
+  "url": "https://houstonwing.org/bt-13-valiant/",
+  "serial": null,
+  "variant_site": "Consolidated Vultee BT-13A Valiant",
+  "status": "on_display",
+  "f": "This BT-13A sat for about three decades as a rooftop attraction on a welding shop in Utah before it was recovered and restored to flying condition. Unlike a stock BT-13A, it is fitted with a variable-pitch propeller.",
+  "issues": [
+   "serial: site and CAF HQ page (aircraft/42) give no registration; DB N27003 / c/n 5017 unverified",
+   "manufacturer naming: site says Consolidated Vultee (DB Vultee) - same firm, minor"
+  ],
+  "confidence": "medium"
+ },
+ "6936": {
+  "url": "https://houstonwing.org/c-60-lodestar/",
+  "serial": null,
+  "variant_site": "Lockheed C-60A Lodestar",
+  "status": "on_display",
+  "f": "Goodtime Gal is a 1943-built C-60A that the Houston Wing bought and donated to the CAF, which assigned it back to the wing. It is set up as a paratroop transport with jump lights and a static-line cable.",
+  "issues": [
+   "serial: not given by site or CAF HQ page (aircraft/159)"
+  ],
+  "confidence": "high"
+ },
+ "6940": {
+  "url": "https://houstonwing.org/l-17-navion/",
+  "serial": null,
+  "variant_site": "North American L-17 Navion",
+  "status": "under_restoration",
+  "f": "The wing's L-17 Navion is undergoing a complete restoration in its hangar at West Houston Airport, with volunteers invited to help. It is the unit's Korean War-era aircraft and was bought by the wing and donated to the CAF.",
+  "issues": [
+   "mismatch vs DB: manufacturer (site says North American L-17; DB Ryan; CAF HQ lists 'Ryan - North American Aviation') - L-17A was NAA-built, L-17B/C Ryan; variant not stated",
+   "serial: not given by site or CAF HQ page (aircraft/120)"
+  ],
+  "confidence": "medium"
+ },
+ "6941": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: houstonwing.org/aircraft and CAF HQ unit page both say the wing has six assigned aircraft (C-60A, AT-6, BT-13, N3N, PT-19A, L-17); no L-39 anywhere",
+   "museum page says five WWII aircraft plus one Korean War era (the Navion) - no jet; possible bad seed record or unassigned static fuselage",
+   "no evidence of reassignment to another CAF unit, so not 'elsewhere'"
+  ],
+  "confidence": "medium"
+ },
+ "6938": {
+  "url": "https://houstonwing.org/n3n-canary/",
+  "serial": null,
+  "variant_site": "Naval Aircraft Factory N3N-3",
+  "status": "on_display",
+  "f": "The wing's N3N-3 was its first CAF assignment in 1982, arriving by truck as a project assembled from two separate airframes; it flew again after an eight-year rebuild. It now runs on a 300 hp Lycoming R-680 radial rather than the original Wright-type engine.",
+  "issues": [
+   "mismatch vs DB: variant (site says N3N-3; DB variant empty)",
+   "serial: not given by site or CAF HQ page (aircraft/84)"
+  ],
+  "confidence": "medium"
+ },
+ "6939": {
+  "url": "https://houstonwing.org/pt-19-cornell/",
+  "serial": null,
+  "variant_site": "Fairchild PT-19A Cornell",
+  "status": "on_display",
+  "f": "The Houston Wing's PT-19A is one of the six CAF aircraft assigned to the unit; it was bought by the wing and donated to the CAF in recent years.",
+  "issues": [
+   "serial: not given by site or CAF HQ page (aircraft/60)",
+   "type page is mostly generic"
+  ],
+  "confidence": "medium"
+ }
+}

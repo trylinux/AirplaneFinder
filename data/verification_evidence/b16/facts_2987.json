@@ -1,0 +1,143 @@
+{
+ "22870": {
+  "url": "https://www.flygmuseetf21.se/mustang.htm",
+  "serial": "26084",
+  "variant_site": "S 26 Mustang (reconnaissance conversion of J 26 / P-51D)",
+  "status": "on_display",
+  "f": "Built in January 1945 and used in France before coming to Sweden in 1947; converted to the S 26 camera-equipped reconnaissance version in 1952 and assigned to F 21, then written off after a crash in the Jokkmokk area. The wreck was recovered in 1998-99 and rebuilt over roughly nine years by Per Lundberg in Vännäs, returning to F 21 in 2014 and placed in the new Lundbergshallen in 2016. It is described as the only surviving Swedish S 26.",
+  "issues": [
+   "mismatch vs DB: variant — museum designates it S 26 (recon), DB model/full_designation is J 26",
+   "museum's own pages disagree on the crash (mustang.htm: 1952-10-08 west of Jokkmokk; English QR sheet: 1954 near Nausta)",
+   "construction_number 122-31971 not shown by museum (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "22871": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum's complete aircraft list has only one S 29 C (29937); 29929 described in DB as F 21 base gate guard, not a museum exhibit",
+   "possible duplicate/out-of-scope record — verify against Flygvapnet base gate guard sources"
+  ],
+  "confidence": "medium"
+ },
+ "22872": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "29937",
+  "variant_site": "Saab S 29 C Tunnan",
+  "status": "on_display",
+  "f": "Photo-reconnaissance Tunnan of the type F 21 flew from 1954 to 1967, now displayed indoors in Lundbergshallen. The museum reports it was recently repainted and refurbished.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22873": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "32529",
+  "variant_site": "Saab J 32 B Lansen",
+  "status": "on_display",
+  "f": "All-weather fighter Lansen of the type F 21 operated from 1961 to 1969, displayed outdoors in front of the museum.",
+  "issues": [
+   "mismatch vs DB: variant — museum lists 32529 as J 32 B (all its pages and QR sheet); DB has J 32E"
+  ],
+  "confidence": "high"
+ },
+ "22874": {
+  "url": "https://www.flygmuseetf21.se/utstallning.htm",
+  "serial": null,
+  "variant_site": "Saab S 35 Draken cockpit section (no variant given)",
+  "status": "on_display",
+  "f": "A Draken cockpit with the forward part of the wing roots is set up inside the museum building so visitors can sit at the controls.",
+  "issues": [
+   "serial not given by museum — match to 35937 is by description (forward fuselage) only",
+   "museum also mentions a separate S 35 Draken it maintains at Luleå Airport (no serial given); confirm which airframe 35937 is"
+  ],
+  "confidence": "low"
+ },
+ "22875": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "35952",
+  "variant_site": "Saab S 35 E Draken",
+  "status": "on_display",
+  "f": "Reconnaissance Draken of the type F 21 used from 1966 to 1979, displayed outdoors in front of the museum.",
+  "issues": [
+   "'converted from J 35D 35290' and Flygvapenmuseum loan not stated by museum (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "22876": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "37362",
+  "variant_site": "Saab JA 37 Viggen (sub-variant not stated)",
+  "status": "on_display",
+  "f": "Fighter Viggen of the type F 21 flew from 1983 until 2005, displayed outdoors in front of the museum.",
+  "issues": [
+   "museum gives only 'JA 37'; DB variant C (JA 37C) not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "22877": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "37817",
+  "variant_site": "Saab SK 37 E Viggen",
+  "status": "on_display",
+  "f": "Two-seat Viggen rebuilt as an electronic-warfare/jamming trainer, the role it filled at F 21 from 2003 to 2006; displayed outdoors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22878": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "37977",
+  "variant_site": "Saab SF 37 Viggen",
+  "status": "on_display",
+  "f": "Photo-reconnaissance Viggen of the type F 21 flew from 1979 to 2005, displayed outdoors in front of the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22879": {
+  "url": "https://www.flygmuseetf21.se/flygplan.htm",
+  "serial": "60004",
+  "variant_site": "Saab SK 60 C",
+  "status": "on_display",
+  "f": "SK 60 C with the lengthened camera nose, representing the light-attack/reconnaissance role F 21 flew with the type from 1973 to 1982; shown indoors in Lundbergshallen.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22880": {
+  "url": "https://www.flygmuseetf21.se/helikopter.htm",
+  "serial": "03426 (museum: individnr 426, codes U 93 / U 86, later 96 at F 10)",
+  "variant_site": "Hkp 3 B (Agusta-Bell 204 B)",
+  "status": "on_display",
+  "f": "Served the F 21 rescue role from summer 1963 to summer 1993, carrying codes 93 and then 86, and later 96 at F 10. Missions included mountain rescue and dropping water on forest fires using an underslung bucket. Displayed outside the museum in summer only.",
+  "issues": [
+   "seasonal: outdoors in summer only"
+  ],
+  "confidence": "high"
+ },
+ "22881": {
+  "url": "https://www.flygmuseetf21.se/helikopter.htm",
+  "serial": null,
+  "variant_site": "Hkp 4 (Boeing Vertol 107), sub-variant not stated",
+  "status": "on_display",
+  "f": "Search-and-rescue helicopter of the type F 21 used from autumn 1966 to 1988; shown outside the museum during summer.",
+  "issues": [
+   "serial 04451 and c/n 401 not given by museum — match by type only (only Hkp 4 on site)",
+   "seasonal: outdoors in summer only"
+  ],
+  "confidence": "medium"
+ },
+ "22882": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Hkp 10 / Super Puma anywhere on the museum's aircraft, helicopter or exhibition pages",
+   "possible bad seed record or loan elsewhere"
+  ],
+  "confidence": "medium"
+ }
+}

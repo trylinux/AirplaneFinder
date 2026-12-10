@@ -1,0 +1,113 @@
+{
+ "29156": {
+  "url": "https://www.mod.go.jp/gsdf/eae/eadep/pr.html",
+  "serial": null,
+  "variant_site": "OH-6",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "official PR page lists an OH-6 in the outdoor display area (type only, no serial or variant); serial 31311 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29157": {
+  "url": "https://www.mod.go.jp/gsdf/eae/eadep/pr.html",
+  "serial": null,
+  "variant_site": "UH-1H (site)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - official outdoor display list names a UH-1H, not a UH-1J; page may predate the 2026 swap described in DB; serial 41865 not confirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "29158": {
+  "url": "https://www.mod.go.jp/gsdf/eae/eadep/pr.html",
+  "serial": null,
+  "variant_site": "V-107",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "official PR page lists a V-107 in the outdoor display area (type only, no serial or variant); serial 51815 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29159": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "instructional airframe; not mentioned on official pages"
+  ],
+  "confidence": "low"
+ },
+ "29160": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29161": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29162": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29163": {
+  "url": "https://www.mod.go.jp/gsdf/eae/eadep/pr.html",
+  "serial": null,
+  "variant_site": "UH-1H",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status - official PR page still lists a UH-1H as an outdoor display item, while DB says it was replaced by UH-1J 41865 in 2025-26; official page likely stale; serial 41685 not confirmed. Keep DB status pending fresh evidence"
+  ],
+  "confidence": "low"
+ },
+ "29164": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29165": {
+  "url": "https://www.mod.go.jp/asdf/kasumigaura/kichishoukai/index.html",
+  "serial": null,
+  "variant_site": "Nike (monument; variant not stated)",
+  "status": "on_display",
+  "f": "A Nike missile monument was set up at the co-located JASDF Kasumigaura sub-base in 1992; the base fielded Nike Ajax from the 1960s.",
+  "issues": [
+   "source is the JASDF Kasumigaura sub-base page, not the GSDF camp; Nike-J designation and 'warhead section' description not confirmed"
+  ],
+  "confidence": "medium"
+ }
+}

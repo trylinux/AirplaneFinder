@@ -1,0 +1,106 @@
+{
+ "6925": {
+  "url": "https://www.centraltexaswing.org/north-american-at-6",
+  "serial": null,
+  "variant_site": "North American AT-6A Texan",
+  "status": "on_display",
+  "f": "An AT-6A advanced trainer counted among the seven CAF aircraft the Central Texas Wing maintains at San Marcos, and offered for living-history rides.",
+  "issues": [
+   "mismatch vs DB: variant (site says AT-6A; DB variant null)",
+   "DB description calls it a privately owned member aircraft, but the wing lists it as one of its seven CAF-assigned aircraft",
+   "DB aircraft_name 'Red Tail' not used by museum",
+   "serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "6919": {
+  "url": "https://www.centraltexaswing.org/north-american-b-25",
+  "serial": null,
+  "variant_site": "North American B-25J Mitchell 'Yellow Rose'",
+  "status": "on_display",
+  "f": "Yellow Rose was donated in 1981 and brought back to wartime flying condition after a four-year volunteer restoration; the Central Texas Wing operates it and sells rides in it.",
+  "issues": [
+   "serial not published by museum; DB 43-27868 unverified against museum site",
+   "DB says restoration completed in 1981; museum says donated in 1981 followed by a four-year restoration (completion ~1985)"
+  ],
+  "confidence": "medium"
+ },
+ "6921": {
+  "url": "https://www.centraltexaswing.org/vultee-bt-13",
+  "serial": null,
+  "variant_site": "Vultee BT-13 Valiant",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "museum lists the BT-13 among its seven CAF aircraft but does not state its condition; DB under_restoration status not confirmed",
+   "DB aircraft_name 'Slow Poke' not used by museum",
+   "serial not published by museum"
+  ],
+  "confidence": "low"
+ },
+ "6924": {
+  "url": "https://www.centraltexaswing.org/beech-c45",
+  "serial": null,
+  "variant_site": "Beech C-45 Expeditor 'Lone Star Lady'",
+  "status": "on_display",
+  "f": "Lone Star Lady is the wing's C-45 Expeditor, presented as one of the seven CAF aircraft at San Marcos and available for ride flights and event appearances.",
+  "issues": [
+   "DB description says privately owned by a member rather than CAF-assigned; museum lists it as one of its seven CAF aircraft",
+   "variant not given by museum",
+   "serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "6918": {
+  "url": "https://thatsallbrother.org/",
+  "serial": null,
+  "variant_site": "Douglas C-47 Skytrain 'That's All, Brother'",
+  "status": "on_display",
+  "f": "This C-47 flew at the head of the main D-Day airborne formation and later served in Dragoon, Market Garden, Repulse and Varsity. After decades of civil use it was found in a Wisconsin boneyard awaiting scrapping, acquired by the CAF and restored to its 1944 D-Day appearance, returning to Normandy in 2019 and 2024.",
+  "issues": [
+   "serial not published by museum; DB 42-92847 unverified against museum site",
+   "museum's own pages say a Wisconsin boneyard/scrapping, not Basler turboprop conversion by name (DB claim unconfirmed, not contradicted)",
+   "variant (C-47A) not stated by museum",
+   "DB operations list omits Operation Dragoon, which the museum includes"
+  ],
+  "confidence": "medium"
+ },
+ "6920": {
+  "url": "https://www.centraltexaswing.org/bell-p39",
+  "serial": null,
+  "variant_site": "Bell P-39Q Airacobra 'Miss Connie'",
+  "status": "on_display",
+  "f": "Miss Connie spent the war stateside, made a forced landing at Hobbs, New Mexico in 1945 on its way to scrap, and was then displayed at a school in Lincoln, New Mexico. Donated to the CAF in 1962, it flew again in 1974 and was assigned to the Central Texas Wing; it currently wears Bud Anderson's 'Old Crow' scheme, applied for his 100th birthday in 2022.",
+  "issues": [
+   "serial not published by museum; DB 42-19597 unverified against museum site",
+   "museum says one of three P-39s still flying, contradicting DB's 'only regularly flying P-39 in the world'",
+   "currently painted as 'Old Crow' (not noted in DB)"
+  ],
+  "confidence": "medium"
+ },
+ "6923": {
+  "url": null,
+  "serial": "43-11719 (per Vintage Aviation News, secondary)",
+  "variant_site": null,
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "not listed by museum: wing's complete list of seven CAF aircraft omits the P-63",
+   "secondary source (Vintage Aviation News) places the CAF P-63F 43-11719 with the P-63 Sponsor Group in the Houston area, flying again since April 2016 -- i.e. assigned to another CAF unit",
+   "DB under_restoration status outdated"
+  ],
+  "confidence": "medium"
+ },
+ "6922": {
+  "url": "https://www.centraltexaswing.org/cessna-u3",
+  "serial": null,
+  "variant_site": "Cessna U-3A Administrator (310A)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page is type-generic; serial not published by museum",
+   "DB aircraft_name 'Blue Canoe' is the type nickname, not an airframe name"
+  ],
+  "confidence": "medium"
+ }
+}

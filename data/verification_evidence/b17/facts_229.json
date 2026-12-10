@@ -1,0 +1,136 @@
+{
+ "7554": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": "NX21962",
+  "variant_site": "Spartan Executive Model 12",
+  "status": "on_display",
+  "f": "The one-off postwar prototype NX21962, begun in 1945 and first flown on 26 May 1946, was the final aircraft Spartan ever completed. It flew in company service until 1959, was later returned to airworthy condition under private owners, and came back to Tulsa in 2012.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7555": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "This Tomcat reached the museum through the efforts of Eric Benson and Senator James Inhofe and is finished in VF-41 Black Aces colours. Its nose lists Oklahoman Tomcat pilots and crew, with gold stars marking those lost in combat or training.",
+  "issues": [
+   "serial 161598 and AJ-101 modex not published by museum (unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "7556": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "American Airlines MD-80",
+  "status": "on_display",
+  "f": "The ex-American Airlines jet houses the museum's MD-80 Theater; while the theater is being renovated visitors can still walk the cabin, sit in first class and look into the cockpit. It may close in extreme heat or cold.",
+  "issues": [
+   "registration N290AA and MD-82 sub-variant not published by museum (unverified)",
+   "site notes MD-80 Theater currently under renovation (still open to visitors)"
+  ],
+  "confidence": "medium"
+ },
+ "7557": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Rockwell Ranger 2000",
+  "status": "on_display",
+  "f": "Built in Germany with MBB for Rockwell's JPATS trainer bid, this Ranger lost the competition and ended up at the museum, where visitors can climb into its cockpit.",
+  "issues": [
+   "registration N204NA not published by museum (unverified)",
+   "museum names partner as Messerschmitt-Bolkow-Blohm; DB description says Deutsche Aerospace (MBB became part of DASA - minor)"
+  ],
+  "confidence": "medium"
+ },
+ "7558": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": "BuNo 3691",
+  "variant_site": "Spartan NP-1",
+  "status": "on_display",
+  "f": "Bureau Number 3691 was finished in Tulsa on 17 November 1941 and served at several Navy training stations until leaving service in 1943. It was rebuilt from parts of multiple airframes, flew again in 1987, and is billed as the only restored NP-1 on public display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7559": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Spartan C2-60",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "listed by name only (no text); registration NC11908, c/n J-15, loan from Spartan College and ceiling-hung display not confirmed on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "7560": {
+  "url": "https://www.tulsamuseum.org/operation-warthog/",
+  "serial": null,
+  "variant_site": "Fairchild Republic A-10 Thunderbolt II",
+  "status": "on_display",
+  "f": "Acquired in 2026 through the museum's Operation Warthog drive, this A-10 is installed as a permanent static exhibit on the museum grounds and was formally dedicated at a ribbon-cutting on 16 May 2026. The museum plans to restore and repaint it.",
+  "issues": [
+   "mismatch vs DB: status (museum lists it in the aircraft collection and says it is displayed on the grounds; restoration/repaint planned) - DB under_restoration",
+   "mismatch vs DB: dedication date - museum event page gives 16 May 2026, DB description says 16 April 2026",
+   "serial 78-0591 and Desert Storm history not published by museum (unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "7561": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Bell UH-1 Iroquois 'Huey'",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type-generic; sub-variant and serial not published"
+  ],
+  "confidence": "medium"
+ },
+ "7562": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Gulfstream II HALO-II",
+  "status": "on_display",
+  "f": "HALO-II is a Gulfstream II business jet converted to carry specialised equipment for long high-altitude research, sensor and communications test work, shown at the museum as an example of behind-the-scenes test aircraft.",
+  "issues": [
+   "registration not published; Aeromet association in DB description not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "7563": {
+  "url": "https://www.tulsamuseum.org/aircraft-collection/",
+  "serial": null,
+  "variant_site": "Sabreliner (Bob Hoover's)",
+  "status": "on_display",
+  "f": "This Sabreliner was used by Bob Hoover for air show and demonstration flying.",
+  "issues": [
+   "series/registration not published; loan status in DB description not stated on museum site"
+  ],
+  "confidence": "high"
+ },
+ "7564": {
+  "url": "https://www.tulsamuseum.org/ladyliberty/",
+  "serial": null,
+  "variant_site": "Douglas A-26 Invader 'Lady Liberty'",
+  "status": "in_storage",
+  "f": "Lady Liberty, the 130th Invader built, was accepted at Long Beach in August 1944 and flew combat with the 9th Air Force's 410th Bomb Group from early 1945. Damaged beyond return to flight, it is now permanently grounded and the subject of a museum fundraising campaign to restore it for public display.",
+  "issues": [
+   "not on aircraft-collection page; appears on New Aircraft Coming Soon page - not yet on public display",
+   "museum does not publish 41-39230/N9682C or the A-26B sub-variant (page discusses A-26B/C generically); Ponca City accident and AA hangar details not on museum site",
+   "museum ladyliberty page says extensive restoration ahead - status could alternatively be under_restoration"
+  ],
+  "confidence": "medium"
+ },
+ "7565": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from aircraft-collection page and all other museum pages fetched); may be stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ }
+}

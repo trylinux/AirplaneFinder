@@ -1,0 +1,638 @@
+{
+ "17393": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17394": {
+  "url": null,
+  "serial": "OK-LGL (civil reg)",
+  "variant_site": "Aero L-60 Brigadyr",
+  "status": "on_display",
+  "f": "Czechoslovak-registered Brigadyr OK-LGL, photographed at the museum in 2009 and 2011. Its Werknummer is quoted inconsistently as 150611 or 150401.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "c/n conflict: 150611 (flugzeuginfo) vs 150401 (airhistory, 2011 photo); DB has no c/n",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17395": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17396": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17397": {
+  "url": null,
+  "serial": "SP-AOG (civil reg); c/n 1G148-07",
+  "variant_site": "Antonov (PZL-Mielec) An-2R / An-2TP",
+  "status": "on_display",
+  "f": "Polish-built An-2 on the Polish register as SP-AOG, Werknummer 1G148-07. It was photographed at the museum in 2009 and 2021 and was still present in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "variant: secondary sources disagree (airhistory An-2TP, targeta 2025 An-2R); DB TP kept",
+   "DB construction_number empty; add 1G148-07 (flugzeuginfo, airhistory)"
+  ],
+  "confidence": "medium"
+ },
+ "17398": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "possible import bug: tactical number 2613 on an 'An-2T' is not corroborated anywhere; check whether this was an An-26/An-22 stored as An-2 before trusting it",
+   "possible duplicate of the single An-2 (SP-AOG) the museum is known for"
+  ],
+  "confidence": "low"
+ },
+ "17399": {
+  "url": null,
+  "serial": "VB+136 (Marineflieger code; displayed as MS+001); c/n 6686",
+  "variant_site": "Armstrong Whitworth Sea Hawk Mk 100/101",
+  "status": "on_display",
+  "f": "Former Marineflieger Sea Hawk with the service code VB+136, Werknummer 6686, displayed in markings as MS+001. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "display marking MS+001 not noted in DB",
+   "variant missing in DB: Mk 101 (flugzeuginfo) vs Mk 100 (targeta)",
+   "DB c/n empty; 6686 per flugzeuginfo"
+  ],
+  "confidence": "medium"
+ },
+ "17400": {
+  "url": null,
+  "serial": "HB-EUD (Swiss civil reg); ex G-ASCE, RAF WE571",
+  "variant_site": "Beagle A.61 Terrier 2 (converted Auster T.7)",
+  "status": "on_display",
+  "f": "Built in 1951 as an RAF Auster T.7, WE571, and later passed to the Army Air Corps. After sale in 1962 it was rebuilt as a Beagle Terrier, briefly registered G-ASCE in Britain and then HB-EUD in Switzerland.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "confirmed Sep 2025 (targeta)"
+  ],
+  "confidence": "medium"
+ },
+ "17401": {
+  "url": null,
+  "serial": "D-EMOZ (civil reg)",
+  "variant_site": "Piel CP.301S Smaragd",
+  "status": "on_display",
+  "f": "German-registered Smaragd D-EMOZ, a licence-built version of the Piel Emeraude, photographed at the museum in 2009.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17402": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17403": {
+  "url": null,
+  "serial": "BB+141 (Luftwaffe code as displayed); true identity BB+239, c/n 840",
+  "variant_site": "Canadair CL-13A Sabre Mk 5",
+  "status": "on_display",
+  "f": "Luftwaffe Canadair Sabre 5, Werknummer 840, which served as BB+239 but is painted as BB+141. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "serial: displayed code BB+141 is not the airframe's own; real code BB+239, c/n 840 (flugzeuginfo)",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17404": {
+  "url": null,
+  "serial": "J-1068 (Swiss AF serial); c/n 979",
+  "variant_site": "de Havilland Vampire FB.6",
+  "status": "on_display",
+  "f": "Former Swiss Air Force Vampire FB.6 J-1068, Werknummer 979. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty; 979 per flugzeuginfo"
+  ],
+  "confidence": "medium"
+ },
+ "17405": {
+  "url": null,
+  "serial": "40+74 (Luftwaffe code); c/n 0074",
+  "variant_site": "Dassault/Dornier Alpha Jet A",
+  "status": "on_display",
+  "f": "Former Luftwaffe Alpha Jet A 40+74, Werknummer 0074. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty; 0074 per flugzeuginfo"
+  ],
+  "confidence": "medium"
+ },
+ "17406": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Dornier Do 27",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "the Do 27s photographed here in 2009 were Do 27B-1s D-EMKA (c/n 152, ex 55+32) and D-EPEA (c/n 113, ex 55+09), not D-EFFA; possible misidentified registration or rotated exhibit"
+  ],
+  "confidence": "low"
+ },
+ "17407": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Dornier Do 27",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "2009 Do 27s here were D-EMKA and D-EPEA (Do 27B-1), not D-ELTT; possible misidentified registration or rotated exhibit"
+  ],
+  "confidence": "low"
+ },
+ "17408": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "replica (DB already notes it)"
+  ],
+  "confidence": "low"
+ },
+ "17409": {
+  "url": null,
+  "serial": "99+34 (Luftwaffe code); c/n R3/EA3/6651",
+  "variant_site": "English Electric Canberra B.2",
+  "status": "on_display",
+  "f": "Former Luftwaffe Canberra B.2 99+34, Werknummer R3/EA3/6651, used by the German services as a trials aircraft. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty; R3/EA3/6651 per flugzeuginfo"
+  ],
+  "confidence": "medium"
+ },
+ "17410": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17411": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17412": {
+  "url": null,
+  "serial": "31+95 (Luftwaffe code); c/n D463",
+  "variant_site": "Aeritalia/Fiat G.91R/3",
+  "status": "on_display",
+  "f": "Former Luftwaffe G.91R/3 31+95, Werknummer 463 (quoted as D463). It was present in 2003, 2009 and September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty; 463 per flugzeuginfo/airhistory"
+  ],
+  "confidence": "medium"
+ },
+ "17413": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17414": {
+  "url": null,
+  "serial": "36/15 (displayed WWI serial; replica)",
+  "variant_site": "Fokker E.III Eindecker (replica)",
+  "status": "on_display",
+  "f": "A full-size Fokker E.III replica, built by the museum's founder, wearing the First World War marking 36/15. It was photographed here in 2009.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "replica: identity is a marking only, not a real serial",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17415": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "almost certainly a replica (DB notes this)"
+  ],
+  "confidence": "low"
+ },
+ "17416": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17417": {
+  "url": null,
+  "serial": "D-0840 (glider reg); c/n 175107",
+  "variant_site": "Let L-13 Blanik",
+  "status": "on_display",
+  "f": "Czechoslovak-built Blanik two-seat glider on the German register as D-0840, Werknummer 175107. It was photographed in 2021 and was still present in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty; 175107 per airhistory"
+  ],
+  "confidence": "medium"
+ },
+ "17418": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "possible duplicate of 17394 (OK-LGL), the only Brigadyr any source records here"
+  ],
+  "confidence": "low"
+ },
+ "17419": {
+  "url": null,
+  "serial": "D-ESRV (civil reg); c/n 16-20",
+  "variant_site": "Zlin Z-37A Cmelak",
+  "status": "on_display",
+  "f": "Agricultural Z-37A Cmelak D-ESRV, Werknummer 16-20. It was photographed here in 2003 and 2009 and was still present in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "variant: museum-side sources say Z-37A; DB variant empty",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17420": {
+  "url": null,
+  "serial": "20+47 (Luftwaffe code); c/n 683-2055",
+  "variant_site": "Lockheed F-104G Starfighter",
+  "status": "on_display",
+  "f": "Former Luftwaffe F-104G 20+47, Werknummer 683-2055, displayed outdoors. It was photographed in 2003, 2007 and 2009 and was still present in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n 2055 is fine; full Lockheed form is 683-2055"
+  ],
+  "confidence": "medium"
+ },
+ "17421": {
+  "url": null,
+  "serial": "94+64 (Luftwaffe code); c/n 580-9152",
+  "variant_site": "Lockheed T-33A-1-LO",
+  "status": "on_display",
+  "f": "Former Luftwaffe T-33A 94+64, Werknummer 580-9152. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17422": {
+  "url": null,
+  "serial": "D-HMMM (civil reg)",
+  "variant_site": "MBB Bo 105 (CBS-2 or M per source)",
+  "status": "on_display",
+  "f": "Former rescue Bo 105 D-HMMM, photographed at the museum in 2003, 2009 and 2016.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "c/n conflict: S-84 / Bo 105CBS-2 (airhistory) vs S-151 / Bo 105M (flugzeuginfo); leave DB c/n empty",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17423": {
+  "url": null,
+  "serial": "D-HMIA (civil reg); c/n 1",
+  "variant_site": "Mifka Mi 1 (experimental helicopter)",
+  "status": "on_display",
+  "f": "One-off German experimental helicopter D-HMIA, Werknummer 1, sometimes named Lena. It was photographed here in 2003 and 2009.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not the Mi-2/Mi-24 import bug: genuine Mifka type",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17424": {
+  "url": null,
+  "serial": "1019 (Polish AF tactical number); c/n 1B-01019",
+  "variant_site": "WSK-Mielec Lim-2 (MiG-15bis)",
+  "status": "on_display",
+  "f": "Polish-built Lim-2, a licence MiG-15bis, carrying tactical number 1019 and Werknummer 1B-01019. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17425": {
+  "url": null,
+  "serial": "1981 (Hungarian AF number as displayed); true identity 1225, c/n 741225",
+  "variant_site": "Mikoyan-Gurevich MiG-21F-13",
+  "status": "on_display",
+  "f": "Former Hungarian Air Force MiG-21F-13, Werknummer 741225, which served as 1225 but is painted as 1981. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "serial: 1981 is a display number; real identity 1225, c/n 741225 (flugzeuginfo) - likely resolves the Seifertshofen '1981' clash",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17426": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17427": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17428": {
+  "url": null,
+  "serial": "D-EEHG (civil reg); c/n 065, ex Luftwaffe 90+50",
+  "variant_site": "Piaggio (Focke-Wulf) FWP.149D",
+  "status": "on_display",
+  "f": "Focke-Wulf-built P.149D D-EEHG, Werknummer 065, which earlier served the Luftwaffe as 90+50. It was photographed here in 2009.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17429": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17430": {
+  "url": null,
+  "serial": "99+18 (Luftwaffe code); c/n 338-3",
+  "variant_site": "North American Rockwell OV-10B Bronco",
+  "status": "elsewhere",
+  "f": "Former Luftwaffe target-towing OV-10B 99+18, Werknummer 338-3, photographed here in 2009 and 2011.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "status: not in Sep 2025 report and DB says it later became civil G-ONAA, which implies it left the museum; verify",
+   "DB c/n empty"
+  ],
+  "confidence": "low"
+ },
+ "17431": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17432": {
+  "url": null,
+  "serial": "XN349 (British Army serial)",
+  "variant_site": "Saunders-Roe Skeeter AOP.12",
+  "status": "on_display",
+  "f": "Former British Army Skeeter AOP.12 XN349. It was present in 2009 and in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "serial: DB tail_number empty; XN349 per targeta 2025"
+  ],
+  "confidence": "medium"
+ },
+ "17433": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17434": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17435": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17436": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "replica (DB notes 3/4-scale Storch)"
+  ],
+  "confidence": "low"
+ },
+ "17437": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17438": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record",
+   "only one Alouette II (75+83) is recorded by any source; 75+46 uncorroborated"
+  ],
+  "confidence": "low"
+ },
+ "17439": {
+  "url": null,
+  "serial": "75+83 (Heeresflieger code); c/n 1496",
+  "variant_site": "Sud SE.3130 Alouette II",
+  "status": "on_display",
+  "f": "Former German Army Aviation Alouette II 75+83, Werknummer 1496. It was photographed here in 2007 and 2009 and was still present in September 2025.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "targeta 2025 labels it SA 315B Lama; flugzeuginfo/airhistory c/n 1496 say Alouette II - treat Lama as a misidentification",
+   "DB c/n empty"
+  ],
+  "confidence": "medium"
+ },
+ "17440": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "17441": {
+  "url": null,
+  "serial": "D-EBCG (civil reg); c/n 4",
+  "variant_site": "Winter (Akaflieg Braunschweig) LF 1 Zaunkoenig",
+  "status": "on_display",
+  "f": "Zaunkoenig D-EBCG, Werknummer 4, a short-take-off light aircraft designed at Braunschweig; photographed here in 2009.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17442": {
+  "url": null,
+  "serial": "RA-44446 (civil reg); c/n 0831",
+  "variant_site": "Yakovlev Yak-18T",
+  "status": "on_display",
+  "f": "Russian-registered Yak-18T RA-44446, Werknummer 0831, photographed here in 2009 and 2021.",
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "DB c/n empty",
+   "not seen in Sep 2025 report"
+  ],
+  "confidence": "low"
+ },
+ "17443": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum website publishes no aircraft inventory (sfg-schwenningen.de/flugplatz/museum/ is a text page only)",
+   "not corroborated by any source checked (flugzeuginfo 2009, airhistory, targeta 2025); may have rotated out, been stored, or be a bad seed record"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "7171": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1917-thomas-morse-s-4c/",
+  "serial": null,
+  "variant_site": "Thomas-Morse S-4C Scout",
+  "status": "on_display",
+  "f": "An original S-4C that the museum has restored. It runs on a Curtiss licence-built copy of the Le Rhone rotary.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7172": {
+  "url": "https://pioneerflightmuseum.org/aircraft/curtiss-jn-4-can-canuck/",
+  "serial": null,
+  "variant_site": "Curtiss JN-4 (Can) Canuck",
+  "status": "on_display",
+  "f": "A Canadian-built JN-4 (Can) that has gone through several restorations under earlier owners and the museum. It wears a 1920s barnstormer finish instead of military markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7173": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1928-waco-10-gxe/",
+  "serial": "NC4534 (msn 1381)",
+  "variant_site": "Waco 10/GXE",
+  "status": "on_display",
+  "f": "A 1928 Waco GXE registered NC4534, msn 1381. It was photographed at the museum's November 2025 fall fly-in and has appeared at spring fly-ins.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7174": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1909-bleriot-xi/",
+  "serial": null,
+  "variant_site": "Bl\u00e9riot Model XI replica",
+  "status": "on_display",
+  "f": "An airworthy-standard replica built close to the Channel-crossing machine but with a modern engine. Because wing warping makes it awkward to fly, it is kept on static display.",
+  "issues": [
+   "replica not noted (is_replica=false in DB)",
+   "DB description says 'flyable'; museum says it is currently static display only"
+  ],
+  "confidence": "high"
+ },
+ "7175": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1910-asl-valkyrie/",
+  "serial": null,
+  "variant_site": "ASL Valkyrie (1910 type)",
+  "status": "on_display",
+  "f": "A static replica of the ASL canard pusher, powered by a modern aero engine instead of a rotary. It is not kept airworthy.",
+  "issues": [
+   "replica not noted (is_replica=false in DB)"
+  ],
+  "confidence": "high"
+ },
+ "7176": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1917-breese-penguin/",
+  "serial": null,
+  "variant_site": "Breese Penguin",
+  "status": "on_display",
+  "f": "A replica of the non-flying ground trainer, fitted with a genuine 28 hp Lawrance Model A engine.",
+  "issues": [
+   "replica not noted (is_replica=false in DB)"
+  ],
+  "confidence": "high"
+ },
+ "7177": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1930-great-lakes-trainer/",
+  "serial": "NC318Y (msn 6829-D-367)",
+  "variant_site": "Great Lakes Trainer (1930), Wilcox-built replica",
+  "status": "on_display",
+  "f": "A Wilcox-built Great Lakes replica, NC318Y, first flown in 1976 and presented as a 1930 Sport Trainer. It was photographed at the November 2025 fall fly-in.",
+  "issues": [
+   "replica not noted (is_replica=false in DB)",
+   "site does not give a 2T-1 sub-designation; '2T-1' is DB inference"
+  ],
+  "confidence": "high"
+ },
+ "7178": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1917-fokker-dr-1/",
+  "serial": null,
+  "variant_site": "Fokker Dr.1 Triplane (1917)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page does not state original/replica; no original Dr.I survives, so this is a reproduction",
+   "replica not noted (is_replica=false in DB)",
+   "site page is photos/videos only (flight videos indicate flyable)"
+  ],
+  "confidence": "medium"
+ },
+ "7179": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1918-fokker-d-vii/",
+  "serial": null,
+  "variant_site": "Fokker D-VII (1918)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page does not state original/replica (DB cites Wikipedia: replica)",
+   "replica not noted (is_replica=false in DB) if Wikipedia is right",
+   "page is a video only; year 1918 per site, DB year_built null"
+  ],
+  "confidence": "medium"
+ },
+ "7180": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1924-dormoy-bathtub/",
+  "serial": "N14HD (msn 143)",
+  "variant_site": "Dormoy Bathtub (1924 design)",
+  "status": "on_display",
+  "f": "A reproduction of the 1924 ultralight, N14HD (msn 143), built by Harley Dahler and first flown in 1983. It was shown at the 2024 and 2025 fly-ins.",
+  "issues": [
+   "replica not noted (is_replica=false in DB)"
+  ],
+  "confidence": "high"
+ },
+ "7181": {
+  "url": "https://pioneerflightmuseum.org/aircraft/1937-rearwin-7000-sportster/",
+  "serial": "NC15896 (msn 477)",
+  "variant_site": "Rearwin 7000 Sportster (1937)",
+  "status": "on_display",
+  "f": "A 1937 Rearwin 7000 Sportster registered NC15896, msn 477, photographed at the November 2025 fall fly-in.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7182": {
+  "url": "https://pioneerflightmuseum.org/1943-meyers-otw-160/",
+  "serial": "N34310 (msn 53)",
+  "variant_site": "Meyers OTW-160",
+  "status": "on_display",
+  "f": "A Meyers OTW-160 trainer, N34310 (msn 53), powered by a 160 hp Kinner. It flies at the museum's fly-ins.",
+  "issues": [
+   "year: museum titles it 1943, photo caption on same page says ff 1941; DB year_built 1941"
+  ],
+  "confidence": "high"
+ }
+}

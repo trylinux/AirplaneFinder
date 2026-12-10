@@ -1,0 +1,91 @@
+{
+ "23324": {
+  "url": "https://forsvarsmuseum.dk/forplads/",
+  "serial": "A-010",
+  "variant_site": "Saab Draken (variant not given); catalogue entry is 'Forende (spids) til fly Draken A-010' = nose section",
+  "status": "on_display",
+  "f": "Draken A-010 is kept outdoors on the museum forecourt in front of the hangar. The museum's 2025 object catalogue lists it only as the forward fuselage/nose of the aircraft, not a complete airframe.",
+  "issues": [
+   "mismatch vs DB: completeness - museum 2025 catalogue (AaFG 1404) lists only the nose section of Draken A-010; DB completeness 'complete' likely wrong",
+   "variant XD not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "23325": {
+  "url": "https://forsvarsmuseum.dk/hangaren/",
+  "serial": null,
+  "variant_site": "CF-104 Starfighter (catalogue: 'Fly CF104 Starfighter', AaFG 306)",
+  "status": "on_display",
+  "f": "A Canadair-built CF-104 Starfighter shown on the hangar floor together with related equipment; the museum also displays a J79 engine, an M61 Vulcan cannon and a dinghy from the type.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it CF104; DB variant/full_designation is F-104G",
+   "serial R-851 not given on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "23326": {
+  "url": "https://forsvarsmuseum.dk/hangaren/",
+  "serial": null,
+  "variant_site": "F-86D Sabre (catalogue AaFG 391)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial F-028 not given on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "23327": {
+  "url": "https://forsvarsmuseum.dk/hangaren/",
+  "serial": null,
+  "variant_site": "F-84G Thunderjet (catalogue AaFG 313)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial/code not given on museum site; museum places its fighters in the hangar, DB description says 'playground' - unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "23328": {
+  "url": "https://forsvarsmuseum.dk/hangaren/",
+  "serial": "504",
+  "variant_site": "Armstrong Whitworth Meteor NF Mk 11 (hangar page 'Meteor MK XI'; catalogue 'AW Meteor NF, MK II no. 504', AaFG 1022)",
+  "status": "on_display",
+  "f": "Night-fighter Meteor number 504, built by Armstrong Whitworth, displayed on the hangar floor among the museum's fighter jets.",
+  "issues": [
+   "manufacturer: museum credits Armstrong Whitworth (DB Gloster) - minor",
+   "TT.20 conversion in DB description not mentioned by museum"
+  ],
+  "confidence": "high"
+ },
+ "23329": {
+  "url": "https://forsvarsmuseum.dk/hangaren/",
+  "serial": "DT-289",
+  "variant_site": "T-33A Silver Star (catalogue AaFG 1021)",
+  "status": "on_display",
+  "f": "Danish T-33A jet trainer DT-289, displayed in the hangar with an Allison J33 engine from the type shown nearby.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23330": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Polyt glider in the museum's 2025 full object catalogue or exhibition pages (could be stored/loaned or bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "23331": {
+  "url": "https://forsvarsmuseum.dk/wp-content/uploads/2025/07/Genstandskatalog-2025.pdf",
+  "serial": null,
+  "variant_site": "KZ 7 (catalogue: 'Fly KZ 7 (ophængt under loft)', AaFG 311)",
+  "status": "on_display",
+  "f": "A KZ VII light aircraft suspended from the hangar ceiling; the museum also shows a demonstration carburettor from the type.",
+  "issues": [
+   "serial O-622 not given on museum site"
+  ],
+  "confidence": "medium"
+ }
+}

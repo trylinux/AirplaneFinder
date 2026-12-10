@@ -1,0 +1,99 @@
+{
+ "27611": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "B-Hunter UAV (drone)",
+  "status": "on_display",
+  "f": "An ex-Belgian Air Component B-Hunter reconnaissance drone shown in the Grand Hall; the type flew from Florennes from 2002 until withdrawal in September 2020.",
+  "issues": [
+   "serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "27612": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "BGM-109 Tomahawk (US cruise missile)",
+  "status": "on_display",
+  "f": "A US BGM-109 Tomahawk cruise missile exhibited with its transport trailer, which the museum bills as unique in Europe and presents as a Cold War reminder.",
+  "issues": [
+   "serial not published by museum",
+   "missile, not aircraft; site does not say whether it is an inert/training round or a display mock-up"
+  ],
+  "confidence": "medium"
+ },
+ "27609": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "Fouga Magister (no sub-variant given)",
+  "status": "on_display",
+  "f": "A Fouga Magister trainer displayed in the Grand Hall; the museum also offers a 360-degree panorama of its cockpit.",
+  "issues": [
+   "variant: site says only 'Fouga Magister'; DB 'CM-170R' not confirmed",
+   "serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "27610": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "Tiger Moth (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site says only 'Tiger-Moth'; DB 'DH.82A' not confirmed",
+   "serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "27608": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "F-16 Fighting Falcon (no variant given)",
+  "status": "on_display",
+  "f": "An F-16 Fighting Falcon recalling the type's service with 2nd Wing at Florennes since 1988; a separate F-16 cockpit simulator lets visitors sit in the seat.",
+  "issues": [
+   "variant: site says only 'F-16 Fighting Falcon'; DB 'A' not confirmed",
+   "serial not published by museum",
+   "separate F-16 cockpit (simulator) exists; do not create a second airframe record for it"
+  ],
+  "confidence": "medium"
+ },
+ "27605": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "F-84E Thunderjet",
+  "status": "on_display",
+  "f": "Shown as the first jet type based at Florennes; in January 2025 its cockpit regained a control stick, a reproduction donated by a Greek firm, as part of an effort to return the exhibited cockpits to original condition.",
+  "issues": [
+   "serial not published by museum",
+   "possible variant question: 360-degree cockpit page labels a cockpit 'F84-G' while Grand Hall and 2025 news call the airframe F-84E; could be a mislabel or a separate cockpit section",
+   "cockpit fitted with reproduction parts (stick)"
+  ],
+  "confidence": "medium"
+ },
+ "27606": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": null,
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Presented as the first supersonic Belgian Air Force type; since August 2023 it has been sponsored by the family of Capt. 'Pelle' Dardenne, an F-84F pilot at Florennes, and its cockpit is being restored with original or reproduction parts.",
+  "issues": [
+   "serial not published by museum",
+   "cockpit restoration in progress (2025 news) but airframe remains on display"
+  ],
+  "confidence": "medium"
+ },
+ "27607": {
+  "url": "https://www.spitfiremuseum.be/Hall.html",
+  "serial": "BR04",
+  "variant_site": "Mirage 5BR (tactical reconnaissance)",
+  "status": "on_display",
+  "f": "Mirage 5BR BR04 represents the reconnaissance version flown from Florennes; its cockpit is being restored, partly with help from the Mirage BD-09 group at Sint-Truiden (2024).",
+  "issues": [
+   "mismatch vs DB: serial missing in DB; museum 2024 news (https://www.spitfiremuseum.be/2024.html) gives BR04",
+   "cockpit restoration ongoing"
+  ],
+  "confidence": "high"
+ }
+}

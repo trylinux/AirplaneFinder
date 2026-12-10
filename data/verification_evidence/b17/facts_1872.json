@@ -1,0 +1,130 @@
+{
+ "15341": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "ZD744",
+  "variant_site": "Panavia Tornado GR4",
+  "status": "on_display",
+  "f": "RAF Tornado GR4 ZD744 wearing code 092, exhibited inside Burke's Shed, the 1913 No.2 Squadron RFC hangar about 160 m from the main museum site. It is shown alongside a II(AC) Squadron centenary tail fin.",
+  "issues": [
+   "description mismatch: DB says displayed outdoors; museum places it inside Burke's Shed hangar"
+  ],
+  "confidence": "high"
+ },
+ "15342": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "WT619",
+  "variant_site": "Hawker Hunter F1",
+  "status": "on_display",
+  "f": "Early-production Hunter F1 WT619, displayed in Burke's Shed alongside the museum's Tornado and Jaguar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15343": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "WF825",
+  "variant_site": "Gloster Meteor T.7",
+  "status": "on_display",
+  "f": "Two-seat Meteor T.7 WF825, presented in the markings of No.603 (City of Edinburgh) Squadron RAF. A memorial bench to a museum volunteer was placed in front of it in 2022.",
+  "issues": [
+   "museum gives no code letter; DB 'coded A' not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "15344": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": null,
+  "variant_site": "de Havilland Sea Vampire T22",
+  "status": "on_display",
+  "f": "Two-seat Sea Vampire T22 jet trainer exhibited in the David Butler Building, a Romney hut that also covers pilot training and houses a Link trainer.",
+  "issues": [
+   "serial XA109 not stated by museum; airhistory.net confirms XA109 is a Sea Vampire T22 (ex-East Fortune, stored Leuchars 2010) but does not tie it to Montrose"
+  ],
+  "confidence": "medium"
+ },
+ "15345": {
+  "url": "https://rafmontrose.org.uk/events-2025/",
+  "serial": "XT903",
+  "variant_site": "McDonnell Douglas F-4M Phantom FGR2 (cockpit section)",
+  "status": "under_restoration",
+  "f": "Cockpit section of Phantom FGR2 XT903 (c/n 2592), delivered to the RAF in 1968 and last flown with No.56 'Firebirds' Squadron. After the airframe was scrapped in 2001 the nose was kept at RAF Museum Cosford, then moved to Montrose in 2025 as a restoration and STEM project.",
+  "issues": [
+   "status mismatch: DB on_display; museum describes it as its latest restoration/STEM project",
+   "cockpit section only: DB completeness 'complete' should be partial/cockpit",
+   "construction_number missing in DB: museum gives c/n 2592"
+  ],
+  "confidence": "medium"
+ },
+ "15346": {
+  "url": "https://rafmontrose.org.uk/anson-project/",
+  "serial": "TX226",
+  "variant_site": "Avro Anson C.19",
+  "status": "under_restoration",
+  "f": "Anson C.19 TX226 is being restored by volunteers in the museum's Heritage Lottery-funded Aircraft Restoration building. The C.19 was a post-war light transport and communications version.",
+  "issues": [
+   "status mismatch: DB on_display; museum says under restoration in restoration building",
+   "DB completeness 'complete' but DB description says airframe/fuselage frame"
+  ],
+  "confidence": "high"
+ },
+ "15347": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "G-ADMW",
+  "variant_site": "Miles M.2H Hawk Major",
+  "status": "under_restoration",
+  "f": "1935 Miles M.2H Hawk Major first registered G-ADMW, delivered to Heston and later flown by the Portsmouth Aero Club before RAF impressment as DG590. The museum calls it one of only two in the UK and is restoring it in the Butler Building.",
+  "issues": [
+   "status mismatch: DB on_display; museum says currently being restored"
+  ],
+  "confidence": "high"
+ },
+ "15348": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a Tiger Cub/microlight anywhere on museum site; secondary search found nothing tying G-MMLM to Montrose - possible bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "15349": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "471",
+  "variant_site": "Royal Aircraft Factory B.E.2a (full-size replica)",
+  "status": "on_display",
+  "f": "Full-size volunteer-built B.E.2a replica in the Robertson Building, representing No.471 of No.2 Squadron RFC, Lt Harvey-Kelly's machine and the first aircraft to land in France at the start of WWI.",
+  "issues": [
+   "variant mismatch: DB B.E.2c, museum B.E.2a",
+   "replica not noted: is_replica false",
+   "tail_number null in DB; museum marking 471"
+  ],
+  "confidence": "high"
+ },
+ "15350": {
+  "url": "https://rafmontrose.org.uk/exhibits-2/",
+  "serial": "B7320",
+  "variant_site": "Sopwith Camel F.1 (replica)",
+  "status": "on_display",
+  "f": "Recently refurbished Camel F.1 replica in the Robertson Building, painted as B7320, the aircraft of WWI ace Capt John Todd of No.70 Squadron RFC.",
+  "issues": [
+   "serial mismatch: DB description marks it B5577, museum says it represents B7320 (likely repainted during refurbishment)",
+   "replica not noted: is_replica false"
+  ],
+  "confidence": "high"
+ },
+ "15351": {
+  "url": "https://rafmontrose.org.uk/envira/red-lichtie/",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire Mk Vb (replica 'Red Lichtie')",
+  "status": "on_display",
+  "f": "Replica Spitfire Mk Vb painted as 'Red Lichtie', the presentation Spitfire funded by Arbroath; it stands outside facing the Meteor and a volunteer memorial bench.",
+  "issues": [
+   "replica not noted: is_replica false",
+   "museum gives no serial; DB/alias EP121 not confirmed by museum",
+   "not mentioned on main Exhibits page (only gallery + 2022 Airspeed newsletter)"
+  ],
+  "confidence": "medium"
+ }
+}

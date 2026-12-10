@@ -1,0 +1,152 @@
+{
+ "16063": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "BB807 (G-ADWO)",
+  "variant_site": "de Havilland DH.82 Tiger Moth",
+  "status": "on_display",
+  "f": "Wartime RAF Tiger Moth BB807, which also carries the pre-war civil identity G-ADWO; shown in the main hall as an example of the RAF's standard primary trainer.",
+  "issues": [
+   "Museum website on record (solentskymuseum.org) redirects to unrelated domains (parked/hijacked); verified against the museum's current site solentsky.org"
+  ],
+  "confidence": "high"
+ },
+ "16064": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "VH-BRC",
+  "variant_site": "Short Sandringham S.25/V",
+  "status": "on_display",
+  "f": "The flying boat 'Beachcomber', VH-BRC, is the centrepiece of the collection and represents Southampton's era as the world's largest flying-boat base; visitors can board it, with flight-deck access on request.",
+  "issues": [
+   "mismatch vs DB: variant (museum labels it S.25/V; DB has Mk IV) - check sub-type",
+   "serial JM715 (DB tail_number) is the original RAF Sunderland serial, not shown by museum; museum identifies it by VH-BRC"
+  ],
+  "confidence": "medium"
+ },
+ "16065": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "N248",
+  "variant_site": "Supermarine S.6A",
+  "status": "on_display",
+  "f": "Supermarine S.6A N248, a racing seaplane that took part in the 1929 Schneider Trophy contest and anchors the museum's Schneider Trophy story.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "16066": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "PK683",
+  "variant_site": "Supermarine Spitfire F24",
+  "status": "on_display",
+  "f": "Late-production Spitfire F.24 PK683, displayed as the headline exhibit of a museum that bills Southampton as the Spitfire's birthplace.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "16067": {
+  "url": "https://www.solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1",
+  "serial": "TG263",
+  "variant_site": "Saunders-Roe SR.A/1",
+  "status": "on_display",
+  "f": "TG263 was the first of three SR.A/1 jet flying-boat fighter prototypes, first flown in July 1947 and later flown up the Thames as G-12-1 for the 1951 Festival of Britain. It arrived on loan from the Imperial War Museum in 1991 and was bought outright by Solent Sky in 2011 together with its surviving Beryl engine; it is the sole survivor of the three.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "16068": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB says fuselage-only walk-in exhibit but completeness='complete'"
+  ],
+  "confidence": "low"
+ },
+ "16069": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "only Vampire the museum names is XE998; XD596 last reported 2012 - may have left, check for stale record"
+  ],
+  "confidence": "low"
+ },
+ "16070": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "'U-1215' (XE998)",
+  "variant_site": "de Havilland Vampire T.11",
+  "status": "on_display",
+  "f": "Two-seat Vampire T.11 XE998, displayed in Swiss markings as U-1215.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "16071": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "XF114",
+  "variant_site": "Supermarine Swift F7",
+  "status": "under_restoration",
+  "f": "Swift F.7 XF114 is being rebuilt in the museum workshop, where visitors can watch the work in progress.",
+  "issues": [
+   "museum also has a separate Swift F5 cockpit section not in DB (see missing)"
+  ],
+  "confidence": "high"
+ },
+ "16072": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "XJ571",
+  "variant_site": "de Havilland DH.110 Sea Vixen",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not state mark (DB FAW.2)"
+  ],
+  "confidence": "high"
+ },
+ "16073": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "XK740",
+  "variant_site": "Folland Gnat F.1",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "16074": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": "XL770",
+  "variant_site": "Saro Skeeter",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists 'G-APOI & XL770' - second Skeeter G-APOI not in DB (see missing); museum does not state mark (DB AOP.12)"
+  ],
+  "confidence": "high"
+ },
+ "16075": {
+  "url": "https://www.solentsky.org/exhibitions",
+  "serial": null,
+  "variant_site": "Hawker Siddeley Harrier GR.3 - cockpit section",
+  "status": "on_display",
+  "f": "Harrier GR.3 cockpit section that visitors can sit in; one of the museum's most popular hands-on exhibits.",
+  "issues": [
+   "museum gives no serial; XV760 unconfirmed by museum",
+   "cockpit section only: DB completeness='complete' should be cockpit/nose section",
+   "DB says modified to represent Sea Harrier FRS.1; museum labels it GR.3"
+  ],
+  "confidence": "medium"
+ },
+ "16076": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB says fuselage only but completeness='complete'"
+  ],
+  "confidence": "low"
+ }
+}

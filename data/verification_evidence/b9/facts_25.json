@@ -1,0 +1,394 @@
+{
+ "39": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "possible bad seed record: no C-130J (99-1431) appears anywhere on the museum site; a C-130J is not a known Intrepid exhibit and the DB description is type-generic"
+  ],
+  "confidence": "medium"
+ },
+ "24441": {
+  "url": "https://intrepidmuseum.org/aircraft-month-a12",
+  "serial": null,
+  "variant_site": "Lockheed A-12",
+  "status": "on_display",
+  "f": "Displayed on the flight deck, this CIA Oxcart reconnaissance jet is presented by museum staff as the second A-12 built; an archive photo shows it mounted inverted on a pole for radar-signature testing at Area 51.",
+  "issues": [
+   "description wording: DB says 'first production A-12'; museum video calls it the second A-12 ever produced (Article 122 = 2nd airframe after 121) - reword",
+   "location: Flight Deck (interactive map pin)"
+  ],
+  "confidence": "high"
+ },
+ "24442": {
+  "url": "https://intrepidmuseum.org/exhibitions/permanent-exhibitions/space-shuttle-pavilion",
+  "serial": "OV-101",
+  "variant_site": "Space Shuttle Enterprise (OV-101)",
+  "status": "on_display",
+  "f": "NASA's prototype orbiter, originally to be named Constitution, used for 1977 atmospheric test flights. It reached the museum via JFK and a Hudson River barge and opened to the public in the Space Shuttle Pavilion on 19 July 2012.",
+  "issues": [
+   "location: Space Shuttle Pavilion (on the flight deck)"
+  ],
+  "confidence": "high"
+ },
+ "24443": {
+  "url": "https://intrepidmuseum.org/exhibitions/permanent-exhibitions/british-airways-concorde",
+  "serial": "G-BOAD (serial 100-010)",
+  "variant_site": "BAC/Aerospatiale Concorde (British Airways)",
+  "status": "on_display",
+  "f": "British Airways Alpha Delta first flew on 25 August 1976 and set the fastest Concorde transatlantic crossing on 7 February 1996. After a paint restoration at the Brooklyn Navy Yard it was craned back onto Pier 86 on 14 March 2024, and a ten-panel exhibition was added beside it in March 2026.",
+  "issues": [
+   "location: Pier 86, off the ship (not flight/hangar deck)",
+   "museum gives serial no. 100-010; DB c/n 210 is the equivalent production number - consider storing 100-010 as alias"
+  ],
+  "confidence": "high"
+ },
+ "24444": {
+  "url": "https://intrepidmuseum.org/intrepid-museum-interactive-map",
+  "serial": null,
+  "variant_site": "F-14 Tomcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant not stated by museum (map pin says F-14 Tomcat only); DB F-14D/157986 unverified",
+   "location: Flight Deck"
+  ],
+  "confidence": "medium"
+ },
+ "24445": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24446": {
+  "url": "https://intrepidmuseum.org/intrepid-museum-interactive-map",
+  "serial": null,
+  "variant_site": "E-1B Tracer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not given by museum; 147212 unverified",
+   "location: Flight Deck"
+  ],
+  "confidence": "medium"
+ },
+ "24447": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24448": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24449": {
+  "url": "https://intrepidmuseum.org/intrepid-museum-interactive-map",
+  "serial": null,
+  "variant_site": "TBM-3E Avenger",
+  "status": "on_display",
+  "f": "A Second World War Avenger torpedo bomber that the museum ran a conservation fundraising campaign for in 2018 to halt corrosion; it is now shown on the hangar deck.",
+  "issues": [
+   "serial not given by museum; 53842 unverified",
+   "location: Hangar Deck (not flight deck)"
+  ],
+  "confidence": "medium"
+ },
+ "24450": {
+  "url": "https://intrepidmuseum.org/exhibitions/permanent-exhibitions/new-permanent-exhibition-wwii-corsair-aircraft",
+  "serial": null,
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "on_display",
+  "f": "Lent by the National Naval Aviation Museum, this Goodyear-built Corsair arrived in October 2024, was restored in-house and went on show on 21 March 2025 as the centrepiece of a hangar-deck exhibition. It carries the markings of VF-10 ace Alfred Lerch, although this airframe itself never served aboard Intrepid.",
+  "issues": [
+   "serial not given by museum; 92013 unverified",
+   "location: Hangar Deck (Hangar 1, main entrance)",
+   "DB description implies it flew from Intrepid; museum says this specific airframe did not - only the markings are Lerch's"
+  ],
+  "confidence": "high"
+ },
+ "24451": {
+  "url": "https://intrepidmuseum.org/douglas-1-skyraider",
+  "serial": null,
+  "variant_site": "Douglas XBT2D-1 (A-1 Skyraider)",
+  "status": "on_display",
+  "f": "Built in 1945 as one of 25 XBT2D-1 prototypes and described as the oldest surviving Skyraider. The museum's restoration team finished a nearly two-year preservation in April 2019, repainting it in the prototype-era scheme; it is on loan from the National Museum of the Marine Corps.",
+  "issues": [
+   "serial not given by museum; 09102 unverified",
+   "loan from National Museum of the Marine Corps not recorded in DB",
+   "location not stated on site (not on interactive map); status from 2019 post - medium"
+  ],
+  "confidence": "medium"
+ },
+ "24452": {
+  "url": "https://intrepidmuseum.org/intrepid-museum-interactive-map",
+  "serial": null,
+  "variant_site": "Douglas A-4B Skyhawk",
+  "status": "on_display",
+  "f": "Restored by the museum to its original appearance, this A-4B flew from Intrepid with Attack Squadron VA-95 on the ship's first Vietnam deployment in 1966.",
+  "issues": [
+   "serial not given by museum; 142833 unverified",
+   "location: Hangar Deck (not flight deck)"
+  ],
+  "confidence": "high"
+ },
+ "24453": {
+  "url": "https://intrepidmuseum.org/douglas-f4d-skyray-aircraft-be-loaded-barge-begin-journey-intrepid-museum",
+  "serial": null,
+  "variant_site": "Douglas F4D Skyray",
+  "status": "on_display",
+  "f": "A Skyray that served aboard Intrepid in the Cold War, barged from Hartford, Connecticut down Long Island Sound and up the Hudson to the museum in late July 2021.",
+  "issues": [
+   "serial not given by museum; 134836 unverified",
+   "location: Flight Deck (carrier page flight-deck tab)"
+  ],
+  "confidence": "medium"
+ },
+ "24454": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24455": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24456": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24457": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24458": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24459": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24460": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24461": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24462": {
+  "url": "https://intrepidmuseum.org/aircraft-restoration-mig-21",
+  "serial": null,
+  "variant_site": "MiG-21 PFM",
+  "status": "on_display",
+  "f": "Donated by Poland in 1991, this MiG-21 was restored after years outdoors and repainted in a Polish squadron scheme used as late as 2002, complete with a dragon emblem and Polish national insignia. It stands on the flight deck.",
+  "issues": [
+   "mismatch vs DB: markings - DB says North Vietnamese markings; museum restoration video shows it repainted in Polish Air Force scheme with Polish insignia",
+   "serial 4105 not given by museum; unverified",
+   "location: Flight Deck"
+  ],
+  "confidence": "high"
+ },
+ "24463": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)",
+   "museum MiG-21 video subtitle mentions 'the MiG17 is back on the flight deck' but the video is about the MiG-21 - not usable as confirmation"
+  ],
+  "confidence": "low"
+ },
+ "24464": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24465": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24466": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24467": {
+  "url": "https://intrepidmuseum.org/intrepid-museum-interactive-map",
+  "serial": null,
+  "variant_site": "UH-1A Huey",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not given by museum; 59-1621 unverified",
+   "location: Flight Deck"
+  ],
+  "confidence": "medium"
+ },
+ "24468": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24469": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24470": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24471": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)"
+  ],
+  "confidence": "low"
+ },
+ "24472": {
+  "url": "https://intrepidmuseum.org/intrepid-minute-mike-massimino-soyuz-space-capsule",
+  "serial": null,
+  "variant_site": "Soyuz TMA-6 descent module",
+  "status": "on_display",
+  "f": "Launched on 15 April 2005, it docked at the ISS two days later and landed on 11 October 2005 with Krikalev, Phillips and spaceflight participant Greg Olsen, who later lent the capsule to the museum.",
+  "issues": [
+   "location: Space Shuttle Pavilion (flight deck)",
+   "on loan from Greg Olsen - not recorded in DB"
+  ],
+  "confidence": "high"
+ },
+ "24473": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: intrepidmuseum.org has no per-aircraft catalogue (only the interactive map's 6 aircraft pins, exhibition pages and news posts); absence likely reflects site coverage, not removal; location unverified (flight deck / hangar deck / off-site unknown)",
+   "not mentioned anywhere on site, incl. Space Shuttle Pavilion page (which names only Enterprise and Soyuz)"
+  ],
+  "confidence": "low"
+ }
+}

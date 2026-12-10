@@ -1,0 +1,94 @@
+{
+ "26880": {
+  "url": "https://www.cafmn.org/north-american-b-25j-miss-mitchell.html",
+  "serial": null,
+  "variant_site": "North American B-25J Mitchell",
+  "status": "on_display",
+  "f": "Donated to the Minnesota Wing in the 1980s and rebuilt from the ground up over about 12 years, Miss Mitchell flew again on 16 April 1992. It is painted to represent a 310th Bomb Group, 380th Bomb Squadron B-25J of the 12th Air Force in North Africa and Italy, and now tours airshows and carries History Flight passengers.",
+  "issues": [
+   "museum publishes no serial/registration; DB serial 44-29869 / N27493 (FAA, TB-25K) not checked against site",
+   "site calls it B-25J; DB aliases note FAA lists TB-25K (postwar conversion) \u2014 consistent, no mismatch"
+  ],
+  "confidence": "high"
+ },
+ "26882": {
+  "url": "https://www.cafmn.org/vultee-bt-13-valiant.html",
+  "serial": null,
+  "variant_site": "Vultee BT-13 Valiant (no sub-variant given)",
+  "status": "on_display",
+  "f": "The wing's BT-13 is an airworthy basic trainer offered on the History Flight program from Fleming Field.",
+  "issues": [
+   "museum publishes no serial; DB 41-11538 / N52411 and variant A not confirmed by site"
+  ],
+  "confidence": "high"
+ },
+ "26885": {
+  "url": "https://www.cafmn.org/north-american-l-17-navion.html",
+  "serial": null,
+  "variant_site": "North American L-17 Navion (donated civil Navion F model being converted to L-17 configuration)",
+  "status": "under_restoration",
+  "f": "Donated by CAF member Harvey Brown, this aircraft is actually a civilian Navion F that the wing is rebuilding and repainting in Army colors to represent a Korean War-era L-17. Maintenance, systems and structural work are being done as part of the conversion.",
+  "issues": [
+   "mismatch vs DB: status (site: 'In Restoration!', DB on_display)",
+   "replica not noted: civil Navion F being converted to L-17 appearance, not a genuine military L-17 airframe"
+  ],
+  "confidence": "high"
+ },
+ "26883": {
+  "url": "https://www.cafmn.org/stinson-l-5-sentinel.html",
+  "serial": null,
+  "variant_site": "Stinson L-5 Sentinel",
+  "status": "on_display",
+  "f": "The wing's L-5 is an airworthy liaison aircraft flown on the History Flight program.",
+  "issues": [
+   "museum publishes no serial; DB 42-98667 / N68591 not confirmed by site"
+  ],
+  "confidence": "high"
+ },
+ "26887": {
+  "url": "https://www.cafmn.org/stearman.html",
+  "serial": null,
+  "variant_site": "Boeing N2S-1 Stearman",
+  "status": "under_restoration",
+  "f": "Assigned to the Minnesota Wing in 2022, this N2S-1 was stripped to bare wood and metal and is being rebuilt to flying condition, with its engine sent out for overhaul. When finished it will wear yellow US Navy training colors like the Stearmans that trained pilots at Fleming Field during WWII.",
+  "issues": [
+   "mismatch vs DB: status (site: 'In Restoration!', DB on_display)",
+   "museum publishes no serial; page's 2023 completion target appears stale"
+  ],
+  "confidence": "high"
+ },
+ "26881": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "not listed by museum: cafmn.org aircraft menu lists 7 aircraft, no P-51",
+   "mismatch vs DB: status \u2014 P-51C 42-103645 is assigned to the separate CAF Red Tail Squadron unit (secondary: commemorativeairforce.org aircraft/25 and units/60, Red Tail Squadron/Wikipedia), not the Minnesota Wing; should not count as this unit's collection"
+  ],
+  "confidence": "medium"
+ },
+ "26884": {
+  "url": "https://www.cafmn.org/ryan-pt-22-recruit.html",
+  "serial": null,
+  "variant_site": "Ryan PT-22 Recruit",
+  "status": "on_display",
+  "f": "Described as a very original example, the wing's PT-22 is an open-cockpit primary trainer flown on the History Flight program and at airshows.",
+  "issues": [
+   "museum publishes no serial; DB 41-1902 / N9753N not confirmed by site"
+  ],
+  "confidence": "high"
+ },
+ "26886": {
+  "url": "https://www.cafmn.org/north-american-snj-texan.html",
+  "serial": null,
+  "variant_site": "North American SNJ Texan (Navy-built; sub-variant not given)",
+  "status": "on_display",
+  "f": "The wing's Texan is a Navy-contract SNJ that flies at airshows and in formation over Twin Cities events, and is kept at the Fleming Field hangar museum between flights.",
+  "issues": [
+   "museum publishes no serial; site says Navy-built SNJ, which conflicts with the DB description's suggested Canadian Car & Foundry Harvard 4 (RCAF 20306) identity \u2014 that Harvard link looks wrong; consider removing 'Harvard 4'/'RCAF 20306' aliases"
+  ],
+  "confidence": "high"
+ }
+}

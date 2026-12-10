@@ -1,0 +1,97 @@
+{
+ "21625": {
+  "url": "https://www.aahcqld.org.au/dap-beaufort-a9-141",
+  "serial": "A9-141",
+  "variant_site": "DAP Beaufort Mk VII",
+  "status": "under_restoration",
+  "f": "An Australian-built Beaufort Mk VII bomber, handed to the RAAF in late October 1942 as A9-141. Volunteers have been rebuilding it to flying condition at Caboolture since March 1982; once finished it is expected to be the world's only airworthy DAP Beaufort.",
+  "issues": [
+   "mismatch vs DB: variant (site gives Mk VII; DB variant empty)"
+  ],
+  "confidence": "high"
+ },
+ "21626": {
+  "url": "https://www.aahcqld.org.au/dhc-4-caribou-a4-228",
+  "serial": "A4-228",
+  "variant_site": "de Havilland Canada DHC-4 Caribou",
+  "status": "on_display",
+  "f": "Delivered to the RAAF in June 1965, this Caribou flew with No. 38 Squadron's detachment in Papua New Guinea, including 1973 trials to establish single-engine ceiling performance there, and later served as an airshow demonstrator. The centre won it at a 2016 government tender, dismantled it at Oakey and trucked it to Caboolture in July 2016; it is now mostly restored and shown statically in a secure area while a few remaining parts are sourced.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; site says largely restored and on static display in a secure area)",
+   "DB description dates the tender to 2015-16; site says acquired 2016, moved July 2016 (minor)"
+  ],
+  "confidence": "high"
+ },
+ "21627": {
+  "url": "https://www.aahcqld.org.au/westland-wessex-mk31b",
+  "serial": "N7-214",
+  "variant_site": "Westland Wessex Mk 31B (ordered as Mk 31A)",
+  "status": "under_restoration",
+  "f": "Ex-Royal Australian Navy anti-submarine helicopter N7-214 (WA214), ordered in 1963 as a Mk 31A in a 27-aircraft batch and later converted to Mk 31B. In 26 years of service it flew with 723, 725, 816 and 817 Squadrons from HMAS Melbourne, Sydney, Stalwart, Tobruk and Success, and also supported the Army. The centre acquired it by government tender in 2017 and is returning it to its service configuration.",
+  "issues": [
+   "mismatch vs DB: serial (site publishes N7-214; DB tail_number empty and description says serial not published)",
+   "mismatch vs DB: status (DB on_display; site says being restored since July 2017)"
+  ],
+  "confidence": "high"
+ },
+ "21628": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "unverified: not listed (site has no complete list) - site's Aircraft Collection covers only Beaufort, Caribou and Wessex but states the hangar also houses other collections' aircraft; possibly privately owned/based, not centre-owned"
+  ],
+  "confidence": "low"
+ },
+ "21629": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "unverified: not listed (site has no complete list) - site states hangar also houses other collections' aircraft; possibly privately owned/based"
+  ],
+  "confidence": "low"
+ },
+ "21630": {
+  "url": "https://www.aahcqld.org.au/volunteer-photographs",
+  "serial": null,
+  "variant_site": "Kiowa (no variant/serial given)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Kiowa appears only as a volunteer-photo gallery tab; no serials, count or display status published",
+   "serial A17-033 not confirmed by museum site"
+  ],
+  "confidence": "low"
+ },
+ "21631": {
+  "url": "https://www.aahcqld.org.au/volunteer-photographs",
+  "serial": null,
+  "variant_site": "Kiowa (no variant/serial given)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Kiowa appears only as a volunteer-photo gallery tab; no serials, count or display status published",
+   "serial A17-034 not confirmed by museum site"
+  ],
+  "confidence": "low"
+ },
+ "21632": {
+  "url": "https://www.aahcqld.org.au/volunteer-photographs",
+  "serial": null,
+  "variant_site": "Kiowa (no variant/serial given)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Kiowa appears only as a volunteer-photo gallery tab; no serials, count or display status published",
+   "serial A17-035 not confirmed by museum site"
+  ],
+  "confidence": "low"
+ }
+}

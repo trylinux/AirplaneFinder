@@ -1,0 +1,717 @@
+{
+ "7091": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/boeing-b-17g-flying-fortress/",
+  "serial": "44-85718 (USAAF serial); N900RW (FAA reg); ex F-BEEC",
+  "variant_site": "Boeing B-17G",
+  "status": "under_restoration",
+  "f": "Built as a B-17G that never saw wartime combat, it went to France as F-BEEC before returning to the US in 1987 as N900RW. The museum acquired it in 2021 and it is being restored off-site at Madras, Oregon.",
+  "issues": [
+   "mismatch vs DB: status - museum says under restoration in Madras, OR, not on display at Mount Pleasant"
+  ],
+  "confidence": "high"
+ },
+ "7092": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/p-40n-warhawk/",
+  "serial": null,
+  "variant_site": "Curtiss P-40N Warhawk",
+  "status": "on_display",
+  "f": "A 49th Fighter Group, 5th Air Force aircraft lost in a September 1943 crash in New Guinea, recovered in 2005 and rebuilt by North Queensland Warbirds before importation to the US in 2015.",
+  "issues": [
+   "museum page gives no serial; DB 42-104977 (USAAF) / N977WH (FAA) unconfirmed by museum",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7093": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/p-40-warhawk/",
+  "serial": null,
+  "variant_site": "Curtiss P-40K Warhawk",
+  "status": "on_display",
+  "f": "A Lend-Lease P-40K supplied to the Soviet Union, shot down by German fighters and later recovered; Warhawks Inc. rebuilt it in Aleutian Tigers (343rd FG) markings.",
+  "issues": [
+   "museum page gives no serial; DB 42-10256 (USAAF) / N401WH (FAA) unconfirmed by museum",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7094": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/p-51-mustang/",
+  "serial": "N151MC (FAA reg); c/n AF6722581 per image caption",
+  "variant_site": "North American F-51D Mustang (1968 Cavalier rebuild per caption)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page text type-generic; identity only from image caption",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7095": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/f4u-corsair/",
+  "serial": null,
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB BuNo 92433 / N773RD not on museum page",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7096": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/grumman-tbf-avenger/",
+  "serial": null,
+  "variant_site": "Grumman TBF Avenger (page title)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic and titled TBF; DB has TBM-3E BuNo 85938 / N7226C - variant not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7097": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/grumman-j2f-duck/",
+  "serial": null,
+  "variant_site": "Grumman J2F Duck",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB BuNo 1649 / N63850 not on museum page"
+  ],
+  "confidence": "medium"
+ },
+ "7098": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/on-market-marketeer/",
+  "serial": "44-34766 (USAAF serial); NX67807, N1243 (historic regs); DB N26BK",
+  "variant_site": "On Mark Marketeer (A-26 Invader executive conversion)",
+  "status": "on_display",
+  "f": "Surplus Invader 44-34766 that Dianna Cyrus raced as 'Huntress' (NX67807) in the 1947 Bendix, later converted to an On Mark Marketeer executive transport (N1243) for Superior Oil. Restored as a Marketeer in 1995, it arrived on loan to the museum in fall 2019.",
+  "issues": [
+   "mismatch vs DB: variant - museum presents it as On Mark Marketeer conversion, DB says A-26B",
+   "on loan to museum (not owned)",
+   "current reg N26BK not on museum page; c/n 28045 consistent with 44-34766"
+  ],
+  "confidence": "high"
+ },
+ "7099": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/north-american-b-25/",
+  "serial": "44-30823 (USAAF serial); N1042B (FAA reg)",
+  "variant_site": "North American B-25J, later VB-25J/VB-25N",
+  "status": "on_display",
+  "f": "Built as B-25J 44-30823 and converted for VIP use as a VB-25J then VB-25N; long a film-camera ship as 'Pacific Prowler' (Disney Circle-Vision work among others). Acquired in 2013 and flown as 'God and Country'.",
+  "issues": [
+   "DB construction_number '44-30823A' is actually the military serial (FAA-recorded form)",
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7100": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/north-american-t-6-texan/",
+  "serial": null,
+  "variant_site": "North American SNJ/AT-6 Texan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB SNJ-3 N696WM not confirmed by museum",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7101": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/north-american-t-28-trojan/",
+  "serial": null,
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB 51-7789 (USAF) / N28RE not on museum page",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7102": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/hawker-sea-fury/",
+  "serial": null,
+  "variant_site": "Hawker Sea Fury",
+  "status": "on_display",
+  "f": "Re-engined with a Wright R-3350 radial in place of the original Bristol Centaurus.",
+  "issues": [
+   "page gives no mark/serial; DB WJ288 (RN serial) / N15S unconfirmed; DB variant Mk 10 is doubtful - WJ288 is usually listed as an FB.11",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7103": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/stearman/",
+  "serial": null,
+  "variant_site": "Boeing-Stearman Model 75 Kaydet",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB PT-17 N5635V not confirmed by museum",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7104": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "FAA reg N824KM held by museum founder; may be stored/flying elsewhere"
+  ],
+  "confidence": "medium"
+ },
+ "7105": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "FAA reg N2445 held by museum founder"
+  ],
+  "confidence": "medium"
+ },
+ "7106": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/c-41/",
+  "serial": "c/n 2053; NC15473, N12, N43, N54595, N41HQ (regs)",
+  "variant_site": "Douglas C-41 (built as DC-3A)",
+  "status": "on_display",
+  "f": "Douglas built it in 1938 as a DC-3A (c/n 2053) for the Army as the C-41 staff transport used by Gen. Hap Arnold. Postwar it flew for Southern Airways, the CAA/FAA, a Missouri university and Otis Spunkmeyer before reaching the museum.",
+  "issues": [
+   "DB variant DC-3A ok but museum identifies it as C-41 military staff transport - add designation",
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7107": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/c-47-sky-king/",
+  "serial": "42-32832 (USAAF serial); NC75412, N5106, N5106X (regs); c/n 9058",
+  "variant_site": "Douglas C-47-DL 'Sky King' (converted to DC-3C)",
+  "status": "under_restoration",
+  "f": "C-47-DL 42-32832 flew with the 53rd Troop Carrier Squadron, dropping paratroopers on D-Day and towing gliders during Market Garden; it is the last survivor of that squadron's original 13 aircraft. Postwar it became DC-3C NC75412, later N5106X with Southern Illinois University.",
+  "issues": [
+   "mismatch vs DB: variant - DB 'DC-3 C' omits C-47-DL / 42-32832 identity",
+   "status: museum says currently undergoing restoration into D-Day scheme (date of statement unknown)"
+  ],
+  "confidence": "high"
+ },
+ "7108": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "museum has one generic Lodestar page; cannot tell whether it is N250D or N1940S; both FAA-registered to museum founder",
+   "possible duplicate-page ambiguity"
+  ],
+  "confidence": "low"
+ },
+ "7109": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/lockheed-lodestar/",
+  "serial": null,
+  "variant_site": "Lockheed Lodestar (Model 18)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic, lists under Warbirds; assigned to the 1943-built N1940S (c/n 2509) by inference only - could be N250D"
+  ],
+  "confidence": "low"
+ },
+ "7110": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/ford-4at-tri-motor/",
+  "serial": "NC9612",
+  "variant_site": "Ford 4-AT Tri-Motor",
+  "status": "on_display",
+  "f": "NC9612 'Westwind' passed through Hawaiian ownership around Pearl Harbor (strafing damage claimed), was leased to TWA as 'City of Los Angeles' in 1949, then served as a water bomber and smokejumper aircraft before museum display in Florida and Virginia; it arrived at Mount Pleasant in May 2014.",
+  "issues": [
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7111": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/stout-bushmaster-2000/",
+  "serial": "N7501V",
+  "variant_site": "Stout Bushmaster 2000",
+  "status": "on_display",
+  "f": "The first Bushmaster, a 1966-assembled Ford Tri-Motor derivative formerly at Greg Herrick's Golden Wings Museum, joined the museum in 2019.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7112": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/fairchild-71/",
+  "serial": null,
+  "variant_site": "Fairchild 71",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; N9135 not on museum page"
+  ],
+  "confidence": "medium"
+ },
+ "7113": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/fairchild-22-model-c7/",
+  "serial": null,
+  "variant_site": "Fairchild 22 Model C7",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB variant C7F / N9396 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "7114": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/fleetwings-seabird/",
+  "serial": "NC16793",
+  "variant_site": "Fleetwings Seabird (Model F-5 per page)",
+  "status": "on_display",
+  "f": "Flown by Channing Clark of Los Angeles for four decades, then owned by Greg Herrick and Walt Bowe; it went on display at the museum in November 2023.",
+  "issues": [
+   "mismatch vs DB: variant - museum says Model F-5; DB/FAA model F401 (FAA mirror records F401)"
+  ],
+  "confidence": "high"
+ },
+ "7115": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/piper-pa-23-apache-3/",
+  "serial": null,
+  "variant_site": "Spartan 7W Executive",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic (slug mislabeled piper-pa-23-apache-3); N17662 not on page"
+  ],
+  "confidence": "medium"
+ },
+ "7116": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/curtiss-robin/",
+  "serial": null,
+  "variant_site": "Curtiss Robin",
+  "status": "on_display",
+  "f": "Appeared in the 2010 film 'Pearl' about a Chickasaw woman barnstorming in a Robin; now fitted with a Continental R-670.",
+  "issues": [
+   "no reg on page; N3277G unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "7117": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/travel-air-4000/",
+  "serial": null,
+  "variant_site": "Travel Air 4000",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; N1004 not on page"
+  ],
+  "confidence": "medium"
+ },
+ "7118": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "museum's Travel Air 6000 page is NC8112 (6000-B), not this N377M A-6000-A; FAA mirror shows N377M with Pleasant Aviation LLC (founder-linked) - possibly real but unlisted"
+  ],
+  "confidence": "medium"
+ },
+ "7119": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/waco-9/",
+  "serial": "NC1536; c/n 9",
+  "variant_site": "Waco 9",
+  "status": "on_display",
+  "f": "A 1925 Waco Nine, ninth built, restored over 14 years by Frank Pavliga with original details such as a steerable tailskid and no brakes; believed the only flyable example.",
+  "issues": [
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7120": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/waco-sre/",
+  "serial": "NC20961; USAAF 42-38271 (UC-72); NC571",
+  "variant_site": "Waco SRE",
+  "status": "on_display",
+  "f": "Impressed into the USAAF in 1942 as UC-72 42-38271, then flew with the CAA as NC571 before a late-1980s restoration in Missouri restored NC20961. It joined the museum in 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7121": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/waco-upf-7-1/",
+  "serial": "NC656K; c/n 5007",
+  "variant_site": "Stearman C3 (C3R)",
+  "status": "on_display",
+  "f": "Wright J6-powered Stearman C3R c/n 5007, added to the collection in 2021.",
+  "issues": [
+   "page slug says waco-upf-7-1 but content is the Stearman C3"
+  ],
+  "confidence": "high"
+ },
+ "7122": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7123": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/stinson-tri-motor/",
+  "serial": "NC15165",
+  "variant_site": "Stinson Model A (6000-A) Tri-Motor",
+  "status": "on_display",
+  "f": "The last surviving Stinson Model A trimotor, recovered from Alaska (where firefighters protected the wreck during a tundra fire) and restored by Greg Herrick's Golden Wings Museum; the museum later bought it and flies it.",
+  "issues": [
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7124": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/stinson-tri-motor-model-b/",
+  "serial": "NC11153",
+  "variant_site": "Stinson SM-6000-B Tri-Motor",
+  "status": "on_display",
+  "f": "Built at Wayne, Michigan in 1931, it served four airlines and now carries its 1932 American Airways scheme; a former ride aircraft restored again by Golden Wings, it joined the museum in 2019.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7125": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "FAA reg N18422 held by the museum"
+  ],
+  "confidence": "medium"
+ },
+ "7126": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/new-standard-d25/",
+  "serial": "NC7286",
+  "variant_site": "New Standard D-25",
+  "status": "on_display",
+  "f": "A longtime ride-hopping biplane bought airworthy, then restored in Ohio, finished in 2022.",
+  "issues": [
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7127": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/piper-pa-12/",
+  "serial": "NC17M; c/n 7",
+  "variant_site": "Paramount Cabinaire (Model 165)",
+  "status": "on_display",
+  "f": "Walter Carr flew this Cabinaire to 15th in the 1930 National Air Tour; it joined the museum in 2023.",
+  "issues": [
+   "page slug mislabeled piper-pa-12"
+  ],
+  "confidence": "high"
+ },
+ "7128": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/cessna-c-165/",
+  "serial": "NC32455",
+  "variant_site": "Cessna C-165 Airmaster",
+  "status": "on_display",
+  "f": "One of the final Airmasters, first owned by actor Bob Cummings, who named it 'Spinach III'.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7129": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/ryan-scw-145/",
+  "serial": null,
+  "variant_site": "Ryan SC (Continental 6-cyl, postwar-assembled)",
+  "status": "on_display",
+  "f": "Assembled after WWII from original prewar Ryan SC parts plus custom pieces, and powered by a Continental flat-six instead of the usual Warner radial.",
+  "issues": [
+   "mismatch vs DB: variant - museum describes a Continental-powered SC, DB/FAA say SCW-145 (radial)"
+  ],
+  "confidence": "medium"
+ },
+ "7130": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/howarddga11/",
+  "serial": "NC18207",
+  "variant_site": "Howard DGA-11",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "joined museum 2022; otherwise type-generic"
+  ],
+  "confidence": "high"
+ },
+ "7131": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/lockheed-vega-dl-1b/",
+  "serial": "NC12288; c/n 161",
+  "variant_site": "Lockheed/Detroit Vega DL-1B",
+  "status": "on_display",
+  "f": "One of ten metal-fuselage Detroit-built Vegas, first sold to John Morrell & Co. as 'Morrell's Pride II', later a Braniff airliner and an Alaska Highway construction transport. Rebuilt in 1969 and again by John Magoffin in 2014, it joined the museum in winter 2020.",
+  "issues": [
+   "mismatch vs DB: variant - museum says DL-1B, DB says DL-1 (FAA mirror also DL-1)",
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ },
+ "7132": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7133": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/beechcraft-model-18/",
+  "serial": null,
+  "variant_site": "Beechcraft Model 18",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; D18S N90502 unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "7134": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "museum's Model 17 page is B17E c/n 49 NC14458, not this D17S N1180V (c/n 6904, FAA registration pending)",
+   "possible confusion with B17E - verify"
+  ],
+  "confidence": "medium"
+ },
+ "7135": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7136": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/cessna-l-19-bird-dog/",
+  "serial": null,
+  "variant_site": "Cessna L-19 Bird Dog",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; 50-1567 (US Army serial) / N5563 unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "7137": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7138": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7139": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/piper-pa-23-apache/",
+  "serial": null,
+  "variant_site": "Piper PA-23 Apache",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "two generic Apache pages; pairing to N2108P arbitrary"
+  ],
+  "confidence": "low"
+ },
+ "7140": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/piper-pa-23-apache-2/",
+  "serial": null,
+  "variant_site": "Piper PA-23 Apache (on amphibious floats per photo)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "two generic Apache pages; pairing to N34DA arbitrary"
+  ],
+  "confidence": "low"
+ },
+ "7141": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "no T-34C anywhere on museum site; five near-identical seed records - verify these belong to the museum"
+  ],
+  "confidence": "low"
+ },
+ "7142": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "no T-34C anywhere on museum site; five near-identical seed records - verify these belong to the museum"
+  ],
+  "confidence": "low"
+ },
+ "7143": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "no T-34C anywhere on museum site; five near-identical seed records - verify these belong to the museum"
+  ],
+  "confidence": "low"
+ },
+ "7144": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "no T-34C anywhere on museum site; five near-identical seed records - verify these belong to the museum"
+  ],
+  "confidence": "low"
+ },
+ "7145": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "no T-34C anywhere on museum site; five near-identical seed records - verify these belong to the museum"
+  ],
+  "confidence": "low"
+ },
+ "7146": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/uh-1huey/",
+  "serial": null,
+  "variant_site": "Bell UH-1H (1967)",
+  "status": "on_display",
+  "f": "Served with D Troop, 3rd/5th Cavalry in Vietnam from February 1970 on lift and command-and-control missions, logging over 2,000 combat hours before an RPG hit to the tail rotor in September 1970 ended its tour.",
+  "issues": [
+   "page gives build year 1967 only; matched to 67-17238 (Army serial) / N443ZB by year",
+   "airworthy, may be away"
+  ],
+  "confidence": "medium"
+ },
+ "7147": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "second UH-1H 68-15419 (Army serial) / N4439B not on site; FAA registration pending"
+  ],
+  "confidence": "medium"
+ },
+ "7148": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/cobra/",
+  "serial": null,
+  "variant_site": "Bell AH-1 Cobra",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; DB TAH-1P 76-22599 / N599HF unconfirmed (FAA mirror shows a non-museum owner)"
+  ],
+  "confidence": "low"
+ },
+ "7149": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/bell-47/",
+  "serial": null,
+  "variant_site": "Hughes OH-6A Cayuse",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum presents OH-6A; DB/FAA 369A (civil designation) - likely same airframe",
+   "page slug mislabeled bell-47"
+  ],
+  "confidence": "medium"
+ },
+ "7150": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7151": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7152": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/gee-bee-qed/",
+  "serial": "NR14307 (replica marks)",
+  "variant_site": "Gee Bee R-6H QED replica ('Super QED') by Jim Moss",
+  "status": "on_display",
+  "f": "A Jim Moss-built replica completed 2002-2013 from Howell Miller drawings, enlarged to take a Wright R-1820 with an S-2 Tracker cowling. After storage it joined the museum in 2023 and was reworked at its Urbana, Ohio shop.",
+  "issues": [
+   "replica - DB description already notes it"
+  ],
+  "confidence": "high"
+ },
+ "38490": {
+  "url": "https://midamericaflightmuseum.com/portfolio-items/douglas-dc-3/",
+  "serial": "NC17334 (DB); c/n 1920 per FAA mirror",
+  "variant_site": "Douglas DC-3 'Flagship Detroit'",
+  "status": "on_display",
+  "f": "American Airlines took delivery in March 1937 of this early DC-3, its 24th; it stayed in airline service through the war and appeared in American's 1940s advertising. It joined the museum in October 2026.",
+  "issues": [
+   "museum page gives no reg; FAA mirror lists owner as Flagship Detroit Foundation - may be loan/partnership",
+   "airworthy, may be away"
+  ],
+  "confidence": "high"
+ }
+}

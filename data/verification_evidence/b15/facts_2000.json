@@ -1,0 +1,166 @@
+{
+ "14837": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-english-electric-canberra-b-i-6-wt309/",
+  "serial": "WT309",
+  "variant_site": "English Electric Canberra B(I).6",
+  "status": "on_display",
+  "f": "Delivered to the RAF in 1955 and assigned to the RAE Armament (later Weapons) Flight at Farnborough from July 1957, flying bombing and fuzing trials from Farnborough and West Freugh until the mid-1980s. After a final spell of trials and apprentice instruction at Boscombe Down it was scrapped in 1988, and FAST members bought the cockpit/nose section that is now shown.",
+  "issues": [
+   "partial airframe: cockpit/nose section only (DB description says so, but completeness field is 'complete' - should be partial)"
+  ],
+  "confidence": "high"
+ },
+ "14838": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-hawker-hunter-t-mk7-wv383/",
+  "serial": "WV383",
+  "variant_site": "Hawker Hunter T.7 (converted from F.4)",
+  "status": "on_display",
+  "f": "Originally a single-seat F.4 that was rebuilt as a T.7 after a 1956 wheels-up landing, it served with RAF squadrons in Germany and the Far East before joining RAE Farnborough in 1971. Fitted with twin HUDs, nose TV, low-light TV, FLIR and NVG equipment for night low-level research, it carries the nose name 'Hecate - Lady of the Night'; it last flew in 1998 and has been displayed at FAST since 2002.",
+  "issues": [
+   "DB lacks nickname 'Hecate - Lady of the Night' (suggest aircraft_name)"
+  ],
+  "confidence": "high"
+ },
+ "14839": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-hawker-hunter-t7-xl563-institute-of-aviation-medicine/",
+  "serial": "XL563",
+  "variant_site": "Hawker Hunter T.7",
+  "status": "on_display",
+  "f": "The first production T.7, first flown from Dunsfold in October 1957, it did trials at Boscombe Down and supported the P.1127 and Bristol T.188 programmes before joining the RAF Institute of Aviation Medicine at Farnborough in 1963. It flew aircrew clothing and g-protection trials there until retiring in 1993, then stood on a plinth at the Officers' Mess before being dismantled and sold; FAST later bought back most parts and reassembled it.",
+  "issues": [
+   "DB description says Empire Test Pilots' School aircraft; museum says RAF Institute of Aviation Medicine (IAM) - DB description wrong"
+  ],
+  "confidence": "high"
+ },
+ "14840": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-folland-gnat-xp516/",
+  "serial": "XP516 (8580M)",
+  "variant_site": "Folland Gnat T.1",
+  "status": "on_display",
+  "f": "First flown in March 1963, it served mostly with 4 FTS, with loans to the Ministry of Technology and CFS including use as a Red Arrows spare. It became instructional airframe 8580M at Valley in 1978, then went to Farnborough in 1979 for vibration testing before retiring to FAST; its rear fuselage is from sister aircraft XP532.",
+  "issues": [
+   "composite airframe: aft fuselage from XP532 (originally from XS101) - not noted in DB",
+   "museum does not state the code 16 in DB description (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "14841": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-westland-scout-xp848/",
+  "serial": "XP848 (c/n F.9474)",
+  "variant_site": "Westland Scout (AH.1 implied; mark not stated on museum page)",
+  "status": "on_display",
+  "f": "Built as c/n F.9474 and first flown at White Waltham in April 1962, it went through trials at Boscombe Down and served with Army units in the UK and Germany. It later became a gate guard at Princess Marina College and was moved by road to FAST in September 2015.",
+  "issues": [
+   "DB construction_number null; museum gives c/n F.9474"
+  ],
+  "confidence": "high"
+ },
+ "14842": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-english-electric-bac-lightning-t-5-xs420/",
+  "serial": "XS420",
+  "variant_site": "English Electric/BAC Lightning T.5",
+  "status": "on_display",
+  "f": "A two-seat T.5 trainer derived from the F.3, displayed as the museum's gate guard. It is privately owned and on loan to FAST.",
+  "issues": [
+   "on loan from private owner - not noted in DB",
+   "code 420 / 226 OCU markings not stated by museum (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "14843": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum publishes only aircraft on display; no mention of XV631 anywhere on site",
+   "partial airframe: cabin only per DB, completeness field says 'complete'"
+  ],
+  "confidence": "low"
+ },
+ "14844": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-anglo-french-puma-xw241/",
+  "serial": "XW241",
+  "variant_site": "Aerospatiale SA.330E Puma (converted from SA.330A prototype)",
+  "status": "on_display",
+  "f": "First flown in July 1968 as an SA.330A prototype and later converted to SA.330E, it went to Westland in 1968 as the pattern aircraft for the RAF Puma HC.1. Acquired by the RAE in 1973/74 and based at RAE Bedford, it was heavily instrumented for flight-dynamics and rotor research (including modified main rotor blades feeding into BERP), then used by QinetiQ for EMC work before donation to FAST.",
+  "issues": [
+   "DB description says research flying at Farnborough; museum says RAE Bedford",
+   "museum gives acquisition year as 1973 on index and 1974 on detail page",
+   "DB lacks prototype/pattern-aircraft history"
+  ],
+  "confidence": "high"
+ },
+ "14845": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-anglo-french-jaguar-xw566/",
+  "serial": "XW566 (prototype B08)",
+  "variant_site": "SEPECAT Jaguar B prototype",
+  "status": "on_display",
+  "f": "The eighth and last Jaguar prototype and the first British-assembled example, first flown from Warton in April 1971 and used by the manufacturer for nav/attack, LLTV and helmet-sight development. It moved to RAE Farnborough in 1982 for HUD, LLTV and vibration trials, was grounded in 1985 for EMC and lightning-strike work, and has been on loan to FAST since QinetiQ retired it in 2004.",
+  "issues": [
+   "on loan (from QinetiQ) - not noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "14846": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-hawker-siddeley-harrier-t4-xw934/",
+  "serial": "XW934 (c/n 212017)",
+  "variant_site": "Hawker Siddeley Harrier T.4",
+  "status": "on_display",
+  "f": "Flown into RAE Farnborough in 1990 at the end of its service career, it was used as an electromagnetic-compatibility test vehicle. QinetiQ donated it to FAST in 2009, complete with its systems.",
+  "issues": [
+   "DB construction_number null; museum gives c/n 212017",
+   "museum does not mention code Y / 20 Sqn / 233 OCU markings (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "14847": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum publishes only aircraft on display; XZ166 not mentioned on site",
+   "archive-aircraft-collection page mentions 'one of the last operational Lynx HA5' in complete form alongside the Harrier - likely a garbled reference to AH.7 ZD280, not this HAS.2"
+  ],
+  "confidence": "low"
+ },
+ "14848": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-westland-lynx/",
+  "serial": "ZD280",
+  "variant_site": "Westland Lynx AH.7",
+  "status": "on_display",
+  "f": "An Army Air Corps Lynx AH.7 from the type's final years in service, which ended in July 2015, now on loan to FAST. It is fitted with the BERP rotor blades developed jointly by RAE and Westland.",
+  "issues": [
+   "on loan - not noted in DB",
+   "archive page refers to a 'Lynx HA5' displayed complete next to the Harrier; probably this airframe (typo on museum site)"
+  ],
+  "confidence": "high"
+ },
+ "14849": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Hall 2 has a 'Target Drones' area but only the Shorts SD3 Stiletto is named; ZG631/Chukar not mentioned",
+   "DB model_name MQM-74 vs model Chukar D.2 - check designation consistency"
+  ],
+  "confidence": "low"
+ },
+ "14850": {
+  "url": "https://airsciences.org.uk/aircraft-on-display-gaf-jindivik-zj496/",
+  "serial": "ZJ496",
+  "variant_site": "GAF Jindivik (mark not stated)",
+  "status": "on_display",
+  "f": "A Jindivik target drone that flew 12 sorties, most UK Jindiviks being operated by the RAE from Llanbedr over the Aberporth range. It is displayed mounted on its original take-off trolley.",
+  "issues": [
+   "museum does not state the mark (DB: 900) or the ex-A92-901 identity - unconfirmed",
+   "museum page photo captions misprint serial as XJ496"
+  ],
+  "confidence": "medium"
+ }
+}

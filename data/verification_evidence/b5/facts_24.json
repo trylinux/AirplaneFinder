@@ -1,0 +1,1065 @@
+{
+ "56": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Exhibits/cockpits",
+  "serial": "64-17977 (cockpit section only)",
+  "variant_site": "Lockheed SR-71A Blackbird (cockpit section)",
+  "status": "not_on_site",
+  "f": "The museum holds only the forward cockpit section of SR-71A 64-17977, built in 1964, which visitors can sit in at the Cockpits exhibit in the Great Gallery. No complete SR-71A airframe is listed in the collection.",
+  "issues": [
+   "not listed by museum as a complete aircraft",
+   "mismatch vs DB: serial (DB 61-7976; museum's only SR-71 item is the cockpit of 64-17977)",
+   "DB description (transcontinental record) does not fit anything the museum lists; likely bad seed record or confusion with M-21 60-6940 (id 6454)"
+  ],
+  "confidence": "medium"
+ },
+ "121": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-vc-137b-707-120sam-970-air-force-one",
+  "serial": "58-6970",
+  "variant_site": "Boeing VC-137B (707-120) SAM 970",
+  "status": "on_display",
+  "f": "SAM 970 was the first jet delivered for presidential use in 1959 and flew Eisenhower, Kennedy, Johnson and Nixon before later VIP and diplomatic duties. It is on loan from the National Museum of the USAF and displayed in the Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6385": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aeronca-c-2",
+  "serial": "301-23 / N30RC",
+  "variant_site": "Aeronca C-2",
+  "status": "on_display",
+  "f": "A 1929 C-2 formerly owned by Robert Cansdale and donated in 1986; it is fitted with the larger E-113 engine normally used on the C-3. Hangs in the Great Gallery.",
+  "issues": [
+   "DB missing registration N30RC / serial 301-23"
+  ],
+  "confidence": "high"
+ },
+ "6386": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aeronca-l-3b-o-58b-grasshopper",
+  "serial": "9223 / N47427",
+  "variant_site": "Aeronca L-3B Grasshopper",
+  "status": "on_display",
+  "f": "Built in 1943, this L-3B passed through private owners after 1954, was restored in Ohio around 1979-80, and was repainted in wartime colors by Aeronca, Inc. before being donated. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6387": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/albatros-dva-reproduction",
+  "serial": "NX36DV",
+  "variant_site": "Albatros D.Va (1984 reproduction)",
+  "status": "on_display",
+  "f": "Reproduction completed in 1984 for the Champlin collection, with airframe by Art Williams and finishing by Jim and Zona Appleby; it carries an original Mercedes D.IIIa engine and Hans Joachim von Hippel's markings. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6388": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/alexander-eaglerock",
+  "serial": "469 / N4648",
+  "variant_site": "Alexander Eaglerock Combo-Wing",
+  "status": "elsewhere",
+  "f": "A 1928 Eaglerock restored by brothers Frank and Victor Hansen in memory of their barnstormer father and acquired by the museum in 1998. The museum lists it as on loan to Seattle-Tacoma International Airport.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum lists it on loan to Sea-Tac airport, which the DB description itself says)",
+   "mismatch vs DB: variant (museum: Combo-Wing; DB aliases say Long-Wing)"
+  ],
+  "confidence": "high"
+ },
+ "6389": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/antonov-2-colt",
+  "serial": "1G17527 / N61SL",
+  "variant_site": "Antonov An-2 Colt",
+  "status": "on_display",
+  "f": "This An-2 flew the 1998 re-creation of the Wilkins-Eielson transpolar flight, including a North Pole landing, and was ferried to Seattle by Shane Lundgren in 1999 after being donated with Air Berlin. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6390": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/apollo-17-lunar-module-ascent-stage-mock",
+  "serial": null,
+  "variant_site": "Apollo 17 Lunar Module Ascent Stage (mock-up)",
+  "status": "on_display",
+  "f": "A full-size ascent-stage model built single-handedly by artist Steven Brower as a research project; it is on loan from Brower and displayed in the Apollo exhibit.",
+  "issues": [
+   "replica not noted in model fields (DB manufacturer 'Grumman'; museum item is an artist-built mock-up on loan)"
+  ],
+  "confidence": "high"
+ },
+ "6391": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aviatik-berg-di",
+  "serial": "101.4",
+  "variant_site": "Aviatik (Berg) D.I",
+  "status": "on_display",
+  "f": "A rare original Thöne & Fiala-built D.I bought in Europe by Art Williams in 1976; after the war it had been converted to a two-seat civil machine, and Doug Champlin completed its return to 1918 fighter configuration. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6392": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/beech-c-45h-expeditor",
+  "serial": "51-11696 / N115ME",
+  "variant_site": "Beech C-45H Expeditor (Model D18S)",
+  "status": "on_display",
+  "f": "Built in 1942, remanufactured to C-45G and later C-45H standard, then flown for years by Mercy Flights of Medford, Oregon as an air ambulance nicknamed 'Iron Annie'. Great Gallery.",
+  "issues": [
+   "DB missing registration N115ME"
+  ],
+  "confidence": "high"
+ },
+ "6393": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bell-uh-1h-iroquois-huey",
+  "serial": "69-15140",
+  "variant_site": "Bell UH-1H Iroquois (Huey)",
+  "status": "on_display",
+  "f": "Delivered in 1970, this Huey logged about 1,400 combat hours in Vietnam, later served the Alaska National Guard and King County Sheriff's search-and-rescue unit, and was donated in 2003. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6394": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-100p-12f4b",
+  "serial": "1143 / N872H",
+  "variant_site": "Boeing Model 100 (P-12/F4B)",
+  "status": "on_display",
+  "f": "One of four civil export versions of the F4B-1, it served Pratt & Whitney as an engine test bed with several different radials. Restored to flying condition after 1977, it wears 95th Pursuit Squadron P-12 colors. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6395": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-247d",
+  "serial": "1729 / N13347",
+  "variant_site": "Boeing 247D",
+  "status": "on_display",
+  "f": "Delivered to Pacific Air Transport in 1933, this 247 later flew for airlines in North and Central America and as a crop duster before restoration; its last flight was from Paine Field to Boeing Field in 2016. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6396": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-727-100",
+  "serial": "18293 / N7001U",
+  "variant_site": "Boeing 727-100",
+  "status": "on_display",
+  "f": "The first 727 built; after flight testing it flew passenger service with United until donated in 1991. It flew from the Restoration Center to Boeing Field in 2016 and is in the Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6397": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-737-130",
+  "serial": "19437 / NASA 515 (N515NA)",
+  "variant_site": "Boeing 737-130",
+  "status": "on_display",
+  "f": "The first 737 produced and the last new aircraft built at Boeing Plant 2; NASA Langley flew it for decades as the NASA 515 research testbed. On loan from NASA, Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6398": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-747-121",
+  "serial": "20235 / N7470",
+  "variant_site": "Boeing 747-121 (RA001)",
+  "status": "on_display",
+  "f": "RA001, the first 747, served as a Boeing engine and systems testbed after certification and was donated after its final flight in 1995; it was restored in 2013-14. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6399": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-787-dreamliner",
+  "serial": "ZA003",
+  "variant_site": "Boeing 787-8 Dreamliner",
+  "status": "on_display",
+  "f": "ZA003, the third Dreamliner, first flew in 2010 and toured 23 countries on Boeing's Dream Tour; its cabin is part airliner, part flight-test and part exhibit. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6400": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-80a-1",
+  "serial": "1082 / N224M",
+  "variant_site": "Boeing 80A-1",
+  "status": "on_display",
+  "f": "The only surviving Model 80, retired by United in 1934, later used as a cargo hauler in Alaska and rescued from an Anchorage dump in 1960; its restoration helped found the museum. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6401": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-bw-replica",
+  "serial": "1A - Replica / N1916",
+  "variant_site": "Boeing B&W Model 1A (1966 replica)",
+  "status": "on_display",
+  "f": "A 1966 replica built by Jobmaster of Renton for Boeing's 50th anniversary, with a steel-tube fuselage and Lycoming engine instead of the original Hall-Scott. On loan from Boeing, Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6402": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-17f-flying-fortress",
+  "serial": "42-29782 / N17W",
+  "variant_site": "Boeing B-17F Flying Fortress",
+  "status": "on_display",
+  "f": "Built at Plant 2 in 1943 and used stateside as a trainer, it later worked as a sprayer and fire bomber as N17W and appeared in three films including Memphis Belle. Restored from 1991 and named Boeing Bee, it is in the Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6403": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-29-superfortress",
+  "serial": "44-69729",
+  "variant_site": "Boeing B-29 Superfortress 'T-Square 54'",
+  "status": "on_display",
+  "f": "T-Square 54 flew at least 37 combat missions with the 498th Bomb Group, later became a tanker in Korea, and was rescued from China Lake in 1986. On loan from the NMUSAF, Aviation Pavilion.",
+  "issues": [
+   "DB missing serial 44-69729"
+  ],
+  "confidence": "high"
+ },
+ "6404": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-52g-stratofortress",
+  "serial": "59-2584",
+  "variant_site": "Boeing B-52G Stratofortress",
+  "status": "on_display",
+  "f": "A Wichita-built G-model delivered in 1960 that flew Linebacker missions in Vietnam and retired in 1991; restored after years at Paine Field, it anchors the Vietnam Veterans Memorial Park next to the Aviation Pavilion. On loan from the NMUSAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6405": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/CH-47D-Chinook",
+  "serial": "91-00261",
+  "variant_site": "Boeing CH-47D Chinook 'My Old Lady'",
+  "status": "on_display",
+  "f": "Built in 1962 and accepted as the fifth Army Chinook in 1963, it was later upgraded to CH-47D, flew combat in Iraq, Kuwait and Afghanistan in 2009-11 with the Washington Army National Guard, and carries rare authorized nose art. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6406": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/boeing-inertial-upper-stage-mock",
+  "serial": null,
+  "variant_site": "Boeing Inertial Upper Stage (mock-up)",
+  "status": "on_display",
+  "f": "A full-scale IUS mock-up donated by Boeing in 1991, shown in the Space Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6407": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/boeing-lunar-roving-vehicle-engineering-mock",
+  "serial": null,
+  "variant_site": "Boeing Lunar Roving Vehicle (engineering mock-up)",
+  "status": "on_display",
+  "f": "An engineering mock-up Boeing used for fit checks and astronaut demonstrations, donated by Friends for Long Island's Heritage in 1991; displayed in the Apollo exhibit.",
+  "issues": [
+   "replica/mock-up status not noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "6408": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-model-40b-reproduction",
+  "serial": null,
+  "variant_site": "Boeing Model 40B (2007 reproduction)",
+  "status": "on_display",
+  "f": "A reproduction built by Century Aviation of Wenatchee, funded by William E. Boeing Jr., and hung in the Great Gallery in 2007.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6409": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-wb-47e-stratojet",
+  "serial": "51-7066",
+  "variant_site": "Boeing WB-47E Stratojet (restored as B-47E)",
+  "status": "on_display",
+  "f": "Delivered as a B-47E, it served SAC until 1963 and was converted to a WB-47E that flew the type's final weather mission in 1969; it has been restored to B-47E configuration. On loan from the National Naval Aviation Museum, Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6410": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowers-flybaby-1a",
+  "serial": "68-15 / N4339",
+  "variant_site": "Bowers Fly Baby 1A",
+  "status": "on_display",
+  "f": "Homebuilt by Al Stabler from plans bought in 1967, first flown in 1971 at Kitsap County Airport and retired in 1980 with about 130 hours. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6411": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowers-flybaby-prototype",
+  "serial": "N500F",
+  "variant_site": "Bowers Fly Baby (prototype)",
+  "status": "elsewhere",
+  "f": "The original prototype Peter Bowers built himself, first flown in 1960 and rebuilt with a new fuselage after a 1962 crash; acquired from the Dempsters in 2004. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, Everett, without saying it is being restored) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6412": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowlus-hawley-ba-100-baby-albatross",
+  "serial": "114 / N25605",
+  "variant_site": "Bowlus (Hawley) BA-100 Baby Albatross",
+  "status": "elsewhere",
+  "f": "One of three prototypes assembled in the Bowlus shop in 1940, later flown by Peter Bowers until 1967 and given to the museum in 1980. Displayed at the Restoration Center at Paine Field.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum says on display at the Restoration Center) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "high"
+ },
+ "6413": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/canadair-cl-13b-sabre-mk-6",
+  "serial": "23363 / N8686F",
+  "variant_site": "Canadair CL-13B Sabre Mk. 6",
+  "status": "on_display",
+  "f": "Delivered as a Mk 5 in 1954 and flown by the RCAF until 1969, it was upgraded to Mk 6 for an abandoned Pakistan sale and then used by Boeing as a chase plane from 1974. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6414": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/caproni-ca20",
+  "serial": "1",
+  "variant_site": "Caproni Ca.20",
+  "status": "on_display",
+  "f": "The sole Ca.20, kept by the Caproni family for over 85 years (latterly in a monastery) and acquired in 1999; it is shown unrestored. Personal Courage Wing, 2nd floor.",
+  "issues": [
+   "DB missing serial 1"
+  ],
+  "confidence": "high"
+ },
+ "6415": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/cessna-cg-2-glider",
+  "serial": "50 / N178V",
+  "variant_site": "Cessna CG-2",
+  "status": "on_display",
+  "f": "Bought and assembled in 1930 by ten members of Charlie McAllister's Yakima Glider Club, who flew it for a decade; donated in 1987. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6416": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/Cessna-O-2A",
+  "serial": "67-21363 / N18BB",
+  "variant_site": "Cessna O-2A",
+  "status": "elsewhere",
+  "f": "Flew forward air control in Southeast Asia from 1967 to 1969, then with the New York ANG until 1984, and later became a civil warbird before donation in 2014. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6417": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/chanute-herring-1896-biplane-glider-reproduction",
+  "serial": null,
+  "variant_site": "Chanute (Octave) 1896 Biplane Glider (1996 reproduction)",
+  "status": "on_display",
+  "f": "Built by Boeing engineer and hang-glider pilot Paul Dees for the 1996 centennial; slightly larger than the original. Museum Lobby.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6418": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/concorde",
+  "serial": "214 / G-BOAG",
+  "variant_site": "Concorde 102 (BAC/Aérospatiale) 'Alpha Golf'",
+  "status": "on_display",
+  "f": "Alpha Golf, the eighth British production Concorde, flew British Airways' final commercial Concorde service in October 2003 and set a New York-Seattle record on its delivery flight to the museum. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6419": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/curtiss-jn-4d-jenny-reproduction",
+  "serial": null,
+  "variant_site": "Curtiss JN-4D Jenny (titled Reproduction)",
+  "status": "on_display",
+  "f": "Originally a 1917 Springfield-built Army Jenny found as a pile of parts in Virginia; Paul and Lucy Whittier rebuilt it, remaking much of the wood, over 9,500 hours and donated it in 1985. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6420": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/curtiss-p-40n-warhawk",
+  "serial": "44-4192 / NL10626",
+  "variant_site": "Curtiss P-40N-30 Warhawk",
+  "status": "on_display",
+  "f": "Flown straight from the factory to storage in 1945 with about 60 hours, it was later displayed in Griffith Park and restored for Doug Champlin in 1979. Personal Courage Wing, 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6421": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/curtiss-robertson-robin-c-1",
+  "serial": "628 / N979K",
+  "variant_site": "Curtiss-Robertson Robin C-1",
+  "status": "on_display",
+  "f": "Repaired after tornado damage, restored as a C-1 in the late 1960s with a Wright R-760 engine, and on loan to the museum since 1972. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6422": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/de-havilland-dh-106-comet-mk-4c",
+  "serial": "6424 / N888WA",
+  "variant_site": "de Havilland D.H.106 Comet 4C",
+  "status": "under_restoration",
+  "f": "The first Comet 4C, flown by Mexicana as XA-NAR until 1970, stranded at Everett in 1979 and acquired in 1994. It has been under restoration at the Paine Field Restoration Center since 1995.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6423": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/perlan-glider",
+  "serial": null,
+  "variant_site": "DG Flugzeugbau DG-500M Perlan",
+  "status": "on_display",
+  "f": "A 1995 DG-500M modified with oxygen and science gear in place of its engine, flown by Steve Fossett and Einar Enevoldson to a 50,727 ft glider altitude record in 2006. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6424": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-4f-skyhawk-ii",
+  "serial": "154180",
+  "variant_site": "Douglas A-4F Skyhawk II",
+  "status": "on_display",
+  "f": "Delivered in 1967 and likely flown over Vietnam with VA-22, it later flew with the Blue Angels from 1980-86 and is painted as Blue Angel 4. On loan from the National Naval Aviation Museum, Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6425": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-dc-2",
+  "serial": "1368 / N1934D",
+  "variant_site": "Douglas DC-2",
+  "status": "on_display",
+  "f": "Delivered to Pan American in 1935, it flew in Mexico and Guatemala, then as a Johnson Flying Service smokejumper aircraft before restoration to airworthiness in 1982. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6426": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-dc-3",
+  "serial": "2245 / N138D",
+  "variant_site": "Douglas DC-3",
+  "status": "on_display",
+  "f": "Built for American Airlines in 1940, later flown by TWA and Ozark among others over 63,000 hours, bought by the museum in 1987 and painted in Alaska Airlines livery. Hangs in the Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6427": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fairchild-24w",
+  "serial": "206 / N37161",
+  "variant_site": "Fairchild 24W-41A",
+  "status": "on_display",
+  "f": "Built in 1941 and first owned by ventriloquist Edgar Bergen, it later saw Army use and was restored by Ragnar Pettersson, who donated it in 1985. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6428": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fieseler-fi-103-v1",
+  "serial": null,
+  "variant_site": "Fieseler Fi 103 'V1'",
+  "status": "on_display",
+  "f": "A composite assembled from parts recovered at the Mittelwerk factory, pairing an early warhead with a later wooden-wing airframe; markings suggest it was meant for air launch. Acquired in 2006, Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6429": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-dvii-reproduction",
+  "serial": "N38038",
+  "variant_site": "Fokker D.VII (reproduction)",
+  "status": "under_restoration",
+  "f": "Reproduction begun by Joe DeFiore and completed by Jim and Zona Appleby for Doug Champlin, with an original Mercedes engine and Rudolf Berthold's markings. The museum says it is currently offsite undergoing restoration.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6430": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-dviii-reproduction",
+  "serial": "NX7557U",
+  "variant_site": "Fokker D.VIII (1960s reproduction)",
+  "status": "on_display",
+  "f": "Built in the 1960s by E.O. Swearingen, flown for sport, bought by Doug Champlin in 1980; still has a Warner radial. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6431": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-dri-reproduction",
+  "serial": "NX2203",
+  "variant_site": "Fokker Dr.I (1972 reproduction)",
+  "status": "on_display",
+  "f": "Started by dentist Richard Coughlin in 1958 and finished in 1972, rebuilt for Champlin after an accident, and fitted with a Le Rhône rotary in 1990. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6432": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-eiii-reproduction",
+  "serial": "N3363G",
+  "variant_site": "Fokker E.III (1981 reproduction)",
+  "status": "on_display",
+  "f": "Commissioned by Doug Champlin and built in 1981 by Jim and Zona Appleby, with an original Oberursel rotary and Spandau gun. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6433": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/explorer-one-11-scale-model",
+  "serial": null,
+  "variant_site": "Explorer 1 (1:1 scale model)",
+  "status": "on_display",
+  "f": "A full-size model of the first US satellite, on loan from Chris Vancil and shown in the Apollo exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6434": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/general-motors-eastern-fm-2-wildcat",
+  "serial": "74512",
+  "variant_site": "General Motors (Eastern) FM-2 Wildcat",
+  "status": "on_display",
+  "f": "Accepted in late 1944 and assigned to VC-93 on an escort carrier, it later sat in a White Center park before being rescued and restored; on loan from the National Naval Aviation Museum, Personal Courage Wing 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6435": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/goodyear-f2g-1-super-corsair",
+  "serial": "88454 / NX4324",
+  "variant_site": "Goodyear F2G-1 Super Corsair",
+  "status": "elsewhere",
+  "f": "The first production F2G-1, used mostly at Patuxent River and stored in 1948 with 246 hours, later traded to Doug Champlin and brought to Seattle in 2003. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6436": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/goodyear-fg-1d-corsair",
+  "serial": "88382",
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "on_display",
+  "f": "Delivered in 1945, it ditched in Lake Washington in 1950 after a midair collision and was raised in 1983 after 30 years underwater, then restored. On loan from the National Naval Aviation Museum, Personal Courage Wing 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6437": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/granville-brothers-gee-bee-z-city-springfield",
+  "serial": "Turner T4 (reproduction) / NR77V",
+  "variant_site": "Granville Brothers Gee Bee Model Z (1978 reproduction)",
+  "status": "on_display",
+  "f": "Built by Bill Turner in 1978 as a flyable, somewhat enlarged and tamer copy, later used in the film The Rocketeer and bought by the museum in 2003. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6438": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/grumman-6e-intruder",
+  "serial": "158794",
+  "variant_site": "Grumman A-6E Intruder",
+  "status": "on_display",
+  "f": "In service from 1973 with nine squadrons including VA-52, it flew Gulf War strikes and was repainted to honor a crew lost over Vietnam in 1972. On loan from the National Naval Aviation Museum, Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6439": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/Grumman-EA-6B-Prowler",
+  "serial": "161884",
+  "variant_site": "Grumman EA-6B Prowler",
+  "status": "on_display",
+  "f": "Last flown by VAQ-134 at Whidbey Island and earlier used in Desert Storm, its final flight in 2015 delivered it to the museum on loan from the National Naval Aviation Museum. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6440": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/grumman-f-14a-tomcat",
+  "serial": "160382",
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "Delivered in 1977, it served with VF-84 and several other squadrons before ending its career at NSAWC in 2001 with nearly 5,000 hours. On loan from the National Naval Aviation Museum, Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6441": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/grumman-f9f-8-f-9j-cougar",
+  "serial": "31232",
+  "variant_site": "Grumman F9F-8 (F-9J) Cougar",
+  "status": "on_display",
+  "f": "Delivered in 1955 and used by Navy and Marine units, it was displayed at Marymoor Park from 1964 before transfer to the museum's predecessor in 1969; painted for VF-81. Aviation Pavilion.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6442": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/heath-parasol",
+  "serial": null,
+  "variant_site": "Heath Parasol (reproduction, built 1996-2008)",
+  "status": "on_display",
+  "f": "Built at the Restoration Center between 1996 and 2008 from Heath's 1926 plans, incorporating some parts from an original fuselage. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6443": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/howard-dga-15p",
+  "serial": "559 / N52947",
+  "variant_site": "Howard DGA-15P (Navy GH-1)",
+  "status": "in_storage",
+  "f": "Flown by the Navy as a GH-1 and later in civil hands, it was donated by Bob Richardson in 1990 and is stored at the Restoration Center & Reserve Collection awaiting restoration.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6444": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/insitu-areosonde-laima",
+  "serial": null,
+  "variant_site": "Insitu Aerosonde 'Laima'",
+  "status": "on_display",
+  "f": "Laima made the first unpiloted crossing of the North Atlantic in 1998, about 2,000 miles in under 27 hours, and was donated that November. Great Gallery UAV exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6445": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lamson-l-106-alcor-glider",
+  "serial": "18 / N924LR",
+  "variant_site": "Lamson L-106 Alcor",
+  "status": "on_display",
+  "f": "The only Alcor, an early composite sailplane with a pressurized cockpit built by Robert Lamson; it was used for Chinook Arch weather research in 1985-89 and donated in 1989. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6446": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lear-fan-2100",
+  "serial": "1 / N626BL",
+  "variant_site": "LearAvia Lear Fan 2100 (prototype)",
+  "status": "on_display",
+  "f": "The prototype, first flown in January 1981; its registration encodes Bill Lear's initials and birthday. Acquired with Moya Lear's help in 1989, Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6447": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/learjet-23",
+  "serial": "23-034 / N154AG",
+  "variant_site": "Learjet 23",
+  "status": "elsewhere",
+  "f": "A 1965 Learjet 23 donated by Aviation Equipment Resources in 2000; it stands as gate guard at the Restoration Center & Reserve Collection at Paine Field.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum says it is the Restoration Center gate guard) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "high"
+ },
+ "6448": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/letov-lf-107-lunakglider",
+  "serial": "N2170D",
+  "variant_site": "Letov LF-107 Luňák",
+  "status": "elsewhere",
+  "f": "Donated in 1987 by Mira Slovak, the Czech pilot who defected in 1953 and later raced hydroplanes, and still in his personal markings. On display at the Restoration Center & Reserve Collection in Everett.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum says on display at the Restoration Center) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "high"
+ },
+ "6449": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lilienthal-otto-1893-glider-reproduction",
+  "serial": null,
+  "variant_site": "Lilienthal (Otto) 1893 Glider (1987 reproduction)",
+  "status": "on_display",
+  "f": "Made by the Boeing Model Shop and donated in 1987 for the Great Gallery's opening; now shown in the Museum Lobby.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6450": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed1049g-super-constellation",
+  "serial": "4544 / CF-TGE",
+  "variant_site": "Lockheed 1049G Super Constellation",
+  "status": "on_display",
+  "f": "Delivered to Trans-Canada Airlines in 1954 as a 1049C and later upgraded; after years as a derelict, museum and airport lounge in Canada it was acquired in 2005, restored and trucked to Seattle in 2009. East Lawn.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6451": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-d-21b-drone",
+  "serial": "90-0510",
+  "variant_site": "Lockheed D-21B",
+  "status": "on_display",
+  "f": "Acquired from the USAF in 1993 and mated in 1994 with the surviving M-21 mothership in the Great Gallery; on loan from the NMUSAF.",
+  "issues": [
+   "museum lists model D-21B while displaying it mounted on the M-21 (as an M-21/D-21 pairing)"
+  ],
+  "confidence": "high"
+ },
+ "6452": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-f-104c-starfighter",
+  "serial": "N56-934 (as shown; i.e. 56-0934)",
+  "variant_site": "Lockheed F-104C Starfighter",
+  "status": "on_display",
+  "f": "Delivered in 1959 to the 479th TFW, later a test aircraft at Edwards and a gate guard; arrived in 1992 and is painted as a NASA F-104A. On loan from the NMUSAF, Great Gallery.",
+  "issues": [
+   "DB missing serial (museum shows 'N56-934')",
+   "displayed in NASA F-104A markings"
+  ],
+  "confidence": "high"
+ },
+ "6453": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-jetstar-cl-329-prototype",
+  "serial": "1001 / N329J",
+  "variant_site": "Lockheed JetStar prototype (CL-329)",
+  "status": "elsewhere",
+  "f": "The first of two twin-Orpheus JetStar prototypes, later a Lockheed executive jet and a maintenance trainer in Vancouver, acquired in 2016. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6454": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-m-21-blackbird",
+  "serial": "60-6940",
+  "variant_site": "Lockheed M-21",
+  "status": "on_display",
+  "f": "The sole surviving M-21, a two-seat A-12 derivative built to launch the D-21 drone; acquired in 1991, it hangs with a D-21 as the Great Gallery's centerpiece. On loan from the NMUSAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6455": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-martin-rq-3a-dark-star",
+  "serial": null,
+  "variant_site": "Lockheed Martin RQ-3A Dark Star (A/V #3)",
+  "status": "on_display",
+  "f": "Air vehicle #3 of the stealthy Dark Star program, which never flew; on loan from the NMUSAF and shown in the Great Gallery UAV exhibit.",
+  "issues": [
+   "museum identifies it as A/V #3; DB has no identifier"
+  ],
+  "confidence": "high"
+ },
+ "6456": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-model-10-e-electra",
+  "serial": "42-57213 / N72GT",
+  "variant_site": "Lockheed Model 10-E Electra",
+  "status": "on_display",
+  "f": "Built as a Model 10-A for Northwest Airlines in 1935 (NC14900), it served the USAAF, VARIG and the Brazilian AF, was converted to 10-E, and in 1997 Linda Finch flew it around the world retracing Earhart's route. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6457": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed-p-38l-lightning",
+  "serial": "44-53097 / NL3JB",
+  "variant_site": "Lockheed P-38L Lightning",
+  "status": "on_display",
+  "f": "One of the last Lightnings built, delivered as a P-38M, later flown by Honduras and private owners and converted back to single-seat P-38L for Doug Champlin; painted for Capt. John Purdy of the 475th FG. Personal Courage Wing, 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6458": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/Lockheed-YO-3A-Quiet-Star",
+  "serial": "69-18005",
+  "variant_site": "Lockheed YO-3A Quiet Star",
+  "status": "on_display",
+  "f": "Assembled around the fuselage of 69-18005, the sixth of 14 built, which served in Vietnam in 1970-72; restored by later owners and acquired in 2010.",
+  "issues": [
+   "museum page gives no display location; status left as DB on_display"
+  ],
+  "confidence": "medium"
+ },
+ "6459": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/messerschmitt-bf-109e-3",
+  "serial": "c/n 186 / NX109J",
+  "variant_site": "Messerschmitt Bf 109 E-3 (hybrid from Hispano HA 1112)",
+  "status": "on_display",
+  "f": "A hybrid that began as a Spanish-built HA 1112, flew in late-1960s films as G-AWHL and was bought by Doug Champlin in 1973; now in Hans Hahn's Battle of Britain colors. Personal Courage Wing, 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6460": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/north-american-p-51d-mustang",
+  "serial": "44-72423 (probable)",
+  "variant_site": "North American P-51D Mustang",
+  "status": "on_display",
+  "f": "Probably 44-72423, which went to Sweden after the war and then to Israel; data plates were removed so its identity is uncertain. Restored in Glenn Eagleston's 353rd FS markings. Personal Courage Wing.",
+  "issues": [
+   "serial is only 'likely' per museum"
+  ],
+  "confidence": "medium"
+ },
+ "6461": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/nieuport-bis-24-reproduction",
+  "serial": "N24RL (site shows 'N24Rl')",
+  "variant_site": "Nieuport 24bis (reproduction)",
+  "status": "on_display",
+  "f": "Built from Walt Redfern plans by Washington enthusiasts and finished by Ron Ochs, first flown in 1995, with a Le Rhône engine from a crashed 1920s Thomas-Morse Scout. Personal Courage Wing, 2nd floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6462": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/nieuport-27-reproduction",
+  "serial": "N5597M",
+  "variant_site": "Nieuport 27 (1980 reproduction)",
+  "status": "on_display",
+  "f": "Built in 1980 by Carl Swanson and Jerry Thornhill with a steel-tube structure and Gnome rotary; marked for Capt. G.B. Moore of RNAS No. 1 Squadron. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6463": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/nieuport-28-c1",
+  "serial": "14",
+  "variant_site": "Nieuport 28 C1 (original)",
+  "status": "on_display",
+  "f": "A restored original from a batch built for the US Navy, found on a Florida beach in 1920 and passed through Jarrett, Tallman and others before Champlin bought it in 1990; finished in 1999 in Quentin Roosevelt's markings. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6464": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/spad-xiii-s13",
+  "serial": "NX3883F",
+  "variant_site": "SPAD XIII (reproduction)",
+  "status": "on_display",
+  "f": "Built by Richard Day and finished by Herb Tischler, it depicts Seattle native Norman Archibald's 95th Aero Squadron SPAD and has an authentic Hispano-Suiza engine. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6465": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/sopwith-triplane-reproduction",
+  "serial": "N38057",
+  "variant_site": "Sopwith Triplane (1977 reproduction)",
+  "status": "on_display",
+  "f": "A highly accurate reproduction by Carl Swanson with a Clerget rotary. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6466": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/sopwith-camel-f1reproduction",
+  "serial": "NX6330",
+  "variant_site": "Sopwith Camel F.1 (1979 reproduction)",
+  "status": "on_display",
+  "f": "Flyable reproduction from the Applebys' Antique Aero, acquired by Champlin in 1979; uses a Warner radial and added brakes. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6467": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/northrop-yf-5a-n-156f-freedom-fighter",
+  "serial": "59-4987",
+  "variant_site": "Northrop YF-5A (N-156F) Freedom Fighter",
+  "status": "on_display",
+  "f": "The first of three N-156F prototypes, unveiled in 1959 and supersonic on its first flight; it later tested F-5 developments and was donated by the USAF in 1968. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6468": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/vought-xf-8a-xf8u-1-crusader",
+  "serial": "138899",
+  "variant_site": "Vought XF8U-1 (XF-8A) Crusader",
+  "status": "on_display",
+  "f": "The Crusader prototype, which made 509 test flights including two by John Glenn, went to the Smithsonian in 1960 and was restored at the museum's Restoration Center in the 1990s. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6469": {
+  "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/mikoyan-gurevich-mig-17",
+  "serial": "1406016 / IFJ-10",
+  "variant_site": "Mikoyan-Gurevich MiG-17F Fresco-C",
+  "status": "on_display",
+  "f": "A Soviet-built ex-Moroccan Air Force MiG-17F, the personal aircraft of Maj. Kabaj, transferred to the Champlin museum in 1983; it has a non-afterburning VK-1 and North Vietnamese markings. The museum lists it at the East Lot (temporary).",
+  "issues": [
+   "page exists but is not in the museum's aircraft index",
+   "museum location 'East Lot (Temporary)'",
+   "DB missing serial 1406016 / IFJ-10"
+  ],
+  "confidence": "medium"
+ },
+ "6470": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/mikoyan-gurevich-mig-21-pfm-fishbed-f",
+  "serial": "5411",
+  "variant_site": "Mikoyan-Gurevich MiG-21PFM",
+  "status": "on_display",
+  "f": "First flown in 1967 and flown by the Czech 11th Fighter Wing at Žatec, it was grounded after 1991, saved from scrap by Boeing employee Jim Blue and bought in 1994. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6471": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/mig-15",
+  "serial": "124079",
+  "variant_site": "Mikoyan-Gurevich MiG-15bis (Chinese modified)",
+  "status": "on_display",
+  "f": "Of unknown early history, it came from China in 1990 and was donated by the American Fighter Aces Association in 2003; it wears PLAAF colors with nine kill marks. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6472": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/mcdonnell-f-4c-f-110a-phantom-ii",
+  "serial": "64-0776",
+  "variant_site": "McDonnell F-4C Phantom II",
+  "status": "on_display",
+  "f": "Credited with three MiG-21 kills in May 1967 with the 389th TFS, it later flew nine years with the Oregon ANG. On loan from the NMUSAF, Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6473": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/McDonnell-Douglas-FA-18-Hornet",
+  "serial": "163106",
+  "variant_site": "McDonnell Douglas F/A-18A Hornet",
+  "status": "on_display",
+  "f": "Built in 1986 with a combat record including service with VFA-87; on loan from the National Naval Aviation Museum and displayed on the South Lawn.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6474": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/supermarine-spitfire-mkix",
+  "serial": "CBAF-1X-1886 / N521R",
+  "variant_site": "Supermarine Spitfire L.F. Mk IXe",
+  "status": "on_display",
+  "f": "Built at Castle Bromwich in 1944, flew with No. 126 Sqn on D-Day, then with the Dutch and Belgian air forces and as OO-ARF; later owned by Cliff Robertson. On long-term loan from the Apex Foundation, Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6475": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/stearman-pt-13a-kaydet-a75",
+  "serial": "75-055 / N8FL",
+  "variant_site": "Stearman PT-13A Kaydet",
+  "status": "on_display",
+  "f": "The 55th Kaydet built (1937), rebuilt in 1962 with a later Continental engine and donated in 1983. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6476": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/stearman-c-3b",
+  "serial": "166 / N7550",
+  "variant_site": "Stearman C-3B Sport Commercial",
+  "status": "on_display",
+  "f": "A 1928 C-3B used for Bureau of Commerce survey work and crop dusting, restored by R.J. McWhorter in 1966-72 as a Western Air Express mail plane and acquired in 1986. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6477": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/sikorsky-usa-hh-52-seaguard",
+  "serial": "62099 / CGNR1415",
+  "variant_site": "Sikorsky HH-52A Seaguard (S-62A)",
+  "status": "on_display",
+  "f": "Entered Coast Guard service in 1966, served at several air stations and on icebreakers, ended at Port Angeles and was restored by USCG volunteers for display in 2011. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6478": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/stinson-model-o",
+  "serial": "NC12817 (msn 10 assigned)",
+  "variant_site": "Stinson Model O (2010 reproduction)",
+  "status": "on_display",
+  "f": "Built by Jeff Paulson from photographs since no Model O survives, first flown in 2010 and awarded at Oshkosh; donated in 2012. Great Gallery.",
+  "issues": [
+   "DB missing registration NC12817"
+  ],
+  "confidence": "high"
+ },
+ "6479": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/royal-aircraft-factory-se5a-reproduction",
+  "serial": "NX910A",
+  "variant_site": "Royal Aircraft Factory S.E.5a (1988 reproduction)",
+  "status": "on_display",
+  "f": "One of three reproductions begun in Florida in 1971, completed for the Champlin collection in 1989 and painted as George Vaughn's No. 84 Sqn aircraft. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6480": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/republic-p-47d-f-47-thunderbolt",
+  "serial": "42-8205 / NX14519",
+  "variant_site": "Republic P-47D-2-RE Thunderbolt",
+  "status": "on_display",
+  "f": "A Farmingdale-built P-47D later supplied to Bolivia and used as a gate guard at La Paz; rebuilt to fly for Doug Champlin in 1981 in 325th FG checkertail markings. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6481": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/piper-j3c-65-cub",
+  "serial": "15641 / N88023",
+  "variant_site": "Piper J3C-65 Cub",
+  "status": "on_display",
+  "f": "A 1946 Cub flown by private owners and USAF base aero clubs, acquired in 1997. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6482": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/yakovlev-yak-9u",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-9U",
+  "status": "on_display",
+  "f": "A rebuilt original, possibly using parts of a postwar Yak-9P, restored in Moscow for Doug Champlin with original engine and instruments and shipped to Mesa in 1996. Personal Courage Wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6483": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/nakajima-ki-43-iiia-hayabusa-oscar-reproduction",
+  "serial": null,
+  "variant_site": "Nakajima Ki-43-IIIa Hayabusa (2008 reproduction)",
+  "status": "on_display",
+  "f": "A reproduction incorporating parts of four wrecked Ki-43s recovered from Shumshu, completed in 2008 by GossHawk Unlimited with a P&W R-1830. Personal Courage Wing, 1st floor.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6484": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/piasecki-h-21b-ch-21b-workhorse",
+  "serial": "53-4329 / N6794",
+  "variant_site": "Piasecki H-21B (CH-21B) Workhorse",
+  "status": "elsewhere",
+  "f": "Built in 1953 and in USAF service to at least 1970, then privately owned and displayed at Issaquah Skyport before the museum bought it in 1987. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6485": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/taylorcraft-model",
+  "serial": "398 / N19893",
+  "variant_site": "Taylorcraft Model A",
+  "status": "elsewhere",
+  "f": "Built in 1937 at Alliance, Ohio, mostly flown in Oregon, restored near Spokane and donated in 1983. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "DB missing registration N19893",
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6486": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/rutan-model-27-variviggen",
+  "serial": "115 / N27MS",
+  "variant_site": "Rutan Model 27 VariViggen",
+  "status": "elsewhere",
+  "f": "Built by Mike and Sally Melvill, it was the first VariViggen to fly after Rutan's prototype (1977) and was donated in 1987. Museum location is the Restoration Center & Reserve Collection.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum lists location Restoration Center & Reserve Collection, restoration not stated) -> elsewhere (Restoration Center, Everett)"
+  ],
+  "confidence": "medium"
+ },
+ "6487": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/ryan-m-1",
+  "serial": "HN-1 / N46853",
+  "variant_site": "Ryan M-1",
+  "status": "on_display",
+  "f": "Possibly M-1 c/n 1 or c/n 9; abandoned after a 1932 crash near Paso Robles, recovered in 1980, restored and flown by Ty Sundstrom, and acquired in 1990. Great Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6488": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/north-american-aviation-one-apollo-command-module-007A",
+  "serial": "007 / 007A",
+  "variant_site": "North American Apollo Command Module 007 (Block I, modified to Block II as 007A)",
+  "status": "on_display",
+  "f": "The first production command module delivered to NASA for testing, used for water impact and flotation trials, rebuilt to Block II standard and later cold-tested for Skylab before restoration for the museum in 1988. Apollo exhibit.",
+  "issues": [
+   "DB variant 'II' / model_name 'Block' look like a split of 'Block II'"
+  ],
+  "confidence": "high"
+ },
+ "6489": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/nasa-full-fuselage-trainer",
+  "serial": null,
+  "variant_site": "NASA Space Shuttle Full Fuselage Trainer",
+  "status": "on_display",
+  "f": "NASA's full-size shuttle crew training mock-up from the mid-1970s, housed in the Charles Simonyi Space Gallery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6490": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/mcdonnell-mercury-capsule-reproduction",
+  "serial": null,
+  "variant_site": "McDonnell Mercury Capsule (reproduction)",
+  "status": "on_display",
+  "f": "Built by Guard-Lee of Apopka, Florida, in 1986 and shown as if in orbit with its retro-pack attached. Apollo exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6491": {
+  "url": "https://www.museumofflight.org/Exhibits-and-Events/spacecraft/resurs-500-capsule",
+  "serial": null,
+  "variant_site": "Resurs 500 Capsule",
+  "status": "on_display",
+  "f": "Russia's first commercial space vehicle and first to splash down at sea (1992); it appeared in Seattle's Bon Marché holiday parade before going on display. Apollo exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6492": {
+  "url": "https://www.museumofflight.org/exhibits-and-events/spacecraft/international-space-station-destiny-laboratory-mock",
+  "serial": null,
+  "variant_site": "ISS Destiny Laboratory Mock-up (SPACEHAB)",
+  "status": "in_storage",
+  "f": "A high-fidelity Destiny module mock-up built by SPACEHAB in 2002 with 24 payload racks and an added glass floor, acquired in 2006. The museum says it is no longer on display.",
+  "issues": [
+   "page not in museum aircraft index",
+   "museum only says 'no longer on display' (storage not stated)"
+  ],
+  "confidence": "low"
+ },
+ "38493": {
+  "url": "https://blog.museumofflight.org/say-hello-to-the-amazon-prime-air-mk30",
+  "serial": null,
+  "variant_site": "Amazon Prime Air MK30 delivery drone",
+  "status": "on_display",
+  "f": "Added in fall 2026, this delivery drone hangs in the Uncrewed Aerial Vehicles exhibit in the Great Gallery.",
+  "issues": [
+   "no collection page; source is the museum blog (Nov 2026)"
+  ],
+  "confidence": "medium"
+ }
+}

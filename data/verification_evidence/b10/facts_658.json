@@ -1,0 +1,316 @@
+{
+ "9898": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "BU0951",
+  "variant_site": "Vought OS2U Kingfisher",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum prints 'BU0951' (not a valid OS2U BuNo); DB 5951 is an inferred reading, unconfirmed",
+   "variant: museum gives no dash number; DB OS2U-3 is inferred"
+  ],
+  "confidence": "medium"
+ },
+ "9899": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "4474216",
+  "variant_site": "North American P-51D Mustang",
+  "status": "on_display",
+  "f": "A USAF-owned P-51D finished in red-tail colours to honour the Tuskegee Airmen; the park presents it as representative of their aircraft.",
+  "issues": [
+   "museum serial 4474216 = 44-74216 (formatting only)",
+   "replica/markings: representative Tuskegee scheme, not an actual Tuskegee airframe (already noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "9900": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "20NC44310004",
+  "variant_site": "North American B-25J Mitchell",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum prints garbled '20NC44310004'; DB 44-31004 adopted from silverhawkauthor (secondary), consistent with the digits"
+  ],
+  "confidence": "medium"
+ },
+ "9901": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "4076326",
+  "variant_site": "Douglas C-47D Sky Train",
+  "status": "on_display",
+  "f": "A USAF-owned C-47D on loan to the park.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum prints 4076326; DB 44-76326 from silverhawkauthor (secondary). Not settled from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "9902": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "Boeing-Stearman Model 75",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no serial; DB N43320 / c/n 75-8413 from FAA registry (secondary)"
+  ],
+  "confidence": "high"
+ },
+ "9903": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "Grumman Goose Mk. II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no serial; DB N48550 / c/n 1061 from FAA registry (secondary)",
+   "variant: museum says 'Goose Mk. II' (RN/RCAF-style mark), DB G-21A \u2014 compatible but not identical"
+  ],
+  "confidence": "high"
+ },
+ "9904": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "512993",
+  "variant_site": "North American F-86L Sabre",
+  "status": "on_display",
+  "f": "A USAF-owned F-86L Sabre.",
+  "issues": [
+   "museum serial 512993 = 51-2993 (formatting only); museum lists maker as 'North America'"
+  ],
+  "confidence": "high"
+ },
+ "9905": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "515859",
+  "variant_site": "Piasecki CH-21D Workhorse",
+  "status": "on_display",
+  "f": "A USAF-owned CH-21D tandem-rotor helicopter.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum 515859 vs silverhawkauthor 51-15859; DB tail 51-5859 follows museum, unresolved"
+  ],
+  "confidence": "medium"
+ },
+ "9906": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "126275",
+  "variant_site": "Grumman F9F-5P Panther",
+  "status": "on_display",
+  "f": "A Navy-owned photo-reconnaissance F9F-5P Panther.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "9907": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "AD-4N Skyraider (maker listed as North America)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no BuNo; museum lists maker as 'North America' (error \u2014 Douglas)"
+  ],
+  "confidence": "high"
+ },
+ "9908": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "147787",
+  "variant_site": "A-4C Skyhawk (maker listed as McDonnell Douglas)",
+  "status": "on_display",
+  "f": "A Navy-owned A-4C Skyhawk.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "9909": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "637487",
+  "variant_site": "McDonnell Douglas F-4C Phantom",
+  "status": "under_restoration",
+  "f": "A USAF-owned F-4C that long stood at the park entrance; it was taken down in early 2026 for restoration.",
+  "issues": [
+   "status: museum aircraft page still lists it without comment; under_restoration rests on early-2026 news reports (thebamabuzz, Yahoo/AL.com), not the museum site"
+  ],
+  "confidence": "medium"
+ },
+ "9910": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "540102",
+  "variant_site": "Republic F-105B-IRE Thunderchief",
+  "status": "on_display",
+  "f": "A USAF-owned F-105B, one of the early production Thunderchiefs.",
+  "issues": [
+   "museum block 'F-105B-IRE' is a typo for F-105B-1-RE"
+  ],
+  "confidence": "high"
+ },
+ "9911": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "145645",
+  "variant_site": "Chance-Vought RF-8A Crusader",
+  "status": "on_display",
+  "f": "A Navy-owned RF-8A photo Crusader.",
+  "issues": [
+   "conflict: silverhawkauthor gives RF-8G 146898 (secondary); museum value kept"
+  ],
+  "confidence": "medium"
+ },
+ "9912": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "151626",
+  "variant_site": "Grumman A-6 Intruder",
+  "status": "on_display",
+  "f": "A Navy-owned Intruder.",
+  "issues": [
+   "variant: museum gives only 'A-6'; silverhawkauthor says KA-6D (DB variant null is consistent with museum)"
+  ],
+  "confidence": "medium"
+ },
+ "9913": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "Red87",
+  "variant_site": "Mikoyan-Gurevich MiG 17 A Fresco",
+  "status": "on_display",
+  "f": "A park-owned MiG-17 carrying the bort number Red 87.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "9914": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "55071",
+  "variant_site": "Boeing B-52D Stratofortress",
+  "status": "on_display",
+  "f": "A USAF-owned B-52D on loan to the park.",
+  "issues": [
+   "museum serial 55071 = 55-0071 (formatting only)"
+  ],
+  "confidence": "high"
+ },
+ "9915": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "606938",
+  "variant_site": "Lockheed A-12 Blackbird (CIA)",
+  "status": "on_display",
+  "f": "CIA A-12 Oxcart 60-6938, the Mach 3 reconnaissance aircraft the park calls one of the stars of its collection; it is USAF-owned.",
+  "issues": [
+   "museum serial 606938 = 60-6938 (formatting only)"
+  ],
+  "confidence": "high"
+ },
+ "9916": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "General Dynamics F-16A (GF) Fighting Falcon",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no serial; DB 79-0334 is single-source (silverhawkauthor)"
+  ],
+  "confidence": "medium"
+ },
+ "9917": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "75045",
+  "variant_site": "McDonnell Douglas F15A Eagle",
+  "status": "on_display",
+  "f": "A USAF-owned F-15A Eagle.",
+  "issues": [
+   "museum serial 75045 = 75-0045 (formatting only)"
+  ],
+  "confidence": "high"
+ },
+ "9918": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "158551",
+  "variant_site": "Bell VH-1N Huey (Presidential Fleet HMX-1)",
+  "status": "on_display",
+  "f": "Army One, a restored VH-1N presidential helicopter that flew Presidents Nixon, Ford, Carter, Reagan and George H. W. Bush; it is one of the park's newer additions.",
+  "issues": [
+   "DB model_name 'Iroquois'; museum calls it Huey / Bell 212"
+  ],
+  "confidence": "high"
+ },
+ "9919": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "162417",
+  "variant_site": "McDonnell Douglas F/A-18 Hornet (Snake 407)",
+  "status": "on_display",
+  "f": "A Navy-owned Hornet marked Snake 407.",
+  "issues": [
+   "variant: museum gives only 'F/A-18'; DB F/A-18A inferred from BuNo block"
+  ],
+  "confidence": "high"
+ },
+ "9920": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "201570",
+  "variant_site": "Northrop YF-17 (F/A-18) Prototype 1002",
+  "status": "on_display",
+  "f": "The second of the two YF-17 prototypes, the lightweight-fighter design that led to the F/A-18; Navy-owned per the park.",
+  "issues": [
+   "museum prints 201570; DB 72-01570 is an interpretation (USAF serial) \u2014 plausible but not printed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "9921": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no BuNo; silverhawkauthor 161611 single-source"
+  ],
+  "confidence": "high"
+ },
+ "9922": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "Kaman HS-2F Seasprite",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum prints 'HS-2F' (typo for SH-2F); no BuNo published"
+  ],
+  "confidence": "high"
+ },
+ "9923": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "2129",
+  "variant_site": "Grumman HU-16E Albatross",
+  "status": "on_display",
+  "f": "A Coast Guard HU-16E Albatross amphibian, serial 2129.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "9924": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "1378",
+  "variant_site": "Sikorsky HH-52A Sea Guardian",
+  "status": "on_display",
+  "f": "A Coast Guard HH-52A rescue helicopter, serial 1378.",
+  "issues": [
+   "museum spells name 'Sea Guardian'; DB model_name 'Sea Guard'"
+  ],
+  "confidence": "high"
+ },
+ "9925": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": null,
+  "variant_site": "Sikorsky HO-4S",
+  "status": "on_display",
+  "f": "An HO4S helicopter loaned by the National Naval Aviation Museum in Pensacola.",
+  "issues": [
+   "museum publishes no serial"
+  ],
+  "confidence": "high"
+ },
+ "9926": {
+  "url": "https://www.ussalabama.com/explore/aircraft/",
+  "serial": "Unknown",
+  "variant_site": "Chrysler SRBM (Redstone)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "missile, not aircraft; museum lists serial as unknown"
+  ],
+  "confidence": "high"
+ }
+}

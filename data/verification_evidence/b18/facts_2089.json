@@ -1,0 +1,121 @@
+{
+ "14219": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "unverified: not listed (site has no complete list)",
+   "no museum page or caption for any Tiger Moth; N6638 not corroborated by secondary search"
+  ],
+  "confidence": "low"
+ },
+ "14220": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Hawker Sea Hawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial or variant; WM961/FB.5 not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "14221": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Hawker Hunter F1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial; WT694 not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "14222": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Bristol Sycamore",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial or mark; WV781/HR.12 not confirmable from museum site",
+   "Wikipedia describes it as cabin only, consistent with DB 'cockpit'"
+  ],
+  "confidence": "medium"
+ },
+ "14223": {
+  "url": "https://www.airworldmuseum.com/gallery",
+  "serial": null,
+  "variant_site": "Slingsby T7 Kirby Cadet",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum gallery captions it a Slingsby T.7 Kirby Cadet (Cadet TX.1); DB has Cadet TX.3 (T.31) XA282",
+   "museum gives no serial; XA282 unconfirmed",
+   "only appears as a gallery photo caption; display status inferred"
+  ],
+  "confidence": "low"
+ },
+ "14224": {
+  "url": "https://www.airworldmuseum.com/gallery",
+  "serial": null,
+  "variant_site": "Gloster Javelin",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial or mark; XH837/FAW.7 not confirmable from museum site",
+   "only appears as a gallery photo caption; Wikipedia notes nose section only, consistent with DB 'cockpit'"
+  ],
+  "confidence": "low"
+ },
+ "14225": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": "XJ726",
+  "variant_site": "Westland Whirlwind",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial or mark; XJ726 HAR.10 settled via Wikipedia image caption (secondary)"
+  ],
+  "confidence": "medium"
+ },
+ "14226": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "de Havilland Vampire T.11",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial; XK623 not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "14227": {
+  "url": "https://www.airworldmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Hawker Siddeley Harrier T.2 ('T-Bird')",
+  "status": "on_display",
+  "f": "Promoted by the museum as the last remaining two-seat Harrier T.2 trainer in the world, nicknamed the 'T-Bird' on its exhibits page.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it a Harrier T.2 throughout; DB has T.4 (XW269 was built as T.2 and later converted, so DB may be correct for current standard)",
+   "museum gives no serial; XW269 not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "14228": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "unverified: not listed (site has no complete list)",
+   "no museum page or caption for any Hawk; secondary search did not place XX309 at Caernarfon - possible bad seed record"
+  ],
+  "confidence": "low"
+ }
+}

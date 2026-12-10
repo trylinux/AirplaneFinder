@@ -1,0 +1,97 @@
+{
+ "16558": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/museumswiese/guppy",
+  "serial": null,
+  "variant_site": "Aero Spacelines B-377SGT-201 Super Guppy Turbine",
+  "status": "on_display",
+  "f": "A turbine-powered Super Guppy, one of four outsize freighters that ferried Airbus airframe sections between European sites until 1998, when the Beluga took over. Airbus apprentices have worked on it, restoring the manual flap drive and checking the wing tanks for leaks.",
+  "issues": [
+   "serial/registration not given by museum; DB F-GDSG / c/n 003 not confirmed but consistent with the site's account (one SGT here, one at Toulouse, one with NASA, one scrapped)",
+   "site gives the variant as 377SGT-201; DB variant 377SGT (minor)"
+  ],
+  "confidence": "high"
+ },
+ "16559": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/transall-c-160",
+  "serial": "50+62",
+  "variant_site": "Transall C-160 (Luftwaffe)",
+  "status": "on_display",
+  "f": "Luftwaffe Transall 50+62 was flown from Lufttransportgeschwader 62 to the Airbus works airfield at Finkenwerder on 13 May 2014 and has stood there ever since. Apprentices use it for practical work such as fixing corroded equipment mounts, sealing cockpit windows and repairing the paratroop doors, and have built a team-building escape game inside it.",
+  "issues": [
+   "Werknummer 84 not stated by museum (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "16560": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/nord-noratlas",
+  "serial": null,
+  "variant_site": "Nord Noratlas 2501",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial/registration not given by museum; DB D-NORA / No. 157 unverified",
+   "site says only 'version 2501'; DB sub-variant N 2501F unverified",
+   "museum page is type-generic (airframe details 'to follow')"
+  ],
+  "confidence": "medium"
+ },
+ "16561": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/hfb-320-hansa-jet",
+  "serial": "S1 (production identifier)",
+  "variant_site": "HFB 320 Hansa Jet",
+  "status": "on_display",
+  "f": "This Hansa Jet carries the production identifier S1, the first series-built example, and was used for flight testing before serving with the German aerospace research centre DLR. It is displayed at the Finkenwerder plant where the type's fuselage and fin were built and final assembly took place.",
+  "issues": [
+   "museum gives production identifier S1, not c/n 1021 or registration D-CARA; S1 = first series aircraft, consistent with c/n 1021 being the first production c/n, but registration unverified"
+  ],
+  "confidence": "medium"
+ },
+ "16562": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/hfb-320-hansa-jet",
+  "serial": null,
+  "variant_site": "HFB 320 Hansa Jet",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the Museumsinsel list has one HFB 320 (S1, matched to 16561)",
+   "Hansa Jet page only mentions in passing that the association 'Ein Hansa Jet für Hamburg' is trying to return another Hansa Jet to airworthy condition; no serial or location given, so 16+08 / c/n 1025 at Finkenwerder is unverified",
+   "DB already says it is not part of the static display; consider whether it belongs under this museum at all"
+  ],
+  "confidence": "medium"
+ },
+ "16563": {
+  "url": "https://werksfuehrung.de/airbus-werkstouren/airbus-hamburg/vfw-614",
+  "serial": "G15 (ex F-GATI)",
+  "variant_site": "VFW-Fokker VFW 614 (ATD conversion)",
+  "status": "on_display",
+  "f": "Production aircraft G15, once registered F-GATI, was rebuilt by Daimler-Benz Aerospace Airbus in 1997 as the ATD technology demonstrator, with new avionics and fly-by-wire controls intended to support A380 development. It stood on the Bremen Airport visitor terrace from 2002 to April 2014, was repainted in 2006 in the house colours of G11 (D-BABK), and has been at Finkenwerder since 2018. Apprentices have removed corrosion, repainted it and replaced its tyres.",
+  "issues": [
+   "mismatch vs DB: museum gives registration F-GATI (former) and livery of D-BABK; DB tail D-ASAX not mentioned by museum",
+   "DB alias 'ATTAS' is likely wrong: museum calls this airframe the ATD demonstrator (ATTAS was a different VFW 614 operated by DLR)",
+   "DB says it was stored at the Bremen plant before 2018; museum says it was on the Bremen Airport visitor terrace from 2002 to 2014"
+  ],
+  "confidence": "high"
+ },
+ "16564": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the Museumsinsel page lists exactly five aircraft (VFW 614, HFB 320, Noratlas, Transall, Guppy); A320 msn 4 absent, could be a plant training airframe off the museum island or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "16565": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the five-aircraft Museumsinsel list; A321 msn 674 fuselage section could be a plant training rig rather than a museum exhibit, or a bad seed record"
+  ],
+  "confidence": "medium"
+ }
+}

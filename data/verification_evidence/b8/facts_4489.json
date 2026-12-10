@@ -1,0 +1,461 @@
+{
+ "31000": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=142",
+  "serial": null,
+  "variant_site": "F-104D",
+  "status": "on_display",
+  "f": "A two-seat F-104D trainer, one of six bought from the US in 1975 (Project Alishan 7) and flown by the 427th Wing. This airframe made a trial landing on the Sun Yat-sen Freeway strip between Yuanlin and Huatan on 20 Oct 1978, logged about 4,952 hours, went to the Air Technical School after retirement and moved to the museum on 23 Aug 1998.",
+  "issues": [
+   "serial: museum page gives no 機號; DB tail 4166 unconfirmed by museum",
+   "matched on designation only (only F-104D listed)"
+  ],
+  "confidence": "medium"
+ },
+ "31001": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=7",
+  "serial": "4344",
+  "variant_site": "F-104G",
+  "status": "on_display",
+  "f": "Flown by Capt. Shih Pei-po in the 13 January 1967 '113' air battle, the last air combat across the Strait, in which two ROCAF F-104Gs each downed a MiG-19. It logged 4,635.2 flight hours before retirement on 12 Feb 1991.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "31002": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F-104G 4413 (cutaway) page on aeeh.com.tw; may be in ROCAF Museum/Academy outdoor area or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "31003": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no C-119 page on aeeh.com.tw (hall site lists only indoor ground-floor and suspended aircraft); possibly outdoor display at ROCAF Museum"
+  ],
+  "confidence": "low"
+ },
+ "31004": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=10",
+  "serial": "18351",
+  "variant_site": "B-720 (Boeing 720)",
+  "status": "on_display",
+  "f": "Built in May 1961 and bought from Northwest Airlines in December 1971, it served as the ROC presidential aircraft from 1972 until retirement on 27 Sep 1991, completing 306 VIP sorties including seven overseas trips.",
+  "issues": [
+   "serial: museum lists 機號 18351, which is the Boeing manufacturer's serial (c/n) of 720-051B; DB tail_number and construction_number both null -> set construction_number 18351"
+  ],
+  "confidence": "high"
+ },
+ "31005": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=1",
+  "serial": "IV-1",
+  "variant_site": "Hawk III (Curtiss)",
+  "status": "on_display",
+  "f": "Displayed as Hawk III 'IV-1', representing the 4th Group fighters led by Kao Chih-hang in the 14 August 1937 air battle now commemorated as Air Force Day.",
+  "issues": [
+   "serial: museum shows 機號 IV-1 (4th Group marking), DB tail null",
+   "replica not noted: museum does not state whether original or reproduction"
+  ],
+  "confidence": "medium"
+ },
+ "31006": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=145",
+  "serial": null,
+  "variant_site": "P-51 (text describes P-51D)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum text discusses P-51D; DB variant null",
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "31007": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=144",
+  "serial": null,
+  "variant_site": "P-40 (text mentions P-40E/N)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial or variant published; original vs replica not stated"
+  ],
+  "confidence": "medium"
+ },
+ "31008": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=143",
+  "serial": null,
+  "variant_site": "PT-17",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "31009": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=15",
+  "serial": "48806",
+  "variant_site": "C-47",
+  "status": "on_display",
+  "f": "Chosen on 1 Jan 1947 as the presidential aircraft and named Mei-Ling, it later flew staff and brief SAR duties in Taiwan, passed to the Air Force Academy transport section in 1957, retired in July 1994 and went on display on 6 Sep 1994.",
+  "issues": [
+   "serial: museum gives 機號 48806 (consistent with USAAF 43-48806, a C-47B block); DB tail null -> add 48806"
+  ],
+  "confidence": "high"
+ },
+ "31010": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no C-123 page on aeeh.com.tw; possibly outdoor display or bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "31011": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=9",
+  "serial": "2102",
+  "variant_site": "S-2A",
+  "status": "on_display",
+  "f": "An S-2A anti-submarine aircraft; ROCAF S-2As entered service in 1967, some were later stripped of ASW gear for target towing, and the type was retired in 1994.",
+  "issues": [
+   "serial: museum gives 2102; DB tail null",
+   "DB description oddly mixes S-2A and S-2T; S-2T is a separate museum item (DB 31012)"
+  ],
+  "confidence": "high"
+ },
+ "31012": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=13",
+  "serial": "2206",
+  "variant_site": "S-2T",
+  "status": "on_display",
+  "f": "Accepted in 1985 and upgraded under the Tianshan turboprop program, it served 30 years and during the May 1994 Han Kuang exercise detected a PLAN Romeo-class submarine off Anping. The MND ordered its preservation in Dec 2014 and it made its final delivery flight to the Academy in April 2015.",
+  "issues": [
+   "serial: museum gives 2206; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31013": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=12",
+  "serial": "1023",
+  "variant_site": "HU-16A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 1023; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31014": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=5",
+  "serial": "44-35444",
+  "variant_site": "B-26 (B-26C context)",
+  "status": "on_display",
+  "f": "Former USAF 44-35444, obtained in a swap of one F-5E and one F-5F with the Classic Aircraft Aviation Museum in the US; it arrived in 2012 and was reassembled in the scheme of the 34th Squadron (Black Bat).",
+  "issues": [
+   "serial: museum gives ex-US serial 44-35444; DB tail null",
+   "variant: museum context is B-26C; DB variant null"
+  ],
+  "confidence": "high"
+ },
+ "31015": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=48",
+  "serial": "5842",
+  "variant_site": "PL-1B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 5842; DB tail null",
+   "variant: museum says PL-1B",
+   "possible duplicate: a separate ground-floor PL-1 介壽號 page (id 88, no serial) exists; unclear if second airframe"
+  ],
+  "confidence": "medium"
+ },
+ "31016": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=53",
+  "serial": "0742",
+  "variant_site": "A-CH-1/T-CH-1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 0742; DB tail null",
+   "variant: museum titles it A-CH-1/T-CH-1 (attack conversion); DB T-CH-1"
+  ],
+  "confidence": "high"
+ },
+ "31017": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=47",
+  "serial": "2823",
+  "variant_site": "T-28A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 2823; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31018": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=51",
+  "serial": "9301",
+  "variant_site": "O-1G",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 9301; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31019": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=45",
+  "serial": "3601",
+  "variant_site": "U-3A",
+  "status": "on_display",
+  "f": "Supplied by the US to the 35th Squadron (Black Cat) as a U-2 pattern-training, chase and liaison aircraft; handed to the ROCAF in Aug 1974 and numbered 3601 with the VIP squadron, retired in 1981, loaned to Feng Chia University, and returned for display in April 1997.",
+  "issues": [
+   "serial: museum gives 3601; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31020": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=44",
+  "serial": "8011",
+  "variant_site": "U-6A",
+  "status": "on_display",
+  "f": "An ex-Army Aviation U-6A; transferred to the ROCAF Museum on 27 Apr 2012.",
+  "issues": [
+   "serial: museum gives 8011; DB tail null; Army aviation, not ROCAF, operator"
+  ],
+  "confidence": "high"
+ },
+ "31021": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=42",
+  "serial": "214",
+  "variant_site": "AT-6",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 214; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31022": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=41",
+  "serial": "005",
+  "variant_site": "AT-11",
+  "status": "on_display",
+  "f": "Used by the Academy bomber section from 1950 to 1958, then converted to a transport by Far Eastern Air Transport before returning in June 1996.",
+  "issues": [
+   "serial: museum gives 005; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31023": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F-CK-1/IDF airframe page; 軍史館 lobby text mentions IDF and AT-3 only as suspended representative types (likely models); possibly outdoor display or bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "31024": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=50",
+  "serial": "906",
+  "variant_site": "OH-6A",
+  "status": "on_display",
+  "f": "An ex-Army Aviation OH-6A transferred to the museum on 27 Apr 2012.",
+  "issues": [
+   "serial: museum gives 906; DB tail null; Army operator"
+  ],
+  "confidence": "high"
+ },
+ "31025": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=49",
+  "serial": "1101",
+  "variant_site": "OH-13H",
+  "status": "on_display",
+  "f": "An ex-Army Aviation OH-13H trainer transferred to the museum on 27 Apr 2012.",
+  "issues": [
+   "serial: museum gives 1101; DB tail null; Army operator"
+  ],
+  "confidence": "high"
+ },
+ "31026": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=43",
+  "serial": "304",
+  "variant_site": "UH-1H",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 304; DB tail null; Army operator, AIDC co-production"
+  ],
+  "confidence": "high"
+ },
+ "31027": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=40",
+  "serial": "054",
+  "variant_site": "F-84G",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 054; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31028": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=39",
+  "serial": "353",
+  "variant_site": "F-86F",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 353; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31029": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=6",
+  "serial": null,
+  "variant_site": "F-100A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "31030": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=8",
+  "serial": null,
+  "variant_site": "RF-101A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial published; museum does not mention Red Fox markings"
+  ],
+  "confidence": "medium"
+ },
+ "31031": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=52",
+  "serial": "1270",
+  "variant_site": "F-5A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 1270; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31032": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=11",
+  "serial": "5353",
+  "variant_site": "F-5F",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 5353; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31033": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=14",
+  "serial": "0901",
+  "variant_site": "XA-3",
+  "status": "on_display",
+  "f": "One of the two Lei Ming prototypes built from 1982; the project ended in July 1983, though both prototypes stood alert during the 1996 Strait crisis.",
+  "issues": [
+   "serial: museum gives 0901; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31034": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=38",
+  "serial": "3025",
+  "variant_site": "T-33A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 3025; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31035": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=46",
+  "serial": "3842",
+  "variant_site": "T-38A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum gives 3842; DB tail null; note ROCAF T-38As were US-leased and returned, so 3842 is a display number worth checking"
+  ],
+  "confidence": "high"
+ },
+ "31036": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=3",
+  "serial": "1765",
+  "variant_site": "MiG-15",
+  "status": "on_display",
+  "f": "Flown to Taoyuan by PLAAF defector Liu Cheng-szu on 3 Mar 1962 from Luqiao, Zhejiang.",
+  "issues": [
+   "serial: museum gives 1765; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31037": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=37",
+  "serial": "83065",
+  "variant_site": "MiG-17 (Shenyang-built)",
+  "status": "on_display",
+  "f": "Flown by PLAAF defector Wang Xuecheng from Daishan, Zhejiang, to Taoyuan (CKS airport) on 14 Nov 1983.",
+  "issues": [
+   "serial: museum gives 83065; DB tail null"
+  ],
+  "confidence": "high"
+ },
+ "31038": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=34",
+  "serial": "40307",
+  "variant_site": "MiG-19 (J-6)",
+  "status": "on_display",
+  "f": "Flown by defector Jiang Wenhao from Longxi, Fujian, to Shangyi airport on Kinmen on 6 Sep 1989.",
+  "issues": [
+   "serial: museum gives 40307; DB tail null",
+   "possible duplicate/ambiguity: museum lists three MiG-19-family airframes (Liu Zhiyuan 1987 ground floor; Jiang Wenhao 1989 suspended id 34 plus near-identical ground-floor page id 141; RMiG-19 3171 Fan Yuanyan 1977); DB has only one"
+  ],
+  "confidence": "medium"
+ },
+ "31039": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=12&id=35",
+  "serial": "2318",
+  "variant_site": "MiG-21F-13",
+  "status": "on_display",
+  "f": "An early MiG-21F-13 that belonged to the Hungarian Air Force; it was seized by Keelung customs in 1990 and handed to the museum.",
+  "issues": [
+   "identity/description mismatch: DB calls it a PLAAF defector; museum says ex-Hungarian AF, seized by Keelung customs 1990",
+   "variant: F-13; serial 2318"
+  ],
+  "confidence": "high"
+ },
+ "31040": {
+  "url": "https://www.aeeh.com.tw/tw/index.asp?au_id=3&sub_id=11&id=4",
+  "serial": null,
+  "variant_site": "IL-28",
+  "status": "on_display",
+  "f": "Flown to Taoyuan on 11 Nov 1965 from Jianqiao, Zhejiang, by defectors Li Xianbin, Li Caiwang and Lian Baosheng.",
+  "issues": [
+   "no serial published by museum (0195 remains unconfirmed)"
+  ],
+  "confidence": "high"
+ }
+}

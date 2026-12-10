@@ -1,0 +1,157 @@
+{
+ "10377": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/P-51-Mustang/",
+  "serial": "44-72989",
+  "variant_site": "P-51D Mustang",
+  "status": "on_display",
+  "f": "This Mustang reached Volk Field from the Minnesota Air National Guard's 109th Fighter Squadron. It now wears 1950s-era colors of the Wisconsin ANG's 126th Fighter Squadron from Milwaukee.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "10386": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/A-10-Warthog/",
+  "serial": null,
+  "variant_site": "A-10 Thunderbolt II (variant not stated)",
+  "status": "on_display",
+  "f": "Flown from 1981 to 1994 by the 434th Tactical Fighter Wing at Grissom AFB, Indiana, which fits its IN tail code. The museum describes it as the only A-10 displayed anywhere in Wisconsin.",
+  "issues": [
+   "museum page gives no serial; 77-0244 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "10378": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-86-Sabre/",
+  "serial": "53-1358",
+  "variant_site": "F-86 Sabre (variant not stated)",
+  "status": "on_display",
+  "f": "This Sabre came to the museum from the New York ANG's 174th Tactical Fighter Group. It is painted to represent a Sabre of the Wisconsin ANG's 176th Fighter Interceptor Squadron at Madison.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "10385": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/A-7D-Corsair-II/",
+  "serial": null,
+  "variant_site": "A-7D Corsair II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; serial 70-0982 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "10382": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-100C-Super-Sabre/",
+  "serial": null,
+  "variant_site": "F-100C Super Sabre",
+  "status": "on_display",
+  "f": "Its last operator was the Iowa ANG's 132nd Tactical Fighter Wing at Des Moines. The museum notes it is the only Super Sabre known to be displayed in Wisconsin.",
+  "issues": [
+   "museum page gives no serial; 54-2106 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "10381": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-102-Delta-Dagger/",
+  "serial": "56-2353",
+  "variant_site": "F-102A Delta Dagger page; displayed airframe identified as the two-seat TF-model",
+  "status": "on_display",
+  "f": "This two-seat trainer Deuce is the museum's F-102 exhibit. Delta Daggers like it were flown by the Wisconsin ANG's 176th Fighter Interceptor Squadron from Truax Field in Madison.",
+  "issues": [
+   "museum page is titled F-102 Delta Dagger but the serial it gives (56-2353) is the TF-model two-seater; DB record matches"
+  ],
+  "confidence": "high"
+ },
+ "10380": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: its F-102 page names only TF-model 56-2353 and states just one F-102 is on display in Wisconsin",
+   "possible duplicate of 10381 (single F-102 exhibit) or a stale Baugher/Aerial Visuals location; check whether 56-1273 left or was never there"
+  ],
+  "confidence": "medium"
+ },
+ "10383": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-105B-Thunderchief/",
+  "serial": null,
+  "variant_site": "F-105B Thunderchief",
+  "status": "on_display",
+  "f": "Named \"Xanadu\", this Thud is described by the museum as the last B-model ever to fly; its final flight brought it to Volk Field from the Air Force Reserve's 466th Tactical Fighter Squadron at Hill AFB, Utah.",
+  "issues": [
+   "museum page gives no serial; 57-5838 not confirmed by museum",
+   "museum gives the name 'Xanadu'; DB aircraft_name is null",
+   "museum dates the final flight to 1961, which conflicts with 466th TFS service (unit flew F-105B until ~1980); likely a typo on the museum page"
+  ],
+  "confidence": "medium"
+ },
+ "10384": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-4C-Phantom/",
+  "serial": null,
+  "variant_site": "F-4C Phantom II",
+  "status": "on_display",
+  "f": "The museum says this Phantom was flown into Volk Field in October 1986 from an Air National Guard interceptor squadron at Niagara Falls, New York.",
+  "issues": [
+   "museum page gives no serial; 63-7594 not confirmed",
+   "possible identity mismatch: museum provenance (flown in Oct 1986 from the '107th FIS, NY ANG, Niagara Falls') does not match DB history for 63-7594 (Indiana ANG, ground trainer from Nov 1987, Hardwood Range target 1994). Unit naming on the museum page is also internally odd (107th FIS was Michigan ANG; Niagara Falls was 136th FIS). Verify serial on the airframe"
+  ],
+  "confidence": "low"
+ },
+ "10379": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-84F-Thunderstreak/",
+  "serial": null,
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Built by General Motors in Kansas City, this F-84F's final operator before display was the Illinois ANG's 183rd Tactical Fighter Group at Springfield.",
+  "issues": [
+   "museum page gives no serial; 51-9365 not confirmed",
+   "museum says last flown by 183rd TFG, Illinois ANG; DB history ends with 366th TFW and does not mention Illinois ANG - DB history may be incomplete, or museum airframe may differ"
+  ],
+  "confidence": "medium"
+ },
+ "10388": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/KC-97-Stratofreighter/",
+  "serial": "52-0905",
+  "variant_site": "KC-97L Stratotanker",
+  "status": "on_display",
+  "f": "This tanker served with the Wisconsin ANG's 128th Air Refueling Group in Milwaukee and was retired in 1972 when the unit moved up to the KC-135.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "10387": {
+  "url": "https://www.volkfield.ang.af.mil/Museum/F-15C-Eagle/",
+  "serial": null,
+  "variant_site": "F-15C Eagle",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum page is titled F-15C; DB has F-15B 77-0159 (77-0159 is in a two-seat F-15B block, so the museum label is likely wrong, as the DB description already notes)",
+   "museum page is type-generic; serial not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "10389": {
+  "url": "https://www.volkfield.ang.af.mil/News/Article-Display/Article/2317999/one-hueytwo-intersecting-lives/",
+  "serial": "66-16171",
+  "variant_site": "UH-1 Huey (variant not stated)",
+  "status": "on_display",
+  "f": "In October 1967 this Huey was hit by ground fire near the Laos-Vietnam border, and a Skyraider pilot who covered its escape was lost. Patched bullet holes are still visible in its original skin. An Iowa ANG crew chief led a restoration that included reskinned elevators fitted in 2020.",
+  "issues": [
+   "not in the museum's aircraft page list; confirmed from a Volk Field news article on the base's own site",
+   "variant not stated by museum (DB UH-1D, some sources UH-1H)"
+  ],
+  "confidence": "high"
+ },
+ "10390": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum aircraft pages cover fixed-wing only, and no Volk Field page found mentioning a Cobra or 70-16000"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,1259 @@
+{
+ "17268": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "28+30 (Luftwaffe code; NVA number 180 in brackets)",
+  "variant_site": "Aero L-39 Albatros",
+  "status": "on_display",
+  "f": "Former East German L-39 carried over by the Luftwaffe as 28+30 (ex-NVA 180), construction number 232303.",
+  "issues": [
+   "Museum list gives no sub-variant (DB: ZO)"
+  ],
+  "confidence": "high"
+ },
+ "17269": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HBUR (civil registration)",
+  "variant_site": "Aerospatiale SE 3130 Alouette II",
+  "status": "on_display",
+  "f": "German civil-registered Alouette II D-HBUR, construction number M-234.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17270": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "V-248 (Swiss Air Force serial)",
+  "variant_site": "Aerospatiale SE 3130 Alouette II (as listed)",
+  "status": "on_display",
+  "f": "Former Swiss Air Force helicopter V-248.",
+  "issues": [
+   "variant/model mismatch: museum lists V-248 as an SE 3130 Alouette II, DB has Alouette III SA 316B. Swiss V-2xx serials belong to the Alouette III fleet (general knowledge, not verified), so the museum list entry is probably wrong; check a photo before changing the DB"
+  ],
+  "confidence": "medium"
+ },
+ "17271": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "F-WTSA (marking on a replica)",
+  "variant_site": "Aerospatiale/BAC Concorde, replica",
+  "status": "on_display",
+  "f": "Full-size Concorde lookalike built by the museum founders from steel, made wider and longer than the real aircraft so it can house the 150-seat museum café. It wears the prototype-style marking F-WTSA.",
+  "issues": [
+   "DB tail_number empty; museum list gives F-WTSA as the marking (replica, already noted in DB)",
+   "DB description calls it a nose/forward-fuselage reproduction; museum and its 2020 article describe a full-length (almost 70 m) café airframe"
+  ],
+  "confidence": "high"
+ },
+ "17272": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "HA-ANA (Hungarian civil registration)",
+  "variant_site": "Antonov An-2",
+  "status": "on_display",
+  "f": "Antonov An-2 in Hungarian registration HA-ANA, construction number 16210.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17273": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "52+08 (Luftwaffe code)",
+  "variant_site": "Antonov An-26",
+  "status": "on_display",
+  "f": "Former NVA An-26 transport that passed to the Luftwaffe as 52+08, construction number 10706.",
+  "issues": [
+   "model mismatch: museum lists AN 26, DB model is An-2 (DB description already says An-26)"
+  ],
+  "confidence": "high"
+ },
+ "17274": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Harrier XZ135 cockpit in the aircraft list (only Harrier GR3 XZ998 appears)"
+  ],
+  "confidence": "medium"
+ },
+ "17275": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XZ998 (RAF serial)",
+  "variant_site": "Hawker Harrier GR3",
+  "status": "on_display",
+  "f": "Ex-RAF Harrier GR3 XZ998; the museum repainted it in 2023.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17276": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XX476 (UK military serial)",
+  "variant_site": "BAe Jetstream T.Mk.2",
+  "status": "on_display",
+  "f": "Former Royal Navy Jetstream T.2 XX476.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17277": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HBZV (civil registration)",
+  "variant_site": "Bell UH-1D",
+  "status": "on_display",
+  "f": "UH-1D in German civil registration D-HBZV, construction number 8351.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17278": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-EHCI (civil registration)",
+  "variant_site": "Bleriot XI",
+  "status": "on_display",
+  "f": "Bleriot XI carrying German registration D-EHCI, construction number 01.",
+  "issues": [
+   "DB tail_number empty; museum gives D-EHCI (DB has it only as an alias)",
+   "museum list does not say replica (DB says reproduction; c/n 01 suggests a modern build)"
+  ],
+  "confidence": "high"
+ },
+ "17279": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HOBC (civil registration)",
+  "variant_site": "Brantly B-2",
+  "status": "on_display",
+  "f": "Brantly B-2 light helicopter D-HOBC, construction number 093.",
+  "issues": [
+   "museum gives no B-2B sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "17280": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HFUM (civil registration)",
+  "variant_site": "Bristol 171 Sycamore",
+  "status": "on_display",
+  "f": "Sycamore helicopter in German civil registration D-HFUM, construction number 13493.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17281": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "JC 101 (early Luftwaffe code)",
+  "variant_site": "North American/Canadair F-86E (CL-13B)",
+  "status": "on_display",
+  "f": "Canadair-built Sabre in early Luftwaffe code JC+101.",
+  "issues": [
+   "variant wording: museum says F 86 E (CL 13 B), DB says CL-13B Mk 6"
+  ],
+  "confidence": "high"
+ },
+ "17282": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "G1+FL (Luftwaffe wartime-style code)",
+  "variant_site": "Heinkel He 111",
+  "status": "on_display",
+  "f": "He 111 in Luftwaffe markings G1+FL; the museum repainted it in 2024.",
+  "issues": [
+   "museum lists it simply as Heinkel He 111, does not say CASA 2.111"
+  ],
+  "confidence": "high"
+ },
+ "17283": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the list has only one Ju 52 (D-CIAD, record 17314)",
+   "possible duplicate of 17314 (CASA-built Ju 52; T.2B-127 may be the former Spanish serial of the same airframe)"
+  ],
+  "confidence": "medium"
+ },
+ "17284": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "61125 (USAF serial as listed; c/n field shows 0-561125)",
+  "variant_site": "Convair F-102 Delta Dagger",
+  "status": "on_display",
+  "f": "Ex-USAF F-102A Delta Dagger 56-1125.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17285": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "33-TN (French unit code); 304 given as Werksnummer",
+  "variant_site": "Dassault Mirage III R",
+  "status": "on_display",
+  "f": "French reconnaissance Mirage IIIR number 304, coded 33-TN.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17286": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "13-PL (code as listed)",
+  "variant_site": "Dassault Mirage V",
+  "status": "on_display",
+  "f": "Mirage 5 coded 13-PL.",
+  "issues": [
+   "museum gives no BA sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "17287": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "12 YP (French unit code); 173 as Werksnummer",
+  "variant_site": "Dassault Super Mystere B 2",
+  "status": "on_display",
+  "f": "French Air Force Super Mystere B2 number 173, coded 12-YP.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17288": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "G-BDIW (UK civil registration)",
+  "variant_site": "De Havilland DH-106 Comet 4 C",
+  "status": "on_display",
+  "f": "Comet 4C G-BDIW, construction number 6470; repainted by the museum in 2022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17289": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XJ-348 (UK military serial)",
+  "variant_site": "De Havilland DH-104 Dove",
+  "status": "on_display",
+  "f": "Ex-Royal Navy Devon/Dove XJ348.",
+  "issues": [
+   "museum calls it Dove, DB Sea Devon C.20 (same airframe family; no conflict)"
+  ],
+  "confidence": "high"
+ },
+ "17290": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "J-1797 (Swiss Air Force serial)",
+  "variant_site": "De Havilland DH-112 Venom FB 4",
+  "status": "on_display",
+  "f": "Former Swiss Air Force Venom J-1797, construction number 967, displayed in the first hall.",
+  "issues": [
+   "variant mismatch: museum says FB 4, DB says FB.50"
+  ],
+  "confidence": "high"
+ },
+ "17291": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "40+61 (Luftwaffe code)",
+  "variant_site": "Dornier Alpha Jet",
+  "status": "on_display",
+  "f": "Luftwaffe Alpha Jet 40+61, construction number 061.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17292": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-EFSV (civil registration)",
+  "variant_site": "Dornier Do 27 A1",
+  "status": "on_display",
+  "f": "Do 27 D-EFSV, construction number 339, shown in the engine hall.",
+  "issues": [
+   "variant mismatch: museum says A1, DB says A-4"
+  ],
+  "confidence": "high"
+ },
+ "17293": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-IFMP (civil registration)",
+  "variant_site": "Dornier Do 28 D2",
+  "status": "on_display",
+  "f": "Do 28 D-2 Skyservant D-IFMP, construction number 4050.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17294": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "111 (as listed)",
+  "variant_site": "Douglas DC-3 (C-47) Dakota",
+  "status": "on_display",
+  "f": "Dakota marked 111, construction number 19460.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17295": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XM 264 (RAF serial)",
+  "variant_site": "English Electric Canberra B1 MK 8 [B(I).8]",
+  "status": "on_display",
+  "f": "Ex-RAF Canberra XM264, an interdictor B(I).8.",
+  "issues": [
+   "variant mismatch: museum says B(I) Mk 8, DB says B.2"
+  ],
+  "confidence": "high"
+ },
+ "17296": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XN 782 (RAF serial)",
+  "variant_site": "English Electric Lightning F 2A",
+  "status": "on_display",
+  "f": "Ex-RAF Lightning F.2A XN782, construction number 95135; repainted in 2023.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17297": {
+  "url": "https://www.flugausstellung.de/neuzugang-2018-english-electric-lightning-cockpit/",
+  "serial": null,
+  "variant_site": "English Electric Lightning cockpit (2018 news post)",
+  "status": "on_display",
+  "f": "Lightning cockpit section that arrived in 2018 and is shown indoors in bare metal.",
+  "issues": [
+   "not in museum aircraft list; matched only to the 2018 'Neuzugang Lightning Cockpit' post",
+   "serial ZF585 not confirmed by museum (no serial visible on photo)"
+  ],
+  "confidence": "low"
+ },
+ "17298": {
+  "url": "https://www.flugausstellung.de/juli-2026-neu-lackiert-die-fairey-gannet-aew-mk3/",
+  "serial": "XL 450 (Royal Navy serial)",
+  "variant_site": "Fairey Gannet AEW.3",
+  "status": "on_display",
+  "f": "Ex-Royal Navy airborne-early-warning Gannet XL450, coded 042, with the ventral radome; repainted in July 2026.",
+  "issues": [
+   "variant mismatch: museum calls it AEW.MK3 (photo shows the AEW radome), DB says AS.4"
+  ],
+  "confidence": "high"
+ },
+ "17299": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "30+86 (Luftwaffe code)",
+  "variant_site": "Fiat G-91 R3",
+  "status": "on_display",
+  "f": "Luftwaffe G.91R/3 30+86.",
+  "issues": [
+   "museum list does not say front fuselage only (DB does)"
+  ],
+  "confidence": "medium"
+ },
+ "17300": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no G.91 31+70 in the list (only 30+86 and MM 5257)"
+  ],
+  "confidence": "medium"
+ },
+ "17301": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "MM 5257 (Italian Air Force serial as listed)",
+  "variant_site": "Fiat G-91 R3",
+  "status": "on_display",
+  "f": "Italian-marked G.91 MM5257, construction number 350.",
+  "issues": [
+   "serial: DB tail_number empty; museum gives MM 5257 (DB description has code 5-257)",
+   "variant: Italian G.91s were R/1s; museum lists R3 (unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "17302": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": null,
+  "variant_site": "Focke Harz FOHA 1",
+  "status": "on_display",
+  "f": "German homebuilt FoHa 1, construction number 080.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17303": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Piaggio P.149D 91+90 in the aircraft list"
+  ],
+  "confidence": "medium"
+ },
+ "17304": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no LF 1 Zaunkoenig in the list",
+   "DB description ('Focke-Wulf Fw 190 A-8') does not fit the record; likely bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "17305": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "152/17 (German WWI serial, replica)",
+  "variant_site": "Fokker DR 1",
+  "status": "on_display",
+  "f": "Fokker Dr.I reproduction in the markings 152/17, construction number 01.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17306": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "MT 31 (Belgian Air Force serial)",
+  "variant_site": "Fouga CM 170 Magister",
+  "status": "on_display",
+  "f": "Ex-Belgian Air Force Magister MT-31.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17307": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the list has Magisters MT 31 and 93+03, not MT-43",
+   "possible bad seed: museum's second Magister is Luftwaffe 93+03 (see missing list)"
+  ],
+  "confidence": "medium"
+ },
+ "17308": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XF 418 (RAF serial)",
+  "variant_site": "Hawker Hunter F 6A",
+  "status": "on_display",
+  "f": "Ex-RAF Hunter XF418.",
+  "issues": [
+   "variant: museum says F.6A, DB F.6"
+  ],
+  "confidence": "high"
+ },
+ "17309": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "J-4098 (Swiss Air Force serial)",
+  "variant_site": "Hawker Hunter Mk 58",
+  "status": "on_display",
+  "f": "Former Swiss Air Force Hunter J-4098, construction number 41H697465.",
+  "issues": [
+   "variant mismatch: museum says Mk 58, DB says F.6"
+  ],
+  "confidence": "high"
+ },
+ "17310": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XE 327 (Royal Navy serial)",
+  "variant_site": "Hawker Sea Hawk Mk 4",
+  "status": "on_display",
+  "f": "Ex-Royal Navy Sea Hawk XE327.",
+  "issues": [
+   "variant mismatch: museum says Mk 4, DB says FGA.6"
+  ],
+  "confidence": "medium"
+ },
+ "17311": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XE 670 (as listed)",
+  "variant_site": "Hunting Percival Jet Provost",
+  "status": "on_display",
+  "f": "Ex-RAF Jet Provost.",
+  "issues": [
+   "serial mismatch: museum lists XE 670, DB XR670 (XR670 is a genuine Jet Provost T.4 serial; museum entry is likely a typo, unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "17312": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-8045 (glider registration)",
+  "variant_site": "Huetter H-17 B",
+  "status": "on_display",
+  "f": "Huetter H 17B glider D-8045, hung from the ceiling of the first hall.",
+  "issues": [
+   "variant: museum says H-17 B"
+  ],
+  "confidence": "high"
+ },
+ "17313": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "DDR-STH (East German civil registration)",
+  "variant_site": "Iljuschin IL 18 D",
+  "status": "on_display",
+  "f": "Former Interflug Il-18 DDR-STH, construction number 184007305, parked in the western part of the grounds.",
+  "issues": [
+   "DB variant empty; museum list says Il-18D (museum-reposted 2020 article says Il-18W)"
+  ],
+  "confidence": "high"
+ },
+ "17314": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-CIAD (civil registration)",
+  "variant_site": "Junkers Ju 52",
+  "status": "on_display",
+  "f": "Ju 52 D-CIAD, construction number 016, suspended in the first hall where visitors can look into the cockpit from a stair.",
+  "issues": [
+   "possible duplicate: 17283 (Ju 52 T.2B-127) is not on the museum list"
+  ],
+  "confidence": "high"
+ },
+ "17315": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Ju 87 in the aircraft list"
+  ],
+  "confidence": "medium"
+ },
+ "17316": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Ju 88 in the aircraft list"
+  ],
+  "confidence": "medium"
+ },
+ "17317": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HZPS (civil registration)",
+  "variant_site": "Kamow Ka-26",
+  "status": "on_display",
+  "f": "Ka-26 D-HZPS, construction number 7404609, formerly with the East German Volkspolizei.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17318": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "C 541 (Swiss Air Force serial)",
+  "variant_site": "EFW-Emmen C-3605",
+  "status": "on_display",
+  "f": "Swiss C-3605 target tug C-541.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17319": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-YLAS (civil registration, replica)",
+  "variant_site": "FAG Stettin LA-11 Landmann (replica)",
+  "status": "on_display",
+  "f": "Reproduction of the Landmann La 11, registered D-YLAS.",
+  "issues": [
+   "museum gives manufacturer as FAG Stettin"
+  ],
+  "confidence": "high"
+ },
+ "17320": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "20+43 (Luftwaffe code)",
+  "variant_site": "Lockheed F 104 G Starfighter",
+  "status": "on_display",
+  "f": "Luftwaffe F-104G 20+43, construction number 2050.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17321": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "26+61 (Luftwaffe code)",
+  "variant_site": "Lockheed F 104 G Starfighter",
+  "status": "on_display",
+  "f": "Luftwaffe F-104G 26+61, construction number 683-7407.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17322": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "24+91 (Luftwaffe code)",
+  "variant_site": "Lockheed RF-104G Starfighter (listed as 'RF 100 G')",
+  "status": "on_display",
+  "f": "Luftwaffe reconnaissance Starfighter 24+91, construction number 683-8241.",
+  "issues": [
+   "variant: museum lists it as RF-104G (typo 'RF 100 G'), DB variant G"
+  ],
+  "confidence": "high"
+ },
+ "17323": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "FX 60 (Belgian Air Force serial)",
+  "variant_site": "Lockheed F 104 G Starfighter",
+  "status": "on_display",
+  "f": "Ex-Belgian Air Force F-104G FX-60, construction number 683-9108.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17324": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-ALIN (civil registration)",
+  "variant_site": "Lockheed L1049 G Super Constellation",
+  "status": "on_display",
+  "f": "Lufthansa Super Constellation D-ALIN, construction number 1049G-4604; the museum identifies it as the aircraft that took Chancellor Adenauer to Moscow in 1955 for talks that freed the last German POWs.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17325": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "133393 (as listed)",
+  "variant_site": "Lockheed T 33 A",
+  "status": "on_display",
+  "f": "T-33A carrying 133393, construction number 580-1650.",
+  "issues": [
+   "serial: museum gives 133393 (DB 393)"
+  ],
+  "confidence": "high"
+ },
+ "17326": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "94+39 (Luftwaffe code)",
+  "variant_site": "Lockheed T 33 A",
+  "status": "on_display",
+  "f": "Luftwaffe T-33A 94+39, construction number 580-890.",
+  "issues": [
+   "serial: DB empty; museum gives 94+39"
+  ],
+  "confidence": "high"
+ },
+ "17327": {
+  "url": "https://www.flugausstellung.de/neuzugang-2017/",
+  "serial": "D-HMUY (civil registration)",
+  "variant_site": "MBB Bo 105 CB",
+  "status": "on_display",
+  "f": "Civil Bo 105 CB D-HMUY, construction number S-133; added to the collection in 2017.",
+  "issues": [
+   "variant mismatch: museum says Bo 105 CB, DB says P"
+  ],
+  "confidence": "high"
+ },
+ "17328": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "87+08 (German Army code)",
+  "variant_site": "MBB Bo 105 P",
+  "status": "on_display",
+  "f": "German Army Bo 105P (PAH-1) 87+08, construction number 6108.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17329": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "SA 421 (tail code + last digits); 63-7421 as c/n field",
+  "variant_site": "McDonnell Douglas F 4C Phantom",
+  "status": "on_display",
+  "f": "Ex-USAF F-4C 63-7421 in SA tail codes.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17330": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "37583 (USAF tail number); 63-7583",
+  "variant_site": "McDonnell Douglas F 4C Phantom",
+  "status": "on_display",
+  "f": "Ex-USAF F-4C 63-7583.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17331": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "SW 587 (tail code); 68-0587",
+  "variant_site": "McDonnell Douglas RF 4C Phantom",
+  "status": "on_display",
+  "f": "Ex-USAF RF-4C 68-0587 in SW tail codes.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17332": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "KG+EM (Luftwaffe-style code)",
+  "variant_site": "Messerschmitt Bf 108 Taifun",
+  "status": "on_display",
+  "f": "Bf 108-type aircraft marked KG+EM, construction number 091, shown in the first hall.",
+  "issues": [
+   "museum lists it as Bf 108 Taifun; does not say Nord 1002"
+  ],
+  "confidence": "high"
+ },
+ "17333": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "24+24 (Luftwaffe code; NVA 853)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 BIS",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-21bis 853, later Luftwaffe 24+24, construction number 75058015.",
+  "issues": [
+   "serial: museum gives Luftwaffe code 24+24 alongside NVA 853 (DB has only 853)"
+  ],
+  "confidence": "high"
+ },
+ "17334": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "1217 (as listed)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 F-13",
+  "status": "on_display",
+  "f": "MiG-21F-13 marked 1217, construction number 741217.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17335": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "23+44 (Luftwaffe code; NVA 775)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 MF",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-21MF 775, later Luftwaffe 23+44, construction number 96002003.",
+  "issues": [
+   "serial: museum also gives Luftwaffe code 23+44"
+  ],
+  "confidence": "high"
+ },
+ "17336": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "22+36 (Luftwaffe code; NVA 889)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 SPS",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-21SPS 889, later Luftwaffe 22+36, construction number 5209.",
+  "issues": [
+   "serial: museum also gives Luftwaffe code 22+36"
+  ],
+  "confidence": "high"
+ },
+ "17337": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "979 (NVA number)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 SPSK (cockpit)",
+  "status": "on_display",
+  "f": "Cockpit section of ex-NVA MiG-21SPS-K 979, construction number 6505.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17338": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "24+08 (Luftwaffe code; NVA 238)",
+  "variant_site": "Mikojan Gurewitsch MiG-21 US",
+  "status": "on_display",
+  "f": "Ex-NVA two-seat MiG-21US 238, later Luftwaffe 24+08, construction number 02685139.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17339": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "698 (NVA number; Luftwaffe 20+46)",
+  "variant_site": "Mikojan Gurewitsch MiG-23 BN",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-23BN 698, allocated Luftwaffe code 20+46, construction number 0393214214.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17340": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "20+01 (Luftwaffe code; NVA 568)",
+  "variant_site": "Mikojan Gurewitsch MiG-23 MF",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-23MF 568, later Luftwaffe 20+01, construction number 0390213095.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17341": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "20+19 (Luftwaffe code; NVA 343)",
+  "variant_site": "Mikojan Gurewitsch MiG-23 ML",
+  "status": "on_display",
+  "f": "Ex-NVA MiG-23ML 343, later Luftwaffe 20+19, construction number 0390324617.",
+  "issues": [
+   "serial: museum also gives Luftwaffe code 20+19"
+  ],
+  "confidence": "high"
+ },
+ "17342": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-HZPQ (civil registration)",
+  "variant_site": "Mil Mi 2",
+  "status": "on_display",
+  "f": "Mi-2 in German civil registration D-HZPQ, construction number 562945063.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17343": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "2139 (as listed); c/n 02139",
+  "variant_site": "Mil Mi 4",
+  "status": "on_display",
+  "f": "Mi-4 marked 2139, construction number 02139.",
+  "issues": [
+   "serial: DB tail 02139 is the museum's construction number; museum Kennung is 2139",
+   "museum gives no 'A' sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "17344": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "RA 21133 (Russian civil registration)",
+  "variant_site": "Mil Mi 6 A",
+  "status": "on_display",
+  "f": "Heavy-lift Mi-6A RA-21133, construction number 715309B, the museum's largest helicopter; repainted in 2017 and 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17345": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "94+20 (Luftwaffe code)",
+  "variant_site": "Mil Mi 8 T",
+  "status": "on_display",
+  "f": "Ex-NVA Mi-8T taken over by the Bundeswehr as 94+20, construction number 10525.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17346": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "93+95 (Luftwaffe code)",
+  "variant_site": "Mil Mi 9",
+  "status": "on_display",
+  "f": "Mi-9 airborne command post helicopter 93+95, construction number 340002.",
+  "issues": [
+   "serial: museum gives Luftwaffe code 93+95, DB has 402 (possibly its NVA number; not confirmed by museum)"
+  ],
+  "confidence": "medium"
+ },
+ "17347": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "618 (NVA/Volksmarine number)",
+  "variant_site": "Mil Mi 14",
+  "status": "on_display",
+  "f": "Ex-East German Navy Mi-14 618, construction number B4002.",
+  "issues": [
+   "museum gives no PL sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "17348": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "96+50 (Luftwaffe code)",
+  "variant_site": "Mil Mi 24 P",
+  "status": "on_display",
+  "f": "Ex-NVA Mi-24P attack helicopter recoded 96+50 by the Bundeswehr, construction number 340340.",
+  "issues": [
+   "model mismatch: museum lists Mi 24 P, DB model is Mi-2 (DB description already says Mi-24P)"
+  ],
+  "confidence": "high"
+ },
+ "17349": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-ACUT (civil registration)",
+  "variant_site": "Nord N 2501 D Noratlas",
+  "status": "on_display",
+  "f": "Noratlas D-ACUT, construction number 065.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17350": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-FDEM (civil registration)",
+  "variant_site": "North American AT 6 F Texan",
+  "status": "on_display",
+  "f": "AT-6F Texan D-FDEM, construction number 121-42500, in the first hall.",
+  "issues": [
+   "DB variant empty; museum says AT-6F"
+  ],
+  "confidence": "high"
+ },
+ "17351": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "63944 (USAF tail number)",
+  "variant_site": "North American F 100 F Super Sabre",
+  "status": "on_display",
+  "f": "Ex-USAF two-seat F-100F 56-3944, displayed on stilts in the middle of the first hall.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17352": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XX948 (UK serial)",
+  "variant_site": "Panavia Tornado",
+  "status": "on_display",
+  "f": "Tornado XX948, construction number 06, i.e. one of the early prototype airframes.",
+  "issues": [
+   "museum gives no IDS variant; c/n 06 indicates prototype P.06"
+  ],
+  "confidence": "high"
+ },
+ "17353": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "54+21 (Luftwaffe code)",
+  "variant_site": "Percival P66 Pembroke C54",
+  "status": "on_display",
+  "f": "Luftwaffe Pembroke C.54 54+21, construction number 1013.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17354": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "54+24 (Luftwaffe code)",
+  "variant_site": "Percival P66 Pembroke C54",
+  "status": "on_display",
+  "f": "Luftwaffe Pembroke C.54 54+24, construction number 1016.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17355": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-EDEW (civil registration)",
+  "variant_site": "Piper J 3C Cub",
+  "status": "on_display",
+  "f": "Cub D-EDEW, shown in the first hall.",
+  "issues": [
+   "model mismatch: museum lists Piper J-3C Cub, DB says PA-18 Super Cub"
+  ],
+  "confidence": "high"
+ },
+ "17356": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "031 (as listed)",
+  "variant_site": "Mil Mi 1",
+  "status": "on_display",
+  "f": "Mi-1 marked 031, construction number 401031.",
+  "issues": [
+   "museum lists manufacturer as Mil (DB desc says Polish-built)"
+  ],
+  "confidence": "high"
+ },
+ "17357": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "413 (as listed)",
+  "variant_site": "Mikojan Gurewitsch MiG 17 F",
+  "status": "on_display",
+  "f": "MiG-17F marked 413.",
+  "issues": [
+   "model: museum lists MiG-17F, DB Lim-5 (Polish licence MiG-17F; not a conflict but naming differs)"
+  ],
+  "confidence": "high"
+ },
+ "17358": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-8752 (glider registration)",
+  "variant_site": "Raab Doppelraab IV",
+  "status": "on_display",
+  "f": "Doppelraab IV glider D-8752, construction number 254.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17359": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "BF 105 (early Luftwaffe code)",
+  "variant_site": "Republic F 84 F Thunderstreak",
+  "status": "on_display",
+  "f": "Luftwaffe F-84F BF+105, ex-USAF 52-6778.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17360": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "DE 254 (early Luftwaffe code)",
+  "variant_site": "Republic F 84 F Thunderstreak",
+  "status": "on_display",
+  "f": "Luftwaffe F-84F DE+254, ex-USAF 51-1702.",
+  "issues": [
+   "serial mismatch: museum lists DE 254 (51-1702), DB DD+380"
+  ],
+  "confidence": "medium"
+ },
+ "17361": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "EA 241 (early Luftwaffe code)",
+  "variant_site": "Republic RF 84 F Thunderflash",
+  "status": "on_display",
+  "f": "Luftwaffe RF-84F EA+241, ex-USAF 52-7663.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17362": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "4417 (USAF tail number); 62-4417",
+  "variant_site": "Republic F 105 F Thunderchief",
+  "status": "on_display",
+  "f": "Ex-USAF two-seat F-105F 62-4417.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17363": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "99+16 (Luftwaffe code)",
+  "variant_site": "North American Rockwell OV 10 B Bronco",
+  "status": "on_display",
+  "f": "Luftwaffe target-tug OV-10B 99+16, construction number 338-1.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17364": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "60 (Swedish unit code)",
+  "variant_site": "SAAB J-35 E Draken",
+  "status": "on_display",
+  "f": "Swedish Air Force J 35E Draken coded 60.",
+  "issues": [
+   "DB variant empty; museum says J 35E",
+   "museum does not give serial 35931"
+  ],
+  "confidence": "high"
+ },
+ "17365": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "64 (Swedish unit code); c/n 374974",
+  "variant_site": "SAAB AJSF 37 Viggen",
+  "status": "on_display",
+  "f": "Swedish Air Force AJSF 37 Viggen coded 64; restored in 2018.",
+  "issues": [
+   "museum construction-number field 374974 vs DB serial 37974 (likely same airframe)"
+  ],
+  "confidence": "high"
+ },
+ "17366": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "301 (as listed)",
+  "variant_site": "Mikojan Gurewitsch MiG 15 UTI",
+  "status": "on_display",
+  "f": "Two-seat MiG-15UTI trainer marked 301, construction number 3501.",
+  "issues": [
+   "model mismatch: museum lists MiG-15UTI, DB has PZL-Mielec Lim-2 (Lim-2 is the single-seat MiG-15bis licence build; a two-seater would be SBLim-2 or MiG-15UTI)"
+  ],
+  "confidence": "high"
+ },
+ "17367": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XX 985 (as listed)",
+  "variant_site": "Sepecat Jaguar GR1",
+  "status": "on_display",
+  "f": "Ex-RAF Jaguar GR.1.",
+  "issues": [
+   "serial mismatch: museum lists XX 985, DB XX955",
+   "variant: museum GR1, DB GR.1A"
+  ],
+  "confidence": "medium"
+ },
+ "17368": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D 8518 (glider registration)",
+  "variant_site": "Scheibe Mue 13 E Bergfalke II",
+  "status": "on_display",
+  "f": "Bergfalke II glider D-8518, construction number 02.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17369": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "00-ZOR (as listed; Belgian OO-ZOR)",
+  "variant_site": "Schleicher Ka 4 Rhoenlerche",
+  "status": "on_display",
+  "f": "Ka 4 Rhoenlerche glider in Belgian registration OO-ZOR, construction number 211.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17370": {
+  "url": "https://www.flugausstellung.de/immer-einen-besuch-wert-flugausstellung-peter-junior/",
+  "serial": null,
+  "variant_site": "Grunau Baby (2020 article)",
+  "status": "on_display",
+  "f": "Grunau Baby glider hung from the ceiling of the first hall.",
+  "issues": [
+   "not in museum aircraft list; mentioned only in a 2020 press article reposted on the museum site",
+   "serial D-7160 not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "17371": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no ESG 9 Schaedelspalter in the list"
+  ],
+  "confidence": "medium"
+ },
+ "17372": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-9511 (as listed)",
+  "variant_site": "Sikorsky S 64 Skycrane (cockpit)",
+  "status": "on_display",
+  "f": "Cockpit section of an S-64 Skycrane marked D-9511.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17373": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Zoegling in the list (museum lists a Lilienthal glider replica instead)"
+  ],
+  "confidence": "medium"
+ },
+ "17374": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "N-56786 (US civil registration)",
+  "variant_site": "Boeing PT-18 Kaydet",
+  "status": "on_display",
+  "f": "Stearman Kaydet N56786, construction number 75-0721, shown in the first hall.",
+  "issues": [
+   "variant mismatch: museum says PT-18, DB says PT-17"
+  ],
+  "confidence": "high"
+ },
+ "17375": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "09 (as listed)",
+  "variant_site": "Suchoi SU 7b",
+  "status": "on_display",
+  "f": "Su-7B marked 09, construction number 5309.",
+  "issues": [
+   "variant: museum says Su-7B, DB Su-7BM"
+  ],
+  "confidence": "high"
+ },
+ "17376": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "25+16 (Luftwaffe code)",
+  "variant_site": "Suchoi SU 22 M4",
+  "status": "on_display",
+  "f": "Ex-NVA Su-22M4 recoded 25+16 by the Luftwaffe, construction number 610.",
+  "issues": [
+   "serial: museum gives Luftwaffe code 25+16, DB has 678 (possibly its NVA number; not confirmed by museum)"
+  ],
+  "confidence": "medium"
+ },
+ "17377": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "DDR-SCK (East German civil registration)",
+  "variant_site": "Tupolew TU 134 A",
+  "status": "on_display",
+  "f": "Former Interflug Tu-134A DDR-SCK, construction number 1351304.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17378": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "3076 (as listed)",
+  "variant_site": "Iljuschin IL 14 P",
+  "status": "on_display",
+  "f": "Il-14P marked 3076, construction number 14803076.",
+  "issues": [
+   "museum lists manufacturer as Ilyushin; DB VEB Flugzeugwerke Dresden (consistent with c/n)"
+  ],
+  "confidence": "high"
+ },
+ "17379": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "83+11 (Luftwaffe/Army code)",
+  "variant_site": "Piasecki H21 C Shawnee",
+  "status": "on_display",
+  "f": "Bundeswehr H-21C 83+11, construction number WG-11.",
+  "issues": [
+   "serial mismatch: museum lists 83+11, DB 83+21"
+  ],
+  "confidence": "medium"
+ },
+ "17380": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "G-ARVF (UK civil registration)",
+  "variant_site": "BAC Vickers VC 10",
+  "status": "on_display",
+  "f": "VC10 G-ARVF, construction number 808; the museum describes it as coming from Abu Dhabi.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17381": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-ANAM (civil registration)",
+  "variant_site": "Vickers 814 D Viscount",
+  "status": "on_display",
+  "f": "Viscount 814 D-ANAM, construction number 368; repainted in 2022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17382": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "G-55-2 (as listed)",
+  "variant_site": "Vinten V 122 / R-R",
+  "status": "on_display",
+  "f": "Airframe G-55-2, construction number UMA-01, credited by the museum to Vinten.",
+  "issues": [
+   "identity: museum lists manufacturer Vinten, type 'V 122 /R-R'; DB has de Havilland Venom FB.50 - check whether this is a Venom conversion"
+  ],
+  "confidence": "medium"
+ },
+ "17383": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Lynx in the current aircraft list (a 2020 article reposted on the site mentions a Westland Lynx)"
+  ],
+  "confidence": "low"
+ },
+ "17384": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XS 569 (Royal Navy serial)",
+  "variant_site": "Westland Wasp HAS MK 1",
+  "status": "on_display",
+  "f": "Ex-Royal Navy Wasp HAS.1 XS569.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17385": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XR 527 (RAF serial)",
+  "variant_site": "Westland Wessex HC MK 2",
+  "status": "on_display",
+  "f": "Ex-RAF Wessex HC.2 XR527, construction number WA 149.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17386": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XT 670 (RAF serial)",
+  "variant_site": "Westland Wessex HC MK 2",
+  "status": "on_display",
+  "f": "Ex-RAF Wessex HC.2 XT670, construction number WA 538.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17387": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "XP 352 (RAF serial)",
+  "variant_site": "Westland Whirlwind HAR 10",
+  "status": "on_display",
+  "f": "Ex-RAF Whirlwind HAR.10 XP352.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17388": {
+  "url": "https://www.flugausstellung.de/neuzugang-2023/",
+  "serial": "XR597 (Army Air Corps serial, from photo)",
+  "variant_site": "Westland Scout",
+  "status": "on_display",
+  "f": "Freshly restored ex-Army Scout XR597 that arrived in February 2023 and was mounted on a purpose-built plinth near the entrance.",
+  "issues": [
+   "list entry has no serial; XR597 read from the museum's 2023 arrival photo"
+  ],
+  "confidence": "high"
+ },
+ "17389": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: only one Scout listed (XR597)",
+   "possible duplicate of 17388"
+  ],
+  "confidence": "medium"
+ },
+ "17390": {
+  "url": "https://www.flugausstellung.de/",
+  "serial": "D-ESSJ (civil registration)",
+  "variant_site": "Let Z-37 Cmelak",
+  "status": "on_display",
+  "f": "Z-37 Cmelak crop-sprayer D-ESSJ.",
+  "issues": [
+   "museum lists manufacturer as Let"
+  ],
+  "confidence": "high"
+ }
+}

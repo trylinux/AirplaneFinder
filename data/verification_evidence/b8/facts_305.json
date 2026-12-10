@@ -1,0 +1,457 @@
+{
+ "8082": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Boeing B-29A Superfortress",
+  "status": "on_display",
+  "f": "Listed first on the museum's flightline inventory; no serial or name is given on the site.",
+  "issues": [
+   "serial and name 'Peachy' not stated by museum; matched on designation only (only B-29 in collection)"
+  ],
+  "confidence": "medium"
+ },
+ "8083": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "44-35892",
+  "variant_site": "Douglas A-26B Invader",
+  "status": "on_display",
+  "f": "Listed on the flightline inventory under serial 44-35892.",
+  "issues": [
+   "variant mismatch: museum says A-26B, DB has A-26C (serial matches)"
+  ],
+  "confidence": "high"
+ },
+ "8084": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "53-2104",
+  "variant_site": "Boeing B-47E Stratojet",
+  "status": "on_display",
+  "f": "Listed on the flightline inventory with serial 53-2104.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8085": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Boeing B-52F Stratofortress nose section",
+  "status": "on_display",
+  "f": "Only the nose section of this B-52F is held by the museum.",
+  "issues": [
+   "serial 57-0048 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "8086": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Lockheed C-130B Hercules nose section",
+  "status": "on_display",
+  "f": "A nose section only, no serial published by the museum.",
+  "issues": [
+   "variant mismatch: museum says C-130B, DB has C-130E (70-1259 is a C-130E serial; DB serial unconfirmed by museum)"
+  ],
+  "confidence": "medium"
+ },
+ "8087": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "128402",
+  "variant_site": "Lockheed SP-2H/P2V-5 Neptune",
+  "status": "on_display",
+  "f": "Listed as a P2V-5 Neptune with BuNo 128402.",
+  "issues": [
+   "variant mismatch: museum says SP-2H/P2V-5, DB has P-2E (P2V-5 became P-2E; SP-2H derives from P2V-7, so museum label is internally inconsistent)"
+  ],
+  "confidence": "high"
+ },
+ "8088": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "17217",
+  "variant_site": "Douglas R4D-5S (C-47A) Skytrain",
+  "status": "on_display",
+  "f": "Listed as a Navy R4D-5S, BuNo 17217.",
+  "issues": [
+   "variant nuance: museum says R4D-5S (C-47A); DB C-47H (R4D-5S would be SC-47H post-1962)"
+  ],
+  "confidence": "high"
+ },
+ "8089": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "131688",
+  "variant_site": "Fairchild C-119 Flying Boxcar",
+  "status": "on_display",
+  "f": "Listed with BuNo 131688; the museum gives no sub-variant.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8090": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "52-5794",
+  "variant_site": "Convair C-131A Samaritan",
+  "status": "on_display",
+  "f": "Listed with serial 52-5794.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8091": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "151629",
+  "variant_site": "North American RA-5C Vigilante",
+  "status": "on_display",
+  "f": "Listed with BuNo 151629.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8092": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "147702",
+  "variant_site": "Douglas A-4C Skyhawk",
+  "status": "on_display",
+  "f": "Listed with BuNo 147702.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8093": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "134936",
+  "variant_site": "Douglas F4D/F-6A Skyray",
+  "status": "on_display",
+  "f": "Listed with BuNo 134936 under both its F4D and F-6A designations.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8094": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "145394",
+  "variant_site": "Vought F-8A Crusader",
+  "status": "on_display",
+  "f": "Listed under BuNo 145394.",
+  "issues": [
+   "serial mismatch: museum prints 145394, DB 145349 (DB note says museum misprint; not independently re-verified here)"
+  ],
+  "confidence": "medium"
+ },
+ "8095": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "138876",
+  "variant_site": "Grumman F9F-8 Cougar",
+  "status": "on_display",
+  "f": "Listed with BuNo 138876.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8096": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "141853",
+  "variant_site": "Grumman F11F Tiger",
+  "status": "on_display",
+  "f": "Listed with BuNo 141853 and noted as an in-flight reverse-thrust test aircraft.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8097": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "79022",
+  "variant_site": "McDonnell Douglas F-15C Eagle",
+  "status": "on_display",
+  "f": "Listed under the short serial 79022, i.e. 79-0022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8098": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "80499",
+  "variant_site": "General Dynamics F-16A Fighting Falcon",
+  "status": "on_display",
+  "f": "Listed under the short serial 80499, i.e. 80-0499.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8099": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Fairchild Republic A-10A Thunderbolt II",
+  "status": "on_display",
+  "f": "A recent addition to the flightline listing; no serial published by the museum.",
+  "issues": [
+   "serial not stated by museum or DB; one secondary search did not settle it"
+  ],
+  "confidence": "medium"
+ },
+ "8100": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "49-1872",
+  "variant_site": "Lockheed F-80C Shooting Star",
+  "status": "on_display",
+  "f": "Listed with serial 49-1872.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8101": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "137936",
+  "variant_site": "Lockheed TV-2 Shooting Star (T-33)",
+  "status": "on_display",
+  "f": "Listed as a Navy TV-2 with BuNo 137936.",
+  "issues": [
+   "serial mismatch: museum prints 137936, DB 137939 (DB note says museum misprint; not independently re-verified here)"
+  ],
+  "confidence": "medium"
+ },
+ "8102": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "71562",
+  "variant_site": "Republic F-84C Thunderjet",
+  "status": "on_display",
+  "f": "Listed under short serial 71562, i.e. 47-1562.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8103": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "52-3653",
+  "variant_site": "North American F-86D Sabre Dog",
+  "status": "on_display",
+  "f": "Listed with serial 52-3653.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8104": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "55-3503",
+  "variant_site": "North American F-100D Super Sabre",
+  "status": "on_display",
+  "f": "Listed with serial 55-3503.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8105": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "55-2967",
+  "variant_site": "Lockheed YF-104A Starfighter",
+  "status": "on_display",
+  "f": "Listed as a YF-104A with serial 55-2967.",
+  "issues": [
+   "variant nuance: museum says YF-104A, DB F-104A (DB description covers YF origin)"
+  ],
+  "confidence": "high"
+ },
+ "8106": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "MiG-15 Fagot",
+  "status": "on_display",
+  "f": "Listed by its painted number 546; the site appends 'RE DO', possibly signalling repaint/rework.",
+  "issues": [
+   "museum label '546 RE DO' may indicate rework/restoration; status not changed",
+   "c/n 1B01205 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8107": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "MiG-17/Lim-6 Fresco",
+  "status": "on_display",
+  "f": "Listed by its painted number 303 as a MiG-17/Lim-6.",
+  "issues": [
+   "variant mismatch: museum says Lim-6, DB MiG-17F (alias Lim-5); c/n not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8108": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "140064",
+  "variant_site": "North American T-28 Trojan",
+  "status": "on_display",
+  "f": "Listed with BuNo 140064; no sub-variant given.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8109": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "144018",
+  "variant_site": "Beechcraft T-34 Mentor",
+  "status": "on_display",
+  "f": "Listed with BuNo 144018; no sub-variant given.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8110": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "67-22253",
+  "variant_site": "Cessna T-37 Tweet",
+  "status": "on_display",
+  "f": "Listed with serial 67-22253.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8111": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Boeing 1942 PT-17 Kaydet Model 75",
+  "status": "on_display",
+  "f": "Listed as a 1942 Boeing-Stearman Model 75; no serial given.",
+  "issues": [
+   "variant mismatch: museum says PT-17, DB PT-13D 42-17780; serial not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8112": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Piper 1942 L-4/J-3 Cub",
+  "status": "on_display",
+  "f": "Listed as a 1942 Piper Cub in L-4/J-3 form.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8113": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Skybolt homebuilt aerobatic biplane",
+  "status": "on_display",
+  "f": "A homebuilt aerobatic biplane on loan from the Colorado Aviation Historical Society.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8114": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "N999MF",
+  "variant_site": "Lear Model 35",
+  "status": "on_display",
+  "f": "Listed with registration N999MF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8115": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Lear Model 25",
+  "status": "on_display",
+  "f": "Listed without a registration.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8116": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Supermarine Mk I Spitfire (full-scale replica)",
+  "status": "on_display",
+  "f": "A full-scale replica Spitfire Mk I.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8117": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: S.E.5 replica absent from current collection page (may be stored/removed or stale seed)"
+  ],
+  "confidence": "medium"
+ },
+ "8118": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: SPAD XIII replica absent from current collection page (may be stored/removed or stale seed)"
+  ],
+  "confidence": "medium"
+ },
+ "8119": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Bleriot XI replica absent from current collection page (may be stored/removed or stale seed)"
+  ],
+  "confidence": "medium"
+ },
+ "8120": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Boeing P-26 Pea Shooter",
+  "status": "on_display",
+  "f": "Listed without serial or replica note.",
+  "issues": [
+   "museum does not state replica status; DB describes it as almost certainly a replica"
+  ],
+  "confidence": "medium"
+ },
+ "8121": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "14941",
+  "variant_site": "Bell OH-13E (H-47) Sioux M.A.S.H.",
+  "status": "on_display",
+  "f": "Presented in M*A*S*H-style markings with the number 14941.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8122": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "72-21508",
+  "variant_site": "Bell UH-1D Huey Iroquois Med Evac",
+  "status": "on_display",
+  "f": "Displayed as a medevac Huey with serial 72-21508.",
+  "issues": [
+   "variant mismatch: museum says UH-1D, DB UH-1H (72-21508 is a UH-1H-range serial)"
+  ],
+  "confidence": "high"
+ },
+ "8123": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Bell UH-1M Huey Gunship",
+  "status": "on_display",
+  "f": "Displayed in gunship configuration; no serial published by the museum.",
+  "issues": [
+   "serial 65-9484 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8124": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "Bell OH-58A Kiowa",
+  "status": "on_display",
+  "f": "On loan from the Colorado Aviation Historical Society.",
+  "issues": [
+   "serial 69-16271 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "8125": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "53-4347",
+  "variant_site": "Piasecki H-21 Workhorse",
+  "status": "on_display",
+  "f": "Listed with serial 53-4347.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8126": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": "148002",
+  "variant_site": "Sikorsky SH-34J Seabat",
+  "status": "on_display",
+  "f": "Listed with BuNo 148002.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8127": {
+  "url": "https://pwam.org/the-pwam-collection/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas F-4D Phantom (cockpit)",
+  "status": "on_display",
+  "f": "Only the cockpit section is held.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

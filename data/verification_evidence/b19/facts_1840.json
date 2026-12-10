@@ -1,0 +1,102 @@
+{
+ "14292": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "51-9252",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "A T-33A that flew with the French Air Force before returning to USAF ownership via the UK, then spent years on NMUSAF loan at Tangmere from about 1985. It came to Bentwaters on loan in July 2018 and, after restoration completed in April 2024, wears 81st TFW colours from the base's T-33 era.",
+  "issues": [
+   "mismatch vs DB: serial format - DB tail_number '19252' (tail-code style) vs museum full USAF serial 51-9252; suggest 51-9252"
+  ],
+  "confidence": "high"
+ },
+ "14293": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "80-0219",
+  "variant_site": "Fairchild A-10A Thunderbolt II",
+  "status": "on_display",
+  "f": "Delivered new to the 81st TFW at Bentwaters in December 1981 and flown by the 509th TFS, it moved with that squadron to Alconbury in 1988 and overran the runway there in April 1989, the pilot ejecting. Afterwards displayed at Alconbury as a GA-10A, it arrived at the museum in May 2016 on NMUSAF loan and was repainted in Euro One camouflage with 81st TFW/509th TFS markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14294": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "52-7133",
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Built under USAF serial 52-7133 and delivered to the Belgian Air Force as FU-6. After long-term storage with the RAF Museum at Cosford it reached Bentwaters in 2019.",
+  "issues": [
+   "mismatch vs DB: serial - DB tail_number is the Belgian serial FU-6, museum gives USAF serial 52-7133 (same airframe; keep FU-6 as alias)",
+   "museum does not mention the 'Thunderbirds markings as 6771' in the DB description; unverified",
+   "museum intro says it 'will be undergoing restoration' but lists it among aircraft on outdoor display"
+  ],
+  "confidence": "medium"
+ },
+ "14295": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "WH453",
+  "variant_site": "Gloster Meteor F.8 (converted to U.16/D.16, being restored to F.8)",
+  "status": "under_restoration",
+  "f": "The museum's first aircraft, bought in 2005 and brought from Llanbedr, where it had served as a static engine test rig after its last flight in 1990. Originally an F.8 with 222 and 72 Squadrons and 5 CAACU, it became a U.16 target drone in 1972 and is in a long restoration back to F.8 standard in 72 Sqn colours.",
+  "issues": [
+   "mismatch vs DB: status - museum lists it under 'Aircraft currently under restoration' (viewable only on hangar tours); DB on_display"
+  ],
+  "confidence": "high"
+ },
+ "14296": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "XE707",
+  "variant_site": "Hawker Hunter GA.11",
+  "status": "on_display",
+  "f": "Donated through a Bentwaters Aviation Society member, this formerly airworthy GA.11 came from a private owner in Ashbourne, Derbyshire, on 1 July 2010. It needed only anti-corrosion work and reassembly and was painted in Fleet Air Arm colours instead of being converted back to an RAF F.4.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14297": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "XV401",
+  "variant_site": "McDonnell Douglas Phantom FGR.2",
+  "status": "under_restoration",
+  "f": "An RAF FGR.2 that served from 1968 to March 1992, spending many years at RAF Wattisham. The museum bought it in November 2013, and restoration is still in progress.",
+  "issues": [
+   "mismatch vs DB: status - museum lists it under restoration (hangar tours only); DB on_display outdoors"
+  ],
+  "confidence": "high"
+ },
+ "14298": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "XX741",
+  "variant_site": "SEPECAT Jaguar (variant not stated on site)",
+  "status": "under_restoration",
+  "f": "First flown in October 1974, XX741 stayed in RAF service until January 1994. The Bentwaters Aviation Society bought it in August 2009, and after a static restoration it was taken further to ground-running and taxiing condition.",
+  "issues": [
+   "mismatch vs DB: status - museum lists it under 'Aircraft currently under restoration' (hangar tours only); DB on_display",
+   "variant: museum gives no GR.1A; DB variant unverified from museum"
+  ],
+  "confidence": "high"
+ },
+ "14299": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "ZD667",
+  "variant_site": "Harrier GR.3 (titled 'British Aerospace Harrier')",
+  "status": "under_restoration",
+  "f": "The first of four late-build GR.3s ordered as a stop-gap before the second-generation Harrier, ZD667 spent only eight years on the front line. It then trained deck handlers at RNAS Culdrose and later fire crews at Predannack, passed to Everett Aero in 2012, joined the museum in February 2013, and has been repainted in IV(AC) Sqn G\u00fctersloh colours from the late 1980s.",
+  "issues": [
+   "mismatch vs DB: status - museum lists it under restoration (hangar tours only); DB on_display outdoors",
+   "manufacturer: museum titles it British Aerospace; DB Hawker Siddeley (GR.3 type-design attribution; minor)"
+  ],
+  "confidence": "high"
+ },
+ "14300": {
+  "url": "https://bcwm.org.uk/museum/aircraft/",
+  "serial": "ZF581",
+  "variant_site": "English Electric Lightning F.53",
+  "status": "under_restoration",
+  "f": "Built for Saudi Arabia as 53-675, it was first flown by Roland Beamont in December 1967 and served with 2 Sqn RSAF until 1986. BAe then bought it back as ZF581, and after storage and several sales it was displayed at Rochester from 2004. BAE Systems donated it to the museum in May 2011.",
+  "issues": [
+   "mismatch vs DB: status - museum lists it under restoration (hangar tours only); DB on_display indoors",
+   "add alias 53-675 (RSAF serial)"
+  ],
+  "confidence": "high"
+ }
+}

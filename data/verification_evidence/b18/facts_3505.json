@@ -1,0 +1,119 @@
+{
+ "26017": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Aviation Park page names only one Beech 18 (the 'MR-18 light bomber'), which matches the SNB-5 (26018), not this C-45H; indoor exhibit galleries are image-only",
+   "Wikipedia (secondary) still lists a C-45H converted to resemble an AT-7"
+  ],
+  "confidence": "low"
+ },
+ "26018": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "Beech 18 'MR-18' (M18R) light bomber",
+  "status": "on_display",
+  "f": "A Beech 18 dressed as the light-bomber version that Chennault relied on in China during WWII for both transport and bombing work.",
+  "issues": [
+   "serial not published by museum; match to SNB-5 via Wikipedia (secondary), which says the SNB-5 was converted to resemble an M18R",
+   "DB description says 'resemble a Model 18' - should say M18R light-bomber configuration; museum writes 'MR-18'"
+  ],
+  "confidence": "medium"
+ },
+ "26019": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "DC-3",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists the DC-3 under a 'TO BE RESTORED' heading - likely displayed outdoors awaiting restoration; consider under_restoration",
+   "variant A / registration N496 not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "26020": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "A-7B Corsair II",
+  "status": "on_display",
+  "f": "This Navy Corsair II operated from USS Midway on strike missions over North and South Vietnam.",
+  "issues": [
+   "mismatch vs DB: variant - museum site now calls it an A-7B, consistent with the BuNo 154485 block; DB variant blank and DB description wrongly says the museum calls it an A-7E"
+  ],
+  "confidence": "high"
+ },
+ "26021": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "F-86 Sabre",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no variant or serial; L variant and 52-4168 unconfirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "26022": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "MiG-15",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no variant or serial; UTI two-seater and 2238/N2069 unconfirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "26023": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "OH-6 Cayuse (Loach)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial; 65-12950 unconfirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "26024": {
+  "url": "https://www.chennaultmuseum.org/aviation-park",
+  "serial": null,
+  "variant_site": "P-40 Warhawk, three-quarter scale model",
+  "status": "on_display",
+  "f": "A three-quarter scale travelling reproduction of a P-40 Warhawk, shown in the pavilion; it is not an original airframe.",
+  "issues": [
+   "replica not noted: is_replica is False although museum and DB description both say it is a 3/4-scale model",
+   "museum calls it a 'traveling' model - display may not be permanent",
+   "variant F and N7PJ not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "26025": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the Aviation Park page enumerates its seven aircraft and no UH-1 is among them, though the DB places it in the outdoor park",
+   "Wikipedia (secondary) still lists a UH-1H - may be stored, removed, or a stale record"
+  ],
+  "confidence": "medium"
+ },
+ "26026": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - not in the Aviation Park list; indoor exhibit galleries are image-only",
+   "Wikipedia (secondary) lists WLAC-1 White Lightning c/n 112, N640J"
+  ],
+  "confidence": "low"
+ }
+}

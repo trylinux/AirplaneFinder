@@ -1,0 +1,122 @@
+{
+ "7328": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7329": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7330": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7331": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7332": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7333": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7334": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: jbsa.mil blocks curl (403); only news articles readable via WebFetch, none name this airframe"
+  ],
+  "confidence": "low"
+ },
+ "7335": {
+  "url": "https://www.jbsa.mil/News/News/Article/462853/moving-day-looms-for-spirit-of-san-antonio/",
+  "serial": null,
+  "variant_site": "T-43A",
+  "status": "on_display",
+  "f": "Named 'Spirit of San Antonio', this T-43A spent 17 years as a flying classroom for combat systems officer training with Randolph's 562nd and 563rd Flying Training Squadrons before retiring after a final flight in 2010. It was then moved onto a raised pad on concrete piers opposite base operations on the east side of the base, with its last crew's names marked on the airframe.",
+  "issues": [
+   "serial not given by operator pages; 73-1153 unconfirmed",
+   "name 'Spirit of San Antonio' not in DB aircraft_name",
+   "also referenced as on display in 2015 Air Heritage Park article"
+  ],
+  "confidence": "medium"
+ },
+ "7336": {
+  "url": "https://www.jbsa.mil/News/News/Article/602596/maintenance-technicians-cleaning-up-aircraft-displays-at-jbsa-randolph/",
+  "serial": null,
+  "variant_site": "AT-11 (per 2015 article; no serial)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant? operator's 2015 article names an AT-11 in the Air Heritage Park; DB holds this Beech twin as SNB-1 BuNo 39819 (Navy equivalent of AT-11) - likely the same airframe displayed as an AT-11, verify markings",
+   "serial not given by operator pages"
+  ],
+  "confidence": "low"
+ },
+ "7337": {
+  "url": "https://www.jbsa.mil/News/News/Article/602596/maintenance-technicians-cleaning-up-aircraft-displays-at-jbsa-randolph/",
+  "serial": null,
+  "variant_site": "T-29 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "operator's 2015 article confirms a T-29 displayed in the Air Heritage Park; serial 53-3489 and C variant unconfirmed"
+  ],
+  "confidence": "medium"
+ }
+}

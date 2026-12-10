@@ -1,0 +1,439 @@
+{
+ "2276": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/fj-2-3-fury",
+  "serial": null,
+  "variant_site": "FJ-3 Fury",
+  "status": "on_display",
+  "f": "This FJ-3 was restored over several years and lifted aboard Midway in late 2017, filling the gap between the museum's Korean War and Vietnam-era jets.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published on museum site",
+   "aliases include FJ-1/FJ-4/Sabre: over-broad"
+  ],
+  "confidence": "high"
+ },
+ "2277": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/s-3-viking",
+  "serial": null,
+  "variant_site": "S-3B Viking (S-3B SSU per blog; airwing subdomain page title says S-3A)",
+  "status": "on_display",
+  "f": "Built at Burbank in late 1975, this Viking flew East Coast ASW squadrons, saw Gulf War combat from USS America, and was one of two airframes converted to the S-3B Surface Surveillance Upgrade before flying in Iraq in 2003. It was repainted at North Island and craned aboard on 7 Dec 2004, carrying VS-41 'Shamrocks' markings.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "mismatch vs DB: variant (DB none; museum blog says S-3B SSU)",
+   "serial not published; airwing.midway.org title 'S-3A' (page unreachable, TLS chain error)"
+  ],
+  "confidence": "high"
+ },
+ "2278": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/ra-5-vigilante",
+  "serial": null,
+  "variant_site": "RA-5 Vigilante",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; variant RA-5C not stated by site (type page only)"
+  ],
+  "confidence": "medium"
+ },
+ "2279": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/t-2-buckeye",
+  "serial": null,
+  "variant_site": "T-2 Buckeye",
+  "status": "on_display",
+  "f": "Joined the collection in 2004 via the North Island restoration hangar; displayed in red-and-white training colours.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published"
+  ],
+  "confidence": "medium"
+ },
+ "2280": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f9f-panther",
+  "serial": null,
+  "variant_site": "F9F Panther",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated); not confirmed which deck",
+   "serial/variant not published"
+  ],
+  "confidence": "medium"
+ },
+ "2281": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/a-6-intruder",
+  "serial": null,
+  "variant_site": "A-6E Intruder (per 2024 airwing blog)",
+  "status": "on_display",
+  "f": "One of the four original aircraft restored at Hangar 805 before the ship arrived, it was loaded aboard at North Island in January 2004 and was on deck when the museum opened.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published"
+  ],
+  "confidence": "high"
+ },
+ "2282": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/eka-3-skywarrior",
+  "serial": null,
+  "variant_site": "EKA-3 Skywarrior",
+  "status": "on_display",
+  "f": "Displayed with its belly-mounted refuelling drogue, reflecting the type's tanker role.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; -B suffix not stated by site"
+  ],
+  "confidence": "medium"
+ },
+ "2283": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f-8-crusader",
+  "serial": "147030 (airwing.midway.org page title)",
+  "variant_site": "F-8K Crusader (per 2024 airwing blog)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "mismatch vs DB: variant (DB none; museum says F-8K)",
+   "serial from museum airwing subdomain search-result title only; DB tail_number empty"
+  ],
+  "confidence": "medium"
+ },
+ "2284": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f9f-8p-cougar",
+  "serial": null,
+  "variant_site": "F9F-8P Cougar",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published"
+  ],
+  "confidence": "high"
+ },
+ "2285": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f-4-phantom-ii",
+  "serial": "153030 (airwing.midway.org page title 'F-4N 153030')",
+  "variant_site": "F-4N Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial from museum airwing subdomain title only; DB tail_number empty",
+   "museum airwing subdomain also lists a second Phantom, F-4S 153880 (see missing_88); 2024 blog says a pair of F-4s arrived in 2004"
+  ],
+  "confidence": "medium"
+ },
+ "2286": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/fa-18-hornet",
+  "serial": "162901 (airwing.midway.org page title)",
+  "variant_site": "F/A-18A Hornet",
+  "status": "on_display",
+  "f": "Painted in the camouflage of a late-1990s Top Gun adversary, imitating a MiG-type opponent.",
+  "issues": [
+   "location: flight deck (stated in Top Gun blog)",
+   "serial from museum airwing subdomain title only; DB tail_number empty",
+   "aliases include Super Hornet: wrong type"
+  ],
+  "confidence": "high"
+ },
+ "2287": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f-14-tomcat",
+  "serial": "158978 (airwing.midway.org page title)",
+  "variant_site": "F-14 Tomcat (F-14A per DB; site does not state variant)",
+  "status": "on_display",
+  "f": "Barged over from North Island and craned aboard in the museum's first year.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial from museum airwing subdomain title only; DB tail_number empty"
+  ],
+  "confidence": "medium"
+ },
+ "2288": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/a-7-corsair-ii",
+  "serial": "154370 (airwing.midway.org page title 'A7-B 154370')",
+  "variant_site": "A-7B Corsair II",
+  "status": "on_display",
+  "f": "The first aircraft to join the collection, restored at Hangar 805 from 2001 (a bird's nest was found in its gun port) and paraded in Coronado that summer before boarding the ship in January 2004.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial from museum airwing subdomain title only; DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "2289": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/a-4-skyhawk",
+  "serial": null,
+  "variant_site": "A-4F Skyhawk (per 2024 airwing blog)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published"
+  ],
+  "confidence": "high"
+ },
+ "2290": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/ea-6b-prowler",
+  "serial": null,
+  "variant_site": "EA-6B Prowler",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published"
+  ],
+  "confidence": "high"
+ },
+ "2291": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f7u-cutlass",
+  "serial": null,
+  "variant_site": "F7U Cutlass",
+  "status": "on_display",
+  "f": "Arrived after 2020; the type had made its first carrier trials aboard Midway in 1951.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; -3 variant not stated by site"
+  ],
+  "confidence": "medium"
+ },
+ "2292": {
+  "url": "https://www.midway.org/visit/our-exhibits/tbd-devastator-exhibit",
+  "serial": null,
+  "variant_site": "TBD Devastator (full-size replica)",
+  "status": "on_display",
+  "f": "A near-full-size replica built as a prop for the 2019 film 'Midway', bought and restored by the museum and displayed from autumn 2019 in the Battle of Midway exhibit alongside the Wildcat and Dauntless.",
+  "issues": [
+   "location: hangar deck (Battle of Midway exhibit)",
+   "replica not noted: DB has no replica flag/description; museum states it is not a genuine aircraft",
+   "DB variant '1' unsupported for a film replica"
+  ],
+  "confidence": "high"
+ },
+ "2293": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/sbd-dauntless",
+  "serial": null,
+  "variant_site": "SBD Dauntless (composite SBD-6 aft fuselage/tail, SBD-5 wing and forward fuselage, SBD-3 engine section)",
+  "status": "on_display",
+  "f": "A composite built from three wrecks, formerly shown at the MAPS museum in Ohio, overhauled at Hangar 805 and craned aboard in May 2007. After years in the aft hangar bay it was hung in a diving pose outside the Battle of Midway Theater, opened 2015.",
+  "issues": [
+   "location: hangar deck (suspended outside Battle of Midway Theater)",
+   "composite airframe not noted in DB",
+   "airwing.midway.org page title reads 'SBD-1 1612' (unreadable; may reflect painted markings) - serial unresolved"
+  ],
+  "confidence": "high"
+ },
+ "2294": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/c-1-trader",
+  "serial": "146036 (airwing.midway.org page title 'C1-A 146036')",
+  "variant_site": "C-1A Trader",
+  "status": "on_display",
+  "f": "Came aboard in September 2004; it served as Midway's own carrier onboard delivery aircraft during the Vietnam War. A mirror patch on the left cowl let pilots check the nose gear.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial from museum airwing subdomain title only; DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "2295": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/snj-texan",
+  "serial": null,
+  "variant_site": "SNJ Texan",
+  "status": "on_display",
+  "f": "Arrived in September 2004; this particular airframe appeared in the 1984 film 'Swing Shift'.",
+  "issues": [
+   "location: hangar deck (WWII aircraft display)",
+   "serial/variant not published"
+  ],
+  "confidence": "high"
+ },
+ "2296": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/tbm-avenger",
+  "serial": null,
+  "variant_site": "TBM Avenger (museum airwing subdomain has a 'TBM-3E' donor page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (WWII aircraft display)",
+   "possible variant mismatch: DB TBM-3, museum subdomain references TBM-3E",
+   "serial not published"
+  ],
+  "confidence": "medium"
+ },
+ "2297": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/a-1-skyraider",
+  "serial": "127922 (airwing.midway.org title 'AD-4 Skyraider Bu. No. 127922')",
+  "variant_site": "AD-4-series Skyraider (ex-Swedish; airwing title 'AD-4')",
+  "status": "on_display",
+  "f": "An ex-Swedish Skyraider bought from a private owner in September 2007 and restored for display in US Navy markings.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial matches DB",
+   "mismatch vs DB: variant - DB A-1H but museum and DB description say built as AD-4/AD-4W (AD-4W = EA-1E lineage, not A-1H); A-1H is presumably the painted identity",
+   "DB claim of May 2026 return from North Island restoration not confirmable on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "2298": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f4u-corsair",
+  "serial": null,
+  "variant_site": "F4U-4 Corsair (per 2024 airwing blog)",
+  "status": "on_display",
+  "f": "An F4U-4 on special lease from a private owner.",
+  "issues": [
+   "location: hangar deck (WWII aircraft display)",
+   "mismatch vs DB: variant (DB none; museum F4U-4)",
+   "privately owned loan - ownership not noted in DB",
+   "serial not published"
+  ],
+  "confidence": "high"
+ },
+ "2299": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/e-2-hawkeye",
+  "serial": "161227 per museum airwing subdomain title (stale?); DB 166506 unverifiable",
+  "variant_site": "E-2C Hawkeye",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "possible serial mismatch: museum's airwing.midway.org still titles its page 'E2-C 161227'; DB says 166506 replaced it Nov 2026 - no museum page confirms the swap (gallery page type-generic)",
+   "DB alias E2B wrong (E-2C)"
+  ],
+  "confidence": "low"
+ },
+ "2300": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/f4f-wildcat",
+  "serial": null,
+  "variant_site": "F4F Wildcat",
+  "status": "on_display",
+  "f": "Recovered from Lake Michigan, this Wildcat arrived ahead of the Battle of Midway exhibit opening in Dec 2013 and now hangs in a flying pose near the museum entrance.",
+  "issues": [
+   "location: hangar deck (suspended near Battle of Midway Theater)",
+   "serial/variant not published"
+  ],
+  "confidence": "high"
+ },
+ "2301": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/hh-46-sea-knight",
+  "serial": null,
+  "variant_site": "HH-46 Sea Knight",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; -D suffix not stated"
+  ],
+  "confidence": "medium"
+ },
+ "2302": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/sh-2-seasprite",
+  "serial": "150157 (airwing.midway.org page title 'SH-2F 150157')",
+  "variant_site": "SH-2F Seasprite",
+  "status": "on_display",
+  "f": "Barged from North Island and craned aboard in the museum's first year.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial from museum airwing subdomain title only; DB tail_number empty",
+   "site page heading has a typo ('HH-46 SH-2 Seasprite')"
+  ],
+  "confidence": "high"
+ },
+ "2303": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/hup-retriever",
+  "serial": null,
+  "variant_site": "HUP Retriever",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; -2 suffix not stated"
+  ],
+  "confidence": "medium"
+ },
+ "2304": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/uh-1-huey-gunship",
+  "serial": null,
+  "variant_site": "UH-1 Huey gunship (HAL-3 Seawolves tribute)",
+  "status": "on_display",
+  "f": "One of the four original aircraft restored at Hangar 805 before 2004; displayed as a Vietnam-era Navy Seawolves gunship.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial/variant not published",
+   "aliases include Cobra variants: wrong type"
+  ],
+  "confidence": "medium"
+ },
+ "2305": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/h-34-seabat",
+  "serial": null,
+  "variant_site": "H-34 (HSS-1) Seabat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial/variant not published"
+  ],
+  "confidence": "high"
+ },
+ "2306": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/sikorsky-ho3s",
+  "serial": null,
+  "variant_site": "HO3S Dragonfly",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial not published; -1 suffix not stated"
+  ],
+  "confidence": "high"
+ },
+ "2307": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/sh-3-sea-king",
+  "serial": null,
+  "variant_site": "SH-3 Sea King",
+  "status": "on_display",
+  "f": "Barged from North Island and craned aboard in the museum's first year.",
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial/variant not published"
+  ],
+  "confidence": "medium"
+ },
+ "2308": {
+  "url": "https://www.midway.org/visit/aircraft-gallery/h-60-seahawk",
+  "serial": null,
+  "variant_site": "SH-60 Seahawk (site page titled 'H-60 Seahawk')",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (per museum flight-deck/gallery pages; individual position not stated)",
+   "serial/variant not published"
+  ],
+  "confidence": "medium"
+ },
+ "2309": {
+  "url": "https://www.midway.org/visit/our-exhibits/hangar-deck-exhibits",
+  "serial": null,
+  "variant_site": "O-1 Bird Dog in South Vietnamese markings",
+  "status": "on_display",
+  "f": "Represents the South Vietnamese Bird Dog that landed on Midway with a family of seven during the April 1975 evacuation of Saigon; on display since March 2010, mounted above the Operation Frequent Wind exhibit.",
+  "issues": [
+   "location: hangar deck (raised above Operation Frequent Wind display)",
+   "possible mismatch: DB says replica, but museum calls it a restored O-1 and its 'only non-carrier aircraft' (while explicitly calling the TBD non-genuine) - it is a stand-in for, not, the 1975 airframe; verify replica flag",
+   "no dedicated gallery page"
+  ],
+  "confidence": "medium"
+ },
+ "2310": {
+  "url": "https://www.midway.org/blog/uss-midway-museums-20th-anniversary-series-airwing-department",
+  "serial": null,
+  "variant_site": "C-2 Greyhound",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not in museum's aircraft gallery or deck pages; only the Oct 2024 airwing blog says a C-2 arrived after 2020",
+   "location (flight deck vs North Island) not stated - status kept from DB",
+   "serial not published"
+  ],
+  "confidence": "low"
+ }
+}

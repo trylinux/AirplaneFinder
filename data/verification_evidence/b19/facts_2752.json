@@ -1,0 +1,107 @@
+{
+ "21509": {
+  "url": "https://kfcentre.ca/aircraft-collection/starfighter-cf-104d/",
+  "serial": "12633",
+  "variant_site": "Lockheed CF-104D Starfighter (two-seat)",
+  "status": "on_display",
+  "f": "Two-seat CF-104D built by Lockheed at Palmdale in 1962 and first assigned to the Cold Lake operational training unit, then to 1 Wing at Marville and later Lahr. Transferred to Norway in 1973 and flown there until 1986, it then passed through private owners in New York and Phoenix before Barry LaPointe bought it in 2022; it reached Kelowna in June 2023.",
+  "issues": [
+   "serial format: DB tail 104633 is the post-unification CF serial; museum gives RCAF SN 12633 (same airframe, no conflict)",
+   "N104 US registration in DB description not confirmed by museum page",
+   "museum history adds Norwegian service 1973-1986, not in DB"
+  ],
+  "confidence": "high"
+ },
+ "21510": {
+  "url": "https://kfcentre.ca/aircraft-collection/the-de-havilland-mosquito/",
+  "serial": "VR796",
+  "variant_site": "de Havilland Mosquito (mark not stated)",
+  "status": "on_display",
+  "f": "Airworthy Mosquito VR796, which flew high-altitude mapping work with Spartan Air Services in the 1950s and 60s and still contains original BC Sitka spruce. A five-year restoration by Victoria Air Maintenance, led by Mel Johnstone for owner Robert Jens, returned it to flight with fuel-injected Merlin 114A engines. It wears a single 'F' as a tribute to LR503 'F-for-Freddie'.",
+  "issues": [
+   "year: museum says manufactured 1947, DB description says built 1948",
+   "B.35 variant not stated by museum (not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "21511": {
+  "url": "https://kfcentre.ca/aircraft-collection/the-hawker-tempest-mkii/",
+  "serial": "MW376",
+  "variant_site": "Hawker Tempest Mk II",
+  "status": "under_restoration",
+  "f": "Tempest II MW376, built 1944, was tropicalised and sold to India after the war, then passed through several owners before Barry Lapointe found it in pieces in New Zealand and shipped it to Canada. Restoration to fly began in 2014, with the Bristol Centaurus replaced by a Pratt & Whitney R-2800 CA-3 taken from a Canadair CL-215.",
+  "issues": [
+   "museum page still says first flight planned for 2023 (stale); current restoration/flight status unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "21512": {
+  "url": "https://kfcentre.ca/aircraft-collection/the-odyssey-dc-3/",
+  "serial": null,
+  "variant_site": "Douglas DC-3 'Odyssey'",
+  "status": "on_display",
+  "f": "Wartime DC-3 that served with West Coast Air Command, then flew with Trans-Canada Airlines and later as a Transport Canada airway-calibration aircraft. Barry Lapointe flew it around the world in 1986 for Expo 86, visiting 55 cities in two months; he sold it in the 1990s and brought it back to Kelowna in 2021. Its skin carries signatures collected along the route.",
+  "issues": [
+   "museum publishes no registration; serial still unverified"
+  ],
+  "confidence": "high"
+ },
+ "21513": {
+  "url": "https://kfcentre.ca/aircraft-collection/the-convair-cv580/",
+  "serial": "N580HW",
+  "variant_site": "Convair CV580 (converted CV340/440)",
+  "status": "on_display",
+  "f": "N580HW entered service with United Airlines on 2 September 1952 as a piston Convair and was later converted to turboprop power. From 1992 Honeywell used it as a flight-test aircraft for weather radar, TCAS, EGPWS and related systems. It is the only aircraft at the Centre on static display rather than kept flying.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives registration N580HW; DB tail_number is empty and DB description wrongly says registration not published"
+  ],
+  "confidence": "high"
+ },
+ "21514": {
+  "url": "https://kfcentre.ca/aircraft-collection/cessna-180-skywagon/",
+  "serial": "HLB (presumably C-FHLB; museum gives only the last three letters)",
+  "variant_site": "Cessna 180 Skywagon",
+  "status": "on_display",
+  "f": "Bought new and flown from Wichita to Kelowna in 1954 by Cliff Renfrew of Holt Renfrew, an Okanagan aviation pioneer, and based in Kelowna ever since. KF Aerospace restored it to airworthy condition in 2000 and keeps it flying; it is dedicated 'Spirit of Cliff'.",
+  "issues": [
+   "mismatch vs DB: serial - museum identifies the aircraft as 'HLB' (likely C-FHLB, prefix unconfirmed); DB says registration not published"
+  ],
+  "confidence": "high"
+ },
+ "21515": {
+  "url": "https://kfcentre.ca/aircraft-collection/de-havilland-canada-dhc-1-chipmunk/",
+  "serial": "C1-0887 (construction number)",
+  "variant_site": "DHC-1 Chipmunk, UK licence-built 1953, Gipsy Major 8 engine",
+  "status": "on_display",
+  "f": "Chipmunk with serial number C1-0887, built under licence in the UK in 1953 and powered by the military Gipsy Major 8. It had logged 7,182 flying hours.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives C1-0887 (a UK de Havilland construction number); DB construction_number empty",
+   "variant: UK-built airframe, so manufacturer is likely de Havilland (UK) and variant likely Chipmunk T.10 rather than a DHC-built Canadian aircraft - confirm"
+  ],
+  "confidence": "high"
+ },
+ "21516": {
+  "url": "https://kfcentre.ca/aircraft-collection/beechcraft-g17s-staggerwing/",
+  "serial": null,
+  "variant_site": "Beechcraft G17S Staggerwing (body text also says G17SA)",
+  "status": "on_display",
+  "f": "1946 G17S Staggerwing formerly owned by Eric Hertz of Auckland, New Zealand, who died in a flying accident in 2013; it is dedicated 'Spirit of Eric'. It was taken apart, shipped to Kelowna in 2014 and reassembled by KF Centre staff.",
+  "issues": [
+   "museum page inconsistent: title G17S, body text 'G17SA'; DB G17S kept",
+   "no registration published"
+  ],
+  "confidence": "high"
+ },
+ "21517": {
+  "url": "https://kfcentre.ca/aircraft-collection/de-havilland-dhc-2-mk-iii-turbo-beaver/",
+  "serial": null,
+  "variant_site": "de Havilland Canada DHC-2 Mk III Turbo Beaver",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no registration published; C-FMPC (Skaarup, in DB description) unconfirmed by museum",
+   "museum gives year 1960, which predates Mk III Turbo Beaver production (from 1963); possibly a converted earlier airframe - unverified"
+  ],
+  "confidence": "medium"
+ }
+}

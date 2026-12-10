@@ -1,0 +1,163 @@
+{
+ "19096": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3721497-avions-nord-2501",
+  "serial": "160",
+  "variant_site": "Nord 2501 Noratlas (n°160)",
+  "status": "on_display",
+  "f": "This Noratlas, airframe n°160, is owned by the city of Vannes and kept by the association, displayed outdoors beside the hangars with guided visits of its interior.",
+  "issues": [
+   "DB serial missing: museum identifies it as n°160"
+  ],
+  "confidence": "high"
+ },
+ "19097": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722120-avions-transall-c160",
+  "serial": "R202",
+  "variant_site": "Transall C-160 (R202, i.e. C-160R)",
+  "status": "on_display",
+  "f": "Transall R202 reached the museum on 1 June 2022 after delivery to nearby Meucon airfield. It remains formally under contract to the French Air Force, which could in principle requisition it, and visitors can tour its cargo hold.",
+  "issues": [
+   "DB serial missing: museum identifies it as R202",
+   "variant: R-prefixed serial indicates C-160R; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "19098": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722220-avions-sikorsky-h-34",
+  "serial": "SA.29 / 58-705 (SKY 705)",
+  "variant_site": "Sikorsky (Sud Aviation-assembled) H-34A",
+  "status": "on_display",
+  "f": "Assembled by Sud Aviation in October 1957 as c/n SA.29 and serialled 58-705, this H-34A joined the Armée de l'Air in September 1958 with codes LJ then XN and was damaged in a June 1960 accident. Later stored at Châteaudun and Toussus-le-Noble as 68-OH, it went to Plobannalec in 1994 and was trucked to Vannes on 12 July 2022 as a donation from the 'Poissons Volants' association.",
+  "issues": [
+   "mismatch vs DB: status — museum shows it displayed outdoors (beside the Nord 2501); no current restoration mentioned (DB under_restoration)",
+   "mismatch vs DB: variant — museum calls it an Armée de l'Air H-34A; DB description claims restoration in 1961 HSS naval configuration, not supported by museum",
+   "DB tail 705 matches; add c/n SA.29, full serial 58-705"
+  ],
+  "confidence": "medium"
+ },
+ "19099": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722289-avions-etendard-iv",
+  "serial": "14",
+  "variant_site": "Dassault Étendard IV M n°14",
+  "status": "on_display",
+  "f": "Étendard IVM n°14 flew from the carrier Clemenceau, with archive photos from 1963 through 1991. It arrived at the museum on 14 April 2023 and its restoration was finished by the end of August 2023; it is shown inside Hangar 2.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19100": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722354-avions-fouga-cm-170",
+  "serial": null,
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (photo of Magister n°7 is a 1979 archive image, not this airframe)"
+  ],
+  "confidence": "medium"
+ },
+ "19101": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722451-avions-lookheed-t-33-silver-star",
+  "serial": null,
+  "variant_site": "Lockheed T-33 Silver Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum; displayed outdoors"
+  ],
+  "confidence": "medium"
+ },
+ "19102": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722608-avions-f-4-phantom",
+  "serial": null,
+  "variant_site": "McDonnell Douglas F-4 Phantom II (version not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial/version not published by museum; displayed outdoors next to Hangar 2"
+  ],
+  "confidence": "medium"
+ },
+ "19103": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3772315-avions-ms-733",
+  "serial": "45",
+  "variant_site": "Morane-Saulnier MS.733 Alcyon n°45",
+  "status": "on_display",
+  "f": "MS.733 n°45 served as a three-seat school aircraft training reserve pilots, observers and gunners; it is displayed in Hangar 4.",
+  "issues": [
+   "DB serial missing: museum identifies it as n°45"
+  ],
+  "confidence": "high"
+ },
+ "19104": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3722629-avions-pitts-special-s1d",
+  "serial": null,
+  "variant_site": "Pitts Special S-1D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial/registration not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "19105": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3772316-avions-schneider-sg-38",
+  "serial": "124 (ex R-318)",
+  "variant_site": "DFS 108-14 / Schneider SG 38 Schulgleiter",
+  "status": "on_display",
+  "f": "Glider n°124, on deposit with the museum, was taken from Germany in 1945 under the number R-318 and overhauled by Aérazur in May 1947. Volunteers restored it in 2025-2026.",
+  "issues": [
+   "DB serial missing: museum gives n°124 (ex R-318)",
+   "on deposit (loan) per museum"
+  ],
+  "confidence": "high"
+ },
+ "19106": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3772317-avions-mauboussin-corsaire",
+  "serial": "F-BBSK (c/n 191)",
+  "variant_site": "Mauboussin M.129 Corsaire n°191",
+  "status": "on_display",
+  "f": "Mauboussin M.129 n°191, registered F-BBSK, still carries Atlantic-front recognition stripes that point to wartime military use around the German-held coastal pockets. Its logbooks run from May 1947 to a final flight in June 1949; the museum renovated it in July 2025.",
+  "issues": [
+   "mismatch vs DB: variant — museum identifies an M.129, DB has model 120",
+   "DB serial missing: F-BBSK, c/n 191",
+   "museum spec block lists a Salmson 9Adr 60 hp while its text says the M.129 had a 70 hp flat-four — internal inconsistency on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19107": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3772318-avions-pou-du-ciel",
+  "serial": null,
+  "variant_site": "Mignet HM.360 Pou-du-Ciel",
+  "status": "on_display",
+  "f": "This Pou-du-Ciel is an HM.360 donated by the MAPICA museum (Presqu'île Côte d'Amour), shown in Hangar 2.",
+  "issues": [
+   "mismatch vs DB: variant — museum identifies an HM.360, DB has HM.14 (page text discusses HM-14 history generically)",
+   "no registration published"
+  ],
+  "confidence": "high"
+ },
+ "19108": {
+  "url": "https://www.morbihan-aero-musee.fr/page/3772320-avions-caudron-c800",
+  "serial": "F-CAHF (c/n 9898/238 as given)",
+  "variant_site": "SNCAN Caudron C.800 Épervier",
+  "status": "on_display",
+  "f": "Two-seat glider F-CAHF, built by SNCAN, was placed with the museum by a private owner in 2025 and renovated that August for display in Hangar 2.",
+  "issues": [
+   "DB serial missing: F-CAHF; museum gives serial as \"9898/238\" (format unusual)",
+   "private loan per museum"
+  ],
+  "confidence": "high"
+ },
+ "38499": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the complete \"Nos avions\" list (13 aircraft) and all hangar pages on morbihan-aero-musee.fr",
+   "DB record rests on a single secondary source (arrival 18 Sep 2026); site may lag a recent arrival — one WebSearch found no confirmation; possible bad seed record"
+  ],
+  "confidence": "medium"
+ }
+}

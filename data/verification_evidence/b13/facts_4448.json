@@ -1,0 +1,201 @@
+{
+ "29340": {
+  "url": "https://www.car-airmuseum.com/air.html#park",
+  "serial": null,
+  "variant_site": "Curtiss C-46 Commando",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 61-1127 not given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29341": {
+  "url": "https://www.car-airmuseum.com/air.html#park",
+  "serial": null,
+  "variant_site": "F-104 (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 26-5007 and DJ variant not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29342": {
+  "url": "https://www.car-airmuseum.com/air.html#park",
+  "serial": null,
+  "variant_site": "F-86F",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 02-7970 not given by museum; matched as the car-park F-86F (the other F-86F is the courtyard Blue Impulse example)"
+  ],
+  "confidence": "medium"
+ },
+ "29343": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "91518",
+  "variant_site": "A6M2 Zero Type 21 (Nakajima-built)",
+  "status": "on_display",
+  "f": "Nakajima-built Type 21 Zero no. 91518, brought back from Yap and restored with over 90% original structure. The museum says it is the only Type 21 still fitted with a Sakae 12 engine; restoration began in 1995.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "29344": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "92717",
+  "variant_site": "A6M2 Zero Type 21 (skeleton, Nakajima-built c. April 1944)",
+  "status": "on_display",
+  "f": "A late-production Type 21 built by Nakajima around April 1944 and recovered from Yap. It is deliberately left unskinned to show its structure, with the interior painted red for clarity although it was originally unpainted.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "29345": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "1493",
+  "variant_site": "A6M5 Zero Type 52 (Nakajima-built c. May 1944)",
+  "status": "on_display",
+  "f": "A late Type 52 built by Nakajima around May 1944, fitted with a Sakae 31 engine and Type 4 gunsight. Its interior was left as bare duralumin without primer, reflecting wartime material shortages.",
+  "issues": [
+   "tail code 豹187 not mentioned by museum"
+  ],
+  "confidence": "high"
+ },
+ "29346": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": null,
+  "variant_site": "Nakajima Ki-43-I Hayabusa",
+  "status": "on_display",
+  "f": "An army Type 1 fighter Model 1 painted as the aircraft of Maj. Tateo Kato, commander of the 64th Sentai. It was one of two Hayabusa recovered by the museum and restored between 2013 and 2020.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "29347": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "6750",
+  "variant_site": "Nakajima Ki-43-II Hayabusa",
+  "status": "on_display",
+  "f": "Ki-43-II no. 6750 of the 77th Sentai, captured by US forces in New Guinea in 1944 and flight-evaluated by them. Its restoration was finished in July 2020.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; museum says completed July 2020 and on display)",
+   "mismatch vs DB: serial (museum gives c/n 6750; DB has none)"
+  ],
+  "confidence": "high"
+ },
+ "29348": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "12017",
+  "variant_site": "Mitsubishi G4M2 Type 1 attack bomber Model 22",
+  "status": "on_display",
+  "f": "Model 22 no. 12017, whose rear fuselage was recovered from Yap and restored by 1995; a newly built forward fuselage was completed in 2012, giving a 20 m-long airframe. The museum bills it as the only restored G4M in existence.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration/'fuselage only'; museum lists it as a displayed, completed airframe)",
+   "replica not noted: forward fuselage is a new-build reproduction (rear fuselage original)"
+  ],
+  "confidence": "high"
+ },
+ "29349": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": null,
+  "variant_site": "Ohka (人間ロケット 桜花), model not stated",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page does not say it is a replica; DB description says full-scale replica but is_replica=false (inconsistent within DB)",
+   "variant 11 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29350": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": null,
+  "variant_site": "Yokosuka K5Y Type 93 intermediate trainer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "marking カー753 not mentioned by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29351": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": "1290",
+  "variant_site": "Nakajima C6N1 Saiun Model 11",
+  "status": "on_display",
+  "f": "Saiun Model 11 no. 1290, hidden for decades in the Micronesian jungle and under restoration at the museum since 2018. The museum describes it as the only Saiun survivor on public view.",
+  "issues": [
+   "mismatch vs DB: serial (museum gives c/n 1290; DB has none)",
+   "status: DB under_restoration/fuselage only; museum lists it among displayed aircraft and has published a restoration book covering reassembly — possibly now complete (confirm)"
+  ],
+  "confidence": "medium"
+ },
+ "29352": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "English page mentions 'a number of light aircraft' indoors, which may include it"
+  ],
+  "confidence": "low"
+ },
+ "29353": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": null,
+  "variant_site": "F-86F Sabre (Blue Impulse markings)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage/backyard; museum lists it in the courtyard display area)",
+   "serial 02-7962 not given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29354": {
+  "url": "https://www.car-airmuseum.com/air.html#body",
+  "serial": null,
+  "variant_site": "Lockheed T-33A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage/backyard; museum lists it in the courtyard display area)",
+   "serial 51-5639 not given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29355": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29356": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "29357": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,329 @@
+{
+ "19190": {
+  "url": "http://www.mamv.fr/avions/bristol-blenheim/",
+  "serial": null,
+  "variant_site": "Bristol Blenheim (mark not given)",
+  "status": "under_restoration",
+  "f": "One of the museum's Blenheim wrecks; a third, incomplete wreck (no wings or centre section) was added so that parts can be pooled to finish one aircraft in Free French (FAFL) North Africa 1941 colours.",
+  "issues": [
+   "mismatch vs DB: status (museum describes Blenheims as wrecks/restoration project, DB on_display)",
+   "serial 10040 not confirmed by museum (no serials published)",
+   "museum says it holds three Blenheim airframes; DB has two"
+  ],
+  "confidence": "medium"
+ },
+ "19191": {
+  "url": "http://www.mamv.fr/avions/bristol-blenheim/",
+  "serial": null,
+  "variant_site": "Bristol Blenheim (mark not given)",
+  "status": "under_restoration",
+  "f": "Second of the museum's Blenheim wrecks held as part of the combined restoration project aimed at producing one complete FAFL-marked aircraft.",
+  "issues": [
+   "mismatch vs DB: status (wreck/restoration project, DB on_display)",
+   "serial 10184 not confirmed by museum",
+   "cannot tell from site which DB Blenheim maps to which wreck"
+  ],
+  "confidence": "medium"
+ },
+ "19192": {
+  "url": "http://www.mamv.fr/avions/bucker-bu-181-bestmann/",
+  "serial": null,
+  "variant_site": "Bücker Bü 181 Bestmann",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 321 and Heliopolis Gomhouria identity not confirmed (museum page is type-generic)"
+  ],
+  "confidence": "medium"
+ },
+ "19193": {
+  "url": "http://www.mamv.fr/avions/castel-c25s/",
+  "serial": null,
+  "variant_site": "Castel C25S",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page exists (found via sitemap) but type-generic; F-CRHD not confirmed",
+   "not in the /avions/ 'currently displayed' list"
+  ],
+  "confidence": "low"
+ },
+ "19194": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')"
+  ],
+  "confidence": "low"
+ },
+ "19195": {
+  "url": null,
+  "serial": null,
+  "variant_site": "de Havilland DH 82 Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "listed in site menu but its page (?page_id=34) returns 404; F-AZDH and DH.82C variant not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "19196": {
+  "url": "http://www.mamv.fr/avions/dfs-230/",
+  "serial": null,
+  "variant_site": "DFS 230",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic; no identity given"
+  ],
+  "confidence": "medium"
+ },
+ "19197": {
+  "url": "http://www.mamv.fr/avions/ad-4n-skyraider/",
+  "serial": "c/n 7609, BuAer 125716 (ex Armée de l'air No. 11)",
+  "variant_site": "Douglas AD-4N Skyraider",
+  "status": "on_display",
+  "f": "Former French Air Force No. 11 that wore EC 1/22 markings until 1975, then served with Chad until 1981; recovered in N'Djamena in 1988, made airworthy on site and ferried back to France.",
+  "issues": [
+   "F-AZFN = BuNo 125716 confirmed via airhistory.net (secondary); museum page gives c/n and BuAer only"
+  ],
+  "confidence": "high"
+ },
+ "19198": {
+  "url": "http://www.mamv.fr/avions/av-36/",
+  "serial": null,
+  "variant_site": "Fauvel AV 36",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic; F-CBRS not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "19199": {
+  "url": "http://www.mamv.fr/avions/fieseler-fi-103-v1/",
+  "serial": null,
+  "variant_site": "Fieseler Fi 103 (V1)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic; replica vs original not stated (V1 also listed among crash relics)"
+  ],
+  "confidence": "medium"
+ },
+ "19200": {
+  "url": "http://www.mamv.fr/avions/fieseler-storch/",
+  "serial": "Werk Nr 2630 (as built)",
+  "variant_site": "Morane-Saulnier MS 505 Criquet (Fi 156 licence, converted MS 502 -> MS 505 in 1961)",
+  "status": "on_display",
+  "f": "French-built Storch that started as Werk Nr 2630, was rebuilt as an MS 502 with a Salmson engine and became an MS 505 with a 300 hp Jacobs radial in 1961.",
+  "issues": [
+   "mismatch vs DB: variant (aircraft is a Morane-Saulnier MS 505, not a German Fi 156)",
+   "mismatch vs DB: serial ('505' in tail_number is the type number; museum gives Werk Nr 2630; F-BEJF not confirmed)"
+  ],
+  "confidence": "medium"
+ },
+ "19201": {
+  "url": "http://www.mamv.fr/avions/tbm-3e-avenger/",
+  "serial": "85869 (serial number per museum)",
+  "variant_site": "Grumman/General Motors TBM-3E Avenger",
+  "status": "on_display",
+  "f": "General Motors-built TBM-3E from 1943 (serial 85869), described as the only example on the European mainland; displayed in Fleet Air Arm colours of an aircraft from the 1944 landings.",
+  "issues": [
+   "museum gives serial 85869; registration F-AZJA not stated on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19202": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')"
+  ],
+  "confidence": "low"
+ },
+ "19203": {
+  "url": "http://www.mamv.fr/avions/hurel-dubois-34/",
+  "serial": "F-BHOO",
+  "variant_site": "Hurel-Dubois HD 34",
+  "status": "on_display",
+  "f": "Built in 1957 and flown on IGN mapping survey work until 1985; described as the only airworthy survivor and listed as a historic monument (Monument historique) in December 2008.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19204": {
+  "url": "http://www.mamv.fr/avions/ilyoushine-il-10-sturmovik/",
+  "serial": null,
+  "variant_site": "Ilyushin Il-10 (Avia B-33 not mentioned)",
+  "status": "on_display",
+  "f": "One of two Il-10s at Melun, described as the only ones in a Western museum; the association plans to return one of the pair to flying condition.",
+  "issues": [
+   "serial 1087 not confirmed; museum calls it Il-10, does not say Avia B-33",
+   "page found via sitemap, not on /avions/ list",
+   "cannot tell which of the two DB Il-10s is the one slated for flight restoration"
+  ],
+  "confidence": "medium"
+ },
+ "19205": {
+  "url": "http://www.mamv.fr/avions/ilyoushine-il-10-sturmovik/",
+  "serial": null,
+  "variant_site": "Ilyushin Il-10 (Avia B-33 not mentioned)",
+  "status": "on_display",
+  "f": "Second of the two Il-10s held at Melun, which the museum presents as the only examples in a Western museum.",
+  "issues": [
+   "serial DD-39 not confirmed; museum calls it Il-10, does not say Avia B-33"
+  ],
+  "confidence": "medium"
+ },
+ "19206": {
+  "url": "http://www.mamv.fr/avions/latecoere-28/",
+  "serial": null,
+  "variant_site": "Latécoère 28",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic, no identity given",
+   "replica not noted: F-AJNQ was a 1930 Aéropostale Laté 28-3; no original Laté 28 is known to survive, so this is likely a reproduction wearing those marks (unconfirmed)"
+  ],
+  "confidence": "low"
+ },
+ "19207": {
+  "url": "http://www.mamv.fr/avions/broussard-mh-1521/",
+  "serial": "N°05",
+  "variant_site": "Max Holste MH 1521 Broussard",
+  "status": "on_display",
+  "f": "Ex-military Broussard No. 05, kept airworthy as one of the few still flying after the type left service in 1989.",
+  "issues": [
+   "mismatch vs DB: serial (museum N°05, DB 64)"
+  ],
+  "confidence": "medium"
+ },
+ "19208": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')"
+  ],
+  "confidence": "low"
+ },
+ "19209": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')",
+   "possible duplicate check: two MS 317 records (F-BCBQ, F-BFZH), neither on site"
+  ],
+  "confidence": "low"
+ },
+ "19210": {
+  "url": "http://www.mamv.fr/avions/morane-saulnier-ms-733-alcyon/",
+  "serial": null,
+  "variant_site": "Morane-Saulnier MS 472",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "only mentioned in passing on the MS 733 page as awaiting restoration; display state unclear",
+   "MS 472 variant '2' not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "19211": {
+  "url": "http://www.mamv.fr/avions/morane-saulnier-ms-733-alcyon/",
+  "serial": null,
+  "variant_site": "Morane-Saulnier MS 733 Alcyon",
+  "status": "on_display",
+  "f": "Listed among aircraft on show but noted as still awaiting restoration.",
+  "issues": [
+   "F-BLYG not confirmed",
+   "site says awaiting restoration (displayed unrestored)"
+  ],
+  "confidence": "medium"
+ },
+ "19212": {
+  "url": "http://www.mamv.fr/avions/messerchsmitt-108/",
+  "serial": null,
+  "variant_site": "Nord 1002 (Messerschmitt Bf 108 Taifun)",
+  "status": "under_restoration",
+  "f": "Undergoing restoration at the museum.",
+  "issues": [
+   "mismatch vs DB: status (museum says under restoration, DB on_display)"
+  ],
+  "confidence": "medium"
+ },
+ "19213": {
+  "url": "http://www.mamv.fr/avions/nord-1101/",
+  "serial": null,
+  "variant_site": "Nord 1101 (Me 208)",
+  "status": "on_display",
+  "f": "Airworthy Nord 1101 painted to resemble a Bf 109 for the 40th-anniversary Normandy landings commemoration; fitted with an electric variable-pitch Ratier propeller and hydraulic retractable gear.",
+  "issues": [
+   "F-WDMU not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "19214": {
+  "url": "http://www.mamv.fr/avions/north-american-t6/",
+  "serial": null,
+  "variant_site": "North American T-6G",
+  "status": "on_display",
+  "f": "A T-6G that served in French markings, restored by the association over three years.",
+  "issues": [
+   "F-AZEF not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "19215": {
+  "url": "http://www.mamv.fr/avions/polikarpov-po2/",
+  "serial": null,
+  "variant_site": "Polikarpov Po-2",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic; F-AZPO not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "19216": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')"
+  ],
+  "confidence": "low"
+ },
+ "19217": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /avions/ index says 'non exhaustive')"
+  ],
+  "confidence": "low"
+ },
+ "19218": {
+  "url": "http://www.mamv.fr/avions/elytroplan/",
+  "serial": null,
+  "variant_site": "de Rougé / Bouvet Élytroplane",
+  "status": "on_display",
+  "f": "Experimental machine by Charles de Rougé and Marcel Bouvet built on a Mignet HM.14 Pou-du-Ciel fuselage with a 6 m wing and T-tail elytron stabiliser; first flown at Saint-Arnoult-en-Yvelines in 1947.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

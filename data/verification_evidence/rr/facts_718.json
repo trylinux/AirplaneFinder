@@ -1,0 +1,140 @@
+{
+ "10331": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1936 Aeronca LB \"Low Wing\"",
+  "status": "on_display",
+  "f": "A 1936 Aeronca LB low-wing monoplane in the Kelch collection; the museum gives it the nickname \"Low Wing\".",
+  "issues": [
+   "museum gives no N-number or serial; identity rests on type+year match (FAA N16262 s/n 2016 from DB)"
+  ],
+  "confidence": "medium"
+ },
+ "10332": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list \u2014 /explore/ names 14 of a stated 22 aircraft)",
+   "no Eaglet mentioned anywhere on /explore/"
+  ],
+  "confidence": "low"
+ },
+ "10333": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list \u2014 /explore/ names 14 of a stated 22 aircraft)",
+   "no Eaglet mentioned anywhere on /explore/"
+  ],
+  "confidence": "low"
+ },
+ "10334": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1932 Franklin Sport 90",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no N-number or serial; matched on type+year"
+  ],
+  "confidence": "medium"
+ },
+ "10335": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1929 Stearman C3-B",
+  "status": "on_display",
+  "f": "A 1929 Stearman C3-B biplane that the museum singles out for its unusual history, though it does not spell out what that history is.",
+  "issues": [
+   "museum gives no N-number or serial; matched on type+year"
+  ],
+  "confidence": "medium"
+ },
+ "10336": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1930 Taylor E-2 \"Cub #1\"",
+  "status": "on_display",
+  "f": "An original Taylor E-2 Cub, which the museum labels \"Cub #1\" and dates to 1930.",
+  "issues": [
+   "mismatch vs DB: year \u2014 museum says 1930, DB year_built 1935",
+   "museum gives no serial; DB s/n 283 (FAA) vs Aerial Visuals 0238 still unresolved"
+  ],
+  "confidence": "medium"
+ },
+ "10337": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1927 Travel Air 4000",
+  "status": "on_display",
+  "f": "A 1927 Travel Air 4000 biplane.",
+  "issues": [
+   "DB year_built null; museum dates it 1927 (FAA 1942 correctly rejected)",
+   "museum's Lindbergh-link sentence refers to 'a Travel Air' without naming which of its three Travel Airs (4000, 12Q, 12W) or the 2000; DB description attributes it to this airframe \u2014 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "10338": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1931 Curtiss-Wright Travel Air 12Q",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial; matched on type+variant+year"
+  ],
+  "confidence": "high"
+ },
+ "10339": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1932 Curtiss-Wright Travel Air 12W",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant/manufacturer \u2014 museum presents a 1932 Curtiss-Wright Travel Air 12W; DB carries FAA identity Kelch TA-12, year 1990 (Kelch-built). Museum also states its 22 aircraft are 'original'; reconcile which designation/year to display"
+  ],
+  "confidence": "medium"
+ },
+ "10340": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1931 Russell Light Monoplane",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial; matched on name+year (DB uses FAA identity Scott Mathieu-Russell)"
+  ],
+  "confidence": "medium"
+ },
+ "10341": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list \u2014 /explore/ names 14 of a stated 22 aircraft)",
+   "no Taylorcraft mentioned on /explore/; DB notes FAA owner is a private individual \u2014 possible loan or bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "10342": {
+  "url": "https://www.kelchmuseum.org/explore/",
+  "serial": null,
+  "variant_site": "1929 Butler Blackhawk",
+  "status": "on_display",
+  "f": "A 1929 Butler Blackhawk biplane that the museum describes as the sole Blackhawk still airworthy anywhere.",
+  "issues": [
+   "DB year_built null; museum dates it 1929",
+   "no registration on site"
+  ],
+  "confidence": "high"
+ }
+}

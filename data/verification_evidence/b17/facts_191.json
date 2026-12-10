@@ -1,0 +1,128 @@
+{
+ "7318": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-EC47Q/",
+  "serial": null,
+  "variant_site": "C-47A reconfigured as EC-47Q (cosmetic, 'replica EC-47Q')",
+  "status": "on_display",
+  "f": "A C-47A that Goodfellow dressed up in 2005 to resemble an EC-47Q airborne radio direction finding aircraft, with a fake radome, lengthened prop shafts and roughly two dozen mock antennas. It honors the base-trained backenders who flew ARDF missions over Southeast Asia, and the Weyandt-Eddy Memorial Plaza beside it was dedicated in March 2022.",
+  "issues": [
+   "serial not given by museum: site cites tail '204' only as the aircraft that flew the last ARDF mission (15 May 1974); DB 42-108866 and markings 43-15204 unconfirmed by museum",
+   "site calls it a replica EC-47Q (cosmetic conversion of a real C-47A); DB is_replica false is defensible but conversion should stay noted"
+  ],
+  "confidence": "medium"
+ },
+ "7325": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-T6G/",
+  "serial": "51-14319",
+  "variant_site": "T-6G Texan",
+  "status": "on_display",
+  "f": "This T-6G has stood at Goodfellow since 2006 and is painted in the bright yellow trainer scheme the base used in the early 1950s, when Texans again served here for pilot training.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7327": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-TB25N/",
+  "serial": "44-28875",
+  "variant_site": "TB-25N Mitchell",
+  "status": "on_display",
+  "f": "Delivered in 1944 and converted to a TB-25 trainer the following year, this Mitchell flew in Goodfellow's training program and was retired from Dyess AFB in 1959. Col. Charlie Powell saved it from decay and brought it to Goodfellow, where it has been exhibited since 1983 with his name under the cockpit, honoring the 2,434 pilots trained on TB-25s here in 1954-58.",
+  "issues": [
+   "mismatch vs DB: variant - museum displays it as TB-25N (Hayes nav-trainer conversion); DB full_designation B-25J (original build) with TB-25N only as alias",
+   "DB description 'only publicly viewable airframe near main gate' not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "7320": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-H43B/",
+  "serial": "58-1841",
+  "variant_site": "H-43B (HH-43B) Huskie",
+  "status": "on_display",
+  "f": "Exhibited since 2011 in standard rescue configuration alongside the base's collection of 18 historic fire trucks, reflecting Goodfellow's role as home of the DoD fire academy. It is described as the only surviving H-43 still fitted with the original square tail assembly.",
+  "issues": [
+   "fire-training check: museum presents it as a static exhibit, not a burn/training trainer"
+  ],
+  "confidence": "high"
+ },
+ "7324": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-RF4/",
+  "serial": null,
+  "variant_site": "RF-4C Phantom",
+  "status": "on_display",
+  "f": "This reconnaissance Phantom joined the Air Force in 1970, came back to the US in 1987 and went to Bergstrom the next year. After retirement it was set up as a static display at Goodfellow in July 1990, where it ties in with the base's ISR training mission.",
+  "issues": [
+   "mismatch vs DB: variant - museum says RF-4C; DB full_designation 'F-4C' (variant C) should be RF-4C",
+   "serial 69-0367 and code ZR not given by museum; unverified on site (1970 service entry is consistent with a 69- serial)"
+  ],
+  "confidence": "medium"
+ },
+ "7323": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Predator/",
+  "serial": null,
+  "variant_site": "RQ-1K Predator (later MQ-1)",
+  "status": "on_display",
+  "f": "An early-production Predator that entered the inventory in 1997 and flew in Operation Allied Force over Kosovo in 1999. It has been displayed at Goodfellow with its camera since 2009; one of its former operators later taught in the base's imagery analysis course.",
+  "issues": [
+   "serial 95-3013 not given by museum; unverified on site",
+   "DB year_built 1996 vs museum 'entered inventory 1997' - not necessarily a conflict",
+   "DB location 'Kearney Blvd' not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7321": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Mig23/",
+  "serial": null,
+  "variant_site": "MiG-23 Flogger (variant not stated)",
+  "status": "on_display",
+  "f": "Brought to Goodfellow in 1996, this Flogger is displayed on base and doubles as a training aid in several intelligence courses.",
+  "issues": [
+   "serial/c/n 0390324618, Luftwaffe 20+20, ML variant and East German/Luftwaffe history all absent from museum page; unverified on site"
+  ],
+  "confidence": "medium"
+ },
+ "7322": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Mig29/",
+  "serial": null,
+  "variant_site": "MiG-29 Fulcrum (variant not stated)",
+  "status": "on_display",
+  "f": "Displayed at Goodfellow since 1996, this Fulcrum serves as a hands-on training aid in several courses, with students inspecting the airframe.",
+  "issues": [
+   "serial 2960512124, bort 27 and Moldovan origin not given by museum; unverified on site",
+   "possible identity conflict: museum says it arrived in 1996, but DB says it is one of the Moldovan MiG-29s bought in October 1997 (museum year may be boilerplate copied from the MiG-23 page, which uses identical wording)"
+  ],
+  "confidence": "low"
+ },
+ "7319": {
+  "url": "https://www.goodfellow.af.mil/Newsroom/Features/Display/Article/584530/rq-4-global-hawk-its-purpose-at-goodfellow/",
+  "serial": null,
+  "variant_site": "RQ-4A Global Hawk (per hub listing)",
+  "status": "on_display",
+  "f": "After two years of testing at Edwards AFB this Global Hawk joined the 9th Reconnaissance Wing at Beale, logging 4,830 hours over 285 missions including Operation Enduring Freedom support. It arrived at Goodfellow in September 2011 and stands at Kearney Boulevard and West Canberra Street, where ISR instructors use it to compare size and sensor layout with the Predator.",
+  "issues": [
+   "serial 02-2013 not given by museum; unverified on site",
+   "variant: hub lists RQ-4A; the 2011 arrival article gives no variant/block"
+  ],
+  "confidence": "medium"
+ },
+ "7317": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Hub/",
+  "serial": null,
+  "variant_site": "BT-13A Valiant",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "individual page not reached (located only via hub listing; guessed page URL refused by fetch permissions); serial unverified - DB already notes identity disputed (42-4130 belongs to an AT-6D)"
+  ],
+  "confidence": "medium"
+ },
+ "7326": {
+  "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Hub/",
+  "serial": null,
+  "variant_site": "T-28A Trojan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "individual page not reached (not surfaced by site search); serial 49-1679 unverified on site"
+  ],
+  "confidence": "medium"
+ }
+}

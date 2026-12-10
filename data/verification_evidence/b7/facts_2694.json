@@ -1,0 +1,592 @@
+{
+ "20165": {
+  "url": "https://www.valiantaircommand.com/collection/pre-war-ww1-collection",
+  "serial": null,
+  "variant_site": "Epps 1907 Monoplane (Replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica per museum; DB already notes replica",
+   "no serial on site"
+  ],
+  "confidence": "high"
+ },
+ "20166": {
+  "url": "https://www.valiantaircommand.com/collection/pre-war-ww1-collection/fokker-triplane",
+  "serial": null,
+  "variant_site": "Fokker Dr.I Triplane (Replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica per museum page; DB notes replica",
+   "site gives no registration; DB N6404Q (civil reg) not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "20167": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/boeing-stearman-n2s-3",
+  "serial": "BuNo 07591 (US Navy)",
+  "variant_site": "Boeing Stearman N2S-3",
+  "status": "on_display",
+  "f": "Navy primary trainer accepted at Wichita in February 1943 that taught cadets at NAS Memphis, NAS Bunker Hill and NAAS Cabaniss, with storage and depot spells in between, before being struck off in August 1946. It now flies with the museum in 'Yellow Peril' Navy trainer colours.",
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "site gives BuNo 07591 only; DB tail N5118N (N-number) not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "20168": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/boeing-stearman-pt-13d",
+  "serial": "USAAF 42-16870 (military serial); N3716C (N-number)",
+  "variant_site": "Boeing Stearman PT-13D",
+  "status": "on_display",
+  "f": "Accepted by the USAAF in August 1943, this Stearman passed through civilian contract flying schools in California and in 1944 was assigned to the Tuskegee Institute base unit that trained the Tuskegee Airmen. It later served the USAF and Civil Air Patrol before going civilian as N3716C; it is privately owned and kept at the museum.",
+  "issues": [
+   "MISMATCH variant: DB PT-17, museum PT-13D",
+   "DB tail N3716C matches; add USAAF serial 42-16870 (museum mislabels it 'BUNO')",
+   "museum text says 'stored' at VAC yet lists it under Flying Aircraft \u2014 airworthy, may be away (listed under museum's 'Flying Aircraft')"
+  ],
+  "confidence": "high"
+ },
+ "20169": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/c-47-tico-belle",
+  "serial": "USAAF 42-100591 (military serial); N3239T (N-number)",
+  "variant_site": "Douglas C-47A-65-DL Skytrain 'Tico Belle'",
+  "status": "on_display",
+  "f": "Built at Long Beach (c/n 19054) and flown as Z8-V with the 84th TCS, 437th TCG, towing a glider of the 82nd Airborne into Normandy on D-Day and flying later European airborne operations. Postwar it served the Norwegian and Danish air forces, then came to Florida, survived a serious accident, and was rebuilt by volunteers; it remains the museum's flagship flyer.",
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')"
+  ],
+  "confidence": "high"
+ },
+ "20170": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war",
+  "serial": null,
+  "variant_site": "North American SNJ",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "no page/serial on site; DB N5488V and variant SNJ-5 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20171": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/b-25-mitchell",
+  "serial": "USAAF 44-86697 (military serial); N62163 (N-number)",
+  "variant_site": "North American B-25J-30-NC Mitchell 'Killer B'",
+  "status": "on_display",
+  "f": "Completed at Kansas City in June 1945 too late for combat, it went to the RCAF as 5239 for experimental and training work, then briefly civilian (N92876) and on to the Venezuelan Air Force as 11A40/0953. Recovered derelict from Venezuela in 1992, Tom Reilly restored it to fly in 1995 in fictional 'Killer B' markings; it is privately owned and operated from Titusville.",
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "DB tail N62163 matches; add USAAF serial 44-86697 and RCAF 5239 / FAV 0953 / N92876 as aliases",
+   "privately owned per museum"
+  ],
+  "confidence": "high"
+ },
+ "20172": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war",
+  "serial": null,
+  "variant_site": "Stinson L-5 Sentinel",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "no page/serial on site; DB N98629 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20173": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/dh-82-tiger-moth",
+  "serial": null,
+  "variant_site": "de Havilland DH.82 Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page is type-generic; no serial given; DB PG680 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20174": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/fm-1-wildcat",
+  "serial": null,
+  "variant_site": "General Motors FM-1 Wildcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum states on loan from National Naval Aviation Museum (NHHC)",
+   "BuNo blank on museum page; DB 14994 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20175": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war",
+  "serial": null,
+  "variant_site": "Piper L-4 Grasshopper",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB N1406V / variant L-4J unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20176": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war/sbd-5-dauntless",
+  "serial": null,
+  "variant_site": "Douglas SBD-5N Dauntless",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "MISMATCH variant: DB SBD-5, museum SBD-5N (radar night version)",
+   "museum states on loan from National Naval Aviation Museum (NHHC)",
+   "BuNo blank on site; DB 36291 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20177": {
+  "url": "https://www.valiantaircommand.com/collection/inter-war-ww2-post-war",
+  "serial": null,
+  "variant_site": "Messerschmitt Me 208 / Nord 1101 Noralpha",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site"
+  ],
+  "confidence": "high"
+ },
+ "20178": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (DB itself notes this; inclusion rests on FAA record N73778 to VAC \u2014 could be stored/airworthy elsewhere)"
+  ],
+  "confidence": "medium"
+ },
+ "20179": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "North American XP-82 Twin Mustang",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "no page/serial on site; DB 44-83887 / N887XP unverified"
+  ],
+  "confidence": "high"
+ },
+ "20180": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "Bell H-13 Sioux",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "airworthy, may be away (listed under museum's 'Flying Aircraft')",
+   "no page on site; DB Bell 47D1 N929B unverified (museum calls it H-13)"
+  ],
+  "confidence": "medium"
+ },
+ "20181": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "Grumman F9F-5 Panther",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 125295 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20182": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/t-33-shooting-star",
+  "serial": null,
+  "variant_site": "Lockheed T-33 Shooting Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; gallery caption shows 'Miss America' name (matches DB); serial blank on site, DB 57-0569/N64274 unverified",
+   "page URL in Vietnam category while index lists it under Korean War"
+  ],
+  "confidence": "medium"
+ },
+ "20183": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "Sikorsky H-19 Chickasaw",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB UH-19D N37788 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20184": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB variant CM.170R unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20185": {
+  "url": "https://www.valiantaircommand.com/collection/korean-war",
+  "serial": null,
+  "variant_site": "Nelson Hummingbird PG-185B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site"
+  ],
+  "confidence": "high"
+ },
+ "20186": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/t-34-turbo-mentor",
+  "serial": null,
+  "variant_site": "Beechcraft T-34C Turbo Mentor",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; serial blank; DB 161055 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20187": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/tt-18-canberra",
+  "serial": "RAF WJ574 (military serial); N77844 (N-number)",
+  "variant_site": "English Electric Canberra TT.18",
+  "status": "on_display",
+  "f": "Served as a bomber with No. 57 Squadron RAF until 1969, was stored by BAC, then converted to a TT.18 target tug and flown by the Royal Navy's FRADU at Yeovilton as '844'. Sold to a US owner in 1994 as N77844, it flew the airshow circuit for years before ending up preserved at the museum.",
+  "issues": [
+   "DB WJ574 matches; N77844 confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "20188": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/c-123k-provider",
+  "serial": null,
+  "variant_site": "Fairchild C-123K Provider",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; serial blank; DB 54-0674 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20189": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/mig-17",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-17 Fresco",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; no serial on site or DB"
+  ],
+  "confidence": "medium"
+ },
+ "20190": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Boeing B-52 Stratofortress \u2014 Nose Section",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists nose section only (DB description already says so; model field B-52D not confirmed by museum)",
+   "serial 55-0095 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20191": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Grumman S-2 Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB S-2A 136433/N8114T unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20192": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "North American F-100D Super Sabre",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 56-3434 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20193": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Douglas TA-4J Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 152867 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20194": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Grumman F-11 Tiger",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists ONE F-11 Tiger; matched here by DB display location (Vietnam hangar) \u2014 low confidence",
+   "DB status in_storage conflicts with museum display listing",
+   "POSSIBLE DUPLICATE with 20195 (DB holds two F-11A)"
+  ],
+  "confidence": "low"
+ },
+ "20195": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (only one F-11 shown)",
+   "POSSIBLE DUPLICATE of 20194 \u2014 second F-11 rests on 2022 visitor log/contributor DB only"
+  ],
+  "confidence": "low"
+ },
+ "20196": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "McDonnell CF-101F Voodoo",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 17400 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20197": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-21UM 'Mongol'",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site"
+  ],
+  "confidence": "high"
+ },
+ "20198": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/f-105-thunderchief",
+  "serial": null,
+  "variant_site": "Republic F-105D Thunderchief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; serial blank; DB 60-0492 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20199": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/uh-1-huey",
+  "serial": "US Army 68-16138 (military serial)",
+  "variant_site": "Bell UH-1 'Huey'",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial matches DB",
+   "museum gives no sub-variant; DB UH-1V unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "20200": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/t-2-buckeye",
+  "serial": "BuNo 156702",
+  "variant_site": "North American T-2C Buckeye",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "BuNo matches",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "high"
+ },
+ "20201": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/f-4j-phantom",
+  "serial": "BuNo 155563",
+  "variant_site": "McDonnell Douglas F-4J Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "BuNo matches",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "high"
+ },
+ "20202": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war",
+  "serial": null,
+  "variant_site": "Grumman OV-1C Mohawk",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "museum lists as OV-1C with no status; DB under_restoration not confirmed by museum",
+   "no serial on site; DB 69-16998 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20203": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era/a-6-intruder",
+  "serial": "BuNo 162182",
+  "variant_site": "Grumman A-6E Intruder",
+  "status": "on_display",
+  "f": "Records begin in 1987 with test-and-evaluation squadron VX-5 at China Lake; it then flew with VA-145 from USS Ranger across the Desert Shield/Desert Storm period and trained crews with VA-128 before going back to Grumman at Bethpage, where its records end in 1994.",
+  "issues": [
+   "BuNo matches",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "high"
+ },
+ "20204": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/a-7-corsair-ii",
+  "serial": "BuNo 154632 (per museum)",
+  "variant_site": "LTV A-7 Corsair II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "MISMATCH serial: museum page states BuNo 154632, DB tail 153135 (DB rejects museum figure as placard error \u2014 unresolved, needs secondary check)",
+   "museum states on loan from National Naval Aviation Museum (NHHC)",
+   "gallery shows VA-12 / USS Eisenhower markings, modex 401"
+  ],
+  "confidence": "medium"
+ },
+ "20205": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/f-8k-crusader",
+  "serial": null,
+  "variant_site": "Vought F-8K Crusader",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "BuNo blank on museum page; DB 146985 unverified",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "medium"
+ },
+ "20206": {
+  "url": "https://www.valiantaircommand.com/collection/vietnam-war-cold-war/ru-21-ute",
+  "serial": null,
+  "variant_site": "Beechcraft RU-21A Ute",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page type-generic; serial blank; DB 67-18113 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20207": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "Northrop F-5E SSBD",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 74-1519 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20208": {
+  "url": "https://www.valiantaircommand.com/post/c-2-greyhound-arrives-at-valiant-air-command",
+  "serial": "BuNo 162157",
+  "variant_site": "Grumman C-2A Greyhound 'Rawhide 52'",
+  "status": "on_display",
+  "f": "Delivered on its final flight by VRC-40 'Rawhides' on 27 July 2026 after a COD career shuttling people and cargo to carriers; it carries the call sign Rawhide 52.",
+  "issues": [
+   "BuNo and name match (from museum blog post)"
+  ],
+  "confidence": "high"
+ },
+ "20209": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "Cessna O-2 Skymaster",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB N822AS unverified"
+  ],
+  "confidence": "medium"
+ },
+ "20210": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era/f-14-tomcat",
+  "serial": "BuNo 161134",
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "A TARPS-capable F-14A (c/n 361) delivered in 1980, it flew with VF-103, VF-101, VF-84 and VF-41 and photographed the Sigonella standoff during the 1985 Achille Lauro crisis. It made its last flight into Titusville in November 1997 and wears VF-41 'AJ-114' markings.",
+  "issues": [
+   "BuNo matches",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "high"
+ },
+ "20211": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "General Dynamics F-16 Fighting Falcon (Viper)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB F-16A 78-0025 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20212": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "McDonnell Douglas F/A-18A Hornet",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site; DB 161948 unverified"
+  ],
+  "confidence": "high"
+ },
+ "20213": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "Sikorsky SH-60B Seahawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site or DB"
+  ],
+  "confidence": "high"
+ },
+ "20214": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era/mh-53e-sea-dragon",
+  "serial": "BuNo 163066",
+  "variant_site": "Sikorsky MH-53E Sea Dragon",
+  "status": "on_display",
+  "f": "Mine-countermeasures helicopter (c/n 65-559) that served with HM-14 as BJ-542, including 2003 operations from Spain, then with HM-12 as 'Dragon 437'. An HM-12 crew flew it into Titusville on 16 October 2024 for permanent loan to the museum.",
+  "issues": [
+   "BuNo matches; DB alias c/n '65.559' should read 65-559",
+   "museum states on loan from National Naval Aviation Museum (NHHC)"
+  ],
+  "confidence": "high"
+ },
+ "20215": {
+  "url": "https://www.valiantaircommand.com/collection/modern-era",
+  "serial": null,
+  "variant_site": "General Atomics MQ-1C Gray Eagle",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no page/serial on site"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "11873": {
+  "url": "https://dvmuseum.ru/il-14/",
+  "serial": null,
+  "variant_site": "Il-14",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: registration CCCP-61784, c/n 147001617 and T variant not confirmed by museum",
+   "museum annual reports (2022-2025) confirm an Il-14 on site undergoing instrument and control-surface restoration"
+  ],
+  "confidence": "medium"
+ },
+ "11874": {
+  "url": "https://dvmuseum.ru/mig-15-uti/",
+  "serial": null,
+  "variant_site": "MiG-15UTI",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: bort 12 not confirmed by museum text",
+   "2023 annual report notes the MiG-15UTI was repainted"
+  ],
+  "confidence": "medium"
+ },
+ "11875": {
+  "url": "https://dvmuseum.ru/yak-40/",
+  "serial": null,
+  "variant_site": "Yak-40K (per museum annual reports)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: RA-88172 and c/n 9631047 not confirmed by museum; K variant confirmed by annual reports"
+  ],
+  "confidence": "medium"
+ },
+ "11876": {
+  "url": "https://dvmuseum.ru/su-25/",
+  "serial": null,
+  "variant_site": "Su-25",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: bort 35 / RF-9095 not confirmed by museum",
+   "DB tail 35 also used by MiG-23M id 11882 at same museum (different types, not a duplicate)"
+  ],
+  "confidence": "medium"
+ },
+ "11877": {
+  "url": "https://dvmuseum.ru/tu-134/",
+  "serial": null,
+  "variant_site": "Tu-134",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: CCCP-65923 and c/n 9350804 not confirmed by museum; cabin used for a Tupolev photo exhibition (2022 report)"
+  ],
+  "confidence": "medium"
+ },
+ "11878": {
+  "url": "https://dvmuseum.ru/su-24/",
+  "serial": "2215308",
+  "variant_site": "Su-24",
+  "status": "on_display",
+  "f": "Completed at the Chkalov plant in Novosibirsk in October 1980, this Su-24 served with the 523rd Bomber Aviation Regiment at Vozzhayevka as bort 58, renumbered 08 after the 1998 merger with the 293rd regiment. Retired at the end of 2009, it was stored at the Far Eastern Aerospace Museum in Ivanovka until 2022, when the Arsenyev museum partnership acquired it.",
+  "issues": [
+   "DB tail_number empty: museum confirms current bort 08 (formerly 58); consider tail 08"
+  ],
+  "confidence": "high"
+ },
+ "11879": {
+  "url": "https://dvmuseum.ru/mi-34/",
+  "serial": null,
+  "variant_site": "Mi-34 (page discusses Mi-34S1 only generically)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: S1 variant not confirmed for this airframe",
+   "2022/2024 reports note the Mi-34 was repainted and given a new swashplate and tail-rotor hub"
+  ],
+  "confidence": "medium"
+ },
+ "11880": {
+  "url": "https://dvmuseum.ru/su-27/",
+  "serial": null,
+  "variant_site": "Su-27UB (per museum annual reports)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: c/n 96310412049, bort 43 / RF-95234 not confirmed by museum; UB variant confirmed by 2022/2023 reports"
+  ],
+  "confidence": "medium"
+ },
+ "11881": {
+  "url": "https://dvmuseum.ru/an-8/",
+  "serial": "13480",
+  "variant_site": "An-8",
+  "status": "on_display",
+  "f": "Built at Tashkent plant No. 84 in 1961 and registered RA-69302, it flew with the Soviet Air Force until 1976, then with the Kharkov aircraft plant's transport unit and, from 1982, with the Arsenyev Progress plant's flight unit. After flying ended in 2000 it stood at the Progress flight-test station until it was handed to the museum partnership on 16 November 2016.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives c/n 13480, DB description says 1Z3480 and construction_number is empty (likely same airframe, letter dropped on site); fill construction_number"
+  ],
+  "confidence": "high"
+ },
+ "11882": {
+  "url": null,
+  "serial": "022002108",
+  "variant_site": "MiG-23M",
+  "status": "under_restoration",
+  "f": "This MiG-23M had been a monument at Kremovo before the museum moved it to Arsenyev in 2023. Restoration has continued since, including a reglazed canopy, rebuilt hatches and skin panels, new antennas and tyres, and a restored weapons beam.",
+  "issues": [
+   "mismatch vs DB: status - museum annual reports 2023-2025 show it under restoration and it is absent from the published exhibit list; DB says on_display",
+   "no museum web page; identity from museum annual reports (dvmuseum.ru docx)"
+  ],
+  "confidence": "high"
+ }
+}

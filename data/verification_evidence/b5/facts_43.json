@@ -1,0 +1,934 @@
+{
+ "109": {
+  "url": "https://castleairmuseum.org/collections/lockheed-sr-71-blackbird/",
+  "serial": "61-7960",
+  "variant_site": "SR-71 Blackbird",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "44": {
+  "url": "https://castleairmuseum.org/collections/boeing-b-52d-stratofortress/",
+  "serial": "56-0612",
+  "variant_site": "B-52D Stratofortress",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "334": {
+  "url": "https://castleairmuseum.org/collections/avro-vulcan-b-mk-2/",
+  "serial": "XM605",
+  "variant_site": "Vulcan B.Mk.2",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "335": {
+  "url": "https://castleairmuseum.org/collections/avro-canada-cf-100-mk-v-canuck/",
+  "serial": "100504",
+  "variant_site": "CF-100 Mk.V Canuck",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "336": {
+  "url": "https://castleairmuseum.org/collections/beech-c-45-expeditor/",
+  "serial": "51-11897",
+  "variant_site": "C-45 Expeditor (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "337": {
+  "url": "https://castleairmuseum.org/collections/beech-yt-34-mentor/",
+  "serial": "50-0735",
+  "variant_site": "YT-34 Mentor",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "338": {
+  "url": "https://castleairmuseum.org/collections/bell-ah-1-supercobra/",
+  "serial": "162558",
+  "variant_site": "AH-1W SuperCobra",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site title also shows VT-27 (side/unit marking)"
+  ],
+  "confidence": "high"
+ },
+ "339": {
+  "url": "https://castleairmuseum.org/collections/bell-gam-63-rascal-air-missile/",
+  "serial": null,
+  "variant_site": "GAM-63 Rascal",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial on museum page or DB"
+  ],
+  "confidence": "high"
+ },
+ "340": {
+  "url": "https://castleairmuseum.org/collections/bell-uh-1-iroquois-huey-helicopter-buno-68-16165/",
+  "serial": "68-16165",
+  "variant_site": "UH-1H/V Iroquois",
+  "status": "on_display",
+  "f": "Museum spec block gives this Huey's manufacturer serial as 10824 and lists it as an H/V-version airframe.",
+  "issues": [
+   "variant: DB variant blank, museum says UH-1 version H/V; c/n 10824 per museum not in DB"
+  ],
+  "confidence": "high"
+ },
+ "341": {
+  "url": "https://castleairmuseum.org/collections/bell-h-13-army-mash-helicopter/",
+  "serial": "56-2217",
+  "variant_site": "UH-13 Sioux",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum URL slug calls it \"H-13 Army MASH helicopter\""
+  ],
+  "confidence": "high"
+ },
+ "342": {
+  "url": "https://castleairmuseum.org/collections/boeing-b-17g-flying-fortress/",
+  "serial": "43-38635",
+  "variant_site": "B-17G Flying Fortress",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "343": {
+  "url": "https://castleairmuseum.org/collections/boeing-b-29-superfortress/",
+  "serial": "44-61535",
+  "variant_site": "B-29 Superfortress",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "344": {
+  "url": "https://castleairmuseum.org/collections/boeing-b-47e-stratojet/",
+  "serial": "52-0166",
+  "variant_site": "B-47E Stratojet",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "345": {
+  "url": "https://castleairmuseum.org/collections/boeing-ch-47d-chinook/",
+  "serial": "89-0153",
+  "variant_site": "CH-47D Chinook",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "346": {
+  "url": "https://castleairmuseum.org/collections/boeing-fa-18c-blue-angels-number-2/",
+  "serial": null,
+  "variant_site": "F/A-18C Hornet (Blue Angels No. 2)",
+  "status": "on_display",
+  "f": "Shown in Blue Angels demonstration-team colors as the No. 2 jet.",
+  "issues": [
+   "no serial/BuNo on museum page or in DB - identity unverifiable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "347": {
+  "url": "https://castleairmuseum.org/collections/boeing-kc-135a-stratotanker/",
+  "serial": "55-3139",
+  "variant_site": "KC-135A Stratotanker",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "348": {
+  "url": "https://castleairmuseum.org/collections/boeing-kc-97-stratofreighter/",
+  "serial": "53-0354",
+  "variant_site": "KC-97 Stratofreighter (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "349": {
+  "url": "https://castleairmuseum.org/collections/boeing-wb-50-superfortress/",
+  "serial": "49-0351",
+  "variant_site": "WB-50 Superfortress (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "350": {
+  "url": "https://castleairmuseum.org/collections/cessna-o-2-super-skymaster/",
+  "serial": "67-21413",
+  "variant_site": "O-2 Super Skymaster",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "351": {
+  "url": "https://castleairmuseum.org/collections/cessna-c-150/",
+  "serial": "150-69128",
+  "variant_site": "Cessna \"T-150\" (150)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum shows only c/n 150-69128 (matches DB construction_number); N50198 not shown on museum page; museum labels it \"T-150\", DB 150H"
+  ],
+  "confidence": "medium"
+ },
+ "352": {
+  "url": "https://castleairmuseum.org/collections/cessna-t-37b-tweety-bird/",
+  "serial": "56-3537",
+  "variant_site": "T-37B Tweet",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "353": {
+  "url": "https://castleairmuseum.org/collections/cessna-u-3a-blue-canoe/",
+  "serial": "57-5849",
+  "variant_site": "U-3A Blue Canoe",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "354": {
+  "url": "https://castleairmuseum.org/collections/cessna-uc-78-bamboo-bomber/",
+  "serial": "43-1838",
+  "variant_site": "UC-78 Bobcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum title gives 43-1838/5776; 5776 (likely c/n) not in DB"
+  ],
+  "confidence": "high"
+ },
+ "355": {
+  "url": "https://castleairmuseum.org/collections/consolidated-b-24m-liberator/",
+  "serial": "44-41906",
+  "variant_site": "B-24M Liberator",
+  "status": "on_display",
+  "f": "Built in San Diego in 1945, this Liberator was surplused to South America and flew cargo over the Andes before being found abandoned in Bolivia in the late 1970s. It reached Castle in crates around 1981 and volunteers spent about 8.5 years rebuilding it, rolling it out in fall 1989 in 93rd Bomb Group markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "356": {
+  "url": "https://castleairmuseum.org/collections/convair-b-58-hustler/",
+  "serial": "55-0666",
+  "variant_site": "B-58 Hustler",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "357": {
+  "url": "https://castleairmuseum.org/collections/convair-f-102a-delta-dagger/",
+  "serial": "56-1413",
+  "variant_site": "F-102A Delta Dagger",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "358": {
+  "url": "https://castleairmuseum.org/collections/convair-f-106a-delta-dart/",
+  "serial": "58-0793",
+  "variant_site": "F-106A Delta Dart",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "359": {
+  "url": "https://castleairmuseum.org/collections/convair-hc-131-samaritan/",
+  "serial": "133",
+  "variant_site": "HC-131 Samaritan",
+  "status": "on_display",
+  "f": "Displayed in US Coast Guard search-and-rescue colors as an HC-131.",
+  "issues": [
+   "serial: museum shows only \"#133\" (= DB c/n); DB serial 53-7786 not supported. Secondary source (AirHistory.net photo 285719) identifies this airframe as a civil Convair 240-11 c/n 133, ex N280P, donated 1999, never military, painted as USCG 5785 - DB serial 53-7786 and HC-131A identity likely wrong; representation (civil 240 in HC-131 markings) not noted"
+  ],
+  "confidence": "medium"
+ },
+ "360": {
+  "url": "https://castleairmuseum.org/collections/convair-rb-36h-peacemaker/",
+  "serial": "51-13730",
+  "variant_site": "RB-36H Peacemaker",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "361": {
+  "url": "https://castleairmuseum.org/collections/curtiss-c-46d-commando/",
+  "serial": "44-77575",
+  "variant_site": "C-46D Commando",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "362": {
+  "url": "https://castleairmuseum.org/collections/dehavilland-canada-l-20-beaver/",
+  "serial": "54-1707",
+  "variant_site": "L-20 Beaver",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "363": {
+  "url": "https://castleairmuseum.org/collections/douglas-a-26b-invader/",
+  "serial": "44-35648",
+  "variant_site": "A-26B Invader",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "364": {
+  "url": "https://castleairmuseum.org/collections/douglas-a-4l-skyhawk/",
+  "serial": "149532",
+  "variant_site": "A-4L Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "365": {
+  "url": "https://castleairmuseum.org/collections/douglas-b-18-bolo/",
+  "serial": "37-0029",
+  "variant_site": "B-18 Bolo",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "366": {
+  "url": "https://castleairmuseum.org/collections/douglas-b-23-dragon/",
+  "serial": "39-0045",
+  "variant_site": "B-23 Dragon",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "367": {
+  "url": "https://castleairmuseum.org/collections/douglas-c-47-skytrain/",
+  "serial": "43-15977",
+  "variant_site": "C-47 Skytrain",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "368": {
+  "url": "https://castleairmuseum.org/collections/douglas-r5d-4-skymaster/",
+  "serial": "44-9137",
+  "variant_site": "R5D-4 Skymaster",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "369": {
+  "url": "https://castleairmuseum.org/collections/douglas-ra-3b-skywarrior/",
+  "serial": "144843",
+  "variant_site": "RA-3B Skywarrior",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum formats BuNo as 14-4843"
+  ],
+  "confidence": "high"
+ },
+ "370": {
+  "url": "https://castleairmuseum.org/collections/douglas-sbd-4-dauntless/",
+  "serial": "100508",
+  "variant_site": "SBD-4 Dauntless",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum shows #100508, DB BuNo 10508; 10508 falls in a valid SBD-4 BuNo block and six-digit BuNos were not in use in 1942, so museum figure looks like a typo - DB kept, not externally verified"
+  ],
+  "confidence": "medium"
+ },
+ "371": {
+  "url": "https://castleairmuseum.org/collections/fairchild-c-119c-flying-boxcar/",
+  "serial": "49-0199",
+  "variant_site": "C-119C Flying Boxcar",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "372": {
+  "url": "https://castleairmuseum.org/collections/fairchild-c-123k-provider/",
+  "serial": "55-4512",
+  "variant_site": "C-123K Provider",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "373": {
+  "url": "https://castleairmuseum.org/collections/fairchild-pt-23/",
+  "serial": "42-49354",
+  "variant_site": "PT-23 Cornell",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum writes serial run together as 4249354"
+  ],
+  "confidence": "high"
+ },
+ "374": {
+  "url": "https://castleairmuseum.org/collections/general-dynamics-f-16a-fighting-falcon/",
+  "serial": "80-0543",
+  "variant_site": "F-16A Fighting Falcon",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "375": {
+  "url": "https://castleairmuseum.org/collections/general-dynamics-fb-111a-aardvark/",
+  "serial": "69-6507",
+  "variant_site": "FB-111A Aardvark",
+  "status": "on_display",
+  "f": "Displayed with its variable-geometry wings in the fully swept high-speed position.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "376": {
+  "url": "https://castleairmuseum.org/collections/grumman-a-6e-intruder/",
+  "serial": "159579",
+  "variant_site": "A-6E Intruder (TRAM)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum title shows tail code NK"
+  ],
+  "confidence": "high"
+ },
+ "377": {
+  "url": "https://castleairmuseum.org/collections/grumman-f-14d-tomcat/",
+  "serial": "164601",
+  "variant_site": "F-14D Tomcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "378": {
+  "url": "https://castleairmuseum.org/collections/grumman-hu-16b-albatross/",
+  "serial": "51-7163",
+  "variant_site": "HU-16B Albatross",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "379": {
+  "url": "https://castleairmuseum.org/collections/grumman-s-2-tracker/",
+  "serial": "136421",
+  "variant_site": "S-2 Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "380": {
+  "url": "https://castleairmuseum.org/collections/kaman-hh-43b-huskie/",
+  "serial": "62-4213",
+  "variant_site": "HH-43B Huskie",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum page shows 62-4213, DB 62-4513; secondary sources (aero-web.org Castle listing, AirHistory.net, warbirdregistry.org) all give 62-4513 for Castle's Huskie - museum page typo, DB correct"
+  ],
+  "confidence": "high"
+ },
+ "381": {
+  "url": "https://castleairmuseum.org/collections/kawasaki-kaq-1/",
+  "serial": null,
+  "variant_site": "KAQ-1 / Q-19A target drone",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial on museum page or DB"
+  ],
+  "confidence": "high"
+ },
+ "382": {
+  "url": "https://castleairmuseum.org/collections/lockheed-c-56-lodestar/",
+  "serial": "18-2035",
+  "variant_site": "C-56 Lodestar",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum shows \"BuNo. 18-2035\" (looks like Lockheed Model 18 c/n 2035, not a BuNo); DB tail N1020V not shown by museum and DB has no c/n - cannot confirm N1020V from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "383": {
+  "url": "https://castleairmuseum.org/collections/lockheed-ec-121-warning-star/",
+  "serial": "1049A-4335",
+  "variant_site": "EC-121 Warning Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum shows only model/c/n 1049A-4335; DB serial 52-3417 (and variant T) not confirmed by museum page; c/n 4335 missing from DB"
+  ],
+  "confidence": "medium"
+ },
+ "384": {
+  "url": "https://castleairmuseum.org/collections/lockheed-f-104b-starfighter/",
+  "serial": "57-1314",
+  "variant_site": "F-104D Starfighter",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum URL slug and sponsorship list say F-104B but page title says F-104D; 57-1314 is a D-model serial - DB F-104D correct"
+  ],
+  "confidence": "high"
+ },
+ "385": {
+  "url": "https://castleairmuseum.org/collections/lockheed-f-80b-shooting-star/",
+  "serial": "45-8490",
+  "variant_site": "F-80B Shooting Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "386": {
+  "url": "https://castleairmuseum.org/collections/lockheed-f-94a-starfire/",
+  "serial": "49-2500",
+  "variant_site": "F-94A Starfire",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "387": {
+  "url": "https://castleairmuseum.org/collections/lockheed-mc-130-p-hercules/",
+  "serial": "66-0212",
+  "variant_site": "MC-130P Hercules",
+  "status": "on_display",
+  "f": "According to the museum, this specific Hercules was the lead aircraft on the November 1970 Son Tay raid to rescue American POWs in North Vietnam.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "388": {
+  "url": "https://castleairmuseum.org/collections/lockheed-t-33-shooting-star/",
+  "serial": "58-0629",
+  "variant_site": "T-33 Shooting Star",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "389": {
+  "url": "https://castleairmuseum.org/collections/martin-eb-57a-canberra-intruder/",
+  "serial": "55-4253",
+  "variant_site": "EB-57A Canberra",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "390": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-douglas-adm-20-quail/",
+  "serial": null,
+  "variant_site": "ADM-20 Quail",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial on museum page or DB"
+  ],
+  "confidence": "high"
+ },
+ "391": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-douglas-av-8b-harrier-ii-buno-16-5579/",
+  "serial": "165579",
+  "variant_site": "AV-8B Harrier II+",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum calls it Harrier II+ (radar-equipped Plus); DB just AV-8B Harrier II"
+  ],
+  "confidence": "high"
+ },
+ "392": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-douglas-f-15a-eagle/",
+  "serial": "74-0119",
+  "variant_site": "F-15A Eagle",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "393": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-douglas-vc-9c-presidential-transport/",
+  "serial": "73-1681",
+  "variant_site": "VC-9C",
+  "status": "on_display",
+  "f": "Flew VIP and presidential-support missions with the 89th Airlift Wing from February 1975 until September 2005, then moved to Air Force Reserve Command at Scott AFB; it carried presidents, vice presidents and first ladies across six administrations. It arrived at Castle in October 2013 and is open for interior tours on weekends.",
+  "issues": [
+   "collection page title shows 73-1781 but the museum's dedicated VC-9C page (/douglasvc9c/) gives 73-1681 - DB correct, collection page typo"
+  ],
+  "confidence": "high"
+ },
+ "394": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-f-101b-voodoo/",
+  "serial": "57-0412",
+  "variant_site": "F-101B Voodoo",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "395": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-f-4e-phantom-thunderbirds/",
+  "serial": "66-0289",
+  "variant_site": "F-4E Phantom II (Thunderbirds)",
+  "status": "on_display",
+  "f": "Painted in USAF Thunderbirds demonstration-team colors as the No. 6 aircraft.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "396": {
+  "url": "https://castleairmuseum.org/collections/mcdonnell-douglas-f-4s-phantom-ii-buno-15-5539/",
+  "serial": "155539",
+  "variant_site": "F-4S Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "397": {
+  "url": "https://castleairmuseum.org/collections/mikoyan-gurevich-mig-21/",
+  "serial": "2133",
+  "variant_site": "MiG-21",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum title shows \"#2133 CEF\"; variant not stated by either"
+  ],
+  "confidence": "high"
+ },
+ "398": {
+  "url": "https://castleairmuseum.org/collections/mk-17-thermonuclear-weapon-shape/",
+  "serial": null,
+  "variant_site": "Mk 17 thermonuclear weapon shape",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum describes it as a weapon shape (inert casing), not a live weapon"
+  ],
+  "confidence": "high"
+ },
+ "399": {
+  "url": "https://castleairmuseum.org/collections/nasa-hyperglider/",
+  "serial": null,
+  "variant_site": "NASA Hyper III lifting body",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page does not say whether exhibit is the original vehicle or a replica"
+  ],
+  "confidence": "medium"
+ },
+ "400": {
+  "url": "https://castleairmuseum.org/collections/north-american-at-6-texan/",
+  "serial": "2951",
+  "variant_site": "Noorduyn AT-16 Harvard II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum URL slug says AT-6 Texan; page title AT-16 Harvard II matches DB"
+  ],
+  "confidence": "high"
+ },
+ "401": {
+  "url": "https://castleairmuseum.org/collections/north-american-agm-28-hound-dog-missile/",
+  "serial": null,
+  "variant_site": "AGM-28 Hound Dog",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial on museum page or DB"
+  ],
+  "confidence": "high"
+ },
+ "402": {
+  "url": "https://castleairmuseum.org/collections/north-american-b-25j-mitchell/",
+  "serial": "44-86891",
+  "variant_site": "B-25J Mitchell",
+  "status": "on_display",
+  "f": "The museum notes that this B-25J was flown in to Castle and was met on arrival by Gen. Jimmy Doolittle.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "403": {
+  "url": "https://castleairmuseum.org/collections/north-american-b-45a-tornado/",
+  "serial": "47-0008",
+  "variant_site": "B-45A Tornado",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "404": {
+  "url": "https://castleairmuseum.org/collections/north-american-f-100-super-sabre/",
+  "serial": "53-1709",
+  "variant_site": "F-100 Super Sabre (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "405": {
+  "url": "https://castleairmuseum.org/collections/north-american-f-86h-sabre/",
+  "serial": "53-1230",
+  "variant_site": "F-86H Sabre",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "406": {
+  "url": "https://castleairmuseum.org/collections/north-american-ra-5c-vigilante/",
+  "serial": "156615",
+  "variant_site": "RA-5C Vigilante",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "407": {
+  "url": "https://castleairmuseum.org/collections/north-american-t-39-sabreliner/",
+  "serial": "61-0664",
+  "variant_site": "T-39 Sabreliner",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "408": {
+  "url": "https://castleairmuseum.org/collections/northrop-f-89j-scorpion/",
+  "serial": "52-1927",
+  "variant_site": "F-89J Scorpion",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "409": {
+  "url": "https://castleairmuseum.org/collections/northrop-t-38-talon/",
+  "serial": "64-13271",
+  "variant_site": "T-38 Talon",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "410": {
+  "url": "https://castleairmuseum.org/collections/northrop-grumman-ea-6b-prowler/",
+  "serial": "160436",
+  "variant_site": "EA-6B Prowler",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "411": {
+  "url": "https://castleairmuseum.org/collections/piper-l-4/",
+  "serial": "42-0461",
+  "variant_site": "L-4A Grasshopper",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "412": {
+  "url": "https://castleairmuseum.org/collections/republic-f-105b-thunderchief/",
+  "serial": "57-5837",
+  "variant_site": "F-105B Thunderchief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum title shows tail code HI"
+  ],
+  "confidence": "high"
+ },
+ "413": {
+  "url": "https://castleairmuseum.org/collections/republic-f-84c-thunderjet/",
+  "serial": "47-1530",
+  "variant_site": "F-84C Thunderjet",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "414": {
+  "url": "https://castleairmuseum.org/collections/republic-f-84f-thunderstreak/",
+  "serial": "51-9433",
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "415": {
+  "url": "https://castleairmuseum.org/collections/ryan-bqm-34-drone/",
+  "serial": null,
+  "variant_site": "BQM-34 Firebee",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial on museum page or DB"
+  ],
+  "confidence": "high"
+ },
+ "416": {
+  "url": "https://castleairmuseum.org/collections/ryan-pt-22/",
+  "serial": "41-20850",
+  "variant_site": "PT-22 Recruit",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "417": {
+  "url": "https://castleairmuseum.org/collections/saab-tf-35-draken/",
+  "serial": "AT-154",
+  "variant_site": "TF-35 Draken",
+  "status": "on_display",
+  "f": "A former Royal Danish Air Force Draken; the Danish examples were configured as strike aircraft able to carry Bullpup missiles rather than pure interceptors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "418": {
+  "url": "https://castleairmuseum.org/collections/schweizer-tg-3-glider/",
+  "serial": "42-53129",
+  "variant_site": "TG-3A glider",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "419": {
+  "url": "https://castleairmuseum.org/collections/sh-60b-seahawk/",
+  "serial": "162102",
+  "variant_site": "SH-60B Seahawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "420": {
+  "url": "https://castleairmuseum.org/collections/stinson-l-5/",
+  "serial": "76-3419",
+  "variant_site": "L-5 Sentinel",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum shows only 76-3419 (= DB c/n); DB serial 44-18145 and variant E not shown on museum page"
+  ],
+  "confidence": "medium"
+ },
+ "421": {
+  "url": "https://castleairmuseum.org/collections/vought-rf-8g-crusader/",
+  "serial": "145607",
+  "variant_site": "RF-8G Crusader",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "422": {
+  "url": "https://castleairmuseum.org/collections/vultee-bt-13-valiant/",
+  "serial": "42-89678",
+  "variant_site": "BT-13 Valiant",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not state sub-variant; DB BT-13B"
+  ],
+  "confidence": "high"
+ },
+ "423": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no collection page, absent from sponsorship list and site search. Secondary press (Vintage Aviation News, AOL/Merced Sun-Star) reports Castle received and is restoring F-117A \"Toxic Avenger\" - record probably valid but unverifiable from museum site"
+  ],
+  "confidence": "low"
+ },
+ "424": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no collection page, absent from sponsorship list, site search finds nothing - could be stored/restoration or bad seed"
+  ],
+  "confidence": "low"
+ },
+ "425": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no collection page, absent from sponsorship list, site search finds nothing - could be stored/restoration or bad seed"
+  ],
+  "confidence": "low"
+ },
+ "8300": {
+  "url": "https://castleairmuseum.org/aircraft-sponsorship/",
+  "serial": null,
+  "variant_site": "MiG-17",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no collection page; museum names a \"MIG-17\" only on its aircraft-sponsorship list - existence supported, serial 010 / c/n 1A1010 and Lim-5 identity not verifiable from museum site; status not stated"
+  ],
+  "confidence": "low"
+ },
+ "8301": {
+  "url": "https://castleairmuseum.org/aircraft-sponsorship/",
+  "serial": null,
+  "variant_site": "TF-102A Delta Dagger",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "no collection page; museum names a \"Convair TF-102A Delta Dagger\" only on its aircraft-sponsorship list - existence supported, serial 56-2364 and restoration status not verifiable from museum site"
+  ],
+  "confidence": "low"
+ }
+}

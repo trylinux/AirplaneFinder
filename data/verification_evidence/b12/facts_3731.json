@@ -1,0 +1,239 @@
+{
+ "26829": {
+  "url": "https://mnangmuseum.org/f-4d-phantom-ii",
+  "serial": "63-7482",
+  "variant_site": "McDonnell-Douglas F-4D Phantom II",
+  "status": "on_display",
+  "f": "First flown in 1963, this Phantom logged roughly 7,000 hours with postings in Utah, Arizona, Spain and Texas before Guard service with Michigan and Oregon units; it reached the museum in 1989. It never served at Duluth but wears the gray scheme of the F-4Ds flown there.",
+  "issues": [
+   "mismatch vs DB: variant - museum labels it F-4D; serial 63-7482 falls in the FY63 F-4C block, so DB F-4C is likely the true airframe identity and the F-4D label reflects its paint scheme"
+  ],
+  "confidence": "high"
+ },
+ "26830": {
+  "url": "https://mnangmuseum.org/mcdonnell-rf-4c-phantom-ii",
+  "serial": null,
+  "variant_site": "McDonnell-Douglas RF-4C Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page gives no serial; matched on type (only RF-4C listed)"
+  ],
+  "confidence": "medium"
+ },
+ "26831": {
+  "url": "https://mnangmuseum.org/mcdonnell-f-101b-voodoo",
+  "serial": "USAF 58-0300 / RCAF 101067",
+  "variant_site": "McDonnell F-101B Voodoo (modified to EF-101B)",
+  "status": "on_display",
+  "f": "After moving from the USAF to Canada this Voodoo was rebuilt as the unique EF-101B electronic-jamming aircraft, flown in an all-black scheme as \"The Black Knight\". Its delivery flight from Canada on 7 April 1987 was the final Voodoo flight in the United States.",
+  "issues": [
+   "serial: museum gives both USAF 58-0300 and RCAF 101067; DB tail carries only the RCAF number - consider adding 58-0300 as alias",
+   "variant: museum confirms EF-101B conversion (DB alias already present)"
+  ],
+  "confidence": "high"
+ },
+ "26832": {
+  "url": "https://mnangmuseum.org/lockheed-f-94c-starfire",
+  "serial": "51-13563",
+  "variant_site": "Lockheed F-94C Starfire",
+  "status": "on_display",
+  "f": "This Starfire was recovered from a playground in Marion, South Dakota, before joining the collection.",
+  "issues": [
+   "mismatch vs DB: serial - museum page says 51-13563, DB has 51-13560; airport-data.com (secondary) lists 51-13560 c/n 880-8344 owned by Minnesota Air Guard Museum, supporting DB. Unresolved; museum figure may be a typo"
+  ],
+  "confidence": "medium"
+ },
+ "26833": {
+  "url": "https://mnangmuseum.org/northrop-f-89h-scorpion",
+  "serial": "53-2677",
+  "variant_site": "Northrop F-89H Scorpion",
+  "status": "on_display",
+  "f": "The museum Scorpion last served with the Wisconsin Air National Guard and may once have stood alert in the hangar the museum now occupies. Before coming to Minnesota it sat on outdoor display at Harlingen, Texas, with the Confederate (now Commemorative) Air Force.",
+  "issues": [
+   "mismatch vs DB: variant - museum says F-89H, DB F-89J; serial 53-2677 matches. FY53 serial sits in the F-89D block (D-to-J conversions), so DB J is likely the airframe identity; museum H likely reflects markings/unit history"
+  ],
+  "confidence": "high"
+ },
+ "26834": {
+  "url": "https://mnangmuseum.org/general-dynamics-f-16-fighting-falcon",
+  "serial": null,
+  "variant_site": "F-16A in page title; data fields say F-16C",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page gives no serial and is type-generic; it is internally inconsistent (title F-16A, fields F-16C). DB F-16A not contradicted; matched on type"
+  ],
+  "confidence": "medium"
+ },
+ "26835": {
+  "url": "https://mnangmuseum.org/north-american-f-51d-mustang",
+  "serial": null,
+  "variant_site": "North American F-51D Mustang",
+  "status": "elsewhere",
+  "f": "The museum Mustang is away being refurbished at the Duluth Air National Guard Base, and once restored it is slated for display at the new Minnesota Veterans and Military Museum next to Camp Ripley.",
+  "issues": [
+   "mismatch vs DB: status - museum says it is off-site under refurbishment at Duluth ANGB, destined for the Minnesota Veterans and Military Museum near Camp Ripley; DB on_display",
+   "museum page gives no serial"
+  ],
+  "confidence": "high"
+ },
+ "26836": {
+  "url": "https://mnangmuseum.org/mig-15-midget",
+  "serial": null,
+  "variant_site": "MiG-15 (two-seat version)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page gives no serial; it confirms a two-seat version, consistent with DB MiG-15UTI/SBLim-2A"
+  ],
+  "confidence": "medium"
+ },
+ "26837": {
+  "url": "https://mnangmuseum.org/convair-f-102a-delta-dagger",
+  "serial": null,
+  "variant_site": "Convair F-102A Delta Dagger",
+  "status": "on_display",
+  "f": "The museum F-102 previously served as a gate guard in New York, displayed on top of a 20-foot post, before coming to Minnesota.",
+  "issues": [
+   "museum page gives no serial and does not mention a PQM-102A drone conversion; identity (c/n 8-10-272) unconfirmed by museum",
+   "museum lists only one F-102A; DB description mentions a second unserialled F-102A - not supported by museum list"
+  ],
+  "confidence": "medium"
+ },
+ "26838": {
+  "url": "https://mnangmuseum.org/lockheed-c-130a-hercules",
+  "serial": null,
+  "variant_site": "Lockheed C-130A Hercules",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum calls it C-130A, DB C-130D (57-0485, in the ski-equipped C-130D serial block); museum gives no serial. DB likely correct on airframe identity"
+  ],
+  "confidence": "medium"
+ },
+ "26839": {
+  "url": "https://mnangmuseum.org/boeing-c-97g-stratofreighter",
+  "serial": "53-0218",
+  "variant_site": "Boeing C-97G Stratofreighter (built as KC-97L, refuelling gear removed)",
+  "status": "on_display",
+  "f": "Built as a KC-97L tanker, this airframe has had all of its in-flight refuelling equipment removed so it can represent a C-97 transport.",
+  "issues": [
+   "variant: museum labels it C-97G but states it was built as KC-97L and is displayed as a C-97; DB KC-97L consistent with airframe identity"
+  ],
+  "confidence": "high"
+ },
+ "26840": {
+  "url": "https://mnangmuseum.org/convair-c-131h-samaritan",
+  "serial": "55-4757",
+  "variant_site": "Convair C-131H Samaritan",
+  "status": "on_display",
+  "f": "Its last operator was the Connecticut ANG 103rd Fighter Wing at Bradley ANGB. It was at one time configured for aeromedical evacuation, and some of those fittings plus a red-cross tail marking remain.",
+  "issues": [
+   "mismatch vs DB: variant - museum says C-131H, DB C-131E; serial 55-4757 matches"
+  ],
+  "confidence": "high"
+ },
+ "26841": {
+  "url": "https://mnangmuseum.org/douglas-c-47-skytrain",
+  "serial": "USAAF 42-49322 / BuNo 50793",
+  "variant_site": "Douglas C-47 (later Navy R4D-6R, FAA DC-3C)",
+  "status": "on_display",
+  "f": "Built in 1944 as USAAF 42-49322 (msn 26583), it went to the US Navy as R4D-6R BuNo 50793 and was later converted to a DC-3C for the FAA as N33, flying instrument-landing and approach-facility inspections. It was the first aircraft the museum acquired.",
+  "issues": [
+   "consider adding USAAF 42-49322 and msn 26583 as aliases; museum gives R4D-6R (DB says R4D-6)"
+  ],
+  "confidence": "high"
+ },
+ "26842": {
+  "url": "https://mnangmuseum.org/beechcraft-c-45-expeditor",
+  "serial": "BuNo 51338 / N5766",
+  "variant_site": "Beech UC-45J Expeditor",
+  "status": "on_display",
+  "f": "The museum Twin Beech is a former US Navy UC-45J, later civil-registered N5766.",
+  "issues": [
+   "mismatch vs DB: serial and variant - museum gives Navy BuNo 51338, FAA N5766, UC-45J; DB has USAF 52-10884, c/n AF-814, ex-N9453Z, C-45H. airport-data.com (secondary) lists N5766 Beech C-45 c/n 51338 registered in Minneapolis, supporting the museum. DB identity likely wrong airframe",
+   "museum page data fields are a copy-paste of the F-102 page"
+  ],
+  "confidence": "medium"
+ },
+ "26843": {
+  "url": "https://mnangmuseum.org/north-american-t-28-trojan",
+  "serial": null,
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum calls it T-28A, DB T-28B (Navy BuNo 138206); museum gives no serial, so museum label may reflect markings"
+  ],
+  "confidence": "medium"
+ },
+ "26844": {
+  "url": "https://mnangmuseum.org/north-american-at-6-texan",
+  "serial": "40-2122",
+  "variant_site": "North American AT-6 Texan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial matches; DB variant blank - museum labels AT-6"
+  ],
+  "confidence": "high"
+ },
+ "26845": {
+  "url": "https://mnangmuseum.org/lockheed-t-33a-shooting-star",
+  "serial": "55-3025",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "This T-33A served with NASA and still has the NASA 512 call sign on its instrument panel. One account places it with the Marine Corps aviation museum at Quantico in the late 1970s.",
+  "issues": [
+   "DB tail blank; museum gives USAF serial 55-3025 - fill tail number"
+  ],
+  "confidence": "high"
+ },
+ "26846": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the airpark overview list at https://mnangmuseum.org/overview (could be loaned, stored, or a bad seed record)",
+   "mismatch vs DB: status"
+  ],
+  "confidence": "medium"
+ },
+ "26847": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the airpark overview list at https://mnangmuseum.org/overview (could be loaned, stored, or a bad seed record)",
+   "mismatch vs DB: status"
+  ],
+  "confidence": "medium"
+ },
+ "26848": {
+  "url": "https://mnangmuseum.org/uh-1h-iroquois-huey",
+  "serial": null,
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum confirms two Hueys (one from St. Paul Army Reserve, one from Minnesota Army National Guard) but gives no serials; cannot tie either DB serial to a donor"
+  ],
+  "confidence": "medium"
+ },
+ "26849": {
+  "url": "https://mnangmuseum.org/uh-1h-iroquois-huey",
+  "serial": null,
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum confirms two Hueys (one from St. Paul Army Reserve, one from Minnesota Army National Guard) but gives no serials; cannot tie either DB serial to a donor"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "26032": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-4C Phantom II (type only; LA ANG flew F-4C 1979-1985)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site's Cold War exhibit covers the LA ANG F-4C and an F-4 cockpit experience but names no airframe serial; outdoor display is described only as 'planes'"
+  ],
+  "confidence": "low"
+ },
+ "26033": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-4C Phantom II (type only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB variant 'GF-4C' / full_designation 'F-4GF-4C' is malformed (should be variant C with GF-4C instructional note, or variant 'GF-4C' with full_designation 'GF-4C')",
+   "second F-4C at same museum: cannot confirm both airframes from museum site; DB description itself flags possible storage"
+  ],
+  "confidence": "low"
+ },
+ "26034": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site mentions LA ANG F-15 use but no F-15 airframe on display"
+  ],
+  "confidence": "low"
+ },
+ "26035": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "26036": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "full_designation 'F-102YF-102A' is malformed (should be 'YF-102A')"
+  ],
+  "confidence": "low"
+ },
+ "26037": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "26038": {
+  "url": "https://geauxguardmuseums.com/get-involved/122nd-bomb-squadron-restoration-group/douglas-a-26-invader/",
+  "serial": "44-35937",
+  "variant_site": "Douglas A-26 Invader (no sub-variant given)",
+  "status": "on_display",
+  "f": "Located in Santiago, Chile after a four-year search and brought to New Orleans with congressional help, this Invader represents the type the 122nd Bomb Squadron flew from 1947 to 1957. Restoration volunteers spent about eighteen months on it before it went on display in the new Air Park in April 1997; Hurricane Katrina damage later required repairs to the gear doors before repainting.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum gives USAF serial 44-35937; DB tail_number '846' is the ex-Chilean Air Force number (keep as alias)",
+   "mismatch vs DB: variant \u2014 museum calls it an A-26; DB 'B-26D' unconfirmed (a Tulsa-built 44-35xxx airframe is more likely A-26C/B-26C)",
+   "operator_country null; should be US",
+   "second restoration page: https://geauxguardmuseums.com/get-involved/122nd-bomb-squadron-restoration-group/a26-douglas-invader/"
+  ],
+  "confidence": "medium"
+ },
+ "26039": {
+  "url": "https://geauxguardmuseums.com/get-involved/122nd-bomb-squadron-restoration-group/beechcraft-at-11-kansan/",
+  "serial": "44-951 (as printed by museum)",
+  "variant_site": "Beechcraft AT-11 Kansan",
+  "status": "on_display",
+  "f": "Used by the 122nd Bomb Squadron to transition pilots from single- to multi-engine flying before they moved on to the A-26. Volunteers rebuilt its interior as a hands-on exhibit dedicated in July 1999, restored it again in 2015 after Katrina damage, and are now building a detailed replica cockpit console.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum prints 'Serial No. 44-951'; DB has 41-9525 with c/n 951. Museum figure looks like a garbled c/n; needs a secondary source to settle",
+   "interior cockpit work listed as a current restoration project (aircraft remains on display)",
+   "other pages: https://geauxguardmuseums.com/beech-at-11-kansan/ , https://geauxguardmuseums.com/get-involved/122nd-bomb-squadron-restoration-group/current-projects/at11/"
+  ],
+  "confidence": "medium"
+ },
+ "26040": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no tail_number in DB; aliases contain unrelated Cobra/Twin Huey names",
+   "only Huey described on the site (64-13709) is at the sister Louisiana Maneuvers museum, Camp Beauregard, not Jackson Barracks \u2014 do not conflate"
+  ],
+  "confidence": "low"
+ },
+ "26041": {
+  "url": "https://geauxguardmuseums.com/get-involved/122nd-bomb-squadron-restoration-group/hiller-h-23-raven/",
+  "serial": "51-16336",
+  "variant_site": "Hiller H-23B Raven",
+  "status": "on_display",
+  "f": "This H-23B was fully refinished by the 122nd restoration volunteers and returned to its display site at Jackson Barracks on 2 May 2001.",
+  "issues": [
+   "DB description says possibly stored; museum page (dated 2001) places it on display \u2014 no current confirmation",
+   "DB model 'OH-23' vs museum 'H-23B' (pre-1962 designation; equivalent)"
+  ],
+  "confidence": "medium"
+ }
+}

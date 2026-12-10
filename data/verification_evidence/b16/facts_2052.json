@@ -1,0 +1,137 @@
+{
+ "14204": {
+  "url": "https://aerospacebristol.org/last-concorde",
+  "serial": "G-BOAF (c/n 216)",
+  "variant_site": "Concorde 216 'Alpha Foxtrot'",
+  "status": "on_display",
+  "f": "Number 216 first flew from Filton in April 1979 wearing G-BFKX, briefly carried G-N94AF, and joined British Airways as G-BOAF in June 1980. It was the trial aircraft for the post-2000 safety modifications and set a transatlantic record in 1983; it made the final Concorde flight into Filton on 26 November 2003 and was towed into its dedicated hangar in February 2017.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "14205": {
+  "url": "https://aerospacebristol.org/conservation-projects",
+  "serial": "9048",
+  "variant_site": "Bristol Bolingbroke (Canadian-built Blenheim)",
+  "status": "under_restoration",
+  "f": "A Canadian-built Blenheim derivative that served with the RCAF, including over Alaska in 1942, and was brought back from the United States. Volunteers in Hangar 16M refitted the right wing in late 2022, the left wing in June 2023, the tail cone in January 2024 and the tailplane in June 2024, with fin and rudder work following.",
+  "issues": [
+   "site does not state the mark; DB variant IV unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "14206": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": null,
+  "variant_site": "Beaufighter Mk IIF forward fuselage (sectioned)",
+  "status": "on_display",
+  "f": "A sectioned forward fuselage of a Mk IIF Beaufighter shown in the Aerospace Galleries; no complete airframe.",
+  "issues": [
+   "mismatch vs DB: variant (site Mk IIF, DB Mk.II)",
+   "partial airframe: DB completeness 'complete' but only a sectioned forward fuselage is displayed",
+   "BAPC.463 identity not given on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "14207": {
+  "url": "https://aerospacebristol.org/the-bristol-freighter-t170",
+  "serial": "NZ5911",
+  "variant_site": "Bristol Freighter Type 170 Mk 31M",
+  "status": "under_restoration",
+  "f": "NZ5911 flew with No. 41 Squadron RNZAF from 1955 in Southeast Asia, was retired in 1977 and left to decay on a New Zealand airfield before volunteers recovered it to Filton. During 2026 it was primed and painted grey, had cockpit windows refitted and was moved outdoors on 22 July, with wing and landing-gear reassembly to follow; it is planned to carry RNZAF livery.",
+  "issues": [
+   "mismatch vs DB: description says shipped to UK in 2017; museum says returned in 2018",
+   "ex-ZK-EPG not mentioned by museum (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "14208": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": "G-ALRX",
+  "variant_site": "Bristol Britannia G-ALRX forward fuselage",
+  "status": "on_display",
+  "f": "The forward fuselage of the second Britannia prototype, G-ALRX, displayed in the Aerospace Galleries.",
+  "issues": [
+   "mismatch vs DB: serial (museum identifies it as G-ALRX; DB tail_number VX447 is a never-applied allocation per DB's own description)",
+   "partial airframe: DB completeness 'complete' but only the nose/forward fuselage is displayed"
+  ],
+  "confidence": "high"
+ },
+ "14209": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": "XF785",
+  "variant_site": "Bristol Type 173 twin-rotor helicopter",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mark (Mk.1) not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "14210": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": "XL824",
+  "variant_site": "Bristol Type 171 Sycamore HR.14",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "14211": {
+  "url": "https://aerospacebristol.org/news/2017/3/9/raf-chinook-airlifts-sea-harrier-jump-jet-to-aerospace-bristol",
+  "serial": null,
+  "variant_site": "Sea Harrier (mark not stated)",
+  "status": "on_display",
+  "f": "Lifted across Filton airfield and a railway line by an RAF No. 27 Squadron Chinook in March 2017 to reach the historic hangar it is displayed in, alongside a Pegasus engine.",
+  "issues": [
+   "serial not published by museum; ZD610 unconfirmed (secondary search on airhistory.net did not settle current location)",
+   "mismatch vs DB: description dates the Chinook airlift to September 2015; museum news dates it March 2017"
+  ],
+  "confidence": "medium"
+ },
+ "14212": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": null,
+  "variant_site": "Bristol Boxkite (flying model)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum calls it a flying model and DB description says film replica, but is_replica=false"
+  ],
+  "confidence": "high"
+ },
+ "14213": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": null,
+  "variant_site": "Bristol Scout (replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum lists it as a replica but is_replica=false",
+   "variant D not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "14214": {
+  "url": "https://aerospacebristol.org/conservation-projects",
+  "serial": null,
+  "variant_site": "Bristol Fighter frame (original)",
+  "status": "on_display",
+  "f": "An original Bristol Fighter structure that came back to Bristol from North America in 2020 and was conserved until 2022; the bare frame now hangs above a full replica in the WWI section of the galleries.",
+  "issues": [
+   "partial airframe: DB completeness 'complete' but this is a bare frame",
+   "museum lists the frame and a separate F.2B replica; DB has one record (replica added to missing list)"
+  ],
+  "confidence": "high"
+ },
+ "14215": {
+  "url": "https://aerospacebristol.org/s/Objects-on-Display-at-Aerospace-Bristol.pdf",
+  "serial": null,
+  "variant_site": "Bristol Babe (replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum lists it as a replica but is_replica=false"
+  ],
+  "confidence": "high"
+ }
+}

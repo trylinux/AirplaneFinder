@@ -1,0 +1,227 @@
+{
+ "19769": {
+  "url": "https://msomuseum.com/en/antonov-an-2/",
+  "serial": "17805",
+  "variant_site": "Antonov An-2",
+  "status": "on_display",
+  "f": "Built in 1957 and kept airworthy, this An-2 joined the museum in February 2020 through Ali Ismet Ozturk.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives 17805, DB alias holds 17847305 (possibly abbreviated vs full c/n; verify)",
+   "variant: museum says only An-2, DB has An-2T (site does not contradict)",
+   "D-FKME not shown on museum page"
+  ],
+  "confidence": "medium"
+ },
+ "19770": {
+  "url": "https://msomuseum.com/en/de-havilland-dh-82-tiger-moth/",
+  "serial": "T7471",
+  "variant_site": "de Havilland DH.82 Tiger Moth",
+  "status": "on_display",
+  "f": "A 1942-built Tiger Moth carrying RAF serial T7471, kept airworthy. It flew in the 1996 film The English Patient and came to the museum via Ali Ismet Ozturk.",
+  "issues": [
+   "serial T7471 (museum) absent from DB aliases - add; DB alias 83900 not confirmed by museum",
+   "D-ESYS not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19771": {
+  "url": "https://msomuseum.com/en/north-american-p-51d-mustang-ferocious-frankie/",
+  "serial": "44-73149",
+  "variant_site": "North American P-51D Mustang",
+  "status": "on_display",
+  "f": "Airworthy 1944 P-51D 44-73149 in Ferocious Frankie markings, brought to the museum in January 2018 by Ali Ismet Ozturk.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19772": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (complete flying + static inventory published; no PA-32) - possible bad seed record (TC-SVG may be a resident Sivrihisar club aircraft)"
+  ],
+  "confidence": "medium"
+ },
+ "19773": {
+  "url": "https://msomuseum.com/en/a75n1-pt-17-boeing-stearman/",
+  "serial": "75-863",
+  "variant_site": "Boeing Stearman A75N1 / PT-17",
+  "status": "on_display",
+  "f": "A 1940 Stearman, c/n 75-863, flying with the museum; it was brought in by Rauf Akbaba.",
+  "issues": [
+   "TC-AMK not shown on museum page (c/n match only)"
+  ],
+  "confidence": "high"
+ },
+ "19774": {
+  "url": "https://msomuseum.com/en/a75n1-pt-17-boeing-stearman/",
+  "serial": null,
+  "variant_site": "Boeing Stearman (1943)",
+  "status": "on_display",
+  "f": "The second of the museum's two airworthy Stearmans, a 1943-built example; the museum notes these are the only two flying Stearmans in Turkey.",
+  "issues": [
+   "museum has no own page; existence confirmed only by the Turkish Stearman page text (two airworthy, 1940 and 1943); TC-OMS / 75-4620 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "19775": {
+  "url": "https://msomuseum.com/en/north-american-t-6g-happy-hour/",
+  "serial": null,
+  "variant_site": "North American T-6G Texan",
+  "status": "on_display",
+  "f": "Happy Hour is a G-model Texan built at Downey in 1953, among the last thousand T-6s produced, and previously flew with the South African Air Force.",
+  "issues": [
+   "no serial/registration on museum page; N726KM unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "19776": {
+  "url": "https://msomuseum.com/en/cessna-195-a-businessliner/",
+  "serial": "7594",
+  "variant_site": "Cessna 195A Businessliner",
+  "status": "on_display",
+  "f": "A 1950 Cessna 195A, s/n 7594, kept airworthy; it arrived in 2020 with help from Kamuran Keskin and Yener Sonusen.",
+  "issues": [
+   "Turkish page gives 7594 (matches DB alias); English page says 7504 - museum typo",
+   "N195RS not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19777": {
+  "url": "https://msomuseum.com/en/fouga-cm-170-magister/",
+  "serial": "497",
+  "variant_site": "Fouga (Potez-built) CM.170 Magister",
+  "status": "on_display",
+  "f": "A 1966 Potez-built Magister, serial 497, shown in the static inventory; it was acquired with help from Erol Ozman.",
+  "issues": [
+   "N497F not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19778": {
+  "url": "https://msomuseum.com/en/douglas-dc-3/",
+  "serial": "2204",
+  "variant_site": "Douglas DC-3",
+  "status": "on_display",
+  "f": "DC-3 c/n 2204, delivered in 1939 as Flagship Cleveland, then USAAF, Trans Texas, Provincetown-Boston and Champlain; it completed a Breitling-sponsored world tour in 2017 and joined the museum in March 2019 as Turkish Delight.",
+  "issues": [
+   "museum dates delivery to 1939; DB description says 1940 (minor)",
+   "museum says DC-3, DB variant DC-3A (consistent with c/n, not stated by site)"
+  ],
+  "confidence": "high"
+ },
+ "19779": {
+  "url": "https://msomuseum.com/en/bell-uh-1h-huey/",
+  "serial": "66-17072",
+  "variant_site": "Bell UH-1H",
+  "status": "on_display",
+  "f": "UH-1H 66-17072, built 1967, flew with a Hornet assault unit in Vietnam and survived a rocket hit and forced landing before Bell rebuilt it; it arrived airworthy in December 2020 via Kamuran Keskin.",
+  "issues": [
+   "serial 66-17072 (museum) absent from DB aliases - add; N78NW not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "19780": {
+  "url": "https://msomuseum.com/en/spitfire-mk-9/",
+  "serial": "TE517",
+  "variant_site": "Supermarine Spitfire Mk.9",
+  "status": "on_display",
+  "f": "TE517 was built at Castle Bromwich in 1945, served with 313 (Czechoslovak) Sqn and in Czechoslovakia, was restored at Biggin Hill and flew again in April 2023, then landed at Sivrihisar on 27 May 2024 and now wears 1950s Turkish Air Force markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19781": {
+  "url": "https://msomuseum.com/en/focke-wulf-190/",
+  "serial": "1134 (Werknummer)",
+  "variant_site": "Focke-Wulf Fw 190A-5",
+  "status": "on_display",
+  "f": "Rebuilt to fly from the wreck of Fw 190A-5 Werknummer 1134, lost over northern France in 1944; Mach Teknik restored it after its May 2025 arrival and it first flew in Turkey on 3 July 2026 in Turkish Air Force colours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19782": {
+  "url": "https://msomuseum.com/en/t-28b_trojan/",
+  "serial": "138354",
+  "variant_site": "North American T-28B Trojan",
+  "status": "on_display",
+  "f": "A 1955 T-28B, serial 138354, kept airworthy and donated by Ali Ismet Ozturk in November 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19783": {
+  "url": "https://msomuseum.com/en/vecihi-xiv-14/",
+  "serial": null,
+  "variant_site": "Vecihi XIV (14) replica",
+  "status": "on_display",
+  "f": "A flying replica of the 1931 Vecihi XIV built by Mach Teknik in six months on an E75 Stearman fuselage; it first flew in June 2025 and was inducted on 28 June 2025.",
+  "issues": [
+   "replica noted",
+   "possible duplicate source: replica built on an E75 fuselage - see 19786"
+  ],
+  "confidence": "high"
+ },
+ "19784": {
+  "url": "https://msomuseum.com/en/nu-d-36/",
+  "serial": null,
+  "variant_site": "Nu.D-36 (Alan 2) replica",
+  "status": "on_display",
+  "f": "A flying reproduction of Nuri Demirag's 1936 Nu.D-36 trainer, rebuilt from scratch by an 11-person Mach Teknik team starting December 2025, powered by an overhauled Continental R-670.",
+  "issues": [
+   "replica noted",
+   "museum credits construction to Mach Teknik team; DB description credits Ali Ismet Ozturk and team (minor)"
+  ],
+  "confidence": "high"
+ },
+ "19785": {
+  "url": "https://msomuseum.com/en/pietenpol-air-camper/",
+  "serial": null,
+  "variant_site": "Pietenpol Air Camper",
+  "status": "on_display",
+  "f": "An unfinished homebuilt Air Camper started by Semih Oksay in 2009, halted in 2020, and placed in the museum in July 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19786": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (complete list; no E75/PT-13D fuselage item)",
+   "possible duplicate: Vecihi XIV replica (19783) was built on an E75 fuselage - this fuselage likely became the replica"
+  ],
+  "confidence": "medium"
+ },
+ "19787": {
+  "url": "https://msomuseum.com/en/aerolite-103/",
+  "serial": null,
+  "variant_site": "Aero-Works Aerolite 103",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page is type-generic; no serial"
+  ],
+  "confidence": "high"
+ },
+ "19788": {
+  "url": "https://msomuseum.com/en/phantom-x2-ultralight/",
+  "serial": null,
+  "variant_site": "Phantom X2 ultralight",
+  "status": "on_display",
+  "f": "A 1986 Phantom two-seat ultralight restored by young volunteers at the Sivrihisar Aviation Center and donated by Mustafa Yavuz.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19789": {
+  "url": "https://msomuseum.com/en/polaris-skin-582-microlight/",
+  "serial": null,
+  "variant_site": "Polaris Skin 582 microlight",
+  "status": "on_display",
+  "f": "An Italian-built 2008 open-cockpit Skin 582, still flyable, donated by Mustafa Yavuz in April 2019.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

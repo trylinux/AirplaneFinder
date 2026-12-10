@@ -1,0 +1,534 @@
+{
+ "34067": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Su-27P bort 598 grey: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "34068": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Mi-8T RA-24642: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record (site's only Mi-8Ts are RA-22648 and RA-22929)"
+  ],
+  "confidence": "medium"
+ },
+ "34069": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/su17m",
+  "serial": "bort 60; factory no. 5701",
+  "variant_site": "Su-17M (converted at the factory to export Su-17M(K) configuration for trials)",
+  "status": "on_display",
+  "f": "Built at Komsomolsk-on-Amur in 1973, it was briefly modified to an export configuration for a 50-hour trials programme, then reverted and used for ground research at NII ERAT in Lyubertsy. It later sat at the General Staff Academy in Moscow until it was written off in 2015 and taken over by the Albatros Aero club.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34070": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/l29",
+  "serial": null,
+  "variant_site": "Aero L-29 Delfin",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum's L-29 page (Albatros Aero category) is type-generic with no bort/serial; match to 32 Red / 194514 unconfirmed",
+   "possible overlap with 34066 or 38542, the two L-29s the site does identify"
+  ],
+  "confidence": "low"
+ },
+ "34071": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig17",
+  "serial": "bort 547; factory no. 1015316",
+  "variant_site": "MiG-17",
+  "status": "on_display",
+  "f": "Novosibirsk-built (plant 153) and later overhauled with BDZ-60-21UM bomb racks for ground-attack use, it served in the Moscow Military District before becoming a pioneer-camp monument where it was badly vandalised. Albatros Aero recovered it in 2015 and repainted it as bort 547, the right wingman of a 234th IAP parade trio over Moscow in July 1955.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34072": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig-25-p",
+  "serial": "bort 23; factory no. 84015096; serial no. 1407",
+  "variant_site": "MiG-25P (early, not PD/PDS)",
+  "status": "on_display",
+  "f": "An early-production MiG-25P with the short nose and no 26Sh-1 IR sensor, built around 1972-74 and flown by a PVO regiment. Written off in the mid-1970s after an apparent engine fire, it became an instructional airframe at the PVO Academy in Kalinin (Tver) and has been displayed at Oreshkovo since April 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34073": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig-23s",
+  "serial": "bort 45; factory no. 220000918; serial no. 0918",
+  "variant_site": "MiG-23S (izd. 22)",
+  "status": "on_display",
+  "f": "One of only 60 MiG-23S built at Znamya Truda, it first flew in late 1970 and moved to Shatalovo in January 1971. A wiring fault led to fuel-feed failure and an accident on 5 October 1971 that ended its flying career; it has been exhibited at Oreshkovo since February 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34074": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig-15-rbis",
+  "serial": "bort 05; factory no. 55210490; serial no. 0490",
+  "variant_site": "MiG-15Rbis (reconnaissance)",
+  "status": "on_display",
+  "f": "Built at Gorky in 1955, this photo-reconnaissance MiG-15bis flew with a naval fighter regiment as bort 490, then went to the Yeysk naval flying school around 1959 and was later renumbered 05 as a ground instructional airframe. Written off in 1989, it spent over 30 years in a private yard in Dolzhanskaya before restoration was completed in 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34075": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/uti-mig-15-1341u",
+  "serial": "bort 1341U; factory no. 1315341",
+  "variant_site": "UTI MiG-15",
+  "status": "on_display",
+  "f": "A Novosibirsk-built 1954 two-seat trainer that originally wore 1341U and was renumbered 93 red after the 1955 marking rules. Retired in the 1970s to the 'Zvezdny' pioneer camp, it lay abandoned in woodland for two decades until the museum recovered it in 2025; a first restoration stage put it on display a year later.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34076": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig27ml",
+  "serial": "bort 01; factory no. 1080101",
+  "variant_site": "MiG-27ML (32-29L, export for India)",
+  "status": "on_display",
+  "f": "The first aircraft of the lead 16-aircraft export batch for India, built at Irkutsk and first flown on 9 March 1983. It was ferried to Zhukovsky in April 1984 for MiG OKB trials, logged 271 flights and last flew on 11 January 1991; Rostec, UAC and RSK MiG arranged its transfer to Oreshkovo in 2022.",
+  "issues": [
+   "bort mismatch: museum gives bort 01, DB tail_number is '23 Blue'"
+  ],
+  "confidence": "high"
+ },
+ "34077": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "MiG-23UB (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; MiG-23UB appears only in the type list on /history; bort 42 / 5901812 unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "34078": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Su-27K T10K-2 bort 39: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record (site's only Su-27K is T10K-9 bort 109)"
+  ],
+  "confidence": "medium"
+ },
+ "34079": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig29b",
+  "serial": "bort 42; factory no. 2960530005 / 3914",
+  "variant_site": "MiG-29B (9.12B), ex-Strizhi",
+  "status": "on_display",
+  "f": "Built by MAPO on 30 June 1989 and flown its whole career from Kubinka (234th IAP / 237th TsPAT) in the Strizhi team's white-and-blue scheme, visiting ten European countries. It last flew on 6 April 2000 and was bought and moved to Oreshkovo by Albatros Aero in November 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34080": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/l39c",
+  "serial": "bort 1 / RF-00101; factory no. 433033",
+  "variant_site": "L-39C, ex-'Rus' aerobatic team",
+  "status": "on_display",
+  "f": "A former Rus aerobatic team L-39C that took the team's blue-white-turquoise scheme as number 1 after a 1997 tour of Czechia, flown by soloist Valery Sobolev at shows across Russia and at MAKS. After the team re-equipped in 2011 it was used for training, retired, written off, then bought and restored for display by Albatros Aero.",
+  "issues": [
+   "serial mismatch: museum gives factory no. 433033, DB construction_number is 270489",
+   "possible duplicate: 34084 (L-39C 1 White, 734010) appears to describe the same Rus #1 airframe"
+  ],
+  "confidence": "medium"
+ },
+ "34081": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mi-8t-v",
+  "serial": "registration RA-22929; factory no. 98520571",
+  "variant_site": "Mi-8T (V)",
+  "status": "on_display",
+  "f": "Ulan-Ude-built, it first flew on 9 April 1985 and served Aeroflot before re-registering from CCCP-22929 to RA-22929 in 1994 and flying on Sakhalin with SakhAviaTrans, then with Eltsovka from 2009. Retired in September 2019 and sold for scrap, it was bought in 2021 and converted into a full-size, partly working display with a built-in cafe module and VR-capable cockpit.",
+  "issues": [
+   "replica/conversion not noted in DB status: museum describes it as a part-functional mock-up with a cafe module (genuine airframe)"
+  ],
+  "confidence": "high"
+ },
+ "34082": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Su-27UB LL-UV(PS) bort 08: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "34083": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/sy-27-m",
+  "serial": "bort 2 (originally 712); T-10M-12",
+  "variant_site": "Su-27M (T-10M), pre-series",
+  "status": "on_display",
+  "f": "Pre-series T-10M-12, first flown by Vladimir Ostapenko on 11 June 1994 under its original bort 712. In 2003 it was one of the Su-27Ms handed to the Russian Knights display team, where it flew as No. 2 with pilots including Omelchenko, Tkachenko and Khachkovsky.",
+  "issues": [
+   "museum gives no factory number; DB 79871011205 not confirmed by museum",
+   "site gives a 2 December 1994 build date at KnAAPO alongside a June 1994 first flight (internal inconsistency on site)"
+  ],
+  "confidence": "high"
+ },
+ "34084": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "possible duplicate of 34080: museum lists only one complete L-39C (Rus #1, RF-00101, factory no. 433033); this record's 734010 not found on site",
+   "museum also has an L-39C nose/cockpit simulator ex-644 UAP Michurinsk, identity not given (see missing file)"
+  ],
+  "confidence": "medium"
+ },
+ "34085": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "MiG-31 bort 32: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "34086": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Mi-26 bort 68: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record; DB description itself says it is held in storage"
+  ],
+  "confidence": "medium"
+ },
+ "34087": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/lim-2",
+  "serial": "bort 1416; factory no. 1B-01416",
+  "variant_site": "Lim-2 (MiG-15bis), Mielec 1955",
+  "status": "on_display",
+  "f": "Built by WSK Mielec in 1955, it spent most of its service with the Polish air force as 1416 red. Sold to the USA in March 1987 as N416JM and shown at the War Eagles museum in Santa Teresa, New Mexico, it was exported to Russia in 2017 for Vadim Zadorozhny's collection, stored until 2025, then moved to Oreshkovo and given back its Polish markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34059": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig29y",
+  "serial": "bort 66; factory no. 665616",
+  "variant_site": "MiG-21U (izd. 66), transitional series",
+  "status": "on_display",
+  "f": "Built at Znamya Truda in 1967 as the 15th aircraft of export series 56, it was instead handed to the MiG OKB for stability and control trials at the NII VVS at Akhtubinsk. It is a transitional MiG-21U combining early and later features, and is linked by legend to a near-accident during Marina Popovich's record preparations; it came to Oreshkovo in 2022.",
+  "issues": [
+   "bort mismatch: museum gives bort 66, DB tail_number is '21 Blue' (note '66' is also the izdeliye number; museum page URL slug is 'mig29y')"
+  ],
+  "confidence": "medium"
+ },
+ "34060": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "MiG-25PU (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; MiG-25PU appears only in the type list on /history; bort 84 / 22005031 unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "34062": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig-29smt-tip-9-17",
+  "serial": "bort 405 (ex-05); factory no. 2960721900; serial no. 3916",
+  "variant_site": "MiG-29SMT (9.17), first flying prototype",
+  "status": "on_display",
+  "f": "Built as a standard 9.13 that first flew on 16 September 1988 as bort 05, it became a MiG OKB testbed: first as a MiG-29SM (shown at Le Bourget in 1995) and then the first flying MiG-29SMT 9.17, flown by Marat Alykov on 28 November 1997. It made 416 flights before its last on 15 May 1999 and has been at Oreshkovo since December 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34061": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/sy-24-m",
+  "serial": "bort 78; factory no. 715314 (0715314); serial no. 0714",
+  "variant_site": "Su-24M",
+  "status": "on_display",
+  "f": "Built at Novosibirsk on 21 June 1984, it joined the 668th bomber regiment of the 132nd Bomber Aviation Division at Tukums, Latvia, though its flying service was short. It has been exhibited at Oreshkovo since April 2024 via Albatros Aero.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34063": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/su-24mr",
+  "serial": "bort 40 (yellow); factory no. 0941648; serial no. 9-48",
+  "variant_site": "Su-24MR (izd. 48)",
+  "status": "on_display",
+  "f": "A trials Su-24MR first flown on 23 March 1991 by NAPO test pilot Yevgeny Rudakas, it received the 'Tricolour' Russian-flag scheme and yellow bort in May 1992, appeared at Mosaeroshow-92 and flew to Farnborough that September. It was later shown at MAKS-93, -95 and -97 before serving as a test laboratory, and joined the display in August 2025.",
+  "issues": [
+   "site's closing line calls it 'Su-24M No. 40' (site typo; page title and body say Su-24MR)"
+  ],
+  "confidence": "high"
+ },
+ "34066": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/aero-l-29-delfin",
+  "serial": "registration RA-1612K (FLA RF-1612); factory no. 194564",
+  "variant_site": "Aero L-29 Delfin",
+  "status": "on_display",
+  "f": "Like other Soviet-delivered L-29s it began with a military training regiment before passing to DOSAAF, and spent years stored once its flying permits lapsed. Owner Igor Dzhaparidze donated it to the Aviapark, where it arrived on 14 March.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34065": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/t10k-9",
+  "serial": "bort 109; factory no. 49051003604; serial no. 03-04",
+  "variant_site": "Su-27K (T10K-9)",
+  "status": "on_display",
+  "f": "Built at KnAAPO and first flown by Anatoly Salnik on 27 March 1991, T10K-9 was the only Su-27K/Su-33 ever to carry a three-digit bort. It sailed on Admiral Kuznetsov's first Mediterranean deployment in 1995-96, logging 350 flights and 105 carrier landings in all, and joined the Oreshkovo display in August 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "34064": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Tu-134B-3 RA-65694: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "38527": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/p-42",
+  "serial": "factory no. 36911005601; serial no. 05-01 (T10-15)",
+  "variant_site": "P-42 (stripped Su-27 T10-15)",
+  "status": "on_display",
+  "f": "T10-15 was an early-series Su-27 stripped of radar, sighting and weapons systems and lightened for record attempts as the P-42. Flown by Pugachev, Sadovnikov, Tsoi and Frolov, it set 27 time-to-climb and altitude records from 1986-88, beating the F-15 Streak Eagle's marks; it was held on its brakes by a tethered armoured tractor for take-off. It arrived at Oreshkovo in 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38528": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig21mt",
+  "serial": "bort 15; factory no. 964015",
+  "variant_site": "MiG-21MT (izd. 96B)",
+  "status": "in_storage",
+  "f": "The last of 15 MiG-21MTs (export version of the SMT) built at Znamya Truda, completed on 26 May 1971 and later flown in East Germany from Altenburg. Retired in December 1983 to the MEI military department training ground at Dolgoe Ledovo, it was rescued by Albatros Aero and is now preserved pending restoration to flying condition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38529": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/vertolet-ka-26",
+  "serial": "CCCP-19646 (former registration); factory no. 7605318; serial no. 53-18",
+  "variant_site": "Ka-26, airworthy",
+  "status": "on_display",
+  "f": "Built at Kumertau and delivered on 23 January 1976, it was intended for export as a crop-sprayer but never left the USSR, serving instead with a flight-test unit. Overhauled in 1981, 1992 and 2016-17, it came to Oreshkovo in summer 2022 and flew again on 4 September 2022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38530": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig3",
+  "serial": "registration RA-1563G; bort 65; factory no. 3872",
+  "variant_site": "MiG-3 (airworthy rebuild, Allison engine)",
+  "status": "on_display",
+  "f": "Rebuilt over nearly four years around wreckage of MiG-3 No. 3872, found in 2005 near Kurkovo in Tver region, which was flown by Lt Yuri Alekseev of the 122nd IAP and lost on 15 August 1942 near Zubtsov. Almost every structural part was remade and it uses an Allison V-1710 in place of the AM-35A; it flew again in autumn 2009 as bort 65 'Za Rodinu'.",
+  "issues": [
+   "DB tail_number holds registration RA-1563G; museum bort is 65"
+  ],
+  "confidence": "high"
+ },
+ "38531": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/il14t",
+  "serial": "CCCP-91612 (marked); factory no. 147001640",
+  "variant_site": "Il-14T",
+  "status": "on_display",
+  "f": "Built at Moscow plant 30 on 27 September 1957 and used by the Soviet Air Force at Simferopol as an RSBN navigation-aid calibration aircraft. Restored to fly in polar-aviation red and silver, it flew again on 1 October 2012 and, after spells at Stupino and Orlovka, settled at Oreshkovo; since 2016 it has carried the name of polar pilot M. R. Farikh.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38532": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "Douglas DC-3 (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; a 'Douglas DC3' is named only in the Zadorozhny/Winged Memory list on /history; N4550J / 6055 unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38533": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/beechcraft-v35b-bonanza",
+  "serial": "registration RA-07849 (ex-N358T); factory no. D-9964",
+  "variant_site": "Beechcraft V35B Bonanza",
+  "status": "on_display",
+  "f": "Built in 1977 for a private US pilot as N358T, it was offered for sale in spring 2020 with about 4,060 hours. It has flown in Russia since 2020, based at Oreshkovo.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38534": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "North American SNJ (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; SNJ named only in the Zadorozhny/Winged Memory list on /history; RA-2232G unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38535": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/i15bis",
+  "serial": "bort 9 (ex-19); factory no. 4439",
+  "variant_site": "Polikarpov I-15bis (airworthy rebuild)",
+  "status": "on_display",
+  "f": "The second airworthy I-15bis rebuilt by Vladimir Berns's Aviarestavratsiya, incorporating parts of original airframes; it first flew at Evsino in July 2002 and was shown at MAKS 2003 before going to a UK owner. Vadim Zadorozhny bought it in 2009; it has been based at Oreshkovo since 2020 and, after a 2020 overhaul, wears a 1941-42 Baltic Fleet 71st IAP-style camouflage with bort 9.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38536": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "I-153 Chaika (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; I-153 named only in the Zadorozhny/Winged Memory list on /history; RA-1562G unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38537": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/dit15bis",
+  "serial": "registration RA-0281G; bort 23",
+  "variant_site": "DIT (two-seat I-15bis trainer), flying replica",
+  "status": "on_display",
+  "f": "The only flying example of Polikarpov's 1939 two-seat DIT trainer, built as a replica in Novosibirsk in 2003 and first flown at Evsino by test pilot Sergei Dadykin. It is powered by an ASh-62IR radial of the type used on the An-2.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38538": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Po-2 RA-2239G: not listed by museum: no exhibit page and no mention on /history; could be loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "38539": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "UT-2B (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; UT-2B named only on /history as an all-wood aircraft in a separate pavilion; RA-2724G unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38540": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "Nieuport 17 (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; Nieuport-17 named only on /history as an all-wood aircraft in a separate pavilion; serial 1910 unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38541": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/uti-mig-15",
+  "serial": "registration RA-0488G; bort 20; factory no. 1315312 (serial 1312)",
+  "variant_site": "UTI MiG-15, airworthy",
+  "status": "on_display",
+  "f": "Built at Novosibirsk plant 153 on 26 June 1954, it spent most of its career with the Kaluga DOSAAF training centre and escaped the 1981 scrapping of Soviet UTI MiG-15s. Repaired by summer 2011 and flown again from Dvoevka near Vyazma, it wore a display scheme as '15 Chizhik' before returning to Oreshkovo on 20 February 2025, restored to flying condition in training markings.",
+  "issues": [
+   "DB construction_number is null; museum gives factory no. 1315312"
+  ],
+  "confidence": "high"
+ },
+ "38542": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/l-29-delfin",
+  "serial": "registration RA-3323G",
+  "variant_site": "Aero L-29 Delfin (Reaktory team)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is about the Kaluga 'Reaktory' L-29 display team, not this airframe's history; no factory number given"
+  ],
+  "confidence": "medium"
+ },
+ "38543": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mi8t",
+  "serial": "registration RA-22648; factory no. 8095",
+  "variant_site": "Mi-8T",
+  "status": "under_restoration",
+  "f": "Kazan-built, it first flew on 1 October 1980 and was delivered that November to the state airline, re-registering from CCCP-22648 to RA-22648 in 1994 while flying with the Kirensk enterprise. It last flew in July 2003; Albatros Aero bought it after years of storage and is restoring its original livery, cockpit and cabin.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38544": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/mig-23-p",
+  "serial": "bort 23 (applied in restoration; previously 26 red and 91 blue); factory no. 390618680; serial no. 1513",
+  "variant_site": "MiG-23P (izd. 23-14), cockpit section",
+  "status": "on_display",
+  "f": "A nose and cockpit section believed to come from the 472nd PVO fighter regiment at Kursk-Vostochny, written off in 2008. Saransk collector Andrei Sapozhnikov acquired it in 2020 and spent nearly two years restoring every instrument and the night lighting, adding a shark-mouth and bort 23; it came to Oreshkovo in 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38545": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/nosovaya-chast-mi-24k",
+  "serial": "factory no. 3532014712434",
+  "variant_site": "Mi-24K (izd. 201), nose section",
+  "status": "on_display",
+  "f": "The cockpit section of a Mi-24K artillery-spotting helicopter damaged on missions in Afghanistan. Judged uneconomic to repair, it went to the Perm military aviation technical school and was then saved by Perm aviation museum founder M. A. Pavlov, displayed there 2000-2024, and transferred to Oreshkovo under a June 2025 agreement.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38546": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "MiG-29 9.12 bort 57: no exhibit page; /history names only the 9.12B ex-Strizhi (bort 42, DB 34079) for this subtype; could be stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "38547": {
+  "url": "https://aviaparkoreshkovo.ru/history",
+  "serial": null,
+  "variant_site": "MiG-29 9.13 (type mention only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no exhibit page; 'MiG-29 type 9.13' named only on /history; bort 26 / 2960710836 unconfirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "38548": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/ty-143",
+  "serial": null,
+  "variant_site": "Tu-143 Reys (VR-3)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; no individual identity"
+  ],
+  "confidence": "high"
+ },
+ "38549": {
+  "url": "https://aviaparkoreshkovo.ru/exhibits/ty-141-strizh",
+  "serial": null,
+  "variant_site": "Tu-141 Strizh",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; no individual identity"
+  ],
+  "confidence": "high"
+ }
+}

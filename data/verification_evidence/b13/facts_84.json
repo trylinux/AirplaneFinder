@@ -1,0 +1,226 @@
+{
+ "879": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Wright EX Vin Fiz (replica)",
+  "status": "on_display",
+  "f": "A 1972-built reproduction of the Wright Model EX representing the 'Vin Fiz', the aircraft Cal Rodgers flew on the first US transcontinental flight in 1911; the name came from a grape soda promoted by his sponsor, Armour.",
+  "issues": [
+   "mismatch vs DB: replica not noted (museum labels it a replica built 1972; DB is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "880": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Aeronca 7AC Champion",
+  "status": "on_display",
+  "f": "A 1946 7AC Champ that Transocean Airlines owned from October 1950 to October 1952 and used to train pilots at its Taloa Academy of Aeronautics.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "881": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Cessna O-2A",
+  "status": "on_display",
+  "f": "A Vietnam War forward air control veteran that later served the California Department of Forestry, directing air tankers onto wildfires.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "882": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Douglas KA-3B Skywarrior",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum lists KA-3B tanker; DB A-3B)",
+   "serial 147666 not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "883": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Douglas NTA-4J Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum lists NTA-4J two-seat trainer; DB A-4J)",
+   "serial 154332 not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "884": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Ercoupe 415 C",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum lists 415-C; DB variant empty)",
+   "registration N2172H not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "885": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Glasair SH-II RG",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "registration N94XR not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "886": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Grumman KA-6D Intruder",
+  "status": "on_display",
+  "f": "Shown as side number 910 in the VA-95 markings it wore during its 1973 Vietnam service.",
+  "issues": [
+   "museum gives side number 910 only, consistent with DB BuNo 152910 but full serial not shown"
+  ],
+  "confidence": "high"
+ },
+ "887": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Vought A-7E Corsair II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 159301 not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "888": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Hawker Siddeley TAV-8A Harrier",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum lists TAV-8A two-seat trainer; DB AV-8A)",
+   "tail '701' not shown on museum site; looks like a side number, not a BuNo"
+  ],
+  "confidence": "medium"
+ },
+ "889": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Hiller Ten99 (1099) Helicopter",
+  "status": "on_display",
+  "f": "A one-off 1961 Hiller experimental six-seat turboprop helicopter built for the USMC assault support competition and never produced; it is on loan to Oakland from the Hiller Aviation Museum.",
+  "issues": [
+   "on loan from Hiller Aviation Museum (San Carlos); registration N3776G not shown on museum site"
+  ],
+  "confidence": "high"
+ },
+ "890": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Kitfox IV 1200",
+  "status": "on_display",
+  "f": "An experimental Kitfox IV built in 1998 by Gabrielle Adelman.",
+  "issues": [
+   "museum lists variant Kitfox IV 1200 (DB variant empty)",
+   "registration N10EF not shown on museum site"
+  ],
+  "confidence": "high"
+ },
+ "891": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-15bis",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "registration NX90589 not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "892": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "Jurca MJ-7 Gnatsum",
+  "status": "on_display",
+  "f": "A three-quarter-scale P-51B Mustang replica finished as a Tuskegee Airmen 'Red Tail' aircraft.",
+  "issues": [
+   "replica not noted: museum describes it as a 3/4-scale P-51B replica (homebuilt scale design; DB is_replica=false)",
+   "registration N751JR not shown on museum site"
+  ],
+  "confidence": "high"
+ },
+ "893": {
+  "url": "https://www.oaklandaviationmuseum.org/short-solent-aircraft-tour",
+  "serial": null,
+  "variant_site": "Short Solent Mk. III Flying Boat",
+  "status": "on_display",
+  "f": "Built for the RAF and converted to a civil airliner in 1948, it flew routes as far afield as the Nile at Luxor and Tasmania; one of two Solents left anywhere.",
+  "issues": [
+   "registration G-AKNP not shown on museum site"
+  ],
+  "confidence": "high"
+ },
+ "894": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": "NX6497C",
+  "variant_site": "Thorp/Paulic T3B-1",
+  "status": "on_display",
+  "f": "A one-off John Thorp design built 1933-39 by Rudy and Louis Paulic, originally registered NX21726 and re-engined and re-registered NX6497C by Paulic in 1959; donated by the Hiller Aviation Museum.",
+  "issues": [
+   "museum designation T3B-1 vs DB T-3B (minor)",
+   "earlier registration NX21726 could go in aliases"
+  ],
+  "confidence": "high"
+ },
+ "895": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "North American T-39 Sabreliner",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no sub-variant; DB T-39A unconfirmed",
+   "serial 60-3504 not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "896": {
+  "url": "https://www.oaklandaviationmuseum.org/aircraft-on-display",
+  "serial": null,
+  "variant_site": "JDT Mini-Max 1600 R Eros",
+  "status": "on_display",
+  "f": "A Mini-Max 1600R homebuilt that took about 1,200 hours over seven-plus years to complete.",
+  "issues": [
+   "registration N464BB not shown on museum site"
+  ],
+  "confidence": "high"
+ },
+ "897": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Douglas DC-6BF nose section N444SQ absent from the complete 'Aircraft on Display' list (could be a cockpit/nose exhibit not listed, stored, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "898": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Grumman S-2A Tracker nose section 136624 absent from the complete 'Aircraft on Display' list (could be a cockpit/nose exhibit not listed, stored, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ }
+}

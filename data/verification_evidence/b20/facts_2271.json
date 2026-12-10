@@ -1,0 +1,98 @@
+{
+ "18669": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "Apollo Lunar Module (LM), full-size replica",
+  "status": "on_display",
+  "f": "Life-size reproduction of the Apollo lander, roughly seven metres tall, set in the museum gardens to illustrate the July 1969 Apollo 11 landing. It is a display copy, not flown or test hardware.",
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false (DB description already says replica, but flag not set)",
+   "note: a separate full-size LM cockpit reconstruction sits in the indoor 'Lune - Episode II' exhibit; not the same object"
+  ],
+  "confidence": "high"
+ },
+ "18668": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "Ariane 5 launcher, full-size (53 m) replica",
+  "status": "on_display",
+  "f": "Full-height 53-metre mock-up of the Ariane 5 launcher that dominates the gardens; the life-size James Webb mirror mock-up stands behind it. It is a display model rather than flight hardware.",
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false (DB description already says not flight hardware, but flag not set)"
+  ],
+  "confidence": "high"
+ },
+ "18675": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "Chang'e 4 lander + Yutu-2 rover, full-size replica (garden page says 'Chang'e 5 lunar rover')",
+  "status": "on_display",
+  "f": "Full-size replica of China's Chang'e 4 lander and its Yutu-2 rover, the first mission to touch down on the lunar far side in January 2019. It has been shown in Toulouse since September 2019, entrusted by the Chinese space agency.",
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false",
+   "variant: garden page names it the 'Chang'e 5 lunar rover', but the museum's own 2022 and June 2025 press kits say Chang'e 4 lander + Yutu-2 rover (Chang'e 5 had no rover) - DB Chang'e 4/Yutu-2 kept as correct; site text likely an error",
+   "model scope: exhibit includes the lander as well as the rover; DB model_name only names Yutu-2"
+  ],
+  "confidence": "medium"
+ },
+ "18672": {
+  "url": "https://www.cite-espace.com/assets/uploads/2015/06/Dossier-de-presse-de-lancement-annee-2018-Cite-de-lespace-8-fevrier-2018.pdf",
+  "serial": null,
+  "variant_site": "ELDO Europa, Coralie (second) stage - authentic hardware",
+  "status": "on_display",
+  "f": "An original Coralie stage, the French-built second stage of ELDO's Europa launcher from the 1960s, given to the museum by the Ailes Anciennes association and set up in the gardens beside Ariane 5. It represents the European groundwork that led to Ariane.",
+  "issues": [
+   "unverified: not listed (site has no complete list) - not named on current garden page; confirmed only by museum's own Feb 2018 press kit (PDF on cite-espace.com)",
+   "aliases 'Blue Streak'/'BlueStreak' are wrong for this object: Blue Streak was the British first stage, not Coralie"
+  ],
+  "confidence": "medium"
+ },
+ "18670": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/la-station-spatiale-mir/",
+  "serial": null,
+  "variant_site": "Mir - ground test 'Earth twin' modules: core (base) module, Kristall, Kvant 2",
+  "status": "on_display",
+  "f": "Three walk-through Mir modules (core block, Kristall and Kvant 2) that are ground twins built at the Khrunichev plant for structural and equipment-fit testing, now dressed as an immersive 1990s station. CNES loans flown items displayed inside, including the exercise bike and FERTILE experiment hardware.",
+  "issues": [
+   "DB record is one object but museum shows three modules (core, Kristall, Kvant 2) - consider noting in variant/description",
+   "not a replica: museum calls them authentic test articles; DB is_replica=false is correct"
+  ],
+  "confidence": "high"
+ },
+ "18674": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "Sentinel Earth-observation satellite (unspecified Sentinel), full-size replica",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false",
+   "variant: museum does not say which Sentinel (1/2/3...)"
+  ],
+  "confidence": "medium"
+ },
+ "18671": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "Soyuz capsule/spacecraft, reproduction",
+  "status": "on_display",
+  "f": "A reproduction of the Soyuz crew vehicle placed along a garden path. The museum explicitly calls it a reproduction, not flown hardware.",
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false; garden page text also explicitly calls the Soyuz a 'reproduction'",
+   "DB description's open question resolved: not a flown descent module (a 2018 press kit mentioned a planned acquisition of Pesquet's Proxima Soyuz capsule; no evidence on site it was completed)",
+   "variant: museum gives no Soyuz version (TM/TMA aliases unsupported)"
+  ],
+  "confidence": "high"
+ },
+ "18673": {
+  "url": "https://www.cite-espace.com/decouvrir/les-expositions-et-jardins/une-promenade-spatiale/",
+  "serial": null,
+  "variant_site": "XMM-Newton X-ray space telescope, full-size replica",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum's garden page (meta description) calls the garden spacecraft full-size replicas; DB is_replica=false"
+  ],
+  "confidence": "high"
+ }
+}

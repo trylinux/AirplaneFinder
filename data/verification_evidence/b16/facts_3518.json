@@ -1,0 +1,153 @@
+{
+ "26138": {
+  "url": "https://aviationky.org/exhibits/f-14-tomcat/",
+  "serial": null,
+  "variant_site": "F-14 Tomcat (variant not stated)",
+  "status": "on_display",
+  "f": "Built in 1984 and assigned to a squadron aboard USS Harry S. Truman, this Tomcat flew combat missions over Iraq in summer 2005. Two naval aviators ferried it from NAS Oceana to Lexington on 5 October 2005; it is displayed with wings in the folded stowage position.",
+  "issues": [
+   "museum gives no BuNo or variant; 161860/F-14B not confirmable from museum site (history is consistent with a late F-14B on Truman in 2005)"
+  ],
+  "confidence": "medium"
+ },
+ "26139": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "26140": {
+  "url": "https://aviationky.org/exhibits/mcdonnell-douglas-f-4-phantom-ii/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas F-4S Phantom II",
+  "status": "on_display",
+  "f": "This Phantom came from a Marine Corps unit in Maryland and was retired at Andrews AFB in 1997. It carries Kentucky governor Ernie Fletcher, a former USAF F-4E aircraft commander, as its honorary pilot.",
+  "issues": [
+   "museum gives no BuNo; 153904 not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "26141": {
+  "url": "https://aviationky.org/exhibits/a-4-skyhawk-blue-angels-jet/",
+  "serial": null,
+  "variant_site": "A-4 Skyhawk (variant not stated), Blue Angels scheme",
+  "status": "on_display",
+  "f": "Painted in the Blue Angels scheme the team flew on the A-4 from 1974 to 1986, this Skyhawk bears the name of Louisville native Mike Nord, a University of Kentucky graduate who served with the team as narrator and later as a demonstration pilot.",
+  "issues": [
+   "museum gives no BuNo or sub-variant; 147708/A-4L not confirmable from museum site"
+  ],
+  "confidence": "medium"
+ },
+ "26142": {
+  "url": "https://aviationky.org/exhibits/t-38-talon/",
+  "serial": null,
+  "variant_site": "T-38 Talon (variant not stated)",
+  "status": "on_display",
+  "f": "Built in 1964, this Talon was restored to full Thunderbirds colours under a former Thunderbirds crew chief and a museum volunteer. Its honorary pilot is Kentuckian Gen. Dan Cherry, a former Thunderbirds commander and lead.",
+  "issues": [
+   "mismatch vs DB: variant - DB variant 'AT-38B' / full_designation 'T-38AT-38B' looks like a merged-string data error; museum says only T-38 and 64-13292 is a FY64 T-38A per the DB's own block note",
+   "museum gives no serial; 64-13292 not confirmable (1964 build year is consistent)"
+  ],
+  "confidence": "medium"
+ },
+ "26143": {
+  "url": "https://aviationky.org/exhibits/bell-ah-1f-cobra/",
+  "serial": null,
+  "variant_site": "Bell AH-1F Cobra",
+  "status": "on_display",
+  "f": "This Cobra logged more than 7,900 flight hours, took enemy fire on 3 March 1970 and flew combat in Vietnam in 1971. It later served with an Air Cavalry unit at Fort Campbell, Kentucky.",
+  "issues": [
+   "museum gives no serial; 67-15759 not confirmable from museum site"
+  ],
+  "confidence": "high"
+ },
+ "26144": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "26145": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB wing_type 'monoplane' is wrong for a PT-17 (biplane)"
+  ],
+  "confidence": "low"
+ },
+ "26146": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "26147": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB wing_type 'monoplane' is wrong for a Waco RNF (biplane)"
+  ],
+  "confidence": "low"
+ },
+ "26148": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no serial anywhere; existence at museum unconfirmed (Wikipedia-only seed)"
+  ],
+  "confidence": "low"
+ },
+ "26149": {
+  "url": "https://aviationky.org/exhibits-list/",
+  "serial": null,
+  "variant_site": "Sellers Quadraplane",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: DB description calls it a reproduction but is_replica=false",
+   "listed by name only on the museum's exhibits highlights page (no detail page)",
+   "possible duplicate: DB notes a second Sellers reproduction at Kentucky Science Center, Louisville - unresolved",
+   "DB wing_type 'monoplane' is wrong for a quadruplane"
+  ],
+  "confidence": "medium"
+ },
+ "26150": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB wing_type 'monoplane' contradicts DB description ('biplane')"
+  ],
+  "confidence": "low"
+ }
+}

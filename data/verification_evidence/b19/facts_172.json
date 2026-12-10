@@ -1,0 +1,127 @@
+{
+ "7183": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "flag (stored copy only): /830 Museum-History and /400 describe a restored WACO CG-4A, ex Fresno CA tire-store rooftop advert, restored by Dallas glider veterans for the 1979 reunion, centrepiece of the Lubbock exhibits; no serial given, so DB serial 45-15691 unconfirmed",
+   "flag (stored copy only): cached /870 Collections page labels the Fresno CG-4A 'under restoration' in a historical 1976 context; DB on_display consistent with /400 and /830 cached text"
+  ],
+  "confidence": "low"
+ },
+ "7184": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)",
+   "flag: cached /870 has an empty 'Additional Restored CG-4A Gliders' heading; nose section not mentioned"
+  ],
+  "confidence": "low"
+ },
+ "7185": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)",
+   "replica not noted: DB description calls it a replica; check is_replica flag"
+  ],
+  "confidence": "low"
+ },
+ "7186": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)"
+  ],
+  "confidence": "low"
+ },
+ "7187": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)"
+  ],
+  "confidence": "low"
+ },
+ "7188": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)"
+  ],
+  "confidence": "low"
+ },
+ "7189": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)"
+  ],
+  "confidence": "low"
+ },
+ "7190": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)"
+  ],
+  "confidence": "low"
+ },
+ "7191": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)",
+   "DB serial unconfirmed: description cites a painted marking only"
+  ],
+  "confidence": "low"
+ },
+ "7192": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl 403 on /400, /870, /869, /830; WebFetch returned only stored/cached copies, which count as flags only)",
+   "unverified: not listed (site has no complete list; cached Collections/Exhibits pages name only the restored CG-4A)",
+   "DB serial unconfirmed: description cites a painted marking only"
+  ],
+  "confidence": "low"
+ }
+}

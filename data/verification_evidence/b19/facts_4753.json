@@ -1,0 +1,111 @@
+{
+ "31905": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/paviljon-a/",
+  "serial": null,
+  "variant_site": "F-86D Sabre (2020 overview writes 'IF-86D Sabre'; pavilion pages just 'Sabre'/'F-86 Sabre')",
+  "status": "on_display",
+  "f": "One of two US-built jet fighters in the Pavilion A vehicle collection; it reached the Yugoslav air force through the American military aid programme of the 1950s.",
+  "issues": [
+   "no serial published by museum",
+   "museum 2020 overview spells the type 'IF-86D', likely a typo for F-86D; museum does not use the name 'Sabre Dog' on pages checked"
+  ],
+  "confidence": "high"
+ },
+ "31906": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/paviljon-a/",
+  "serial": null,
+  "variant_site": "F-84G Thunderjet",
+  "status": "on_display",
+  "f": "Shown in Pavilion A beside the Sabre as one of the US jet fighters delivered to Yugoslavia under 1950s American military aid.",
+  "issues": [
+   "no serial published by museum",
+   "2013 arrival date not confirmed on museum site"
+  ],
+  "confidence": "high"
+ },
+ "31907": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/paviljon-a/",
+  "serial": null,
+  "variant_site": "MiG-21 (variant not stated)",
+  "status": "on_display",
+  "f": "Staged in the Pavilion A 'Pot v samostojnost' exhibition as part of the scene depicting the Yugoslav army's advance in the 1991 independence war, alongside an M-84 tank and BVP/BTR vehicles.",
+  "issues": [
+   "variant and serial not published by museum (the separate MiG-21bis is a VR simulator, not this airframe)"
+  ],
+  "confidence": "high"
+ },
+ "31908": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/paviljon-c/",
+  "serial": null,
+  "variant_site": "SOKO 522",
+  "status": "on_display",
+  "f": "A Yugoslav trainer built at the SOKO works in Mostar, displayed at the end of Pavilion C next to a collection of aircraft bombs; the museum credits Slovenian engineer Ivo Šoštaršič with guiding its design.",
+  "issues": [
+   "DB description says it is shown with the artillery collection; site confirms Pavilion C (artillery pavilion)",
+   "no serial published"
+  ],
+  "confidence": "high"
+ },
+ "31909": {
+  "url": "https://www.parkvojaskezgodovine.si/park-vojaske-zgodovine-muzej-velikih-dimenzij-in-izjemnih-dozivetij/",
+  "serial": null,
+  "variant_site": "Utva Aero 3",
+  "status": "on_display",
+  "f": "Listed by the museum among the two Yugoslav trainers in its aircraft collection; no location or history for this airframe is given.",
+  "issues": [
+   "only mentioned in a 2020 collection overview article; not on current pavilion pages, display location not stated",
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "31910": {
+  "url": "https://www.parkvojaskezgodovine.si/dogodki/slovesnost-ob-10-letnici-donacije-letala-iar-93-vultur/",
+  "serial": null,
+  "variant_site": "IAR-93 Vultur",
+  "status": "on_display",
+  "f": "A Romanian-built counterpart of the Yugoslav Orao, donated to the park; the museum marked the tenth anniversary of the donation in May 2024, consistent with a 2014 arrival.",
+  "issues": [
+   "IAR-93 sub-variant (A/B/MB) not published",
+   "tactical number 206 is from OpenStreetMap, not confirmed by museum",
+   "not mentioned on current Slovene pavilion pages (only EN collections page, 2020 overview and 2024 event)"
+  ],
+  "confidence": "medium"
+ },
+ "31911": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/paviljon-a/",
+  "serial": "TO-001",
+  "variant_site": "Gazela (SA 341 licence-built), marked 'Velenje TO-001'",
+  "status": "on_display",
+  "f": "The Gazelle marked 'Velenje TO-001' was the first aircraft to escape from the Yugoslav air force to the Slovenian side in 1991, and is presented as one of the key relics of the independence war in Pavilion A.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number is null but museum identifies it as TO-001 'Velenje'; suggest tail_number TO-001",
+   "sub-variant not published"
+  ],
+  "confidence": "high"
+ },
+ "31912": {
+  "url": "https://www.parkvojaskezgodovine.si/v-parku-slovesno-obelezili-prihod-legendarnega-policijskega-helikopterja-ab-212-bravo/",
+  "serial": "S5-HPB",
+  "variant_site": "Agusta-Bell AB 212",
+  "status": "on_display",
+  "f": "Nicknamed 'Bravo', this 1980-built police AB 212 flew for over four decades and close to 10,000 hours with the Slovenian militia and police air unit, including mountain rescue and medical transport, before retiring in March 2022. It was placed in the park in April 2022; formally it belongs to the Slovenian Police Museum collection.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number null, museum gives S5-HPB",
+   "mismatch vs DB: manufacturer — licence-built Agusta-Bell AB 212, not Bell",
+   "loan: legally part of the Slovenian Police Museum vehicle collection",
+   "not on current pavilion pages; status from 2022 arrival news"
+  ],
+  "confidence": "medium"
+ },
+ "31913": {
+  "url": "https://www.parkvojaskezgodovine.si/razstave/plato/",
+  "serial": null,
+  "variant_site": "Mil Mi-8 (variant not stated)",
+  "status": "on_display",
+  "f": "This 25-metre Mi-8 arrived on 30 November 2019 via an exhibit exchange between the Slovenian Armed Forces Military Museum and the Polish Army Museum, and stands on the outdoor platform with the park's other XXL exhibits; in 2021 the museum said it hoped to restore it thoroughly.",
+  "issues": [
+   "variant and serial not published"
+  ],
+  "confidence": "high"
+ }
+}

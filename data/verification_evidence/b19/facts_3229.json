@@ -1,0 +1,109 @@
+{
+ "24587": {
+  "url": "https://niagaraaerospacemuseum.org/collections/p-39-miss-lend-lease/",
+  "serial": "44-9211",
+  "variant_site": "Bell P-39Q Airacobra",
+  "status": "on_display",
+  "f": "Lend-Lease P-39Q built at Bell's Niagara plant that went down in Lake Mart-Yavr above the Arctic Circle in November 1944 with Lt Ivan Baranovsky aboard. Found by a fisherman in 2004 and raised with the pilot's remains still in the cockpit, the fuselage is now exhibited in its as-recovered state near the factory where it was built.",
+  "issues": [
+   "mismatch vs DB: serial - museum's 'P-39 Comes Home' post gives SN 44-9211; DB tail_number null and description says no serial published",
+   "museum shows the fuselage as recovered (not a complete airframe)"
+  ],
+  "confidence": "high"
+ },
+ "24588": {
+  "url": null,
+  "serial": null,
+  "variant_site": "not listed as exhibit; museum's Bell 47 exhibit is Model 47 c/n 5, NC-3H",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant/serial - the museum's displayed Bell 47 is the 5th Model 47 built (c/n 5, ex NX92842, NC-3H, on loan from Buffalo & Erie County Historical Society), not 47H-1 N996B c/n 1349",
+   "N996B appears on the museum site only in a 2013 historical photo post captioned as Larry Bell's personal helicopter; no indication it is exhibited",
+   "NC-3H added to missing list; DB record likely conflates two airframes - re-identify or keep only if FAA ownership (secondary) is confirmed",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24589": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Bell X-22A (mentioned only in historical/news posts)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB description claims the X-22 is on the museum's collection page - it is not; only 2012-2017 news/video posts mention the X-22A, none stating it is exhibited",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24590": {
+  "url": "https://niagaraaerospacemuseum.org/bell-uh-1-huey-honors-helicopter-pilots-crew-members-who-died-in-vietnam-war/",
+  "serial": null,
+  "variant_site": "Bell UH-1 Huey",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "only a 2013 photo post (Huey honoring Vietnam aircrews) and a 2013 post about a 'spare Huey' leaving for a memorial in West Chester PA; serial 65-09839 not confirmed by museum",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24591": {
+  "url": "https://niagaraaerospacemuseum.org/collections/curtiss-pusher-replica/",
+  "serial": null,
+  "variant_site": "1910 Curtiss Pusher replica",
+  "status": "on_display",
+  "f": "A reproduction of the 1910 Curtiss Pusher that Cole Palen once flew, displayed at the museum on loan from the Old Rhinebeck Aerodrome.",
+  "issues": [
+   "replica not noted - DB is_replica=false but museum identifies it as a replica",
+   "on loan from Old Rhinebeck Aerodrome"
+  ],
+  "confidence": "high"
+ },
+ "24592": {
+  "url": "https://niagaraaerospacemuseum.org/the-curtiss-jn-4-jenny/",
+  "serial": "3409",
+  "variant_site": "Curtiss JN-4D Jenny (1917)",
+  "status": "on_display",
+  "f": "Museum-owned JN-4D Jenny carrying serial 3409, returned to pristine static condition over several years by the local Vintage Aircraft Group. Its wings and control surfaces were deliberately left uncovered to show the wire-braced wooden structure.",
+  "issues": [
+   "mismatch vs DB: status - Oct 2023 museum post says restoration is complete and invites visitors to see it (collection page text still says 'is restoring', older); DB under_restoration",
+   "museum presents it as a 1917 Buffalo-built JN-4D, whereas DB description infers a modern reproduction from FAA c/n MSC-1 - unresolved, replica status not confirmed either way",
+   "serial 3409 consistent with N3409D"
+  ],
+  "confidence": "medium"
+ },
+ "24593": {
+  "url": "https://niagaraaerospacemuseum.org/collections/cunningham-hall-ga-36/",
+  "serial": null,
+  "variant_site": "Cunningham-Hall GA-36",
+  "status": "on_display",
+  "f": "The sole GA-36, a Rochester-built prototype first flown in January 1936 to demonstrate Randolph Hall's double-motion flap system. After 28 years left outdoors in Michigan it was bought by the Amherst Museum, restored by volunteers between 1991 and 1994, and is shown with parts of the wing structure exposed.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24594": {
+  "url": "https://niagaraaerospacemuseum.org/vist-the-museum-as-see-our-newest-aircraft-on-display-a-rochester-bulit-1936-ga-36-cunningham-hall-and-a-1929-consolidated-fleet-model-1/",
+  "serial": null,
+  "variant_site": "1929 Consolidated Fleet Model 1",
+  "status": "on_display",
+  "f": "A 1929 Buffalo-built Fleet Model 1 biplane that the museum assembled and put on display in early 2015 alongside the GA-36.",
+  "issues": [
+   "no collection page; confirmed only via 2014-2017 news posts; registration N8600 not given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "24595": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no mention anywhere on museum site (site search for SP-5/Ashley returns nothing); record rests on FAA registry only",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "21883": {
+  "url": null,
+  "serial": "A1-640",
+  "variant_site": "Bell 47G-3B-1 Sioux",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only (aviationmuseum.eu) lists A1-640",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21884": {
+  "url": null,
+  "serial": "N9-882",
+  "variant_site": "Bell UH-1B Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only (aviationmuseum.eu); Navy aircraft-histories page lists UH-1B/1C type only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21885": {
+  "url": null,
+  "serial": "66-16290",
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only (aviationmuseum.eu)",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21886": {
+  "url": null,
+  "serial": "XD653",
+  "variant_site": "Bristol 171 Sycamore (Mk 4 per secondary; RAN mark HR.51)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Variant: DB 'Mk 4' is the Bristol build mark; RAN designation for XD653 is HR.51 (Navy type page lists Sycamore HR50/51) - consider HR.51",
+   "Secondary lists code 849; DB description says displayed as 850 - code conflict",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21887": {
+  "url": null,
+  "serial": "XA220",
+  "variant_site": "Bristol 171 Sycamore HR.50",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only (aviationmuseum.eu), code 907 agrees",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21888": {
+  "url": null,
+  "serial": "A20-651",
+  "variant_site": "CAC CA-16 Wirraway III",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only; Navy Wirraway page cites the museum only as photo source, does not confirm a preserved airframe",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21889": {
+  "url": null,
+  "serial": "N14-077",
+  "variant_site": "CAC CA-30 / MB-326H",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only, code 868 agrees",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21890": {
+  "url": null,
+  "serial": "WZ935",
+  "variant_site": "DH.112 Sea Venom FAW.53",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB tail uses RN serial; RAN serial N4-935 is only in description - consider storing N4-935 (per EXTRA, RAN serials are Nxx-xxx) with WZ935 as alias",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21891": {
+  "url": null,
+  "serial": "WZ937",
+  "variant_site": "DH.112 Sea Venom FAW.53",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB tail uses RN serial; RAN serial N4-937 only in description",
+   "Secondary gives code M/747; DB description says Y-211 - code conflict",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21892": {
+  "url": "https://seapower.navy.gov.au/aircraft/de-havilland-sea-vampire-mk-t22-t34",
+  "serial": "XG766 (secondary)",
+  "variant_site": "DH.115 Sea Vampire T.22",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "SERIAL MISMATCH: aviationmuseum.eu lists the museum's Sea Vampire as XG766/808, DB has XG770. Navy type page names XG770 among the four 1959 imports but does not say which survives at Nowra - needs settling",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21893": {
+  "url": "https://seapower.navy.gov.au/history/units/douglas-a4g-skyhawk",
+  "serial": "N13-154906",
+  "variant_site": "Douglas A-4G Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Navy page confirms an A-4G on display, no serial",
+   "DB description says displayed airframe is ex-USN A-4B BuNo 142874 painted as 882 - if true the identity is NOT N13-154906; secondary lists code 885. Identity conflict; tail_number may be wrong",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21894": {
+  "url": "https://seapower.navy.gov.au/history/units/douglas-a4g-skyhawk",
+  "serial": "N13-154911",
+  "variant_site": "Douglas TA-4G Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Navy page confirms a TA-4G on display, no serial; secondary code 880",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "medium"
+ },
+ "21895": {
+  "url": null,
+  "serial": "N2-43",
+  "variant_site": "Douglas C-47A / Dakota III",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary lists Dakota III (= C-47A) code NW-800; consistent",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21896": {
+  "url": null,
+  "serial": "WJ109",
+  "variant_site": "Fairey Firefly AS.6",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary code K-238; no RAN Nxx serial applicable (RN serial retained)",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21897": {
+  "url": null,
+  "serial": "XA434",
+  "variant_site": "Fairey Gannet AS.1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only, code 846/M agrees",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21898": {
+  "url": null,
+  "serial": "XG888",
+  "variant_site": "Fairey Gannet T.5",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21899": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum or by aviationmuseum.eu collection list - possible bad seed or a cockpit section in store; verify",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21900": {
+  "url": null,
+  "serial": "A77-878",
+  "variant_site": "Gloster Meteor F.8",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "Secondary lists it without status; DB in_storage unverified",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21901": {
+  "url": null,
+  "serial": "N11-605",
+  "variant_site": "GAF Jindivik Mk 3B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21902": {
+  "url": null,
+  "serial": "N11-609",
+  "variant_site": "GAF Jindivik Mk 3B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only; DB construction_number 'FR6' unverified",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21903": {
+  "url": null,
+  "serial": "151646",
+  "variant_site": "Grumman S-2E Tracker (front fuselage)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary confirms front fuselage only; no RAN N12 serial (BuNo only) - fine",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21904": {
+  "url": null,
+  "serial": "N12-153582",
+  "variant_site": "Grumman S-2G Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only, code 859 agrees",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21905": {
+  "url": null,
+  "serial": "N12-153580",
+  "variant_site": "Grumman S-2G Tracker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21906": {
+  "url": null,
+  "serial": "280",
+  "variant_site": "Hawker Hunter FGA.74B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only; non-naval airframe, verify actually at FAAM",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21907": {
+  "url": null,
+  "serial": "VH-FMM",
+  "variant_site": "Millicer Airtourer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21908": {
+  "url": "https://seapower.navy.gov.au/node/796",
+  "serial": null,
+  "variant_site": "NHI MRH-90 Taipan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Navy aircraft-histories lists type only; A40-010 not confirmed anywhere; not in aviationmuseum.eu list",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21909": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by any source checked; an MH-60R (BuNo 166402) is an in-service RAN type (N48-xxx) - likely bad seed or a training airframe; verify",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21910": {
+  "url": null,
+  "serial": "N24-001",
+  "variant_site": "Sikorsky S-70B-2 Seahawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Navy aircraft-histories lists type only; not in aviationmuseum.eu list (list may predate 2016 retirement)",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21911": {
+  "url": null,
+  "serial": "N22-015",
+  "variant_site": "Aerospatiale AS350B Squirrel",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Not in aviationmuseum.eu list; Navy lists type only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21912": {
+  "url": null,
+  "serial": "A23-028",
+  "variant_site": "Pilatus PC-9/A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Not in aviationmuseum.eu list; unverified",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21913": {
+  "url": null,
+  "serial": "N5182 (marking)",
+  "variant_site": "Sopwith Pup replica",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary marks it replica, consistent with DB description",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "medium"
+ },
+ "21914": {
+  "url": null,
+  "serial": "JN200",
+  "variant_site": "Supermarine Sea Otter I",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21915": {
+  "url": "https://seapower.navy.gov.au/aircraft/westland-dragonfly-hr3",
+  "serial": "WG725",
+  "variant_site": "Westland Dragonfly HR.3",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "STATUS MISMATCH (probable): Navy Dragonfly page matched a search for 'on display at the Fleet Air Arm Museum' (page itself would not load), DB says under_restoration",
+   "Serial from helis.com WG725 RAN record",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21916": {
+  "url": "https://seapower.navy.gov.au/aircraft/westland-scout-ah-1",
+  "serial": "N8-101 / WS101 (civil VH-NVY per secondary)",
+  "variant_site": "Westland Scout AH.1",
+  "status": "on_display",
+  "f": "This Scout, coded 841 and later 891, is displayed at the Nowra museum.",
+  "issues": [
+   "Navy page confirms Scout 841 (891) on display; secondary also gives civil reg VH-NVY - consider adding as alias",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "medium"
+ },
+ "21917": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by any source checked (cockpit/remains); possibly in store - verify",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21918": {
+  "url": null,
+  "serial": "N16-118",
+  "variant_site": "Westland Sea King Mk 50A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary lists N16-118/07, agrees",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21919": {
+  "url": null,
+  "serial": "N7-221 (secondary)",
+  "variant_site": "Westland Wessex HAS.31B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "SERIAL MISMATCH: aviationmuseum.eu lists Wessex HAS.31B N7-221; DB has N7-226",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21920": {
+  "url": "https://seapower.navy.gov.au/history/units/bae-kalkara-unmanned-aerial-target",
+  "serial": "N28-5 (secondary)",
+  "variant_site": "BAE MQM-107E Kalkara",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Navy page confirms a Kalkara on display, no serial; Navy serial range is N28-001..N28-021 so DB 'N28-5' should be normalised to N28-005",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "medium"
+ },
+ "21921": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Hargrave 1894 box kite (reproduction)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary lists two Hargrave items ('1894 glider' and 'glider'); only one in DB",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ },
+ "21922": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Skycraft Scout",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Secondary only",
+   "Museum's own site (navy.gov.au / seapower.navy.gov.au) publishes no per-airframe collection list and www.navy.gov.au was unreachable; display hall vs storage/restoration hangar could not be verified"
+  ],
+  "confidence": "low"
+ }
+}

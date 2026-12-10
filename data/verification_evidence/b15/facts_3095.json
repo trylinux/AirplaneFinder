@@ -1,0 +1,150 @@
+{
+ "23516": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=nayttelyt",
+  "serial": null,
+  "variant_site": "Antonov An-2",
+  "status": "on_display",
+  "f": "A Soviet-designed An-2 utility biplane that the museum now counts among its permanent exhibition items; the site gives no registration for it.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage/disassembled; museum lists An-2 in its permanent exhibition)",
+   "serial RA-70623 not given by museum; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "23517": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=15",
+  "serial": "GN-103",
+  "variant_site": "Folland Gnat",
+  "status": "on_display",
+  "f": "Ex-Finnish Air Force Gnat light fighter GN-103, one of two Gnats in the permanent exhibition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23518": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=15",
+  "serial": "GN-106",
+  "variant_site": "Folland Gnat",
+  "status": "on_display",
+  "f": "Ex-Finnish Air Force Gnat GN-106, the second of the museum's two Gnats.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23519": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=18",
+  "serial": "FM-42",
+  "variant_site": "Fouga CM 170 Magister",
+  "status": "on_display",
+  "f": "Finnish Air Force Magister jet trainer FM-42, shown in the permanent exhibition in a partly dismantled state.",
+  "issues": [
+   "minor: secondary source (Oxford Aviation Group 2018 visit report) gives Valmet-built CM.170R"
+  ],
+  "confidence": "high"
+ },
+ "23520": {
+  "url": null,
+  "serial": "FM-50",
+  "variant_site": "Fouga CM 170 Magister",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: FM-50 appears only in an older, commented-out version of the exhibition list; current list has FM-42 only",
+   "Oxford Aviation Group 2018 visit report saw FM-50 outside, so it may have left since or be stored"
+  ],
+  "confidence": "medium"
+ },
+ "23521": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=11",
+  "serial": "MG-127",
+  "variant_site": "MiG-21bis",
+  "status": "on_display",
+  "f": "Genuine MiG-21bis MG-127 from the Finnish Air Force, part of the permanent exhibition.",
+  "issues": [
+   "note: museum also shows MiG-21F-13 MG-77 painted with a fake MG-127 (see 23522); not a duplicate"
+  ],
+  "confidence": "high"
+ },
+ "23522": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=17",
+  "serial": "MG-77",
+  "variant_site": "MiG-21F (F-13)",
+  "status": "on_display",
+  "f": "Early-model Finnish MiG-21F MG-77, which the museum flags as wearing a false MG-127 marking.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23523": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=21",
+  "serial": "MK-106",
+  "variant_site": "MiG-21UM (list says 'MiG 21 UTI')",
+  "status": "on_display",
+  "f": "Two-seat MiG-21 trainer MK-106 from the Finnish Air Force, displayed in the permanent exhibition.",
+  "issues": [
+   "minor: museum gallery title typos the code as MG-106; exhibition list gives MK-106 and calls it 'UTI'; gallery confirms UM"
+  ],
+  "confidence": "high"
+ },
+ "23524": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=19",
+  "serial": "HS-4",
+  "variant_site": "Mi-8",
+  "status": "on_display",
+  "f": "Finnish military Mi-8 helicopter HS-4 in the permanent exhibition.",
+  "issues": [
+   "variant T not stated by museum (Oxford Aviation Group 2018 report gives Mi-8T)"
+  ],
+  "confidence": "high"
+ },
+ "23525": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=2",
+  "serial": "OH-U323 / 1.D.453",
+  "variant_site": "Nieuport 17 replica (7/8 scale)",
+  "status": "on_display",
+  "f": "A seven-eighths scale Nieuport 17 replica, civil-registered OH-U323 and painted as 1.D.453, recalling the Nieuports that flew from Lappeenranta in 1918.",
+  "issues": [
+   "DB should note 7/8 scale"
+  ],
+  "confidence": "high"
+ },
+ "23526": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=12",
+  "serial": "DK-213",
+  "variant_site": "Saab 35 Draken (gallery: Saab J35)",
+  "status": "on_display",
+  "f": "Finnish Air Force Draken DK-213, part of the permanent exhibition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23527": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=13",
+  "serial": "SF-31",
+  "variant_site": "Saab 91 D Safir",
+  "status": "on_display",
+  "f": "Safir D trainer SF-31 of the Finnish Air Force, also carrying civil marks OH-SFB, in the permanent exhibition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23528": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed by museum by name (site list names display airframes only; may fall under its unnamed 'wreck finds')",
+   "Oxford Aviation Group 2018 report saw an unmarked I-15bis (Kiantajärvi) in hangar 1, so it may be displayed, not stored"
+  ],
+  "confidence": "low"
+ },
+ "23529": {
+  "url": "https://www.karjalanilmailumuseo.fi/index.php?sivu=galleriat&alasivu=kansiot&galleriaid=19",
+  "serial": null,
+  "variant_site": "Mi-4 (fuselage)",
+  "status": "on_display",
+  "f": "The fuselage of an ex-Finnish Mi-4 helicopter, listed in the permanent exhibition.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum lists 'Mi-4 (runko)' in permanent exhibition)",
+   "serial HR-2 not given by museum; Oxford Aviation Group 2018 report gives HR-2, unmarked, displayed outside"
+  ],
+  "confidence": "medium"
+ }
+}

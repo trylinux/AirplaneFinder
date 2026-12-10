@@ -1,0 +1,371 @@
+{
+ "30642": {
+  "url": "https://fio.es/2019/03/27/havilland-dh-60-moth-192/",
+  "serial": "EC-KCY (c/n 627; ex G-EBXU)",
+  "variant_site": "de Havilland DH-60X Moth",
+  "status": "under_restoration",
+  "f": "Built in 1928 as c/n 627 and first registered G-EBXU to an aerial-survey company, it photographed the Amazon on floats until it was seized and crashed in Brazil in 1930. Its remains were restored in England over six years, flying again in October 1998 with a Gipsy II engine, and it now carries the Spanish registration EC-KCY.",
+  "issues": [
+   "mismatch vs DB: serial (current registration EC-KCY; G-EBXU is the original UK registration)",
+   "mismatch vs DB: variant (site: DH-60X)",
+   "mismatch vs DB: status (site category and collection grid: En Restauración; DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "30643": {
+  "url": "https://fio.es/2019/03/27/polikarpov-po-2/",
+  "serial": "EC-LSV (c/n 80518; ex SP-AEP, SP-APB, F-AZPN)",
+  "variant_site": "Polikarpov Po-2 (CSS-13)",
+  "status": "on_display",
+  "f": "A Polish licence-built CSS-13 produced by WSK-Okęcie in 1956 and later re-engined while with the Central Aero Club of Poland. After restoration at Krosno it flew from Lille as F-AZPN before joining the foundation in 2011 as EC-LSV, and it is flown in the monthly displays.",
+  "issues": [
+   "mismatch vs DB: serial (tail empty; site gives EC-LSV, c/n 80518)",
+   "mismatch vs DB: variant (site: CSS-13)",
+   "DB description says built by PZL-Mielec; site says WSK-Okęcie"
+  ],
+  "confidence": "high"
+ },
+ "30644": {
+  "url": "https://fio.es/2019/03/27/consolidated-fleet-2-1928-2/",
+  "serial": "EC-EYD",
+  "variant_site": "Consolidated Fleet 2 (re-engined Kinner B-5)",
+  "status": "on_display",
+  "f": "Imported from Argentina and re-engined with a 125 hp Kinner B-5, this Fleet 2 has flown at Cuatro Vientos since summer 1990 and is the oldest member of the foundation's flying fleet by date of introduction.",
+  "issues": [
+   "mismatch vs DB: status (site category: En Vuelo; collection grid: En Vuelo; DB under_restoration)"
+  ],
+  "confidence": "high"
+ },
+ "30645": {
+  "url": "https://fio.es/2019/03/27/comper-c-l-a-7-swift/",
+  "serial": "EC-HAM (c/n S.32/5; ex G-ABUU; painted as EC-AAT)",
+  "variant_site": "Comper C.L.A.7 Swift",
+  "status": "on_display",
+  "f": "Built at Hooton Park in 1932 as c/n S.32/5 and registered G-ABUU, it served as Comper's demonstrator on a European tour and was flown by Fernando Rein Loring while he prepared for his 1933 Madrid-Manila raid. It now flies as EC-HAM but wears the markings of Loring's own Swift, EC-AAT.",
+  "issues": [
+   "mismatch vs DB: serial (actual registration EC-HAM; EC-AAT is a paint scheme of a different airframe that was sold in Hong Kong)",
+   "DB description wrong: this airframe is not the one Loring flew to Manila; it was the factory demonstrator he trained on",
+   "replica not noted: markings represent EC-AAT"
+  ],
+  "confidence": "high"
+ },
+ "30646": {
+  "url": "https://fio.es/2019/03/27/consolidated-fleet-10-1930/",
+  "serial": "EC-KHC (c/n 115; ex Argentine R-92, LV-KHC)",
+  "variant_site": "Consolidated Fleet 10",
+  "status": "under_restoration",
+  "f": "Fleet 10 c/n 115 served in Argentina as R-92 and later LV-KHC before being brought to Spain, where it was registered EC-KHC and added to the foundation's collection.",
+  "issues": [
+   "mismatch vs DB: serial (DB LV-ZCM; site LV-KHC then EC-KHC)",
+   "mismatch vs DB: status (site category and collection grid: En Restauración)",
+   "DB says on loan; site says acquired into the FIO collection"
+  ],
+  "confidence": "medium"
+ },
+ "30647": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Fairchild 24 on fio.es collection pages (could be a loan or bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "30648": {
+  "url": "https://fio.es/2019/03/27/focke-wulf-44-stieglitz/",
+  "serial": "EC-JSE (FMA c/n 143; ex LV-YZP)",
+  "variant_site": "Focke-Wulf Fw 44 Stieglitz (FMA Argentina licence-built)",
+  "status": "under_restoration",
+  "f": "One of the Fw 44s licence-built by the Fábrica Militar de Aviones in Córdoba, Argentina (c/n 143), it flew there as LV-YZP. It was bought and shipped to Spain in 2002, re-registered EC-JSE and incorporated into the foundation's collection.",
+  "issues": [
+   "mismatch vs DB: serial (current registration EC-JSE; LV-YZP is former)",
+   "mismatch vs DB: status (site category and collection grid: En Restauración); note a Nov 2024 FIO blog post said the Stieglitz was ready to fly",
+   "DB says on loan; site says acquired by FIO",
+   "variant: FMA (Argentine) licence-built not noted in DB"
+  ],
+  "confidence": "medium"
+ },
+ "30649": {
+  "url": "https://fio.es/2019/03/27/britishswallow/",
+  "serial": "G-AEVZ",
+  "variant_site": "British Aircraft Swallow 2 (Cirrus engine)",
+  "status": "on_display",
+  "f": "A 1937 Cirrus-powered B.A. Swallow 2, one of three said to remain active, it arrived in Madrid by road in July 2001 and has flown in the monthly displays since early 2002 while keeping its British registration; locals nickname it 'El Gálvez'.",
+  "issues": [
+   "site status: En Mantenimiento (temporary maintenance) - mapped to on_display",
+   "site page title says 'British Klemm Swallow' but the FIO airframe described is a B.A. Swallow 2"
+  ],
+  "confidence": "medium"
+ },
+ "30650": {
+  "url": "https://fio.es/2025/04/10/1934-british-eagle-2/",
+  "serial": "EC-KVR (c/n 138; ex G-AFAX, VH-ACN)",
+  "variant_site": "British Aircraft Eagle 2 (fixed undercarriage)",
+  "status": "under_restoration",
+  "f": "Built in 1937 as c/n 138, the only Eagle ordered with a fixed undercarriage, it was registered G-AFAX and later flown to Australia, where it became VH-ACN. After a five-year restoration in Britain it flew again in September 1992 and was later bought by the foundation with Getafe council support as a tribute to Pombo's Eagle 'Santander'; it is now EC-KVR.",
+  "issues": [
+   "mismatch vs DB: serial (current registration EC-KVR; G-AFAX is former)",
+   "mismatch vs DB: status (site category: En Restauración)"
+  ],
+  "confidence": "high"
+ },
+ "30651": {
+  "url": "https://fio.es/2019/03/27/bucker-jungman-ett/",
+  "serial": "EC-ETT",
+  "variant_site": "Bücker Bü 131 Jungmann (CASA 1.131, Tigre engine per spec block)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic; registration taken from page title/URL only",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30652": {
+  "url": "https://fio.es/2019/03/27/bucker-jungman-ero/",
+  "serial": "EC-ERO",
+  "variant_site": "Bücker Bü 131 Jungmann (CASA 1.131, Tigre engine per spec block)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic; registration taken from page title/URL only",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30653": {
+  "url": "https://fio.es/2019/03/27/bucker-jungman-erp/",
+  "serial": "EC-ERP",
+  "variant_site": "Bücker Bü 131 Jungmann (CASA 1.131, Tigre engine per spec block)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic; registration taken from page title/URL only",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30654": {
+  "url": "https://fio.es/2019/03/27/bucker-131-jungmann-ec-dav/",
+  "serial": "EC-DAV",
+  "variant_site": "Bücker Bü 131 Jungmann",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial (DB EC-DAO; site EC-DAV - DB value likely a typo, and EC-DAO is also attached to the Falcon record's source)",
+   "site page type-generic; category En Restauración"
+  ],
+  "confidence": "medium"
+ },
+ "30655": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no EC-LOM on fio.es (DB itself says not FIO-owned); site does list a Jungmann 'MCP' not in DB - possible relation unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "30656": {
+  "url": "https://fio.es/2019/03/27/jungmeister/",
+  "serial": "EC-ALP",
+  "variant_site": "Bücker Bü 133 Jungmeister (Siemens radial)",
+  "status": "on_display",
+  "f": "This is the Jungmeister José Luis Aresti used for his 1950s-60s airshow aerobatics. It later passed to the Aresti club and then the foundation, whose own workshop restored it with a Siemens engine; it flew again on 30 November 1992.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "30657": {
+  "url": "https://fio.es/2019/03/27/dragon/",
+  "serial": null,
+  "variant_site": "de Havilland DH.89 Dragon Rapide",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic and gives no registration for the FIO airframe; EC-AAY appears only as a historic Iberia aircraft - DB tail unverified",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30658": {
+  "url": "https://fio.es/2019/03/27/falcon/",
+  "serial": "EC-ACB",
+  "variant_site": "Miles M.3C Falcon Six",
+  "status": "on_display",
+  "f": "The sole M.3C Falcon Six ever built and the only surviving Falcon Six, it is also described as the only airworthy survivor of the aircraft that saw action in the Spanish Civil War. It is registered EC-ACB.",
+  "issues": [
+   "mismatch vs DB: serial (tail empty; site gives EC-ACB)",
+   "mismatch vs DB: variant (site: M3.C)"
+  ],
+  "confidence": "high"
+ },
+ "30659": {
+  "url": "https://fio.es/2019/03/27/mosca/",
+  "serial": null,
+  "variant_site": "Polikarpov I-16 Mosca/Rata",
+  "status": "on_display",
+  "f": "Built in 1937 and abandoned in Karelia around 1942, it was found in 1992 and rebuilt in Novosibirsk, flying again in November 1997. It went to New Zealand and was then bought by the foundation with Getafe council funds, reaching Cuatro Vientos in September 2005, where it was painted as José María Bravo's '249' with the 'Seis Doble' tail marking.",
+  "issues": [
+   "site gives no registration; painted code 249"
+  ],
+  "confidence": "high"
+ },
+ "30660": {
+  "url": "https://fio.es/2019/03/27/piper-l-4/",
+  "serial": "EC-AJY (c/n 12965; USAAF 44-80669)",
+  "variant_site": "Piper L-4 Grasshopper",
+  "status": "on_display",
+  "f": "Built in 1944 as c/n 12965 with USAAF serial 44-80669, it served with the 71st Field Artillery Battalion of the 5th Armored Division and was Swiss-registered after the war. In Spain it became EC-AJY and towed advertising for TAVISA, and it has since been restored to its original military colours.",
+  "issues": [
+   "mismatch vs DB: variant (site: military L-4, not civil J-3)"
+  ],
+  "confidence": "high"
+ },
+ "30661": {
+  "url": "https://fio.es/2019/03/27/twinbeech/",
+  "serial": "EC-ASJ (c/n 4191, rebuilt AF-752; USAF 52-10822; ex N9962Z)",
+  "variant_site": "Beechcraft C-45H (built as AT-7 Navigator)",
+  "status": "on_display",
+  "f": "Built in 1942 as an AT-7 Navigator (c/n 4191) and remanufactured in 1954 as a C-45H with new c/n AF-752 and serial 52-10822, it was sold civil as N9962Z and later flew as EC-ASJ with Spantax. The foundation acquired it in May 1990 and its own workshop carried out a ten-year rebuild, after which it was painted in Spantax colours.",
+  "issues": [
+   "mismatch vs DB: variant (site: C-45H ex AT-7)"
+  ],
+  "confidence": "high"
+ },
+ "30662": {
+  "url": "https://fio.es/2019/03/27/schulgleiter/",
+  "serial": null,
+  "variant_site": "Schulgleiter SG-38",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic (category 'otros', no status); AISA PE 38 attribution not confirmed by site; 'D-7055' mentioned in a flight-report passage, not clearly the FIO glider"
+  ],
+  "confidence": "low"
+ },
+ "30663": {
+  "url": "https://fio.es/2019/03/27/north-american-t-6-texan-dum-1938-2/",
+  "serial": "EC-DUM (Spanish AF 793-25)",
+  "variant_site": "North American T-6 Texan",
+  "status": "under_restoration",
+  "f": "Acquired with its twin EC-DUN in the late 1980s, this T-6 (military number 793-25) suffered an engine failure over Quijorna in 2007 and has been under restoration since; a November 2024 FIO update reported it back on its undercarriage with the engine installed.",
+  "issues": [
+   "mismatch vs DB: status (site: in restoration since 2007; DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "30664": {
+  "url": "https://fio.es/2019/03/27/north-american-t-6-texan-dun-1938/",
+  "serial": "EC-DUN (Spanish AF 793-19)",
+  "variant_site": "North American T-6 Texan",
+  "status": "on_display",
+  "f": "Military number 793-19, this T-6 has flown in the foundation's displays almost continuously since 1987, first alongside EC-DUM and later alone, often in the 'Eco' formation with the I-16, Mentor and Twin Beech.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "30665": {
+  "url": "https://fio.es/2019/03/27/stinson-108-voyager-btk/",
+  "serial": "EC-BTK (c/n 4226; ex N6226M)",
+  "variant_site": "Stinson 108 Voyager",
+  "status": "on_display",
+  "f": "Stinson 108 c/n 4226, formerly N6226M in the USA, has been fully restored and is in flying condition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "30666": {
+  "url": "https://fio.es/2019/03/27/stinson-108-voyager-ady/",
+  "serial": "EC-ADY (c/n 4344)",
+  "variant_site": "Stinson 108 Voyager",
+  "status": "in_storage",
+  "f": "Stinson 108 c/n 4344 arrived at Santander new from the factory in 1950; after acquisition by the foundation it has been kept in storage awaiting restoration to flight.",
+  "issues": [
+   "mismatch vs DB: status (site: stored awaiting restoration, category En Restauración; DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "30667": {
+  "url": "https://fio.es/2019/03/27/de-havilland-dhc-1-chipmunk/",
+  "serial": null,
+  "variant_site": "de Havilland Canada DHC-1 Chipmunk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page is type-generic; the only registration it mentions (EC-BOI) is a privately owned Chipmunk, not stated as FIO's; DB identity RCAF-013 unverified",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30668": {
+  "url": "https://fio.es/2019/03/27/beechcraft-t-34a-mentor/",
+  "serial": "E.17-20 (Spanish AF serial; civil reg not given)",
+  "variant_site": "Beechcraft T-34A Mentor",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - site says EC-GXQ is ex E.17-24 flying in Catalonia (not FIO); FIO's Mentor is ex E.17-20, civil registration not given",
+   "site category: En Vuelo"
+  ],
+  "confidence": "medium"
+ },
+ "30669": {
+  "url": "https://fio.es/2019/03/27/jodel-d-119-s-compostela-1950-2/",
+  "serial": "c/n E-121 (registration not given)",
+  "variant_site": "Jodel D.119S Compostela (Aero Difusión)",
+  "status": "on_display",
+  "f": "An Aero Difusión-built D.119 Compostela, c/n E-121, previously operated by Aerofoto and the Real Aero Club de Asturias before joining the foundation.",
+  "issues": [
+   "site gives c/n E-121 but no registration; EC-BSS unverified",
+   "variant: site D.119S"
+  ],
+  "confidence": "medium"
+ },
+ "30670": {
+  "url": "https://fio.es/2019/07/04/la-garrapata-de-la-fio/",
+  "serial": "EC-DDN (c/n 196; Spanish AF E.9-196)",
+  "variant_site": "AISA I-115 Garrapata",
+  "status": "under_restoration",
+  "f": "Delivered to the Spanish Air Force in May 1961 as E.9-196 (c/n 196), it served at many units until a 1976 accident at Morón led to its retirement. Registered EC-DDN in 1979 and flown in a blue 'Pitufina' scheme, it was later bought by an FIO member and restored in traditional Air Force colours.",
+  "issues": [
+   "mismatch vs DB: status (site category: En Restauración; a 2019 article described it as airworthy)"
+  ],
+  "confidence": "medium"
+ },
+ "30671": {
+  "url": "https://fio.es/2019/03/27/aisa-i-11b-bkh/",
+  "serial": "EC-BKH (c/n 23)",
+  "variant_site": "AISA I-11B Peque",
+  "status": "under_restoration",
+  "f": "I-11B c/n 23 passed to the Real Aero Club de España in 1969 and later flew in Seville and Santiago de Compostela before joining the foundation; it has been awaiting repair since an off-field landing in 2011.",
+  "issues": [
+   "mismatch vs DB: serial (DB EC-BKM not on site; matched to EC-BKH, the only unassigned I-11B listed - likely typo)",
+   "mismatch vs DB: status (site: awaiting repair, category En Restauración)"
+  ],
+  "confidence": "medium"
+ },
+ "30672": {
+  "url": "https://fio.es/2019/03/27/aisa-i-11b-bkf/",
+  "serial": "EC-BKF (c/n 20; Spanish AF L.8C-14)",
+  "variant_site": "AISA I-11B Peque",
+  "status": "in_storage",
+  "f": "I-11B c/n 20, military number L.8C-14, went to the Real Aero Club de España in November 1967 and joined the foundation in 1994. It is currently disassembled and stored pending restoration to flight.",
+  "issues": [
+   "mismatch vs DB: status (site: disassembled and stored awaiting restoration, category En Restauración; DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "30673": {
+  "url": "https://fio.es/2019/03/27/dornier-do-27-casa-c-127-c-127/",
+  "serial": "EC-CFN (c/n 129; Spanish AF U.9-60)",
+  "variant_site": "Dornier Do 27 (ex-Luftwaffe, German-built 1957)",
+  "status": "on_display",
+  "f": "Built in Germany in 1957 as c/n 129, it served with West German military units before coming to Spain with a batch of ex-Luftwaffe aircraft, where it was assigned to the civil aviation authority as EC-CFN with military number U.9-60. It is fitted with a glider-towing hook and tows the foundation's Slingsby glider in displays.",
+  "issues": [
+   "mismatch vs DB: manufacturer/variant - site says German-built ex-Luftwaffe batch, not CASA licence-built as DB states"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "1856": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/c-46-china-doll/",
+  "serial": "N53594 (USAAF 44-78663, Curtiss c/n 22486)",
+  "variant_site": "Curtiss C-46F Commando",
+  "status": "on_display",
+  "f": "Accepted by the USAAF in July 1945 and later flown commercially by Meteor Air Transport before ending up as a forestry sprayer. The CAF bought it in 1978; after a spell with the East Texas Wing as 'Humpty Dumpty' it came to the SoCal Wing in 1981, and its 'China Doll' nose art was the last painted by Tony Starcer.",
+  "issues": [
+   "DB construction_number empty: museum gives Curtiss c/n 22486 and USAAF serial 44-78663",
+   "airworthy CAF aircraft; it regularly leaves Camarillo for airshows"
+  ],
+  "confidence": "high"
+ },
+ "1857": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/north-american-pbj/",
+  "serial": "BuNo 35857",
+  "variant_site": "North American PBJ-1J Mitchell (B-25J)",
+  "status": "on_display",
+  "f": "Delivered to the US Navy in March 1945, it went through a long string of civil owners and was derelict in Florida in the 1970s. It came to the CAF in 1988, arrived at Camarillo in 1993 and, after a long restoration, flies in Marine Corps 'Semper Fi' markings and carries ride passengers.",
+  "issues": [
+   "museum gives only BuNo 35857, no civil registration",
+   "airworthy; in the wing's ride program, so it is away for flights and airshows at times"
+  ],
+  "confidence": "high"
+ },
+ "1858": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/fairchild-pt-19a/",
+  "serial": "N641BP",
+  "variant_site": "Fairchild PT-19A Cornell",
+  "status": "on_display",
+  "f": "An open-cockpit primary trainer flown in the wing's ride program. The CAF national unit page says it is privately owned by Capt. Charles Plumb, USN (Ret.), rather than by the CAF.",
+  "issues": [
+   "privately owned (Charles Plumb) per commemorativeairforce.org/units/14, operated by the wing; treat as on loan",
+   "airworthy; ride-program aircraft"
+  ],
+  "confidence": "high"
+ },
+ "1859": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/gruman-f6f-hellcat/",
+  "serial": "N1078Z",
+  "variant_site": "Grumman F6F-5 Hellcat (composite; FAA type \"S & S Special Grumman F6F\")",
+  "status": "on_display",
+  "f": "A rebuilt composite found derelict at Fergus Falls, Minnesota in 1961, built mainly on an F6F-3 fuselage with many F6F-5 parts and no surviving data plate or Navy serial. After a 12-year restoration at Classic Aero it flies in the markings of Cdr David McCampbell's 'Minsi III'.",
+  "issues": [
+   "variant: museum calls it F6F-5 but explains it is an F6F-3 fuselage with -5 parts, registered by FAA as 'S & S Special'; no BuNo known",
+   "site inconsistency: index says McCampbell's VF-19, detail page says VF-15 (VF-15 is historically correct)",
+   "CAF national site names it 'Minsi III'; DB aircraft_name empty"
+  ],
+  "confidence": "high"
+ },
+ "1860": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/gruman-f8f-2-bearcat/",
+  "serial": "BuNo 122674 / N7825C",
+  "variant_site": "Grumman F8F-2 Bearcat",
+  "status": "under_restoration",
+  "f": "A postwar F8F-2 carrier fighter, BuNo 122674, civil-registered N7825C. The wing reports it is being restored with the aim of returning it to flight.",
+  "issues": [
+   "mismatch vs DB status: museum says under restoration, DB on_display",
+   "DB tail_number holds BuNo; civil registration N7825C not in DB"
+  ],
+  "confidence": "high"
+ },
+ "1861": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/mitsubishi-a6m3-zero/",
+  "serial": "N712Z",
+  "variant_site": "Mitsubishi A6M3 Model 22 Zero",
+  "status": "on_display",
+  "f": "Served with the Imperial Japanese Navy's 3rd Air Group and was recovered from Babo, New Guinea in 1991. Rebuilt partly in Russia from several A6M3s and finished in the US, it was shown at the Santa Monica Museum of Flying from 1998 and now flies with a Pratt & Whitney R-1830 in place of the Sakae.",
+  "issues": [
+   "DB tail_number empty: registration N712Z from CAF national site (commemorativeairforce.org/aircraft/36); museum's own page gives no serial",
+   "composite restoration using parts of several A6M3s; non-original P&W R-1830 engine"
+  ],
+  "confidence": "high"
+ },
+ "1862": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/supermarine-spitfire-mk-xiv/",
+  "serial": "NH749 (US reg N749DP, ex G-MXIV)",
+  "variant_site": "Supermarine Spitfire FR Mk.XIVe",
+  "status": "on_display",
+  "f": "Built in 1944-45 and shipped to India just before the war ended, it was never used by the RAF and passed to the Indian Air Force in 1947. Recovered from Patna to England in 1978 and restored, it flew with David Price's Museum of Flying in Santa Monica before the CAF bought it in 2005.",
+  "issues": [
+   "variant: museum specifies FR Mk.XIVe (low-back), DB just Mk.XIV",
+   "current US registration N749DP per CAF national site, not in DB",
+   "site gives conflicting restoration/first-flight years (1983 vs 1978 recovery)"
+  ],
+  "confidence": "high"
+ },
+ "1863": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/north-american-snj-5-texan/",
+  "serial": "N89014 (BuNo 84865, ex 42-84895, c/n 88-16676)",
+  "variant_site": "North American SNJ-5 Texan \"290\"",
+  "status": "on_display",
+  "f": "Ordered for the USAAF as 42-84895 but delivered to the Navy as BuNo 84865 in 1943, then served with the JMSDF from 1957. Brought back from Japan in 1977, registered N89014 and acquired by the CAF in 1984; it flies rides painted as BTU-3 trainer 'SB290'.",
+  "issues": [
+   "DB aircraft_name empty: museum calls it '290'",
+   "DB construction_number empty: museum gives c/n 88-16676"
+  ],
+  "confidence": "high"
+ },
+ "1864": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/north-american-snj-4-texan/",
+  "serial": "N6411D",
+  "variant_site": "North American SNJ-4 Texan \"BlueBird\"",
+  "status": "on_display",
+  "f": "Delivered to the Navy in September 1942 and used by a Corpus Christi training squadron, later reportedly going to the Royal Saudi Air Force. The CAF obtained it in 1982 and the SoCal wing spent six years rebuilding it from parts delivered by truck; it now flies rides.",
+  "issues": [
+   "site gives conflicting identity data: BuNo 10148 / c/n 88-9830 / 'N75964 #44' on one page vs c/n 88-10117 on the same page; serial N6411D is consistent",
+   "DB construction_number empty"
+  ],
+  "confidence": "medium"
+ },
+ "1865": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/fairchild-f-24r/",
+  "serial": null,
+  "variant_site": "Fairchild F-24R Forwarder (UC-61)",
+  "status": "on_display",
+  "f": "Restored by the wing's volunteers and first flown again on 18 August 2016.",
+  "issues": [
+   "no serial or registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "1866": {
+  "url": "https://www.cafsocal.com/our-aircrafts/our-aircraft-and-history/erco-ercoupe/",
+  "serial": null,
+  "variant_site": "ERCO Ercoupe (listed as YO-55 on CAF national site)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic (Wikipedia text); no serial",
+   "CAF national unit page lists it as YO-55; ride form offers Ercoupe flights"
+  ],
+  "confidence": "medium"
+ },
+ "1867": {
+  "url": "https://www.cafsocal.com/our-aircrafts/",
+  "serial": null,
+  "variant_site": "North American/Ryan Navion (L-17 per CAF national site)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "listed on museum index but detail page not yet published ('Coming'); no serial",
+   "CAF national site calls it L-17 Navion; DB variant empty"
+  ],
+  "confidence": "medium"
+ },
+ "1868": {
+  "url": "https://www.cafsocal.com/our-aircrafts/",
+  "serial": null,
+  "variant_site": "Fieseler Fi 156D Storch",
+  "status": "under_restoration",
+  "f": "A rare D-model air-ambulance Storch, built to carry two stretchers and an attendant, acquired by the CAF in 2020 after appearing at Oshkosh in the 1970s. The wing is restoring it to fly, with sourcing parts for the Argus engine a major hurdle.",
+  "issues": [
+   "mismatch vs DB status: under restoration per CAF national site (commemorativeairforce.org/aircraft/38); DB on_display",
+   "variant: Fi 156D per CAF national site, DB variant empty",
+   "museum's own detail page not yet published ('Coming'); no serial"
+  ],
+  "confidence": "medium"
+ },
+ "1869": {
+  "url": "https://www.cafsocal.com/our-aircrafts/",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 108 Taifun",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "listed on museum index but no detail page ('Coming'); CAF national page also says info coming soon",
+   "no serial; could be a Nord 1000/1002 postwar build, unconfirmed",
+   "status unconfirmed: museum says 2 aircraft in restoration and 1 grounded static without naming which"
+  ],
+  "confidence": "low"
+ }
+}

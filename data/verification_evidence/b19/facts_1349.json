@@ -1,0 +1,125 @@
+{
+ "12264": {
+  "url": "http://www.avia-ryazan.ru/index.php/photo-museum/category/7-stoyanka.html",
+  "serial": "1883511 / bort 04 red (visible in museum gallery photos)",
+  "variant_site": "Tu-16R",
+  "status": "on_display",
+  "f": "Silver Tu-16 with glazed navigator's nose carrying c/n 1883511 on the forward fuselage and red bort 04, parked with heavy bombs on stands beside it. The museum's own text calls its Tu-16 a Tu-16R reconnaissance version.",
+  "issues": [
+   "mismatch vs DB: variant (museum text lists Tu-16R; DB has Tu-16P)",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12265": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Tu-16 (type named only once on museum aircraft list)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: museum's aircraft list names a single Tu-16; a second Tu-16 is not clearly identifiable on the site (one gallery photo shows another Tu-16 in the background)",
+   "possible duplicate of 12264",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "low"
+ },
+ "12266": {
+  "url": "http://www.avia-ryazan.ru/index.php/photo-museum/category/7-stoyanka.html",
+  "serial": "bort 4504 (visible in gallery photo); c/n not shown",
+  "variant_site": "Tu-22M4",
+  "status": "on_display",
+  "f": "Tu-22M development airframe wearing bort 4504, photographed nose-on in the museum park. The museum's aircraft list names it as a Tu-22M4.",
+  "issues": [
+   "c/n 2145345 not confirmed on museum site",
+   "museum's longer about text says Tu-22M3 instead of Tu-22M4 (internal inconsistency on site)",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12267": {
+  "url": "http://www.avia-ryazan.ru/index.php/about-museum.html",
+  "serial": null,
+  "variant_site": "Tu-22M2",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched by designation only; bort 42 / c/n 2723321 not shown on museum site",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12268": {
+  "url": "http://www.avia-ryazan.ru/index.php/photo-museum/category/7-stoyanka.html",
+  "serial": "bort 35 red (visible in gallery photo); c/n not shown",
+  "variant_site": "Tu-95K",
+  "status": "on_display",
+  "f": "Turboprop Tu-95K missile carrier with red bort 35, shown in the park with its contra-rotating propellers in close-up.",
+  "issues": [
+   "c/n 60802307 not confirmed on museum site",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "high"
+ },
+ "12269": {
+  "url": "http://www.avia-ryazan.ru/index.php/photo-museum/category/7-stoyanka.html",
+  "serial": null,
+  "variant_site": "Tu-22PD",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "matched by designation; bort 51 / c/n 3345035 not legible on museum site",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12270": {
+  "url": "http://www.avia-ryazan.ru/index.php/about-museum.html",
+  "serial": null,
+  "variant_site": "M-4 (М4)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists plain M-4, not M-4M; DB variant M unconfirmed",
+   "bort 60 / c/n 6302831 not shown on museum site",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12271": {
+  "url": "http://www.avia-ryazan.ru/index.php/photo-museum/category/7-stoyanka.html",
+  "serial": null,
+  "variant_site": "Kh-20M",
+  "status": "on_display",
+  "f": "Kh-20M cruise missile on a ground trolley beneath the Tu-95K, with a data placard in front.",
+  "issues": [
+   "mismatch vs DB: variant (placard in museum photo reads Kh-20M; DB variant null)",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "medium"
+ },
+ "12272": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Kh-22",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); site only counts 4 cruise missiles without naming them",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "low"
+ },
+ "12273": {
+  "url": null,
+  "serial": null,
+  "variant_site": "KSR-2",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); site only counts 4 cruise missiles without naming them",
+   "museum site banner says the museum is temporarily not accepting visitors"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "25811": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/ah-1j-sea-cobra",
+  "serial": "159210",
+  "variant_site": "Bell AH-1J Cobra",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location not stated on the aircraft page and no map point; museum's aircraft index places its helicopters in the Vietnam Experience, not aboard Yorktown"
+  ],
+  "confidence": "high"
+ },
+ "25812": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/uh-1m-iroquois-huey",
+  "serial": "66-15005",
+  "variant_site": "Bell UH-1M Iroquois \"Huey\"",
+  "status": "on_display",
+  "f": "Army UH-1M serial 66-15005, the Huey variant configured as a gunship. It is shown in the shore-side Vietnam Experience exhibit rather than aboard the carrier.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25813": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/uh-1-iroquois-huey",
+  "serial": "65-10132",
+  "variant_site": "Bell UH-1 Iroquois \"Huey\" (archive record: serial 65-10132; variant not stated)",
+  "status": "on_display",
+  "f": "Olive-drab Army Huey wearing serial 65-10132 and red-cross panels on its cargo doors in a medevac scheme. It has been at Patriots Point since 1993 on loan from the U.S. Army Center of Military History and sits in the Vietnam base camp exhibit.",
+  "issues": [
+   "public aircraft page is type-generic; serial confirmed on museum's artifacts-archives page (https://patriotspoint.org/artifacts-archives/uh-1-iroquois-huey); museum does not state the D sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "25814": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/uh-34d-seahorse",
+  "serial": "147171",
+  "variant_site": "Sikorsky UH-34D Seahorse",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "25815": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/ch-46e-sea-knight",
+  "serial": "154009",
+  "variant_site": "Boeing Vertol CH-46E Sea Knight",
+  "status": "on_display",
+  "f": "Sea Knight BuNo 154009 is on loan from the National Naval Aviation Museum in Pensacola.",
+  "issues": [
+   "no interactive-map point and no location stated (not listed among Yorktown flight- or hangar-deck aircraft)"
+  ],
+  "confidence": "high"
+ },
+ "25816": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: museum lists one EA-3B (146457, matched to 25817); 142240 absent from aircraft index, interactive map and archive page",
+   "possible duplicate of 25817 / bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "25817": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/ea-3b-skywarrior",
+  "serial": "146457",
+  "variant_site": "Douglas EA-3B Skywarrior",
+  "status": "on_display",
+  "f": "Gray-and-white EA-3B BuNo 146457 with a red-and-black tail scheme, on loan from the National Naval Aviation Museum since 2010. It is parked on the Yorktown flight deck.",
+  "issues": [
+   "location: flight deck (map point 5)"
+  ],
+  "confidence": "high"
+ },
+ "25818": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/4c-skyhawk",
+  "serial": "149623",
+  "variant_site": "Douglas A-4C Skyhawk",
+  "status": "under_restoration",
+  "f": "Skyhawk BuNo 149623, displayed on the Yorktown flight deck, which the museum says is currently being refurbished.",
+  "issues": [
+   "mismatch vs DB: status (museum says 'currently under refurbishment'; still on flight-deck map point 8)",
+   "mismatch vs DB: variant (museum A-4C, DB A-4L; already noted in DB as A-4C-block conversion)"
+  ],
+  "confidence": "high"
+ },
+ "25819": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/6e-intruder",
+  "serial": "152599",
+  "variant_site": "Grumman A-6E Intruder",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 6)"
+  ],
+  "confidence": "high"
+ },
+ "25820": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/f-14-tomcat",
+  "serial": "159025",
+  "variant_site": "Grumman F-14 Tomcat (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 9)"
+  ],
+  "confidence": "high"
+ },
+ "25821": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/e-1b-tracer",
+  "serial": "147225",
+  "variant_site": "Grumman E-1B Tracer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 3)"
+  ],
+  "confidence": "high"
+ },
+ "25822": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/s-2e-tracker",
+  "serial": "151657",
+  "variant_site": "Grumman S-2E Tracker",
+  "status": "on_display",
+  "f": "S-2E BuNo 151657 in VS-23 / CVSG-55 markings, on loan from the National Naval Aviation Museum since 1987. It sits on the Yorktown flight deck.",
+  "issues": [
+   "museum's public aircraft page prints BuNo 151627 (typo); museum's own artifacts-archives record (https://patriotspoint.org/artifacts-archives/s-2e-tracker) gives 151657, matching DB",
+   "location: flight deck (map point 7)"
+  ],
+  "confidence": "high"
+ },
+ "25823": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/s3-b-viking",
+  "serial": "159731",
+  "variant_site": "Lockheed S-3B Viking",
+  "status": "on_display",
+  "f": "Viking BuNo 159731 is on loan from the National Naval Aviation Museum and displayed on the flight deck.",
+  "issues": [
+   "location: flight deck (map point 12)"
+  ],
+  "confidence": "high"
+ },
+ "25824": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/f-4j-phantom-ii",
+  "serial": "153077",
+  "variant_site": "McDonnell F-4J Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 2)"
+  ],
+  "confidence": "high"
+ },
+ "25825": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/fa-18a-hornet",
+  "serial": "162435",
+  "variant_site": "McDonnell Douglas F/A-18A Hornet",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 13)"
+  ],
+  "confidence": "high"
+ },
+ "25826": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/sh-3g-sea-king",
+  "serial": "149932",
+  "variant_site": "Sikorsky SH-3G Sea King",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 4)"
+  ],
+  "confidence": "high"
+ },
+ "25827": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/7e-corsair-ii",
+  "serial": "159291",
+  "variant_site": "Vought A-7E Corsair II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 10)"
+  ],
+  "confidence": "high"
+ },
+ "25828": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/f-8k-crusader",
+  "serial": "146939",
+  "variant_site": "Vought F-8K Crusader (page title F-8; map label F-8K)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: flight deck (map point 11)"
+  ],
+  "confidence": "high"
+ },
+ "25829": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/sbd-dauntless",
+  "serial": "36173",
+  "variant_site": "Douglas SBD Dauntless (sub-variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (map point 24)"
+  ],
+  "confidence": "high"
+ },
+ "25830": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/ad-4n-skyraider",
+  "serial": "127007",
+  "variant_site": "Douglas AD-4N Skyraider",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (map point 20); AD-4N = pre-1962 name of A-1D, consistent"
+  ],
+  "confidence": "high"
+ },
+ "25831": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/f4f-wildcat",
+  "serial": "3956",
+  "variant_site": "Grumman F4F Wildcat (sub-variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck/bay (map point 23; page says USS Yorktown Hangar Bay)"
+  ],
+  "confidence": "high"
+ },
+ "25832": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/f6f-hellcat",
+  "serial": "79593",
+  "variant_site": "Grumman F6F Hellcat (sub-variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (map point 29)"
+  ],
+  "confidence": "high"
+ },
+ "25833": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/tf-9j-cougar",
+  "serial": "147385",
+  "variant_site": "Grumman TF-9J Cougar",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (map point 30)"
+  ],
+  "confidence": "high"
+ },
+ "25834": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/tbm-avenger",
+  "serial": null,
+  "variant_site": "Grumman TBM Avenger (sub-variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no BuNo; match by type only (single TBM in both lists); DB BuNo 69344 unverified against museum",
+   "location: hangar deck (map point 22)"
+  ],
+  "confidence": "medium"
+ },
+ "25835": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/b-25b-mitchell",
+  "serial": "41-29784",
+  "variant_site": "Public page: B-25B Mitchell; archive record: B-25D Mitchell",
+  "status": "on_display",
+  "f": "A B-25D, AAF serial 41-29784, that arrived in 1981 and is painted to represent a Doolittle Raid B-25B, including the 'Ruptured Duck' nose art with Donald Duck and crossed crutches. It is displayed in the Yorktown hangar deck.",
+  "issues": [
+   "replica not noted on public page: presented as B-25B, museum's own archive record (https://patriotspoint.org/artifacts-archives/b-25d-mitchell) identifies it as a B-25D",
+   "mismatch vs DB: serial (DB tail N2XD civil reg; museum gives AAF serial 41-29784 -- add as alias/serial)",
+   "location: hangar deck (map point 18)"
+  ],
+  "confidence": "high"
+ },
+ "25836": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/n2s-stearman",
+  "serial": "75-3130",
+  "variant_site": "Boeing N2S Stearman (sub-variant not stated)",
+  "status": "on_display",
+  "f": "Navy N2S trainer in a blue-fuselage, yellow-wing scheme, on loan from the National Naval Aviation Museum since 1987. It is displayed in the Yorktown hangar deck.",
+  "issues": [
+   "mismatch vs DB: serial -- museum gives '75-3130' (Boeing c/n format) vs DB c/n 75-7130 / BuNo 07526; unresolved, one digit differs, needs secondary check",
+   "location: hangar deck (map point 28)"
+  ],
+  "confidence": "medium"
+ },
+ "25837": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/fg-1d-corsair",
+  "serial": "88368",
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "location: hangar deck (map point 21)"
+  ],
+  "confidence": "high"
+ },
+ "25838": {
+  "url": "https://www.patriotspoint.org/things-to-do/aircraft/qh-50-dash",
+  "serial": null,
+  "variant_site": "Gyrodyne QH-50 DASH (variant not stated)",
+  "status": "on_display",
+  "f": "A QH-50 DASH drone helicopter exhibited aboard the destroyer USS Laffey, accessioned by the museum in 2023.",
+  "issues": [
+   "no serial published"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "23068": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "De Havilland DH 100 Vampire (J 28B)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23069": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "De Havilland DH 115 Vampire Trainer (J 28C)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23070": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Douglas AD-4W Skyraider",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)",
+   "mismatch vs DB: status - DB under_restoration, but museum list flags restoration projects explicitly (J 22, Ercoupe) and not the Skyraider"
+  ],
+  "confidence": "medium"
+ },
+ "23071": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "English Electric Canberra (Tp 52)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23072": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Gloster Meteor T7",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23073": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Hawker Hunter Mk50 (J 34)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23074": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Klemm Kl 35",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)",
+   "museum gives no sub-variant (DB Sk 15A)"
+  ],
+  "confidence": "medium"
+ },
+ "23075": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "North American Harvard II (Sk 16)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)",
+   "museum credits North American / Harvard II; DB has Noorduyn Sk 16A (c/n 14-772 is consistent with Noorduyn build) - minor manufacturer wording difference"
+  ],
+  "confidence": "medium"
+ },
+ "23076": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Hunting Percival Pembroke (Tp 83)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23077": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Saab J 29A Flygande Tunnan",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "medium"
+ },
+ "23078": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Saab J 32B Lansen",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)",
+   "museum lists a single Lansen (as J 32B); J 32E 32569 (built as J 32B) is also at Svedinos per airhistory.net, so the listed entry could refer to either; airhistory page for 32559 could not be read"
+  ],
+  "confidence": "medium"
+ },
+ "23079": {
+  "url": null,
+  "serial": "32569",
+  "variant_site": "Saab J32E Lansen (per airhistory.net)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum as a separate J 32E (site list is one line per type)",
+   "serial/presence settled via secondary source airhistory.net: 32569 J32E photographed at Svedinos 2019-08 and 2024-06"
+  ],
+  "confidence": "medium"
+ },
+ "23080": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Saab 35 Draken (prototyp)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "high"
+ },
+ "23081": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site list is per-type; forward-fuselage sections not enumerated)"
+  ],
+  "confidence": "low"
+ },
+ "23082": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": "35576",
+  "variant_site": "Saab J 35J Draken",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum lists J 35J (1969); airhistory.net shows 35576 at Svedinos as J35J (delivered as J35F-2 in 1969, to museum 2004). DB variant F should be J"
+  ],
+  "confidence": "high"
+ },
+ "23083": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site list is per-type; forward-fuselage sections not enumerated)"
+  ],
+  "confidence": "low"
+ },
+ "23084": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": "37326",
+  "variant_site": "Saab JA 37 Viggen",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial settled via secondary source airhistory.net: 37326 JA37 photographed at Svedinos 2024-06 (first JA 37 converted to Di standard)"
+  ],
+  "confidence": "high"
+ },
+ "23085": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site list is per-type; forward-fuselage sections not enumerated)"
+  ],
+  "confidence": "low"
+ },
+ "23086": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Saab 105 (prototyp)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)"
+  ],
+  "confidence": "high"
+ },
+ "23087": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": null,
+  "variant_site": "Scottish Aviation Bulldog (Sk 61)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (site gives type list only)",
+   "museum gives no sub-variant (DB Sk 61A)"
+  ],
+  "confidence": "medium"
+ },
+ "23088": {
+  "url": "https://www.svedinos.se/flygmuseum",
+  "serial": "03139",
+  "variant_site": "Agusta Bell 204B (Hkp 3); Hkp 3C per airhistory.net",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists one Hkp 3; airhistory.net shows 03139 as Hkp3C at Svedinos 2024-06 (consistent with DB)"
+  ],
+  "confidence": "medium"
+ },
+ "23089": {
+  "url": null,
+  "serial": "03189",
+  "variant_site": "Agusta Hkp3C (AB-204B) per airhistory.net",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum as a separate airframe (one Hkp 3 line)",
+   "mismatch vs DB: variant - airhistory.net (secondary) records 03189 as Hkp 3C (ex-Austrian 4D-BQ), DB says Hkp 3B",
+   "present at Svedinos 2024-06 per airhistory.net"
+  ],
+  "confidence": "medium"
+ },
+ "23090": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Hughes 269 / Hkp 5 anywhere on the aircraft list (could be stored, loaned, or bad seed record)"
+  ],
+  "confidence": "medium"
+ }
+}

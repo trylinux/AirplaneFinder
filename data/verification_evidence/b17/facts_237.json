@@ -1,0 +1,137 @@
+{
+ "7579": {
+  "url": "https://www.tinker.af.mil/News/Article-Display/Article/385853/tinker-air-park-on-target-with-addition/",
+  "serial": null,
+  "variant_site": "AGM-129 Advanced Cruise Missile",
+  "status": "on_display",
+  "f": "A pre-production Advanced Cruise Missile that had been used at Tinker for software lab work from 1994 and shown informally at an air show. After demilitarization at Hill AFB it was mounted on a pedestal in the air park in late 2010.",
+  "issues": [
+   "variant suffix 'A' not stated by Tinker article (only AGM-129)",
+   "main air park page not fetched (permission request timed out); verified via official Tinker article"
+  ],
+  "confidence": "medium"
+ },
+ "7577": {
+  "url": "https://www.tinker.af.mil/News/Article-Display/Article/846431/retired-admiral-helps-base-get-prowler-for-air-park/",
+  "serial": null,
+  "variant_site": "EA-6B Prowler",
+  "status": "on_display",
+  "f": "An ex-Whidbey Island Prowler obtained through a retired rear admiral's effort tied to the naval aviation centennial; it was stripped of engines and avionics, repainted with a USS Constellation name, and craned onto a pad between the C-47 and C-135.",
+  "issues": [
+   "serial/BuNo 158034 and code NE-500 not confirmed by Tinker articles",
+   "main air park page not fetched (permission request timed out)"
+  ],
+  "confidence": "medium"
+ },
+ "7571": {
+  "url": "https://www.tinker.af.mil/News/Article-Display/Article/845647/retirees-meet-swap-stories-about-buff-695/",
+  "serial": "695 (last three only)",
+  "variant_site": "B-52 (variant not stated)",
+  "status": "on_display",
+  "f": "B-52 tail 695, called 'Early Riser', flew Vietnam-era combat missions and was modified to carry a large conventional bomb load; former 461st Bomb Wing crew members gathered at the air park to recall flying it.",
+  "issues": [
+   "Tinker article gives only tail '695' and no variant; full serial 56-0695 and D variant consistent but not confirmed on official page",
+   "DB lacks aircraft_name 'Early Riser'",
+   "main air park page not fetched"
+  ],
+  "confidence": "medium"
+ },
+ "7570": {
+  "url": "https://www.tinker.af.mil/News/Photos.aspx?igphoto=2000198508",
+  "serial": "53-4257",
+  "variant_site": "RB-47E Stratojet",
+  "status": "on_display",
+  "f": "A photo-reconnaissance B-47 that spent its career on test duties with the Wright Air Development Center at Wright-Patterson AFB rather than with frontline Cold War units.",
+  "issues": [
+   "Tinker photo caption gives tail as '0-34275' alongside S/N 53-4257 (caption digit transposition likely; serial matches DB)",
+   "DB alias NRB-47E not mentioned by Tinker",
+   "main air park page not fetched"
+  ],
+  "confidence": "high"
+ },
+ "7578": {
+  "url": "https://www.tinker.af.mil/News/Photos.aspx?igphoto=2000198504",
+  "serial": "N-2150761 (displayed marking; = USAAF-style 2150761 / BuNo 50761)",
+  "variant_site": "C-47 Skytrain",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Tinker caption gives no variant (DB C-47J) and only the displayed tail 'N-2150761', consistent with DB note of false serial 2150761 from BuNo 50761; BuNo/R4D-6 origin not confirmed by Tinker",
+   "main air park page not fetched"
+  ],
+  "confidence": "medium"
+ },
+ "7572": {
+  "url": "https://www.tinker.af.mil/News/Photos/igphoto/2000198498/",
+  "serial": "61-2671",
+  "variant_site": "C-135B Stratolifter",
+  "status": "on_display",
+  "f": "One of only 15 C-135B transports among the 820 Boeing-built -135s; it is painted in Air Force One colors and stands at Tinker as a tribute to the base's role maintaining the -135 fleet.",
+  "issues": [
+   "variant mismatch vs DB: Tinker caption calls it C-135B; DB C-135C (DB description notes B-to-C conversion, so likely both true; site uses original designation)",
+   "Air Force One paint scheme not noted in DB",
+   "main air park page not fetched"
+  ],
+  "confidence": "high"
+ },
+ "7574": {
+  "url": "https://www.tinker.af.mil/News/Photos/igphoto/2000198482/",
+  "serial": "66-7518",
+  "variant_site": "F-4D Phantom II",
+  "status": "on_display",
+  "f": "A 1966-built F-4D that its final unit nicknamed 'Miss Piggy'; it represents the Phantom's USAF service, which included air superiority, close air support and interdiction work in Southeast Asia.",
+  "issues": [
+   "DB lacks aircraft_name 'Miss Piggy'",
+   "main air park page not fetched"
+  ],
+  "confidence": "high"
+ },
+ "7569": {
+  "url": "https://www.tinker.af.mil/News/Photos.aspx?igphoto=2000198477",
+  "serial": "44-27343",
+  "variant_site": "B-29 Superfortress (no variant given)",
+  "status": "on_display",
+  "f": "Delivered to Gulfport, Mississippi in April 1945, this Superfortress arrived too late for combat and never attacked an enemy target; it now stands at Tinker as a static display.",
+  "issues": [
+   "Tinker caption gives no variant or 'Tinker's Heritage' name; Martin-Omaha build, WB/TB-29 conversion and Aberdeen recovery not confirmed by Tinker",
+   "main air park page not fetched"
+  ],
+  "confidence": "high"
+ },
+ "7576": {
+  "url": "https://www.tinker.af.mil/News/Photos/igphoto/2000198512/",
+  "serial": null,
+  "variant_site": "A-7D Corsair II",
+  "status": "on_display",
+  "f": "The A-7D was placed on display at Tinker with a July 4, 1992 dedication, recognising the roughly 1,500 A-7 depot overhauls the base performed between 1972 and 1988.",
+  "issues": [
+   "serial 72-0175 and OK ANG markings not confirmed by Tinker caption (no serial given)",
+   "main air park page not fetched"
+  ],
+  "confidence": "medium"
+ },
+ "7573": {
+  "url": "https://www.tinker.af.mil/News/Article-Display/Article/846449/changes-to-limit-airpark-access-impact-parking-spaces/",
+  "serial": null,
+  "variant_site": "B-1 Lancer",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type listed in Tinker's 2013 airpark inventory article, but no serial found on Tinker pages; 83-0071 / tail code DY unverified",
+   "main air park page not fetched; B-1B photo tag page failed"
+  ],
+  "confidence": "medium"
+ },
+ "7575": {
+  "url": "https://www.tinker.af.mil/News/Article-Display/Article/846449/changes-to-limit-airpark-access-impact-parking-spaces/",
+  "serial": null,
+  "variant_site": "F-105D Thunderchief",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type listed in Tinker's 2013 airpark inventory article, but no serial found on Tinker pages; 62-4360, 'Iron Duke' name and SH tail code unverified",
+   "main air park page not fetched"
+  ],
+  "confidence": "medium"
+ }
+}

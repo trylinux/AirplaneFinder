@@ -1,0 +1,135 @@
+{
+ "27791": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316764/page.htm",
+  "serial": null,
+  "variant_site": "Nanchang J-12 (歼-12) light fighter",
+  "status": "on_display",
+  "f": "One of only six J-12s completed by Nanchang (a static-test airframe plus five flying prototypes) after the air force's 1968 light-fighter requirement; the type first flew in December 1969 and was cancelled in 1978. The museum says one survivor is here, two at the China Aviation Museum and two at the Nanchang factory.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27794": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316780/page.htm",
+  "serial": null,
+  "variant_site": "Chengdu J-7 basic model (歼7基本型)",
+  "status": "on_display",
+  "f": "The museum identifies this example as a first-production basic-model J-7, recognisable by its single 30 mm cannon on the right side of the nose, one-piece canopy and pitot boom mounted under the nose. No serial or service history is given.",
+  "issues": [
+   "variant: museum specifies J-7 basic model (歼7基本型); DB variant null -- could be set"
+  ],
+  "confidence": "high"
+ },
+ "27792": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316781/page.htm",
+  "serial": null,
+  "variant_site": "Shenyang J-5 (歼5), variant not stated",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB aircraft_name says MiG-17F; museum page gives only J-5 (licensed MiG-17) with no sub-variant -- unverified detail"
+  ],
+  "confidence": "high"
+ },
+ "27793": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316782/page.htm",
+  "serial": null,
+  "variant_site": "Shenyang J-6 (歼6), night-interceptor version (夜间截击型) with radar",
+  "status": "on_display",
+  "f": "The museum describes this example as the radar-equipped night-interceptor version of the J-6, China's MiG-19-derived transonic fighter, rather than the standard day fighter. No serial or service history is given.",
+  "issues": [
+   "variant: museum calls it the night-interceptor (radar) version; DB variant null -- likely J-6A/J-6B class but museum names no sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "27797": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316783/page.htm",
+  "serial": null,
+  "variant_site": "AD100T (page body also uses AD100 / AD-100)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB description says displayed suspended in the hall -- museum page does not say how it is mounted (unverified)",
+   "DB description says designed and built at NUAA; museum says it was developed jointly with a US partner company from 1984 and type-certified by CAAC in 1989"
+  ],
+  "confidence": "high"
+ },
+ "27796": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316762/page.htm",
+  "serial": null,
+  "variant_site": "Chang Kong 1 (长空一号) jet target drone; military designation Ba-5 (靶5)",
+  "status": "on_display",
+  "f": "A Chang Kong 1 radio-controlled jet target drone, the type the Nanjing Aeronautical Institute derived from the Soviet La-17 and first flew in December 1966; it is shown in the central exhibition hall. No individual serial or history is given for this example.",
+  "issues": [
+   "alias suggestion: military designation 靶5 / Ba-5 not in DB aliases"
+  ],
+  "confidence": "high"
+ },
+ "27795": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18250a316761/page.htm",
+  "serial": null,
+  "variant_site": "Aero L-29 (L-29教练机) intermediate jet trainer",
+  "status": "on_display",
+  "f": "One of the batch of L-29s China bought from Czechoslovakia to bridge piston primary trainers and jet fighter trainers; this airframe logged 4,032 sorties before Air Force unit 3577 handed it to the Nanjing Aeronautical Institute in 1976. It is shown in the central hall.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27800": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18253a316779/page.htm",
+  "serial": null,
+  "variant_site": "Avicopter AC313 (series designation Z-8F100 / 直-8F100)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "airframe vs mockup still not established -- museum page is type-generic",
+   "alias suggestion: Z-8F100 / 直-8F100"
+  ],
+  "confidence": "medium"
+ },
+ "27801": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18253a316778/page.htm",
+  "serial": null,
+  "variant_site": "Eurocopter AS350B3 Ecureuil (小松鼠)",
+  "status": "on_display",
+  "f": "An AS350B3 Squirrel single-engine light helicopter that arrived at the museum on 11 October 2020; no registration, donor or previous operator is identified.",
+  "issues": [
+   "DB manufacturer Aérospatiale; museum credits Eurocopter (B3 is a Eurocopter-era variant) -- consider Eurocopter",
+   "operator_country null; registration not published (likely ex-civil B- reg, unknown)"
+  ],
+  "confidence": "high"
+ },
+ "27798": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18253a316763/page.htm",
+  "serial": null,
+  "variant_site": "Yan'an No.2 (延安2号/延安二号) light helicopter",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page is type-generic: no individual identity or original-vs-replica statement; museum credits joint development by NUAA, Northwestern Polytechnical University and Xiangjiang Machinery Factory (DB manufacturer lists NUAA only)"
+  ],
+  "confidence": "high"
+ },
+ "27799": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18253a316759/page.htm",
+  "serial": "04 (Harbin-built 701 No. 04, per museum; displayed example presumed to be it)",
+  "variant_site": "Type 701 helicopter -- Chinese reverse-engineered copy of the Bell 47G-3",
+  "status": "on_display",
+  "f": "Harbin's Factory 122 reverse-engineered the 701 from a Bell 47G-3 captured in the 1962 Sino-Indian border war, first flying it in January 1970. None of the four Harbin-built examples entered military service, and No. 04 was handed to the Nanjing Aeronautical Institute as an instructional airframe.",
+  "issues": [
+   "mismatch vs DB: manufacturer -- DB says NUAA, museum says Harbin State Factory 122 built it (copy of Bell 47G-3); NUAA only received it as a training aid",
+   "serial: museum names No. 04 as the example given to NUAA; DB tail_number null",
+   "alias suggestion: Bell 47G-3 copy"
+  ],
+  "confidence": "medium"
+ },
+ "27802": {
+  "url": "https://njhkhtg.nuaa.edu.cn/2023/0805/c18253a316758/page.htm",
+  "serial": null,
+  "variant_site": "TD220 coaxial unmanned helicopter (TD220共轴无人直升机)",
+  "status": "on_display",
+  "f": "A TD220 coaxial-rotor unmanned helicopter that joined the collection on 19 October 2021; origin and developer are not stated.",
+  "issues": [
+   "DB manufacturer NUAA is not confirmed by the museum page (developer not named)"
+  ],
+  "confidence": "high"
+ }
+}

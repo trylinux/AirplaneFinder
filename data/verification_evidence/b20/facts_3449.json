@@ -1,0 +1,91 @@
+{
+ "25848": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the foundation's Our Equipment page (which lists all its aircraft, vehicles and a jeep); no mention on history/news/gallery pages either. Registry-only record; may be stored, sold, or a bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25841": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "80-23517",
+  "variant_site": "AH-1 Cobra",
+  "status": "on_display",
+  "f": "Named Maggie in honor of entertainer Martha Raye, this Cobra served with the Marines in Grenada and Desert Storm. Its paint scheme was done by aviation artist Dru Blair with foundation volunteers, and it flies to schools for the STEM outreach program and appears at airshows.",
+  "issues": [
+   "site gives only 'AH-1'; variant S not confirmed by museum",
+   "site credits Marine service in Grenada/Desert Storm; DB description also claims Vietnam, which the site does not mention for Maggie"
+  ],
+  "confidence": "high"
+ },
+ "25842": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "68-15352",
+  "variant_site": "AH-1 Cobra",
+  "status": "on_display",
+  "f": "Lena, named for Lena Horne, is credited with service in Vietnam, Desert Storm and Bosnia. It is the foundation's traveling helicopter for school STEM visits, wearing a scheme designed and painted by students at the ATEC campus in Camden, SC.",
+  "issues": [
+   "mismatch vs DB: serial - museum prints 68-15352, DB has 66-15352 (from FAA registry N352CF per DB note); unresolved, not settled with secondary source",
+   "site gives only 'AH-1'; variant S not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "25843": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "76-22567",
+  "variant_site": "AH-1 Cobra",
+  "status": "on_display",
+  "f": "Kimberly honors Army Captain Kimberly Hampton, the first female pilot killed in Operation Iraqi Freedom. The airframe is credited with Desert Storm service.",
+  "issues": [
+   "site gives only 'AH-1'; variant S not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "25844": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "67-15520",
+  "variant_site": "AH-1 Cobra",
+  "status": "under_restoration",
+  "f": "Annie, named for Ann-Margret, flew with the 20th ARA, 1st Cavalry Division in Vietnam and later in Desert Storm. It is being refitted to rejoin the foundation's STEM school visits.",
+  "issues": [
+   "mismatch vs DB: status - museum says currently being refitted; DB has on_display",
+   "site gives only 'AH-1'; a 67- serial with Vietnam ARA service suggests a converted AH-1G - variant S unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "25846": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "79-23211",
+  "variant_site": "AH-1 Cobra",
+  "status": "under_restoration",
+  "f": "A Desert Storm veteran Cobra that the foundation lists as a future project still in work.",
+  "issues": [
+   "site gives only 'AH-1'; variant S not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "25847": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "N800Z",
+  "variant_site": "T-34B Mentor",
+  "status": "on_display",
+  "f": "Caroline was a Navy flight trainer in the 1950s-60s before serving as a fire-spotting aircraft for North Carolina's forestry division in the 1970s. The foundation bought it in 2017, overhauled it and restored its Navy trainer markings, debuting it at the MCAS Beaufort airshow in May 2018; it is named for the late daughter of a lifetime member.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25845": {
+  "url": "https://www.gocff.org/our-equipment",
+  "serial": "73-21685",
+  "variant_site": "UH-1H Huey (SOTAS)",
+  "status": "on_display",
+  "f": "Kathi was one of four Army UH-1Hs built up as SOTAS standoff target acquisition platforms, with retractable gear, a long-range radar and air-to-ground data link. It flew surveillance along the Eastern European border and the Korean DMZ, and is named for Kathi Free, the foundation's longtime business manager.",
+  "issues": [
+   "SOTAS conversion (EH-1H-type) not reflected in DB variant; consider noting"
+  ],
+  "confidence": "high"
+ }
+}
