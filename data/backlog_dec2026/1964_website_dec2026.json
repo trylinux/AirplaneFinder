@@ -1,0 +1,17 @@
+{
+  "museum_id": 1964,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://tettenhalltransportheritagecentre.co.uk/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "The site is a placeholder page reading 'Test1'; the Charity Commission lists no website."
+  }
+}

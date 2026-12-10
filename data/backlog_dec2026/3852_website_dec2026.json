@@ -1,0 +1,17 @@
+{
+  "museum_id": 3852,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://stonehengeairmuseum.com/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "The domain no longer resolves (name servers refuse the zone)."
+  }
+}

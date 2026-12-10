@@ -1,0 +1,17 @@
+{
+  "museum_id": 2172,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.flugplatzmuseum-guetersloh.de"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "The domain has lapsed: unreachable over HTTPS, a STRATO 'domain not available' page over HTTP."
+  }
+}

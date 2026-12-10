@@ -1,0 +1,201 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "Backlog decisions B-C approved by the user 2026-12-10. Relinks need --delete (old link removed).",
+  "aircraft_patches": [
+    {
+      "id": 25852,
+      "museum_id": 3451,
+      "expect": [
+        "VC-47",
+        "43-48932"
+      ],
+      "set": {
+        "model": "C-47",
+        "variant": "B",
+        "aliases": [
+          "N2568",
+          "C-47B",
+          "C47",
+          "C47B",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "VC-47D",
+          "VC-47"
+        ]
+      },
+      "why": "B19 #2: the 82nd Airborne museum calls it a C-47B; VC-47D came from the September split and stays as an alias."
+    },
+    {
+      "id": 11814,
+      "museum_id": 1321,
+      "expect": [
+        "Vostok",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Vostok3KA",
+          "Vostok"
+        ]
+      },
+      "why": "B19 #4: the museum shows a Vs-prefixed copy (a Vs accession number marks a copy); the flown Gagarin capsule returned to Energia in 2021. '3KA No.2' dropped: a copy is not that capsule."
+    },
+    {
+      "id": 24588,
+      "museum_id": 3229,
+      "expect": [
+        "47",
+        "N996B"
+      ],
+      "set": {
+        "variant": null,
+        "tail_number": "NC-3H",
+        "construction_number": "5",
+        "aliases": [
+          "NC3H",
+          "Bell 47",
+          "Ranger",
+          "Sioux",
+          "N996B"
+        ]
+      },
+      "why": "B19 #7: the museum's Bell 47 is the Model 47 c/n 5, NC-3H, on loan. N996B (47H-1 c/n 1349) kept only as an alias."
+    },
+    {
+      "id": 23843,
+      "museum_id": 3144,
+      "expect": [
+        "MD-450",
+        "FAS 705"
+      ],
+      "set": {
+        "tail_number": "FAS 714",
+        "aliases": [
+          "MD450",
+          "MD-450",
+          "Ouragan",
+          "serie 430",
+          "007",
+          "FAS 705"
+        ]
+      },
+      "why": "B21 #4: the museum identifies its Ouragan as FAS 714."
+    },
+    {
+      "id": 8144,
+      "museum_id": 307,
+      "expect": [
+        "S.E.5",
+        "N1917J"
+      ],
+      "set": {
+        "tail_number": "N1084W",
+        "aliases": [
+          "S.E.5a",
+          "SE-5",
+          "SE5a",
+          "N1917J"
+        ]
+      },
+      "why": "B21 #4: the museum's only full-scale SE5a is N1084W."
+    },
+    {
+      "id": 28467,
+      "museum_id": 4208,
+      "expect": [
+        "M.C.205",
+        "MM91818"
+      ],
+      "set": {
+        "aliases": [
+          "MC205",
+          "M.C.205",
+          "C.205",
+          "Veltro",
+          "Grey Hound",
+          "Greyhound",
+          "MC.205",
+          "MM9327"
+        ]
+      },
+      "why": "B22: the museum's catalogue gives the painted marking 'M.M. 9327'; the serial stays MM91818."
+    },
+    {
+      "id": 16563,
+      "museum_id": 2170,
+      "expect": [
+        "VFW 614",
+        "D-ASAX"
+      ],
+      "set": {
+        "aliases": [
+          "VFW614",
+          "VFW-614",
+          "G-015",
+          "G015"
+        ]
+      },
+      "why": "B19 #5: ATTAS was a different VFW 614 (G17); this airframe is G15."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 22290,
+      "from_museum_id": 2863,
+      "to_museum_id": 2880,
+      "expect": [
+        "CA-22",
+        "A85-364"
+      ],
+      "display_status": "on_display",
+      "why": "B19 #3: the RAAF's own page reports Winjeel A85-364 handed over at Amberley in December 2026."
+    },
+    {
+      "aircraft_id": 25992,
+      "from_museum_id": 47,
+      "to_museum_id": 3288,
+      "expect": [
+        "B-24",
+        "44-48781"
+      ],
+      "display_status": "under_restoration",
+      "why": "B20 #2: the Mighty Eighth museum says its B-24J was dismantled in Feb 2026, is being restored off-site and is due at Pooler in spring 2027."
+    },
+    {
+      "aircraft_id": 16344,
+      "from_museum_id": 2026,
+      "to_museum_id": 2027,
+      "expect": [
+        "Typhoon",
+        "ZJ911"
+      ],
+      "display_status": "on_display",
+      "why": "B20 #8: the Typhoon is RAF Halton's gate guardian, not a Trenchard Museum exhibit."
+    },
+    {
+      "aircraft_id": 16342,
+      "from_museum_id": 2026,
+      "to_museum_id": 2027,
+      "expect": [
+        "Hunter",
+        "XF527"
+      ],
+      "display_status": "on_display",
+      "why": "B20 #8: Hunter XF527 belongs to RAF Halton, not the Trenchard Museum."
+    }
+  ],
+  "deletes": []
+}
