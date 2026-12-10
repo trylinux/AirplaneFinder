@@ -1,0 +1,217 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "User-approved deletes (A1-A14, B1-B2), 2026-12-10. Needs --delete.",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [
+    {
+      "id": 10445,
+      "museum_id": 769,
+      "expect": [
+        "A6M2",
+        "N4217"
+      ],
+      "why": "Oregon Air and Space Museum: not on the museum's list; FAA registration cancelled 2015 (seeded from the FAA registry)."
+    },
+    {
+      "id": 10443,
+      "museum_id": 769,
+      "expect": [
+        "Nieuport 17",
+        "N25PH"
+      ],
+      "why": "Oregon Air and Space Museum: not on the museum's list; FAA registration cancelled 2018 (FAA seed)."
+    },
+    {
+      "id": 10444,
+      "museum_id": 769,
+      "expect": [
+        "RLU-1",
+        "N2545"
+      ],
+      "why": "Oregon Air and Space Museum: not on the museum's list; FAA registration cancelled 2018 (FAA seed)."
+    },
+    {
+      "id": 10397,
+      "museum_id": 771,
+      "expect": [
+        "G-1159",
+        "N30HE"
+      ],
+      "why": "Classic Aircraft Aviation Museum: no evidence at the museum; seeded from an FAA registration only."
+    },
+    {
+      "id": 10398,
+      "museum_id": 771,
+      "expect": [
+        "Ranger",
+        "N63TH"
+      ],
+      "why": "Classic Aircraft Aviation Museum: no evidence at the museum; seeded from an FAA registration only."
+    },
+    {
+      "id": 5712,
+      "museum_id": 113,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "why": "Pearson Air Museum: no evidence of a Dr.I replica at the museum."
+    },
+    {
+      "id": 23132,
+      "museum_id": 3051,
+      "expect": [
+        "F-86",
+        "F-500"
+      ],
+      "why": "Dakota Norway: no evidence of the F-86D at the collection."
+    },
+    {
+      "id": 23136,
+      "museum_id": 3051,
+      "expect": [
+        "37",
+        "37393"
+      ],
+      "why": "Dakota Norway: no evidence of the Viggen nose at the collection."
+    },
+    {
+      "id": 24831,
+      "museum_id": 3290,
+      "expect": [
+        "HGM-25",
+        "60-3694"
+      ],
+      "why": "Georgia Veterans Memorial State Park: Titan I rests on an Aerial Visuals dossier never confirmed by a 2023-26 source."
+    },
+    {
+      "id": 26614,
+      "museum_id": 3617,
+      "expect": [
+        "L-17",
+        null
+      ],
+      "why": "Heritage in Flight Museum: L-17 'reported at the site' only; museum website gone."
+    },
+    {
+      "id": 13162,
+      "museum_id": 1268,
+      "expect": [
+        "7AC",
+        null
+      ],
+      "why": "Museo del Transporte Caracas: one 2018 article, model assumed; no evidence at the museum."
+    },
+    {
+      "id": 26874,
+      "museum_id": 3734,
+      "expect": [
+        "AT-11",
+        "42-37217"
+      ],
+      "why": "Wings of the North: not on the museum's complete aircraft list (FAA-registration seed)."
+    },
+    {
+      "id": 26877,
+      "museum_id": 3734,
+      "expect": [
+        "PA-12",
+        "N4413M"
+      ],
+      "why": "Wings of the North: not on the museum's complete aircraft list (FAA-registration seed)."
+    },
+    {
+      "id": 2734,
+      "museum_id": 60,
+      "expect": [
+        "Kitfox",
+        "N31LP"
+      ],
+      "why": "Boron Aerospace Museum: not on the museum's complete collection page (FAA-registration seed)."
+    },
+    {
+      "id": 2735,
+      "museum_id": 60,
+      "expect": [
+        "Air Camper",
+        "N22EZ"
+      ],
+      "why": "Boron Aerospace Museum: not on the museum's complete collection page (FAA-registration seed)."
+    },
+    {
+      "id": 19177,
+      "museum_id": 2324,
+      "expect": [
+        "Sirocco",
+        null
+      ],
+      "why": "Musée Delta: the museum's own count of six aircraft adds up without these microlights."
+    },
+    {
+      "id": 19178,
+      "museum_id": 2324,
+      "expect": [
+        "1",
+        "001"
+      ],
+      "why": "Musée Delta: the museum's own count of six aircraft adds up without these microlights."
+    },
+    {
+      "id": 25802,
+      "museum_id": 3444,
+      "expect": [
+        "CH-46",
+        "150941"
+      ],
+      "why": "Eastern Carolina: duplicate of 25804 (same BuNo 150941); keep the HH-46D record."
+    },
+    {
+      "id": 22287,
+      "museum_id": 2863,
+      "expect": [
+        "Mirage III",
+        "A3-51"
+      ],
+      "why": "RAAF Wagga Heritage Centre: Mirage A3-51 is not on the RAAF's complete display list."
+    },
+    {
+      "id": 27500,
+      "museum_id": 3970,
+      "expect": [
+        "F-16",
+        null
+      ],
+      "why": "Kleine-Brogel Air Museum: the museum's only F-16 item is a cockpit simulator (seeded from map pins)."
+    },
+    {
+      "id": 25562,
+      "museum_id": 3390,
+      "expect": [
+        "KR-31",
+        "N204H"
+      ],
+      "why": "Massey Air Museum: KR-31 N204H is the airframe Hagerstown shows (25555); one aircraft, one place."
+    },
+    {
+      "id": 24196,
+      "museum_id": 3179,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "why": "US Army Heritage and Education Center: duplicate of 24193; the museum shows one Cobra."
+    },
+    {
+      "id": 24195,
+      "museum_id": 3179,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "why": "US Army Heritage and Education Center: duplicate of 24192; the museum shows one Huey."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "museum_id": 3587,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://cnrse.cnic.navy.mil"
+    },
+    "set": {
+      "website": "https://cnrse.cnic.navy.mil/Installations/NAS-JRB-New-Orleans/"
+    },
+    "why": "The field held the regional homepage; this is the base's own page."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "museum_id": 3445,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25806,
+      "expect": [
+        "OV-1",
+        "67-18906"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's homepage: 'Temporarily closed - MOVING to a new location fall 2025'."
+    },
+    {
+      "aircraft_id": 25807,
+      "expect": [
+        "S.E.5",
+        "N640DH"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's homepage: 'Temporarily closed - MOVING to a new location fall 2025'."
+    },
+    {
+      "aircraft_id": 25808,
+      "expect": [
+        "11",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's homepage: 'Temporarily closed - MOVING to a new location fall 2025'."
+    },
+    {
+      "aircraft_id": 25809,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's homepage: 'Temporarily closed - MOVING to a new location fall 2025'."
+    },
+    {
+      "aircraft_id": 25810,
+      "expect": [
+        "500",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's homepage: 'Temporarily closed - MOVING to a new location fall 2025'."
+    }
+  ]
+}

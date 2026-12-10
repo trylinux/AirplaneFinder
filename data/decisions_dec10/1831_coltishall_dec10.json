@@ -1,0 +1,17 @@
+{
+  "museum_id": 1831,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.spiritofcoltishall.co.uk"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "spiritofcoltishall.co.uk no longer resolves."
+  }
+}

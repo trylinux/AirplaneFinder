@@ -1,0 +1,54 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "Apply after 1_deletes. Relink needs --delete (old link removed).",
+  "aircraft_patches": [
+    {
+      "id": 25804,
+      "museum_id": 3444,
+      "expect": [
+        "HH-46",
+        "150941"
+      ],
+      "set": {
+        "aliases": [
+          "c/n 2014",
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D",
+          "CH-46D",
+          "CH46D"
+        ]
+      },
+      "why": "Merged duplicate 25802 (CH-46D) into this record."
+    },
+    {
+      "id": 25555,
+      "museum_id": 3389,
+      "expect": [
+        "KR-31",
+        null
+      ],
+      "set": {
+        "tail_number": "N204H"
+      },
+      "why": "FAA N204H c/n 300; merged duplicate 25562 from Massey into Hagerstown's record."
+    }
+  ],
+  "exhibit_patches": [],
+  "deletes": [],
+  "relinks": [
+    {
+      "aircraft_id": 15598,
+      "from_museum_id": 1875,
+      "to_museum_id": 270,
+      "expect": [
+        "Hawk",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "UK sweep notes: Pilcher Hawk replica BAPC.49 is at East Fortune; the original Hawk (15603) is in Edinburgh, which lists only the original."
+    }
+  ]
+}
