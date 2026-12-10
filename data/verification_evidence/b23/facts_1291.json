@@ -1,0 +1,71 @@
+{
+ "13240": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "fau.mil.uy (SPA; public news search /api/noticias/buscar, unauthenticated) and museo.fau.mil.uy checked: no page lists the Brigada Aérea I gate/heritage displays or this airframe",
+   "possible duplicate: museo.fau.mil.uy/aeronaves (Museo Aeronáutico, inside BA I perimeter) lists a C-47 cockpit section and a DC-3/C-47; check this record is not also seeded under the Museo Aeronáutico museum",
+   "serial 43-48275 vs painted T-510 not confirmable from first-party sources"
+  ],
+  "confidence": "low"
+ },
+ "13241": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "fau.mil.uy (SPA; public news search /api/noticias/buscar, unauthenticated) and museo.fau.mil.uy checked: no page lists the Brigada Aérea I gate/heritage displays or this airframe",
+   "possible duplicate: museo.fau.mil.uy/aeronaves lists a C-47 cockpit section and a DC-3/C-47 at the Museo Aeronáutico on the same base; confirm T-514 is not also seeded there",
+   "DB description itself notes no dated 2025-2026 photo"
+  ],
+  "confidence": "low"
+ },
+ "13242": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "fau.mil.uy (SPA; public news search /api/noticias/buscar, unauthenticated) and museo.fau.mil.uy checked: no page lists the Brigada Aérea I gate/heritage displays or this airframe",
+   "FH-227D not in museo.fau.mil.uy hangar list; FAU 572 never mentioned in any fau.mil.uy news item (only FAU 571 crash context)",
+   "DB description inconsistent: '572' record carries alias CX-BIM and refers to replacement c/n 574; identity needs secondary-source check",
+   "display_status on_display is unsupported; DB itself says condition/display status needs confirmation"
+  ],
+  "confidence": "low"
+ },
+ "13238": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "fau.mil.uy (SPA; public news search /api/noticias/buscar, unauthenticated) and museo.fau.mil.uy checked: no page lists the Brigada Aérea I gate/heritage displays or this airframe",
+   "possible duplicate: museo.fau.mil.uy/aeronaves lists a Westland Wessex HC Mk2 in the Museo Aeronáutico hangar on the same base (its ficha caption cites FAU 076 / XR497 only as a historical 2003 photo, not the display airframe); confirm FAU 070 is not the museum's Wessex"
+  ],
+  "confidence": "low"
+ },
+ "13239": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "fau.mil.uy (SPA; public news search /api/noticias/buscar, unauthenticated) and museo.fau.mil.uy checked: no page lists the Brigada Aérea I gate/heritage displays or this airframe",
+   "possible duplicate: museo.fau.mil.uy Wessex HC Mk2 (identity not stated) could be FAU 072 or FAU 070"
+  ],
+  "confidence": "low"
+ }
+}

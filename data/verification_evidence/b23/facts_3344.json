@@ -1,0 +1,63 @@
+{
+ "25179": {
+  "url": "https://www.battleshipcove.org/bell-uh-1-huey-609",
+  "serial": "66-00609",
+  "variant_site": "Bell UH-1M Iroquois (built as UH-1C, re-engined to M in 1971)",
+  "status": "under_restoration",
+  "f": "Gunship that flew two Vietnam tours, first as Musket 609 with the 176th AHC out of Chu Lai (including the May 1967 action for which Maj. Charles Kettles received the Medal of Honor), then as Taipan 609 with the 135th AHC in the Delta after a hard landing from ground fire. It ended its service with the Massachusetts National Guard and has been at the museum on loan via VVA Chapter 207 since 1993; it is being restored to its Vietnam combat look with battle damage kept.",
+  "issues": [
+   "mismatch vs DB: status (museum says currently undergoing complete restoration; DB on_display)",
+   "DB description says the Helicopter War exhibit 'opened around it'; museum site only describes a capital campaign to build that exhibit",
+   "on loan from Vietnam Veterans of America Chapter 207 (not in DB)",
+   "aliases include Cobra-family names (Huey Cobra, Sea Cobra, King Cobra, etc.) that do not apply to a UH-1"
+  ],
+  "confidence": "high"
+ },
+ "25180": {
+  "url": "https://www.battleshipcove.org/bell-ah-1-cobra-038",
+  "serial": "70-16038",
+  "variant_site": "Bell AH-1S Cobra (delivered 1972 as AH-1G, later upgraded to S with TOW)",
+  "status": "on_display",
+  "f": "Delivered to the Army as an AH-1G in May 1972 and sent straight to Vietnam with F Troop, 9th Cavalry, flying hunter-killer pink-team missions with OH-6 scouts until the 1973 ceasefire. Later converted to a TOW-armed AH-1S and flown by the Rhode Island Army National Guard at Quonset Point, which restored it before it came to the museum in September 2002. The museum plans to return it to its G-model Vietnam appearance.",
+  "issues": [
+   "museum says it is awaiting a complete restoration (not yet under way); status kept on_display"
+  ],
+  "confidence": "high"
+ },
+ "25182": {
+  "url": "https://www.battleshipcove.org/gyrodyne-qh-50c-d",
+  "serial": "DS-1284",
+  "variant_site": "Gyrodyne QH-50C DASH",
+  "status": "on_display",
+  "f": "Flew from USS Nicholas (DD-449) in the 1960s, then passed to the Army and sat at White Sands, NM until 2001, when museum volunteers trucked it east with original DASH control equipment. It is shown in the restored DASH hangar aboard USS Joseph P. Kennedy Jr. (DD-850).",
+  "issues": [
+   "serial DS-1284 now confirmed by the museum's own page (DB description cited Aerial Visuals)",
+   "displayed aboard USS Joseph P. Kennedy Jr."
+  ],
+  "confidence": "high"
+ },
+ "25183": {
+  "url": "https://www.battleshipcove.org/gyrodyne-qh-50c-d",
+  "serial": null,
+  "variant_site": "Gyrodyne QH-50D 'SNOOPY' (TV reconnaissance version)",
+  "status": "on_display",
+  "f": "Represents the SNOOPY camera-equipped reconnaissance variant used for gunfire spotting off Vietnam. Since no operational SNOOPY airframe survived, this one was assembled by the Gyrodyne Helicopter Historical Foundation from original production hardware and is shown aboard USS Joseph P. Kennedy Jr.",
+  "issues": [
+   "mismatch vs DB: variant (museum says QH-50D SNOOPY, DB QH-50C)",
+   "replica not noted: museum says it was manufactured by the Gyrodyne Helicopter Historical Foundation from original production hardware, not a surviving service airframe; DB is_replica=false"
+  ],
+  "confidence": "high"
+ },
+ "25181": {
+  "url": "https://www.battleshipcove.org/north-american-t-28-trojan",
+  "serial": "140454",
+  "variant_site": "North American T-28C Trojan",
+  "status": "on_display",
+  "f": "Used for many years at Pensacola as a carrier-qualification trainer until a 1975 hard landing on USS Lexington cracked its main wing spar and ended its carrier flying.",
+  "issues": [
+   "museum has a T-28C page saying it is on display, but the page is not linked from the Aircraft index, which lists only the Huey, Cobra and QH-50 drones and says the collection centres on helicopters; presence uncertain",
+   "serial not given by museum; 140454 (c/n 226-31) per warbirdregistry.org, which also says it was once displayed as 137765 and has last info from 2006"
+  ],
+  "confidence": "low"
+ }
+}

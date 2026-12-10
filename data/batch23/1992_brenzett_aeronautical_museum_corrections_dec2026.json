@@ -1,0 +1,16 @@
+{
+  "museum_id": 1992,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://brenzettaeronauticalmuseum.com"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "brenzettaeronauticalmuseum.com has no DNS record and no other official domain was found."
+  }
+}

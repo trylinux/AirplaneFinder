@@ -1,0 +1,63 @@
+{
+ "21858": {
+  "url": "https://www.fnqam.com.au/history/",
+  "serial": null,
+  "variant_site": "B-17 (named Hoomali-mali)",
+  "status": "on_display",
+  "f": "Not a complete airframe: the exhibit is a wing section and a bomb fragment recovered from where the B-17 Hoomalimali came down, shown as a crash relic.",
+  "issues": [
+   "relic only (wing section + bomb fragment), not a preserved airframe - DB record type should reflect this",
+   "site does not state the variant; DB 'E' not confirmed by museum",
+   "museum spells name 'Hoomali-mali'"
+  ],
+  "confidence": "medium"
+ },
+ "21855": {
+  "url": "https://www.fnqam.com.au/history/",
+  "serial": null,
+  "variant_site": "NAA Yale",
+  "status": "on_display",
+  "f": "A North American Yale kept as an Empire Air Training Scheme trainer exhibit; the museum is appealing for a 2D30 propeller hub and blades to complete it.",
+  "issues": [
+   "museum publishes no serial/identity",
+   "museum says 'Yale' only; DB BT-14 designation not stated by site"
+  ],
+  "confidence": "medium"
+ },
+ "21854": {
+  "url": "https://www.fnqam.com.au/history/",
+  "serial": "A65-73",
+  "variant_site": "Douglas C-47B-25-DK Dakota",
+  "status": "under_restoration",
+  "f": "Built as USAAF 44-76339 and delivered to the RAAF in February 1945 as A65-73, it flew with 37 Squadron under call sign VH-CIP and appeared in the 1946 film The Overlanders. After being damaged beyond repair landing at Townsville in 1971 it went to Sid Beck's museum, featured in The Thin Red Line, and is now being restored at Mareeba as a static exhibit.",
+  "issues": [
+   "mismatch vs DB: construction_number null in DB, museum gives serial no. 32671",
+   "DB variant B ok; museum gives full C-47B-25-DK"
+  ],
+  "confidence": "high"
+ },
+ "21856": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from 'Current Display Items' on history page",
+   "site appears last updated ~2024; DB says acquired Feb 2026 (ex-Beck collection), so the list may simply predate acquisition - verify before changing status"
+  ],
+  "confidence": "low"
+ },
+ "21857": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from 'Current Display Items' on history page",
+   "site appears last updated ~2024; DB says acquired Feb 2026 (ex-Beck collection), so the list may simply predate acquisition - verify before changing status"
+  ],
+  "confidence": "low"
+ }
+}

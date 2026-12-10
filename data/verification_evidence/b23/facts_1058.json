@@ -1,0 +1,66 @@
+{
+ "11456": {
+  "url": "https://www.argentina.gob.ar/noticias/los-emblemas-que-van-recibir-se-llevan-con-honor-o-no-se-llevan",
+  "serial": null,
+  "variant_site": "Douglas A-4C Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "serial unverified: no first-party page gives C-233 or C-301",
+   "first-party news (FAA via argentina.gob.ar, 1 Sep 2023) lists an 'A-4C Skyhawk' among historic aircraft on the Grupo 4 de Caza ramp; DB variant B vs site A-4C is consistent with the DB note that it is an A-4B painted as A-4C C-301, not confirmed by first-party"
+  ],
+  "confidence": "low"
+ },
+ "11458": {
+  "url": "https://www.argentina.gob.ar/noticias/63-anos-del-arribo-del-f-86-f-sabre-la-fuerza-aerea-argentina-recordo-al-ultimo-de-los",
+  "serial": "C-124",
+  "variant_site": "North American F-86F Sabre",
+  "status": "in_storage",
+  "f": "This Sabre, C-124, was positioned on the IV Brigada ramp on 27 September 2023 as the centrepiece of an Air Force ceremony marking 63 years since the type reached Mendoza from Williams AFB in 1960. Veteran Sabre pilots and technicians gathered around it for the tribute.",
+  "issues": [
+   "serial C-124 confirmed by first-party news (argentina.gob.ar, 28 Sep 2023); c/n 191-670 and ex-52-4974 not stated first-party",
+   "status kept in_storage: brought out for a ceremony, consistent with DB note (indoors, shown at events); no first-party statement of normal display location"
+  ],
+  "confidence": "medium"
+ },
+ "11454": {
+  "url": "https://www.argentina.gob.ar/noticias/los-emblemas-que-van-recibir-se-llevan-con-honor-o-no-se-llevan",
+  "serial": null,
+  "variant_site": "Dassault Mirage MIII-C",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "serial C-716 / c/n CJ-64 unverified first-party",
+   "first-party news (1 Sep 2023) mentions a 'Mirage MIII-C' among historic aircraft on the ramp; FAA's generic naming vs DB IIICJ, not a confirmed mismatch"
+  ],
+  "confidence": "low"
+ },
+ "11455": {
+  "url": "https://www.argentina.gob.ar/noticias/los-emblemas-que-van-recibir-se-llevan-con-honor-o-no-se-llevan",
+  "serial": null,
+  "variant_site": "Morane-Saulnier MS-760",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "serial E-233 unverified first-party",
+   "first-party news (1 Sep 2023) mentions an MS-760 on the ramp but gives no serial; cannot tell which of the two DB MS-760s (11455/11457)"
+  ],
+  "confidence": "low"
+ },
+ "11457": {
+  "url": "https://www.argentina.gob.ar/noticias/los-emblemas-que-van-recibir-se-llevan-con-honor-o-no-se-llevan",
+  "serial": null,
+  "variant_site": "Morane-Saulnier MS-760",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "serial E-201 / A-01 unverified first-party",
+   "first-party news (1 Sep 2023) mentions an MS-760 but gives no serial; cannot tell which of the two DB MS-760s (11455/11457)"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2861,
+  "aircraft_patches": [
+    {
+      "id": 22037,
+      "expect": [
+        "Model A",
+        "VH-SOF"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum: a flyable Wright Model A replica built locally in 2005."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

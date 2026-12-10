@@ -1,0 +1,19 @@
+{
+  "museum_id": 3392,
+  "aircraft_patches": [
+    {
+      "id": 25573,
+      "expect": [
+        "Apollo Command Module",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "NASA's rocket garden page calls the Apollo command module a model."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

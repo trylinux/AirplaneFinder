@@ -1,0 +1,64 @@
+{
+ "17678": {
+  "url": "https://flugservice-soemmerda.de/erholung-und-freizeit/",
+  "serial": "23+88 (ex-NVA 251)",
+  "variant_site": "MiG-21U (two-seat; Bundeswehr code 23 88 visible in museum slider photo)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial read only from museum photo (code 23 88); link 23+88 = NVA 251, MiG-21U-400, settled via airfighters.com Dermsdorf location listing (stored copy), photographed on site 2018-2021",
+   "DB tail_number 251 is the NVA number; aircraft displays Bundeswehr code 23+88 - consider adding 23+88 as alias",
+   "site has no complete list"
+  ],
+  "confidence": "medium"
+ },
+ "17679": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum page only names types (MiG-21, Su-22) plus a 5-photo slider",
+   "secondary only: airhistory.net / airfighters.com (stored copy) show NVA 289, MiG-21U-600 c/n 664620 (Bundeswehr 23+95) at Dermsdorf 2021-2022, carrying guesthouse promo titles"
+  ],
+  "confidence": "low"
+ },
+ "17680": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum page only names types (MiG-21, Su-22) plus a 5-photo slider",
+   "secondary only: airfighters.com (stored copy) shows NVA 560, MiG-21M c/n 960410 at Dermsdorf, repainted into NVA/LSK camouflage Sep-Oct 2021"
+  ],
+  "confidence": "low"
+ },
+ "17681": {
+  "url": "https://flugservice-soemmerda.de/erholung-und-freizeit/",
+  "serial": "22+29 (ex-NVA 771)",
+  "variant_site": "MiG-21 single-seat (Bundeswehr code 22 29 visible in museum slider photo)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial read only from museum photo (code 22 29); link 22+29 = NVA 771, MiG-21PFM (MiG-21SPS) c/n 94A4510 settled via airhistory.net and airfighters.com (stored copy)",
+   "DB tail_number 771 is the NVA number; 2020 photos show it marked 22+29, 2021 photos as 771 - consider alias 22+29",
+   "site has no complete list"
+  ],
+  "confidence": "medium"
+ },
+ "17682": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Su-22 (type only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum page only names types (MiG-21, Su-22) plus a 5-photo slider",
+   "secondary only: airfighters.com (stored copy) shows Su-22M4 c/n 26204 at Dermsdorf 2018-2021 marked as NVA '682', not 25+17 - DB description says it wears 25+17; possible marking mismatch"
+  ],
+  "confidence": "low"
+ }
+}

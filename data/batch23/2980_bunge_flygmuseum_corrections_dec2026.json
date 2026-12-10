@@ -1,0 +1,16 @@
+{
+  "museum_id": 2980,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.bungeflygfalt.se"
+    },
+    "set": {
+      "website": "http://www.bungeflygmuseum.se"
+    },
+    "why": "bungeflygfalt.se is the airfield's site; bungeflygmuseum.se is the museum's own page."
+  }
+}

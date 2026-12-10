@@ -1,0 +1,30 @@
+{
+  "museum_id": 2885,
+  "aircraft_patches": [
+    {
+      "id": 21854,
+      "expect": [
+        "C-47",
+        "A65-73"
+      ],
+      "set": {
+        "construction_number": "32671"
+      },
+      "why": "The museum: C-47B-25-DK serial no. 32671 (44-76339, VH-CIP)."
+    },
+    {
+      "id": 21858,
+      "expect": [
+        "B-17",
+        null
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "The museum shows a wing section and a bomb fragment of B-17 'Hoomali-mali', not an airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

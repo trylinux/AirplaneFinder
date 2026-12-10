@@ -1,0 +1,31 @@
+{
+  "museum_id": 1847,
+  "aircraft_patches": [
+    {
+      "id": 16275,
+      "expect": [
+        "B.E.2",
+        null
+      ],
+      "set": {
+        "tail_number": "A2767"
+      },
+      "why": "The museum's gallery caption: 'BE2e Continuance A2767'."
+    },
+    {
+      "id": 16276,
+      "expect": [
+        "S.E.5",
+        null
+      ],
+      "set": {
+        "tail_number": "G-BMDB",
+        "is_replica": true
+      },
+      "why": "The museum's gallery caption: 7/8-scale replica SE5a G-BMDB."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

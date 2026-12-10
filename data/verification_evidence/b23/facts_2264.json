@@ -1,0 +1,60 @@
+{
+ "18487": {
+  "url": "https://www.hydravions-biscarrosse.com/fiche-visite-en-francais.php",
+  "serial": null,
+  "variant_site": "Latécoère 631 (wing section of 'Lionel de Marmier' plus cabin reconstruction)",
+  "status": "on_display",
+  "f": "A wing segment from the Latécoère 631 'Lionel de Marmier' stands in the centre of the second pavilion; it is one of roughly fifty such segments that made up the 57 m wing and contains the mechanics' access tunnel. Next to it is a reconstructed passenger cabin built around original windows, seats, washbasin and other fittings.",
+  "issues": [
+   "identity tied to 'Lionel de Marmier' per museum guide; DB has no aircraft_name - consider adding"
+  ],
+  "confidence": "high"
+ },
+ "18488": {
+  "url": "https://www.hydravions-biscarrosse.com/grumman-albatross.php",
+  "serial": "50-180 (ex Italian AF MM50-180), c/n 69 - per airhistory.net, not the museum",
+  "variant_site": "Grumman HU-16A Albatross",
+  "status": "on_display",
+  "f": "First flown in July 1951, this amphibian flew search-and-rescue and reconnaissance for the USAF before going to the Italian Air Force around 1960 and retiring in 1982. Saved from scrapping at Cuneo, it was trucked to Biscarrosse in mid-2014, restored over two and a half years by a regional job-training programme, and put on static outdoor display on 14 May 2018.",
+  "issues": [
+   "mismatch vs DB: variant (museum says HU-16A; DB variant null)",
+   "mismatch vs DB: serial (DB null; 50-180 / MM50-180 from airhistory.net secondary source, stored copy - museum site publishes no serial)",
+   "DB description wrong: museum's 'maquette de la nouvelle acquisition 2018' is a model OF this 2018-displayed airframe, not of a different one"
+  ],
+  "confidence": "medium"
+ },
+ "18484": {
+  "url": "https://www.hydravions-biscarrosse.com/fiche-visite-en-francais.php",
+  "serial": null,
+  "variant_site": "Fabre Hydravion 'Canard' - original float only",
+  "status": "on_display",
+  "f": "An original float from Henri Fabre's 1910 Canard, the machine that made the first powered take-off from water on the Étang de Berre, is shown at the back of the workshop area. Only the float survives here, not the aircraft.",
+  "issues": [
+   "mismatch vs DB: completeness 'complete' but museum shows only an original float (should be component/section)"
+  ],
+  "confidence": "high"
+ },
+ "18486": {
+  "url": "https://www.hydravions-biscarrosse.com/fiche-visite-en-francais.php",
+  "serial": null,
+  "variant_site": "Macchi M.39",
+  "status": "on_display",
+  "f": "A red Macchi M.39 hangs from the ceiling in the racing-seaplane section, representing Italy's 1926 Schneider Trophy entry. Its port wing is slightly longer than the starboard one to help it turn tighter on the left-hand-only race circuit.",
+  "issues": [
+   "replica not noted: museum does not say original or reproduction; the only known original M.39 is in Italy, so this is very likely a replica - check before keeping is_replica=false"
+  ],
+  "confidence": "medium"
+ },
+ "18485": {
+  "url": "https://www.hydravions-biscarrosse.com/fiche-visite-en-francais.php",
+  "serial": null,
+  "variant_site": "Donnet-Lévêque (1912 flying boat) - full-size reproduction",
+  "status": "on_display",
+  "f": "A full-size reproduction of the 1912 Donnet-Lévêque, designed by François Denhaut as the first flying boat with a hull, stands in the exhibition hall. The type introduced the stepped hull that let it unstick from the water and was the first seaplane built in series, for the French Navy.",
+  "issues": [
+   "replica not noted: museum calls it a full-size reproduction but DB is_replica=false",
+   "variant: museum does not say 'Type A'; DB model designation unconfirmed"
+  ],
+  "confidence": "high"
+ }
+}

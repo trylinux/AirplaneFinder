@@ -1,0 +1,40 @@
+{
+  "museum_id": 703,
+  "aircraft_patches": [
+    {
+      "id": 10167,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Jenny",
+          "JN4",
+          "Canuck",
+          "Curtiss Jenny",
+          "CurtissJenny",
+          "JN-4Can",
+          "SN-426"
+        ]
+      },
+      "why": "The museum describes its Jenny as a 2/3-scale homebuilt replica. The museum gives the Jenny's serial as SN-426."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 10165,
+      "expect": [
+        "TV",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says the TV-2 is currently undergoing restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

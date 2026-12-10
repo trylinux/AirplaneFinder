@@ -1,6 +1,6 @@
 # Missing-aircraft import — 2026-12-10
 
-69 aircraft that museums list on their own live pages but the database lacked, drawn from the batch 20–22 and Chrome-pass candidate lists (129 candidates). Built by `build_missing_import.py`; every row passes the app's `_validate_aircraft_row`, every `museum_name` matches a live record exactly, and no tail number clashes with an existing record.
+69 aircraft that museums list on their own live pages but the database lacked, drawn from the batch 20–22 and Chrome-pass candidate lists (129 candidates). Built by `build_missing_import.py` (one CSV per museum, `*_missing_dec2026_aircraft.csv`; already applied 2026-12-10); every row passes the app's `_validate_aircraft_row`, every `museum_name` matches a live record exactly, and no tail number clashes with an existing record.
 
 **Import once only:** rows without a tail number are not de-duplicated by bulk_import.
 

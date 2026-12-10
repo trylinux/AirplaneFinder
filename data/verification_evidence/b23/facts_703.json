@@ -1,0 +1,63 @@
+{
+ "10164": {
+  "url": "https://delandnavalairmuseum.org/projects/f-14-tomcat/",
+  "serial": null,
+  "variant_site": "Grumman F-14 Tomcat (variant not stated)",
+  "status": "on_display",
+  "f": "Presented to the museum by the US Navy in 2005, this Tomcat made its last flight into DeLand, flying passes over the town before landing and taxiing up to the crowd. Demilitarized, it now sits as a static exhibit beside the east side of the museum building, maintained with help from Embry-Riddle's student restoration club, and a steel sun shelter is being funded for it.",
+  "issues": [
+   "museum publishes no BuNo or variant; DB BuNo 161426 corroborated by secondary source (F-14 Association display list, f-14association.com/images/display/display-161426.htm, title only)",
+   "DB construction_number 436 unverified (site gives none)"
+  ],
+  "confidence": "medium"
+ },
+ "10166": {
+  "url": "https://delandnavalairmuseum.org/projects/sikorsky-ho5s-1-s-52-helicopter/",
+  "serial": null,
+  "variant_site": "Sikorsky HO5S-1 (S-52)",
+  "status": "on_display",
+  "f": "Built in 1952, this HO5S-1 flew casualty evacuation in Korea under the call sign WB41, logging more than 970 combat hours without being damaged. Fred and Nancy Clark of Orlando Helicopter Airways donated it in 1998; its sister ship WB42 went to the Smithsonian.",
+  "issues": [
+   "museum publishes no BuNo (only call sign WB41); DB serial empty, consistent"
+  ],
+  "confidence": "high"
+ },
+ "10167": {
+  "url": "https://delandnavalairmuseum.org/projects/jenny-aircraft-replica/",
+  "serial": "SN-426",
+  "variant_site": "Curtiss JN-4 Jenny 2/3-scale homebuilt replica",
+  "status": "on_display",
+  "f": "A two-thirds-scale homebuilt Jenny made by the late Thomas James Ryan at Spruce Creek Fly-In, powered by a 65 hp three-cylinder Geo Metro engine and finished in yellow with Navy insignia. Donated by Daytona Beach International Airport and Volusia County, it is shown inside the Ronald Herman restoration building behind the museum.",
+  "issues": [
+   "mismatch vs DB: serial (museum gives SN-426, DB construction_number/tail empty)",
+   "replica not noted in DB name/variant fields: 2/3-scale homebuilt replica (only DB description says replica)",
+   "note: Jenny SN-426 resembles F-14 record 10164's cn 436 - check for cross-record seeding error"
+  ],
+  "confidence": "high"
+ },
+ "10163": {
+  "url": "https://delandnavalairmuseum.org/projects/tbf-avenger/",
+  "serial": null,
+  "variant_site": "Grumman TBF Avenger (variant not stated)",
+  "status": "on_display",
+  "f": "This Avenger went into Lake Michigan during a 1943 training flight and lay there for over half a century before recovery. An all-volunteer crew spent 14 years restoring it with community-donated materials and funds, and it is now a permanent exhibit, with a cockpit simulator planned.",
+  "issues": [
+   "museum publishes no BuNo; DB serial empty, consistent",
+   "site text partly contradictory: says the 14-year restoration is completed and on public display, but also 'once fully restored'; brochure (2023) calls it a 'Restoration Project' - kept on_display"
+  ],
+  "confidence": "medium"
+ },
+ "10165": {
+  "url": "https://delandnavalairmuseum.org/projects/tv2-t-33-shooting-star/",
+  "serial": null,
+  "variant_site": "Lockheed TV-2 / T-33 Shooting Star (museum brochure says RT-33A)",
+  "status": "under_restoration",
+  "f": "A privately donated TV-2, the Navy trainer version of the T-33, which volunteers are currently restoring at the museum.",
+  "issues": [
+   "mismatch vs DB: status (museum says undergoing restoration; DB on_display)",
+   "possible variant mismatch: projects page says TV2, museum's 2023 brochure captions it 'RT33A Restoration'; also site claims an extended nose section, typical of RT-33A not TV-2",
+   "museum publishes no serial"
+  ],
+  "confidence": "medium"
+ }
+}

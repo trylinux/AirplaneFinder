@@ -1,0 +1,37 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 23 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 31087,
+      "expect": [
+        "C-119",
+        "53-8076"
+      ],
+      "museum_id": 4722,
+      "why": "Museum of Flight and Aerial Firefighting: the museum says it has exactly two C-119s, matched to records 31085 and 31086; C-119L N8505A is not one of them (probably a Hawkins & Powers airframe on the airport side)."
+    },
+    {
+      "id": 31088,
+      "expect": [
+        "C-119",
+        "53-8150"
+      ],
+      "museum_id": 4722,
+      "why": "Museum of Flight and Aerial Firefighting: the museum says it has exactly two C-119s, matched to records 31085 and 31086; C-119L N37636 is not one of them."
+    },
+    {
+      "id": 22034,
+      "expect": [
+        "DH.82",
+        "T5458"
+      ],
+      "museum_id": 2861,
+      "why": "Narromine Aviation Museum: Tiger Moth T5458/VH-KBX is not in the museum's collection list; it was probably seeded from a photo-collection credit."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

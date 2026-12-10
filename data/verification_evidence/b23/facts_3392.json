@@ -1,0 +1,62 @@
+{
+ "25573": {
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-goddard-rocket-garden/",
+  "serial": null,
+  "variant_site": "Apollo Command Module (model)",
+  "status": "on_display",
+  "f": "A non-flight model of the Apollo command module displayed outdoors in the Goddard rocket garden; it is also pictured on the visitor center's permanent-exhibits page.",
+  "issues": [
+   "replica not noted: museum calls it a model; DB description says so but is_replica=false",
+   "rocket garden page last updated Mar 2023; presence also supported by current permanent-exhibits page (https://www.nasa.gov/goddard/visitor-center/permanent-exhibits/)"
+  ],
+  "confidence": "high"
+ },
+ "25570": {
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-goddard-rocket-garden/",
+  "serial": null,
+  "variant_site": "Brunswick/Aerolab/ARC Argo D-4 Javelin",
+  "status": "on_display",
+  "f": "Real ex-flight sounding-rocket hardware shown without fuel and launcher guides, stacked as a four-stage Javelin: Honest John first stage, two Nike M5E1 middle stages and an X-248 upper stage with payload shroud.",
+  "issues": [
+   "museum credits Brunswick Corporation/Aerolab/ARC jointly; DB manufacturer Aerolab only (minor)",
+   "some components removed for safety per museum",
+   "rocket garden page last updated Mar 2023"
+  ],
+  "confidence": "high"
+ },
+ "25569": {
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-goddard-rocket-garden/",
+  "serial": null,
+  "variant_site": "Bristol Aerospace Black Brant VIII",
+  "status": "on_display",
+  "f": "Two-stage Black Brant VIII built around a surplus Army Nike M5E1 booster with a Black Brant V second stage, displayed as real flight hardware minus fuel and some fragile components.",
+  "issues": [
+   "rocket garden page last updated Mar 2023"
+  ],
+  "confidence": "high"
+ },
+ "25572": {
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-goddard-rocket-garden/",
+  "serial": null,
+  "variant_site": "Douglas/Aerojet/ABL Delta-B (Thor-Delta) satellite launch vehicle",
+  "status": "on_display",
+  "f": "This Delta-B is a mechanical systems test unit rather than a flown vehicle, though most of its hardware is genuine; it was the centerpiece of the U.S. Pavilion at the New York World's Fair in the early 1960s.",
+  "issues": [
+   "not flight hardware: museum identifies it as a mechanical systems test unit; DB does not note this (is_replica=false, completeness complete)",
+   "separate Delta payload shroud (actual flight hardware) is folded into this record's description; listed in missing file as a candidate",
+   "rocket garden page last updated Mar 2023"
+  ],
+  "confidence": "high"
+ },
+ "25571": {
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-goddard-rocket-garden/",
+  "serial": null,
+  "variant_site": "Nike/Thiokol-AstroMet Tomahawk",
+  "status": "on_display",
+  "f": "Two-stage Nike-Tomahawk sounding rocket using a Nike Ajax M5E1 booster, shown as real flight hardware with fuel and some components removed.",
+  "issues": [
+   "rocket garden page last updated Mar 2023"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2933,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21930,
+      "expect": [
+        "AS.10",
+        "HN631"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum's contact page links the group restoring Airspeed Oxford HN631."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

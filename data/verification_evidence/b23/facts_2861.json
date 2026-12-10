@@ -1,0 +1,64 @@
+{
+ "22033": {
+  "url": "http://narromineaviationmuseum.org.au/our-collection/",
+  "serial": null,
+  "variant_site": "CAC Sabre jet fighter (1955)",
+  "status": "on_display",
+  "f": "A RAAF CAC Sabre dating from 1955 that visitors can see by arrangement rather than in the main galleries; it stands in the wartime Bellman hangar on the aerodrome after earlier service as a gate guard at RAAF stores depots.",
+  "issues": [
+   "museum site gives no serial; A94-915 and Bellman-hangar location confirmed only by secondary source adf-serials.com.au survivors list",
+   "mismatch vs DB: variant - A94-915 falls in the Mk 30 serial block (A94-901..922; AirHistory.net also captions it Mk30) and the museum's 1955 date fits Mk 30, not Mk 32 (built 1957-61)",
+   "status nuance: viewable by arrangement only"
+  ],
+  "confidence": "medium"
+ },
+ "22034": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Our Collection page enumerates its aircraft (Wright Flyer A replica, Corben Super Ace, Hawkridge Venture, Sabre) and no Tiger Moth is among them; Tiger Moths appear only in history text and as models on the aerodrome diorama",
+   "possible bad seed record: AirHistory.net search hits link VH-KBX/T5458 (later VH-KPQ) to a 'Narromine Aviation Museum' original photo collection, i.e. a photo credit rather than a held airframe (AirHistory page itself returned 403, not verified)"
+  ],
+  "confidence": "medium"
+ },
+ "22037": {
+  "url": "http://narromineaviationmuseum.org.au/2016/08/the-wright-flyer-replica/",
+  "serial": null,
+  "variant_site": "Wright Flyer Model A (1907) flyable replica, built 2005",
+  "status": "on_display",
+  "f": "Built locally by the Hayden family and billed as the first flyable reproduction of the 1907 Wright Model A, it flew around Narromine between 2005 and 2013. Insurance difficulties ended its flying, and it moved into the museum's new wing in 2015, shown alongside the jigs used to build it and with Wilbur and Orville mannequins.",
+  "issues": [
+   "mismatch vs DB: replica not noted - is_replica is false but the museum describes it as a replica",
+   "museum site gives no registration; VH-SOF supported only by AirHistory.net search results (secondary)"
+  ],
+  "confidence": "high"
+ },
+ "22035": {
+  "url": "http://narromineaviationmuseum.org.au/what-to-see/",
+  "serial": null,
+  "variant_site": "Corben Super Ace homebuilt (1938)",
+  "status": "on_display",
+  "f": "An original 1938 homebuilt Corben Super Ace that turned up in a farm shed and has since been restored; the museum describes it as the only surviving example.",
+  "issues": [
+   "no registration on museum site (DB also has none)"
+  ],
+  "confidence": "high"
+ },
+ "22036": {
+  "url": "http://narromineaviationmuseum.org.au/what-to-see/",
+  "serial": null,
+  "variant_site": "Hawkridge Venture glider (1953)",
+  "status": "on_display",
+  "f": "An original 1953 Venture glider, the first glider flown by the Dubbo Gliding Club after three years of construction under the Dubbo Showground pavilion; it was later recovered from a farm shed, restored, and is shown in the 2016 wing.",
+  "issues": [
+   "museum site gives no registration; VH-GDU not confirmed",
+   "Post-War Era timeline (stored copy via WebFetch; Dubbo build history relies on it) mentions only the Venture's rudder being displayed - likely written before the full glider was restored",
+   "DB says British-built; museum says built at Dubbo Showground - check description",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ }
+}

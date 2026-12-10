@@ -1,0 +1,112 @@
+{
+ "31089": {
+  "url": "https://www.museumofflight.us/aircraft",
+  "serial": "N6252X",
+  "variant_site": "Aero Commander 500",
+  "status": "on_display",
+  "f": "A 1962-built Aero Commander 500 that spent roughly 4,000 flight hours as an air-attack platform, circling above wildfires to coordinate aircraft over the fire. Bridger Aerospace of Bozeman, Montana donated it to the museum in June 2022.",
+  "issues": [
+   "mismatch vs DB: serial (DB tail_number blank; museum text gives registration N6252X - add it)",
+   "DB aliases include 'Shrike Commander', which is a different later variant; museum calls it a plain 500"
+  ],
+  "confidence": "high"
+ },
+ "31085": {
+  "url": "https://www.museumofflight.us/virtual-tours",
+  "serial": "N5215R",
+  "variant_site": "Fairchild C-119 Flying Boxcar (Tanker 06)",
+  "status": "on_display",
+  "f": "Former Royal Canadian Air Force Flying Boxcar bought by Hawkins & Powers in the 1970s and used for spraying, film work and cargo rather than as a tanker; it stood in for the Spruce Goose in the film The Aviator. It is displayed in RCAF Air Transport Command colours with the number 06 and is on loan from the U.S. Forest Service.",
+  "issues": [
+   "museum pages name it only 'C-119 Tanker 06' with no registration; identity N5215R / c/n 10773 / RCAF 22108 settled from secondary sources (airhistory.net registration page - stored copy; warbirdregistry.org RCAF 22108 page)",
+   "stored copy",
+   "museum calls it a C-119, not specifically C-119G"
+  ],
+  "confidence": "medium"
+ },
+ "31086": {
+  "url": "https://www.museumofflight.us/virtual-tours",
+  "serial": "N5216R (painted); N3935 per DB",
+  "variant_site": "Fairchild C-119 Flying Boxcar (Tanker 136, jet pod)",
+  "status": "on_display",
+  "f": "Ex-RCAF Flying Boxcar that Hawkins & Powers flew as a firefighting air tanker, fitted with an auxiliary jet engine pod above the fuselage. It now wears Tanker 136 markings with the registration N5216R painted on the boom, and is on loan from the U.S. Forest Service.",
+  "issues": [
+   "mismatch vs DB: serial - museum photos show N5216R painted on the aircraft; DB uses N3935. airhistory.net airframe c/n 10824 page (stored copy) says N5216R/Tanker 136 are display markings never officially registered to this airframe, so DB N3935 / RCAF 22113 is likely still the true identity - add N5216R as alias",
+   "stored copy",
+   "serial read from museum photos"
+  ],
+  "confidence": "medium"
+ },
+ "31087": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: aircraft page states the museum holds exactly two C-119s (Tanker 06 and Tanker 136), both matched to other DB records",
+   "possible duplicate / bad seed: C-119L N8505A likely a Hawkins & Powers airframe stored on the Greybull airport side rather than a museum exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "31088": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: aircraft page states the museum holds exactly two C-119s (Tanker 06 and Tanker 136), both matched to other DB records",
+   "possible duplicate / bad seed: C-119L N37636 likely a Hawkins & Powers airframe stored on the Greybull airport side rather than a museum exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "31081": {
+  "url": "https://www.museumofflight.us/aircraft",
+  "serial": null,
+  "variant_site": "Beech 18 / Twin Beech",
+  "status": "on_display",
+  "f": "A bare-metal Twin Beech that the U.S. Forest Service once used for carrying smokejumpers and cargo; it is on loan to the museum from the Forest Service.",
+  "issues": [
+   "museum gives no registration or variant; DB C-45F N7391C / 44-87201 not confirmed by museum (no registration readable in museum photos)",
+   "matched on type only (museum lists a single Twin Beech)"
+  ],
+  "confidence": "medium"
+ },
+ "31084": {
+  "url": "https://www.museumofflight.us/aircraft",
+  "serial": "N1365N",
+  "variant_site": "Boeing KC-97 (Tanker 97)",
+  "status": "on_display",
+  "f": "A former Hawkins & Powers KC-97 tanker, marked as Tanker 97, that was towed from the Greybull airport ramp across the field into the museum on 1 February 2025 after part of the fence was removed. It went on public display when the museum reopened in spring 2025 and is part of the permanent collection.",
+  "issues": [
+   "mismatch vs DB: serial - museum photo shows N1365N on the aircraft; DB has N97HB / 52-0918 / c/n 16612. Search results on airhistory.net tie N1365N to a different airframe (c/n 16729), so the DB identity is likely wrong; museum describes only one KC-97",
+   "serial read from museum photo"
+  ],
+  "confidence": "medium"
+ },
+ "31082": {
+  "url": "https://www.museumofflight.us/virtual-tours",
+  "serial": "N6884C",
+  "variant_site": "Consolidated PB4Y-2 Privateer (Tanker 127)",
+  "status": "on_display",
+  "f": "A Navy Privateer that later flew fire-bombing missions for Hawkins & Powers as Tanker 127. It is privately owned and displayed at the museum.",
+  "issues": [
+   "mismatch vs DB: variant/designation - museum calls it PB4Y-2; DB model is P4Y-2",
+   "serial read from museum photos"
+  ],
+  "confidence": "medium"
+ },
+ "31083": {
+  "url": "https://www.museumofflight.us/virtual-tours",
+  "serial": "N7962C",
+  "variant_site": "Consolidated PB4Y-2 Privateer (Tanker 126)",
+  "status": "on_display",
+  "f": "A Navy Privateer converted into a Hawkins & Powers air tanker that flew as Tanker 126 and is shown in museum photos making a retardant drop. It is privately owned and displayed at the museum.",
+  "issues": [
+   "mismatch vs DB: variant/designation - museum calls it PB4Y-2; DB model is P4Y-2",
+   "serial read from museum photos"
+  ],
+  "confidence": "medium"
+ }
+}
