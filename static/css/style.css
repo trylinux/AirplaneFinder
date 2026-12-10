@@ -499,3 +499,18 @@ pre code { font-size: inherit; }
     .result-table td:nth-child(n+3) { display: inline; margin-right: 14px; font-family: var(--ui); font-size: 14px; color: var(--ink-2); }
     .result-table tbody tr:hover td:first-child, .register tbody tr:hover td:first-child { box-shadow: none; }
 }
+
+/* Presence confidence: how sure we are an aircraft is at a museum.
+   Text always carries the meaning; the marker shape and colour only repeat it. */
+.presence { display: inline-flex; align-items: center; gap: 6px; font-family: var(--ui); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.presence::before { content: ""; width: 9px; height: 9px; flex: none; border: 1.5px solid currentColor; }
+.presence-confirmed { color: var(--green); }
+.presence-confirmed::before { background: currentColor; }
+.presence-listed { color: var(--ink); }
+.presence-listed::before { background: linear-gradient(135deg, currentColor 50%, transparent 50%); }
+.presence-reported { color: var(--ochre); }
+.presence-unverified { color: var(--ink-2); font-weight: 500; }
+.presence-unverified::before { border-style: dashed; }
+.presence-note { display: block; font-family: var(--ui); font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.presence-filter { display: inline-flex; align-items: center; gap: 6px; font-family: var(--ui); font-size: 14px; margin: 8px 16px 8px 0; }
+.presence-summary { font-family: var(--ui); font-size: 14px; color: var(--ink-2); margin: 6px 0 10px; }

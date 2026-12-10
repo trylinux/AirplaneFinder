@@ -83,6 +83,7 @@
             <p>Search aircraft by tail number, model, variant, name, manufacturer, or alias (e.g. "B29", "Superfortress").</p>
             <table class="param-table">
                 <tr><td><code>q</code></td><td>Search query (optional)</td></tr>
+                <tr><td><code>presence</code></td><td><code>confirmed</code>, <code>listed</code> or <code>reported</code>: only aircraft with an on_display museum link whose evidence is at least that strong (see Exhibits)</td></tr>
                 <tr><td><code>completeness</code></td><td><code>partial</code> for everything that is not a whole airframe, or one exact value (<code>complete</code>, <code>cockpit</code>, <code>fuselage</code>, <code>section</code>, <code>wreckage</code>)</td></tr>
                 <tr><td><code>replica</code></td><td><code>true</code> for replicas and mock-ups only, <code>false</code> to leave them out</td></tr>
                 <tr><td><code>designation</code></td><td>Exact designation filter, comma-separated for several (<code>SR-71</code>, <code>Harrier, AV-8</code>). Matches model or model+variant by normalised key, so unlike <code>q</code> it never substring-matches</td></tr>
@@ -242,7 +243,8 @@
                 <code>/api/v1/exhibits</code>
                 <span class="badge status-on_display">readwrite</span>
             </div>
-            <p>Link an aircraft to a museum. Required: <code>aircraft_id</code>, <code>museum_id</code>. Optional: <code>display_status</code> (<code>on_display</code>, <code>in_storage</code>, <code>under_restoration</code>), <code>notes</code>.</p>
+            <p>Link an aircraft to a museum. Required: <code>aircraft_id</code>, <code>museum_id</code>. Optional: <code>display_status</code> (<code>on_display</code>, <code>in_storage</code>, <code>under_restoration</code>), <code>notes</code>, <code>presence_confidence</code>, <code>verified_at</code>, <code>verified_url</code>.</p>
+            <p><strong>presence_confidence</strong> records how sure the register is that the aircraft is at that museum: <code>confirmed</code> (the museum's own website names this airframe), <code>listed</code> (it lists the type only), <code>reported</code> (only registries, imagery or other sources place it there) or <code>unverified</code> (the default: no current evidence, or the museum's own list omits it). <code>verified_at</code> is the YYYY-MM-DD date the evidence was checked, and <code>verified_url</code> the page checked. Setting <code>confirmed</code> without a date dates it today. Responses also carry <code>presence_effective</code>: a confirmation older than two years reads <code>listed</code> until it is re-checked.</p>
         </div>
 
         <div class="endpoint">
@@ -251,7 +253,16 @@
                 <code>/api/v1/exhibits/{id}</code>
                 <span class="badge status-on_display">readwrite</span>
             </div>
-            <p>Update exhibit status or notes.</p>
+            <p>Update exhibit status, notes or presence fields (<code>presence_confidence</code>, <code>verified_at</code>, <code>verified_url</code>).</p>
+        </div>
+
+        <div class="endpoint">
+            <div class="endpoint-header">
+                <span class="method post">POST</span>
+                <code>/api/v1/exhibits/presence</code>
+                <span class="badge status-under_restoration">admin</span>
+            </div>
+            <p>Set presence evidence on up to 1000 exhibits at once: <code>{"updates": [{"id", "aircraft_id", "museum_id", "expect", "presence_confidence", "verified_at", "verified_url"}], "dry_run": false}</code>. A row is applied only if the exhibit still links that aircraft to that museum and its current <code>presence_confidence</code> equals <code>expect</code>; otherwise it is skipped and reported. One invalid row rejects the whole request.</p>
         </div>
 
         <div class="endpoint">

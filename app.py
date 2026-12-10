@@ -51,6 +51,7 @@ from models import (
     Source, AircraftCitation, MuseumCitation,
     join_designation, split_designations,
     AIRFRAME_COMPLETENESS_VALUES, AIRFRAME_COMPLETENESS_DEFAULT,
+    PRESENCE_CONFIDENCE_ORDER, PRESENCE_CONFIDENCE_VALUES, PRESENCE_STALE_DAYS,
 )
 from geocoder import resolve_location
 from email_service import EmailDeliveryError, email_is_configured, send_transactional_email
@@ -175,6 +176,17 @@ def create_app():
 
 app = create_app()
 app.jinja_env.filters['safe_http_url'] = safe_http_url
+# Presence-confidence wording for templates; see models.PRESENCE_CONFIDENCE_ORDER.
+app.jinja_env.globals['presence_short'] = {
+    "confirmed": "Confirmed", "listed": "Type listed",
+    "reported": "Reported", "unverified": "Unverified",
+}
+app.jinja_env.globals['presence_help'] = {
+    "confirmed": "The museum's own website names this aircraft (checked within the last two years).",
+    "listed": "The museum lists this type, but its website does not identify this airframe, or the confirmation is over two years old.",
+    "reported": "Registries, imagery or other sources place this aircraft here; the museum's own website has not confirmed it.",
+    "unverified": "No current evidence, or the museum's own list does not include it. It may have moved.",
+}
 
 
 @app.errorhandler(HTTPException)
@@ -1861,6 +1873,17 @@ def api_aircraft_search():
     elif completeness:
         return jsonify({"error": "completeness must be 'partial' or one of "
                                  f"{sorted(_COMPLETENESS_VALUES)}"}), 400
+    # ?presence=confirmed|listed|reported: only aircraft with a public
+    # (on_display) museum link whose evidence is at least that strong.
+    presence = request.args.get("presence", "").strip().lower()
+    if presence:
+        if presence not in PRESENCE_CONFIDENCE_ORDER[:-1]:
+            return jsonify({"error": "presence must be one of "
+                                     f"{list(PRESENCE_CONFIDENCE_ORDER[:-1])}"}), 400
+        query = query.filter(Aircraft.id.in_(
+            db.session.query(AircraftMuseum.aircraft_id)
+            .filter(AircraftMuseum.display_status == _DISPLAY_STATUS_VIEWABLE)
+            .filter(_presence_at_least(presence))))
     # Honor ?sort_by=field&sort_dir=asc|desc; default ordering otherwise.
     query = _apply_sort(
         query, _AIRCRAFT_SORT_COLUMNS,
@@ -1897,6 +1920,7 @@ def api_aircraft_detail(aircraft_id):
             **lnk.museum.to_dict(),
             "display_status": lnk.display_status,
             "notes": lnk.notes,
+            **lnk.presence_dict(),
             "link_id": lnk.id,
         }
         for lnk in links
@@ -1972,6 +1996,7 @@ def api_museum_detail(museum_id):
             **lnk.aircraft.to_dict(),
             "display_status": lnk.display_status,
             "notes": lnk.notes,
+            **lnk.presence_dict(),
             "link_id": lnk.id,
         }
         for lnk in links
@@ -2376,6 +2401,62 @@ _MILITARY_CIVILIAN_VALUES = {"military", "civilian"}
 # no longer accepted. See migrate_display_status_drop_on_loan.sql.
 _DISPLAY_STATUS_VALUES = {"on_display", "in_storage", "under_restoration"}
 _DISPLAY_STATUS_VIEWABLE = "on_display"  # the one value visitors see filtered by
+
+
+def _presence_payload(data, errors):
+    """Validate the presence fields of an exhibit write; return the cleaned
+    subset that was supplied. Setting 'confirmed' without a date dates it
+    today: an undated confirmation would show as stale at once."""
+    out = {}
+    if "presence_confidence" in data:
+        v = data["presence_confidence"]
+        if not isinstance(v, str) or v.strip().lower() not in PRESENCE_CONFIDENCE_VALUES:
+            errors.append({"field": "presence_confidence",
+                           "message": f"must be one of {list(PRESENCE_CONFIDENCE_ORDER)}"})
+        else:
+            out["presence_confidence"] = v.strip().lower()
+    if "verified_at" in data:
+        v = data["verified_at"]
+        if v in (None, ""):
+            out["verified_at"] = None
+        else:
+            try:
+                out["verified_at"] = (datetime.strptime(v, "%Y-%m-%d").date()
+                                      if isinstance(v, str) and len(v) == 10 else None)
+            except ValueError:
+                out["verified_at"] = None
+            if out["verified_at"] is None:
+                errors.append({"field": "verified_at", "message": "must be a YYYY-MM-DD date or null"})
+            elif out["verified_at"] > datetime.now(timezone.utc).date():
+                errors.append({"field": "verified_at", "message": "cannot be in the future"})
+    if "verified_url" in data:
+        v = data["verified_url"]
+        if v in (None, ""):
+            out["verified_url"] = None
+        elif not isinstance(v, str) or len(v) > 500 or not safe_http_url(v):
+            errors.append({"field": "verified_url",
+                           "message": "must be an absolute HTTP or HTTPS URL of at most 500 characters"})
+        else:
+            out["verified_url"] = v
+    if out.get("presence_confidence") == "confirmed" and "verified_at" not in data:
+        out["verified_at"] = datetime.now(timezone.utc).date()
+    return out
+
+
+def _presence_at_least(level):
+    """SQL condition on AircraftMuseum: effective presence at least `level`.
+    Mirrors AircraftMuseum.presence_effective: a stale or undated
+    'confirmed' counts as 'listed'."""
+    cutoff = datetime.now(timezone.utc).date() - timedelta(days=PRESENCE_STALE_DAYS)
+    fresh = and_(AircraftMuseum.presence_confidence == "confirmed",
+                 AircraftMuseum.verified_at.isnot(None),
+                 AircraftMuseum.verified_at >= cutoff)
+    if level == "confirmed":
+        return fresh
+    allowed = PRESENCE_CONFIDENCE_ORDER[:PRESENCE_CONFIDENCE_ORDER.index(level) + 1]
+    return AircraftMuseum.presence_confidence.in_(allowed)
+
+
 _REGION_VALUES = {
     "North America", "Europe", "Asia", "Asia-Pacific", "South America",
     "Oceania", "Africa", "Middle East",
@@ -3581,12 +3662,17 @@ def api_create_exhibit():
         }), 400
     if data.get("notes") is not None and not isinstance(data["notes"], str):
         return jsonify({"error": "notes must be text."}), 400
+    presence_errors = []
+    presence = _presence_payload(data, presence_errors)
+    if presence_errors:
+        return jsonify(error="Invalid presence fields.", errors=presence_errors), 400
 
     link = AircraftMuseum(
         aircraft_id=data["aircraft_id"],
         museum_id=data["museum_id"],
         display_status=status,
         notes=data.get("notes"),
+        **presence,
     )
     db.session.add(link)
     _increment_contribution()
@@ -3600,7 +3686,7 @@ def api_create_exhibit():
 @api_auth_required("readwrite")
 @catalog_fields(AircraftMuseum)
 def api_update_exhibit(link_id):
-    """Update an exhibit link (status, notes)."""
+    """Update an exhibit link (status, notes, presence_confidence, verified_at, verified_url)."""
     link = AircraftMuseum.query.get_or_404(link_id)
 
     # Scope check
@@ -3618,14 +3704,99 @@ def api_update_exhibit(link_id):
         }), 400
     if data.get("notes") is not None and not isinstance(data["notes"], str):
         return jsonify({"error": "notes must be text."}), 400
+    presence_errors = []
+    presence = _presence_payload(data, presence_errors)
+    if presence_errors:
+        return jsonify(error="Invalid presence fields.", errors=presence_errors), 400
     for field in ["display_status", "notes"]:
         if field in data:
             setattr(link, field, data[field])
+    for field, value in presence.items():
+        setattr(link, field, value)
     _increment_contribution()
     db.session.commit()
     user = _get_effective_user()
     change_log.info(f"EXHIBIT_UPDATE id={link_id} by={user.username}")
     return jsonify(link.to_dict())
+
+
+_PRESENCE_BULK_MAX = 1000
+
+
+@app.route("/api/v1/exhibits/presence", methods=["POST"])
+@api_auth_required("admin")
+def api_bulk_exhibit_presence():
+    """Set presence evidence on many exhibit links in one guarded request.
+
+    Body: {"updates": [{"id": <link_id>, "aircraft_id": .., "museum_id": ..,
+    "expect": "<current presence_confidence>", "presence_confidence": ..,
+    "verified_at": .., "verified_url": ..}, ...], "dry_run": false}
+
+    Each row is applied only if the link still joins that aircraft to that
+    museum and its current level equals ``expect``, so a re-run, or a link a
+    curator edited since the evidence was gathered, is skipped rather than
+    overwritten. Invalid rows are reported and nothing is written. Admin only;
+    at most 1000 rows per request.
+    """
+    data = request.get_json(silent=True) or {}
+    rows = data.get("updates")
+    dry_run = data.get("dry_run", False)
+    if not isinstance(rows, list) or not rows:
+        return jsonify({"error": "updates must be a non-empty list."}), 400
+    if len(rows) > _PRESENCE_BULK_MAX:
+        return jsonify({"error": f"at most {_PRESENCE_BULK_MAX} updates per request."}), 400
+    if not isinstance(dry_run, bool):
+        return jsonify({"error": "dry_run must be a JSON boolean."}), 400
+
+    errors, clean = [], []
+    for n, row in enumerate(rows):
+        row_errors = []
+        if not isinstance(row, dict):
+            errors.append({"row": n, "errors": [{"field": "row", "message": "must be an object"}]})
+            continue
+        ids = {f: _coerce_int(row.get(f), f, row_errors) for f in ("id", "aircraft_id", "museum_id")}
+        for f, v in ids.items():
+            if v is None and not any(e["field"] == f for e in row_errors):
+                row_errors.append({"field": f, "message": "is required"})
+        expect = row.get("expect")
+        if expect not in PRESENCE_CONFIDENCE_VALUES:
+            row_errors.append({"field": "expect", "message": f"must be one of {list(PRESENCE_CONFIDENCE_ORDER)}"})
+        if "presence_confidence" not in row:
+            row_errors.append({"field": "presence_confidence", "message": "is required"})
+        values = _presence_payload(row, row_errors)
+        if row_errors:
+            errors.append({"row": n, "id": row.get("id"), "errors": row_errors})
+        else:
+            clean.append((ids, expect, values))
+    if errors:
+        return jsonify({"error": "Invalid updates; nothing was written.", "errors": errors[:50],
+                        "invalid": len(errors)}), 400
+
+    links = {lnk.id: lnk for lnk in AircraftMuseum.query.filter(
+        AircraftMuseum.id.in_([ids["id"] for ids, _, _ in clean])).all()}
+    updated, skipped = 0, []
+    for ids, expect, values in clean:
+        link = links.get(ids["id"])
+        if link is None:
+            skipped.append({"id": ids["id"], "reason": "no such exhibit"})
+        elif (link.aircraft_id, link.museum_id) != (ids["aircraft_id"], ids["museum_id"]):
+            skipped.append({"id": ids["id"], "reason": "exhibit now links a different aircraft or museum"})
+        elif (link.presence_confidence or "unverified") != expect:
+            skipped.append({"id": ids["id"], "reason": f"presence is now {link.presence_confidence}"})
+        else:
+            for field, value in values.items():
+                setattr(link, field, value)
+            updated += 1
+    if dry_run:
+        db.session.rollback()
+    else:
+        if updated:
+            _increment_contribution()
+        db.session.commit()
+        user = _get_effective_user()
+        change_log.info(f"EXHIBIT_PRESENCE_BULK updated={updated} skipped={len(skipped)} by={user.username}")
+    return jsonify({"dry_run": dry_run, "updated": updated, "skipped": len(skipped),
+                    "skipped_rows": skipped[:200]})
 
 
 @app.route("/api/v1/exhibits/<int:link_id>", methods=["DELETE"])
