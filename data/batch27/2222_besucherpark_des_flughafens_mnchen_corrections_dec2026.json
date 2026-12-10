@@ -1,0 +1,19 @@
+{
+  "museum_id": 2222,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16610,
+      "expect": [
+        "L-1049",
+        "D-ALEM"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The airport's historic-aircraft page: the Super Constellation is under restoration with Lufthansa Technik in 2026 and closed to visitors."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

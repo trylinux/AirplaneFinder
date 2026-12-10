@@ -1,0 +1,19 @@
+{
+  "museum_id": 2129,
+  "aircraft_patches": [
+    {
+      "id": 16977,
+      "expect": [
+        "Fw 200",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The airport's own page calls the Fw 200 a 2000s reconstruction (on loan from the Deutsches Technikmuseum)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

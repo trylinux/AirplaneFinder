@@ -1,0 +1,41 @@
+{
+ "11918": {
+  "url": "http://old.gvtm.ru/samolet-an-2",
+  "serial": null,
+  "variant_site": "Antonov An-2 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial unverified: museum pages give no registration or works number for CCCP-16068 / 1G164-22",
+   "current site gvtm.ru has no aircraft list; presence confirmed only by undated pages on legacy subdomain old.gvtm.ru",
+   "museum page is type-generic history",
+   "source note: museum's own legacy subdomain old.gvtm.ru; also http://old.gvtm.ru/v-muzee-vystavlen-legkiy-transportn"
+  ],
+  "confidence": "medium"
+ },
+ "11919": {
+  "url": "https://gvtm.ru/ekip",
+  "serial": null,
+  "variant_site": "EKIP (ЭКИП) lenticular aircraft, no variant/prototype designation given",
+  "status": "on_display",
+  "f": "A disc-shaped thick-wing craft from the EKIP programme led by Lev Shchukin, designed to fly as an aircraft or skim on an air cushion in ground effect. The museum presents it as the only surviving example of the type, displayed after the EKIP company folded in 2012.",
+  "issues": [
+   "museum gives no prototype designation or serial (cannot settle russianplanes.net identification query)"
+  ],
+  "confidence": "high"
+ },
+ "11917": {
+  "url": "http://old.gvtm.ru/samolet-yak-38",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-38 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial unverified: museum page gives no works number (DB 7977861052651) or bort number",
+   "current site gvtm.ru has no aircraft list; presence confirmed only by undated page on legacy subdomain old.gvtm.ru",
+   "museum page is type-generic history",
+   "source note: museum's own legacy subdomain old.gvtm.ru"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "museum_id": 1852,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.gnatdisplayteam.co.uk"
+    },
+    "set": {
+      "website": "https://gnatdisplayteam.com/"
+    },
+    "why": "gnatdisplayteam.co.uk fails TLS and redirects over http to gnatdisplayteam.com, the team's current site."
+  }
+}

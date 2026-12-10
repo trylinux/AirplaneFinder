@@ -1,0 +1,40 @@
+{
+  "museum_id": 2317,
+  "aircraft_patches": [
+    {
+      "id": 18269,
+      "expect": [
+        "C-47",
+        "315159"
+      ],
+      "set": {
+        "tail_number": "42-100825",
+        "aliases": [
+          "C47",
+          "C47B",
+          "DC-3",
+          "Dakota",
+          "Skytrain",
+          "25",
+          "Z-D8",
+          "DC3",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "43-15159",
+          "315159",
+          "The Argonia"
+        ]
+      },
+      "why": "The museum: the airframe's real serial is 42-100825 (439th TCG); it is painted as 43-15159 'The Argonia', the group commander's aircraft."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

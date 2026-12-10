@@ -1,0 +1,38 @@
+{
+  "museum_id": 3049,
+  "aircraft_patches": [
+    {
+      "id": 23238,
+      "expect": [
+        "DH.60",
+        "LN-KFM"
+      ],
+      "set": {
+        "variant": "M"
+      },
+      "why": "The association calls its Moth a DH.60M, LN-KFM."
+    },
+    {
+      "id": 23237,
+      "expect": [
+        "DH.82",
+        "189"
+      ],
+      "set": {
+        "aliases": [
+          "DH82",
+          "DH.82A",
+          "Tiger Moth",
+          "Jackaroo",
+          "TigerMoth",
+          "LN-KFT",
+          "SE-ALP"
+        ]
+      },
+      "why": "The association: Tiger Moth 189, civil LN-KFT (ex SE-ALP), built at Kjeller in 1935."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

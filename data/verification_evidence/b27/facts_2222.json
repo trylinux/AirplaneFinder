@@ -1,0 +1,42 @@
+{
+ "16610": {
+  "url": "https://www.munich-airport.de/historische-flugzeuge-im-besucherpark-30949798",
+  "serial": null,
+  "variant_site": "Lockheed L-1049G Super Constellation",
+  "status": "under_restoration",
+  "f": "Built in 1957 for Air France and later flown as a freighter by Compagnie Air Fret until 1976, this Super Constellation was shown at Düsseldorf and Frankfurt before arriving by road at Munich in 1993. Closed to visitors since the pandemic, it is being restored in 2026 jointly by the airport and Lufthansa Technik, including corrosion repair and a repaint in 1950s Lufthansa colours.",
+  "issues": [
+   "first-party: Flughafen München GmbH (operator) pages; also https://www.munich-airport.de/super-connie-wird-restauriert-interview-mit-florian-morasch-44432919",
+   "mismatch vs DB: status (museum says under restoration, interior closed; DB on_display)",
+   "museum gives no serial; it cites D-ALEM only as the Lufthansa aircraft that flew the first transatlantic service on 8 June 1955, yet the exhibit is a 1957 ex-Air France airframe, so D-ALEM is a commemorative (fake) marking",
+   "serial settled via secondary source airhistory.net (stored copy): c/n 1049G-4671, ex F-BHML, later painted D-ADAM and D-ALAP; DB construction_number empty"
+  ],
+  "confidence": "medium"
+ },
+ "16612": {
+  "url": "https://www.munich-airport.de/historische-flugzeuge-im-besucherpark-30949798",
+  "serial": null,
+  "variant_site": "CASA 352 (Spanish-built Junkers Ju 52/3m)",
+  "status": "on_display",
+  "f": "Built in Spain in 1949 for the Spanish Air Force, this CASA 352 saw service in the Ifni War of 1957-58, and a roof hatch with a machine-gun mount remains from that period. A collector brought it to Germany in 1971; it flew airshows and pleasure flights from Stuttgart until a final flight to Frankfurt in 1974, and the Munich airport company bought it in March 2000.",
+  "issues": [
+   "first-party: Flughafen München GmbH (operator) page",
+   "museum gives no registration; D-ANOY marking supported only by secondary airhistory.net search listings",
+   "site notes historic aircraft are temporarily closed (boarding) during renovation; still displayed outdoors"
+  ],
+  "confidence": "medium"
+ },
+ "16611": {
+  "url": "https://www.munich-airport.de/historische-flugzeuge-im-besucherpark-30949798",
+  "serial": null,
+  "variant_site": "Douglas DC-3 (C-53 Skytrooper)",
+  "status": "on_display",
+  "f": "Built in 1941, this C-53 was converted by the US Army into an Arctic configuration with extra fuel tanks and a navigator station. From 1942 it flew with several airlines including Pan Am and DDL until 1976, then was displayed at Frankfurt before being trucked to Munich in 1993 and restored.",
+  "issues": [
+   "first-party: Flughafen München GmbH (operator) page",
+   "museum gives no registration and calls it C-53 (no sub-variant); HB-IRN/C-53B supported only by secondary airhistory.net search listings; operator history given (Pan Am, DDL) does not mention Swissair, so HB-IRN is likely a livery marking",
+   "site notes historic aircraft are temporarily closed (boarding) during renovation; still displayed outdoors"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for National Space Centre (museum id 1952), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 1952,
+  "source_slug": "museum-1952",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 16258,
+      "expect": [
+        "Blue Streak",
+        "F16"
+      ],
+      "url": "https://www.spacecentre.co.uk/collections/categories/rockets/blue-streak/",
+      "description": "F16 was the final Blue Streak built; Liverpool Museum saved it from the Hawker Siddeley Dynamics line in 1971 and it stands in the Rocket Tower on loan from National Museums Liverpool. Because the vehicle was never finished, its engines and fittings are assorted spares, and the thin stainless-steel tanks are kept pressurised so they do not buckle on display."
+    },
+    {
+      "id": 16260,
+      "expect": [
+        "Soyuz",
+        null
+      ],
+      "url": "https://www.spacecentre.co.uk/collections/categories/satellites-and-spacecraft/soyuz-7k-ok-spacecraft/",
+      "description": "This Soyuz matches the external configuration of the 7K-OK version flown 1967-1971 and sits in the Welcome Hall. Its authenticity is uncertain: it carries substantial real internal hardware but also foam in the descent module, and may be an incomplete production vehicle later dressed up for display outside a factory in Georgia before the centre acquired it."
+    }
+  ]
+}

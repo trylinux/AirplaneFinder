@@ -1,0 +1,41 @@
+{
+ "10448": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site does not mention a Longster or Lane Community College airframe; DB status kept"
+  ],
+  "confidence": "low"
+ },
+ "10447": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no Mini Coupe on museum site; DB status kept"
+  ],
+  "confidence": "low"
+ },
+ "10446": {
+  "url": "https://oregonaviation.org/f/the-special-story-behind-the-story-specials-part-i",
+  "serial": "N1337N, c/n 1 (per tallyaero.com FAA-registry mirror; not on museum site)",
+  "variant_site": "Story Special 2 (museum spells it 'Story', designed by Tom Story with Dick Andrus, 1954)",
+  "status": "on_display",
+  "f": "One of two Story Specials built in 1954 by Oregonian Tom Story and Dick Andrus, a design descended from his Little Gee Bee, which itself was inspired by Wimpy. Story 2 was flown by Philo Lund and appeared with Story 1 on the first color Sport Aviation cover in June 1960.",
+  "issues": [
+   "mismatch vs DB: identity - DB aircraft_name 'Wimpy' conflates two different airframes. Wimpy is a 1937 Les Long design built by Swede Ralston (secondary: airport-data.com lists it as N15516, Ralston Special c/n 11, deregistered 2012); N1337N is Story Special 2 (1954). Remove the 'Wimpy' name from this record and add Wimpy separately (see missing_770.json)",
+   "spelling: museum and type name are 'Story' (Tom Story); DB/FAA use 'Storey'",
+   "serial settled from secondary source tallyaero.com (FAA mirror: registrant Oregon Aviation Historical Society, valid to 2028) - stored copy",
+   "unverified: not listed (site has no complete list); museum blog covers the Story Specials' history but does not state that Story 2 is on display",
+   "source note: first-party blog, OAHS"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2127,
+  "aircraft_patches": [
+    {
+      "id": 17257,
+      "expect": [
+        "Il-18",
+        "DDR-STE"
+      ],
+      "set": {
+        "construction_number": "10 20 05 101"
+      },
+      "why": "The museum's Il-18 page gives Werknummer 10 20 05 101 for DDR-STE."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

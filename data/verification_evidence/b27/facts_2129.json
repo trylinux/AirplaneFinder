@@ -1,0 +1,40 @@
+{
+ "16978": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: thf-berlin.de names exactly three historic aircraft on site (Il-14P, C-54, Fw 200, all Deutsches Technikmuseum loans); no Nord 262 mentioned anywhere on the site",
+   "possible bad seed record (N106TA)"
+  ],
+  "confidence": "medium"
+ },
+ "16976": {
+  "url": "https://www.thf-berlin.de/ihr-besuch/dauerausstellungen/flugzeugklassiker-am-thf",
+  "serial": "45-0557 (45-557; c/n 36010) per secondary source airhistory.net",
+  "variant_site": "Douglas C-54 Skymaster (variant not stated by museum; C-54G per airhistory.net)",
+  "status": "on_display",
+  "f": "A 1945-built Skymaster of the Berlin Airlift 'Rosinenbomber' type, owned by the Deutsches Technikmuseum and kept on permanent loan in the Tempelhof hangars, where it can be seen on guided tours.",
+  "issues": [
+   "serial not given by museum; 45-557 / c/n 36010 and Hangar 6 location settled via airhistory.net — stored copy",
+   "status: visible only on guided tours (hangar), not open display",
+   "source note: first-party: thf-berlin.de, Tempelhof Projekt GmbH"
+  ],
+  "confidence": "medium"
+ },
+ "16977": {
+  "url": "https://www.thf-berlin.de/ihr-besuch/dauerausstellungen/flugzeugklassiker-am-thf",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 200 Condor (variant not stated)",
+  "status": "on_display",
+  "f": "The only surviving Condor, rebuilt over roughly two decades in Bremen by volunteers and partners for the Deutsches Technikmuseum and moved into Tempelhof's Hangar 7 in June 2021; the museum describes it as a 2000s reconstruction. It is kept tow-ready and shown on guided tours.",
+  "issues": [
+   "replica not noted: museum calls it a 'Rekonstruktion der 2000er-Jahre'; DB is_replica=false and description ('fragments/structure') is outdated",
+   "status: visible only on guided tours (hangar)",
+   "source note: first-party: thf-berlin.de, Tempelhof Projekt GmbH"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "22820": {
+  "url": "https://robotmuseum.se/simulatorer/j35b-draken/",
+  "serial": null,
+  "variant_site": "J35B Draken",
+  "status": "on_display",
+  "f": "A genuine J35B Draken cockpit section that served with the F 18 wing at Tullinge, now fitted out as a flight simulator that visitors can book to practise take-offs, landings and simulated weapons runs.",
+  "issues": [
+   "serial not given by museum; 35244 unconfirmed",
+   "museum presents it as a bookable simulator (cockpit section), consistent with DB completeness=cockpit"
+  ],
+  "confidence": "medium"
+ },
+ "22821": {
+  "url": "https://www-static.robotmuseum.se/wp-content/uploads/J35OE_Har_landat.pdf",
+  "serial": "1419 (tillverkningsnummer per museum); ex-35373 per secondary",
+  "variant_site": "35 OE (J35Ö) Draken",
+  "status": "on_display",
+  "f": "An Austrian-export Draken, one of the rebuilt J35Ds sold to Austria and later bought back by Sweden for scrapping, which Saab instead donated to the museum. It was trucked to Arboga in June 2014 to be reassembled and set up outside the museum.",
+  "issues": [
+   "first-party source is a 2014 news PDF on museum site (events page), not a collection page; museum gives only number 1419, not Swedish serial",
+   "Swedish serial 35373 / Austrian 351419 settled via airhistory.net (secondary, stored copy)",
+   "current on-display status inferred from 2014 plan to place it outside museum plus 2024-2025 secondary photos (stored copy)"
+  ],
+  "confidence": "medium"
+ },
+ "22822": {
+  "url": null,
+  "serial": "37910 (secondary only)",
+  "variant_site": "SH37 Viggen (secondary: airhistory.net)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site mentions only a JA37 Viggen simulator and a JA37 instrument panel; secondary source (airhistory.net, stored copy) ties the JA37 simulator to 37376, not 37910",
+   "37910 photographed at museum Feb 2025 per airhistory.net (secondary, stored copy), recorded there as SH37 vs DB AJSH 37 (SH37 later upgraded to AJSH 37; variant label check)"
+  ],
+  "confidence": "low"
+ }
+}
