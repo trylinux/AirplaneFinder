@@ -1,0 +1,41 @@
+{
+  "museum_id": 4450,
+  "aircraft_patches": [
+    {
+      "id": 28765,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum: replica Ki-43 (2007 film) in the relics room."
+    },
+    {
+      "id": 28766,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum: outdoor Ki-43 is a film replica."
+    },
+    {
+      "id": 28767,
+      "expect": [
+        "Ki-27",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls its Ki-27 a replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

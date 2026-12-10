@@ -1,0 +1,83 @@
+{
+ "26669": {
+  "url": "https://www.scott.af.mil/About-Us/Airpark/",
+  "serial": null,
+  "variant_site": "C-9 Nightingale (no variant given)",
+  "status": "on_display",
+  "f": "Shown as a Nightingale flown from Scott, representing the dedicated aeromedical evacuation role the base was known for.",
+  "issues": [
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "unverified: serial (museum page gives no serials; DB serial not confirmed first-party)",
+   "variant unverified: site says only C-9"
+  ],
+  "confidence": "medium"
+ },
+ "26668": {
+  "url": "https://www.scott.af.mil/About-Us/Airpark/",
+  "serial": null,
+  "variant_site": "C-130 Hercules (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "unverified: serial (museum page gives no serials; DB serial not confirmed first-party)",
+   "variant unverified: site says only C-130; no history given for this airframe"
+  ],
+  "confidence": "medium"
+ },
+ "26667": {
+  "url": "https://www.scott.af.mil/About-Us/Airpark/",
+  "serial": null,
+  "variant_site": "C-140 JetStar (no variant given)",
+  "status": "on_display",
+  "f": "A JetStar once operated by Scott personnel, towed into the air park outside the Shiloh Gate in late March 2009 as the fourth of the five planned exhibits.",
+  "issues": [
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "unverified: serial (museum page gives no serials; DB serial not confirmed first-party)",
+   "variant unverified: site says only C-140",
+   "date 2009 inferred from photo VIRIN (scott.af.mil igphoto/2000603309, also stored copy)"
+  ],
+  "confidence": "medium"
+ },
+ "26664": {
+  "url": "https://www.scott.af.mil/About-Us/Airpark/",
+  "serial": null,
+  "variant_site": "C-141B Starlifter",
+  "status": "on_display",
+  "f": "The first of the five air park aircraft, towed in during September 2008 after the 126th Air Refueling Wing spent about a month refinishing it in Vietnam-era colors recalling the Hanoi Airlift that brought POWs home.",
+  "issues": [
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "unverified: serial (museum page gives no serials; DB serial not confirmed first-party)",
+   "B-model confirmed by base photo caption igphoto/2000680861 (stored copy)",
+   "check: Hanoi Airlift scheme may imply the airframe is painted as/linked to a POW-flight aircraft; confirm 65-0236 via secondary source"
+  ],
+  "confidence": "medium"
+ },
+ "26665": {
+  "url": "https://www.scott.af.mil/About-Us/Airpark/",
+  "serial": null,
+  "variant_site": "KC-135 Stratotanker (no variant given)",
+  "status": "on_display",
+  "f": "A tanker representing Air Mobility Command's refueling workhorse, moved into place near the Shiloh Gate on 25 March (year not stated, likely 2009).",
+  "issues": [
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "unverified: serial (museum page gives no serials; DB serial not confirmed first-party)",
+   "variant unverified: site says only KC-135"
+  ],
+  "confidence": "medium"
+ },
+ "26666": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: official airpark page lists five aircraft (C-9, C-130, C-140, C-141, KC-135), no C-21",
+   "stored copy: airpark page via WebFetch (retrieved_at unknown)",
+   "caveat: page may be stale; a base photo 'New Addition to Scott Field Heritage Air Park' (igphoto/2001347534) exists but could not be read (client_error x2) and may be this C-21",
+   "DB status on_display kept in doubt; recommend manual check before changing"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 220,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7439,
+      "expect": [
+        "PT-17",
+        "N27933"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The wing's site: the PT-17 is under extensive renovation and unavailable for rides."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,71 @@
+{
+ "24289": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Outdoor Exhibit Yard list and the Museum page (the yard page enumerates its aircraft, tank, APC and boat); site search for 'Hound Dog' returns nothing",
+   "DB serial 59-2847 rests only on aviationmuseum.eu; possible bad seed record or removed exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "24285": {
+  "url": "https://buffalonavalpark.org/exhibits/outdoor-exhibit-yard/",
+  "serial": null,
+  "variant_site": "F-101F Voodoo",
+  "status": "on_display",
+  "f": "This two-seat Voodoo served at Niagara Falls Air Station between 1971 and 1982 with the New York Air National Guard's 107th group. It wore the unit's red, blue and yellow striped 'Rainbow' tail markings evoking the rainbows over Niagara Falls.",
+  "issues": [
+   "serial not published by museum (58-0338 unconfirmed by site)",
+   "museum credits the 107th Tactical Interceptor Group 'Rainbow Squadron'; DB description names the 136th FIS, which the site does not mention"
+  ],
+  "confidence": "medium"
+ },
+ "24286": {
+  "url": "https://buffalonavalpark.org/exhibits/outdoor-exhibit-yard/",
+  "serial": null,
+  "variant_site": "FJ-4B Fury",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum (143610 / NJ-610 unconfirmed by site); site text is type-generic"
+  ],
+  "confidence": "medium"
+ },
+ "24284": {
+  "url": "https://buffalonavalpark.org/exhibits/museum/",
+  "serial": null,
+  "variant_site": "P-39 Airacobra (variant not stated)",
+  "status": "on_display",
+  "f": "Suspended from the ceiling inside the park's museum building, this Airacobra represents the roughly 9,500 P-39s Bell built in Buffalo and Niagara Falls.",
+  "issues": [
+   "mismatch vs DB: location - museum shows it hanging inside the Museum Building, not in the outdoor exhibit yard as the DB description says",
+   "variant Q, serial 42-19995 and name 'Snooks 2nd' not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "24287": {
+  "url": "https://buffalonavalpark.org/exhibits/outdoor-exhibit-yard/",
+  "serial": null,
+  "variant_site": "UH-1 Huey (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant H and serial 63-12982 not confirmed by museum; site text is type-generic and does not claim Vietnam service for this airframe"
+  ],
+  "confidence": "medium"
+ },
+ "24288": {
+  "url": "https://buffalonavalpark.org/exhibits/outdoor-exhibit-yard/",
+  "serial": null,
+  "variant_site": "Gyrodyne X-Ron 1 Rotorcycle",
+  "status": "in_storage",
+  "f": "A single-seat Gyrodyne Rotorcycle built in 1958 for the U.S. Marine Corps, using a Porsche engine driving coaxial contra-rotating rotors. The park lists it as currently off exhibit.",
+  "issues": [
+   "mismatch vs DB: status - museum marks it 'Currently Off Exhibit' (DB on_display); exact off-exhibit status (storage vs restoration) not stated"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "26878": {
+  "url": "https://wotn.org/sweepstakes/",
+  "serial": "N4715E (s/n 7EC-59)",
+  "variant_site": "Aeronca 7EC Champion (1950)",
+  "status": "not_on_site",
+  "f": "A 1950 Champion powered by a Continental C-90, offered as the grand prize in the museum's 2026 fundraising sweepstakes. The winner took the cash alternative, and the board has since decided to sell the airplane rather than keep it.",
+  "issues": [
+   "not listed by museum: absent from the published aircraft collection list; appears only as the 2026 sweepstakes prize",
+   "Nov 2026 Wings Quarterly says the board will sell the Aeronca - not a collection exhibit; consider removing"
+  ],
+  "confidence": "high"
+ },
+ "26874": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no AT-11 on the published aircraft list",
+   "only Kansan on wotn.org is a 2019 guest SNB-1 (BuNo 51025, N145SC), a different airframe; former restoration/kansan page now redirects to the general restorations page",
+   "DB presence rests on FAA registration only - may be stored, sold, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "26875": {
+  "url": "https://wotn.org/aircraft/bt-15-valiant/",
+  "serial": "42-41689 (c/n 9536, N69987)",
+  "variant_site": "Vultee BT-15 Valiant",
+  "status": "under_restoration",
+  "f": "Accepted by the USAAF in March 1943 and later sold as surplus for $200, this Valiant passed through a string of Minnesota, Wisconsin and Illinois owners before Wings of the North bought it outright in 2011. The group's volunteers have been restoring it to fly since 2004, and in late 2026 a structural problem forced replacement of a major component.",
+  "issues": [
+   "mismatch vs DB: status - museum says still in restoration (Nov 2026 newsletter reports a structural setback), DB says on_display"
+  ],
+  "confidence": "high"
+ },
+ "26876": {
+  "url": "https://wotn.org/aircraft/cessna-l-19a-o-1a-bird-dog/",
+  "serial": "51-12408 (c/n 22819, N269TH ex N5073Z, JGSDF 11104)",
+  "variant_site": "Cessna L-19A/O-1A Bird Dog",
+  "status": "on_display",
+  "f": "Delivered to the US Army in 1951, this Bird Dog went to the Japan Ground Self-Defense Force under the Military Assistance Program in 1955 and served as 11104 until 1978. It later flew with the Civil Air Patrol and private owners, won best L-19 at Oshkosh in 1988, and came to Wings of the North from the American Wings Air Museum in 2024.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives USAF serial 51-12408; DB tail_number is blank (set tail_number 51-12408)"
+  ],
+  "confidence": "high"
+ },
+ "26877": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no PA-12 on the published aircraft list or elsewhere on wotn.org",
+   "DB presence rests on FAA registration only - possibly a prior sweepstakes/utility aircraft or bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "26879": {
+  "url": "https://wotn.org/aircraft/t-28-trojan/",
+  "serial": null,
+  "variant_site": "North American T-28 Trojan (variant not given)",
+  "status": "on_display",
+  "f": "A recent acquisition by Wings of the North; the museum has not yet published its history or identity details.",
+  "issues": [
+   "museum lists a T-28 Trojan as 'just acquired' with serial, c/n and registration fields blank - BuNo 140631 / T-28C not confirmed by museum (rests on Aerial Visuals)",
+   "status unclear: restorations page says the hangar will 'soon' handle T-28s; may be in restoration rather than on display"
+  ],
+  "confidence": "medium"
+ }
+}

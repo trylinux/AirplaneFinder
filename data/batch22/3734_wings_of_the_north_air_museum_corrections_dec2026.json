@@ -1,0 +1,43 @@
+{
+  "museum_id": 3734,
+  "aircraft_patches": [
+    {
+      "id": 26876,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "set": {
+        "tail_number": "51-12408",
+        "aliases": [
+          "N269TH",
+          "JGSDF 11104",
+          "L-19A",
+          "O1",
+          "O1A",
+          "L19A",
+          "Bird Dog",
+          "BirdDog",
+          "N5073Z",
+          "11104"
+        ]
+      },
+      "why": "The museum: O-1A 51-12408, later N5073Z and JGSDF 11104."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26875,
+      "expect": [
+        "BT-15",
+        "42-41689"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum's aircraft list and Nov 2026 newsletter: BT-15 under restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

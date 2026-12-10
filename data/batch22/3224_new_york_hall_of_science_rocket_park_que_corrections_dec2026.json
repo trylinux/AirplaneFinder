@@ -1,0 +1,19 @@
+{
+  "museum_id": 3224,
+  "aircraft_patches": [
+    {
+      "id": 24583,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum: a full-size Mercury capsule replica painted as Friendship 7."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

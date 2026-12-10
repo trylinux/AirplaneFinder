@@ -1,0 +1,65 @@
+{
+  "museum_id": 4208,
+  "aircraft_patches": [
+    {
+      "id": 28469,
+      "expect": [
+        "III",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Farman III",
+          "Farman 3",
+          "I-FARM"
+        ]
+      },
+      "why": "The museum's catalogue: replica Farman (c.1956), in storage. Registered I-FARM per the museum's catalogue."
+    },
+    {
+      "id": 28468,
+      "expect": [
+        "Ni.10",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Ni10",
+          "Ni.10",
+          "Nieuport 10",
+          "Macchi Ni.10",
+          "NI 1467",
+          "I-BORA"
+        ]
+      },
+      "why": "The museum's catalogue: inscription 'NI 1467', once registered I-BORA."
+    },
+    {
+      "id": 28472,
+      "expect": [
+        "Rigid-wing hang glider",
+        null
+      ],
+      "set": {
+        "manufacturer": "Icaro 2000"
+      },
+      "why": "The museum's catalogue names the maker as Icaro 2000 (Stratos is the model)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 28469,
+      "expect": [
+        "III",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001325/replica-velivolo-f)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

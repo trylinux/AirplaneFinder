@@ -1,0 +1,79 @@
+{
+ "28470": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001585/breda-15",
+  "serial": null,
+  "variant_site": "Breda 15 (1929), inv. IGB-5961",
+  "status": "on_display",
+  "f": "A 1929 two-seat high-wing trainer/tourer with a balsa-and-plywood structure, which the museum believes is the only Breda 15 preserved in Italy. It reached the collection by way of a film production company and is shown in Sala 1 (location code A+1).",
+  "issues": [
+   "serial: none published by museum (inscription only 'BREDA / 15')",
+   "DB description claims this is Gaby Angelini's 1932 raid aircraft; museum record does not mention Angelini (says it came via a film company) - claim unsupported, review",
+   "location code 'A+1/ Sala 1' assumed = Padiglione aeronavale"
+  ],
+  "confidence": "high"
+ },
+ "28471": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001235/elicottero-sperimentale-enrico-forlanini",
+  "serial": null,
+  "variant_site": "Elicottero sperimentale di Enrico Forlanini, 1877, inv. IGB-7581",
+  "status": "on_display",
+  "f": "Forlanini's 1877 steam-driven test machine with two contra-rotating bamboo-and-fabric rotors and a ring-shaped boiler slung beneath, weighing only about 3.5 kg. After trials near Alessandria it was demonstrated publicly in Milan's Giardini Pubblici in July 1877, rising for roughly twenty seconds.",
+  "issues": [
+   "unmanned 3.5 kg model-scale machine, not a full-size helicopter - consider category",
+   "location code 'A+1/ Sala 1' assumed = Padiglione aeronavale"
+  ],
+  "confidence": "high"
+ },
+ "28469": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001325/replica-velivolo-farman-1909",
+  "serial": "I-FARM (replica civil registration)",
+  "variant_site": "Replica Farman 1909 biplane (c.1956, built by SIAI/Landini), inv. IGB-7558",
+  "status": "in_storage",
+  "f": "A full-size flying reproduction of the 1909 Farman pusher biplane, built around 1956 to original drawings and registered I-FARM. Col. Evasio Ferretti flew it at the 1956 opening display of Fiumicino airport; a single fin replaced the original vertical tail arrangement for safety.",
+  "issues": [
+   "mismatch vs DB: status - museum catalogue location is 'deposito' (storage), DB says on_display",
+   "replica not noted: is_replica=false but museum (and DB description) say replica",
+   "mismatch vs DB: serial - museum gives registration I-FARM, DB null"
+  ],
+  "confidence": "high"
+ },
+ "28467": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001310/aeroplano-macchi-mc-205-veltro",
+  "serial": "MM 9327 (marking per museum inscriptions); DB MM91818",
+  "variant_site": "Macchi MC.205 V Veltro, Serie I (1943), inv. IGB-7560",
+  "status": "on_display",
+  "f": "A Series I C.205V wearing wartime camouflage with fascist fuselage emblems and white Savoy cross, carrying the inscribed marking M.M. 9327. The museum records it as acquired from Aeronautica Macchi in 1966 and shows it in Sala 1.",
+  "issues": [
+   "mismatch vs DB: serial - museum inscriptions show 'M.M. 9327', DB tail_number MM91818; Warbird Registry (secondary, stored copy) says MM91818 is the true identity, flown as I-MCVE in MM9327 markings, at Milan from 1987 - museum's 1966 acquisition date conflicts, identity unresolved",
+   "DB description dates: Warbird Registry (stored copy) gives first flight 9 Dec 1980 and taxi damage 23 Jul 1982, not 1986; 'only one ever returned to flying' and 'three survivors' not stated by museum",
+   "stored copy",
+   "location code 'A+1/ Sala 1' assumed = Padiglione aeronavale"
+  ],
+  "confidence": "medium"
+ },
+ "28468": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001311/nieuport-macchi-ni-10",
+  "serial": "Ni 1467 (inscription); ex civil I-BORA",
+  "variant_site": "Nieuport-Macchi Ni.10 (1915), inv. IGB-7559",
+  "status": "on_display",
+  "f": "A licence-built Nieuport-Macchi Ni.10 with an 80 hp Gnome rotary, painted yellow with Italian tricolour on the lower wings and fin. It was at one time registered I-BORA and used by Piero Magni Aviazione for flight tests before coming to the museum from Magni in 1966.",
+  "issues": [
+   "mismatch vs DB: serial - museum inscription 'NI 1467' and former registration I-BORA, DB null",
+   "museum describes it as single-seat (converted fighter config); DB says two-seat",
+   "location code 'A+1/ Sala 1' assumed = Padiglione aeronavale"
+  ],
+  "confidence": "high"
+ },
+ "28472": {
+  "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001626/stratos",
+  "serial": null,
+  "variant_site": "Stratos rigid-wing hang glider (Icaro 2000, 2004), inv. IGB-9661",
+  "status": "on_display",
+  "f": "The Icaro 2000 rigid-wing hang glider, white with a black band, carbon-tube control frame and V-tail, that Angelo D'Arrigo flew over Everest on 24 May 2004 after a tow from Syangboche, Nepal. It weighs 34 kg with 13.8 sq m of sail and was donated by the maker in 2005.",
+  "issues": [
+   "manufacturer per museum is Icaro 2000 (Stratos is the model name) - DB manufacturer 'Stratos' likely wrong",
+   "location code 'A+1/ Sala 1' assumed = Padiglione aeronavale"
+  ],
+  "confidence": "high"
+ }
+}

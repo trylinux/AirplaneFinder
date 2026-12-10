@@ -1,0 +1,59 @@
+{
+ "7167": {
+  "url": "https://waspmuseum.org/aircraft/",
+  "serial": "41-34166",
+  "variant_site": "North American AT-6D Texan",
+  "status": "on_display",
+  "f": "An AT-6D built at North American's Grand Prairie, Texas plant, this airframe spent the war at Luke Field, Arizona, the AAF's biggest single-engine advanced training school. The museum owns and exhibits it, and it is kept airworthy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7164": {
+  "url": "https://waspmuseum.org/aircraft/",
+  "serial": null,
+  "variant_site": "Vultee BT-13A Valiant",
+  "status": "on_display",
+  "f": "This BT-13 trained pilots at Malden Army Airfield, Missouri, and went to the civil market as surplus in 1946. The American Aviation Heritage Foundation of Blaine, Minnesota spent five years restoring it before donating it in memory of WASP Betty Strohfus (class 44-W-1); the museum flies it to several airshows each year.",
+  "issues": [
+   "serial N60795 / c/n 10514 not published by museum (unverified); variant A from image alt text only"
+  ],
+  "confidence": "high"
+ },
+ "7166": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: aircraft page names one Stearman only, a PT-17 (N64905, ex-Avenger Field, acquired Aug 2026) whose history (Nordruff bailout 1944) differs from this record's BFTS Terrell PT-18 story",
+   "N64905 is a Boeing A75N1 (PT-17) per secondary registration listing (api.ai-analytics.org search result), so not this PT-18",
+   "possible duplicate/stale record: may be the museum's earlier Stearman displayed as a PT-17 (2023 attractions page mentions a PT-17); may have been replaced by N64905 \u2014 review"
+  ],
+  "confidence": "medium"
+ },
+ "7165": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: aircraft page says the museum holds four of the five Avenger Field trainer types and lists PT-17, AT-6, BT-13, UC-78 \u2014 PT-19 is the type it lacks",
+   "DB notes the aircraft was on loan (Johnson Bros Aviation); loan likely ended",
+   "site search for PT-19 / N38992 / Cornell returns nothing"
+  ],
+  "confidence": "high"
+ },
+ "7168": {
+  "url": "https://waspmuseum.org/aircraft/",
+  "serial": null,
+  "variant_site": "Cessna UC-78 Bobcat (Bamboo Bomber)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no serial/registration for its UC-78; page text is type-generic"
+  ],
+  "confidence": "medium"
+ }
+}

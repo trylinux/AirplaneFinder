@@ -1,0 +1,35 @@
+{
+  "_note": "Descriptions for US Space and Rocket Center (museum id 659), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 659,
+  "source_slug": "museum-659",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 9890,
+      "expect": [
+        "Apollo",
+        "CM-113"
+      ],
+      "url": "https://rocketcenter.com/wp-content/uploads/2026/06/Udpated_Selfie_trail-1.pdf",
+      "description": "The command module that carried the Apollo 16 crew, now exhibited inside the Davidson Center for Space Exploration near the far end of the Saturn V Hall."
+    },
+    {
+      "id": 9891,
+      "expect": [
+        "Saturn V",
+        null
+      ],
+      "url": "https://rocketcenter.com/media/facts/",
+      "description": "A genuine Saturn V displayed in stages inside the Saturn V Hall of the Davidson Center; the museum bills it as one of three surviving and as both a National Historic Landmark and an engineering landmark."
+    },
+    {
+      "id": 9893,
+      "expect": [
+        "Space Shuttle",
+        null
+      ],
+      "url": "https://rocketcenter.com/plan-your-day/",
+      "description": "The Pathfinder orbiter test article, mounted in Shuttle Park as a complete shuttle stack with tank and boosters that the museum describes as the only fully stacked STS on display anywhere."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "9889": {
+  "url": "https://www.rocketcenter.com/tour/ac/A12Oxcart",
+  "serial": null,
+  "variant_site": "Lockheed A-12 Oxcart (Article 127)",
+  "status": "on_display",
+  "f": "CIA reconnaissance jet built as the seventh A-12 airframe, first flown in 1963 and logging roughly 258 sorties before the program ended. It went on outdoor display in Huntsville in 1991, was repainted in 2017, and is held on loan from the National Museum of the U.S. Air Force.",
+  "issues": [
+   "stored copy: airframe page (old /tour/ac/A12Oxcart URL) now 404 on live site; read via WebFetch stored copy",
+   "serial 60-6930 not stated by museum; Article 127 matches DB alias/description",
+   "current site's 2026 selfie-trail map (wp-content/uploads/2026/06/Udpated_Selfie_trail-1.pdf) confirms 'Oxcart - Exterior' near main entrance; read from map image"
+  ],
+  "confidence": "medium"
+ },
+ "9890": {
+  "url": "https://rocketcenter.com/wp-content/uploads/2026/06/Udpated_Selfie_trail-1.pdf",
+  "serial": null,
+  "variant_site": "Apollo 16 Command Module 'Casper'",
+  "status": "on_display",
+  "f": "The command module that carried the Apollo 16 crew, now exhibited inside the Davidson Center for Space Exploration near the far end of the Saturn V Hall.",
+  "issues": [
+   "CM-113 not stated by museum; identity via Apollo 16 / 'Casper' naming on selfie map and 'Apollo 16 Command Module' in Notable Artifacts (aboutus, media/facts)",
+   "site has no complete collection list"
+  ],
+  "confidence": "high"
+ },
+ "9891": {
+  "url": "https://rocketcenter.com/media/facts/",
+  "serial": null,
+  "variant_site": "Saturn V (authentic vehicle, National Historic Landmark, Saturn V Hall)",
+  "status": "on_display",
+  "f": "A genuine Saturn V displayed in stages inside the Saturn V Hall of the Davidson Center; the museum bills it as one of three surviving and as both a National Historic Landmark and an engineering landmark.",
+  "issues": [
+   "SA-500D designation / dynamic-test role not stated on current site (museum just calls it 'authentic'); not contradicted",
+   "do not confuse with the separate vertical Saturn V replica outside the Davidson Center (see missing list)",
+   "site has no complete collection list"
+  ],
+  "confidence": "medium"
+ },
+ "9892": {
+  "url": "https://rocketcenter.com/plan-your-day/",
+  "serial": null,
+  "variant_site": "Saturn I (Rocket Park)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum names it only 'Saturn I' in Rocket Park/Rocket Row and as an exterior selfie stop; SA-D5 / Block II dynamic test vehicle identity not stated on site",
+   "DB manufacturer 'Chrysler' unverified (SA-D5 was a Marshall-built test vehicle per general knowledge; check)",
+   "site has no complete collection list"
+  ],
+  "confidence": "medium"
+ },
+ "9893": {
+  "url": "https://rocketcenter.com/plan-your-day/",
+  "serial": null,
+  "variant_site": "Space Shuttle Pathfinder (full STS stack: orbiter, external tank, SRBs)",
+  "status": "on_display",
+  "f": "The Pathfinder orbiter test article, mounted in Shuttle Park as a complete shuttle stack with tank and boosters that the museum describes as the only fully stacked STS on display anywhere.",
+  "issues": [
+   "Dec 2026: Shuttle Park hardscape work closes the area around the Pathfinder stack to foot traffic; still visible, status kept on_display",
+   "OV-098 designation not stated on site"
+  ],
+  "confidence": "high"
+ }
+}

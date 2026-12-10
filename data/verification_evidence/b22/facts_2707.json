@@ -1,0 +1,80 @@
+{
+ "21021": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/lockheed-hudson-bomber/",
+  "serial": "BW769 (painted as T9422)",
+  "variant_site": "Lockheed Hudson IIIA (A-29)",
+  "status": "on_display",
+  "f": "Hudson IIIA BW769, previously operated by Kenting Airlines, was donated from Field Aviation in Toronto and flown into Gander on 17 May 1967 as a memorial to RAF Ferry Command crews. Mounted on a pedestal near the airport, it was refurbished in 1990 by 103 Rescue Unit volunteers and painted as T9422 to mark D.C.T. Bennett's November 1940 lead ferry flight.",
+  "issues": [
+   "mismatch vs DB: serial (DB blank; museum gives BW769, worn as T9422)",
+   "mismatch vs DB: variant (DB none; museum says Hudson IIIA / A-29)",
+   "DB description claims museum publishes no serials - incorrect"
+  ],
+  "confidence": "high"
+ },
+ "21022": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/pby-5a-canso-waterbomber-catalina/",
+  "serial": "CF-CRP",
+  "variant_site": "Canadian Vickers PBY-5A Canso (water bomber conversion)",
+  "status": "on_display",
+  "f": "Canso CF-CRP first flew as a civil aircraft on 4 June 1946 and passed through Canadian Pacific, Trans-Labrador Airlines and EPA on patrol, mail, charter and passenger work. The Newfoundland Government converted it to a water bomber in 1966 and flew it until 1987, logging over 10,000 drops and about 11,400 total hours, before donating it to the museum in 1989.",
+  "issues": [
+   "mismatch vs DB: serial (DB blank; museum gives registration CF-CRP)",
+   "museum names builder as Canadian Vickers (Canso A); DB manufacturer Consolidated",
+   "DB description claims museum publishes no serials - incorrect"
+  ],
+  "confidence": "high"
+ },
+ "21023": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/beechcraft-18-s/",
+  "serial": "CF-VPK (c/n CA110)",
+  "variant_site": "Beech D18S Twin Beech (Expeditor 3NM)",
+  "status": "on_display",
+  "f": "Twin Beech CF-VPK, c/n CA110, is an Expeditor 3NM-standard D18S built in February 1952. It is on permanent loan to the museum from the College of the North Atlantic.",
+  "issues": [
+   "mismatch vs DB: serial (DB blank; museum gives registration CF-VPK, serial CA110, MAA plate 195440)",
+   "mismatch vs DB: variant (DB '18 S'; museum says D18-S, Model 3NM)",
+   "on permanent loan from College of the North Atlantic (not noted in DB)",
+   "DB description claims museum publishes no serials - incorrect"
+  ],
+  "confidence": "high"
+ },
+ "21024": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/cf-101-voodoo/",
+  "serial": "101065",
+  "variant_site": "McDonnell CF-101 Voodoo (CF-101B per type history)",
+  "status": "on_display",
+  "f": "This Voodoo, Canadian Forces serial 101065, came to the museum from National Defence Headquarters in Ottawa.",
+  "issues": [
+   "mismatch vs DB: serial (DB blank; museum gives CF registration 101 065)",
+   "museum does not state the sub-variant explicitly; B inferred from RCAF CF-101B purchase described on page",
+   "DB description claims museum publishes no serials - incorrect"
+  ],
+  "confidence": "high"
+ },
+ "21025": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/de-havilland-tiger-moth/",
+  "serial": null,
+  "variant_site": "de Havilland DH.82 Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; no serial or individual history given"
+  ],
+  "confidence": "medium"
+ },
+ "21026": {
+  "url": "https://northatlanticaviationmuseum.com/airframes/douglas-dc-3-cockpit/",
+  "serial": null,
+  "variant_site": "Douglas DC-3 cockpit section (built 1942 as C-47 Skytrain)",
+  "status": "on_display",
+  "f": "Cockpit section of a 1942-built C-47 that served with the 403rd Troop Carrier Group in the Pacific, including missions tied to freeing internees in the Philippines; a restoration turned up four bullet holes. Civil-registered in Canada in 1951, it hauled supplies for the Quebec North Shore and Labrador Railway, flew for Gunnar Mines from 1954, then Eastern Provincial Airways and Gander Aviation ground training before reaching the museum in 1996. Visitors can enter it as a flight-simulation experience.",
+  "issues": [
+   "museum identifies airframe as ex-USAAF C-47 Skytrain; DB has no variant",
+   "no serial/registration published",
+   "site gives an impossible '1941' date for ground-training use (museum typo)",
+   "DB mention of a DC-4 tail awning not found on museum site"
+  ],
+  "confidence": "high"
+ }
+}

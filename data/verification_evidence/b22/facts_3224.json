@@ -1,0 +1,78 @@
+{
+ "24582": {
+  "url": "https://nysci.org/exhibits",
+  "serial": null,
+  "variant_site": "Mercury-Atlas D rocket",
+  "status": "on_display",
+  "f": "An Atlas D booster of the type used for Project Mercury's orbital launches, standing in the museum's outdoor Rocket Park since the 1964-65 World's Fair era. The museum highlights that the Atlas's skin doubles as its propellant tank.",
+  "issues": [
+   "no serial published by museum",
+   "DB details (built 1961, never flown, restored 2001, re-erected 2003) not confirmed on museum pages"
+  ],
+  "confidence": "high"
+ },
+ "24581": {
+  "url": "https://nysci.org/exhibits",
+  "serial": null,
+  "variant_site": "Gemini-Titan II rocket",
+  "status": "on_display",
+  "f": "A Titan II launch vehicle displayed in Rocket Park in its Gemini launcher configuration, dating to the 1964-65 World's Fair. The museum notes the Titan II's storable propellants and larger payload suited it to the two-seat Gemini craft.",
+  "issues": [
+   "no serial published by museum",
+   "DB details (110 ft, built 1961, never flown, restored 2001/re-erected 2003) not confirmed on museum pages"
+  ],
+  "confidence": "high"
+ },
+ "24584": {
+  "url": "https://nysci.org/exhibits",
+  "serial": null,
+  "variant_site": "Gemini spacecraft (atop Gemini-Titan II)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not list the Gemini capsule as a separate item; implied only by the Gemini-Titan II display",
+   "replica/mock-up status per DB not stated by museum (unverified)",
+   "possible double-count with Titan II record 24581"
+  ],
+  "confidence": "low"
+ },
+ "24583": {
+  "url": "https://nysci.org/press-releases/space-out-summer",
+  "serial": null,
+  "variant_site": "Mercury-Atlas D 'Friendship 7' replica capsule (full-size)",
+  "status": "on_display",
+  "f": "A full-size Mercury capsule replica painted in the markings of John Glenn's Friendship 7, shown at Rocket Park to convey how cramped the one-man cabin was.",
+  "issues": [
+   "replica not noted: museum calls this a full-size replica; DB description's claim that it orbited Earth is wrong (it only depicts Friendship 7)",
+   "DB description conflates it with NYSCI's separate flown capsule (Mercury Spacecraft No. 1, Beach Abort, hung indoors in Central Pavilion) - that capsule added to missing list",
+   "source is a 2019 press release; current exhibits page does not mention any Mercury capsule",
+   "'visitors may sit inside' not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "24586": {
+  "url": "https://nysci.org/exhibits",
+  "serial": null,
+  "variant_site": "Saturn V F-1 engine",
+  "status": "on_display",
+  "f": "A Saturn V first-stage F-1 engine that visitors can walk beneath in Rocket Park; the museum stresses that one F-1 matched the thrust of all three Shuttle main engines together.",
+  "issues": [
+   "mismatch vs DB: variant - museum describes the item as a Saturn V F-1 engine, DB has S-IC 'boattail'/propulsion section; consider recording as engine (possibly an engine mounted in a boattail section - not stated by museum)",
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "24585": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "X-15 not mentioned on current exhibits page or 2019 Rocket Park press release - may no longer be displayed",
+   "replica: DB already notes full-scale model"
+  ],
+  "confidence": "low"
+ }
+}

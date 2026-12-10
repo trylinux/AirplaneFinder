@@ -1,0 +1,19 @@
+{
+  "museum_id": 3230,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24288,
+      "expect": [
+        "XRON",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's yard list marks the Rotorcycle 'Currently Off Exhibit'."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

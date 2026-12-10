@@ -1,0 +1,76 @@
+{
+ "25006": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site (sitemap crawl of all pages/posts, 2026-12-10) never mentions a C-119; outdoor presence rests only on Aerial Visuals per DB description"
+  ],
+  "confidence": "low"
+ },
+ "25007": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site never mentions a C-47; WWII Company Street page has no aircraft reference"
+  ],
+  "confidence": "low"
+ },
+ "25008": {
+  "url": "https://nationalinfantrymuseum.org/project/last-100-yards-ramp/",
+  "serial": null,
+  "variant_site": "Waco CG-4A (WWII troop glider; CG-4A named on World at War gallery glider case panel)",
+  "status": "on_display",
+  "f": "A Second World War troop glider of wood and metal framing with fabric skin, hung overhead above the D-Day scene on the Last 100 Yards ramp. A nearby World at War case displays a CG-4A glider door with glider-infantry insignia and a scale model.",
+  "issues": [
+   "variant CG-4A inferred from glider-case photo/panel text (photo-only), ramp text says only 'WWII troop glider'",
+   "no serial published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25011": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site never mentions an H-34/Choctaw",
+   "possible duplicate / bad seed record: source serial 54-2874 is already recorded on an H-34 at US Army Aviation Museum, Fort Rucker (per DB note); source designation 'CH-43A' is invalid"
+  ],
+  "confidence": "low"
+ },
+ "25010": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site never mentions a U-6/L-20 Beaver; DB claim of 'museum collection list' not supported by museum site"
+  ],
+  "confidence": "low"
+ },
+ "25009": {
+  "url": "https://nationalinfantrymuseum.org/project/last-100-yards-ramp/",
+  "serial": null,
+  "variant_site": "Bell 'Vietnam era Huey' (sub-variant not stated)",
+  "status": "on_display",
+  "f": "A Vietnam-era Huey staged near the top of the Last 100 Yards ramp, set to evoke the 1965 air assault at Landing Zone X-Ray in the Ia Drang. Event-venue pages describe it appearing to teeter at the ramp edge beside a damaged Bradley above Cavezza Hall.",
+  "issues": [
+   "variant H not confirmed: museum says only 'Vietnam era Huey'",
+   "no serial published by museum",
+   "LZ X-Ray scenario would historically suggest UH-1D, not H (unconfirmed)"
+  ],
+  "confidence": "medium"
+ }
+}

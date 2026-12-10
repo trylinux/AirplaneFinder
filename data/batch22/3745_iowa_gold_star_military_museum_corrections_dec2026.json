@@ -1,0 +1,16 @@
+{
+  "museum_id": 3745,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://iowagoldstarmuseum.org/"
+    },
+    "set": {
+      "website": "https://goldstarmuseum.iowa.gov/"
+    },
+    "why": "iowagoldstarmuseum.org no longer resolves; goldstarmuseum.iowa.gov is the museum's official State of Iowa site."
+  }
+}
