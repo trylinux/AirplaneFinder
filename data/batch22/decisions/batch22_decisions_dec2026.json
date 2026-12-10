@@ -1,0 +1,38 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "Batch 22 decisions approved by the user on 2026-12-10. The delete needs --delete.",
+  "aircraft_patches": [
+    {
+      "id": 7166,
+      "museum_id": 177,
+      "expect": [
+        "PT-18",
+        null
+      ],
+      "set": {
+        "model": "PT-17",
+        "tail_number": "N64905",
+        "aliases": [
+          "PT17",
+          "Kaydet"
+        ],
+        "description": "An Avenger Field primary trainer from the WASP programme. On 28 July 1944 WASP Nancy A. Nordruff bailed out of it safely after an in-flight fire. It survived the war, flew for decades as civil N64905, and the National WASP WWII Museum bought it in August 2026, bringing it back to Avenger Field. It is kept airworthy and may be away at airshows."
+      },
+      "why": "Replace: the museum's aircraft page (waspmuseum.org/aircraft/, Oct 2026) shows one Stearman, PT-17 N64905, acquired Aug 2026. The record's PT-18 / No. 1 BFTS Terrell story belongs to no aircraft the museum lists."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [
+    {
+      "id": 25011,
+      "museum_id": 3291,
+      "expect": [
+        "H-34",
+        null
+      ],
+      "why": "National Infantry Museum: no mention anywhere on the museum's site (233 pages read). The record's source serial 54-2874 is the H-34 at the US Army Aviation Museum, Fort Rucker, and its 'CH-43A' designation does not exist. Bad seed."
+    }
+  ]
+}

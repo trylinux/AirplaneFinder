@@ -1,0 +1,64 @@
+{
+  "museum_id": 2142,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "http://www.etm-ruegen.de/",
+      "name": "Eisenbahn- und Technikmuseum Rügen"
+    },
+    "set": {
+      "name": "Oldtimer Museum Rügen",
+      "website": "https://oldtimer-museum-ruegen.de/"
+    },
+    "why": "etm-ruegen.de now redirects to oldtimer-museum-ruegen.de ('Oldtimer Museum Rügen', Prora). The attached NVA-Museum Rügen (nva-museum-ruegen.de, combined ticket, same complex) shows the MiG-21 already linked here."
+  },
+  "relinks": [
+    {
+      "aircraft_id": 18023,
+      "from_museum_id": 2125,
+      "to_museum_id": 2142,
+      "expect": [
+        "An-2",
+        "LY-ADM"
+      ],
+      "display_status": "on_display",
+      "why": "Grimmen's hall is closed and its site frozen since about 2017-19. NVA-Museum Rügen's own site shows an Antonov An-2; airhistory.net photographs LY-ADM (c/n 1G211-08) there, ex-Grimmen, Sep 2021 and Jul 2023."
+    },
+    {
+      "aircraft_id": 18028,
+      "from_museum_id": 2125,
+      "to_museum_id": 2142,
+      "expect": [
+        "Mi-2",
+        "HA-BCI"
+      ],
+      "display_status": "on_display",
+      "why": "NVA-Museum Rügen's own site shows a Mil Mi-2; airhistory.net: ex-Grimmen Mi-2 (shown as 9481) arrived there July 2021. The HA-BCI link is not proven."
+    },
+    {
+      "aircraft_id": 18027,
+      "from_museum_id": 2125,
+      "to_museum_id": 2142,
+      "expect": [
+        "Mi-8",
+        "93+75"
+      ],
+      "display_status": "on_display",
+      "why": "airhistory.net: Mi-8TB 9375 / 93+75 (c/n 10592), ex-Grimmen, at the NVA-Museum Rügen since July 2021 (photographed Jul 2023). Not shown on the museum's own site."
+    },
+    {
+      "aircraft_id": 18024,
+      "from_museum_id": 2125,
+      "to_museum_id": 2142,
+      "expect": [
+        "Il-14",
+        "DM-SAD"
+      ],
+      "display_status": "on_display",
+      "why": "airhistory.net photographs 'DM-SAD' (c/n 14803010, representative markings) at the Oldtimer Museum Rügen in Jul 2023 and Oct 2024. Not shown on the museum's own site."
+    }
+  ]
+}

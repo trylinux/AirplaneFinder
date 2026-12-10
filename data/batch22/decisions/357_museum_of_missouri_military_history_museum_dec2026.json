@@ -1,0 +1,17 @@
+{
+  "museum_id": 357,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://moguard.com/museum"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "moguard.com/museum and every moguard.com museum path now redirect to missouriform.com, an unrelated legal-forms site. The Guard's current site (moguard.ngb.mil) has no museum page. Cleared rather than pointed at a commercial site."
+  }
+}

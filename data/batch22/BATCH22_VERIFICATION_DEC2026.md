@@ -42,7 +42,8 @@ The research prompt now states the stored-copy rule outright: a page WebFetch re
 | `batch22_dbinternal_dec2026.json` | 2 fixes taken from records' own data |
 | `batch22_presence_dec2026.json` | 241 presence rows: 32 confirmed, 64 listed, 145 reported. Every row expects the link to be `unverified`. |
 | `batch22_deletes_dec2026.json` | 4 opt-in deletes |
-| `batch22_missing_candidates_dec2026.csv` | 46 items the museums list that the DB lacks |
+| `batch22_missing_candidates_dec2026.csv` | 45 items the museums list that the DB lacks |
+| `decisions/` | The user's 2026-12-10 decisions: see below |
 
 Main changes:
 - **North Atlantic 2707:**
@@ -74,7 +75,15 @@ Main changes:
 4. Presence.
 5. The deletes, only if approved.
 
-## Decisions for the user
+## Decisions applied (user, 2026-12-10)
+
+- **WASP 7166:** replaced in place by PT-17 N64905 with the museum's history; presence confirmed (`decisions/batch22_decisions_dec2026.json`, `decisions/batch22_decisions_presence_dec2026.json`). Dropped from the missing candidates.
+- **Missouri Military History 357:** website cleared (`decisions/357_…_museum_dec2026.json`).
+- **SM TAFE 2922:** already `access_type = restricted`, the most restrictive setting; museums have no other classification field. No change.
+- **Grimmen 2125 → 2142:** museum 2142's domain etm-ruegen.de now redirects to oldtimer-museum-ruegen.de, so 2142 becomes "Oldtimer Museum Rügen" with that website. An-2 18023, Mi-2 18028, Mi-8 18027 and Il-14 18024 move from Grimmen to 2142. The attached NVA-Museum Rügen's own site shows the An-2 and Mi-2; the Mi-8 and Il-14 rest on airhistory.net. Grimmen keeps the MiG-21 479 and the Z-37 (`decisions/2142_oldtimer_museum_ruegen_dec2026.json`).
+- **National Infantry Museum 25011:** H-34A deleted as a bad seed (same file as WASP).
+
+## Decisions for the user (original list)
 
 1. **Opt-in deletes (`batch22_deletes_dec2026.json`):**
    - 26878 Wings of the North Aeronca 7EC N4715E: the 2026 sweepstakes prize, not a collection aircraft; the board is selling it.
