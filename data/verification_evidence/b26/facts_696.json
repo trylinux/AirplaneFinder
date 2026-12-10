@@ -1,0 +1,42 @@
+{
+ "10121": {
+  "url": "https://blog.stelfly.co.za/2023/09/19/a-new-home-for-the-lightning-f6-xr773/",
+  "serial": "XR773",
+  "variant_site": "English Electric Lightning F6 (registered ZU-BEW)",
+  "status": "under_restoration",
+  "f": "Ex-RAF Lightning F6 XR773, carried on the South African civil register as ZU-BEW, which Thunder City flew at the 2003 Stellenbosch Airshow. Turned down by the SAAF Museum because it never served in South Africa, it was accepted by the club in 2023 to be reassembled and refurbished as a static exhibit at Stellenbosch Airfield.",
+  "issues": [
+   "stored copy",
+   "completion of refurbishment not confirmed on club site (2023 post only)",
+   "move date 11 Sep 2023 not stated on club page",
+   "source note: first-party: club blog"
+  ],
+  "confidence": "medium"
+ },
+ "10119": {
+  "url": "https://stelfly.co.za/blog",
+  "serial": null,
+  "variant_site": "Dassault Mirage F1AZ (site alt text)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - club site captions its static display aircraft as an SAAF Mirage F1AZ; DB says F1CZ serial 207 (SAAF 207 falls in the F1CZ serial block 200-215, so the site caption is probably wrong, but unconfirmed)",
+   "serial not given by museum",
+   "presence evidenced only by image alt text, no aircraft page",
+   "source note: first-party: hero image alt text in site bundle"
+  ],
+  "confidence": "medium"
+ },
+ "10120": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a Vampire on stelfly.co.za or blog.stelfly.co.za"
+  ],
+  "confidence": "low"
+ }
+}

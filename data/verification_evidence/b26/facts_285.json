@@ -1,0 +1,48 @@
+{
+ "7663": {
+  "url": "https://commemorativeairforce.org/aircraft/172",
+  "serial": "N46220",
+  "variant_site": "Ryan PT-22",
+  "status": "on_display",
+  "f": "A Ryan PT-22 primary trainer operated by the CAF Jayhawk Wing from its hangar at Westport Airport in Wichita; it wears field number 566 in a blue-and-yellow Army Air Corps training scheme.",
+  "issues": [
+   "serial read only from CAF HQ photo filename (PT-22_N46220), not stated in page text",
+   "not listed on the wing's own site cafjayhawks.org (legacy pages predate it; current homepage is a Facebook placeholder) - verified via CAF HQ only",
+   "CAF HQ page gives type specs only, no airframe history; military serial / c/n 1733 unverified",
+   "status: aircraft is a flying unit aircraft, not a static exhibit",
+   "source note: CAF HQ, parent org; also listed on https://commemorativeairforce.org/units/44"
+  ],
+  "confidence": "medium"
+ },
+ "7661": {
+  "url": "https://commemorativeairforce.org/aircraft/68",
+  "serial": "N64176",
+  "variant_site": "Fairchild PT-23 (Howard-built per wing page)",
+  "status": "on_display",
+  "f": "Built in August 1943, this PT-23 trained Army Air Corps pilots at Fletcher Field, Clarksdale, Mississippi, and carries training-field number 202. The wing received it in 1990 completely disassembled and weather-damaged, and after a six-year restoration it flew again on July 11, 1999; it is owned by the CAF Air Heritage Museum and flown by the Jayhawk Wing.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it PT-23, DB has PT-23A (Howard-built PT-23s are usually PT-23A/HO; not settled by first-party text)",
+   "name spelling: CAF HQ 'Miss Mickey' (matches DB), wing page 'Miss Micky'",
+   "serial N64176 read only from CAF HQ photo filename; photo also shows tail number 249232 (likely USAAF 42-49232), photo-read only",
+   "c/n 256H0 not stated by museum",
+   "wing history page is a stored copy (live page returns HTTP 500)",
+   "status: flying unit aircraft",
+   "source note: CAF HQ, parent org); http://www.cafjayhawks.org/2017Website/index.php/wing-history/pt-23-history (wing site, stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "7662": {
+  "url": "http://www.cafjayhawks.org/2017Website/index.php/wing-history/uc-78-history",
+  "serial": "43-32578 / N44795 (NC44795), c/n 6516",
+  "variant_site": "Cessna UC-78B Bobcat",
+  "status": "on_display",
+  "f": "First flown just before Christmas 1943, this Bobcat went to Douglas Army Air Field, Arizona, for multi-engine pilot training, then passed to a private owner in La Jolla after the war. It later came to the CAF via the Air Group One Wing in San Diego, was taken on by the Jayhawk Wing in 2000, ferried to Wichita in March 2001 and restored to its Douglas AAF markings; it remains airworthy.",
+  "issues": [
+   "mismatch vs DB: variant - museum gives UC-78B, DB variant empty",
+   "serial details (43-32578, c/n 6516) come from a stored copy of the wing history page (live page returns HTTP 500); 43-32578 also visible on tail in CAF HQ photo",
+   "status: flying unit aircraft",
+   "source note: wing site, stored copy); https://commemorativeairforce.org/aircraft/76 (CAF HQ, parent org"
+  ],
+  "confidence": "medium"
+ }
+}

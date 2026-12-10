@@ -1,0 +1,51 @@
+{
+ "30535": {
+  "url": "http://college.kau.ac.kr/web/pages/gc63920h.do",
+  "serial": "HL7240",
+  "variant_site": "Airbus A300-600R",
+  "status": "on_display",
+  "f": "Korean Air's fifteenth A300-600 series airframe, flown by the airline for about 22 years before it was donated to the university for its 70th anniversary on 16 June 2022. It was dismantled, moved and reassembled on campus over roughly 14 months and now serves as a walk-through cabin exhibit with first, business and economy seating and children's programmes.",
+  "issues": [
+   "DB aliases 'Beluga', 'Super Transporter', 'SuperTransporter' are wrong for this airframe: HL7240 is a passenger A300-600R, not an A300-600ST (the museum's only Super Transporter is a plastic model indoors)",
+   "source note: first-party: Korea Aerospace University museum A300 page, college.kau.ac.kr"
+  ],
+  "confidence": "high"
+ },
+ "30537": {
+  "url": "http://college.kau.ac.kr/web/pages/gc19026h.do",
+  "serial": null,
+  "variant_site": "Fuji FA-200",
+  "status": "on_display",
+  "f": "A Fuji FA-200 light aircraft that the university used for flight training, now displayed in the outdoor exhibition area next to the museum.",
+  "issues": [
+   "no registration published by museum",
+   "source note: first-party: Korea Aerospace University museum pages, college.kau.ac.kr; aerospacemuseum.or.kr frames this site"
+  ],
+  "confidence": "medium"
+ },
+ "30538": {
+  "url": "http://college.kau.ac.kr/web/pages/gc19026h.do",
+  "serial": null,
+  "variant_site": "L-16",
+  "status": "on_display",
+  "f": "The museum presents this L-16 as the first civil aircraft entered on Korea's Ministry of Transportation register, fully restored and shown outdoors. Its Continental C85-8FJ engine is exhibited separately inside the museum's engine corner.",
+  "issues": [
+   "no registration published by museum",
+   "engine displayed separately indoors",
+   "source note: first-party: Korea Aerospace University museum pages, college.kau.ac.kr; aerospacemuseum.or.kr frames this site"
+  ],
+  "confidence": "medium"
+ },
+ "30536": {
+  "url": "http://college.kau.ac.kr/web/pages/gc19026h.do",
+  "serial": null,
+  "variant_site": "T-37",
+  "status": "on_display",
+  "f": "A T-37 jet trainer formerly used by the Republic of Korea Air Force, shown in the outdoor exhibition area.",
+  "issues": [
+   "no serial published by museum; variant (B/C) not stated",
+   "source note: first-party: Korea Aerospace University museum pages, college.kau.ac.kr; aerospacemuseum.or.kr frames this site"
+  ],
+  "confidence": "medium"
+ }
+}

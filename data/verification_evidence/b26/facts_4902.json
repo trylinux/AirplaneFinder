@@ -1,0 +1,57 @@
+{
+ "31622": {
+  "url": "https://www.pucioasa-modelism.ro/",
+  "serial": "YR-SA? (last letter hidden by wing in photo; consistent with YR-SAA)",
+  "variant_site": "Aero 45",
+  "status": "on_display",
+  "f": "A silver twin-engine Aero 45 light aircraft with blue trim, parked outdoors on the grass beside the Clubul Copiilor building in Pucioasa. It carries a Romanian civil registration beginning YR-SA.",
+  "issues": [
+   "serial read only from a 2010 photo; final letter obscured",
+   "site has no aircraft list; museum states 5 real aircraft in the club park but does not name them",
+   "source note: first-party; homepage gallery photo captioned 'AERO 45', wp-content/uploads/2010/04/DSC07285.jpg"
+  ],
+  "confidence": "medium"
+ },
+ "31620": {
+  "url": "https://www.pucioasa-modelism.ro/",
+  "serial": "YR-BMC (photo shows 'BMC' on nose)",
+  "variant_site": "Antonov An-24 (TAROM livery; sub-variant not stated)",
+  "status": "on_display",
+  "f": "An ex-TAROM Antonov An-24 turboprop airliner in the airline's white and blue livery, displayed on the paved yard of the children's club and used as a backdrop for school groups and events. The nose carries the letters BMC of its YR-BMC registration.",
+  "issues": [
+   "mismatch vs DB: variant field holds 'Coke' (the NATO reporting name), not a variant",
+   "serial read only from photos (nose shows 'BMC')",
+   "site has no aircraft list",
+   "source note: first-party; homepage gallery photos 15592441_..., 20170426_111527, DSC08483"
+  ],
+  "confidence": "medium"
+ },
+ "31621": {
+  "url": "https://www.pucioasa-modelism.ro/reconditionare-aeronave-club/",
+  "serial": "204 (red tactical number on nose)",
+  "variant_site": "Mikoyan-Gurevich MiG-15 (single-seat; sub-variant not stated)",
+  "status": "on_display",
+  "f": "A natural-metal MiG-15 jet fighter wearing the red tactical number 204 on its nose, standing in the outdoor aircraft park of the Pucioasa children's club. The club ran a volunteer refurbishment of this park in spring 2010.",
+  "issues": [
+   "serial read only from a 2010 photo; no current photo confirms it",
+   "sub-variant not determinable from site",
+   "site has no aircraft list",
+   "source note: first-party; photo DSC07290, 2010"
+  ],
+  "confidence": "medium"
+ },
+ "31623": {
+  "url": "https://www.pucioasa-modelism.ro/",
+  "serial": "YR-ZLK (photo shows '...ZLK' under wing)",
+  "variant_site": "Zlin Z-526 Trener Master (photo shows 'ZLIN' on cowling; exact sub-type not stated on site)",
+  "status": "on_display",
+  "f": "An orange-and-white Zlin aerobatic trainer mounted on pylons above a hedge in the club grounds, as if in flight. The underside of the wing carries the ZLK letters of its Romanian registration.",
+  "issues": [
+   "serial read only from photo (underwing '...ZLK')",
+   "Z-526 sub-type not confirmed by site",
+   "site has no aircraft list",
+   "source note: first-party; homepage gallery photo 10991336_..."
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 660,
+  "aircraft_patches": [
+    {
+      "id": 9727,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "aircraft_name": "Duchess Arlene"
+      },
+      "why": "The NPS FAQ: the replica red-tail P-51 is painted as 'Duchess Arlene', flown by 1st Lt. Robert W. Williams."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

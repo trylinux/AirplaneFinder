@@ -1,0 +1,37 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 26 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 31069,
+      "expect": [
+        "C-45",
+        null
+      ],
+      "museum_id": 4531,
+      "why": "Tamkang University: the aerospace department's display page says C-45 B-205 was scrapped as unrepairable and dismantled on 30 Jul 2015."
+    },
+    {
+      "id": 7163,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 180,
+      "why": "National Vietnam War Museum: the Contemplation Garden page describes one mounted Huey (record 7161) and a separate set of Huey rotor blades with dedication plaques; this second UH-1 record turned the blade memorial into an aircraft."
+    },
+    {
+      "id": 32435,
+      "expect": [
+        "An-2",
+        null
+      ],
+      "museum_id": 5099,
+      "why": "KPI State Polytechnic Museum: its outdoor-exhibits page shows one An-2 (record 32434); this second An-2 came from an OpenStreetMap way about 15 m from the same plinth."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

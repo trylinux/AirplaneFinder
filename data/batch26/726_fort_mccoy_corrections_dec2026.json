@@ -1,0 +1,30 @@
+{
+  "museum_id": 726,
+  "aircraft_patches": [
+    {
+      "id": 10328,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "set": {
+        "variant": "S"
+      },
+      "why": "The garrison's Equipment Park guide lists it as an AH-1S Cobra."
+    },
+    {
+      "id": 10329,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "variant": "H"
+      },
+      "why": "The garrison's Equipment Park guide lists it as a UH-1H."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

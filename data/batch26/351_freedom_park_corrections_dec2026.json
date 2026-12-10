@@ -1,0 +1,16 @@
+{
+  "museum_id": 351,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://parks.cityofomaha.org/freedom-park/"
+    },
+    "set": {
+      "website": "https://parks.omaha.gov/freedom-park/"
+    },
+    "why": "parks.cityofomaha.org/freedom-park/ now redirects to the city's parks.omaha.gov page."
+  }
+}

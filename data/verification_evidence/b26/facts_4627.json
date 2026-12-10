@@ -1,0 +1,56 @@
+{
+ "29890": {
+  "url": "http://muzeum-broni.com.pl/galeria/1415654099.jpeg",
+  "serial": "302",
+  "variant_site": "PZL I-22 Iryda; nose stencil in photo reads 'Iryda M-93K'",
+  "status": "on_display",
+  "f": "Grey Polish Air Force Iryda jet trainer wearing side number 302 and a unit badge on the forward fuselage, parked outdoors in the museum's grass aircraft row beside the Iskra.",
+  "issues": [
+   "serial read only from a gallery photo (2014), not from text",
+   "mismatch vs DB: variant - nose stencil in photo appears to read 'Iryda M-93K', DB variant empty",
+   "not mentioned in home page text (lists MiG-21, Su-22, Iskra only); site has no complete list",
+   "construction number ANA003-02 not confirmable from site",
+   "source note: museum's own site, gallery photo"
+  ],
+  "confidence": "medium"
+ },
+ "29887": {
+  "url": "http://muzeum-broni.com.pl/",
+  "serial": null,
+  "variant_site": "MiG-21 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text names a MiG-21 donated by the military but gives no serial or variant; not visible in gallery photos",
+   "serial 0804 / 75080804 and bis variant unverified",
+   "unverified: not listed (site has no complete list)",
+   "source note: museum's own site, home page text + gallery"
+  ],
+  "confidence": "low"
+ },
+ "29888": {
+  "url": "http://muzeum-broni.com.pl/galeria/1415654134.jpeg",
+  "serial": "82?? (only first two digits legible in photo)",
+  "variant_site": "Su-22 (text); photo shows a Fitter in camouflage with red-painted intake cone",
+  "status": "on_display",
+  "f": "Camouflaged Su-22 swing-wing attack jet displayed outdoors on grass with underwing stores and a boarding ladder, its red-painted intake cone and nose number beginning '82' visible in the museum's photo.",
+  "issues": [
+   "serial only partly legible from photo (82..), consistent with 8207 but not confirmed",
+   "M4 variant not stated by museum",
+   "source note: museum's own site, gallery photo); type named in home page text"
+  ],
+  "confidence": "medium"
+ },
+ "29889": {
+  "url": "http://muzeum-broni.com.pl/galeria/1415654099.jpeg",
+  "serial": null,
+  "variant_site": "TS-11 Iskra (text 'Iskra'); photo shows Biało-Czerwone Iskry red/white livery",
+  "status": "on_display",
+  "f": "Iskra jet trainer in the red-and-white scheme of the Biało-Czerwone Iskry aerobatic team, with the team emblem on the nose, displayed outdoors on blocks at the front of the aircraft row.",
+  "issues": [
+   "team livery confirmed from photo; display number 2 and serial 1H-0726 not visible/confirmable on site",
+   "source note: museum's own site, gallery photo); type named in home page text"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "32434": {
+  "url": "https://museum.kpi.ua/university-campus/",
+  "serial": null,
+  "variant_site": "Antonov An-2 (variant not stated)",
+  "status": "on_display",
+  "f": "Single-engine biplane kept on a raised paved plinth beside the aviation-workshops building on the Kyiv Polytechnic campus. It wears an all-green finish with DOSAAF titles and a yellow '23' on the tail fin.",
+  "issues": [
+   "serial not published by museum; yellow '23' on fin read from site photo only (likely a bort/side number, not a registration)",
+   "source note: first-party: KPI State Polytechnic Museum 'Навколо музею' outdoor exhibits page"
+  ],
+  "confidence": "medium"
+ },
+ "32435": {
+  "url": "https://museum.kpi.ua/university-campus/",
+  "serial": null,
+  "variant_site": "Antonov An-2 (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "possible duplicate of 32434: museum lists only one An-2; this record's OSM way 939476678 lies about 15-20 m from OSM node 8823425443 (32434), i.e. the same plinth (OSM checked as secondary source)",
+   "source note: first-party: KPI State Polytechnic Museum 'Навколо музею' outdoor exhibits page"
+  ],
+  "confidence": "low"
+ },
+ "32436": {
+  "url": "https://museum.kpi.ua/university-campus/",
+  "serial": "UR-PBC",
+  "variant_site": "Mil Mi-2",
+  "status": "on_display",
+  "f": "Light helicopter mounted on a round granite pedestal in the museum grounds, painted white with a dark-blue upper fuselage and a Ukrainian flag near the tail boom. Its tail boom carries the civil registration UR-PBC.",
+  "issues": [
+   "mismatch vs DB: serial (DB tail_number empty; UR-PBC read from museum photo only)",
+   "source note: first-party: KPI State Polytechnic Museum 'Навколо музею' outdoor exhibits page"
+  ],
+  "confidence": "medium"
+ },
+ "32437": {
+  "url": "https://museum.kpi.ua/university-campus/",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-40",
+  "status": "on_display",
+  "f": "Trijet regional airliner parked on a low brick-edged platform on campus, finished in white with a blue and yellow cheatline and 'Як-40' on the nose. No registration is visible in the museum's photo.",
+  "issues": [
+   "source note: first-party: KPI State Polytechnic Museum 'Навколо музею' outdoor exhibits page"
+  ],
+  "confidence": "medium"
+ }
+}

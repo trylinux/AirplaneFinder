@@ -1,0 +1,44 @@
+{
+ "6571": {
+  "url": "https://wendoverairfield.org/douglas-c-54-skymaster/",
+  "serial": null,
+  "variant_site": "Douglas C-54E Skymaster (ex-US Navy R5D)",
+  "status": "under_restoration",
+  "f": "Bought by the museum around 2021 after roughly ten years parked on the Wendover ramp as a red-and-white aerial firefighting tanker, this C-54E was one of the Skymasters delivered to the Navy/Marine Corps as an R5D. Volunteers are stripping the belly tank fairings and plan to repaint it to represent a 320th Troop Carrier Squadron (509th Composite Group) transport, with an eventual move into the B-29 hangar for tour visitors.",
+  "issues": [
+   "museum site gives no serial; 44-9141 / N8502R / tanker #65 corroborated by secondary source warbirdregistry.org (c54-449141), which also gives c/n 27367 and USN BuNo 90411 - DB construction_number is null and could be filled",
+   "restoration page dated May 2021; current progress/location (ramp vs B-29 hangar) not stated",
+   "source note: museum's own site"
+  ],
+  "confidence": "medium"
+ },
+ "6572": {
+  "url": "https://wendoverairfield.org/con-air-tour/",
+  "serial": null,
+  "variant_site": "C-123 'Con-Air' movie plane (no variant given)",
+  "status": "on_display",
+  "f": "A Provider standing at Wendover in the 'Con Air' film scheme, complete with the 'Jailbird' nose art; the museum's video post offers a walk-around of it but does not claim it as a collection item.",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site gives no serial or variant; 56-4361 / c/n 20245 corroborated by secondary source oldwings.nl (data plate read at Wendover 2005), which confirms N709RR is only a film marking",
+   "conflict: warbirdregistry.org places the real N709RR (54-0709, c/n 20158) at Historic Wendover Airfield 2004-2006 - likely confusion with this stand-in airframe; DB identity follows the data-plate reading",
+   "ownership/display status not stated by museum",
+   "source note: museum's own site, video post only"
+  ],
+  "confidence": "low"
+ },
+ "6573": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of an F-86 anywhere on wendoverairfield.org",
+   "secondary sources (151wg.af.mil Utah ANG article, stored copy; Wikimedia photo caption, stored copy) record F-86L 53-1045 airlifted from Battle Mountain NV to the Wendover Airfield Museum on 5 Nov 2008 for static display in 191st FIS markings - consistent with DB, but current presence unconfirmed",
+   "stored copy"
+  ],
+  "confidence": "low"
+ }
+}

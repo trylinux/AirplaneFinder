@@ -1,0 +1,43 @@
+{
+ "10328": {
+  "url": "https://home.army.mil/mccoy/8016/6367/8525/2019_EP_GUIDE.pdf",
+  "serial": null,
+  "variant_site": "Bell AH-1S Cobra",
+  "status": "on_display",
+  "f": "An AH-1S Cobra attack helicopter displayed outdoors in the Equipment Park of the post's Commemorative Area, representing Army aviation types used at Fort McCoy. The garrison guide and a 2026 Public Affairs article both list it but give no serial.",
+  "issues": [
+   "mismatch vs DB: variant (site gives AH-1S; DB variant blank)",
+   "serial not published by the installation",
+   "source note: Fort McCoy garrison, home.army.mil - Equipment Park Guide, item 7); also https://www.dvidshub.net/news/575845/fort-mccoy-commemorative-area-brings-army-history-life-through-variety-artifacts (Fort McCoy Public Affairs, 2026"
+  ],
+  "confidence": "high"
+ },
+ "10329": {
+  "url": "https://home.army.mil/mccoy/8016/6367/8525/2019_EP_GUIDE.pdf",
+  "serial": null,
+  "variant_site": "Bell UH-1H Iroquois (Huey)",
+  "status": "on_display",
+  "f": "A UH-1H Huey utility helicopter shown in the outdoor Equipment Park at Fort McCoy's Commemorative Area alongside the AH-1S Cobra. No serial is given in the garrison guide or the 2026 Public Affairs coverage.",
+  "issues": [
+   "mismatch vs DB: variant (site gives UH-1H; DB variant blank)",
+   "serial not published by the installation",
+   "source note: Fort McCoy garrison, home.army.mil - Equipment Park Guide, item 8); also https://www.dvidshub.net/news/575845/fort-mccoy-commemorative-area-brings-army-history-life-through-variety-artifacts (Fort McCoy Public Affairs, 2026"
+  ],
+  "confidence": "high"
+ },
+ "10327": {
+  "url": "https://www.dvidshub.net/image/3984944/c-130-hercules-used-training-fort-mccoy",
+  "serial": null,
+  "variant_site": "Lockheed C-130 Hercules (variant not stated)",
+  "status": "in_storage",
+  "f": "A retired Air Force C-130 kept permanently at Young Air Assault Strip on South Post as a ground training aid for cargo palletizing and loading. It came to Fort McCoy from Little Rock AFB, Arkansas, in October 2015, and an enclosure was later built around it.",
+  "issues": [
+   "not listed by museum (not part of the Commemorative Area / Equipment Park list; it is a training aid on the airstrip)",
+   "serial and variant unverified: installation PAO gives neither 57-0464 nor C-130A",
+   "possible variant mismatch: a 2015 transfer from Little Rock AFB suggests a later model (e.g. C-130E) rather than a C-130A; needs a serial source",
+   "DB note 'wings removed' not confirmed; PAO 2017 photo caption only says parked",
+   "source note: Fort McCoy Public Affairs Office, 2017); also https://www.dvidshub.net/news/444840/construction-now-complete-new-c-17-load-trainer-facility-fort-mccoys-young-air-assault-strip (Fort McCoy PAO, 2023"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "7161": {
+  "url": "https://www.nationalvnwarmuseum.org/vehicles-and-aircraft/uh-1h-(s%2Fn-67-19512)",
+  "serial": "73-21707",
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": "A UH-1H built as 73-21707 and painted to stand in for 67-19512, a 281st Assault Helicopter Company Huey lost in bad weather near Nha Trang on 4 November 1969 with four crew. The 281st AHC 'Intruders' association funded its restoration in memory of crew chief SSG John Alan Ware, and it sits high on a pole in the Contemplation Garden.",
+  "issues": [
+   "museum names the unit '281st Attack Helicopter Company'; the historical unit was the 281st Assault Helicopter Company (DB wording correct)",
+   "source note: museum's own site"
+  ],
+  "confidence": "high"
+ },
+ "7162": {
+  "url": "https://www.nationalvnwarmuseum.org/exhibits/history-of-fort-wolters",
+  "serial": null,
+  "variant_site": "Hiller OH-23 Raven (variant not given)",
+  "status": "on_display",
+  "f": "Displayed indoors as the centrepiece of the museum's Fort Wolters gallery, recalling the nearby post that served as the Army's primary helicopter training centre during the Vietnam War, where most of the war's helicopter pilots learned to fly.",
+  "issues": [
+   "serial and variant not published by museum",
+   "source note: museum's own site"
+  ],
+  "confidence": "medium"
+ },
+ "7163": {
+  "url": "https://www.nationalvnwarmuseum.org/exhibits/contemplation-garden",
+  "serial": null,
+  "variant_site": "Huey rotor blades only (no airframe described)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "possible bad seed record: the museum's Contemplation Garden page lists one pole-mounted Huey (DB 7161) plus a separate set of Huey rotor blades bearing dedication plaques; no second UH-1 airframe is described",
+   "possible duplicate of 7161 (same garden, same type)",
+   "source note: museum's own site"
+  ],
+  "confidence": "low"
+ }
+}
