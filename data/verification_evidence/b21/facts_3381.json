@@ -1,0 +1,82 @@
+{
+ "25428": {
+  "url": "https://njahof.org/exhibit-martin-202a/",
+  "serial": "N93204 (msn 14074)",
+  "variant_site": "Martin 2-0-2A (202A)",
+  "status": "on_display",
+  "f": "Built in 1950 and flown first by TWA, then by Allegheny Airlines through the 1960s, this 202A was stored after retirement and acquired by the museum in the early 1980s. The museum bills it as the sole surviving Martin 202A and keeps it open to walk through; a 1960s photo ties N93204 to charter use around Herman's Hermits' US tours.",
+  "issues": [
+   "mismatch vs DB: variant - museum identifies it as a 2-0-2A; DB variant is null",
+   "DB construction_number null; museum gives serial 14074 (currently only in DB description)"
+  ],
+  "confidence": "high"
+ },
+ "25429": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Convair 880 nose section not mentioned anywhere on njahof.org (exhibits, events, plan-your-visit pages checked)"
+  ],
+  "confidence": "low"
+ },
+ "25432": {
+  "url": "https://njahof.org/events/",
+  "serial": null,
+  "variant_site": "Bell AH-1 Cobra (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 69-16437 and variant S not confirmed by museum; only a passing mention on Events page"
+  ],
+  "confidence": "medium"
+ },
+ "25434": {
+  "url": "https://njahof.org/events/",
+  "serial": null,
+  "variant_site": "U.S. Coast Guard rescue helicopter (type not named)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not name the type; match to HH-52A is by inference (USCG rescue helicopter, cockpit open on Open Cockpit Days)",
+   "no serial on DB or site"
+  ],
+  "confidence": "medium"
+ },
+ "25431": {
+  "url": "https://njahof.org/events/",
+  "serial": null,
+  "variant_site": "Lockheed Bushmaster",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "registration N1601L and L-402 designation not confirmed by museum; only named as a rare Lockheed Bushmaster on Events page"
+  ],
+  "confidence": "medium"
+ },
+ "25433": {
+  "url": "https://njahof.org/events/",
+  "serial": null,
+  "variant_site": "Bell 47 (M*A*S*H-style)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum calls it a Bell 47; OH-13E designation and serial 51-14077 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25430": {
+  "url": "https://njahof.org/events/",
+  "serial": null,
+  "variant_site": "Grumman OV-1A Mohawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 60-3740 not confirmed by museum; variant OV-1A matches"
+  ],
+  "confidence": "medium"
+ }
+}

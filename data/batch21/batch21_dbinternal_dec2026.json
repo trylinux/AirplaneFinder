@@ -1,0 +1,130 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 16299,
+      "museum_id": 1954,
+      "expect": [
+        "DH.89 Dragon Rapide",
+        "G-AJHO"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a museum-built replica Rapide cockpit."
+    },
+    {
+      "id": 11792,
+      "museum_id": 1344,
+      "expect": [
+        "I-17",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale reproduction of the I-17."
+    },
+    {
+      "id": 11790,
+      "museum_id": 1344,
+      "expect": [
+        "ANT-25",
+        "URSS-N025"
+      ],
+      "set": {
+        "construction_number": "ANT-25-2"
+      },
+      "why": "Own description gives c/n ANT-25-2."
+    },
+    {
+      "id": 16324,
+      "museum_id": 1964,
+      "expect": [
+        "Vampire",
+        "XD445"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: cockpit pod only."
+    },
+    {
+      "id": 8142,
+      "museum_id": 307,
+      "expect": [
+        "D.VII",
+        "N18852"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    },
+    {
+      "id": 8143,
+      "museum_id": 307,
+      "expect": [
+        "Dr.I",
+        "N152RB"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    },
+    {
+      "id": 8144,
+      "museum_id": 307,
+      "expect": [
+        "S.E.5",
+        "N1917J"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    },
+    {
+      "id": 8145,
+      "museum_id": 307,
+      "expect": [
+        "S.E.5",
+        "N52RT"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    },
+    {
+      "id": 8146,
+      "museum_id": 307,
+      "expect": [
+        "Camel",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    },
+    {
+      "id": 8147,
+      "museum_id": 307,
+      "expect": [
+        "S.XIII",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica (Vintage Aero's WWI fleet are reproductions)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

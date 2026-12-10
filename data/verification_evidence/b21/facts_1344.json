@@ -1,0 +1,71 @@
+{
+ "11790": {
+  "url": "http://www.vchkalov.ru/",
+  "serial": null,
+  "variant_site": "Tupolev ANT-25",
+  "status": "on_display",
+  "f": "The centrepiece of the museum's hangar pavilion, this ANT-25 is the type Chkalov flew on the 1936 non-stop flight from Moscow to Udd Island and the 1937 transpolar flight via the North Pole to Vancouver, Washington.",
+  "issues": [
+   "serial/registration URSS-N025 not stated by museum site; unverified",
+   "site does not say whether the airframe is original or a reconstruction",
+   "DB description cites c/n ANT-25-2 but construction_number field is null"
+  ],
+  "confidence": "medium"
+ },
+ "11791": {
+  "url": "http://www.vchkalov.ru/",
+  "serial": null,
+  "variant_site": "Polikarpov I-16 (no variant given)",
+  "status": "on_display",
+  "f": "Displayed in the hangar pavilion as a reminder of Chkalov's work as Polikarpov's chief test pilot, during which he tested the I-16 fighter.",
+  "issues": [
+   "c/n 5210708 and variant 'type 5' not stated by museum site; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "11792": {
+  "url": "http://www.vchkalov.ru/",
+  "serial": null,
+  "variant_site": "Polikarpov I-17 (TsKB-15)",
+  "status": "on_display",
+  "f": "Shown in the hangar next to the I-16 to illustrate Chkalov's test-flying career. The experimental I-17 never entered series production, though the prototype was exhibited at the 1936 Paris international exhibition.",
+  "issues": [
+   "replica not noted: DB description calls it a full-scale reproduction but is_replica=false; museum site does not state replica status"
+  ],
+  "confidence": "medium"
+ },
+ "11794": {
+  "url": "http://www.vchkalov.ru/",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-15bis",
+  "status": "on_display",
+  "f": "This jet fighter stands in the hangar to symbolise Chkalov's ambition for high-speed aircraft.",
+  "issues": [
+   "mismatch vs DB: variant (museum says MiG-15bis; DB variant null)",
+   "c/n 2415372 and bort 01 not stated by museum site; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "11795": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); museum's hangar description names ANT-25, I-16, I-17, MiG-15bis and U-2 only - MiG-21 not mentioned (DB says it stands apart from the hangar)"
+  ],
+  "confidence": "low"
+ },
+ "11793": {
+  "url": "http://www.vchkalov.ru/",
+  "serial": null,
+  "variant_site": "Polikarpov U-2 (Po-2)",
+  "status": "on_display",
+  "f": "Chkalov's personal U-2, given to him by the Soviet government as a reward for his first non-stop long-distance flight, now kept in the hangar pavilion.",
+  "issues": [
+   "c/n 1451 not stated by museum site; unverified"
+  ],
+  "confidence": "medium"
+ }
+}

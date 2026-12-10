@@ -1,0 +1,82 @@
+{
+ "23467": {
+  "url": "https://historiskhangar.dk/f-100-fgt-927-til-vfh-fejres-med-aabent-hus/",
+  "serial": "GT-927",
+  "variant_site": "F-100F Super Sabre",
+  "status": "on_display",
+  "f": "Two-seat Danish F-100F that arrived at Værløse in spring 2024; volunteers finished reassembling it and marked the occasion with an open house in June 2024, inviting former pilots and ground crew.",
+  "issues": [
+   "DB claim of earlier storage at Tirstrup not found on museum site (unverified, not contradicted)"
+  ],
+  "confidence": "high"
+ },
+ "23466": {
+  "url": "https://historiskhangar.dk/cf-104d-starfighter-rt-654-er-ankommet-til-hangaren/",
+  "serial": "RT-654",
+  "variant_site": "CF-104D Starfighter",
+  "status": "on_display",
+  "f": "Canadair-built two-seat CF-104D delivered to the hangar by low-loader on 3 November 2020; a team from Flyvestation Aalborg then refitted the wings and nose before it was cleaned and polished for display.",
+  "issues": [
+   "DB claim of earlier loan to Hjallerup not found on museum site (unverified); Aalborg link on site is the reassembly team, not a restoration there"
+  ],
+  "confidence": "high"
+ },
+ "23470": {
+  "url": "https://historiskhangar.dk/f-16-er-tilbage-i-hangaren/",
+  "serial": "E-176",
+  "variant_site": "F-16 (E-176)",
+  "status": "on_display",
+  "f": "This F-16 regularly leaves the hangar for events; it left on 13 January 2026 for a Jutland tour starting at a farewell-to-the-F-16 event at Skrydstrup, came back briefly in late March, and returned for good on 24 September 2026. Visitors can sit in its cockpit.",
+  "issues": [
+   "DB description outdated: most recent return was 24 Sep 2026, not March 2026 (March 2026 return was temporary)",
+   "variant AM not stated on site (site says only F-16)"
+  ],
+  "confidence": "high"
+ },
+ "23464": {
+  "url": "https://historiskhangar.dk/draken-a-005-forberedes-for-montering-af-efterbraender/",
+  "serial": "A-005",
+  "variant_site": "F-35 Draken, single-seat",
+  "status": "on_display",
+  "f": "Single-seat Draken moved into Hangar 2 in June 2025 to replace A-002, which went to Langelandsfortet. From October 2025 members removed the rear fuselage cone to prepare for installing an afterburner, with Team Draken Karup taking its forward fuel cells as spares; visitors can sit in its cockpit.",
+  "issues": [
+   "DB description date off: afterburner preparation work began Oct 2025, not 2026"
+  ],
+  "confidence": "high"
+ },
+ "23468": {
+  "url": "https://historiskhangar.dk/f-84-har-faaet-registreringsnummer-paa/",
+  "serial": "51-10777",
+  "variant_site": "F-84 Thunderjet (code SE-G)",
+  "status": "on_display",
+  "f": "Thunderjet shown in Hangar 2 with squadron code SE-G; in May 2024 a painter applied its correct USAF serial 51-10777.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number null and description says identity not confirmed; museum gives 51-10777",
+   "variant G not explicitly stated on site (FY51 serial consistent with F-84G)"
+  ],
+  "confidence": "high"
+ },
+ "23469": {
+  "url": "https://historiskhangar.dk/saa-fik-lynx-s-134-sine-vinger-paa/",
+  "serial": "S-134",
+  "variant_site": "Lynx helicopter S-134",
+  "status": "on_display",
+  "f": "Navy Lynx whose rotor blades were fitted by a group of members on the evening of 29 October 2025, after the hangar layout was rearranged to bring it to the front of the display.",
+  "issues": [
+   "DB description date off: rotor blades fitted Oct 2025, not 2026",
+   "Super Lynx Mk.90B designation not stated on site"
+  ],
+  "confidence": "high"
+ },
+ "23465": {
+  "url": "https://historiskhangar.dk/draken-a-001-afloeser-midlertidigt-at-160-2/",
+  "serial": "AT-160",
+  "variant_site": "F-35 Draken, two-seat (TF-35)",
+  "status": "elsewhere",
+  "f": "Two-seat Draken trainer that was sent to Karup in November 2026 for engine servicing; Draken A-001 is filling its place in Hangar 2 until it returns.",
+  "issues": [
+   "mismatch vs DB: status — temporarily away at Karup for engine service (news 25/11/2026); collection page not yet updated and still lists it"
+  ],
+  "confidence": "high"
+ }
+}

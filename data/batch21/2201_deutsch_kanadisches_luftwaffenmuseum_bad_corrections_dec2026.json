@@ -1,0 +1,53 @@
+{
+  "museum_id": 2201,
+  "aircraft_patches": [
+    {
+      "id": 16774,
+      "expect": [
+        "CL-13",
+        "BB-281"
+      ],
+      "set": {
+        "construction_number": "1611",
+        "aliases": [
+          "Sabre",
+          "F-86",
+          "F86",
+          "CL13",
+          "BB+281",
+          "CL13SabreMk6",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "BB-381",
+          "JB-371"
+        ]
+      },
+      "why": "Canadair serial 1611 and earlier codes BB-381, JB-371 per the museum."
+    },
+    {
+      "id": 16778,
+      "expect": [
+        "F-104",
+        "24+19"
+      ],
+      "set": {
+        "aliases": [
+          "F104",
+          "F104G",
+          "RF-104G",
+          "Starfighter",
+          "RF104G",
+          "Eiko",
+          "Star Fighter",
+          "KG+261",
+          "EA+249",
+          "25+50"
+        ]
+      },
+      "why": "Earlier codes KG+261, EA+249 and the one-day 25+50 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

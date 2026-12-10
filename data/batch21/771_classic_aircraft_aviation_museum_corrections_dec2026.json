@@ -1,0 +1,50 @@
+{
+  "museum_id": 771,
+  "aircraft_patches": [
+    {
+      "id": 10401,
+      "expect": [
+        "Hunter",
+        null
+      ],
+      "set": {
+        "tail_number": "E-418",
+        "construction_number": "41H/680277",
+        "aliases": [
+          "Hunter F Mk.51",
+          "F51",
+          "Hunter",
+          "G-HUNT",
+          "N50972",
+          "N611JR"
+        ]
+      },
+      "why": "The museum: Hunter F.51 E-418, c/n 41H/680277, later G-HUNT, N50972, N611JR."
+    },
+    {
+      "id": 10396,
+      "expect": [
+        "TF-104",
+        "N104TF"
+      ],
+      "set": {
+        "aliases": [
+          "KF+226",
+          "KF226",
+          "TF104G",
+          "TF104",
+          "Eiko",
+          "Star Fighter",
+          "Starfighter",
+          "27+96",
+          "9-926",
+          "8-926"
+        ]
+      },
+      "why": "The museum: Luftwaffe 27+96, then Turkish 9-926 / 8-926."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

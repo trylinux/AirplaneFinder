@@ -1,0 +1,30 @@
+{
+  "museum_id": 1954,
+  "aircraft_patches": [
+    {
+      "id": 16294,
+      "expect": [
+        "Vampire",
+        "XD599"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum exhibits XD599 as a nose section only."
+    },
+    {
+      "id": 16298,
+      "expect": [
+        "Jetstream",
+        "G-RAVL"
+      ],
+      "set": {
+        "construction_number": "208"
+      },
+      "why": "c/n 208 per the museum's Jetstream page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

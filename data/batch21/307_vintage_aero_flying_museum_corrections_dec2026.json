@@ -1,0 +1,19 @@
+{
+  "museum_id": 307,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 8146,
+      "expect": [
+        "Camel",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed on the museum's Planes & Projects page; 2023 photos show it complete on the ramp."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

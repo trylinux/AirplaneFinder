@@ -1,0 +1,49 @@
+{
+  "museum_id": 1268,
+  "aircraft_patches": [
+    {
+      "id": 13163,
+      "expect": [
+        "AT-6",
+        null
+      ],
+      "set": {
+        "tail_number": "E-96"
+      },
+      "why": "The museum identifies its AT-6 as FAV E-96."
+    },
+    {
+      "id": 13158,
+      "expect": [
+        "C-47",
+        "YV-O-MC1"
+      ],
+      "set": {
+        "aliases": [
+          "C47A",
+          "C47",
+          "DC-3",
+          "DC3",
+          "YV-O-MC-1",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "42-100872"
+        ]
+      },
+      "why": "USAAF serial 42-100872 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

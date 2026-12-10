@@ -1,0 +1,93 @@
+{
+ "27059": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "A-26C Invader",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "site entry is type-generic (319th BG WWII history); no mention of On Mark Marketeer conversion"
+  ],
+  "confidence": "medium"
+ },
+ "27057": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "B-25J Mitchell",
+  "status": "on_display",
+  "f": "Shown in markings meant to represent a B-25J flown by a North Dakota native, recalling the 319th Bomb Group's B-25J period in 1944 before it moved to the A-26.",
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "mismatch vs DB: variant (site B-25J vs DB B-25N/TB-25N; consistent if TB-25N conversion of a J, but unconfirmed)",
+   "site notes it is painted to represent another aircraft"
+  ],
+  "confidence": "low"
+ },
+ "27055": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "B-52C Stratofortress",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "mismatch vs DB: variant (site says B-52C, DB B-52G 59-2577 c/n 464340); site entry is type-generic and may be erroneous, needs secondary check"
+  ],
+  "confidence": "low"
+ },
+ "27058": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-101 Voodoo (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "variant not stated by site; entry cites ADC 478th FG / 18th FIS assignment"
+  ],
+  "confidence": "medium"
+ },
+ "27056": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "KC-135 Stratotanker (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "variant not stated by site; entry is base KC-135 history 1963-2010"
+  ],
+  "confidence": "medium"
+ },
+ "27060": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "UH-19D Chickasaw",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials"
+  ],
+  "confidence": "medium"
+ },
+ "27061": {
+  "url": "https://www.grandforks.af.mil/About-Us/Heritage-Park/",
+  "serial": null,
+  "variant_site": "UH-1F Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown; entries dated Aug 16 2023); curl blocked 403",
+   "serial not verifiable: museum page gives no serials",
+   "DB aliases include Cobra/SuperCobra/SeaCobra variants that are wrong for a UH-1F"
+  ],
+  "confidence": "medium"
+ }
+}

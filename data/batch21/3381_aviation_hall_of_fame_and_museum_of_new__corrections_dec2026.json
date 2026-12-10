@@ -1,0 +1,20 @@
+{
+  "museum_id": 3381,
+  "aircraft_patches": [
+    {
+      "id": 25428,
+      "expect": [
+        "2-0-2",
+        "N93204"
+      ],
+      "set": {
+        "variant": "A",
+        "construction_number": "14074"
+      },
+      "why": "The museum's Martin page: a 2-0-2A, msn 14074."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

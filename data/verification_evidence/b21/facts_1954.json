@@ -1,0 +1,86 @@
+{
+ "16295": {
+  "url": "https://www.sywellaviationmuseum.org.uk/exhibits/new-for-2018-chipmunk-experience/",
+  "serial": "WG419",
+  "variant_site": "de Havilland Chipmunk T.Mk.10 (nose/cockpit section)",
+  "status": "on_display",
+  "f": "Nose section of a Chipmunk trainer named 'Clare' that flew from Sywell in the 1950s; shown in the Paul Morgan Hall, where children can sit in the cockpit and have the controls explained by volunteers.",
+  "issues": [
+   "cockpit section only (DB completeness=cockpit, consistent)"
+  ],
+  "confidence": "high"
+ },
+ "16299": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "replica not noted: DB description calls it a museum-built replica cockpit but is_replica=false",
+   "cockpit section (completeness=cockpit)",
+   "registration G-AJHO not confirmed anywhere on museum site"
+  ],
+  "confidence": "low"
+ },
+ "16297": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "WZ820 appears in aviationmuseum.eu list (2016, secondary) only"
+  ],
+  "confidence": "low"
+ },
+ "16293": {
+  "url": "https://www.sywellaviationmuseum.org.uk/exhibits/external-displays/hawker-hunter-f-mk-2-wn904/",
+  "serial": "WN904",
+  "variant_site": "Hawker Hunter F.Mk.2",
+  "status": "on_display",
+  "f": "Armstrong Whitworth-built F.2 that flew briefly with 257 Squadron before a 1956 landing mishap ended its flying days; it became instructional airframe 7544M, spent years at Duxford and as the Waterbeach gate guard, and arrived at Sywell in 2012. One side is marked as WN921 of 263 Squadron as a memorial to a pilot lost in 1956, the other as WN904 'Q' with 257 Squadron colours; the museum describes it as the last surviving F.2.",
+  "issues": [
+   "DB description says false serial WN921 with 257 and 263 Sqn markings: accurate but incomplete - WN921/263 Sqn on one side only, genuine WN904/257 Sqn on the other"
+  ],
+  "confidence": "high"
+ },
+ "16298": {
+  "url": "https://www.sywellaviationmuseum.org.uk/exhibits/external-displays/handley-page-jetstream-g-ravl/",
+  "serial": "G-RAVL (c/n 208; ex G-AWVK, N1035S)",
+  "variant_site": "Handley Page HP.137 Jetstream 200",
+  "status": "under_restoration",
+  "f": "Built at Radlett in 1968 as G-AWVK and briefly registered N1035S for Cal-State Airlines; it won the 1971 Daily Express air race starting from Sywell, later served Racal as a nav-equipment testbed and Cranfield as a flying classroom. Donated by Cranfield and moved to Sywell in March 2021, it is being refitted as a walk-through classroom and won a 2024 National Transport Trust restoration award.",
+  "issues": [
+   "mismatch vs DB: manufacturer - museum credits Handley Page (HP.137), DB says Scottish Aviation",
+   "construction_number null in DB; museum gives c/n 208"
+  ],
+  "confidence": "high"
+ },
+ "16296": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "cockpit section (completeness=cockpit); Tiger Moth on site only appears in a flight-experience ad, not as an exhibit"
+  ],
+  "confidence": "low"
+ },
+ "16294": {
+  "url": "https://www.sywellaviationmuseum.org.uk/exhibits/history/",
+  "serial": null,
+  "variant_site": "de Havilland Vampire T.Mk.11 (nose section)",
+  "status": "on_display",
+  "f": "Nose section of a Cold War Vampire T.11 trainer displayed in the Paul Morgan Hall alongside a Link trainer and the Chipmunk nose.",
+  "issues": [
+   "mismatch vs DB: completeness - museum and DB description say nose/cockpit section only, but DB completeness=complete",
+   "serial XD599 not stated by museum; supported by aviationmuseum.eu list (secondary, 2016)"
+  ],
+  "confidence": "medium"
+ }
+}

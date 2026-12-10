@@ -1,0 +1,19 @@
+{
+  "museum_id": 1344,
+  "aircraft_patches": [
+    {
+      "id": 11794,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "variant": "bis"
+      },
+      "why": "The museum describes a MiG-15bis."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

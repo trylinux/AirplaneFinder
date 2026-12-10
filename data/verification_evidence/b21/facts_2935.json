@@ -1,0 +1,87 @@
+{
+ "21739": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Wirraway (no variant given)",
+  "status": "on_display",
+  "f": "A CAC Wirraway is among the main airframes on display in the Ballarat hangar. Secondary sources identify it as Mk II A20-511 (c/n 712), statically restored and painted to represent A20-502 'BF-O'.",
+  "issues": [
+   "museum site gives no serial or variant; serial A20-511 (c/n 712, CA-9 Mk II) settled via warbirdregistry.org and airhistory.net, which confirm it is displayed in A20-502 markings",
+   "DB construction_number empty: secondary sources give 712",
+   "DB variant empty: CA-9 Mk II per secondary sources",
+   "secondary sources last confirm location at Ballarat 2008; museum homepage still lists a Wirraway"
+  ],
+  "confidence": "medium"
+ },
+ "21741": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Dove (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial, registration or variant",
+   "unverified: listed only on homepage highlights (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "21744": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "gyro (type not stated)",
+  "status": "on_display",
+  "f": "The museum displays a gyroplane it describes as the first one placed on the Australian civil register.",
+  "issues": [
+   "museum does not name the maker; match to Bensen Gyrocopter is by type only (site says 'first Australian registered gyro')",
+   "no serial/registration given on site"
+  ],
+  "confidence": "low"
+ },
+ "21742": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Flying Flea (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial, registration or builder details",
+   "unverified: listed only on homepage highlights (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "21745": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Ikara missile",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial or variant; listed in homepage highlights alongside a Malkara missile"
+  ],
+  "confidence": "medium"
+ },
+ "21743": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Ligeti Stratos",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum site gives no serial or registration",
+   "unverified: listed only on homepage highlights (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "21740": {
+  "url": "https://ballarataviationmuseum.com.au/",
+  "serial": null,
+  "variant_site": "Iskra cockpit section",
+  "status": "on_display",
+  "f": "Only the forward cockpit section of a PZL TS-11 Iskra is held, not a complete airframe.",
+  "issues": [
+   "mismatch vs DB: museum lists an Iskra cockpit section only; DB record implies a complete aircraft (partial airframe not noted)",
+   "no serial given on site"
+  ],
+  "confidence": "medium"
+ }
+}

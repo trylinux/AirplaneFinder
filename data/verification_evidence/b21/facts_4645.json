@@ -1,0 +1,86 @@
+{
+ "30593": {
+  "url": "https://aeromuseo.org/avion-douglas-dc3-del-aeromuseo-malaga/",
+  "serial": "45-1091 (USAAF; msn 17094/34361); later N86442, T.3-50, EC-CPO; displayed as EC-ABC",
+  "variant_site": "Douglas C-47B-50-DK Dakota (converted to C-47D / SC-47)",
+  "status": "on_display",
+  "f": "Oklahoma City-built C-47B delivered to the USAAF in August 1945, later flown on weather reconnaissance and as an SC-47 rescue aircraft with the 3rd Air Rescue Squadron in the Korean War. It reached Spain in May 1962 as the Spanish Air Force's last C-47 (T.3-50), later became civil EC-CPO, and arrived at Málaga in late 2003. Restored by volunteers, it now wears Iberia colours as EC-ABC in memory of the 1959 Cuenca crash that killed gymnast Joaquín Blume.",
+  "issues": [
+   "mismatch vs DB: variant (DB generic DC-3, null variant; museum identifies a military C-47B-50-DK, modified to C-47D)",
+   "mismatch vs DB: serial (DB null; museum gives 45-1091, msn 17094/34361, T.3-50, EC-CPO)",
+   "markings: displayed in commemorative Iberia livery as EC-ABC, which is not its own registration (genuine airframe, not a replica)"
+  ],
+  "confidence": "high"
+ },
+ "30592": {
+  "url": "https://aeromuseo.org/la-eterna-juventud-del-avion-del-turismo/",
+  "serial": null,
+  "variant_site": "Convair 440 Metropolitan",
+  "status": "on_display",
+  "f": "Displayed outdoors in the livery of Finnish airline Kar-Air, recalling the Kar-Air Convair Metropolitan whose landing on 20 October 1959 opened charter tourism and the international airport at Málaga. Joined the museum around 2006 and was repainted by a contractor in 2009 with Finnish donations, then repainted again by Finnish and Spanish volunteers in 2019-2021; the cabin shows the exposed internal structure, wiring and control runs.",
+  "issues": [
+   "serial not published by museum",
+   "livery is commemorative Kar-Air scheme; site does not clearly state whether this airframe is the actual 1959 Kar-Air aircraft"
+  ],
+  "confidence": "high"
+ },
+ "30594": {
+  "url": "https://aeromuseo.org/exposicion-permanente/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas DC-9 (sub-series not stated)",
+  "status": "on_display",
+  "f": "Flew from 1974 until it was retired to the museum in 2002 after about 52,000 flight hours. Visitors can walk through the galleys and first-class seating and see its pre-glass analogue cockpit.",
+  "issues": [
+   "serial and DC-9 sub-series not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "30595": {
+  "url": "https://aeromuseo.org/exposicion-permanente/",
+  "serial": null,
+  "variant_site": "Beechcraft E-18S",
+  "status": "on_display",
+  "f": "Shown outdoors with a luxury leather executive interior that volunteers have been restoring. It was one of the first two aircraft (with the Dove) saved by the airport, which led to the museum's founding.",
+  "issues": [
+   "mismatch vs DB: variant (DB null; museum says E-18S)",
+   "serial not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "30596": {
+  "url": "https://aeromuseo.org/informacion-interesante-acerca-de-nuestro-helicoptero-bell-47/",
+  "serial": "c/n 1613; Z.7B-31 (ET-059-107), HE.7B-31 / HE.7B-58, EC-DZL",
+  "variant_site": "Agusta-Bell 47G-3B (OH-13S type; handover act says AB-47G-3B)",
+  "status": "on_display",
+  "f": "Built in 1965 as c/n 1613, it served the Spanish Army's FAMET as Z.7B-31 from 1967 and passed to the Air Force as HE.7B-31/HE.7B-58 before retirement in 1983. Civil-registered EC-DZL, it flew road-traffic patrol for the DGT and then for Helimar, was abandoned at Córdoba airport and arrived at the museum on 5 February 2010, where it is displayed indoors restored in DGT colours.",
+  "issues": [
+   "mismatch vs DB: manufacturer/variant (DB 'Bell 47', null variant; museum says licence-built Agusta-Bell 47G-3B)",
+   "mismatch vs DB: serial (DB null; museum gives c/n 1613, EC-DZL, Z.7B-31, HE.7B-58)"
+  ],
+  "confidence": "high"
+ },
+ "30597": {
+  "url": "https://aeromuseo.org/god-save-the-dove/",
+  "serial": "ex CN-MBA (Moroccan Royal household); current registration not given",
+  "variant_site": "de Havilland DH.104 Dove (1963)",
+  "status": "on_display",
+  "f": "Built in 1963 and once used by the Moroccan royal household as CN-MBA, it came to Málaga airport in 1979 and was later used in film shoots. Displayed beside the 1992 Picasso terminal from 1992, it was moved into the museum gardens around 2010 and volunteers began stripping and restoring it in 2020, aiming for a 1960s British airline scheme.",
+  "issues": [
+   "not on the permanent-exhibition highlights page; last site update (Dec 2020) shows it under volunteer restoration outdoors -- current status not confirmed, DB on_display kept",
+   "serial: DB null; museum gives former registration CN-MBA"
+  ],
+  "confidence": "medium"
+ },
+ "30598": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) -- no mention of any Phantom anywhere on aeromuseo.org (site search and all posts checked)",
+   "likely misattribution: secondary source airhistory.net shows CR12-49 photographed 9 Feb 2025 at La Axarquía-Leoni Benabu airfield (LEAX, Vélez-Málaga), a different site in Málaga province; DB 'Málaga' placement probably confused province with this museum"
+  ],
+  "confidence": "low"
+ }
+}

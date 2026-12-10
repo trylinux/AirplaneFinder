@@ -1,0 +1,80 @@
+{
+ "14672": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "cranfield.ac.uk publishes no aircraft collection list; only NFLC fleet (Jetstream 31, Saab 340B, Bulldog, Firefly) and the NERC/FAAM BAe-146 research aircraft (not a C.3) are mentioned",
+   "stored airframes at Cranfield Airport may be third-party owned, not a university collection; no public access indicated"
+  ],
+  "confidence": "low"
+ },
+ "14673": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not mentioned on cranfield.ac.uk; may be third-party owned at Cranfield Airport; no public access indicated",
+   "verify not a duplicate of 14672 (distinct serials ZE707/ZE708, so probably not)"
+  ],
+  "confidence": "low"
+ },
+ "14669": {
+  "url": "https://www.cranfield.ac.uk/centres/national-flying-laboratory-centre",
+  "serial": null,
+  "variant_site": "Scottish Aviation Bulldog",
+  "status": "on_display",
+  "f": "Cranfield's National Flying Laboratory Centre flies this Bulldog as an instrumented research and teaching aircraft, fitted with an air data boom for angle-of-attack and sideslip, overwing fibre-optic sensors, an air data recorder and an air-particle sampling box. Postgraduate students also use it for hands-on aerobatic flying experience.",
+  "issues": [
+   "mismatch vs DB: status - museum site shows an active airworthy NFLC flying laboratory aircraft, not a preserved exhibit; DB description 'preserved' is wrong",
+   "site gives no registration; G-BCUO as Cranfield University's Bulldog confirmed only by secondary source (airhistory.net photo captions); ex-Ghana G-107 history not verified",
+   "access: research/teaching aircraft, not open to the public",
+   "display_status kept as on_display for lack of a better enum (operational aircraft)"
+  ],
+  "confidence": "medium"
+ },
+ "14670": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not mentioned on cranfield.ac.uk; ground instructional airframe (TAD014) may be at a Cranfield Defence and Security site (Shrivenham) rather than Cranfield Airport - location unverified",
+   "access: teaching airframe, not open to the public"
+  ],
+  "confidence": "low"
+ },
+ "14668": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not mentioned on cranfield.ac.uk; Lightning at Cranfield likely privately owned rather than a university exhibit; no public access indicated"
+  ],
+  "confidence": "low"
+ },
+ "14671": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not mentioned on cranfield.ac.uk; ground instructional airframe location (Cranfield vs Shrivenham) unverified",
+   "access: teaching airframe, not open to the public"
+  ],
+  "confidence": "low"
+ }
+}

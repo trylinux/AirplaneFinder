@@ -1,0 +1,71 @@
+{
+  "museum_id": 4645,
+  "aircraft_patches": [
+    {
+      "id": 30593,
+      "expect": [
+        "DC-3",
+        null
+      ],
+      "set": {
+        "tail_number": "45-1091",
+        "construction_number": "17094/34361",
+        "aliases": [
+          "DC3",
+          "C-47",
+          "Dakota",
+          "C47",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Skytrain",
+          "Skytrooper",
+          "N86442",
+          "T.3-50",
+          "EC-CPO",
+          "EC-ABC"
+        ]
+      },
+      "why": "The museum: C-47B-50-DK 45-1091, msn 17094/34361, later N86442, T.3-50 and EC-CPO; 'EC-ABC' is a tribute livery."
+    },
+    {
+      "id": 30596,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "manufacturer": "Agusta-Bell",
+        "variant": "G-3B",
+        "construction_number": "1613",
+        "tail_number": "EC-DZL",
+        "aliases": [
+          "Bell 47",
+          "H-13",
+          "H13",
+          "Ranger",
+          "Sioux",
+          "Z.7B-31",
+          "HE.7B-31",
+          "HE.7B-58"
+        ]
+      },
+      "why": "The museum: Agusta-Bell 47G-3B c/n 1613, Z.7B-31, HE.7B-31, HE.7B-58, then EC-DZL."
+    },
+    {
+      "id": 30595,
+      "expect": [
+        "18",
+        null
+      ],
+      "set": {
+        "variant": "E18S"
+      },
+      "why": "The museum calls its Beech 18 an E-18S."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

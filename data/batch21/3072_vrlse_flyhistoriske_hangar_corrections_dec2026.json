@@ -1,0 +1,19 @@
+{
+  "museum_id": 3072,
+  "aircraft_patches": [
+    {
+      "id": 23468,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "tail_number": "51-10777"
+      },
+      "why": "Serial 51-10777 per the museum (correct serial painted on, May 2024)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

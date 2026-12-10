@@ -1,0 +1,84 @@
+{
+ "8457": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": null,
+  "variant_site": "Great Lakes 2T-1A Sport Trainer (1929)",
+  "status": "on_display",
+  "f": "A 1929 Great Lakes 2T-1A Sport Trainer in the Crawford collection, a product of Cleveland's own Great Lakes Aircraft Company. No registration or serial is published for it.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8459": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": null,
+  "variant_site": "Howard DGA-3 'Pete' (1930)",
+  "status": "on_display",
+  "f": "The Crawford lists a 1930 Howard DGA-3 carrying the name Pete in its aircraft collection; the museum gives no registration and does not say whether it is the original racer or a reproduction.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "possible duplicate/identity conflict (from DB description, not settled by museum site): original Pete reported donated to EAA AirVenture Museum, Oshkosh, in 1991 - Cleveland article may be a second airframe or reproduction; replica status not stated by museum",
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8455": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": null,
+  "variant_site": "Wedell-Williams Model 44 (1932)",
+  "status": "on_display",
+  "f": "A 1932 Wedell-Williams Model 44 racer held by the Crawford, tied to Cleveland's National Air Races era.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "museum caption gives no registration; DB alias NR61Y and 'Roscoe Turner aircraft / only surviving original' claim not confirmed on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "8458": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": null,
+  "variant_site": "Curtiss Model E 'Bumble Bee' (1910)",
+  "status": "on_display",
+  "f": "A 1910 Curtiss Model E pusher named Bumble Bee, the oldest aircraft the Crawford features online. The museum does not publish a serial or say whether it is original or a reproduction.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "original vs reproduction not stated by museum",
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "8454": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": null,
+  "variant_site": "North American P-51K-10NT Mustang 'Second Fiddle' (1944)",
+  "status": "on_display",
+  "f": "A P-51K-10-NT Mustang the Crawford dates to 1944, preserved under its postwar air-racing name Second Fiddle.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "museum caption gives no serial; DB 44-12116 / c/n 111-30249 / NX79161 not confirmed on museum site",
+   "museum dates the airframe 1944 (DB year left blank; DB note cites a 1946 directory claim) - could fill year_built=1944 from museum"
+  ],
+  "confidence": "medium"
+ },
+ "8456": {
+  "url": "https://www.wrhs.org/do-see/collections/automotive-aviation/aircraft",
+  "serial": "NX93Y",
+  "variant_site": "Chester Special 'The Goon' (1937), NX 93-Y",
+  "status": "in_storage",
+  "f": "Art Chester's 1937 racing monoplane The Goon, registered NX 93-Y, is part of the Crawford's aircraft collection.",
+  "issues": [
+   "museum's aircraft page is a 6-image highlights slideshow (captions only: year, type, name); site says the collection holds 12 aircraft, so no complete list",
+   "status unverified: museum gives no per-airframe display/storage status (part of the Crawford collection is kept at its Macedonia restoration & storage facility); DB status kept",
+   "museum confirms registration NX 93-Y (matches DB alias NX93Y; DB tail_number empty - could fill)",
+   "in_storage kept from DB; museum neither confirms storage/restoration at Macedonia nor display"
+  ],
+  "confidence": "medium"
+ }
+}

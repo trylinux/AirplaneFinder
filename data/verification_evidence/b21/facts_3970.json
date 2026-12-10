@@ -1,0 +1,84 @@
+{
+ "27503": {
+  "url": "https://www.kbam.be/fouga.php",
+  "serial": "MT-14",
+  "variant_site": "Fouga CM170R Magister",
+  "status": "on_display",
+  "f": "Belgian Air Force Magister allocated to the museum by the Royal Army Museum in 2008; its arrival was delayed by asbestos problems at the Vissenaken depot. It stands on the lawn near Hof Bergendal in a white, blue and national-tricolour scheme with a '40 years' fin marking, representing the type's 1980-1988 use at Kleine-Brogel.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; MT-14 read from fuselage marking in museum's own photo fouga_l_1024.jpg, low resolution)"
+  ],
+  "confidence": "medium"
+ },
+ "27499": {
+  "url": "https://www.kbam.be/f104.php",
+  "serial": "FX-86",
+  "variant_site": "Lockheed F-104G Starfighter (SABCA-assembled)",
+  "status": "on_display",
+  "f": "SABCA-assembled F-104G accepted by the Belgian Air Force in September 1966. Its career included a taxiway excursion at Beauvechain that broke the nosewheel, a canopy blown off by another jet's exhaust, and a ricochet hit on the Helchteren range; a 1981 birdstrike over Germany with engine damage forced an emergency landing at Jever and ended its service. Stored at Kleine-Brogel from July 1981, it was stripped and repainted for preservation in summer 2009 and is displayed in camouflage.",
+  "issues": [
+   "mismatch vs DB: serial field empty (FX-86 held only in aircraft_name)"
+  ],
+  "confidence": "high"
+ },
+ "27497": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: site's aircraft list (project page) names a single F-104G, which is FX-86; FX-02 not mentioned anywhere on kbam.be (may be a base gate guard outside museum, or bad seed record)",
+   "possible duplicate: one of three F-104G records for a museum that lists one"
+  ],
+  "confidence": "medium"
+ },
+ "27498": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: site's aircraft list names only one F-104G (FX-86); FX-61 not mentioned on kbam.be (may be a base gate guard outside museum, or bad seed record)",
+   "possible duplicate: one of three F-104G records for a museum that lists one"
+  ],
+  "confidence": "medium"
+ },
+ "27500": {
+  "url": "https://www.kbam.be/f16.php",
+  "serial": null,
+  "variant_site": "General Dynamics F-16 (type history page only)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: project page lists four displayed aircraft (F-84E/G, F-84F, F-104G, Magister) with no F-16; f16.php is type history only, no airframe",
+   "cockpit section: only F-16 item is cockpit.php, a representation of an F-16A Block 15 cockpit used for demos by a retired pilot on request (replica/sim cockpit, not an airframe)",
+   "DB claim of two F-16s in an outdoor line not supported by museum site (likely base gate guards)"
+  ],
+  "confidence": "medium"
+ },
+ "27502": {
+  "url": "https://www.kbam.be/f84f.php",
+  "serial": "FU-66",
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Displayed on the lawn near Hof Bergendal in grey-green camouflage with code RA-T and a blue-and-white chequered fin, representing the Thunderstreak era at Kleine-Brogel from 1956 to 1966. It was refinished with new paint and markings in 2008.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; FU-66 read from fin marking in museum's own photo f84f_r_1024.jpg)"
+  ],
+  "confidence": "medium"
+ },
+ "27501": {
+  "url": "https://www.kbam.be/f84eg.php",
+  "serial": "FS-17",
+  "variant_site": "Republic F-84E/G Thunderjet (site inconsistent: NL project page F-84G, EN project page and NL type page F-84E)",
+  "status": "on_display",
+  "f": "Natural-metal Thunderjet marked FS-17 with code DMB and a red lion on the fin, representing the type's 1953-1956 service at Kleine-Brogel. Shown outdoors near Hof Bergendal; refurbished with new paint and markings in 2008.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; FS-17 read from tail marking in museum's own photo f84e_l_1024.jpg)",
+   "variant ambiguous: museum alternates F-84E and F-84G; FS- prefix is the Belgian F-84G series, consistent with DB F-84G"
+  ],
+  "confidence": "medium"
+ }
+}

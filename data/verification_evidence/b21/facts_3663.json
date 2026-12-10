@@ -1,0 +1,97 @@
+{
+ "26741": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "A-10C Thunderbolt II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "mismatch vs DB: variant (site type list says A-10C; DB A-10A/GA-10A) - site entry is type-generic, may describe wing's flown variants rather than the display airframe",
+   "2013 park article also lists an A-10"
+  ],
+  "confidence": "low"
+ },
+ "26738": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-100 Super Sabre (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "variant unconfirmed (site gives only F-100; DB F-100D/QF-100D)",
+   "2013 park article also lists an F-100"
+  ],
+  "confidence": "low"
+ },
+ "26740": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-16C Fighting Falcon",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "type/variant consistent with site (F-16C); serial and block unconfirmed",
+   "2013 park article also lists an F-16"
+  ],
+  "confidence": "low"
+ },
+ "26739": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-4C Phantom II",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "mismatch vs DB: variant (site says F-4C; DB F-4E 67-0389) - check serial: 67-0389 is an F-4E serial block; site may be type-generic",
+   "2013 park article lists only 'F-4 Phantom'"
+  ],
+  "confidence": "low"
+ },
+ "26737": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "type/variant consistent with site (F-84F, also in 2013 park article); serial unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "26736": {
+  "url": "https://www.122fw.ang.af.mil/About-Us/122nd-Fighter-Wing-Heritage-Park/",
+  "serial": null,
+  "variant_site": "F-86 Sabre (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed by serial (site has no complete list; Heritage Park page names only 'featured' types, no serials)",
+   "variant unconfirmed (DB F-86A); F-86 absent from 2013 park article, consistent with later arrival from Chanute"
+  ],
+  "confidence": "low"
+ },
+ "26742": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "WebFetch returned a stored copy (retrieved_at unknown) for every 122fw.ang.af.mil page; plain curl got 403",
+   "unverified: not listed (site has no complete list) - no T-33 named on Heritage Park page or 2013 article",
+   "possible identity question: site names an F-80C Shooting Star; if no separate F-80 exists, the GT-33A may be presented/painted as an F-80C (unconfirmed)"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Ballarat Aviation Museum (museum id 2935), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 2935,
+  "source_slug": "museum-2935",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 21739,
+      "expect": [
+        "CA-9",
+        "A20-511"
+      ],
+      "url": "https://ballarataviationmuseum.com.au/",
+      "description": "A CAC Wirraway is among the main airframes on display in the Ballarat hangar. Secondary sources identify it as Mk II A20-511 (c/n 712), statically restored and painted to represent A20-502 'BF-O'."
+    },
+    {
+      "id": 21740,
+      "expect": [
+        "TS-11",
+        null
+      ],
+      "url": "https://ballarataviationmuseum.com.au/",
+      "description": "Only the forward cockpit section of a PZL TS-11 Iskra is held, not a complete airframe."
+    }
+  ]
+}

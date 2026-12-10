@@ -1,0 +1,89 @@
+{
+ "14113": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — museum's 2020 guide only says the Hangar Gallery holds 5 original airplanes plus Comet and VC10 cockpits, without naming types; DB has exactly 5 complete airframes + 2 noses, consistent with that count",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "low"
+ },
+ "14112": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — museum's 2020 guide only says the Hangar Gallery holds 5 original airplanes plus Comet and VC10 cockpits, without naming types; DB has exactly 5 complete airframes + 2 noses, consistent with that count",
+   "museum's Flying Techniques Gallery lists a Douglas DC-3 engine (separate exhibit, not this airframe)",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "low"
+ },
+ "14114": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — museum's 2020 guide only says the Hangar Gallery holds 5 original airplanes plus Comet and VC10 cockpits, without naming types; DB has exactly 5 complete airframes + 2 noses, consistent with that count",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "low"
+ },
+ "14115": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — museum's 2020 guide only says the Hangar Gallery holds 5 original airplanes plus Comet and VC10 cockpits, without naming types; DB has exactly 5 complete airframes + 2 noses, consistent with that count",
+   "DB tail_number XR443 but aliases omit it while carrying several other identities; c/n 14072 vs 14034 unresolved in DB (not settled by museum)",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "low"
+ },
+ "14116": {
+  "url": "https://www.sharjahmuseums.ae/en-US/presscentre/pressrelease/in-presence-of-sheikh-abdullah-al-thani-sharjah-mu",
+  "serial": null,
+  "variant_site": "Auster (same model as the first Gulf Aviation aircraft)",
+  "status": "on_display",
+  "f": "An Auster flown around the northern emirates by Captain Martin Slater during the October 2012 celebrations of 80 years since the first landing at Sharjah, after which it was added to the museum's collection.",
+  "issues": [
+   "museum release confirms the Auster joined the collection in 2012 but gives no registration; G-AJRE not confirmed by museum",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "medium"
+ },
+ "14117": {
+  "url": "https://www.sharjahmuseums.ae/getattachment/7d242e2b-25c4-4723-97be-c312fe26fffa/Almahatta-story-English-smallest.pdf?lang=en-US",
+  "serial": null,
+  "variant_site": "Comet (cockpit section)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum guide confirms a Comet cockpit in the Hangar Gallery but gives no identity; XK655/G-AMXA not confirmed by museum",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "medium"
+ },
+ "14118": {
+  "url": "https://www.sharjahmuseums.ae/en-US/presscentre/pressrelease/historic-aircraft-to-go-on-display-in-sharjah",
+  "serial": "5X-UVJ",
+  "variant_site": "Vickers Super VC10 (front 40 ft section)",
+  "status": "on_display",
+  "f": "The forward 40-foot section of a Super VC10 built in 1969 for East African Airways as 5X-UVJ, later converted to an RAF tanker that flew mostly from Brize Norton until retiring to Bruntingthorpe in March 2013. It was shipped to Khor Fakkan in 2016 and trucked over the Hajar mountains to the museum hangar, where visitors can enter the cockpit, cabin and hold.",
+  "issues": [
+   "museum gives RAF sale year as 1979 (DB: 30 Sep 1978) and does not cite RAF serial ZA149; identity via 5X-UVJ matches",
+   "DB construction_number 884 conflicts with its own alias '883' (not settled by museum)",
+   "museum page states the museum is closed until further notice; on-display status reflects the hangar exhibit, not current public access"
+  ],
+  "confidence": "high"
+ }
+}
