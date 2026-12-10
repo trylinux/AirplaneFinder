@@ -220,11 +220,17 @@ CREATE TABLE IF NOT EXISTS aircraft_museum (
     -- here right now?" `on_loan` used to be a value but was ambiguous
     -- (whose perspective?) — dropped in migrate_display_status_drop_on_loan.sql.
     display_status ENUM('on_display','in_storage','under_restoration') DEFAULT 'on_display',
+    -- How sure we are it is here; see migrate_presence_confidence.sql.
+    presence_confidence ENUM('confirmed','listed','reported','unverified')
+                NOT NULL DEFAULT 'unverified',
+    verified_at DATE NULL DEFAULT NULL,
+    verified_url VARCHAR(500) NULL DEFAULT NULL,
     notes       TEXT DEFAULT NULL,
     created_at  TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (aircraft_id) REFERENCES aircraft(id) ON DELETE CASCADE,
     FOREIGN KEY (museum_id)   REFERENCES museums(id)  ON DELETE CASCADE,
-    UNIQUE KEY uq_aircraft_museum (aircraft_id, museum_id)
+    UNIQUE KEY uq_aircraft_museum (aircraft_id, museum_id),
+    INDEX idx_presence (presence_confidence, verified_at)
 ) ENGINE=InnoDB;
 
 -- ─────────────────────────────────────────────

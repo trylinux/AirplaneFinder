@@ -449,6 +449,25 @@ AIRFRAME_COMPLETENESS_LABELS = {
 }
 AIRFRAME_COMPLETENESS_VALUES = frozenset(AIRFRAME_COMPLETENESS_LABELS)
 
+# How sure the register is that an aircraft is at a museum: a property of the
+# museum link, not of the airframe. Ordered strongest first.
+#   confirmed   the museum's (or its operator's) own page names this airframe
+#   listed      the museum's page lists the type, but not this airframe
+#   reported    only registries, imagery or secondary sources place it here
+#   unverified  no current evidence, or the museum's own list omits it
+# A confirmation goes stale: after PRESENCE_STALE_DAYS it is shown as
+# 'listed' until someone checks again (AircraftMuseum.presence_effective).
+PRESENCE_CONFIDENCE_ORDER = ("confirmed", "listed", "reported", "unverified")
+PRESENCE_CONFIDENCE_VALUES = frozenset(PRESENCE_CONFIDENCE_ORDER)
+PRESENCE_CONFIDENCE_DEFAULT = "unverified"
+PRESENCE_CONFIDENCE_LABELS = {
+    "confirmed": "Confirmed by the museum",
+    "listed": "Type listed by the museum",
+    "reported": "Reported by other sources",
+    "unverified": "Not verified",
+}
+PRESENCE_STALE_DAYS = 730
+
 
 class Aircraft(db.Model):
     __tablename__ = "aircraft"
@@ -584,9 +603,38 @@ class AircraftMuseum(db.Model):
     museum_id = db.Column(db.Integer, db.ForeignKey("museums.id", ondelete="CASCADE"), nullable=False)
     display_status = db.Column(db.String(20), default="on_display")
     notes = db.Column(db.Text)
+    # Evidence that the aircraft is here -- see PRESENCE_CONFIDENCE_ORDER.
+    presence_confidence = db.Column(db.String(12), nullable=False,
+                                    default=PRESENCE_CONFIDENCE_DEFAULT,
+                                    server_default=PRESENCE_CONFIDENCE_DEFAULT)
+    verified_at = db.Column(db.Date)
+    verified_url = db.Column(db.String(500))
 
     aircraft = db.relationship("Aircraft", back_populates="museum_links")
     museum = db.relationship("Museum", back_populates="aircraft_links")
+
+    def presence_effective(self, today=None):
+        """The level to show: a confirmation older than PRESENCE_STALE_DAYS
+        (or with no date) counts only as 'listed' until it is re-checked."""
+        level = self.presence_confidence or PRESENCE_CONFIDENCE_DEFAULT
+        if level != "confirmed":
+            return level
+        if self.verified_at is None:
+            return "listed"
+        today = today or datetime.now(timezone.utc).date()
+        return "confirmed" if (today - self.verified_at).days <= PRESENCE_STALE_DAYS else "listed"
+
+    @property
+    def presence_level(self):
+        return self.presence_effective()
+
+    @property
+    def presence_is_stale(self):
+        return self.presence_confidence == "confirmed" and self.presence_effective() != "confirmed"
+
+    @property
+    def presence_label(self):
+        return PRESENCE_CONFIDENCE_LABELS[self.presence_effective()]
 
     def to_dict(self):
         return {
@@ -595,8 +643,17 @@ class AircraftMuseum(db.Model):
             "museum_id": self.museum_id,
             "display_status": self.display_status,
             "notes": self.notes,
+            **self.presence_dict(),
             "aircraft": self.aircraft.to_dict(),
             "museum": self.museum.to_dict(),
+        }
+
+    def presence_dict(self):
+        return {
+            "presence_confidence": self.presence_confidence or PRESENCE_CONFIDENCE_DEFAULT,
+            "presence_effective": self.presence_effective(),
+            "verified_at": self.verified_at.isoformat() if self.verified_at else None,
+            "verified_url": self.verified_url,
         }
 
 
