@@ -23,6 +23,8 @@
     <a href="/types" class="chip-label" style="margin-left:auto;color:var(--signal-text)">Browse by type →</a>
 </div>
 
+<label class="presence-filter" title="{{ presence_help['confirmed'] }}"><input type="checkbox" id="presence-confirmed"> Only aircraft a museum's own website confirms</label>
+
 <p class="filter-chips" id="designation-filter" hidden>
     <span class="chip-label">Showing only</span>
     <strong id="designation-filter-label"></strong>
@@ -45,6 +47,7 @@ $(function() {
         currentPage = page || 1;
         var params = {q: q, page: currentPage};
         if (designation) params.designation = designation;
+        if ($('#presence-confirmed').prop('checked')) params.presence = 'confirmed';
         if (sortState.sort_by) {
             params.sort_by  = sortState.sort_by;
             params.sort_dir = sortState.sort_dir;
@@ -67,6 +70,8 @@ $(function() {
     // ?designation= is an exact type filter (from a fact or Learn link). It
     // narrows the list until cleared; the text box still searches within it.
     var designation = (initialParams.get('designation') || '').trim();
+    if (initialParams.get('presence') === 'confirmed') $('#presence-confirmed').prop('checked', true);
+    $('#presence-confirmed').on('change', function () { searchAircraft(1); });
     if (designation) {
         $('#designation-filter-label').text(designation);
         $('#designation-filter').prop('hidden', false);

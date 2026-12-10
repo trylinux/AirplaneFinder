@@ -142,6 +142,10 @@
             <p class="d-place-loc">{{ [first.museum.city, first.museum.state_province, first.museum.country] | select | join(', ') }}</p>
             <dl class="d-kv">
                 <dt>Status</dt><dd>{{ first.display_status | pretty_enum }}</dd>
+                {% set level = first.presence_effective() %}
+                <dt>Evidence</dt><dd id="presence"><span class="presence presence-{{ level }}" title="{{ presence_help[level] }}">{{ first.presence_label }}</span>
+                    {% if first.presence_is_stale %}<span class="presence-note">Confirmed {{ first.verified_at.strftime('%B %Y') if first.verified_at else 'once' }}; not re-checked in the last two years.</span>
+                    {% elif first.verified_at %}<span class="presence-note">Checked {{ first.verified_at.strftime('%B %Y') }}{% if first.verified_url | safe_http_url %} · <a href="{{ first.verified_url | safe_http_url }}" target="_blank" rel="noopener noreferrer">museum page ↗</a>{% endif %}</span>{% endif %}</dd>
                 <dt>Access</dt><dd>{{ first.museum.access_type | pretty_enum }}</dd>
                 {% if first.notes %}<dt>Notes</dt><dd style="font-family:var(--serif)">{{ first.notes }}</dd>{% endif %}
             </dl>
@@ -154,7 +158,7 @@
             <h2>Also recorded at</h2>
             <ul class="d-list" style="margin-top:6px">
                 {% for link in links[1:] %}
-                <li><a href="/museums/{{ link.museum.id }}"><span>{{ link.museum.name }}</span><span class="label">{{ link.museum.country }}</span></a></li>
+                <li><a href="/museums/{{ link.museum.id }}"><span>{{ link.museum.name }}</span><span class="label">{{ link.museum.country }} · {{ presence_short[link.presence_effective()] }}</span></a></li>
                 {% endfor %}
             </ul>
         </div>
