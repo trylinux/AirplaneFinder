@@ -38,8 +38,8 @@ Many web-fetch permission prompts timed out while the user was away. The affecte
 | `*_corrections_dec2026.json` (24 museums) | 21 aircraft patches, 8 statuses, 1 museum website (3736) |
 | `*_descriptions_dec2026.json` | 94 descriptions. Apply them after the corrections; 3 depend on patched serials and skip if run first. |
 | `batch20_dbinternal_dec2026.json` | 8 fixes taken from records' own descriptions (see below) |
-| `batch20_deletes_dec2026.json` | 2 opt-in deletes (see Decisions) |
-| `batch20_missing_candidates_dec2026.csv` | 39 aircraft the museums list that the DB lacks |
+| `batch20_deletes_dec2026.json` | 3 opt-in deletes (see Decisions) |
+| `batch20_missing_candidates_dec2026.csv` | 54 aircraft the museums list that the DB lacks |
 
 Main changes:
 - **Replicas:**
@@ -67,6 +67,7 @@ DB-internal fixes (from records' own descriptions):
 1. **Opt-in deletes** (`batch20_deletes_dec2026.json`, needs `--delete`):
    - 20860 Great War Flying Dr.I C-GDRI: the museum has one Dr.I, C-GFJK, which is record 20859.
    - 233 NASA NB-52B 52-008: NASA transferred it to the Air Force Flight Test Museum, where it is already record 804.
+   - 25238 Vermont S.E.5a C1096: same type, markings and single source as 25239, and the museum refers to "our biplane". It is a duplicate; 25239 is kept and marked replica in the DB-internal file.
 2. **Mighty Eighth B-24J 44-48781:** this is DB 25992 at Barksdale 47. It was dismantled in February 2026 and is being restored off-site; the museum expects it at Pooler in spring 2027. Relink it now or after it arrives?
 3. **CAF Highland Lakes 184:** the unit's list does not include T-37B 6931, F-100F 6932, AT-38B 6933 or A-7D 6934. Are they airport displays wrongly linked to the squadron, or bad records?
 4. **CAF Central Texas 6923 P-63F:** it is not on the wing's list; a secondary source puts it with the P-63 Sponsor Group near Houston. Move it or delete it?
@@ -74,10 +75,35 @@ DB-internal fixes (from records' own descriptions):
 6. **CAF Houston 6941 L-39:** it is not one of the wing's six assigned aircraft, and the DB records it as a fuselage. Keep it as a static fuselage or delete it?
 7. **Oregon 769:** Zero 10445, Nieuport 17 10443 and Breezy 10444 are not on the museum's list, and their FAA registrations were cancelled. Keep or delete?
 8. **Trenchard 2026:** Typhoon ZJ911 (gate guardian) and Hunter XF527 belong to RAF Halton itself, not the museum. Relink them?
-9. **Duplicates found in the DB:** Sea Knight 25802 and 25804 (both BuNo 150941), and S.E.5a 25238 and 25239 (both C1096).
+9. **Duplicate found in the DB:** Sea Knight 25802 and 25804 (both BuNo 150941).
 10. **Dart Airport 3233:** the domain is parked and the museum may have closed. All 8 records rest on a single source.
-11. **Midland 182:** HTTPS fails with a self-signed certificate, but plain HTTP loads. Read it over HTTP, or wait?
-12. **Re-runs:** 12 museums need web-fetch approval while you are present (list above).
+11. **Stonehenge 3852:** the domain is dead (its name servers refuse the zone). Clear the website field?
+12. **Warluis 2315:** OVH shows the site as suspended. Clear the website field, or wait?
+13. **Browser session:** Nellis 135, RTAFA 583, Coffeyville 280, Wattisham 1842 and Happy Hooligans 3753 refuse automated fetching even with approval.
+
+## Update after apply (2026-12-09)
+
+The user applied batch 20, including deletes 20860 and 233, which the live site confirms. The re-run below added one opt-in delete (25238) and 15 missing candidates. Corrections and descriptions are unchanged.
+
+## Re-runs (2026-12-09, user present)
+
+All 12 blocked museums were re-run with the user approving web-fetch prompts. None produced a live first-party page, so no new changes were made:
+- **Stored copies only, flags only:** Midland 182, Liberty 386, Vermont 3353, Vance 239, Malmstrom 3843 and Warluis 2315.
+- **Still unreadable:** Nellis 135 (the site refuses fetches), RTAFA 583 (robots.txt unreachable), Coffeyville 280 (Cloudflare), Wattisham 1842 (TLS failure; the homepage copy dates from about 2018), Happy Hooligans 3753 (client errors) and Stonehenge 3852 (DNS dead).
+
+Findings from the stored copies (flags):
+- **Midland 182:**
+  - F-14A 160403 "Fast Eagle 102" has its own page there, so it does belong at Midland.
+  - The wing calls the T-28 a T-28A and the L-5 an L-5G.
+  - The L-17's manufacturer is ambiguous.
+  - The static-display page shows 12 types the DB lacks (added to the CSV). The 10 member-owned aircraft are excluded.
+- **Liberty 386:** the Trimotor registrations may be crossed between records. The site gives N9667 "serial #13" for 8465 (DB N9684) and lists NC-9684 for 8464. A Harvard IV is added to the CSV.
+- **Vermont 3353:** F-4D, H-13E, OH-6A and UH-1V match by type. The T-33A and F-94A are not mentioned.
+- **Vance 239:** the T-38A was moved from the west gate to the main gate on 1 Nov 2014. The T-37's tribute marking 68-8041 fits the last T-37 to leave Vance. The T-1A is unconfirmed.
+- **Malmstrom 3843:**
+  - Secondary sources support the DB's UH-1F 65-7956, so the base's "UH-1N" is probably loose wording.
+  - Secondary sources give other serials for the KC-97 (52-2638 vs 53-0360), the T-33 (56-1779 vs 57-0574) and the F-84F (52-6974 vs 52-6969).
+- **Warluis 2315:** the site calls the Gazelle an SA 342L (DB SA 341F). Mirage IIIE 573 has been on loan from the Musée de l'Air since 1999, without its engine. Magister 438 also carried F-WIMQ.
 
 ## Missing candidates (in the CSV)
 
@@ -95,6 +121,10 @@ DB-internal fixes (from records' own descriptions):
   - WACO 392: CG-4A.
   - Vance 239: A-10 by the softball fields.
   - Malmstrom 3843: Genie rocket.
+  - Liberty 386: Harvard IV.
+  - Vermont 3353: Genie rocket.
+  - Warluis 2315: V1 flying bomb.
+- **Midland 182:** 12 static-display types: F-111E, I-16, Swordfish, TG-3A, F-100, UH-1H, AH-1S, F-4E, PV-2D, Moth Minor, a MiG and one unidentified.
 - **Excluded:**
   - Olympic: a T-28 mounted on a trailer for display.
   - Mighty Eighth: the B-24J (see Decision 2).
@@ -148,7 +178,7 @@ DB-internal fixes (from records' own descriptions):
 ## Checks
 
 - Dry run against https://airplane.museum:
-  - 40 PATCH and DELETE lines (21 aircraft, 8 statuses, 1 museum, 8 DB-internal, 2 opt-in deletes).
+  - 41 PATCH and DELETE lines (21 aircraft, 8 statuses, 1 museum, 8 DB-internal, 3 opt-in deletes).
   - 91 descriptions to write; 3 skip until the corrections are applied.
   - No unexpected skips.
 - Agent output scanned for injected spam: clean.
