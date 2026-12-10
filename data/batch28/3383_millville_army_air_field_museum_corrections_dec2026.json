@@ -1,0 +1,19 @@
+{
+  "museum_id": 3383,
+  "aircraft_patches": [
+    {
+      "id": 25450,
+      "expect": [
+        "R4D",
+        "50837"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum's C-47 exhibit is a restored nose and cockpit section on a trailer, painted as '7D Daly Express'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

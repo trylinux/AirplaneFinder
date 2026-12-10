@@ -1,0 +1,19 @@
+{
+  "museum_id": 3176,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24181,
+      "expect": [
+        "Model B",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's Franklin Air Show gallery, where the Wright Model B hung, is marked permanently closed; no new display location is given."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

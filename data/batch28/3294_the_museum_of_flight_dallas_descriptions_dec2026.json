@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for The Museum of Flight -- Dallas (museum id 3294), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 3294,
+  "source_slug": "museum-3294",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 25001,
+      "expect": [
+        "F-14",
+        "164346"
+      ],
+      "url": "https://mofts.org/collection/f-14-tomcat/",
+      "description": "BuNo 164346, nicknamed \"Sweet Little Miss\", reached the Navy in February 1992 and flew in Operation Iraqi Freedom from USS Abraham Lincoln and USS Theodore Roosevelt. The museum credits it with being on the Lincoln for the 'Mission Accomplished' speech and with making the last operational Tomcat carrier landing on 28 June 2006."
+    },
+    {
+      "id": 25002,
+      "expect": [
+        "T-34",
+        null
+      ],
+      "url": "https://mofts.org/collection/t-34c-turbo-mentor/",
+      "description": "Built in 1978, this T-34C finished its flying career parked with five sister aircraft on a remote corner of the NAS Oceana flight line, where such trainers handled instrument checks, spin-recovery refreshers and range safety-observer duty for Hornet squadrons. The museum recovered it from Oceana in June 2013."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "29644": {
+  "url": "https://www.yasukuni.or.jp/yusyukan/",
+  "serial": null,
+  "variant_site": "Mitsubishi Type 0 Carrier Fighter Model 52 (零式艦上戦闘機五二型, A6M5)",
+  "status": "on_display",
+  "f": "A Model 52 Zero stands in the glazed entrance hall of the Yushukan, the part of the building visitors may enter without buying a ticket. It shares the hall with the C56 No. 31 locomotive and large artillery pieces that were moved indoors from outdoor display when the hall was built in 2002.",
+  "issues": [
+   "first-party: museum index page and English pamphlet name only 'Zero fighter Model 52' in the Entrance Hall; no serial/c/n published, so DB c/n 4240 (composite with 4241) is not confirmed by the museum",
+   "DB stores manufacturer number '三菱4240' in tail_number rather than construction_number; construction_number is empty"
+  ],
+  "confidence": "medium"
+ },
+ "29645": {
+  "url": "https://www.yasukuni.or.jp/yusyukan/",
+  "serial": null,
+  "variant_site": "Yokosuka carrier dive bomber Suisei (艦上爆撃機「彗星」); sub-variant not stated",
+  "status": "on_display",
+  "f": "This Suisei dive bomber was recovered from the jungle on Yap in the western Caroline Islands and is shown in the museum's Great Exhibition Hall, directly beneath a suspended Ohka.",
+  "issues": [
+   "first-party: museum index page (大展示室) and pamphlet; variant D4Y1/Model 11 not stated by museum, unverified",
+   "no serial published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "29646": {
+  "url": "https://www.yasukuni.or.jp/yusyukan/",
+  "serial": null,
+  "variant_site": "Ohka rocket-powered special attack glider (ロケット特攻機「桜花」); model not stated",
+  "status": "on_display",
+  "f": "An Ohka rocket-propelled suicide glider hangs from the ceiling of the Great Exhibition Hall, positioned above the Suisei dive bomber.",
+  "issues": [
+   "first-party: museum index page and pamphlet list it in the Great Exhibition Hall but do not say whether it is a replica; DB replica description and Model 11 designation not confirmed by museum",
+   "no serial published by museum"
+  ],
+  "confidence": "medium"
+ }
+}

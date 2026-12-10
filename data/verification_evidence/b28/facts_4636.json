@@ -1,0 +1,39 @@
+{
+ "29839": {
+  "url": "https://lzn.pl/aktualnosci/nasza-bialo-czerwona/",
+  "serial": null,
+  "variant_site": "MiG-21PFM (type list only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party: school site (lzn.pl, 2015 type list) names a MiG-21PFM and a MiG-21UM; city of Wroclaw (school operator, wroclaw.pl, Jul 2024) confirms two MiG-21s in the courtyard; no serials on either",
+   "mismatch vs DB: variant/serial — secondary source (airhistory.net search results) identifies Polish AF 7502 as a MiG-21UM, and c/n 02695175 is UM-format; this record (tail 7502) is likely the UM, and the variants of 29839/29840 appear swapped",
+   "unverified: serial not published by museum"
+  ],
+  "confidence": "low"
+ },
+ "29840": {
+  "url": "https://lzn.pl/aktualnosci/nasza-bialo-czerwona/",
+  "serial": null,
+  "variant_site": "MiG-21UM (type list only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party: school site (lzn.pl, 2015 type list) and city of Wroclaw (operator, wroclaw.pl, Jul 2024) confirm two MiG-21s; no serials",
+   "mismatch vs DB: variant/serial — c/n 94A5609 is MiG-21PFM (type 94A) format, so tail 5609 is likely the PFM; DB has it as UM; appears swapped with 29839 (secondary: airhistory.net identifies 7502 as the UM)",
+   "unverified: serial not published by museum"
+  ],
+  "confidence": "low"
+ },
+ "29841": {
+  "url": "https://www.wroclaw.pl/dla-mieszkanca/lzn-iskra-ts-11-samolot-treningowy-polskich-sil-odnowiona",
+  "serial": "706",
+  "variant_site": "PZL-Mielec TS-11 Iskra",
+  "status": "on_display",
+  "f": "Side number 706 stands in the school courtyard on Kiełczowska Street as a teaching aid. In May 2024 it was refurbished by LZN students working alongside Collins Aerospace Wrocław volunteers, who put in more than 200 hours.",
+  "issues": [
+   "first-party: city of Wroclaw (school operator) article, Jul 2024; school's own post (lzn.pl/mi-2-w-nowej-odslonie/, Sep 2025) also notes the Iskra renovation"
+  ],
+  "confidence": "high"
+ }
+}

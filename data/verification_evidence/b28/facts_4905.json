@@ -1,0 +1,42 @@
+{
+ "31594": {
+  "url": "https://arsenalpark.ro/attraction/muzeul-militar/",
+  "serial": null,
+  "variant_site": "Antonov An-2 (shown in photos only; not named in page text)",
+  "status": "on_display",
+  "f": "A green-and-white An-2 biplane sits on the grass beside a park path among the armoured vehicles, its fabric-covered wings visibly weathered.",
+  "issues": [
+   "identified from first-party photos on the museum page (muzeul-militar-arsenal-park-1.jpg, Muzeu-Militar_5/_6), not from text; no registration visible",
+   "site has no complete aircraft list"
+  ],
+  "confidence": "medium"
+ },
+ "31592": {
+  "url": "https://arsenalpark.ro/attraction/muzeul-militar/",
+  "serial": "205",
+  "variant_site": "IAR 93 (museum page names type only); IAR-93MB per airhistory.net",
+  "status": "on_display",
+  "f": "Single-seat IAR-93MB Vultur coded 205 (c/n 93186205), displayed outdoors in the park; it appeared to be undergoing cosmetic refurbishment in spring 2023.",
+  "issues": [
+   "mismatch vs DB: variant - DB variant 'A' but airframe is an IAR-93MB (DB description itself says MB-series)",
+   "serial 205 and c/n 93186205 from secondary source airhistory.net photo 632473 (29 Apr 2023), stored copy",
+   "museum page mentions only 'avion IAR 93' (singular); site has no complete list",
+   "construction_number missing in DB: 93186205"
+  ],
+  "confidence": "medium"
+ },
+ "31593": {
+  "url": "https://arsenalpark.ro/attraction/muzeul-militar/",
+  "serial": "207",
+  "variant_site": "IAR 93 (museum page names type only); IAR-93MB per airhistory.net",
+  "status": "on_display",
+  "f": "Single-seat IAR-93MB Vultur coded 207 (c/n 93186207), a former Romanian Air Force jet preserved outdoors at the park.",
+  "issues": [
+   "mismatch vs DB: variant - DB variant 'A' but airframe is an IAR-93MB (DB description itself says MB-series)",
+   "serial 207 and c/n 93186207 from secondary source airhistory.net photo 632467 (29 Apr 2023), stored copy",
+   "museum page mentions only 'avion IAR 93' (singular); not a duplicate of 205 per secondary source, but first-party confirms only one",
+   "construction_number missing in DB: 93186207"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "24183": {
+  "url": "https://fi.edu/en/budd-bb1-pioneer-aircraft",
+  "serial": null,
+  "variant_site": "Budd BB-1 Pioneer",
+  "status": "on_display",
+  "f": "Budd's shot-welded stainless-steel prototype, built in Philadelphia and demonstrated in the US and Europe (including two Alpine crossings) before Budd gave it to the Institute in 1935. It has stood outside the building on 20th Street ever since, leaving only for maintenance in 1969 and for conservation from September 2016 until its reinstallation on 1 December 2017.",
+  "issues": [
+   "first-party: fi.edu (museum's own page)",
+   "DB description gives first flight 1931; museum page says test flown summer 1932 at the Budd Aerodrome",
+   "museum page text appears to date from ~2016-2017 (says '81 years' on display); no newer status statement found, but page is still live and describes it as in front of the building"
+  ],
+  "confidence": "high"
+ },
+ "24181": {
+  "url": "https://fi.edu/en/exhibits-and-experiences/franklin-air-show",
+  "serial": null,
+  "variant_site": "Wright Model B (1911)",
+  "status": "in_storage",
+  "f": "An original 1911 Wright Model B, catalogue no. 2885, which the Institute calls the most intact surviving original Wright airplane; it was shown alongside the Wrights' test airfoils in the Franklin Air Show gallery.",
+  "issues": [
+   "first-party: fi.edu",
+   "mismatch vs DB: status - Franklin Air Show exhibit page is now marked 'Permanently Closed'; museum site gives no new location for the aircraft, so 'in_storage' is an inference, not a published fact",
+   "DB description's claim that the museum says it is being relocated could not be found on any fi.edu page reached",
+   "Bergdoll ownership/1921 confiscation/1934 install not stated on fi.edu pages read; catalogue no. 2885 confirmed",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24182": {
+  "url": "https://fi.edu/en/exhibits-and-experiences/franklin-air-show",
+  "serial": null,
+  "variant_site": "T-33 (museum calls it a 1948 T-33 jet trainer)",
+  "status": "in_storage",
+  "f": "A T-33 jet trainer, catalogue no. 66-1, that visitors could climb into to work real jet controls in the Franklin Air Show gallery.",
+  "issues": [
+   "first-party: fi.edu",
+   "serial 53-6038 and variant T-33A not published by the museum; DB serial unverified",
+   "museum page labels it a 1948 T-33, inconsistent with a FY53 serial (DB already notes this)",
+   "Franklin Air Show page now marked 'Permanently Closed'; aircraft's current whereabouts not published - DB status in_storage kept",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

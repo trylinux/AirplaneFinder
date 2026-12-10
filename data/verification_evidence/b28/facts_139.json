@@ -1,0 +1,25 @@
+{
+ "6701": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (travelnevada.com returned 403 to curl; WebFetch not approved)"
+  ],
+  "confidence": "low"
+ },
+ "6702": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (travelnevada.com returned 403 to curl; WebFetch not approved)",
+   "DB description notes serial ambiguity 66-16654 vs 69-16654; unresolved"
+  ],
+  "confidence": "low"
+ }
+}

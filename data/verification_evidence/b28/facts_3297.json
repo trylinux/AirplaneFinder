@@ -1,0 +1,40 @@
+{
+ "24997": {
+  "url": "https://tellusmuseum.org/transportation/apollo-command-module-and-mercury-capsule-replicas/",
+  "serial": null,
+  "variant_site": "Apollo Command Module (replica of the Apollo I capsule)",
+  "status": "on_display",
+  "f": "A non-flown replica representing the Apollo 1 (AS-204) command module, shown alongside a Mercury capsule replica in the space-race section of the Millar Science in Motion Gallery.",
+  "issues": [
+   "first-party: museum gallery page calls it a replica of the Apollo I capsule; collection post (2022) titles it an Apollo Command Module replica",
+   "no serial published; replica already noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "24998": {
+  "url": "https://tellusmuseum.org/transportation/apollo-command-module-and-mercury-capsule-replicas/",
+  "serial": null,
+  "variant_site": "Mercury capsule (replica)",
+  "status": "on_display",
+  "f": "A replica Project Mercury spacecraft exhibited with the Apollo command module replica in the Millar Science in Motion Gallery's space section.",
+  "issues": [
+   "mismatch vs DB: replica not noted \u2014 DB description says the museum does not state original vs replica, but the museum's own collection post is titled 'Apollo Command Module and Mercury Capsule replicas'; update description to state replica",
+   "gallery page alone just says 'a Mercury capsule'",
+   "no serial published"
+  ],
+  "confidence": "high"
+ },
+ "24999": {
+  "url": "https://tellusmuseum.org/exhibit/science-in-motion-gallery/",
+  "serial": null,
+  "variant_site": "Sputnik (replica)",
+  "status": "on_display",
+  "f": "A replica of the Soviet Sputnik satellite displayed in the space-race portion of the Millar Science in Motion Gallery.",
+  "issues": [
+   "first-party: gallery page lists a replica of Sputnik on display",
+   "not in the museum's Transportation collection category (no dedicated page); only the gallery page mentions it",
+   "no serial published; replica already noted in DB"
+  ],
+  "confidence": "medium"
+ }
+}

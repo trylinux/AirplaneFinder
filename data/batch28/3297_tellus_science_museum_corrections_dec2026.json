@@ -1,0 +1,19 @@
+{
+  "museum_id": 3297,
+  "aircraft_patches": [
+    {
+      "id": 24998,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's collection post is titled 'Apollo Command Module and Mercury Capsule replicas'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

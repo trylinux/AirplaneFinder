@@ -1,0 +1,19 @@
+{
+  "museum_id": 4449,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29380,
+      "expect": [
+        "F1M",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The museum's notices: the Satellite reopened on 23 Apr 2026 with the full-scale replica on display (its last day there is 20 Dec 2026)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

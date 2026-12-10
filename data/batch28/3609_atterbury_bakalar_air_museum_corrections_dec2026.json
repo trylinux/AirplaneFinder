@@ -1,0 +1,19 @@
+{
+  "museum_id": 3609,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26549,
+      "expect": [
+        "C-119",
+        "N3003"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The museum says the C-119 'City of Columbus' restoration (1992-2022) is complete; it is a static display, open inside on most second Saturdays."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

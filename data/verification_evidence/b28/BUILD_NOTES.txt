@@ -1,0 +1,49 @@
+3231 Rochester airport: complete exhibits list (3). Decisions: R_(24412 Chummy). DBI replica 24414 Curtiss Pusher (own description). Ohm Special matched.
+3163 Hotel Costa Verde: 727, DC-9 cottage, MD-82 suites matched type-level. Missing: C-123 'El Avión' bar (elavion.net). Flags: DC-9 completeness, MD-82 build year.
+3176 Franklin Institute: Budd BB-1 confirmed (outside, 20th St). Decision: st(24181 Wright B -> in_storage) - Franklin Air Show gallery marked permanently closed; T-33 stays in_storage.
+3295 Museum of Flight Rome GA: collection highlights. Decision: p(25005 variant H) (C-45H). T-28A, T-28B matched. Missing: Howard DGA-15P N115P (c/n 926). Note for 3294 Dallas: QH-50D 1715, F-14 BuNo 164346.
+3315 Helton Howland Park Tallapoosa: city pages; 2021 council notes mention F-105s; no serials. SKIPM.
+3294 Museum of Flight Dallas GA: Decisions: p(25001 tail 164346, name 'Sweet Little Miss'); p(25000 drop XBTD-2/XBTD2 aliases) (museum: BTD-1). T-34C matched. NOMISS (dupes of 3295 + QH-50D noted).
+3297 Tellus: Decision: R_(24998 Mercury) - museum post titled 'Apollo Command Module and Mercury Capsule replicas'. Missing: 1948 Bell 47, Wright Flyer replica, JetStar cockpit.
+3393 National Postal Museum: 403; WebFetch approval unanswered -> unverified, RETRY. DBI: is_replica 25574 DH-4 (own description).
+3139 Hnjótur: museum site redirect TLS fail; WebFetch approval unanswered -> unverified, RETRY.
+3113 Utti Jaeger Regiment: Cloudflare 403; WebFetch approval unanswered -> unverified, RETRY. Flag 23722 Mi-1 vs SM-1.
+3236 Sampson museum: 502; WebFetch approval unanswered -> unverified, RETRY. HOLD: 24690 T-33A (no serial, identity '18604') likely duplicate of 24687 51-8604.
+3383 Millville AAF Museum: Decision: C_(25450 cockpit) - museum's C-47 exhibit is a restored nose/cockpit section on a trailer. Flag identity: stencil reads C-47B-20-DK 43-48332 (photo) vs DB R4D-6 50837. A-4F page broken; C-23 not on site.
+3075 Panzermuseum East: museum closed 18 Oct 2026, collection for sale (homepage) -> flag all 3 for user. BAC 1-11 matched type.
+3523 Greenville MS: city airport page only; all unverified. SKIPM.
+3508 North Louisiana Military Museum: city page lists types; matched type-level (serials secondary). DBI: drop Cobra aliases on 26043 UH-1H. Missing: SAM II missile.
+3490 Warbird Park Myrtle Beach: city says three planes (F-100, A-7D, A-10); matched type-level; serials secondary.
+3439 NC Transportation Museum: Decisions: st(25787 on_display) - museum says the Piedmont DC-3 is on display in the Back Shop while volunteers continue cosmetic work; R_(25789) full-size Wright Flyer replica. Rearwin not mentioned -> flag.
+3399 Atlantic City ANGB: 403 + stored copies; all unverified. SKIPM. Flag F-100F vs QF-100D.
+3520 Kentucky Science Center: no aircraft on site; all unverified. SKIPM. DBI replica 26161 Sellers (own description). HOLD 26160 Bushby likely duplicate of 26159.
+4447 Yushukan: Zero 52, Suisei, Ohka matched type-level. DBI: 29644 move '三菱4240' from tail_number to construction_number 4240.
+4003 Military Museum Beijing: unreachable + WebFetch approval unanswered -> unverified, RETRY. SKIPM.
+3740 St Cloud AASF: 502 + WebFetch approval unanswered -> unverified, RETRY. SKIPM.
+4449 Yamato Museum Kure: Decision: st(29380 on_display) - satellite reopened 23 Apr 2026, replica on display until 20 Dec 2026 (flag: status will change after). Zero Type 62 confirmed (genuine). Zuiun not mentioned. DBI replica flags 29379, 29380 (own descriptions).
+3609 Atterbury-Bakalar: Decision: st(26549 on_display) - homepage says C-119 restoration (1992-2022) complete, static display open monthly. F-4C and CG-4A nose matched.
+4037 NTM Prague: Kašpar JK, Anatra, L-29 (roof since 16 Oct 2018) matched. Missing: Spitfire LF IXE, LWF V, Knoller C.II, Primoco UAV, Aero C-104 (elsewhere).
+4466 sora Kasai: proxy 502 + WebFetch approval -> unverified, RETRY. SKIPM. DBI replica 29565, 29566 (own descriptions: Koyosha full-scale replicas).
+4476 Freedom Protection Peace Museum (ddc.go.kr): connection resets + approval -> unverified, RETRY (page contents.do?key=886). SKIPM. Flag: 30499/30500/30501 all 'Unidentified'.
+4630 Rzeszow Muzeum Techniki: complete list /eksponaty/. 30211 MiG-21 matched (U/2719 secondary only). 30212/30213 Iryda not_on_site (flag, possible bad seed / duplicate pair). Missing: Lim-2, Su-22, TS-11, PZL-110, An-2.
+4636 LZN Wroclaw: TS-11 706 confirmed (high). MiG-21 29839/29840 variants likely swapped (secondary airhistory + c/n formats) -> flag only. Missing Mi-2, An-2. MiG-15 apparently gone (city Jul 2024 list omits it; not in DB).
+4905 Arsenal Park Orastie: 3 matched type-level. DBI: 31592/31593 variant A -> MB (own descriptions say MB-series). Serials 205/207 secondary only. Missing Ka-26.
+4917 Avioane Craiova: site has no display list -> all unverified/low. Flag: 31596 (own desc: Flight Test Centre) and 31597 (own desc: ARPIA) may be elsewhere.
+DBI_PLAN: di(29644 cn 4240 tail None); replica 29379,29380,29565,29566; di(31592/31593 variant MB); 24414,25574,26161 replica; 26043 drop Cobra aliases.
+SKIPM_ADD 4466 4476
+4981 Darius birthplace (lam.lt branch): no real aircraft mentioned (VR tour only). Flag: 32225/32226/32227 likely OSM buildings (bad seed) -> review for delete (not opt-in: museum didn't say gone).
+6117 Zambia AF HQ: unreachable + WebFetch approval -> RETRY. SKIPM.
+6241 Parque de las Ciencias PR: no aircraft list; 38114/38115/38116 unverified. Flag 38114/38115 possible duplicate helicopter.
+77 Flight Path LAX: no list; 3143 DC-3 N760, 3144 T-38 N963NA not mentioned, absent from Jul 2026 map -> flag possibly gone.
+81 Mojave Legacy Park: 403 + approval -> RETRY. SKIPM.
+115 McAllister: 5678 BD-5B, 5679 Sceptre matched high. Complete list (2 aircraft). Flag 5679 manufacturer Roberts vs builder Hill/Cascade Wind Machines.
+SKIPM_ADD 6117 81
+116 Chehalis VMM: Wix site, no aircraft list; 5736 F-105D, 5737 AH-1F unverified.
+121 CAF Utah Wing: 6494 N2S-5 N1387V matched high; Decision p(6494 construction_number 75-8291, museum page). 6493 T-6 type-only low. Missing candidates (low): PV-2 'Attu Warrior' (past tense), CJ-6, Yak-50 member-owned -> NOMISS.
+137 152nd AW: 403 + approval -> RETRY. SKIPM. Flag 6699 F-101B serial vs CF-101B 17483; 6700 F-4C vs RF-4C.
+139 Winnemucca: tourism page 403 + approval -> RETRY. SKIPM. Flag 6702 serial 66-16654 vs 69-16654 (own desc).
+140 Hawthorne Ordnance: cert fail + 403 + approval -> RETRY. SKIPM. Flag 6664 status under_restoration vs own desc 'displayed outdoors'.
+146 CAF Lobo Wing: 6705 AT-11 N320A matched high (under_restoration); 6706 PT-26 N5519N medium (one caption says PT-26A, flag).
+147 Balloon Museum (cabq.gov): 6704 Jules Verne gondola matched (medium; gondola only). 6703 Cherokee II unverified (loan, 2011 stored copy). Missing: Yost hopper gondola.
+176 Perrin AFB: 7170 T-37 matched type-level medium; 7169 F-86L unverified. Flag: site hosts injected casino spam.
+SKIPM_ADD 137 139 140

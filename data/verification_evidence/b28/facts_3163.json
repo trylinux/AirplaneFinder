@@ -1,0 +1,44 @@
+{
+ "23793": {
+  "url": "https://costaverde.com/en/room-727-fuselage-home.html",
+  "serial": null,
+  "variant_site": "Boeing 727 (no variant given; 1965 airframe)",
+  "status": "on_display",
+  "f": "A 1965-built Boeing 727 that previously flew for South African Airways and Avianca, rescued from San José airport and trucked to Manuel Antonio in five loads. It now sits on a 15 m pedestal in the jungle canopy as a two-bedroom suite, with a deck built over its right wing.",
+  "issues": [
+   "serial/registration (HK-3133X / ZS-DYP) not stated by museum; DB serial unverified",
+   "variant -100 (727-44) not stated by museum but consistent with 1965 SAA/Avianca history",
+   "DB description internally inconsistent: opens 'forward and centre fuselage' but completeness 'complete' and 'fuselage, wings and tail'; site mentions fuselage and right wing only",
+   "first-party: costaverde.com room page + /en/727-history.html"
+  ],
+  "confidence": "medium"
+ },
+ "23794": {
+  "url": "https://costaverde.com/en/room-cockpit-cottage.html",
+  "serial": null,
+  "variant_site": "not stated (site calls it a fuselage bungalow / 'second aircraft'; no type named)",
+  "status": "on_display",
+  "f": "A separate airliner fuselage converted into a couples' suite reached by a forest suspension bridge, lined in Costa Rican teak and fitted with a king bed and a heated soaking tub with Pacific views.",
+  "issues": [
+   "mismatch risk vs DB: museum never names the type (DC-9) or registration TI-AZS; identity unverified from first-party pages",
+   "FAQ counts it as one of four real aircraft, distinct from the 727 and the MD-82",
+   "possible completeness mismatch: site describes teak panelling 'from the cockpit to the tail', while DB says only the nose/cockpit section survives",
+   "first-party: costaverde.com"
+  ],
+  "confidence": "medium"
+ },
+ "23795": {
+  "url": "https://costaverde.com/en/room-sky-loft.html",
+  "serial": null,
+  "variant_site": "McDonnell Douglas MD-82 (1982)",
+  "status": "on_display",
+  "f": "A single MD-82 fuselage split into two suites: the rear part is the Skyloft with an 800 sq ft ocean-view terrace, and the forward part with the restored flight deck is the adults/teens-only Cockpit Cabana. Its final airline role was charter flying for Ukrainian holidaymakers from Kyiv to Turkey before it was recovered from San José airport and trucked in.",
+  "issues": [
+   "mismatch vs DB: build year — museum says 1982 airframe, DB description says built 1984 for Continental",
+   "serial N570SH not stated by museum; unverified",
+   "two hotel units (Skyloft + Cockpit Cabana, https://costaverde.com/en/room-cockpit-cabana.html) map to this one DB record per museum FAQ — not a duplicate",
+   "first-party: costaverde.com"
+  ],
+  "confidence": "medium"
+ }
+}

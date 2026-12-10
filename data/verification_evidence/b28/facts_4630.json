@@ -1,0 +1,41 @@
+{
+ "30211": {
+  "url": "https://muzeum-techniki.rzeszow.pl/samolot-mysliwski-mig-21/",
+  "serial": "2719",
+  "variant_site": "MiG-21 (variant not stated on museum page)",
+  "status": "on_display",
+  "f": "Two-seat MiG-21U trainer of the Polish Air Force, side number 2719 (c/n 662719), previously displayed at Góraszka before being donated to the Rzeszów museum near the Rzeszów Główny station.",
+  "issues": [
+   "museum page (first-party, museum's own domain) is type-generic: lists a MiG-21 but gives no variant or serial",
+   "serial 2719 / c/n 662719 and U variant confirmed only via secondary source polot.net (stored copy)",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "30212": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the complete exhibit list at https://muzeum-techniki.rzeszow.pl/eksponaty/ and site search for 'iryda' returns 0 results",
+   "possible bad seed record or misattribution (Iryda airframe AN001-04 may belong to another Rzeszów/Mielec institution)",
+   "possible duplicate: two Iryda records with no serial/tail, distinguished only by aliases"
+  ],
+  "confidence": "medium"
+ },
+ "30213": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the complete exhibit list at https://muzeum-techniki.rzeszow.pl/eksponaty/ and site search for 'iryda' returns 0 results",
+   "possible bad seed record or misattribution (Iryda airframe ANA004-04 may belong to another Rzeszów/Mielec institution)",
+   "possible duplicate: two Iryda records with no serial/tail, distinguished only by aliases"
+  ],
+  "confidence": "medium"
+ }
+}

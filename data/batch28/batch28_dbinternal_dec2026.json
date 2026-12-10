@@ -1,0 +1,148 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 24414,
+      "museum_id": 3231,
+      "expect": [
+        "D",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica 1911 Curtiss Pusher."
+    },
+    {
+      "id": 25574,
+      "museum_id": 3393,
+      "expect": [
+        "DH-4",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica de Havilland DH-4 air-mail biplane."
+    },
+    {
+      "id": 26161,
+      "museum_id": 3520,
+      "expect": [
+        "Quadruplane",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a reproduction of the 1908 Sellers quadruplane."
+    },
+    {
+      "id": 26043,
+      "museum_id": 3508,
+      "expect": [
+        "UH-1",
+        "65-12873"
+      ],
+      "set": {
+        "aliases": [
+          "Huey",
+          "UH1",
+          "UH1H",
+          "Iroquois"
+        ]
+      },
+      "why": "Cobra-family and Twin Huey names belong to the AH-1 and UH-1N, not this UH-1H."
+    },
+    {
+      "id": 29644,
+      "museum_id": 4447,
+      "expect": [
+        "A6M",
+        "三菱4240"
+      ],
+      "set": {
+        "construction_number": "4240",
+        "tail_number": null
+      },
+      "why": "'三菱4240' is a Mitsubishi construction number (c/n 4240), not a tail code."
+    },
+    {
+      "id": 29379,
+      "museum_id": 4449,
+      "expect": [
+        "E16A",
+        "634-02"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica built about 2017."
+    },
+    {
+      "id": 29380,
+      "museum_id": 4449,
+      "expect": [
+        "F1M",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica built for the rebuild period."
+    },
+    {
+      "id": 29565,
+      "museum_id": 4466,
+      "expect": [
+        "N1K",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica built by Koyosha of Mito."
+    },
+    {
+      "id": 29566,
+      "museum_id": 4466,
+      "expect": [
+        "B5N",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica built new by Koyosha of Mito."
+    },
+    {
+      "id": 31592,
+      "museum_id": 4905,
+      "expect": [
+        "IAR 93",
+        "205"
+      ],
+      "set": {
+        "variant": "MB"
+      },
+      "why": "Own description: a single-seat MB-series airframe."
+    },
+    {
+      "id": 31593,
+      "museum_id": 4905,
+      "expect": [
+        "IAR 93",
+        "207"
+      ],
+      "set": {
+        "variant": "MB"
+      },
+      "why": "Own description: a single-seat MB-series airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}
