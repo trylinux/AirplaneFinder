@@ -1,0 +1,19 @@
+{
+  "museum_id": 2969,
+  "aircraft_patches": [
+    {
+      "id": 22759,
+      "expect": [
+        "TBF",
+        null
+      ],
+      "set": {
+        "tail_number": "NZ2505"
+      },
+      "why": "The museum's history page names its Avenger as NZ2505."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

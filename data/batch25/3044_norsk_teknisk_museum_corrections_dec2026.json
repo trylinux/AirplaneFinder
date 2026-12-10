@@ -1,0 +1,19 @@
+{
+  "museum_id": 3044,
+  "aircraft_patches": [
+    {
+      "id": 23305,
+      "expect": [
+        "SE.210",
+        "LN-KLH"
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "The museum shows the whole Caravelle fuselage, which visitors walk through; only the wings and tail were removed."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

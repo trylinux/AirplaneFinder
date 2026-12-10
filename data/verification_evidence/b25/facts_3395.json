@@ -1,0 +1,50 @@
+{
+ "25578": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl TLS verification failure; WebFetch robots.txt unreachable)",
+   "possible duplicate: same BuNo 92013 as DB 25580 (and DB 24450 per 25580 description); 92013 is a Goodyear FG-1D block, so Vought F4U attribution is likely wrong"
+  ],
+  "confidence": "low"
+ },
+ "25580": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl TLS verification failure; WebFetch robots.txt unreachable)",
+   "possible duplicate: BuNo 92013 also on DB 25578 and DB 24450"
+  ],
+  "confidence": "low"
+ },
+ "25581": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl TLS verification failure; WebFetch robots.txt unreachable)",
+   "possible duplicate: c/n 5100 also on DB 25579 (MXY7 K-1); variant conflict (powered Model 11 vs K-1 trainer) unresolved"
+  ],
+  "confidence": "low"
+ },
+ "25579": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl TLS verification failure; WebFetch robots.txt unreachable)",
+   "possible duplicate: c/n 5100 also on DB 25581"
+  ],
+  "confidence": "low"
+ }
+}

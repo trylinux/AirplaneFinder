@@ -1,0 +1,51 @@
+{
+ "27386": {
+  "url": "https://www.hgm.at/besuch/militaerluftfahrtmuseum-zeltweg",
+  "serial": null,
+  "variant_site": "Saab J-29F 'Fliegende Tonne'",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status — museum's own pages list the Saab J-29F only at its branch, the Militärluftfahrtmuseum Zeltweg (Hangar 8, Styria), not at the Vienna Arsenal; DB description 'displayed outdoors in the museum grounds' unsupported",
+   "no aircraft list exists for the Vienna site; type-only mention at Zeltweg, no serial published",
+   "possible duplicate if Zeltweg is a separate DB museum"
+  ],
+  "confidence": "medium"
+ },
+ "27387": {
+  "url": "https://www.hgm.at/besuch/militaerluftfahrtmuseum-zeltweg",
+  "serial": null,
+  "variant_site": "Saab 35OE 'Draken'",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status — museum's own pages place the Saab 35OE Draken at the Zeltweg branch (Militärluftfahrtmuseum Zeltweg), not at the Vienna Arsenal; 'displayed outdoors' unsupported",
+   "serial: DB c/n 351413 / service no. 13 not published by museum (type-only list) — unverified",
+   "possible duplicate if Zeltweg is a separate DB museum"
+  ],
+  "confidence": "medium"
+ },
+ "27385": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) — no Albatros found on hgm.at hall pages (WWI hall page, Saal 7 leaflet) or site search",
+   "the 1918-1945 permanent exhibition was closed/replaced and the Fieseler Storch that hung in the former hall left in 2025; WWI-era aircraft display status not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "27388": {
+  "url": "https://www.hgm.at/news/details/verschleppte-kulturgueter-kriegsbeute-in-europaeischen-museen",
+  "serial": null,
+  "variant_site": "French military balloon 'L'Intrépide' (late 18th century)",
+  "status": "on_display",
+  "f": "A French reconnaissance balloon from the late 1700s that fell into Austrian hands as a war trophy. The museum's director stresses that it is now exhibited chiefly as the oldest surviving military aircraft rather than as a spoil of victory, and it features among the highlights of the Revolution-to-WWI overview tour.",
+  "issues": [
+   "Würzburg 1796 capture not stated on the museum's pages read (only that it is French booty); confirmed on display via 2025 news item and 2026 overview-tour listing ('oldest surviving military aviation object')"
+  ],
+  "confidence": "high"
+ }
+}

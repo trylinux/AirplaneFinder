@@ -1,0 +1,52 @@
+{
+ "22011": {
+  "url": "https://www.bundaberg.qld.gov.au/Community/Things-to-see-and-do/Hinkler-Hall-of-Aviation/Visitor-information",
+  "serial": null,
+  "variant_site": "Avro Avian",
+  "status": "on_display",
+  "f": "A full-size Avian representing G-EBOV, the aircraft Hinkler took solo from England to Australia in 1928, is suspended overhead in the hall. The real G-EBOV went to the Queensland Government and is not this exhibit.",
+  "issues": [
+   "replica not noted: DB is_replica=false but DB description and Wikipedia both call it a replica; council page lists only 'Avro Avian aircraft display' without saying whether it is original",
+   "serial: council site gives G-EBOV only as the registration of Hinkler's original aircraft, not of the exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "22013": {
+  "url": "https://www.bundaberg.qld.gov.au/Community/Things-to-see-and-do/Hinkler-Hall-of-Aviation/Visitor-information",
+  "serial": "CF-APK",
+  "variant_site": "de Havilland Puss Moth",
+  "status": "on_display",
+  "f": "Puss Moth exhibit representing CF-APK, the aircraft Hinkler bought in Canada and flew across the South Atlantic in 1931. He was killed when it crashed in the Italian Apennines in January 1933.",
+  "issues": [
+   "replica not noted / identity: DB description says the original was 'recovered and restored for display', but Wikipedia (secondary) calls the Hinkler Hall Puss Moth a 'reconstructed' aircraft; the council site lists only 'Puss Moth aircraft display' and says nothing about the original wreck being restored. DB is_replica=false is probably wrong",
+   "serial: CF-APK is the registration the council History page gives for Hinkler's Puss Moth, not a confirmed identity for the exhibit",
+   "variant: site does not give a sub-variant (DB has DH.80A)"
+  ],
+  "confidence": "medium"
+ },
+ "22010": {
+  "url": "https://www.bundaberg.qld.gov.au/Community/Things-to-see-and-do/Hinkler-Hall-of-Aviation/Visitor-information",
+  "serial": null,
+  "variant_site": "Hinkler glider (reconstruction)",
+  "status": "on_display",
+  "f": "A rebuilt version of the man-carrying glider Hinkler built as a teenager and flew over the dunes at Mon Repos beach in 1912. It is part of the Mon Repos diorama, and a fragment of one of his original gliders hangs above it.",
+  "issues": [
+   "replica not noted: DB describes it as a reconstruction but is_replica=false",
+   "site does not name the glider as an aircraft exhibit; the match relies on the 'six aircraft' count, the Mon Repos diorama, the education booklet, and Wikipedia's 'reconstructed glider'"
+  ],
+  "confidence": "medium"
+ },
+ "22012": {
+  "url": "https://www.bundaberg.qld.gov.au/Community/Things-to-see-and-do/Hinkler-Hall-of-Aviation/Visitor-information",
+  "serial": null,
+  "variant_site": "Hinkler Ibis",
+  "status": "on_display",
+  "f": "A full-size copy of the Ibis, the two-seat amphibian Hinkler designed and began building in 1929.",
+  "issues": [
+   "replica not noted: DB description says replica but is_replica=false (Wikipedia also calls it a replica)",
+   "DB description error: it says the original Ibis was 'never completed', but the council History page says the Ibis flew at Hamble in May 1930",
+   "the '1987-88' build date in the DB is not confirmed by the museum site"
+  ],
+  "confidence": "medium"
+ }
+}

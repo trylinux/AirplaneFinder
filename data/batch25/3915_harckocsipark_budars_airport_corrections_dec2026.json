@@ -1,0 +1,19 @@
+{
+  "museum_id": 3915,
+  "aircraft_patches": [
+    {
+      "id": 28165,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "variant": "MF"
+      },
+      "why": "The park's vehicle list has a MiG-21MF page (its two-seater is listed separately as a MiG-21UM)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

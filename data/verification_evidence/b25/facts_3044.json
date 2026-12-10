@@ -1,0 +1,47 @@
+{
+ "23303": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); museum object catalogue on DigitaltMuseum refuses automated access (curl 403, WebFetch robots-disallowed); no airframe page found on tekniskmuseum.no"
+  ],
+  "confidence": "low"
+ },
+ "23304": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); museum object catalogue on DigitaltMuseum refuses automated access (curl 403, WebFetch robots-disallowed); no airframe page found on tekniskmuseum.no"
+  ],
+  "confidence": "low"
+ },
+ "23305": {
+  "url": "https://www.tekniskmuseum.no/caravelle",
+  "serial": null,
+  "variant_site": "Sud Aviation Caravelle (variant not stated)",
+  "status": "on_display",
+  "f": "SAS's first jetliner, the Rolls-Royce Avon-powered Caravelle 'Finn Viking', opened its service career on a Copenhagen-Beirut run on 26 April 1959. After years parked outdoors at Gardermoen it was restored and moved to Kjelsås in 1985, with wings and tail taken off so it would fit inside a purpose-built hall. From 1 July visitors can again walk through the fuselage, past the cockpit and out the rear via a new stair arrangement.",
+  "issues": [
+   "mismatch vs DB: description - DB says 'forward fuselage displayed in the transport hall'; museum shows the whole fuselage (walk-through cabin, exit at rear) with wings and tail removed, in a dedicated aircraft hall",
+   "serial/registration (LN-KLH, c/n 003) and variant III not stated on museum page; not verified"
+  ],
+  "confidence": "medium"
+ },
+ "23306": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); museum object catalogue on DigitaltMuseum refuses automated access (curl 403, WebFetch robots-disallowed); no airframe page found on tekniskmuseum.no"
+  ],
+  "confidence": "low"
+ }
+}

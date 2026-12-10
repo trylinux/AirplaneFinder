@@ -1,0 +1,149 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 25221,
+      "museum_id": 3347,
+      "expect": [
+        "UH-1",
+        "66-0941"
+      ],
+      "set": {
+        "aliases": [
+          "Huey",
+          "UH1",
+          "UH1H",
+          "Iroquois"
+        ]
+      },
+      "why": "Cobra-family and Twin Huey aliases belong to other types, not this UH-1H."
+    },
+    {
+      "id": 20959,
+      "museum_id": 2704,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Kitty Hawk",
+          "Flyer",
+          "Kitty Hawk Flyer",
+          "eVTOL"
+        ]
+      },
+      "why": "This is the Kitty Hawk Flyer eVTOL; Wright Flyer is the 1903 aeroplane."
+    },
+    {
+      "id": 19335,
+      "museum_id": 2410,
+      "expect": [
+        "DHC-2",
+        "6-9704"
+      ],
+      "set": {
+        "aliases": [
+          "DHC2",
+          "Beaver",
+          "L-20B",
+          "L20B",
+          "U-6",
+          "U6",
+          "558",
+          "L-20"
+        ]
+      },
+      "why": "Own description: a piston L-20B Beaver, not a Turbo Beaver."
+    },
+    {
+      "id": 22010,
+      "museum_id": 2889,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a reconstruction of Hinkler's 1911-12 glider."
+    },
+    {
+      "id": 22011,
+      "museum_id": 2889,
+      "expect": [
+        "Avian",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica of G-EBOV (the original is in the Queensland Museum)."
+    },
+    {
+      "id": 22012,
+      "museum_id": 2889,
+      "expect": [
+        "Ibis",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica of Hinkler's Ibis."
+    },
+    {
+      "id": 26987,
+      "museum_id": 3747,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size P-51D replica."
+    },
+    {
+      "id": 17732,
+      "museum_id": 2159,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale Dr.I replica."
+    },
+    {
+      "id": 17733,
+      "museum_id": 2159,
+      "expect": [
+        "He 178",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: an He 178 mock-up."
+    },
+    {
+      "id": 29714,
+      "museum_id": 3961,
+      "expect": [
+        "AS.51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size Horsa replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

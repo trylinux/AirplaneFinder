@@ -1,0 +1,51 @@
+{
+ "22756": {
+  "url": "https://gam.org.nz/gallery/",
+  "serial": "NZ3547",
+  "variant_site": "Douglas DC-3 (site text); airframe painted as RNZAF C-47 Dakota NZ3547, No. 42 Squadron, code 47",
+  "status": "on_display",
+  "f": "Silver-and-white Dakota finished as RNZAF NZ3547 of No. 42 Squadron, with a walk-through cabin and boarding stairs set up for visitors. It anchors the main hangar alongside period vehicles and baggage displays.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; NZ3547 visible on fuselage in museum gallery photos, read from photos only)",
+   "variant not stated in text: site calls it DC-3, markings are RNZAF C-47"
+  ],
+  "confidence": "medium"
+ },
+ "22757": {
+  "url": "https://gam.org.nz/gallery/",
+  "serial": "ZK-BAL (MSN 82793)",
+  "variant_site": "de Havilland DH.82 Tiger Moth (variant not stated; MSN 82793 indicates DH.82A)",
+  "status": "on_display",
+  "f": "Yellow-and-silver Tiger Moth ZK-BAL, nicknamed 'SNAFU', displayed behind a picket fence with an interpretive board describing it as Gisborne's own Tiger Moth.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; ZK-BAL / MSN 82793 read from placard in gallery photo only)",
+   "possible duplicate/confusion: a second, stripped Tiger Moth-type fuselage in Fieldair colours is also in the hangar (see missing list)"
+  ],
+  "confidence": "medium"
+ },
+ "22758": {
+  "url": "https://gam.org.nz/gallery/",
+  "serial": null,
+  "variant_site": "Fletcher FU24-950 series (per on-site sign)",
+  "status": "under_restoration",
+  "f": "Blue-and-white FU24-950 series Fletcher topdresser shown partly dismantled inside a fenced work area, signed as under restoration.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum sign in gallery photo says UNDER RESTORATION)",
+   "mismatch vs DB: variant (DB none; sign says FU24-950 series)",
+   "registration only partly legible in photo (ends ...ZN); not recorded",
+   "evidence from gallery photos only"
+  ],
+  "confidence": "medium"
+ },
+ "22759": {
+  "url": "https://gam.org.nz/history/",
+  "serial": "NZ2505",
+  "variant_site": "Grumman Avenger (TBF per 30 Squadron text; exact sub-variant not given)",
+  "status": "on_display",
+  "f": "NZ2505 was among the first Avengers delivered to Darton Field in Gisborne during WWII, later used for pilot training, target towing and topdressing trials. Restored by volunteers, it cannot fly but its engine runs and it can taxi and fold its wings; it carries 'Who said the B..... couldn't fly' kiwi nose art.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; museum names it NZ2505)"
+  ],
+  "confidence": "high"
+ }
+}

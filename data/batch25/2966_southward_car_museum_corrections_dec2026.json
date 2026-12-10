@@ -1,0 +1,41 @@
+{
+  "museum_id": 2966,
+  "aircraft_patches": [
+    {
+      "id": 22753,
+      "expect": [
+        "DH.82",
+        "ZK-AOX"
+      ],
+      "set": {
+        "construction_number": "DHA503",
+        "aliases": [
+          "Tiger Moth",
+          "DH82A",
+          "Jackaroo",
+          "TigerMoth",
+          "NZ1417"
+        ]
+      },
+      "why": "The museum: DH.82A Tiger Moth ZK-AOX, c/n DHA503, ex-RNZAF NZ1417, built by de Havilland Australia in 1941."
+    },
+    {
+      "id": 22754,
+      "expect": [
+        "DH.100",
+        "NZ5770"
+      ],
+      "set": {
+        "aliases": [
+          "Vampire",
+          "WA444",
+          "DH100"
+        ]
+      },
+      "why": "The museum: Vampire FB.5 NZ5770, ex-RAF WA444. Sea Vampire is a different naval variant."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

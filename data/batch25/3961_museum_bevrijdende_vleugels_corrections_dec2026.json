@@ -1,0 +1,19 @@
+{
+  "museum_id": 3961,
+  "aircraft_patches": [
+    {
+      "id": 29715,
+      "expect": [
+        "C-53",
+        null
+      ],
+      "set": {
+        "aircraft_name": "Darlin' Dorien"
+      },
+      "why": "The museum's Dakota page names its C-53 \"Darlin' Dorien\"."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,28 @@
+{
+  "museum_id": 2936,
+  "aircraft_patches": [
+    {
+      "id": 21735,
+      "expect": [
+        "B-24",
+        "A72-176"
+      ],
+      "set": {
+        "aliases": [
+          "B24",
+          "B24M",
+          "Liberator",
+          "44-41956",
+          "4441956",
+          "LiberatorExpress",
+          "B-24R",
+          "B24R"
+        ]
+      },
+      "why": "The museum: built as a B-24M and redesignated B-24R after being fitted with search radar. Privateer and Liberator Express are other types."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

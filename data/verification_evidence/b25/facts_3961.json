@@ -1,0 +1,51 @@
+{
+ "29714": {
+  "url": "https://www.bevrijdendevleugels.nl/uitgelicht/collectie-uitgelicht",
+  "serial": null,
+  "variant_site": "Airspeed Horsa (AS.51/AS.58 variants described generically)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Horsa is named as part of the collection only in a type-generic highlight; museum gives no serial or markings, so 2100847/UA-D unconfirmed",
+   "replica not noted: DB description calls it a full-size replica but is_replica=false; site does not say whether it is original or replica",
+   "variant unconfirmed (site describes Mk I and Mk II generically)"
+  ],
+  "confidence": "medium"
+ },
+ "29717": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no Brantly or helicopter mentioned anywhere on museum site (site-restricted search also negative) - possible bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "29715": {
+  "url": "https://www.bevrijdendevleugels.nl/dakota-c-53",
+  "serial": null,
+  "variant_site": "Douglas C-53 Skytrooper (Dakota)",
+  "status": "on_display",
+  "f": "A troop-carrier Dakota that the museum names Darlin' Dorien and says flew over the occupied Netherlands during Operation Market Garden in 1944. Its cabin is open to visitors, who can step aboard and sit where the paratroopers once did.",
+  "issues": [
+   "mismatch vs DB: aircraft_name missing - museum names it 'Darlin' Dorien'",
+   "serial/markings 290321/UA-D not published by museum; unconfirmed",
+   "variant: museum says C-53, sub-variant C (C-53C) not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "29716": {
+  "url": "https://www.bevrijdendevleugels.nl/uitgelicht/collectie-uitgelicht",
+  "serial": null,
+  "variant_site": "Piper Cub L-4 (J-3 based)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum features the L-4 only in a type-generic highlight; no serial or sub-variant given, so L-4J unconfirmed"
+  ],
+  "confidence": "medium"
+ }
+}

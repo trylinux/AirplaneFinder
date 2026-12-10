@@ -1,0 +1,51 @@
+{
+ "21535": {
+  "url": "https://goytm.ca/exhibit/queen-of-the-yukon/",
+  "serial": "G-CAHR",
+  "variant_site": "Ryan B-1 Brougham (replica of Queen of the Yukon)",
+  "status": "on_display",
+  "f": "A wooden, fabric-covered replica of Yukon Airways' first Ryan Brougham, built over nine months on Pender Island, B.C. by harpsichord maker Ted Turner for the Yukon pavilion at Expo '86. The Yukon Government gave it to the museum after the fair.",
+  "issues": [
+   "G-CAHR is the registration of the original 1927 Queen of the Yukon (written off 1928), not of this replica; museum does not state what marks the replica wears",
+   "replica already noted in DB description"
+  ],
+  "confidence": "high"
+ },
+ "21533": {
+  "url": "https://goytm.ca/exhibit/canadian-pacific-airlines-dc-3-wind-vane/",
+  "serial": "CF-CPY",
+  "variant_site": "Douglas DC-3 (ex-USAAF wartime cargo aircraft)",
+  "status": "on_display",
+  "f": "CF-CPY flew wartime cargo in India and China, then 15 years with Canadian Pacific Air Lines before bush and charter work with Connolly-Dawson and Great Northern Airways until 1970. Restored by the Yukon Flying Club in CPA colours, it has turned in the wind on a pivoting pedestal since 1981 and was moved in 2009 to its current spot in front of the museum.",
+  "issues": [
+   "construction number 4665 (DB description) not stated on museum pages; not verified",
+   "museum page https://goytm.ca/douglas-dc-3/ also covers this airframe"
+  ],
+  "confidence": "high"
+ },
+ "21536": {
+  "url": "https://yukoncollections.ca/ytm/Detail/objects/1090",
+  "serial": "CF-RKN (msn PH-1)",
+  "variant_site": "Smith DSA-1 Miniplane",
+  "status": "on_display",
+  "f": "Homebuilt by wartime Yukon bush pilot and engineer Herman Peterson, who first flew the biplane, nicknamed \"Suzy\", in July 1967. It logged about 192 hours before Bob Cameron flew it to the museum on 3 July 2004.",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "identity confirmed only via the museum's own collections portal (journey log book 2006.3.2), not an aircraft page; current display status not stated",
+   "construction number PH-1 per log book; DB construction_number is null"
+  ],
+  "confidence": "medium"
+ },
+ "21534": {
+  "url": "https://goytm.ca/fairchild-71/",
+  "serial": "CF-BXF",
+  "variant_site": "Fairchild 71C (converted from 2W2 in 1949)",
+  "status": "under_restoration",
+  "f": "One of four aging Fairchilds that Northern Airways brought north in wartime for Alaska Highway and Canol support work, CF-BXF was rebuilt from a 2W2 to 71C standard in 1949. It later flew for Alert Bay Air Services and Sechelt Air Services until wrecked in 1963, making it the longest-serving Fairchild 71 in Canada.",
+  "issues": [
+   "mismatch vs DB: status (museum says being restored; DB on_display; page dated Dec 2023, may be outdated)",
+   "DB variant 'C' consistent with 71C"
+  ],
+  "confidence": "medium"
+ }
+}
