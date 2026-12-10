@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Every surviving {{ t.designation }}{% if t.model_name %} {{ t.model_name }}{% endif %} — airplane.museum{% endblock %}
 {% block head %}
-<meta name="description" content="{{ rows | length }} preserved {{ t.designation }} airframes, with serials, names and where each one is displayed.">
+<meta name="description" content="{{ complete_count }} preserved {{ t.designation }} airframes, with serials, names and where each one is displayed.">
 {% endblock %}
 
 {% block content %}
@@ -13,7 +13,8 @@
     <h1>Every surviving {{ t.designation }}</h1>
     <p class="subtitle">
         {{ t.display_name }}{% if t.first_flight_year %}, first flown {{ t.first_flight_year }}{% endif %}.
-        {% if t.number_built %}Of <span class="num">{{ '{:,}'.format(t.number_built) }}</span> built, <span class="num">{{ rows | length }}</span> {{ 'is' if rows | length == 1 else 'are' }} in the register{% else %}<span class="num">{{ rows | length }}</span> {{ 'airframe is' if rows | length == 1 else 'airframes are' }} in the register{% endif %}{% if viewable %}, <span class="num">{{ viewable }}</span> on public display{% endif %}{% if countries %} in {{ countries | length }} {{ 'country' if countries | length == 1 else 'countries' }}{% endif %}.
+        {% if t.number_built %}Of <span class="num">{{ '{:,}'.format(t.number_built) }}</span> built, <span class="num">{{ complete_count }}</span> {{ 'is' if complete_count == 1 else 'are' }} in the register{% else %}<span class="num">{{ complete_count }}</span> {{ 'airframe is' if complete_count == 1 else 'airframes are' }} in the register{% endif %}{% if viewable %}, <span class="num">{{ viewable }}</span> on public display{% endif %}{% if countries %} in {{ countries | length }} {{ 'country' if countries | length == 1 else 'countries' }}{% endif %}.
+        {% if partial_count %}<span id="partial-note">{{ 'A further' if complete_count else 'Only' }} <span class="num">{{ partial_count }}</span> {{ 'entry is' if partial_count == 1 else 'entries are' }} listed{{ ' below' if complete_count }} but not counted as surviving aircraft: replicas and partial airframes such as nose and fuselage sections.</span>{% endif %}
     </p>
 </header>
 
@@ -28,10 +29,10 @@
     <tbody>
     {% for r in rows %}
     {% set a = r.aircraft %}{% set l = r.link %}
-    <tr data-href="/aircraft/{{ a.id }}" data-search="{{ [a.tail_number, a.aircraft_name, a.full_designation, l.museum.name if l, l.museum.city if l, l.museum.country if l] | select | join(' ') | lower }}">
+    <tr data-href="/aircraft/{{ a.id }}"{% if not a.counts_as_airframe %} data-partial="{{ 'replica' if a.is_replica else a.completeness }}"{% endif %} data-search="{{ [a.tail_number, a.aircraft_name, a.full_designation, a.extent_label, l.museum.name if l, l.museum.city if l, l.museum.country if l] | select | join(' ') | lower }}">
         <td class="mono"><a class="row-link" href="/aircraft/{{ a.id }}">{% if a.tail_number %}{{ a.tail_number }}{% else %}<span class="muted" style="font-family:var(--ui);font-size:14px">Serial not recorded</span>{% endif %}</a></td>
         <td>{% if a.aircraft_name %}<i>{{ a.aircraft_name }}</i>{% endif %}</td>
-        <td>{{ a.full_designation or a.model }}</td>
+        <td>{{ a.full_designation or a.model }}{% if a.extent_label %}<span class="loc">{{ a.extent_label }}</span>{% endif %}</td>
         <td class="block">{% if l %}<a href="/museums/{{ l.museum.id }}">{{ l.museum.name }}</a><span class="loc">{{ [l.museum.city, l.museum.state_province, l.museum.country] | select | join(', ') }}{% if r.more %} · and {{ r.more }} more{% endif %}</span>{% else %}<span class="muted">Not on public display</span>{% endif %}</td>
         <td class="status">{{ (l.display_status | pretty_enum) if l else '' }}</td>
     </tr>

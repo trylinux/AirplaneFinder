@@ -83,6 +83,8 @@
             <p>Search aircraft by tail number, model, variant, name, manufacturer, or alias (e.g. "B29", "Superfortress").</p>
             <table class="param-table">
                 <tr><td><code>q</code></td><td>Search query (optional)</td></tr>
+                <tr><td><code>completeness</code></td><td><code>partial</code> for everything that is not a whole airframe, or one exact value (<code>complete</code>, <code>cockpit</code>, <code>fuselage</code>, <code>section</code>, <code>wreckage</code>)</td></tr>
+                <tr><td><code>replica</code></td><td><code>true</code> for replicas and mock-ups only, <code>false</code> to leave them out</td></tr>
                 <tr><td><code>designation</code></td><td>Exact designation filter, comma-separated for several (<code>SR-71</code>, <code>Harrier, AV-8</code>). Matches model or model+variant by normalised key, so unlike <code>q</code> it never substring-matches</td></tr>
                 <tr><td><code>page</code></td><td>Page number (default 1)</td></tr>
                 <tr><td><code>per_page</code></td><td>Results per page (default 20, max 100)</td></tr>
@@ -104,7 +106,8 @@
                 <code>/api/v1/aircraft</code>
                 <span class="badge status-on_display">readwrite</span>
             </div>
-            <p>Create a new aircraft. Send JSON body with <code>manufacturer</code> (required), <code>model</code> (required), and optional fields: <code>variant</code>, <code>tail_number</code>, <code>model_name</code>, <code>aircraft_name</code>, <code>role_type</code>, <code>year_built</code>, <code>description</code>, <code>aliases</code> (array of strings), <code>aircraft_type</code> (fixed_wing | rotary_wing | lighter_than_air | spacecraft | missile_rocket), <code>wing_type</code> (monoplane | biplane | triplane), <code>military_civilian</code> (military | civilian), <code>museum_id</code> + <code>display_status</code> to assign to a museum on creation.</p>
+            <p>Create a new aircraft. Send JSON body with <code>manufacturer</code> (required), <code>model</code> (required), and optional fields: <code>variant</code>, <code>tail_number</code>, <code>model_name</code>, <code>aircraft_name</code>, <code>role_type</code>, <code>year_built</code>, <code>description</code>, <code>aliases</code> (array of strings), <code>aircraft_type</code> (fixed_wing | rotary_wing | lighter_than_air | spacecraft | missile_rocket), <code>wing_type</code> (monoplane | biplane | triplane), <code>military_civilian</code> (military | civilian), <code>completeness</code> (complete | cockpit | fuselage | section | wreckage; default complete), <code>is_replica</code> (true | false; default false), <code>museum_id</code> + <code>display_status</code> to assign to a museum on creation.</p>
+            <p><strong>completeness</strong> records how much of the airframe is there, and <strong>is_replica</strong> whether it is a replica or mock-up rather than an original. They are separate questions: a full-scale wooden Concorde is a complete replica, a museum's nose section is a partial original. Both kinds of exhibit belong in the register, but only an original, complete airframe is counted in the per-type airframe counts (type pages, Learn, the front page); the rest are listed after it and labelled.</p>
         </div>
 
         <div class="endpoint">

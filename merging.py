@@ -46,7 +46,10 @@ def merge_aircraft(keep_id, drop_id):
     keep, drop = _pair(Aircraft, keep_id, drop_id)
     for field in ('manufacturer', 'model', 'variant', 'construction_number',
                   'operator_country', 'year_built', 'aircraft_name', 'model_name',
-                  'aircraft_type', 'wing_type', 'military_civilian', 'role_type'):
+                  'aircraft_type', 'wing_type', 'military_civilian', 'role_type',
+                  # A nose section and a whole airframe are not one object,
+                  # and neither are a replica and the aircraft it copies.
+                  'completeness', 'is_replica'):
         left, right = getattr(keep, field), getattr(drop, field)
         if not _blank(left) and not _blank(right) and str(left).casefold() != str(right).casefold():
             raise ValueError(f'{field} conflicts; reconcile the records before merging.')
