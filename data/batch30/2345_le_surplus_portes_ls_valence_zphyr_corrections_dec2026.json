@@ -1,0 +1,19 @@
+{
+  "museum_id": 2345,
+  "aircraft_patches": [
+    {
+      "id": 18924,
+      "expect": [
+        "Mirage 5",
+        "07"
+      ],
+      "set": {
+        "construction_number": "307"
+      },
+      "why": "The shop's Avions page gives construction number 307 for Mirage 5BR BR07."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

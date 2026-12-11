@@ -1,0 +1,30 @@
+{
+ "13987": {
+  "url": "https://www.vismuseum.gov.in/wright-brothers-aeroplane.php",
+  "serial": null,
+  "variant_site": "Wright Flyer (1903 'Kitty Hawk'), full-scale replica",
+  "status": "on_display",
+  "f": "A full-size reproduction of the 1903 Wright Flyer, made in-house by VITM's exhibit staff with technical help from the National Aerospace Laboratories and put on show on 16 December 2003 for the centenary of the first powered flight. A Kitty Hawk flight simulator and a wooden piece from a 1913 Wright Model E are displayed alongside it.",
+  "issues": [
+   "first-party source: vismuseum.gov.in (museum's own current domain; DB domain vitm.gov.in fails: proxy CONNECT 502)",
+   "DB description says 'built by local enthusiasts'; museum says fabricated by its own exhibit team with NAL support",
+   "DB places it in the engine hall; museum page does not name the hall",
+   "replica correctly noted in DB"
+  ],
+  "confidence": "high"
+ },
+ "13986": {
+  "url": "https://www.vismuseum.gov.in/assets/pdf/activity-report/2023-24-Annual-Activity-Report-VITM-SU-PDF-FINAL.pdf",
+  "serial": null,
+  "variant_site": "HF 24 (variant not stated by museum)",
+  "status": "on_display",
+  "f": "A HAL HF-24 Marut jet fighter kept as an outdoor exhibit in VITM's Science Park, listed among the park's exhibits in the museum's 2017-18 and 2023-24 activity reports.",
+  "issues": [
+   "first-party source: VITM annual activity reports (vismuseum.gov.in PDFs), Science Park exhibit list 'H F 24 Aircraft'; no serial or variant given",
+   "museum's HTML pages (science-park, attractions, engine-hall) return a bot-challenge 409 to curl and fail via WebFetch, so no current exhibit page read",
+   "serial BD884 and Marut 1R variant confirmed only by secondary source airhistory.net photo 791076 (dated 9 Feb 2025, front yard of VITM) - stored copy",
+   "DB claim 'only surviving reheat-engined prototype' not verified"
+  ],
+  "confidence": "medium"
+ }
+}

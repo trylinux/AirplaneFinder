@@ -1,0 +1,53 @@
+{
+  "museum_id": 2245,
+  "aircraft_patches": [
+    {
+      "id": 17614,
+      "expect": [
+        "Ju 52",
+        "D-AQUI"
+      ],
+      "set": {
+        "aliases": [
+          "Ju52",
+          "Ju 52/3m",
+          "Tante Ju",
+          "AAC.1",
+          "Auntie Ju",
+          "AuntieJu",
+          "CASA 352",
+          "Iron Annie",
+          "IronAnnie",
+          "TanteJu",
+          "Toucan",
+          "D-CDLH"
+        ]
+      },
+      "why": "The Hangar One Ju 52 fact sheet gives D-CDLH as the current registration, with D-AQUI as the historical one."
+    },
+    {
+      "id": 17615,
+      "expect": [
+        "L-1649",
+        "N7316C"
+      ],
+      "set": {
+        "aliases": [
+          "L1649",
+          "Starliner",
+          "Super Star",
+          "Constellation",
+          "L1649ASuperStar",
+          "Connie",
+          "Super Constellation",
+          "SuperConstellation",
+          "D-ALAN"
+        ]
+      },
+      "why": "Hangar One presents its Super Star as D-ALAN; the tail number stays N7316C."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

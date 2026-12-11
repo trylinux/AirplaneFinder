@@ -1,0 +1,30 @@
+{
+  "museum_id": 2007,
+  "aircraft_patches": [
+    {
+      "id": 16270,
+      "expect": [
+        "Hurricane",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The chapel's Gate Guardian pages say both gate guardians are full-size replicas, installed in summer 2010; this one is marked as Hurricane P2921 GZ-L."
+    },
+    {
+      "id": 16269,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The chapel's Gate Guardian pages say both gate guardians are full-size replicas, installed in summer 2010; this one is marked as Spitfire K9998 QJ-K."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

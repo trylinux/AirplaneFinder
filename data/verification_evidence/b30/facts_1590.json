@@ -1,0 +1,28 @@
+{
+ "13756": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site diat.ac.in (DIAT, successor of IAT) readable via plain curl but publishes no aircraft/exhibit list; www.diat.ac.in returns 403 and its WebFetch result was a stored copy (no aircraft content); NAAC SSR only ticks a generic 'Museum' facility box",
+   "no serial in DB; existence rests on 2016 secondary register only"
+  ],
+  "confidence": "low"
+ },
+ "13755": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site diat.ac.in (DIAT, successor of IAT) readable via plain curl but publishes no aircraft/exhibit list; www.diat.ac.in returns 403 and its WebFetch result was a stored copy (no aircraft content); NAAC SSR only ticks a generic 'Museum' facility box",
+   "serial U871 not confirmable from museum site"
+  ],
+  "confidence": "low"
+ }
+}

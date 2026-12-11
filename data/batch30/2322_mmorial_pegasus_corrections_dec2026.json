@@ -1,0 +1,19 @@
+{
+  "museum_id": 2322,
+  "aircraft_patches": [
+    {
+      "id": 19022,
+      "expect": [
+        "Horsa",
+        "PF800"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum describes its Horsa as a life-size replica, built for the 60th anniversary of D-Day and opened in June 2004."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

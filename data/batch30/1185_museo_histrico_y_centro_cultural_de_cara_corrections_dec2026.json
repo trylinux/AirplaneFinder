@@ -1,0 +1,19 @@
+{
+  "museum_id": 1185,
+  "aircraft_patches": [
+    {
+      "id": 12799,
+      "expect": [
+        "269",
+        "CC-KKO"
+      ],
+      "set": {
+        "variant": "C"
+      },
+      "why": "The museum's collection catalogue (item VC4) lists the helicopter as a Hughes 269 C."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

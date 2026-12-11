@@ -1,0 +1,16 @@
+{
+  "museum_id": 1750,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://vitm.gov.in"
+    },
+    "set": {
+      "website": "https://www.vismuseum.gov.in/"
+    },
+    "why": "vitm.gov.in does not connect; the museum's current site is vismuseum.gov.in, which carries its pages and annual reports."
+  }
+}

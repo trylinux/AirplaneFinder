@@ -1,0 +1,30 @@
+{
+ "17736": {
+  "url": "https://www.pointalpha.com/gedenkstaette/_qr_/alouette-ii/",
+  "serial": "D-HIBE",
+  "variant_site": "Alouette II",
+  "status": "on_display",
+  "f": "Displayed at Point Alpha as a West German Federal Border Guard (BGS) Alouette II, representing the light helicopters the BGS flew on aerial patrols of the inner-German border from 1964. Per a secondary photo record, the airframe is an ex-German Army helicopter (75+49, c/n 1389) wearing non-original BGS markings D-HIBE.",
+  "issues": [
+   "first-party page (pointalpha.com QR audio-guide station 'Alouette II') confirms an Alouette II exhibit but is type-generic; no serial given",
+   "serial/c/n from secondary source airhistory.net photo 471923 (Rasdorf/Point Alpha, 16 Jun 2022): stored copy; D-HIBE are fake BGS markings on ex-German Army 75+49, c/n 1389 -- markings/identity not noted in DB; construction_number could be set to 1389",
+   "variant: airhistory lists SA-318C with original type SE-3130; DB SE 3130 plausible, unconfirmed by museum",
+   "site has no complete aircraft list; status kept"
+  ],
+  "confidence": "medium"
+ },
+ "17735": {
+  "url": "https://www.pointalpha.com/gedenkstaette/_qr_/bell-uh1-d/",
+  "serial": "47586",
+  "variant_site": "Bell UH-1D",
+  "status": "on_display",
+  "f": "Shown in US Army colours to represent the UH-1 helicopters of the 11th Armored Cavalry Regiment, which used them for liaison, command, reconnaissance and casualty evacuation along the Fulda-sector border. Per a secondary photo record, it is a former German Army UH-1D (72+07, c/n 8327) painted with non-authentic US Army serial 47586.",
+  "issues": [
+   "first-party page (pointalpha.com QR audio-guide station 'Bell UH1 D') confirms a UH-1D exhibit but is type-generic; no serial given",
+   "serial/c/n from secondary source airhistory.net photo 472533 (Rasdorf/Point Alpha, 16 Jun 2022): stored copy; 47586 is a fake US Army marking on ex-German Army 72+07, c/n 8327 -- identity not noted in DB (DB calls it a 'US Army Huey'); construction_number could be set to 8327",
+   "DB aliases include Cobra/SuperCobra/Twin Huey variants -- wrong family aliases for a UH-1D",
+   "site has no complete aircraft list; status kept"
+  ],
+  "confidence": "medium"
+ }
+}

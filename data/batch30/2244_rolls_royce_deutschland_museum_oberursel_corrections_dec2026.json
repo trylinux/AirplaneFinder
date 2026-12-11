@@ -1,0 +1,35 @@
+{
+  "museum_id": 2244,
+  "aircraft_patches": [
+    {
+      "id": 17760,
+      "expect": [
+        "UH-1",
+        "72+68"
+      ],
+      "set": {
+        "construction_number": "8388"
+      },
+      "why": "The museum's UH-1D sheet gives serial number 8388 for 72+68."
+    },
+    {
+      "id": 17761,
+      "expect": [
+        "G.91",
+        "31+99"
+      ],
+      "set": {
+        "aliases": [
+          "G91",
+          "G-91",
+          "Gina",
+          "99+08"
+        ]
+      },
+      "why": "The museum's G.91 sheet says 31+99 later flew as 99+08 with Condor Flugdienst until 1992."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

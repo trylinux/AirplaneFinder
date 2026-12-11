@@ -1,0 +1,32 @@
+{
+ "13734": {
+  "url": "https://connect.iisc.ac.in/2022/12/iiscs-aircraft-all-decked-up/",
+  "serial": null,
+  "variant_site": "HAL HT-2",
+  "status": "on_display",
+  "f": "A piston trainer designed under V.M. Ghatage, a co-founder of the department, and acquired by IISc in the 1960s; it sits on the Aerospace Engineering lawns. Its wing and wheels were repaired around 2004-05, and in late 2022 it was waiting for a fresh restoration after the Pushpak and Hunter were done.",
+  "issues": [
+   "source: IISc Connect (IISc's own magazine, first-party), Dec 2022 article; no dedicated aircraft page on aero.iisc.ac.in",
+   "serial unverified: page text gives no registration; photo shows a 'VT-' prefix but rest illegible",
+   "prototype / second-prototype claim not confirmed by IISc",
+   "mismatch vs DB description: IISc says acquired in the 1960s (was already present by 1971), DB says donated in the 1980s",
+   "status as of Dec 2022 article: displayed, restoration planned; current state not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "13733": {
+  "url": "https://connect.iisc.ac.in/2022/12/iiscs-aircraft-all-decked-up/",
+  "serial": "A467",
+  "variant_site": "Hawker Hunter (ex-Dutch Air Force, refurbished by Hawker for India)",
+  "status": "on_display",
+  "f": "An ex-Royal Netherlands Air Force Hunter bought back and refurbished by Hawker for the Indian Air Force in the mid-1960s, later held at Kalaikunda for training and target work. IISc collected it in pieces (minus engine) around 2008, reassembled it with help from Hunter maintainers, and had it stripped, corrosion-treated and repainted in its original IAF scheme in 2021; it stands on plinths on the department lawns.",
+  "issues": [
+   "source: IISc Connect (IISc's own magazine, first-party), Dec 2022 article",
+   "serial read only from photo (rear fuselage marking consistent with A467, low resolution); text gives no serial",
+   "variant F.56A not stated by IISc (only 'Hawker Hunter', ex-Dutch)",
+   "mismatch vs DB description: IISc says the Hunter arrived/was assembled in 2008 (DB: given 2009, erected March 2013); IISc says purchased from the Dutch in 1965 (DB: delivered Oct 1966)",
+   "restored/repainted 2021 - DB description does not mention this"
+  ],
+  "confidence": "medium"
+ }
+}

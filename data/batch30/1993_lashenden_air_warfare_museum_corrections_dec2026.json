@@ -1,0 +1,28 @@
+{
+  "museum_id": 1993,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15234,
+      "expect": [
+        "Fa 330",
+        "100549"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says its Veterans Operating Base volunteers are restoring the Fa 330 at their workshop near Maidstone."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.lashendenairwarfaremuseum.co.uk"
+    },
+    "set": {
+      "website": "https://lashendenairwarfaremuseum.co.uk/"
+    },
+    "why": "The www host fails the TLS handshake; the museum's own http address redirects to the bare domain, which serves the site."
+  }
+}

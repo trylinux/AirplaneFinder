@@ -1,0 +1,27 @@
+{
+ "17614": {
+  "url": "https://lufthansagrouphangar-one.com/en/experience/ju52.html",
+  "serial": "D-AQUI (historical registration; fact sheet gives current registration D-CDLH)",
+  "variant_site": "Junkers Ju 52/3m",
+  "status": "on_display",
+  "f": "Built in 1936 and first delivered to Lufthansa as D-AQUI, this Ju 52/3m later flew in Norway, Ecuador and the US (as 'Iron Annie') before Lufthansa bought it back in 1984 and flew it on heritage passenger flights until 2018-19. Owned by the Deutsche Lufthansa Berlin-Stiftung, it was dismantled at Paderborn in 2025 and rebuilt in Hangar One as a permanent static exhibit.",
+  "issues": [
+   "Werknummer 130714 not stated on museum pages or fact sheet (not contradicted)",
+   "museum fact sheet lists current registration D-CDLH; DB tail D-AQUI is the historical/painted registration - consider adding D-CDLH as alias"
+  ],
+  "confidence": "high"
+ },
+ "17615": {
+  "url": "https://lufthansagrouphangar-one.com/en/experience/super-star.html",
+  "serial": "D-ALAN (as presented by museum)",
+  "variant_site": "Lockheed L-1649A Super Star (Starliner)",
+  "status": "on_display",
+  "f": "A 1957-vintage L-1649A acquired by the Deutsche Lufthansa Berlin-Stiftung in 2007 for a planned airworthy restoration in Maine, abandoned in 2018. It was shipped to Germany in pieces, reassembled by Lufthansa Technik, painted in 1950s Lufthansa livery at Muenster-Osnabrueck and finally assembled inside Hangar One in 2025, displayed as D-ALAN.",
+  "issues": [
+   "mismatch vs DB: serial - museum identifies the aircraft only as D-ALAN; DB tail N7316C (secondary source airhistory.net captions the airframe 'N7316C / D-ALAN', i.e. N7316C painted as D-ALAN; museum fact sheet narrates the original D-ALAN's history, which may conflate airframes)",
+   "consider adding D-ALAN as alias / painted-as marking",
+   "construction number not given by museum"
+  ],
+  "confidence": "medium"
+ }
+}

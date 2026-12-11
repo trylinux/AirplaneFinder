@@ -1,0 +1,30 @@
+{
+  "museum_id": 2165,
+  "aircraft_patches": [
+    {
+      "id": 17392,
+      "expect": [
+        "A4",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's exhibitions page says the A4 (V2) is shown in the outdoor area as a replica (Nachbau)."
+    },
+    {
+      "id": 17391,
+      "expect": [
+        "Fi 103",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's exhibitions page says the Fi 103 (V1) is shown in the outdoor area as a replica (Nachbau)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2116,
+  "aircraft_patches": [
+    {
+      "id": 18131,
+      "expect": [
+        "LZ 129",
+        "D-LZ129"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum describes its Hindenburg as a 33 m partial reconstruction (Teilrekonstruktion) of the passenger areas built from the original plans."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

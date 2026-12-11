@@ -1,0 +1,16 @@
+{
+  "museum_id": 1568,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://hps.edu.in"
+    },
+    "set": {
+      "website": "https://www.hpsbegumpet.org.in/"
+    },
+    "why": "The listed hps.edu.in redirects to a different school (Hamdard Public School); the school's own site is hpsbegumpet.org.in, which reports the Jaguar handover."
+  }
+}
