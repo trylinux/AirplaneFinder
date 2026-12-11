@@ -1,0 +1,16 @@
+{
+  "museum_id": 719,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://bongcenter.org/"
+    },
+    "set": {
+      "website": "https://bongmuseum.org/"
+    },
+    "why": "bongcenter.org now redirects to bongmuseum.org, the museum's own renamed domain (Richard I. Bong Veterans Museum)."
+  }
+}

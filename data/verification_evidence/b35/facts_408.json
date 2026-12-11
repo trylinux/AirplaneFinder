@@ -1,0 +1,16 @@
+{
+  "8557": {
+    "url": null,
+    "serial": null,
+    "variant_site": null,
+    "status": "on_display",
+    "f": null,
+    "issues": [
+      "unverified: site unreachable",
+      "unverified: not listed (site has no complete list)",
+      "first-party domain dla.mil (DLA Land and Maritime, operator of DSCC Columbus): curl returned 403; WebFetch of the index returned only a stored copy with news headlines, no aircraft list or UH-1 mention; WebFetch of the dla.mil photo pages found by search (igphoto/2001915401 'Military vehicle display', igphoto/2001915403 '100 Years at DSCC') failed with client_error after retry",
+      "DB status kept; serial 69-15939 / c/n 12227 not confirmed by any source"
+    ],
+    "confidence": "low"
+  }
+}

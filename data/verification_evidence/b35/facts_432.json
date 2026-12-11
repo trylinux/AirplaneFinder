@@ -1,0 +1,15 @@
+{
+ "8692": {
+  "url": "https://titanmissilemuseum.org/about/",
+  "serial": "N-10",
+  "variant_site": "Titan II ICBM (LGM-25C)",
+  "status": "on_display",
+  "f": "Titan II N-10 stands in the launch duct of complex 571-7, the last of the 54 Titan II sites. To prove it harmless, its propellant tanks and reentry-vehicle heat shield were holed and it sat on the surface for 30 days for satellite confirmation before going back into the silo, whose door is now fixed half open behind concrete blocks.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum's own About page names the missile N-10; DB has no serial and its description wrongly says the museum never published one",
+   "DB description calls it a 'training round'; museum pages call it only inert/no longer operational, so that wording is not supported by the museum",
+   "first-party: titanmissilemuseum.org (About, What-is-a-missile-silo, Tours pages)"
+  ],
+  "confidence": "high"
+ }
+}

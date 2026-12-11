@@ -1,0 +1,16 @@
+{
+  "museum_id": 782,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.vietnameramemorial.org"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "vietnameramemorial.org now serves an unrelated spam blog (wine, Medicare, crypto posts) with nothing about the Canby memorial; no first-party replacement found. Cleared so the site does not link to it."
+  }
+}

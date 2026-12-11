@@ -1,0 +1,22 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 9970,
+      "museum_id": 681,
+      "expect": [
+        "No.2",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size replica of the Compton Paterson biplane."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}
