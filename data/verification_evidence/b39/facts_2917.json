@@ -1,0 +1,17 @@
+{
+ "22032": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site (visit.museum.wa.gov.au, first-party: WA Museum operates Museum of Geraldton) blocks curl (403); index page failed WebFetch twice",
+   "first-party exhibitions and Mid West Gallery pages (WebFetch, live) only show an unidentified aeroplane hanging from the ceiling near the Mid West Gallery entrance; consistent with DB but type/markings not confirmed",
+   "replica not noted: DB description calls it a flying replica of a Bristol Tourer but is_replica=false",
+   "model check: Bristol Tourer is a civil derivative of the F.2B; consider variant 'Tourer' rather than bare F.2B"
+  ],
+  "confidence": "low"
+ }
+}

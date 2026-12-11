@@ -1,0 +1,16 @@
+{
+ "21598": {
+  "url": "https://ansettmuseum.com.au/what-you-see/",
+  "serial": null,
+  "variant_site": "Fokker Universal (described by the museum as a 1929 rebuilt Fokker)",
+  "status": "on_display",
+  "f": "A Fokker Universal forming one of the two centrepieces of the hangar display, standing in for the aircraft that flew Ansett's first service from Hamilton to Melbourne on 17 February 1936. It is a rebuilt or reproduction airframe rather than Ansett's original machine, which was lost in the 1939 Essendon hangar fire; it was brought out for the February 2026 90th-anniversary event.",
+  "issues": [
+   "mismatch vs DB: replica not noted - museum calls it 'similar to' the first-flight aircraft and '1929 rebuilt'; DB is_replica=false",
+   "mismatch vs DB: serial - museum gives no registration/c/n; VH-UTO (c/n 422) was the original airframe, destroyed in the Essendon hangar fire 28 Feb 1939 (secondary: edcoatesaircraftphotos.com), so VH-UTO is only the painted marking",
+   "secondary sources disagree on origin: edcoatesaircraftphotos.com says a 1970s Ansett replica built up from a genuine Universal and hung at Tullamarine terminal; aerocards.blogspot.com caption says rebuilt from wreckage of OE-DAA - airframe identity unresolved",
+   "first-party: ansettmuseum.com.au /what-you-see/, /about/, and Feb 2026 90th-anniversary post"
+  ],
+  "confidence": "medium"
+ }
+}

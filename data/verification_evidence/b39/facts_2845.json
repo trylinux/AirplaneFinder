@@ -1,0 +1,16 @@
+{
+ "21017": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "No TBM/Avenger found on first-party nbm-mnb.ca: site search (WebSearch restricted to nbm-mnb.ca) and the museum's online collection search (website.nbm-mnb.ca/collections/online) return no hits for avenger, tbm, grumman, aircraft, airplane or aviation",
+   "Main site www.nbm-mnb.ca returns a Cloudflare challenge (403) to curl; read via WebFetch instead",
+   "Possible bad seed record: the museum is a general history/art/natural-history museum with no aviation holdings found online; DB status on_display is unsupported"
+  ],
+  "confidence": "low"
+ }
+}
