@@ -1,0 +1,15 @@
+{
+ "8525": {
+  "url": "https://greatscience.com/explore/exhibits/nasa-glenn-visitor-center",
+  "serial": "CSM-117",
+  "variant_site": "Apollo Command Module (Skylab 3)",
+  "status": "on_display",
+  "f": "The command module that carried the second crew to Skylab in 1973, credited by the science center with 26.5 million miles in space. It sits in the NASA gallery, where visitors can look into the cabin, and the visitor-center app adds 360-degree panoramas of its interior.",
+  "issues": [
+   "serial not stated on museum page; CSM 117 settled from secondary source: Smithsonian NASM object page A19770232000 (owner/lender, not on display at NASM, on loan or in storage)",
+   "DB tail_number 'CM-117' vs Smithsonian 'CSM 117' (aliases already cover CSM-117); minor format only",
+   "variant 'CSM' in DB but only the command module is displayed (no service module); consider variant 'CM'"
+  ],
+  "confidence": "high"
+ }
+}

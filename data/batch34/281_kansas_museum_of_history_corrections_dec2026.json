@@ -1,0 +1,16 @@
+{
+  "museum_id": 281,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.kshs.org/museum"
+    },
+    "set": {
+      "website": "https://www.kansashistory.gov/museum"
+    },
+    "why": "kshs.org/museum now redirects to the Kansas Historical Society's own kansashistory.gov site."
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "58": {
+  "url": "https://www.batterie-merville.com/le-musee/c-47-the-snafu-special/",
+  "serial": "43-15073",
+  "variant_site": "Douglas C-47 (variant not stated; operator site gives Long Beach c/n 19539)",
+  "status": "on_display",
+  "f": "Long Beach-built C-47 that served with the 440th Troop Carrier Group and dropped 101st Airborne paratroopers near Sainte-Mere-Eglise on D-Day, later flying in Dragoon and Market Garden. Postwar it passed through Czechoslovak civil service, the French Air Force and the Yugoslav military before being recovered from near Sarajevo in 2007 and restored in its June 1944 markings; it was listed as a French historic monument in 2014.",
+  "issues": [
+   "serial 43-15073 and c/n 19539 confirmed on the-snafu-special.com, the dedicated site of the Merville Battery management association (museum operator, first-party; linked from the museum page)",
+   "museum page itself gives no serial",
+   "DB construction_number empty: c/n 19539 available",
+   "DB variant A not stated by museum (consistent with Long Beach 43-15xxx block)",
+   "name \"The SNAFU Special\" not in DB aircraft_name/aliases"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 383,
+  "aircraft_patches": [
+    {
+      "id": 8416,
+      "expect": [
+        "DC-3",
+        "NC5931"
+      ],
+      "set": {
+        "aircraft_name": "Betty"
+      },
+      "why": "The Roasterie's own 'About Betty' page names the rooftop DC-3 'Betty', after the founder's mother."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

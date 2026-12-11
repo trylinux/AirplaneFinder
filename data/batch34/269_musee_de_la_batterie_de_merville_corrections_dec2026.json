@@ -1,0 +1,19 @@
+{
+  "museum_id": 269,
+  "aircraft_patches": [
+    {
+      "id": 58,
+      "expect": [
+        "C-47",
+        "43-15073"
+      ],
+      "set": {
+        "aircraft_name": "The SNAFU Special"
+      },
+      "why": "The museum's aircraft page and the aircraft's own site name this C-47A 'The SNAFU Special'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
