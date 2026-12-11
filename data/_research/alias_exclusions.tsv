@@ -1,0 +1,65 @@
+models	keep_if_variant	names	reason
+UH-1;HH-1;TH-1;EH-1;VH-1;YUH-1;UH-1B;UH-1H;CUH-1;AB 204;AB 205;205;204	^N	Twin Huey	The Twin Huey is the twin-engine UH-1N / Bell 212, not a single-engine Huey.
+UH-1;HH-1;TH-1;EH-1;VH-1;YUH-1;UH-1B;UH-1H;CUH-1;AB 204;AB 205;205;204		Cobra;Huey Cobra;Sea Cobra;Super Cobra;King Cobra	Cobra names belong to the AH-1 (and King Cobra also to the Bell P-63), not to a utility Huey.
+AH-1;TAH-1;AH-1G;AH-1S;AH-1F;AH-1W;AH-1J;AH-1Z		Huey;Iroquois;Twin Huey;King Cobra	The AH-1 Cobra is not the UH-1 Iroquois/Huey or the twin-engine UH-1N; King Cobra is the Bell P-63 and a one-off AH-1 prototype.
+C-47;DC-3;C-53;R4D;CC-129;C-117	^(C-9|DC-9)	Skytrain II	Skytrain II is the McDonnell Douglas C-9B, not the DC-3/C-47.
+C-47;DC-3;R4D	^(D|C-117|S|Super)	Super DC-3	The Super DC-3 is the C-117D / R4D-8 rebuild, a different airframe standard.
+T-6;AT-6;SNJ;HARVARD;AT-16;BC-1;TEXAN		Wirraway	The CAC Wirraway is a separate Australian type derived from the NA-16, not a T-6.
+HARVARD;T-6;AT-6;SNJ	^LT	Mosquito	Mosquito was the LT-6G forward air controller nickname only.
+JET PROVOST		Strikemaster;Provost	The Strikemaster (BAC 167) and the piston Percival Provost are different types.
+STRIKEMASTER		Jet Provost	The BAC 167 Strikemaster is a separate type from the Jet Provost.
+LYNX;SUPER LYNX		Wildcat	The AW159 Wildcat is a separate derived type (and Wildcat is the Grumman F4F).
+C-130;MC-130;KC-130;HC-130;EC-130;C-130H;C-130E	^AC	Spectre	Spectre is the AC-130 gunship only.
+C-119;C-119G;C-119C	^AC	Shadow	Shadow is the AC-119G gunship only.
+C-45;UC-45;AT-7;AT-11;SNB;JRB;18;D18;D18S;BEECH 18;EXPEDITOR		Voyager	Voyager is the Stinson 108, not a Beech 18 name.
+L-5;OY-1;OY-2		Voyager	The L-5 is the Sentinel; Voyager is the civil Stinson 105/108.
+A-37;OA-37		Tweet;Tweety Bird	The A-37 Dragonfly is a separate derived type from the T-37 Tweet.
+BF 109;BF 109G;BF 109E;ME 109;BF 109K;BF 109F		Buchon	The Hispano HA-1112 Buchón is a separate Merlin-engined licence type.
+S-2;S2F;S-2E;S-2A;S-2F;TRACKER;CS2F		Tracer;Trader	The E-1 Tracer and C-1 Trader are separate derived types.
+HAWK;HAWK T1;HAWK 100;HAWK 200		Goshawk	The T-45 Goshawk is the separate US Navy derivative.
+HURRICANE		Sea Hurricane	Sea Hurricane is the naval conversion, kept separate (as in type_alias_map JUDGEMENT).
+YAK-18;YAK-18T;YAK-18A;CJ-5		Moose	Moose is the NATO name for the Yak-11; the Yak-18 is Max.
+A-6;A-6E;A-6A;KA-6;KA-6D	^EA	Prowler;Electric Intruder	The EA-6B Prowler and EA-6A Electric Intruder are electronic-warfare variants, not the A-6 attack aircraft.
+SEA KING;SH-3;SH-3D;SH-3H;S-61;HSS-2;UH-3;VH-3		Jolly Green Giant	Jolly Green Giant is the CH-3/HH-3 S-61R, a different airframe with a rear ramp.
+SCOUT		Wasp	The Westland Wasp is the separate naval type.
+WASP		Scout	The Westland Scout is the separate army type.
+H-34;UH-34;S-58;HSS-1;CH-34;SH-34;HUS-1;VH-34		Wessex	The Westland Wessex is a separate turbine-engined derivative.
+VENOM;DH.112;DH 112		Sea Venom	Sea Venom is the separate naval type.
+SEA VENOM		Venom	The Sea Venom is the naval type; Venom is the land fighter.
+DH-100;DH.100;VAMPIRE;DH-115;DH.115	^(T\.?22|F\.?20|F\.?21|Sea)	Sea Vampire	Sea Vampire is the naval variant.
+SEA VAMPIRE		Vampire	Kept apart from the land Vampire.
+B-24;LB-30		Privateer	The PB4Y-2 Privateer is a separate derived type.
+BD-5;BD-5B;BD-5J		Acrostar	Acrostar is the Hirth / Wolf Hirth HI 27, unrelated to the BD-5.
+ÉTENDARD IV;ETENDARD IV		Super Étendard	The Super Étendard is a separate later type.
+CF-116;CF-5;NF-5		Tiger;Tiger II	The CF-116 / NF-5 is a Freedom Fighter; the Tiger II is the F-5E/F.
+P-3;P-3C;P-3B;P-3A;CP-140;AP-3;EP-3;WP-3D		Electra	The P-3 Orion is a separate derived type from the L-188 Electra.
+SUPER MYSTÈRE;SUPER MYSTERE		Mystere;Mystère	The Super Mystère is a separate type from the Mystère IV.
+MD 452;MD.452		Mystere IV;Mystère IV	The MD.452 is the Mystère II; the Mystère IV is the MD.454.
+MIG-17;LIM-5;LIM-6;SHENYANG J-5;J-5		Midget	Midget is the NATO name for the MiG-15UTI trainer.
+SH-60;SH-60B;SH-60F;SH-60J;SH-60K;MH-60R;HH-60;HH-60H	^(UH|HH)	Black Hawk;Pave Hawk	The Black Hawk and Pave Hawk are the UH-60/HH-60G family, not the naval Seahawk.
+CH-53;CH-53D;CH-53A;CH-53G;CH-53E	^MH	Pave Low;Sea Dragon	Pave Low and Sea Dragon are the MH-53 variants only (Sea Dragon is also the Il-38).
+PUMA;SA 330;SA330;IAR 330		Super Puma	The AS332 Super Puma is a separate later type.
+PEMBROKE		Sea Prince	The Sea Prince is the separate naval type.
+SEA PRINCE		Pembroke	The Pembroke is the separate RAF type.
+COMET		Nimrod	The Nimrod is a separate derived type.
+VENTURA;PV-1;B-34;B-37		Harpoon;Shooting Star;T-Bird;Silver Star;T-33;Seastar	Harpoon is the PV-2; the Shooting Star names come from a family-key collision with the TV-1/T-33.
+PV-2;HARPOON		Ventura;Shooting Star;T-Bird;Silver Star;T-33	The Ventura is the PV-1/B-34; the Shooting Star names come from a family-key collision with the TV-2/T-33.
+T-33;CT-133;TV-2;TV-1;T2V		Ventura;Harpoon;Lodestar	Family-key collision with the PV-1/PV-2.
+C-47;DC-3;C-53;R4D;CC-129		Spooky;Puff the Magic Dragon	Spooky is the AC-47 gunship only.
+AP-3		Electra	The AP-3 is an Orion; the Electra is the L-188.
+CL-215;CL-215T;CL-415		Duck	Not a name of the Canadair water bomber.
+TWIN PIONEER		Pioneer	The Scottish Aviation Pioneer is the separate single-engined type.
+HARRIER;HARRIER GR3;HARRIER GR1;HARRIER T4;AV-8A;AV-8C	^(GR\.?[579]|T\.?1[0-2]|AV-8B|II)	Harrier II;Kestrel	The Harrier II (AV-8B / GR5-9) and the P.1127 Kestrel are separate types.
+HARRIER;AV-8;AV-8A;AV-8B	^(FRS|FA|Sea)	Sea Harrier	The Sea Harrier is the separate naval type.
+CHETAK;SA 316;ALOUETTE III		Cheetah;Lama	The Cheetah / Lama is the separate SA 315B.
+MC-130		Spectre	Spectre is the AC-130 gunship only.
+G.222;C-27A		Spartan	The C-27J Spartan is a separate derived type.
+F-11;F11F;F-11A;F11F-1	^(F|1F|F11F-1F|)$	Super Tiger	The Super Tiger is the F11F-1F, two re-engined prototypes only.
+F/A-18;F-18;CF-18;CF-188;F/A-18A;F/A-18C;EF-18;F/A-18B;F/A-18D	^(E|F|)$	Super Hornet	The Super Hornet is the F/A-18E/F, a larger separate airframe.
+F-4;F-4D;F-4C;F-4J;F-4S;F-4B;F-4N;RF-4;QF-4;F-4F;F-4K;F-4M;F-4G	^(E|E II|)$	Kurnass;Kurnass 2000	Kurnass is the Israeli name for the F-4E only.
+C-135;KC-135;KC-135A;KC-135R;KC-135E;NKC-135;EC-135;RC-135	^(C|B|VC|)$	Stratolifter	Stratolifter is the C-135 transport, not the KC-135 tanker or reconnaissance versions.
+KC-135		Stratolifter	Stratolifter is the C-135 transport, not the KC-135 tanker.
+F-5;F-5E;F-5F;RF-5E;F-5N	^(A|B|RF-5A|CF|NF|SF|G|)$	Freedom Fighter;Freedom-Fighter	Freedom Fighter is the F-5A/B; the F-5E/F is the Tiger II.
+F-5;F-5A;F-5B;RF-5A;SF-5A;SF-5B;NF-5A;NF-5B;F-5G	^(E|F|N|EM|RF-5E|S|T|)$	Tiger II;Tiger III;Skoshi Tiger	Tiger II is the F-5E/F; Tiger III is an F-5E upgrade; Skoshi Tiger was the F-5C combat-evaluation name.
+T-28;T-28A;T-28B;T-28C;T-28D;AT-28D	^(A|S|)$	Fennec	The Fennec is the Sud Aviation conversion of ex-USAF T-28As for France.
+T-28;T-28A;T-28B;T-28C;T-28D;AT-28D	^(A|)$	Nomair	The Nomair is the Hamilton conversion of T-28As.
