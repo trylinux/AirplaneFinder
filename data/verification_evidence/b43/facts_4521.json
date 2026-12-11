@@ -1,0 +1,16 @@
+{
+ "30987": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party NCKU pages (www.ncku.edu.tw, web.ncku.edu.tw Guiren/Kuei-Jen campus pages, iaa.ncku.edu.tw Dept. of Aeronautics & Astronautics pages) read OK but none mention the F-104",
+   "only first-party item found referencing NCKU aircraft (university library repository PDF 'Airplane' feature, nckur.lib.ncku.edu.tw/bitstream/987654321/117034/1/236-13.pdf) unreachable: curl connection reset x2, WebFetch robots unreachable x2",
+   "serial 4514 and JASDF origin not verified"
+  ],
+  "confidence": "low"
+ }
+}

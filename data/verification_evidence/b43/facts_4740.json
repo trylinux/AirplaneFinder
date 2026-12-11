@@ -1,0 +1,18 @@
+{
+ "31279": {
+  "url": "https://www.morh.hr/obiljezena-29-obljetnica-pogibije-brigadnog-generala-peresina/",
+  "serial": "26112",
+  "variant_site": "MiG-21 (variant not stated by MORH)",
+  "status": "elsewhere",
+  "f": "Yugoslav Air Force MiG-21 coded 26112 that Rudolf Perešin flew from Bihać to Klagenfurt on 25 October 1991 when he defected to the Croatian side. After decades at the Austrian air force museum in Zeltweg it was handed back to Croatia in May 2019 and shown outside the Defence Ministry in Zagreb only from 12 May to 25 June 2019, drawing over 110,000 visitors; it has since been held by the 91st Wing at Pleso barracks pending a future Croatian military museum.",
+  "issues": [
+   "mismatch vs DB: status - MORH (first-party, Croatian Ministry of Defence) says the aircraft was outside the ministry only from 12 May to 25 June 2019 and is now kept at the 91st Wing, 'Pukovnik Marko Živković' barracks, Pleso (stated May 2022, May 2023, May 2024); not on display in Zagreb",
+   "mismatch vs DB: serial - DB has none; MORH gives code '26 112' (repeated in 2019-2024 articles)",
+   "variant: MORH says only MiG-21; DB variant R not confirmed by first-party source",
+   "DB description: MORH says it came from the Military Aviation Museum at Zeltweg, Austria, not the Grossmittel site named in the DB text; DB text implies permanent display in front of MORH",
+   "museum record itself is a temporary 2019 display site; consider moving the airframe to a Pleso/91st Wing or future Croatian military museum record",
+   "WebSearch budget exhausted; pages located via morh.hr site search with curl"
+  ],
+  "confidence": "high"
+ }
+}

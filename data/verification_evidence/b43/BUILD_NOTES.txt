@@ -1,0 +1,47 @@
+4206 Museo Baracca: SPAD VII 28466 unverified (403/approval) -> retry.
+4333 GSI Tsukuba: Queen Air 28786 unverified (legacy TLS renegotiation) -> retry.
+4068 Muzeum SNP: Li-2 30476 matched high; DB desc price 0.50 vs museum 1.00 EUR -> FORCEDESC.
+4050 Rana Ae-45: 28128 matched medium; info board photo: OK-DHG c/n 49018 (photo-read -> flag); DB 'may be sculpture' wrong -> flag.
+4185 Gardaland G.91R 28351 unverified (park site silent).
+4138 Polimi Bovisa MB-326 28623 matched medium (2021 open-day caption).
+4067 VHU Vysny Komarnik: Li-2 30486 - museum pages put the Li-2 at Svidnik (moved Feb 2024), Dukla page lists no aircraft -> DECISION relink/duplicate check.
+4041 Stara Boleslav MiG-21PFM 4401 28087 matched low; 2022 comment says removed; 2024 reinstatement unconfirmed -> flag.
+4135 Fidenza MB-326 28389 unverified (reset/approval) -> retry.
+4075 Restaurace Lietadlo Il-14 30480 matched low (2014 gallery photo).
+4014 HK Science Museum DC-3 Betsy 27782 matched medium; DB desc is meta-language -> FORCEDESC.
+4038 Metodej Vlach museum: Vlach monoplane 28046 matched high; own desc + museum say flying replica -> DBI replica. MISSING: 23 airframes (mostly replicas, notes say which).
+DBI_ADD: di(28046,{"is_replica":True},"Own description: a full-size flying replica built in 2002.")
+4471 ROKAF Air Force Museum: F-51D 30541 unverified (unreachable/approval) -> retry.
+4555 Rosnowo MiG-21M 29878 matched high (village page: nr fabr. 961906; 2024 renovation).
+4522 NCKU: UH-1H 30988 matched medium; university says NA506 is its Airborne Service Corps number -> tail patch. Campus is Tzu-Chiang -> flag.
+4478 Goseong Observatory: unidentified aircraft 30504 unverified (reset/approval); weak OSM seed.
+4465 Tsukuba Naval Air Group: Zero replica 29621 matched high. MISSING: A6M2 rear fuselage/tail section (partial).
+4520 NSTM Kaohsiung F-104J 30994 unverified (reset/approval) -> retry. Flag 4522/4303 painted-number cross-check with Chenggongling.
+4631 Sochaczew MiG-21R 30247 matched medium (outdoor list; 1706 photo-read).
+4621 Muzeum Wojsk Ladowych: TS-11 30228 unverified; land forces museum outdoor list has no aircraft -> possible wrong museum.
+4477 Gimpo Hamsang Park: 'Unidentified' 30502 = S-2 per city magazine 2023/2025 -> identity FLAG (type change decision).
+4462 Tsukuba Space Center H-II 29622 matched medium; JAXA says actual vehicle (not 'test vehicle') -> flag; outdoors at Rocket Square.
+4540 Shanlin F-5 5246 31052 matched high (district office page). Fin '70329' photo-read -> flag.
+4464 Yokaren: Zero 29636 matched medium; museum blog: full-scale model -> R_. Fin A60-05 unconfirmed.
+4626 Muzeum Zamojskie Mi-2 30246 unverified (reset/approval) -> retry.
+4482 JBNU aircraft 30497 unverified (OSM-only seed).
+4460 Bansei Tokko: E13A 28759 matched medium; model_name 'Zuiun' + alias wrong (Zuiun = E16A) -> FLAG; serial 41116 vs 4116 (secondary).
+4470 Yeouido C-47 30573: city pages: actual C-47 fuselage (same type as 1945 aircraft) -> is_replica false. Desc error (Kim Ku landed Gimpo) -> FORCEDESC.
+4551 WZL-2 Su-22M4 30287 unverified (only 2020 magazine teaser).
+4468 National Aviation Museum Korea: Seohaeho 30539 unverified; own desc says full-scale replica -> DBI replica.
+4625 Arsenal Zamosc: TS-11 29886 unverified (reset/approval) -> retry; museum renamed Muzeum Fortyfikacji i Broni 'Arsenal' -> flag; website muzeumarsenal.pl.
+4521 NCKU Guiren F-104J 30987 unverified; repository PDF unreachable -> retry.
+DBI_ADD: di(30539,{"is_replica":True},"Own description: a full-scale replica reconstruction.")
+4702 Museu de Marinha: Fairey IIID 'Santa Cruz' 30319 unverified (firewall block/approval) -> retry.
+4669 Museu de les Ciencies: Mirage IIIEE 30640 unverified (TLS/approval) -> retry.
+4655 Santa Marta de Tormes: C-212 30619 matched medium (municipal tourism page; code 74-39 photo-read).
+4635 Warsaw Rising Museum: B-24J 30133 matched high; museum: 1:1 replica -> R_.
+4746 Rijeka Airport F-84G 31265 unverified (site silent; search budget exhausted).
+4638 Poznan Univ of Technology: Su-22M4 30253 matched low; university says it is at the Kakolewo airfield campus (not Piotrowo); nose 9616 photo vs DB 4604 -> FLAG. MISSING: TS-11 Iskra (2025, Kakolewo).
+4738 TVZ Zagreb MiG-21bis 31266 unverified.
+4663 Museo del Ejercito Toledo: Bo 105 30681 matched medium; museum says HR/A-15 (28 Oct) / ATH-GSM (8 Oct) -> variant flag; ET-163 photo-read.
+4728 Vojni muzej Beograd: MiG-21 31901 unverified (outdoor list has no aircraft) -> possible bad seed.
+4739 Peresin memorial park Gornja Stubica: MiG-21 31264 matched medium (2018 municipality news).
+4639 Rzeszow Univ of Technology: MiG-23MF 30254 unverified.
+4640 Wroclaw Univ of Technology: I-22 Iryda 30259 matched low (2011 release; lab airframe). MISSING: MiG-29, Su-22M4, Mi-2, TS-11 (2011, check other records).
+4740 MORH Zagreb Peresin MiG-21: 31279 - ministry: displayed only 12 May-25 Jun 2019, now kept by 91st Wing at Pleso awaiting military museum -> DECISION relink/status. Serial '26 112' (ministry) -> tail patch 26112.

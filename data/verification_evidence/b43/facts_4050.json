@@ -1,0 +1,16 @@
+{
+ "28128": {
+  "url": "https://www.drobnepamatky.cz/node/22337",
+  "serial": "49018 (registration OK-DHG)",
+  "variant_site": "Aero Ae-45 (basic version, Walter Minor 4-III engines)",
+  "status": "on_display",
+  "f": "A basic-version Ae-45 built at Aero Vysočany on 25 April 1951 as c/n 49018 and first operated by the aviation research institute VZLÚ as OK-DHG. Struck off the civil register in 1981, it passed from the local aero club at Raná to the village and now stands on pylons in a small park with an information board.",
+  "issues": [
+   "mismatch vs DB: serial — DB has no tail_number/construction_number; site gives OK-DHG / c/n 49018",
+   "serial read only from photo of the on-site information board (drobnepamatky.cz photo, page added 2018)",
+   "DB description speculates it may be a sculpture; photos and board show a genuine production airframe — description should be corrected",
+   "source is the DB-listed website drobnepamatky.cz (volunteer registry of small monuments, not a museum operator); single-object page, photos date from ~2018"
+  ],
+  "confidence": "medium"
+ }
+}

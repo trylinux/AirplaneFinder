@@ -1,0 +1,17 @@
+{
+ "28759": {
+  "url": "https://bansei-tokkou.jp/floorguide/aircraft/",
+  "serial": null,
+  "variant_site": "零式三座水上偵察機 (Type 0 three-seat reconnaissance seaplane; Aichi E13A, sub-variant not stated by museum)",
+  "status": "on_display",
+  "f": "This navy Type 0 reconnaissance floatplane came down off Fukiagehama in June 1945 after running out of fuel, and lay largely buried in sand until it was raised 47 years later. Because the sand shielded it, it survived in comparatively good condition and went on show when the Kaseda peace museum opened in 1993; it was registered as Important Aviation Heritage in 2011.",
+  "issues": [
+   "museum site (first-party, bansei-tokkou.jp) gives no serial; DB serial 41116 / 九飛41116 unconfirmed",
+   "serial conflict (secondary source pacificwrecks.com/aircraft/e13a/4116.html): gives manufacture number 4116 (serial 116) and raising date 15 Oct 1992, vs DB 41116 and 22 Aug 1992 - unresolved",
+   "mismatch vs DB: variant/name - DB model_name 'Zuiun' (and alias 'Zuiun') is wrong; Zuiun is the Aichi E16A, this airframe is E13A 'Jake' / 零式水上偵察機",
+   "DB 'Kyu-Hi' rendering of 九飛 and the ditching circumstances (night recce toward Okinawa, crew survived) not stated on museum site",
+   "walkway over fin (~2021) not mentioned on museum site"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "30573": {
+  "url": "https://parks.seoul.go.kr/story/news/detailView.do?key=2604070028&bIdx=620",
+  "serial": null,
+  "variant_site": "Douglas C-47 transport (variant not stated)",
+  "status": "on_display",
+  "f": "A genuine C-47 transport set up in 2015, with Republic of Korea Air Force cooperation, on the Culture Plaza of Yeouido Park, close to where the Korean Liberation Army advance party landed at Gyeongseong airfield on 18 August 1945. It serves as the Provisional Government memorial space, with the cabin opened to visitors and fitted with window monitors for independence-history exhibits. The park describes it as the same type as the 1945 aircraft, not the actual historic airframe.",
+  "issues": [
+   "mismatch vs DB: replica. Seoul parks pages (first-party, Seoul Metropolitan Government) call it a real C-47 airframe (2018 news bIdx=1111: 'historic actual C-47 fuselage'; 2017 notice bIdx=620: 'same type as' the 1945 aircraft). Drop the replica flag; keep it as a representative airframe, not the historic one",
+   "inconsistent first-party claims: 2018 news bIdx=1013 implies it is the very aircraft and ROKAF's first transport; the 2017 notice says only that it is the same type. Treat it as a representative airframe",
+   "serial not published on any museum or city page; ROKAF serial unknown",
+   "DB description: Seoul city mediahub (first-party, mediahub.seoul.go.kr/archives/1151198) says the 23 Nov 1945 Kim Ku flight landed at Gimpo, not Yeouido; the 18 Aug 1945 flight was the Yeouido landing",
+   "installation date 2015 with ROKAF cooperation per mediahub.seoul.go.kr/archives/1108177 (first-party, Seoul city)",
+   "status: the newest pages are from 2017-2018; no current page confirms display. Site has no aircraft list (single exhibit)"
+  ],
+  "confidence": "medium"
+ }
+}

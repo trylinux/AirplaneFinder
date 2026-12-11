@@ -1,0 +1,19 @@
+{
+  "museum_id": 4522,
+  "aircraft_patches": [
+    {
+      "id": 30988,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "tail_number": "NA-506"
+      },
+      "why": "NCKU news (2017-12-12) gives NA506 as the helicopter's own National Airborne Service Corps number."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
