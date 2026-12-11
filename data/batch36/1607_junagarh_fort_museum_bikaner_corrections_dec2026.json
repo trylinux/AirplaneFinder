@@ -1,0 +1,16 @@
+{
+  "museum_id": 1607,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://junagarh.org"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "junagarh.org resets over https and serves a Namecheap parked-domain page over http/www; no first-party replacement site found. Cleared so the site does not link to it."
+  }
+}

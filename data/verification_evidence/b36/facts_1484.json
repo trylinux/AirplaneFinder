@@ -1,0 +1,17 @@
+{
+ "13528": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "plain curl of https://www.amu.ac.in failed TLS verification (curl error 60); per TLS rule fell back to WebFetch, which returned only a stored copy",
+   "stored copy: AMU homepage and ZHCET college page (first-party, amu.ac.in, the university that runs ZHCET) contain no mention of the MiG-23",
+   "old.amu.ac.in news page (about3.jsp?did=4048) unreachable via WebFetch (robots.txt unreadable, retried once after 60 s)",
+   "serial SM217, variant BN and status not confirmed by any first-party page; DB status kept"
+  ],
+  "confidence": "low"
+ }
+}

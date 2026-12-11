@@ -1,0 +1,17 @@
+{
+ "11953": {
+  "url": "https://tu-144.kai.ru/istoria-legendy",
+  "serial": "CCCP-77107",
+  "variant_site": "Tupolev Tu-144S",
+  "status": "on_display",
+  "f": "Tu-144S CCCP-77107 was built in 1975 at Voronezh factory No. 64 and flown in test programmes by the Tupolev bureau, logging 180 flights and 357 hours during state trials and later testing new carbon brakes and the autopilot system at Domodedovo. After storage at the Gromov Flight Research Institute it made its last flight to Kazan on 29 March 1985 and was handed to the Kazan Aviation Institute as a teaching airframe, sitting by the institute's building 6 until it was moved in sections to building 8 in 2016-2017. It is now the centrepiece of the university's interactive technology museum, which opened on 29 August 2026.",
+  "issues": [
+   "first-party: tu-144.kai.ru is run by KNITU-KAI (the university operating the exhibit)",
+   "mismatch vs DB: description says Kazan-built; museum says built at Voronezh plant No. 64",
+   "mismatch vs DB: description says it stood at the Kazan aircraft plant and moved to campus in 2020; museum says it was at KAI from 1985 (near building 6), moved in parts to building 8 in Oct 2016-Apr 2017, and is now inside the Tu-144 interactive museum opened 29 Aug 2026",
+   "serial: museum page is internally inconsistent on construction number - narrative gives 05-1, the production table on the same page gives 05-2 (and lists 77106 as 05-1); DB construction_number is null while DB description says 05-1; Wikipedia (stored copy) gives no c/n, so unresolved",
+   "DB description cites russianplanes.net rather than the museum; recommend rewriting from first-party source"
+  ],
+  "confidence": "high"
+ }
+}

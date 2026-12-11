@@ -1,0 +1,456 @@
+{
+ "source_date": "2026-12-10",
+ "note": "Batch 32 presence confidence; rules in scripts/build_presence_backfill.py.",
+ "rows": [
+  {
+   "id": 10861,
+   "aircraft_id": 10849,
+   "museum_id": 993,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://aerocascavelexecutivo.com.br/museu/",
+   "why": "b36: Museum's own page names this airframe."
+  },
+  {
+   "id": 11166,
+   "aircraft_id": 11154,
+   "museum_id": 860,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11167,
+   "aircraft_id": 11155,
+   "museum_id": 865,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11168,
+   "aircraft_id": 11156,
+   "museum_id": 862,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11286,
+   "aircraft_id": 11274,
+   "museum_id": 867,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://carrocao.com/historia/linha-do-tempo/",
+   "why": "b36: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 11349,
+   "aircraft_id": 11337,
+   "museum_id": 1073,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11465,
+   "aircraft_id": 11453,
+   "museum_id": 1070,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11557,
+   "aircraft_id": 11545,
+   "museum_id": 1034,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 11965,
+   "aircraft_id": 11953,
+   "museum_id": 1348,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://tu-144.kai.ru/istoria-legendy",
+   "why": "b36: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 12002,
+   "aircraft_id": 11990,
+   "museum_id": 1363,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 12120,
+   "aircraft_id": 12108,
+   "museum_id": 1343,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 12338,
+   "aircraft_id": 12326,
+   "museum_id": 1339,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 12400,
+   "aircraft_id": 12388,
+   "museum_id": 1362,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.polarmuseum.ru/exhibition-events/expositions/4-istori-ya-issledovani-ya-i-osvoeni-ya-severnogo-morskogo-puti",
+   "why": "b36: Museum's own page names this airframe."
+  },
+  {
+   "id": 12401,
+   "aircraft_id": 12389,
+   "museum_id": 1365,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13350,
+   "aircraft_id": 13338,
+   "museum_id": 1315,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13540,
+   "aircraft_id": 13528,
+   "museum_id": 1484,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13548,
+   "aircraft_id": 13536,
+   "museum_id": 1490,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13551,
+   "aircraft_id": 13539,
+   "museum_id": 1493,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13561,
+   "aircraft_id": 13549,
+   "museum_id": 1504,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://barnesschool.in/about-us/history",
+   "why": "b36: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 13570,
+   "aircraft_id": 13558,
+   "museum_id": 1513,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13581,
+   "aircraft_id": 13569,
+   "museum_id": 1521,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13593,
+   "aircraft_id": 13581,
+   "museum_id": 1531,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13616,
+   "aircraft_id": 13604,
+   "museum_id": 1549,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13645,
+   "aircraft_id": 13633,
+   "museum_id": 1564,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://heritagetransportmuseum.org/collection/aviation",
+   "why": "b36: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 13685,
+   "aircraft_id": 13673,
+   "museum_id": 1570,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13697,
+   "aircraft_id": 13685,
+   "museum_id": 1578,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13773,
+   "aircraft_id": 13761,
+   "museum_id": 1598,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13785,
+   "aircraft_id": 13773,
+   "museum_id": 1607,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13796,
+   "aircraft_id": 13784,
+   "museum_id": 1617,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13801,
+   "aircraft_id": 13789,
+   "museum_id": 1622,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13806,
+   "aircraft_id": 13794,
+   "museum_id": 1627,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://icse.loyolaschooltrivandrum.com/Files/ENews/2023FEB-LENS%20FEB-MAR%202023_compressed.pdf",
+   "why": "b36: Museum's own page names this airframe."
+  },
+  {
+   "id": 13818,
+   "aircraft_id": 13806,
+   "museum_id": 1638,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13825,
+   "aircraft_id": 13813,
+   "museum_id": 1640,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13838,
+   "aircraft_id": 13826,
+   "museum_id": 1646,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13870,
+   "aircraft_id": 13858,
+   "museum_id": 1657,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.niccoparks.com/shows-attractions/",
+   "why": "b36: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 13906,
+   "aircraft_id": 13894,
+   "museum_id": 1682,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13907,
+   "aircraft_id": 13895,
+   "museum_id": 1683,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13912,
+   "aircraft_id": 13900,
+   "museum_id": 1686,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13914,
+   "aircraft_id": 13902,
+   "museum_id": 1673,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13919,
+   "aircraft_id": 13907,
+   "museum_id": 1693,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13945,
+   "aircraft_id": 13933,
+   "museum_id": 1706,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13948,
+   "aircraft_id": 13936,
+   "museum_id": 1708,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13959,
+   "aircraft_id": 13947,
+   "museum_id": 1716,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13961,
+   "aircraft_id": 13949,
+   "museum_id": 1718,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b36: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 13973,
+   "aircraft_id": 13961,
+   "museum_id": 1730,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://tnpmcbe.in/aircraft.html",
+   "why": "b36: Museum's page lists the type; airframe not identified."
+  }
+ ]
+}

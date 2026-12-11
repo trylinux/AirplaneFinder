@@ -1,0 +1,15 @@
+{
+ "13536": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "afmc.nic.in (first-party, the college's own site) fails TLS certificate verification with curl; WebFetch of the homepage returned only a stored copy with no aircraft content, and WebFetch of /gallery failed (robots.txt unreachable)",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

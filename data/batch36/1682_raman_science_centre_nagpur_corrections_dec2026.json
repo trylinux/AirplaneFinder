@@ -1,0 +1,16 @@
+{
+  "museum_id": 1682,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://ramansciencecentre.gov.in"
+    },
+    "set": {
+      "website": "https://rscnagpur.gov.in/"
+    },
+    "why": "ramansciencecentre.gov.in does not resolve; the operator NCSM lists rscnagpur.gov.in as the Raman Science Centre's official site."
+  }
+}

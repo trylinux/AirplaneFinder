@@ -1,0 +1,16 @@
+{
+ "11274": {
+  "url": "https://carrocao.com/historia/linha-do-tempo/",
+  "serial": "PT-KYX",
+  "variant_site": "Douglas DC-3 (museum site); C-47A-30-DK c/n 13821/25266 per the projetodc3.blogspot.com survey linked from the museum's 'nosso DC-3' link",
+  "status": "on_display",
+  "f": "This ex-airline Dakota was taken apart in Roraima and hauled to Tatuí, where the camp posed it in the woods as the forced-landing aircraft of a fictional paleontology expedition. It sits along the educational trail that runs from the forest to the fossil dig and T. rex skeleton, and the operator still counts it among its most popular attractions.",
+  "issues": [
+   "first-party: carrocao.com timeline page (park operator) confirms the DC-3 is still an attraction on the trail; no serial or variant given there",
+   "serial PT-KYX, c/n 13821/25266, 43-30670 and FAB 2035 taken from secondary source projetodc3.blogspot.com/2010/02/dc-3-pt-kyx.html (third-party DC-3 survey that the museum site links as 'nosso DC-3'); matches DB",
+   "mismatch vs DB: variant - DB says C-47B (description 'C-47B-30-DK'); secondary source gives C-47A-30-DK, and dual c/n 13821/25266 falls in the Oklahoma City C-47A-DK range (C-47B-DK numbering starts higher), so variant should likely be A",
+   "secondary source dates the sale from RICO to the camp to 14/02/1989 and says the aircraft rests on two petrified tree trunks"
+  ],
+  "confidence": "medium"
+ }
+}

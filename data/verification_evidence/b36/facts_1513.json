@@ -1,0 +1,17 @@
+{
+  "13558": {
+    "url": null,
+    "serial": null,
+    "variant_site": null,
+    "status": "on_display",
+    "f": null,
+    "issues": [
+      "unverified: not listed (site has no complete list)",
+      "first-party site is the school's own (bishopcottonshimla.com); it is a school site with no aircraft or collection page; home, heritage, campus, awards-recognition, outreach and news-and-events pages fetched with plain curl contain no mention of the Gnat, serial IE1221 or S K Mehra (War Memorial is described only as honouring Old Cottonians killed in WWII)",
+      "www.bishopcottonshimla.com fails TLS verification under curl; bare bishopcottonshimla.com served fine and was used; old.bishopcottonshimla.com unreachable",
+      "serial IE1221, variant F.1 and 23 Sqn markings not confirmable from first-party sources; no secondary source consulted",
+      "DB variant 'F.1' with alias 'Ajeet' is internally inconsistent (HAL Gnat F.1 vs HAL Ajeet are distinct types) -- worth checking against Warbirds of India"
+    ],
+    "confidence": "low"
+  }
+}
