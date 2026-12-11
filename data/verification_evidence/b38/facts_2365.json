@@ -1,0 +1,16 @@
+{
+ "19183": {
+  "url": "https://www.ardeche-detente.com/hebergements-insolites-famille-cabane-yourte-ardeche",
+  "serial": null,
+  "variant_site": "Cessna 170",
+  "status": "on_display",
+  "f": "A small Cessna, described by the operator as a 1960s machine, now serves as a holiday sleeping pod at the Natura Lodge glamping site in Barjac, with a single 100 cm bed inside the cabin. It is rented as a pair with a mock control tower next to it, whose rooms carry the Little Prince theme and a star-gazing double bed upstairs.",
+  "issues": [
+   "mismatch vs DB: variant - museum's own site (natura-lodge.com redirects to first-party ardeche-detente.com) calls it a Cessna 170, DB has Cessna 172 Skyhawk; site's '1960s' dating fits a 172 better than a 170 (170 production ended 1956), so type is ambiguous and needs a photo check (tail fin shape / tailwheel vs nosewheel)",
+   "DB description error: site puts the Petit Prince decor in the control tower, not the aircraft interior; site does not mention retained instrument panel/yokes or de-engining; 'two-berth' vs site's single 100 cm bed",
+   "no registration published on site",
+   "status: in use as accommodation (non-museum display)"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "18517": {
+  "url": "https://www.camping-hautvillage.fr/locations-insolites/helicoptere-siko-4-places.html",
+  "serial": null,
+  "variant_site": "Sikorsky H34 (no variant given)",
+  "status": "on_display",
+  "f": "A retired Sikorsky H-34 converted into a four-berth rental lodging at the campsite, with two single beds inside the cabin and a cockpit guests can enter. The campsite says it served from 1962 to 1971 under the nickname 'Pirate' and later sat in a museum in Grenoble before being sold to the site.",
+  "issues": [
+   "first-party: campsite's own accommodation page (camping-hautvillage.fr); plain curl returned 403, read via WebFetch",
+   "mismatch vs DB: serial - site shows no tail/serial; DB tail 177 unconfirmed",
+   "mismatch vs DB: variant - site says only 'H34'; DB variant A (US Army/USAF designation) and 'ex-French naval HSS-1' not confirmed",
+   "mismatch vs DB: history - site gives Grenoble museum provenance and 1962-71 service; DB says bought 2023 (ARDHAN), site gives no purchase year",
+   "possible duplicate/ambiguity: site also lists 'Maison Hélico' (13 places, opened 2019) with an unidentified helicopter in the living room; not known whether DB record refers to the SIKO unit or that one",
+   "campsite accommodation, not a museum: airframe is a converted lodging"
+  ],
+  "confidence": "medium"
+ }
+}

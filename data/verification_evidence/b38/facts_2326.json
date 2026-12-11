@@ -1,0 +1,16 @@
+{
+ "19018": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum's own site (museedelagrandeguerre.com, first-party, readable with curl) has no aircraft page; its 'Marne 1918' gallery text only mentions 'l'avion' generically, with no type or serial",
+   "serial S5295 not confirmed first-party; secondary aviationmuseum.eu Meaux page lists SPAD XIII C1 S5295, but aviationmuseum.eu also lists S.5295 at Musee de l'Air et de l'Espace, Le Bourget, and airhistory.net photos (2002, 2005; stored copy) show S5295 (c/n 15295) at Le Bourget - likely a loan from MAE to Meaux, or a duplicate/misattribution vs the Le Bourget record; check DB for a Le Bourget S5295 record",
+   "construction_number null in DB; secondary (airhistory.net, stored copy) gives c/n 15295",
+   "loan not noted in DB description"
+  ],
+  "confidence": "low"
+ }
+}

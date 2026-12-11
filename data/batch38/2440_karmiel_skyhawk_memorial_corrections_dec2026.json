@@ -1,0 +1,19 @@
+{
+  "museum_id": 2440,
+  "aircraft_patches": [
+    {
+      "id": 19534,
+      "expect": [
+        "A-4",
+        "211"
+      ],
+      "set": {
+        "aircraft_name": "Liav Pilgud memorial Skyhawk"
+      },
+      "why": "izkor.gov.il (Ministry of Defense memorial register) lists the Karmiel A-4 monument as the memorial to Liav Pilgud; Gil Blau's izkor page lists no memorial site."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

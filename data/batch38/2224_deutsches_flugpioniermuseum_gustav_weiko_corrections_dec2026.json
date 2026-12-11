@@ -1,0 +1,19 @@
+{
+  "museum_id": 2224,
+  "aircraft_patches": [
+    {
+      "id": 16989,
+      "expect": [
+        "No. 21",
+        null
+      ],
+      "set": {
+        "variant": "21B"
+      },
+      "why": "The museum's Museumsbereiche page names the hanging replica 'NR. 21b'; FFGW's pages call it 'Nr. 21B'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
