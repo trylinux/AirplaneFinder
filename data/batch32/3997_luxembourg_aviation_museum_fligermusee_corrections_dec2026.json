@@ -1,0 +1,30 @@
+{
+  "museum_id": 3997,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29648,
+      "expect": [
+        "L25",
+        "LX-MAF"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's news posts say it closed to the public on 30 September 2026 for renovation, planning to reopen in 2027."
+    },
+    {
+      "aircraft_id": 29649,
+      "expect": [
+        "140",
+        "LX-DIS"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's news posts say it closed to the public on 30 September 2026 for renovation, planning to reopen in 2027."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

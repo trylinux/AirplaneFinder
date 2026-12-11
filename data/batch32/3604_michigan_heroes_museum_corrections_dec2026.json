@@ -1,0 +1,16 @@
+{
+  "museum_id": 3604,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://michiganheroesmuseum.org"
+    },
+    "set": {
+      "website": "https://www.miheroes.org/"
+    },
+    "why": "michiganheroesmuseum.org now redirects to a parked domain; the museum's current site is miheroes.org."
+  }
+}

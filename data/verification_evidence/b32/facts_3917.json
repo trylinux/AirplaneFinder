@@ -1,0 +1,28 @@
+{
+ "28142": {
+  "url": "https://soviet-airforce.com/hu/mi-24-festese/",
+  "serial": "403",
+  "variant_site": "Mi-24D",
+  "status": "on_display",
+  "f": "This Mi-24D attack helicopter has been part of the Berekfürdő exhibition since 2013 and was Hungary's first privately owned Mi-24 to be fully restored. The museum's volunteers repaired its fabric-covered stabilizers and repainted it with researched Russian-language stencils, applying side number 403.",
+  "issues": [
+   "mismatch vs DB: serial - museum identifies the helicopter by side number 403 (restoration page title); DB tail_number is null",
+   "DB description says 'first export Mi-24 built'; the museum's own pages make no such claim - they call it Hungary's first privately owned, fully restored Mi-24 (likely misreading); recommend replacing description",
+   "first-party: soviet-airforce.com (museum's own site; homepage https://soviet-airforce.com/hu/a-kiallitasrol/)"
+  ],
+  "confidence": "high"
+ },
+ "28143": {
+  "url": "https://soviet-airforce.com/hu/mig-21-festese-2/",
+  "serial": "9603",
+  "variant_site": "MiG-21MF",
+  "status": "on_display",
+  "f": "Ex-Hungarian MiG-21MF '9603' served at Pápa from 1974 to 1979, then at Kecskemét, before returning to Pápa. It reached the museum in April 2021 and was restored by the volunteer team between 2021 and mid-2024 to its original factory natural-metal lacquered finish, including the KM-1M ejection seat.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives the tactical/side number 9603 on its homepage, English collection page, Russian page and restoration page; DB tail_number is null and DB description wrongly says no tactical number has been published",
+   "English collection page has a typo restoration end year '2124'; Hungarian restoration page and Russian page give 2021-2024",
+   "first-party: soviet-airforce.com (museum's own site)"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "25230": {
+  "url": "https://www.starhop.com/exhibits",
+  "serial": null,
+  "variant_site": "Vought XF8U-2 (Crusader) test jet",
+  "status": "on_display",
+  "f": "A decommissioned XF8U-2 development jet, the prototype step between the original Crusader and the F8U-2/F-8C, exhibited inside the Discovery Center's aircraft and spacecraft gallery; staff had to manoeuvre the full-size airframe through the building's doors to install it.",
+  "issues": [
+   "mismatch vs DB: variant (museum calls it an XF8U-2 test jet; DB has F-8A)",
+   "serial not published by museum (BuNo 140448 unconfirmed by first-party source)",
+   "museum site lists only exhibit highlights, no complete aircraft list",
+   "possible duplicate: DB 25231 carries the same BuNo 140448"
+  ],
+  "confidence": "medium"
+ },
+ "25231": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Vought XF8U-2 (Crusader) test jet",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "possible duplicate: same BuNo 140448 as DB 25230; museum shows only one XF8U-2, matched to 25230",
+   "unverified: not listed (site has no complete list)",
+   "mismatch vs DB: variant (YF-8C vs museum's XF8U-2)",
+   "DB description says displayed outdoors, but the museum's exhibits page implies the jet is indoors"
+  ],
+  "confidence": "low"
+ }
+}

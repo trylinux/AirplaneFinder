@@ -1,0 +1,29 @@
+{
+ "27484": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Ariane 5 not mentioned anywhere on eurospacecenter.be pages checked (home, about, FAQ, practical info, accessibility, schools, blog, brochures)",
+   "secondary (Wikipedia gallery, Flickr) shows an Ariane 5 replica at the centre but calls it a scale model; DB description says full-size -- size unconfirmed",
+   "Flickr also shows an Ariane 5 Vulcain 2 engine/booster display item -- could be a separate object"
+  ],
+  "confidence": "low"
+ },
+ "27485": {
+  "url": "https://www.eurospacecenter.be/en/accessibilite",
+  "serial": null,
+  "variant_site": "Europa 4 (as written by museum)",
+  "status": "on_display",
+  "f": "A Europa launcher stands outside the centre as part of its façade, alongside a spacecraft mock-up, and is visible from the motorway.",
+  "issues": [
+   "mismatch vs DB: variant -- museum's own accessibility page (FR and EN) calls the façade rocket 'Europa 4'; no Europa 4 ever existed (Europa III was the last design), so likely a museum typo; DB aliases/description say Europa 2, consistent with Flickr captions (secondary)",
+   "DB variant field is just 'Europa' -- set to 2 if Europa 2 confirmed",
+   "replica noted in DB description (mock-up); museum page does not state flight article vs mock-up"
+  ],
+  "confidence": "medium"
+ }
+}

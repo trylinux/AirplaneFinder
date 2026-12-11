@@ -1,0 +1,30 @@
+{
+ "26671": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party: scott.af.mil (base's own site); airpark page read via WebFetch stored copy, lists only featured airpark aircraft (C-9, C-130, C-140, C-141, KC-135)",
+   "plain curl returned 403",
+   "serial 52-10858 not confirmed by museum; DB relies on secondary sources (NMUSAF loan register, OpenStreetMap)"
+  ],
+  "confidence": "low"
+ },
+ "26670": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party: scott.af.mil (base's own site); airpark page read via WebFetch stored copy, lists only featured airpark aircraft (C-9, C-130, C-140, C-141, KC-135)",
+   "plain curl returned 403",
+   "serial 60-3495 not confirmed by museum; DB relies on OpenStreetMap"
+  ],
+  "confidence": "low"
+ }
+}

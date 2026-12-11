@@ -1,0 +1,30 @@
+{
+  "museum_id": 3440,
+  "aircraft_patches": [
+    {
+      "id": 25790,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The park's visitor-centre history page calls its 1903 Flyer a replica, commissioned by Harry Combs and given to the park for the 2003 centennial."
+    },
+    {
+      "id": 25791,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The National Park Service says the visitor centre and Centennial pavilion hold reproductions of the 1902 glider and the 1903 Flyer."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

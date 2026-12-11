@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for JAXA Sagamihara Campus -- Space Science Exploration Field Center (museum id 4463), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 4463,
+  "source_slug": "museum-4463",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 29097,
+      "expect": [
+        "M-V",
+        null
+      ],
+      "url": "https://www.isas.jaxa.jp/en/outreach/visit/",
+      "description": "An M-V launcher displayed outdoors on the campus beside the M-3SII, with explanation panels. The Japanese visit page calls it a 実機模型, i.e. a full-scale model built to the real vehicle rather than a simple replica shell."
+    },
+    {
+      "id": 29098,
+      "expect": [
+        "M-3S",
+        null
+      ],
+      "url": "https://www.isas.jaxa.jp/en/outreach/visit/",
+      "description": "A full-size replica of the M-3SII solid-fuel launcher stands outdoors on the Sagamihara campus next to the M-V, accompanied by explanatory panels. Visitors can view it while walking the campus grounds."
+    }
+  ]
+}

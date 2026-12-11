@@ -1,0 +1,26 @@
+{
+ "29429": {
+  "url": "https://www.mhi.com/jp/company/overview/museum/nagoya",
+  "serial": null,
+  "variant_site": "Mitsubishi Type 0 carrier fighter (A6M, 'Zero'); no model/variant given",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB website URL returns 404; used the current first-party MHI page (Mitsubishi Heavy Industries, the operator)",
+   "museum page confirms a restored Zero on display but gives no serial or sub-type; DB serial 4708 and A6M5a (Type 52a) not verifiable on first-party page"
+  ],
+  "confidence": "medium"
+ },
+ "29430": {
+  "url": "https://www.mhi.com/jp/company/overview/museum/nagoya",
+  "serial": null,
+  "variant_site": "Mitsubishi Shusui rocket-powered interceptor (J8M); no variant given",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB website URL returns 404; used the current first-party MHI page (Mitsubishi Heavy Industries, the operator)",
+   "museum page confirms a restored Shusui on display but gives no serial or variant; J8M1 not verifiable on first-party page"
+  ],
+  "confidence": "medium"
+ }
+}

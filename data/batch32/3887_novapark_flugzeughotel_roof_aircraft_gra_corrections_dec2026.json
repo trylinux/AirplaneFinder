@@ -1,0 +1,19 @@
+{
+  "museum_id": 3887,
+  "aircraft_patches": [
+    {
+      "id": 27428,
+      "expect": [
+        "727",
+        null
+      ],
+      "set": {
+        "variant": "200"
+      },
+      "why": "The hotel's history and restaurant pages call its rooftop airliner a Boeing 727-200."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

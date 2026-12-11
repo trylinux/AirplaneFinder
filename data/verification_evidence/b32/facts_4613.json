@@ -1,0 +1,25 @@
+{
+ "30095": {
+  "url": "https://muzeumsp.pl/eksponaty/samolot-pasazerski-jak-40-nr-047/",
+  "serial": "047",
+  "variant_site": "Jak-40 (VIP salon configuration)",
+  "status": "on_display",
+  "f": "Side number 047 is a VIP-configured Jak-40 with a forward lounge and 14 rear seats, formerly flown by the 36th Special Air Transport Regiment for top state officials. It was handed to the museum by the 1st Transport Aviation Base in Warsaw and carries inventory signature MSP/S/45.",
+  "issues": [
+   "first-party: muzeumsp.pl (Muzeum Sil Powietrznych, parent museum operating the Koszalin branch)"
+  ],
+  "confidence": "high"
+ },
+ "30096": {
+  "url": "https://muzeumsp.pl/eksponaty/samolot-szkolno-treningowy-ts-11-iskra/",
+  "serial": "1226",
+  "variant_site": "TS-11 Iskra",
+  "status": "on_display",
+  "f": "This Iskra wears side number 1226 and is painted in the colours of the 44th Naval Aviation Base at Siemirowice.",
+  "issues": [
+   "mismatch vs DB: serial (museum gives side number 1226; DB tail_number null and description says no tactical number published)",
+   "first-party: muzeumsp.pl (Muzeum Sil Powietrznych, parent museum operating the Koszalin branch)"
+  ],
+  "confidence": "high"
+ }
+}

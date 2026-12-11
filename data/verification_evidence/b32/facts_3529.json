@@ -1,0 +1,28 @@
+{
+ "26189": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party sources checked: collegedaletn.gov (city, owner) and collegedaleparksandrec.com/parks/ (city parks dept, via WebFetch; plain curl hit a captcha) - park described only as having 'military installations', no aircraft named",
+   "serial 67-15642 / c/n 20306 and AH-1F variant not confirmable from first-party pages"
+  ],
+  "confidence": "low"
+ },
+ "26190": {
+  "url": "https://www.collegedaletn.gov/government/board_of_commissioners/commissioner_phil_garver.php",
+  "serial": null,
+  "variant_site": "A-4 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party (city of Collegedale, commissioner bio) only says an A-4 was to be added to Veterans Memorial Park soon; no serial, variant or confirmation it is on display",
+   "BuNo 159795 / c/n 14494 and TA-4J variant not confirmable from first-party pages"
+  ],
+  "confidence": "low"
+ }
+}

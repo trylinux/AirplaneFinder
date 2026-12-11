@@ -1,0 +1,28 @@
+{
+ "24740": {
+  "url": "https://legion201.org/walk-of-memories/",
+  "serial": "52-9574",
+  "variant_site": "T-33 trainer (variant not stated by post; T-33A per secondary)",
+  "status": "on_display",
+  "f": "Air Force T-33 jet trainer shown as one of the four pieces of military hardware in the post's Walk of Memories outdoor exhibit, alongside an M60 tank, a Huey and a Navy twin 40mm gun.",
+  "issues": [
+   "DB website alpharettapost201.org unreachable (proxy 502/DNS failure, WebFetch robots unreachable); verified on the post's own current site legion201.org (first-party, same operator)",
+   "serial not given by post; 52-9574 (T-33A-1-LO, NMUSAF loan) settled via secondary livinghistoryregistry.com item 3414"
+  ],
+  "confidence": "medium"
+ },
+ "24739": {
+  "url": "https://legion201.org/walk-of-memories/",
+  "serial": "66-16923",
+  "variant_site": "UH-1 Huey (variant not stated by post; secondary lists UH-1D, built as UH-1D-BF, c/n 9117)",
+  "status": "on_display",
+  "f": "Army UH-1 Huey that flew in Vietnam during the 1968 Tet Offensive; its pilot on that mission received the Medal of Honor, and a plaque beside the helicopter at the Walk of Memories recounts the action.",
+  "issues": [
+   "DB website alpharettapost201.org unreachable; verified on post's own site legion201.org (first-party, same operator)",
+   "serial not given by post; 66-16923 / c/n 9117 settled via secondary livinghistoryregistry.com item 6890 (cites TACOM ADPO list 2024-09)",
+   "possible variant mismatch vs DB: secondary lists UH-1D (built UH-1D-BF), DB has UH-1H \u2014 may be a D-to-H conversion; unresolved",
+   "aircraft_name 'Piranha One-One' not confirmed by post's site"
+  ],
+  "confidence": "medium"
+ }
+}
