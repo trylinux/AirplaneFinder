@@ -1,0 +1,28 @@
+{
+ "32690": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); website aviamuseum.com.ua is the State Aviation Museum (Zhuliany), run by the same operator (State University 'Kyiv Aviation Institute') - first-party operator site, but it publishes only the State Aviation Museum's own collection and nothing on campus exhibits of this KAI history museum",
+   "operator site's An-26 page (https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/143-an-26) is the State Aviation Museum's ex-Ukrainian Interior Ministry An-26 at Medova 1, not a campus airframe; not matched",
+   "no serial in DB or on site; check this record is not a duplicate of the State Aviation Museum An-26 record"
+  ],
+  "confidence": "low"
+ },
+ "32691": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); website aviamuseum.com.ua is the State Aviation Museum (Zhuliany), run by the same operator (State University 'Kyiv Aviation Institute') - first-party operator site, but it publishes only the State Aviation Museum's own collection and nothing on campus exhibits of this KAI history museum",
+   "replica not noted: DB description calls it a replica of the 1916 Anatra Anasal but is_replica=false",
+   "operator site's Anatra-Anasal page (https://aviamuseum.com.ua/ua/exposition/exposition/istoricheskaya-kollektsiya/314-anatra-anasal) describes the State Aviation Museum's full-size mock-up built at the Odesa aircraft repair plant; DB says this campus replica is a separate object, so not matched; possible duplicate if that claim (sourced from OpenStreetMap) is wrong"
+  ],
+  "confidence": "low"
+ }
+}

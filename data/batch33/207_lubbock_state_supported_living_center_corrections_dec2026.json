@@ -1,0 +1,16 @@
+{
+  "museum_id": 207,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.hhs.texas.gov/services/disability/state-supported-living-centers/lubbock-state-supported-living-center"
+    },
+    "set": {
+      "website": "https://www.hhs.texas.gov/services/disability/intellectual-or-developmental-disabilities-idd-long-term-care/state-supported-living-centers-sslcs/lubbock-state-supported-living-center"
+    },
+    "why": "The listed Texas HHS page returns 404; this is HHS's current page for the Lubbock State Supported Living Center."
+  }
+}

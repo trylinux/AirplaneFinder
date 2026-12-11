@@ -1,0 +1,19 @@
+{
+  "museum_id": 95,
+  "aircraft_patches": [
+    {
+      "id": 3216,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "variant": "M"
+      },
+      "why": "The museum's own vehicle page and tour book name this Huey a UH-1M gunship."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

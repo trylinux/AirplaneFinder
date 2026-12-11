@@ -1,0 +1,16 @@
+{
+  "museum_id": 4775,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://warmuseum.gr/en/rethymno-war-museum-branch-en/"
+    },
+    "set": {
+      "website": "https://warmuseum.gr/en/the-museums/war-museum-branch-rethymnon/"
+    },
+    "why": "The listed branch URL returns 404; this is the Hellenic War Museum's current page for the Rethymnon branch."
+  }
+}

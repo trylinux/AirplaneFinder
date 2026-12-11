@@ -1,0 +1,16 @@
+{
+  "6665": {
+    "url": "https://stage1.harryreidairport.com/Museum",
+    "serial": null,
+    "variant_site": "Cessna 172 (1958)",
+    "status": "on_display",
+    "f": "This 1958 Cessna 172 stayed aloft for 64 days, 22 hours and 19 minutes in 1959, flown by Robert Timm and John Cook in a flight backed by the Hacienda Hotel as a Damon Runyon Cancer Fund benefit. It now hangs above the north end of Terminal 1 baggage claim at Harry Reid International Airport.",
+    "issues": [
+      "stored copy",
+      "first-party: Harry Reid International Airport (Clark County Dept. of Aviation, museum operator); listed DB URL www.harryreidairport.com/Museum returns 404 via curl and client_error via WebFetch, read via stage1.harryreidairport.com/Museum stored copy",
+      "museum page gives no registration/serial; N9172B and c/n 172-36772 not confirmed",
+      "museum page gives no variant beyond Cessna 172"
+    ],
+    "confidence": "medium"
+  }
+}

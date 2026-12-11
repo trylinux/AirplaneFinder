@@ -1,0 +1,16 @@
+{
+  "museum_id": 154,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.hobbsnm.org/"
+    },
+    "set": {
+      "website": "https://www.hobbsnm.gov/"
+    },
+    "why": "The listed hobbsnm.org address now redirects to the City of Hobbs site at hobbsnm.gov."
+  }
+}

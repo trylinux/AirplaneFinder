@@ -1,0 +1,16 @@
+{
+ "7364": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party domain cnatra.navy.mil/tw4/nascc.asp (Training Air Wing Four, the tenant wing named in the DB website) read via curl: base info only, no aircraft or static display list",
+   "operator site cnrse.cnic.navy.mil (Navy Region Southeast, which runs the installation) blocks curl (403); WebFetch of its NAS Corpus Christi History and Operations pages returned stored copy text that mentions no static aircraft",
+   "BuNo 158087 and variant (A-4 variant null in DB) not confirmed by any first-party source"
+  ],
+  "confidence": "low"
+ }
+}
