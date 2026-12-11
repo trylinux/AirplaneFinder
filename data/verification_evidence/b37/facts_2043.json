@@ -1,0 +1,14 @@
+{
+ "15137": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (www.holmbushpaintball.co.uk: curl CONNECT 502 x2 incl. retry after 60 s; WebFetch ROBOTS_UNREACHABLE x2; bare domain does not resolve over http)",
+   "DB-internal inconsistency (not verified against site): variant HC.1 is the RAF designation, but description says ex-Chilean Air Force SA.330L; tail H255 is consistent with a Chilean serial, so variant likely should be SA.330L"
+  ],
+  "confidence": "low"
+ }
+}

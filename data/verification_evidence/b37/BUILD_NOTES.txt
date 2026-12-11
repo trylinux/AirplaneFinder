@@ -1,0 +1,46 @@
+1792 Universite de Kinshasa: F-86 14134 unverified (university site silent).
+1787 Emirates National Auto Museum: L-1011 14120 unverified - https cert expired; WebFetch robots fail. Plain-http page exists (unused) -> plain-http rule question. RETRY.
+1760 PAAET Kuwait: Lightning F.53K 14014 unverified (site silent).
+1845 Halesworth Airfield Museum: C-54B cockpit 14995 unverified (site silent).
+1744 UPES Dehradun: MiG-23BN 13977 unverified (site silent).
+1851 Hangar 11 Collection: Spitfire PT879 15000 unverified - TLS handshake failure. RETRY.
+1850 Vulcan Restoration Trust: Vulcan B.2 XL426 16419 matched high. FORCEDESC (old: 'taxiable' - taxy runs stopped 2005; now ground-running).
+1818 IWM North: AV-8A 15178 matched medium (Main Exhibition Space page). BuNo 159233 secondary stored copy - flag only.
+1849 Boxted Airfield Museum: B-26C rear fuselage 14426 matched high. Decision aircraft_name 'Mr Shorty'. ALLOW 1849 sites.google.com (museum-run).
+1734 Doon School: Ajeet 13965 IE1241 unverified (403; stored copies). Flag: IE prefix suggests Gnat F.1 not Ajeet.
+1813 NMRN Portsmouth: Sea Harrier FA.2 ZD611 15385 unverified (no list on sites).
+1822 Bottisham Airfield Museum: Tiger Moth 14396 unverified - site unreachable. RETRY.
+1733 Bishop's School Pune: MiG-21 13964 unverified - domain doesn't resolve. RETRY / website likely dead (no replacement found).
+1870 RAF Sculthorpe Heritage Centre: F-5 15704 matched medium (gate-guard page: centre 'will be' new home; fundraising to move/restore; centre closed 2026). Status -> under_restoration per facts. Description replica/removed 1 Apr 2026 claims unsupported. Missing: B-29 44-62141 wreckage, RB-66 54-0433 parts (partials).
+1869 Sim2do Mildenhall: Lynx AH.7 XZ195 16060 matched high. Drop Super Lynx aliases.
+1751 VNIT Nagpur: MiG-23BN 13988 unverified - TLS fail; stored copy. RETRY.
+1874 Kelvingrove: Spitfire F.21 LA198 15203 matched high. FORCEDESC (old: RAF Museum loan - museum record: gifted to Glasgow 1996, own number T.1999.14).
+1912 Fort Perch Rock: Hunter FGA.9 nose XE584 14954 unverified (site names exhibitions only).
+1880 Crumlin Road Gaol: Wessex HC.2 XR529 14680 matched high.
+1882 Oaty and Joey's Playbarn Guernsey: Trislander G-JOEY 15647 matched high. FORCEDESC (old: visitors can board; site: suspended from playbarn).
+1929 Metheringham Airfield Visitor Centre: Dakota KG651 15333 matched high. Missing: Lancaster replica front section 'Leon's Lancaster' (2026).
+1957 Vulcan XM655 Wellesbourne: 16480 matched high. Add alias N655AV; FORCEDESC (old 'taxied at open days'; fast taxi stopped after 2022).
+1945 RR Heritage Trust Derby: Canberra cockpit 15959 matched medium (exhibit list; 'currently closed'; WH960 unconfirmed). ALLOW 1945 rolls-royce.com.
+1876 RAF Lossiemouth gate guardian: Tornado GR.4 ZA463 15240 matched medium (RAF station news 2023; text ZA463 vs caption ZA465 - flag). Composite w/ ZA554 fin per secondary - flag.
+1735 Lawrence School Sanawar: Gnat F.1 E311 13966 unverified (site silent). Flag: Wikipedia list (stored copy) says Ajeet; E311 odd format.
+1994 Shoreham Aircraft Museum: Ju 88 A-1 cockpit 16001 matched high. FORCEDESC (old: crash-site recovery / last reported 2014; museum: acquired 2008 part-restored, updates to 2025).
+1896 Hack Green Bunker: Jet Provost T.4 XS179 14994 unverified (site silent).
+1995 Royal Engineers Museum: Harrier GR.3 15958 matched medium (homepage + 2018 guide 'a Harrier'; XZ964 secondary). Flag: secondary lists Sioux AH.1 XT133 - check.
+2044 Blackberry Wood Campsite: Wessex 14341 matched medium ('The Holicopter' glamping unit; XS886 unconfirmed). Flag city Streat/Hassocks vs Ditchling.
+2004 Amberley Museum: Taylorcraft Plus D G-AHWJ 14230 unverified (200-URL sitemap, no aircraft at all) -> possible bad seed, HOLD.
+2050 MAPS Rochester: Hurricane IIb BH238 15328 matched high. Drop aliases CC&F Hurricane, Hurricat. Missing kept: Scion II G-AEZF, Hurricane Z5053 (under restoration); 19 past projects dropped (elsewhere).
+2051 Battle of Britain Bunker: Spitfire 14276 matched medium (outdoor, by scramble hut). Hanging Spitfire+Hurricane in visitor centre - type of object unknown -> NOMISS.
+2009 Battersea Park Children's Zoo: Lynx 14275 matched medium ('life-sized helicopter'; XZ727 secondary stored copy).
+DBI_ADD: di(14276,{"is_replica":True},"Own description: a full-size replica Spitfire gate guardian.")
+2043 Holmbush Paintball: Puma 15137 unverified - site unreachable. RETRY. Flag variant HC.1 vs ex-Chilean SA.330L (own description).
+2132 Otto-Lilienthal-Verein Stolln: Il-62 'Lady Agnes' DDR-SEG 17729 matched high. Unnamed curved-wing glider -> NOMISS.
+2135 Baade 152 Dresden Airport: 16609 matched high. Decisions completeness fuselage, c/n 011 (museum: 'Rumpf mit der Baunummer 011').
+1983 Defford Airfield Heritage Group (Croome): Canberra B.2 nose 14720 matched medium (NT page; WD956 secondary; Ambulance Garage closed until early 2027). Decision W(1983 -> NT page; old DNS dead). ALLOW 1983 nationaltrust.org.uk. Flag: secondary lists Meteor NF.11 WD686/WD868.
+1877 Brighouse Bay Holiday Park: Meteor NF.14 14459 matched medium (park touring page; WS792 unconfirmed). ALLOW 1877 brighousebayholidaypark.co.uk.
+1967 Potteries Museum: Spitfire LF.XVIe RW388 15653 matched medium (stored copies; returned 2021 to new gallery).
+2162 Benneckenstein MTS museum: Mi-2 17712 unverified (operator site silent; Wikipedia-only seed) -> possible bad seed, HOLD. Missing: MiG-21 per undated flyer (low). Website redirects to operator's tank-driving site - not changed.
+2143 Deutsche Raumfahrtausstellung: MiG-21F-13 '737' 16686 unverified (space exhibition site silent).
+2157 AlliiertenMuseum Berlin: Hastings TG503 16598 matched medium (museum pages). Flag variant C.2 vs secondary search titles T.5.
+1996 Historic Dockyard Chatham: Dragonfly HR.5 WG751 15135 unverified (site silent; collection catalogue 403).
+2131 Grenzlandmuseum Eichsfeld: Alouette II D-HBJM 17235 unverified (site silent).
+2158 Da Capo Oldtimermuseum Leipzig: Il-18 16684 unverified - site unreachable. RETRY.

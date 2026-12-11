@@ -1,0 +1,22 @@
+{
+  "museum_id": 2050,
+  "aircraft_patches": [
+    {
+      "id": 15328,
+      "expect": [
+        "Hurricane",
+        "BH238"
+      ],
+      "set": {
+        "aliases": [
+          "G-CMSC",
+          "Hurricane"
+        ]
+      },
+      "why": "The society's BH238 page says it was Gloster-built at Brockworth in 1942 (BH215-BH264 batch); it is not a Canadian Car & Foundry airframe and has no Sea Hurricane/catapult history."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

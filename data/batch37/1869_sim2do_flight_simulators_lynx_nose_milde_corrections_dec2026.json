@@ -1,0 +1,23 @@
+{
+  "museum_id": 1869,
+  "aircraft_patches": [
+    {
+      "id": 16060,
+      "expect": [
+        "Lynx",
+        "XZ195"
+      ],
+      "set": {
+        "aliases": [
+          "Lynx AH7",
+          "XZ195",
+          "Lynx"
+        ]
+      },
+      "why": "The operator's page identifies XZ195 as an Army Lynx AH.7 (672 Sqn AAC); Super Lynx is a different, later variant."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

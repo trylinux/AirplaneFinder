@@ -1,0 +1,24 @@
+{
+  "museum_id": 1957,
+  "aircraft_patches": [
+    {
+      "id": 16480,
+      "expect": [
+        "Vulcan",
+        "XM655"
+      ],
+      "set": {
+        "aliases": [
+          "G-VULC",
+          "GVULC",
+          "Vulcan",
+          "N655AV"
+        ]
+      },
+      "why": "The 655MaPS history page says XM655 was also put on the US civil register as N655AV."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

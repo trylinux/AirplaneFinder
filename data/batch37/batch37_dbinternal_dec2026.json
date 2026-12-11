@@ -1,0 +1,22 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 14276,
+      "museum_id": 2051,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size replica Spitfire gate guardian."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,20 @@
+{
+  "museum_id": 2135,
+  "aircraft_patches": [
+    {
+      "id": 16609,
+      "expect": [
+        "152",
+        null
+      ],
+      "set": {
+        "completeness": "fuselage",
+        "construction_number": "011"
+      },
+      "why": "Verkehrsmuseum Dresden's aviation page calls it the last surviving 152 fuselage (Rumpf), Baunummer 011; it is a fuselage, not a complete airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
