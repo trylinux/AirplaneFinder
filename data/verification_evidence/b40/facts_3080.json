@@ -1,0 +1,15 @@
+{
+ "23454": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "DB website https://hjallerup-museum.dk returns Cloudflare 520 to curl; via WebFetch it serves unrelated Danish online-casino affiliate content (domain appears lapsed/repurposed), so no first-party museum pages are available",
+   "website field in DB likely needs replacing; one WebSearch found no current official museum site (only third-party listings: visitdenmark.com, aviationmuseum.eu, airhistory.net photos of A-017)"
+  ],
+  "confidence": "low"
+ }
+}

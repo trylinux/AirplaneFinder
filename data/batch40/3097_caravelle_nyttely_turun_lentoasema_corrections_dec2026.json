@@ -1,0 +1,19 @@
+{
+  "museum_id": 3097,
+  "aircraft_patches": [
+    {
+      "id": 23474,
+      "expect": [
+        "SE 210",
+        "SE-DAF"
+      ],
+      "set": {
+        "construction_number": "112"
+      },
+      "why": "The Caravelle project's own SE-DAF history page gives c/n 112; DB construction_number is empty."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

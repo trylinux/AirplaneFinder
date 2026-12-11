@@ -1,0 +1,17 @@
+{
+ "23095": {
+  "url": "https://digitaltmuseum.se/021026304098/flygmaskin",
+  "serial": "Nyrop nr 3",
+  "variant_site": "Blériot XI 2-bis (two-seat Blériot XI copy built by Hjalmar Nyrop, Landskrona)",
+  "status": "on_display",
+  "f": "Two-seat monoplane built in 1911 by Hjalmar Nyrop in Landskrona after the French Blériot XI design. Funded by brewer Otto Emil Neumüller and handed to the Swedish navy as its first aeroplane, it flew at Ljungbyhed in 1911, lost its engine to a flying boat in 1913, was struck off in 1916 and entered the museum in 1934. The museum regards it as the oldest surviving aeroplane in Sweden.",
+  "issues": [
+   "unverified: not listed (site has no complete list) - tekniskamuseet.se has no aircraft list; current Drömlandet/Maskinhallen page names only a Gripen among aircraft; DB status on_display kept",
+   "source: museum's own object record (inventory TEKS0014137 / TM13124:1) on DigitaltMuseum, linked from tekniskamuseet.se/samlingar as its collection database - treated as first-party",
+   "mismatch vs DB: variant - museum gives 'Blériot XI 2-bis' (two-seater); DB variant is null",
+   "museum record also notes later use as 'Marinens Aeroplan No 1'; consider adding as alias",
+   "note: tekniskamuseet.se 'Blériot XI flies again' (2010 flight of a restored Blériot XI) now 404 live; WebFetch returned a stored copy - not relied on; possibly a different airframe, unresolved"
+  ],
+  "confidence": "low"
+ }
+}
