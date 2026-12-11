@@ -1,0 +1,18 @@
+{
+ "24818": {
+  "url": "https://www.dobbins.afrc.af.mil/News/Article-Display/Article/561848/sweet-eloise-dedicated-in-1997/",
+  "serial": "44-70113",
+  "variant_site": "B-29 (NMUSAF loan list: 'AIRCRAFT, B-29, 44-70113 (*)')",
+  "status": "on_display",
+  "f": "A Superfortress kept as a static exhibit by the front gate of Dobbins Air Reserve Base, dedicated in May 1997 with Georgia's governor present. It carries the name of Eloise Strom, and its first pilot, Lt. Col. Ray Clinkscales, flew it on eight World War II missions.",
+  "issues": [
+   "stored copy: base article (dobbins.afrc.af.mil, first-party, 2014 reprint of 1997 story) and NMUSAF loan list (nationalmuseum.af.mil, owner of the loaned airframe, first-party) were only readable as stored copies; base site unreachable by curl, loan PDF 403 to curl",
+   "serial 44-70113 confirmed from NMUSAF loan list (owner), not from the base page, which gives no serial",
+   "mismatch vs DB: variant - loan list designates it B-29 (not B-29A); a Wichita-built -BW airframe as DB description states is a B-29, so DB variant 'A' looks wrong",
+   "loan-list holder now 94 AMXS/MXA (DB description cites 94 MXG/MXO, 2016 list)",
+   "status not current-verified: base page dates from 2014; base page does not state whether public can access it",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "medium"
+ }
+}

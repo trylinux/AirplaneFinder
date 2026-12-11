@@ -1,0 +1,16 @@
+{
+ "24850": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB website https://www.cityofalma.com/ is dead: redirects to /lander, a GoDaddy domain-for-sale page (403); not the city's site",
+   "operator's current first-party site is https://www.cityofalmaga.gov/ (City of Alma, GA); plain curl returns 403; WebFetch of its Parks and Cemetery page and Memorial Park playground page (stored copy) shows no mention of the helicopter",
+   "secondary (warbirdregistry.org) lists AH-1 67-15831 c/n 20495 with City of Alma, GA, '????-2017', which agrees with DB serial and c/n but gives no current status; DB website field should be updated"
+  ],
+  "confidence": "low"
+ }
+}

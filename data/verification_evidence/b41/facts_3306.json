@@ -1,0 +1,16 @@
+{
+ "24824": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party sites checked: ga.ng.mil (Georgia National Guard, operator) and 165aw.ang.af.mil/Units/224th-JCSS/ (parent 165th Airlift Wing); both return 403 to curl; WebFetch returned stored copy pages with no aircraft or static display mentioned",
+   "stored copy",
+   "serial 56-0919, variant F-104C and status not confirmed by any first-party page; DB status kept"
+  ],
+  "confidence": "low"
+ }
+}

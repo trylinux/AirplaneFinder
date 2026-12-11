@@ -1,0 +1,16 @@
+{
+  "museum_id": 3308,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.cityofalma.com/"
+    },
+    "set": {
+      "website": "https://www.cityofalmaga.gov/"
+    },
+    "why": "cityofalma.com now forwards to a GoDaddy domain-for-sale page; the City of Alma's current site is cityofalmaga.gov."
+  }
+}

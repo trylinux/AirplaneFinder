@@ -1,0 +1,16 @@
+{
+ "25016": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB website is the national VFW parent-organization site (vfw.org, first-party operator) which has no post-level aircraft list; plain curl of vfw.org returned 200 but no Post 8433 page found; 2 site-restricted searches found nothing for Post 8433 or its Huey",
+   "serial 60-3572 / c/n 0218 not confirmed by any first-party source",
+   "DB description says the airframe is trailer-mounted and travels to events, so on-site presence is intermittent"
+  ],
+  "confidence": "low"
+ }
+}
