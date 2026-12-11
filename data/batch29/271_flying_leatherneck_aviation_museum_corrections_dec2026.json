@@ -1,0 +1,30 @@
+{
+  "museum_id": 271,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 52,
+      "expect": [
+        "F/A-18",
+        "161749"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum is not open (its site says it opens at Great Park in 2028); the collection is kept at Hangar 297, and it is raising funds to restore this Hornet."
+    },
+    {
+      "aircraft_id": 38494,
+      "expect": [
+        "F-5",
+        "73-0932"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum's June 2026 newsletter says the F-5 Tiger II was delivered to Hangar 297, reassembled, and is starting restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

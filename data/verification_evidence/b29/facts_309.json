@@ -1,0 +1,29 @@
+{
+ "8011": {
+  "url": "https://milehighwing.org/",
+  "serial": "N49265 (BuNo 39265)",
+  "variant_site": "Beechcraft SNB-5 Twin Beech (built as SNB-2, remanufactured to SNB-5 in 1953)",
+  "status": "on_display",
+  "f": "Delivered to the US Navy in 1943 as an SNB-2 and rebuilt to SNB-5 standard in 1953, this Twin Beech trained Navy crews through the WWII and Korean War eras. After civilian ownership it was acquired by the CAF Mile High Wing, returned to Navy markings and kept airworthy; it now flies passenger rides from Rocky Mountain Metropolitan Airport.",
+  "issues": [
+   "first-party: museum's own site (single-page fleet section + aircraft detail modal on homepage); no per-airframe URL",
+   "airworthy flying aircraft based at KBJC, not a static exhibit (status kept on_display)",
+   "BuNo 39265 per museum; not in DB aliases (consider adding 'USN 39265')"
+  ],
+  "confidence": "high"
+ },
+ "8012": {
+  "url": "https://milehighwing.org/",
+  "serial": "N92TL",
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": "A T-28A recently added to the Mile High Wing fleet, kept airworthy in military markings and flown on tandem-seat passenger rides around Colorado alongside the wing's SNB-5.",
+  "issues": [
+   "first-party: museum's own site (homepage fleet section + modal); no per-airframe URL",
+   "airworthy flying aircraft based at KBJC, not a static exhibit (status kept on_display)",
+   "museum gives no USAF serial: DB alias 'USAF 49-1592' unverified",
+   "nickname 'High Maintenance' (DB aircraft_name) not used by museum; unverified"
+  ],
+  "confidence": "high"
+ }
+}

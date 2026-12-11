@@ -1,0 +1,32 @@
+{
+ "10354": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site 115fw.ang.af.mil (115th Fighter Wing, Wisconsin ANG, operator of Truax Field ANGB) blocks curl (403); WebFetch of home, Public Tours and Truax Field fact sheet returned stored copy only, none mention static display aircraft",
+   "stored copy",
+   "no first-party mention of any AH-1 at Truax; an Army AH-1F would more likely belong to the Wisconsin Army National Guard side of the airfield than to the 115th FW, so DB attribution to this ANG base is unconfirmed",
+   "serial 66-15303 still uncorroborated (DB notes it is absent from Baugher's file)"
+  ],
+  "confidence": "low"
+ },
+ "10353": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site 115fw.ang.af.mil (115th Fighter Wing, Wisconsin ANG, operator of Truax Field ANGB) blocks curl (403); WebFetch of home, Public Tours and Truax Field fact sheet returned stored copy only, none mention static display aircraft",
+   "stored copy",
+   "no first-party page found naming 79-0368 or an F-16 static display; DB location conflict (Madison vs Volk Field) not settled by first-party source",
+   "site search hit 'Ready to be Painted' photo (https://www.115fw.ang.af.mil/Media/Photos/igphoto/2000324512/) could not be fetched (client error, retried once)"
+  ],
+  "confidence": "low"
+ }
+}

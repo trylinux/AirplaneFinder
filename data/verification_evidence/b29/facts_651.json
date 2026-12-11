@@ -1,0 +1,28 @@
+{
+ "9539": {
+  "url": "http://diadaocuchi.com.vn/chiec-may-bay-van-tai-c-130-lockheed-c-130-hercules-207.html",
+  "serial": "005",
+  "variant_site": "Lockheed C-130 Hercules (sub-variant not stated)",
+  "status": "on_display",
+  "f": "Hercules carrying the number 005 on its rear fuselage, one of seven C-130s taken over by North Vietnamese forces in 1975 after serving the South Vietnamese air force. The site credits it with troop and supply runs to Ta Con and Khe Sanh during the Route 9 campaign before its 1973 handover to Saigon, and it now sits in a wooded display area at Ben Duoc.",
+  "issues": [
+   "first-party: museum's own site (diadaocuchi.com.vn, 2018 news post)",
+   "mismatch vs DB: serial - museum gives aircraft number 005 (also painted on fuselage in site photos); DB tail_number is null",
+   "museum states built Oct 1970 and delivered Feb 1971, which conflicts with a C-130A (1950s production); three-blade propellers in site photos are consistent with C-130A, so variant A not contradicted but not confirmed by the museum",
+   "USAF serial not given by museum; DB description's 56-476 / 5-0532 not verified"
+  ],
+  "confidence": "medium"
+ },
+ "9540": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no UH-1/helicopter exhibit found on museum site pages, site maps or domain search"
+  ],
+  "confidence": "low"
+ }
+}

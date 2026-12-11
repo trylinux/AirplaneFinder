@@ -1,0 +1,19 @@
+{
+  "museum_id": 720,
+  "aircraft_patches": [
+    {
+      "id": 10345,
+      "expect": [
+        "Curtiss Pusher",
+        "N1911D"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The gallery describes its 1911 Curtiss Pusher as an authentic reproduction built in 1974 using parts from an original."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

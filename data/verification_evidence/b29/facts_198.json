@@ -1,0 +1,30 @@
+{
+ "7365": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "website https://www.navy.mil/ and base page cnrse.cnic.navy.mil (CNIC, base operator, first-party) return 403 to curl; CNIC history page read via WebFetch is a stored copy and lists no display aircraft",
+   "stored copy",
+   "BuNo 158999 not confirmed by any first-party source"
+  ],
+  "confidence": "low"
+ },
+ "7366": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "website https://www.navy.mil/ and base page cnrse.cnic.navy.mil (CNIC, base operator, first-party) return 403 to curl; CNIC history page read via WebFetch is a stored copy and lists no display aircraft",
+   "stored copy",
+   "serial 53-1030 not confirmed by any first-party source; DB variant is null"
+  ],
+  "confidence": "low"
+ }
+}

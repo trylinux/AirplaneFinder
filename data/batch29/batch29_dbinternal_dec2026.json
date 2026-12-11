@@ -1,0 +1,46 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 8315,
+      "museum_id": 369,
+      "expect": [
+        "AV-8",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale non-flying YAV-8B mockup."
+    },
+    {
+      "id": 8395,
+      "museum_id": 353,
+      "expect": [
+        "B-1",
+        "N-X-211"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica built for the 1957 film The Spirit of St. Louis."
+    },
+    {
+      "id": 8812,
+      "museum_id": 463,
+      "expect": [
+        "737",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size mock-up, not a real airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

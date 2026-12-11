@@ -1,0 +1,50 @@
+252 Skiatook airport (city page): no aircraft content; 7625 T-33A, 7624 T-37B unverified. SKIPM.
+225 Golden Triangle Port Arthur: F-4D 7431 and UH-1H 7432 matched type-level (serials secondary, medium). DBI: drop Kurnass aliases 7431; drop Cobra/Twin Huey aliases 7432. Flag 7432 built UH-1D (secondary).
+309 CAF Mile High Wing: SNB-5 N49265 and T-28A N92TL matched high (flying aircraft). Decision: al(8011 add 'USN 39265') per wing site. Flag 8012 alias 49-1592 and name 'High Maintenance' unconfirmed.
+198 NAS Fort Worth JRB: navy.mil/CNIC 403; stored copy only -> unverified. SKIPM. Note: base F-4E moved to Veterans Park White Settlement (2023 DVIDS), not in DB.
+317 Flagler Town Park (town page, stored copy via WebFetch): T-33 8017 and Mace 8018 matched type-level (medium). Serials unverified.
+202 Texas Panhandle War Memorial: F-100D 7467, UH-1H 7468 matched type-level (serials/c/ns secondary only -> flag, no fill). DBI: drop Cobra/Twin Huey aliases 7468. Flag 7467 QF-100D (secondary).
+213 Brownwood airport (city): no aircraft content; 7453 F-111A, 7454 F-4E unverified.
+284 CAF Heart of America: 7660 PT-19A N50481 under_restoration matched high; 7659 PT-13 matched type (N234X secondary; site says PT-13B and PT-13A). Missing: 7 member-owned aircraft -> NOMISS.
+310 Aviators Memorial Park GJ (airport board packet PDF, NNAM loan 2025-30): A-6E 154131 and F-11A 141796 matched high; complete list.
+GLOBAL: alias contamination is systemic (668/729 UH-1 rows carry Cobra aliases; also Kurnass on F-4D, Prowler on A-6E, Super Tiger on F-11A). Do NOT patch per batch; report as a separate global alias pass.
+308 CAF Rocky Mountain Wing: TBM-3E 8013 BuNo 53503 matched high; J-3C-65 8014 'Yellow Brick' matched medium (N6125H unverified). Flag 8014 desc says 'flown as L-4' but built 1946. Complete list (2).
+355 Prologue Room (boeing.com): Decisions: R_(8393 Mercury), R_(8394 Gemini) - Boeing calls both full-size engineering mockups. Missing: ScanEagle (operational).
+361 TriStar Experience: TLS handshake failure + robots unreachable -> unverified, RETRY. SKIPM.
+235 CAF Spirit of Tulsa: PT-19 7470 matched (on_display, N46876 photo filename only -> flag); PT-26 7471 under_restoration matched high. Missing: Stinson 108-1 (older CAF text, status unknown).
+233 WWII Airborne Demo Team (WebFetch): C-47A 7567 'Boogie Baby' and C-49B 7568 'Wild Kat' matched high. Flag 7567 desc states Turkish service as fact; site says possible.
+216 Newman Park Sweetwater (city site): no aircraft mentioned; 7450 T-33A, 7449 UH-1H unverified.
+312 USAFA North Gate (usafa.edu): B-52D 8129 'Diamond Lil' and HH-3E 8130 matched (types/status first-party; serials via HMdb markers, secondary). Flag N4263F unconfirmed. Davis Airfield A-10/T-38 separate site.
+369 Boeing Park Spirit airport: no aircraft content; 8315 AV-8B, 8314 F-101B unverified.
+DBI_PLAN: 8315 is_replica (own desc: full-scale non-flying YAV-8B mockup).
+368 Branson Veterans Memorial Museum: P-51D 8421 and UH-1M 8422 matched from first-party photos only (medium). NODESC both (photo-read).
+396 Historical Aircraft Squadron Carroll OH: Gnat 8461 matched high (restored static, hangar). 8462 L-5 N2561C not on site, private per own desc; flag possible confusion with squadron's Stinson 10. Missing: Stinson 10 Voyager (1940, airworthy).
+407 Camp Perry (ong.ohio.gov): no aircraft list; 8555 AH-1G, 8556 UH-1 unverified.
+241 Altus AFB Wings of Freedom Park (stored copies via WebFetch): C-141B 7593 and KC-135A 7594 58-0070 matched medium. NODESC both (stored copy). Alias 'Stratolifter' on KC-135A -> global alias pass.
+397 Wright B Flyer Inc: Brown Bird 8546 N3768B and White Bird 8547 matched high (hangar museum). Missing: Valentine Flyer N2283D (replica, on display). Complete list of 3.
+353 Missouri History Museum: 403 + WebFetch client_error -> unverified, RETRY. SKIPM. DBI candidate 8395 replica (own desc).
+546 Basilio Fernando AB (paf.mil.ph stored copy): no display list; 8935 T-28A, 8936 UH-1H unverified. SKIPM. Alias pass: Fennec/Nomair on T-28A.
+547 Major Danilo Atienza AB (paf.mil.ph stored copy): no display list; 8955 AT-28D, 8956 UH-1H unverified. SKIPM. Flag alias '59570' on 8956.
+271 Flying Leatherneck (flyingleathernecks.org + newsletters): museum closed until 2028 (Great Park); collection at Hangar 297. Decisions: st(52 F/A-18A in_storage) - museum not open, raising funds to restore; st(38494 F-5 under_restoration) - Jun 2026 newsletter says reassembled and starting restoration. Flag: 38494 desc details (serial 73-0932, RSAF, VMFT-401 repaint, 14 May arrival) not confirmed by museum -> possibly fabricated; 52 serial 161749 unverified. Missing: 41 aircraft (sponsor list + newsletters).
+326 Greeley-Weld airport: 157 pages, no aircraft; 8019 A-7D, 8020 T-38A unverified. Flag 8020 GT-38A per own desc.
+640 Vietnam Aviation Museum (caa.gov.vn): Il-14 9571 VN-C482 and An-2 9572 670C matched high; complete list of 2.
+539 Palacio de Memoria: An-24B 8989 matched (type in text, reg from photo -> medium); DC-9 8990 unverified. NODESC 8989? (check desc source at build).
+405 Mansfield Lahm ANGB 179th CW: 403 + stored copy -> unverified, RETRY. SKIPM.
+650 Independence Palace (dinhdoclap.gov.vn): F-5E 9556 (grounds) high and UH-1 9557 (rooftop, Thieu) medium matched. Alias pass: Freedom Fighter/Tiger III/Skoshi Tiger on F-5E.
+854 Ghana Armed Forces Museum (gmmb.gov.gh): no aircraft mentioned; 10829 MB-326F, 10830 Mi-2 unverified. Flag name: operator calls it Kumasi Fort and Military Museum.
+360 TWA Museum (WebFetch): 8419 Lockheed 12A matched medium (Main Gallery). 8420 Boeing 707: no airframe on site, only 707/727 cabin trainer room + cockpit trainer -> flag possibly a trainer, not an airframe; model_name 'Stratoliner' wrong (307 name). Missing: Moonliner II rocket replica (on loan, NOMISS-worthy? left in CSV as non-aircraft).
+720 Mitchell Gallery of Flight: Decision: R_(10345 Curtiss Pusher N1911D) - museum calls it an authentic reproduction (1974). TB-25M 10346 44-30444 matched high. Missing: F-4C 63-7704 at Sijan plaza (check if already a separate site record).
+720 note: F-4C 63-7704 already in DB as 10336 (museum 721) -> drop from 720 missing via filter at build.
+463 Museum Angkut: connection reset + robots unreachable -> unverified, RETRY. SKIPM. DBI: 8812 is_replica (own desc: full-size mock-up, not a real airframe).
+DBI_PLAN add: 8395 is_replica (own desc: film replica), 8812 is_replica.
+654 Binh Phuoc Provincial Museum: DNS/502 + robots unreachable -> unverified, RETRY. SKIPM. Flag: website domain may be dead.
+772 Classic Aircraft Corvallis Annex: parent site (c.2012) never mentions Corvallis/annex; 10402 F-104, 10403 MiG-21 unverified. HOLD: annex existence unconfirmed; records may duplicate parent museum fleet.
+651 Cu Chi Tunnels Ben Duoc: C-130A 9539 matched medium (museum 2018 post calls it '005'). Decision: p(9539 tail_number 005). Flag: museum says built Oct 1970 (doesn't fit C-130A); 56-476 identity clash with Ta Con. UH-1 9540 not mentioned (unverified).
+688 Sci-Bono: no aircraft on site or annual reports; 9981 Cheetah E 826, 9982 Paterson replica unverified (secondary-only placement).
+449 TMII Transportation Museum (WebFetch): DC-9 8815 PK-GNT matched medium; BO 105 8816 HR-1525 unverified (not named).
+674 Dickie Fritz MOTH (moth.org.za via WebFetch): Puma 9947 matched type medium; Ventura 9946 not named (unverified).
+ALLOW 773 dvidshub.net (Oregon Guard PA) + oregonmilitarymuseumproject.org
+773 Oregon Military Museum: F-86F 10449 matched medium (Guard PA: 'aircraft number 12892'; 52-4755 unconfirmed). O-1A 10450 no evidence (possible bad seed). Missing: F-4C 64-0777 'Triple 7' (ex-Cavanaugh, on display since 2 Jun 2026; not elsewhere in DB), OH-23 (low).
+725 Truax 115th FW: Akamai 403 + stored copies; no display list -> unverified. SKIPM. Flag 10354 AH-1F possible bad seed; 10353 F-16A Madison vs Volk Field open.
+866 Espaco Cultural da Marinha (WebFetch): Sea King 10983 matched (medium, stored-copy status page). Decision: st(10984 Skyhawk on_display) - live node/859 lists it as a ticketed cultural attraction (DB in_storage).
+569 Wisdom King museum: no aircraft on site; 9065 Hughes 369D, 9066 FU-24 unverified. Flag 9065 variant 'Cayuse' (OH-6A name).

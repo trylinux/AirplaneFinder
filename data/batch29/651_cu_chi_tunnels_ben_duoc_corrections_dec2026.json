@@ -1,0 +1,19 @@
+{
+  "museum_id": 651,
+  "aircraft_patches": [
+    {
+      "id": 9539,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "set": {
+        "tail_number": "005"
+      },
+      "why": "The museum's own 2018 article identifies its C-130 as aircraft '005', and that number is painted on the fuselage."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

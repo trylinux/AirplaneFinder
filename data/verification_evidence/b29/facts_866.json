@@ -1,0 +1,31 @@
+{
+ "10983": {
+  "url": "https://www.marinha.mil.br/dphdm/node/234",
+  "serial": null,
+  "variant_site": "Sea King (variant not stated)",
+  "status": "on_display",
+  "f": "The Navy's museum helicopter at the Rio waterfront cultural complex is a Sea King that served Brazilian naval aviation in search-and-rescue work and anti-submarine warfare training. It is presented as one of the site's open-air cultural attractions.",
+  "issues": [
+   "serial not published by museum: DB N-3018 / c/n 61-397 / BuNo 154107 unverified",
+   "variant not stated by museum: DB SH-3D unverified",
+   "status 'aberto' read from ECM page which WebFetch flagged as stored copy (retrieved 2026-12-10); ECM closed for maintenance 02-06/12/2026",
+   "history from first-party parent source: Agência Marinha de Notícias (Brazilian Navy) article 2023-01-13"
+  ],
+  "confidence": "medium"
+ },
+ "10984": {
+  "url": "https://www.marinha.mil.br/dphdm/node/859",
+  "serial": null,
+  "variant_site": "AF-1 Skyhawk (A-4 family, ex-Kuwait)",
+  "status": "on_display",
+  "f": "This AF-1 Skyhawk represents the 23 ex-Kuwaiti A-4s the Brazilian Navy bought in 1998, which equipped its first interceptor and attack squadron at São Pedro da Aldeia and flew from the carriers Minas Gerais and São Paulo. The type had seen combat with Kuwait in the 1991 Gulf War, and the airframe is now a ticketed attraction at the cultural complex.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum lists Skyhawk as an Equipamento Cultural/attraction and ECM page shows the fighter aircraft as 'aberto')",
+   "status page flagged by WebFetch as stored copy (retrieved 2026-12-10)",
+   "serial not published by museum",
+   "variant AF-1 per Agência Marinha de Notícias (Brazilian Navy, first-party parent) 2023-01-13; DPHDM page names both AF-1/AF-1A for the fleet",
+   "DB description should be updated: no longer only an unconfirmed Aerial Visuals report"
+  ],
+  "confidence": "medium"
+ }
+}

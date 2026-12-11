@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for James S. McDonnell Prologue Room (museum id 355), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 355,
+  "source_slug": "museum-355",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 8393,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "url": "https://www.boeing.com/company/tours-and-merchandise/prologue-room",
+      "description": "A full-scale engineering mockup of McDonnell's single-seat Mercury capsule, displayed at the center of the Prologue Room next to the Gemini mockup. It is a ground mockup rather than flight hardware."
+    },
+    {
+      "id": 8394,
+      "expect": [
+        "Gemini",
+        null
+      ],
+      "url": "https://www.boeing.com/company/tours-and-merchandise/prologue-room",
+      "description": "A full-scale engineering mockup of McDonnell's two-seat Gemini capsule, shown at the heart of the Prologue Room exhibit alongside its Mercury counterpart. It is not a flown spacecraft."
+    }
+  ]
+}

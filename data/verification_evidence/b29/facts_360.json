@@ -1,0 +1,30 @@
+{
+ "8419": {
+  "url": "https://twamuseum.org/gallery",
+  "serial": null,
+  "variant_site": "Lockheed Electra 12A Junior (1937)",
+  "status": "on_display",
+  "f": "A 1937-built Lockheed 12A Electra Junior forms a centrepiece of the museum's main gallery. The museum appears to call it Ellie, the name used for the gallery page's lead image.",
+  "issues": [
+   "serial/registration N18137 and c/n 1229 not published by museum; unconfirmed",
+   "name 'Ellie' inferred only from gallery image filename (Ellie 1.JPG)",
+   "DB description claims (1940-45 TWA use, 2005 restoration, 2019 return to hangar) not verifiable on museum site",
+   "site has no complete aircraft list; gallery section headings used"
+  ],
+  "confidence": "medium"
+ },
+ "8420": {
+  "url": "https://twamuseum.org/gallery",
+  "serial": null,
+  "variant_site": "Boeing 707 / 727 Cabin Trainer Room (cabin trainer; also a 707 cockpit trainer)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "identity unclear: museum lists only a 'Boeing 707 / 727 Cabin Trainer Room' and a 707 cockpit trainer, not a 707 airframe fuselage section; DB record may be a training mockup rather than a real airframe (possible replica/mockup not noted)",
+   "DB model_name 'Stratoliner' is wrong for the 707 (should be Jet Stratoliner/Intercontinental; Stratoliner is the Boeing 307)",
+   "no serial published",
+   "site has no complete aircraft list"
+  ],
+  "confidence": "low"
+ }
+}

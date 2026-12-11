@@ -1,0 +1,25 @@
+{
+ "8395": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (mohistory.org returned 403 to curl; WebFetch client_error on blog pages)",
+   "replica not noted: description says replica but is_replica=false"
+  ],
+  "confidence": "low"
+ },
+ "8396": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (mohistory.org returned 403 to curl; WebFetch client_error on blog pages)"
+  ],
+  "confidence": "low"
+ }
+}

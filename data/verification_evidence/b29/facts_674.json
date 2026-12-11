@@ -1,0 +1,28 @@
+{
+ "9947": {
+  "url": "https://moth.org.za/dickie-fritz-history/",
+  "serial": null,
+  "variant_site": "Puma helicopter (no variant given)",
+  "status": "on_display",
+  "f": "A Puma helicopter forms part of the memorabilia displayed in the Garden of Remembrance around the Dickie Fritz Shellhole memorial, together with a Sherman tank, two anti-aircraft guns and a naval gun.",
+  "issues": [
+   "first-party: MOTH (operator) history page lists 'a Puma Helicopter' at the memorial; no serial or variant given, so serial 126 and SA 330C variant unverified",
+   "dickie-fritz shellhole page (DB website) lists no aircraft",
+   "both pages read via WebFetch (plain curl blocked by Cloudflare 403); no stored-copy marker"
+  ],
+  "confidence": "medium"
+ },
+ "9946": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "neither the shellhole page nor the MOTH Dickie Fritz history page mentions a Ventura or any fixed-wing aircraft; history page's memorabilia list names only the Puma among aircraft, so continued presence of 6432 is unconfirmed",
+   "site read via WebFetch (curl blocked by Cloudflare 403)"
+  ],
+  "confidence": "low"
+ }
+}

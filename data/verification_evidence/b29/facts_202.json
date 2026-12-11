@@ -1,0 +1,30 @@
+{
+ "7467": {
+  "url": "https://www.texaspanhandlewarmemorial.com/tpwm-center",
+  "serial": "56-3046",
+  "variant_site": "F-100 Super Sabre (site gives no variant; F-100D per memorial plaque via Waymarking; airport-data lists QF-100D)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party site (tpwm-center / about-tpwm outdoor exhibits) names only 'F-100 Super Saber jet', no serial or variant",
+   "serial 56-3046 settled via secondary sources: Waymarking WM11VYJ (plaque S/N 56-3046, pylon-mounted in-flight pose, NW corner) and airport-data.com (QF-100D, c/n 235-144, owner Texas Panhandle War Memorial)",
+   "possible variant note: airframe was a QF-100D drone conversion per airport-data; DB has F-100D (as displayed)",
+   "DB construction_number null; secondary source gives c/n 235-144"
+  ],
+  "confidence": "medium"
+ },
+ "7468": {
+  "url": "https://www.texaspanhandlewarmemorial.com/tpwm-center",
+  "serial": "68-16179",
+  "variant_site": "Huey helicopter (site gives no variant; UH-1H per airport-data.com)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party site (tpwm-center / about-tpwm outdoor exhibits) names only 'Huey Helicopter', no serial or variant",
+   "serial 68-16179 settled via secondary source airport-data.com (UH-1H, c/n 10838, owner Texas Panhandle War Memorial)",
+   "DB construction_number null; secondary source gives c/n 10838",
+   "DB aliases include AH-1 Cobra family names (Cobra, HueyCobra, SeaCobra, SuperCobra, KingCobra) and Twin Huey, which do not apply to a UH-1H"
+  ],
+  "confidence": "medium"
+ }
+}

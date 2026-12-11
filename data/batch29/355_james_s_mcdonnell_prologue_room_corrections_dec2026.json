@@ -1,0 +1,30 @@
+{
+  "museum_id": 355,
+  "aircraft_patches": [
+    {
+      "id": 8393,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Boeing's Prologue Room page describes the Mercury as a full-size engineering mockup."
+    },
+    {
+      "id": 8394,
+      "expect": [
+        "Gemini",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Boeing's Prologue Room page describes the Gemini as a full-size engineering mockup."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

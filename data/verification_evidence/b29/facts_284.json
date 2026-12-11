@@ -1,0 +1,27 @@
+{
+ "7659": {
+  "url": "https://www.cafhoa.org/aircraft/our-aircraft",
+  "serial": null,
+  "variant_site": "Stearman PT-13B Kaydet (Our Aircraft page; Book Your Flight page and CAF HQ page commemorativeairforce.org/aircraft/50 say PT-13A)",
+  "status": "on_display",
+  "f": "A Stearman primary trainer taken on by the US Army in 1940 and used through the war, then civil-registered in 1946. Tom Hall gave it to the CAF in 2009, and the wing now flies it on paid rides.",
+  "issues": [
+   "serial not published by museum; DB N234X consistent with secondary source airhistory.net (photo #135468, N234X = Stearman PT-13B Kaydet), not first-party",
+   "variant: museum site inconsistent (PT-13B vs PT-13A); DB variant empty",
+   "first-party: cafhoa.org plus CAF parent organization page commemorativeairforce.org/aircraft/50",
+   "status: flying aircraft (rides offered); on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "7660": {
+  "url": "https://www.cafhoa.org/aircraft/pt-19-fairchild-restoration",
+  "serial": "N50481",
+  "variant_site": "Fairchild PT-19A Cornell",
+  "status": "under_restoration",
+  "f": "A largely original 1943 PT-19A with a 200 hp Ranger L-440 inline engine. It came off flight status in 2016 for its first full rebuild, covering new wooden wing and tail structure, fuselage tube repair and engine and propeller overhaul.",
+  "issues": [
+   "restoration page also states a 1935 factory date, contradicting the 1943 date given elsewhere on the site"
+  ],
+  "confidence": "high"
+ }
+}

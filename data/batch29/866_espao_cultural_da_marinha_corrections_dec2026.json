@@ -1,0 +1,19 @@
+{
+  "museum_id": 866,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 10984,
+      "expect": [
+        "AF-1",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The Navy's DPHDM page for the Espaço Cultural lists the AF-1 Skyhawk as one of its cultural attractions, open to ticketed visitors."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

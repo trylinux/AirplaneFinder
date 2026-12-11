@@ -1,0 +1,28 @@
+{
+ "7470": {
+  "url": "https://www.caftulsa.org/fairchild-pt-19",
+  "serial": "N46876",
+  "variant_site": "Fairchild PT-19 (CAF unit page names it \"Silver Streak\")",
+  "status": "on_display",
+  "f": "A 1942-built open-cockpit Fairchild PT-19 that the Spirit of Tulsa Squadron keeps airworthy and flies for paid 25-minute rides over Tulsa on Saturdays from Jones Riverside Airport during the warmer months.",
+  "issues": [
+   "mismatch vs DB: serial (DB null; registration N46876 read only from the photo filename on the CAF parent-organization aircraft page commemorativeairforce.org/aircraft/63, first-party operator; FAA registry returned 403, not confirmed)",
+   "name \"Silver Streak\" appears on CAF parent pages (commemorativeairforce.org/units/63 and /aircraft/63), not on caftulsa.org",
+   "museum site gives no variant (PT-19 vs PT-19A/B unconfirmed)",
+   "status: flying ride aircraft, not a static exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "7471": {
+  "url": "https://www.caftulsa.org/fairchild-pt-26",
+  "serial": null,
+  "variant_site": "Fairchild PT-26 (enclosed-cockpit PT-19 derivative)",
+  "status": "under_restoration",
+  "f": "The squadron's closed-canopy PT-26 trainer is listed by the unit as a restoration project rather than a flying aircraft. The CAF parent listing once projected completion by fall 2018, but the squadron site still labels it under restoration.",
+  "issues": [
+   "no registration/serial published on caftulsa.org or CAF parent page commemorativeairforce.org/aircraft/74",
+   "squadron gallery has an image titled PT-26-completed, conflicting slightly with the UNDER RESTORATION banner; kept under_restoration per aircraft page and About page"
+  ],
+  "confidence": "high"
+ }
+}

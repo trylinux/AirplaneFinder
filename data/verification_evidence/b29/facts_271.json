@@ -1,0 +1,31 @@
+{
+ "38494": {
+  "url": "https://www.flyingleathernecks.org/_files/ugd/513280_27aa0b6ae55c4eca91efc146d5c57064.pdf",
+  "serial": null,
+  "variant_site": "Northrop F-5 Tiger II (variant not stated)",
+  "status": "under_restoration",
+  "f": "A Tiger II given to the museum by contractor Tactical Air Support, Inc., trucked to Hangar 297 at the former MCAS El Toro and reassembled there, with its wings refitted, as the restoration crew prepared to start work on it in mid-2026.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum's June 2026 newsletter says it was delivered, assembled and is beginning restoration)",
+   "serial 73-0932 not stated by museum; unverified",
+   "variant: museum says only 'F-5 Tiger II'; E not confirmed",
+   "DB description claims (ex-Royal Saudi Air Force, VMFT-401 aggressor repaint, 14 May 2026 arrival date) not stated by museum; museum names donor Tactical Air Support, Inc. and mentions VMFT-401 only as current F-5N operator",
+   "not in museum's aircraft-collection list (list is sponsorship-oriented and incomplete); source is first-party newsletter PDF on flyingleathernecks.org"
+  ],
+  "confidence": "medium"
+ },
+ "52": {
+  "url": "https://www.flyingleathernecks.org/aircraft-collection",
+  "serial": null,
+  "variant_site": "F/A-18A Hornet",
+  "status": "in_storage",
+  "f": "The museum's early-model F/A-18A is part of the collection held at its Hangar 297 restoration facility, and the museum has been fundraising for its restoration ahead of the new Great Park building opening.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum is not open to the public until 2028 and the Hornet is a restoration fundraising target, Feb 2025 newsletter + donorbox.org/f-a-18-a-hornet, the museum's own donation page)",
+   "serial 161749 not published by museum (collection entry and donation page are type-generic); secondary airhistory.net check blocked (403); unverified",
+   "matched by designation only (single F/A-18A in museum list)",
+   "aliases 'Super Hornet'/'SuperHornet' are wrong for an F/A-18A"
+  ],
+  "confidence": "medium"
+ }
+}

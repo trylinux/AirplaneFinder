@@ -1,0 +1,29 @@
+{
+ "7431": {
+  "url": "https://visitportarthurtx.com/things-to-do/attraction/golden-triangle-veterans-memorial-park/",
+  "serial": "66-8788",
+  "variant_site": "F-4D Phantom II (listed as 'F4-D Phantom Jet')",
+  "status": "on_display",
+  "f": "An F-4D Phantom II stands outdoors as a static display in the Jefferson County-run veterans memorial park at the foot of the Veterans Memorial Bridge, alongside a Huey, an M60A3 tank and a landing craft. The jet is on loan from the National Museum of the USAF and sits in a free, dawn-to-dusk outdoor setting.",
+  "issues": [
+   "first-party source is Visit Port Arthur (the DB website; park run by Jefferson County Precinct 2) and it gives no serial",
+   "serial 66-8788 / c/n 2669 settled from secondary sources: livinghistoryregistry.com (pasco=7763, NMUSAF loan, custodian Jefferson County) and airport-data.com",
+   "DB aliases include Kurnass/Kurnass 2000 (Israeli F-4E names), not applicable to an F-4D"
+  ],
+  "confidence": "medium"
+ },
+ "7432": {
+  "url": "https://visitportarthurtx.com/things-to-do/attraction/golden-triangle-veterans-memorial-park/",
+  "serial": "65-10090",
+  "variant_site": "UH-1 Huey (variant not stated)",
+  "status": "on_display",
+  "f": "A Bell UH-1 Huey is displayed outdoors among the park's military static exhibits. Registry data show it as an Army-loaned airframe held by Jefferson County, built by Bell as a UH-1D.",
+  "issues": [
+   "first-party source (Visit Port Arthur, the DB website) lists only 'UH-1 Huey Helicopter', no serial or variant",
+   "serial 65-10090 / c/n 5134 settled from secondary sources: livinghistoryregistry.com (pasco=7032, TACOM loan, built as UH-1D-BF) and airport-data.com (lists UH-1H)",
+   "possible variant mismatch: DB says UH-1H, registry says built as UH-1D (may have been converted to H; unconfirmed)",
+   "DB aliases include Cobra/HueyCobra/SuperCobra/Twin Huey (AH-1/UH-1N names), wrong for a UH-1H"
+  ],
+  "confidence": "medium"
+ }
+}
