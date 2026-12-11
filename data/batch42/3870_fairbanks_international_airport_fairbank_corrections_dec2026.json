@@ -1,0 +1,19 @@
+{
+  "museum_id": 3870,
+  "aircraft_patches": [
+    {
+      "id": 27314,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "set": {
+        "variant": "D"
+      },
+      "why": "Alaska DOT&PF release PR13-2550 (airport operator) identifies Eielson's 1923 Jenny as a JN-4D."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

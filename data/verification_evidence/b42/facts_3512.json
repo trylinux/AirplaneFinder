@@ -1,0 +1,16 @@
+{
+ "26050": {
+  "url": "https://louisianastatemuseum.org/exhibit/golden-age-aviation",
+  "serial": null,
+  "variant_site": "Wedell-Williams racer replica 'Miss Patterson' #44 (race number 44; type designation not stated by museum)",
+  "status": "on_display",
+  "f": "A non-original, full-size replica of the Wedell-Williams racer that wore race number 44 under the name Miss Patterson, honoring the Patterson-based racing team of Jimmie Wedell and Harry Williams. It is shown in the museum's Golden Age of Aviation gallery alongside a second replica racer.",
+  "issues": [
+   "replica not noted: museum (first-party, Louisiana State Museum, operator) calls its racers replicas but DB is_replica=false",
+   "variant: museum names 'Miss Patterson #44' with no model designation; match to Model 44 is by race number only",
+   "variant/possible conflation: DB description's 2014 unveiling matches a WW-22 (Model 22) replica per secondary sources (Wikipedia, St. Mary Now news article; both stored copy), which the museum site does not name; the DB record may mix the #44 replica with the 2014 Model 22 replica",
+   "site lists replicas with 'such as' wording, not a complete list; second replica (Gilmore #121) has no DB record"
+  ],
+  "confidence": "medium"
+ }
+}

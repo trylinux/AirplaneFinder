@@ -1,0 +1,48 @@
+3417 UMD Aerospace: UH-1H 25658 matched medium (2009 dept story). Flag: donor 'Maryland National Guard' vs DB 'Air National Guard'.
+3443 NC Military History Museum: UH-1H 25797 unverified.
+3655 Lake County Veterans Memorial Waukegan: F-111A 26727 matched medium. Flag: site 'Serial #: 2/563' vs DB 63-9767 (warbirdregistry supports DB).
+3548 Wings of Liberty Fort Campbell: MH-47 26215 unverified (TLS + stored copy).
+3524 INFINITY Science Center: S-IC-15 26179 matched high (under_restoration). MISSING: Apollo 4 CM (spacecraft), Apollo LM mockup (replica).
+3481 Aviator Hangar Bar: C-54 25920 matched medium (under_restoration; serial FAA only).
+3605 Gerald R. Ford Museum: UH-1H 26497 unverified; possible bad seed.
+3447 SC State Museum: Clemson Special N372 25839 matched medium (photo caption).
+3732 133rd AW: AH-1F 26850 unverified; likely Army Guard side, not 133rd -> flag museum assignment.
+3448 SC Military Museum: H-13D 25840 unverified; museum says 'three helicopters' -> 2 unknown missing. Website -> scmilitarymuseum.com (museum's own site).
+3429 Delaware ANGB: F-86H 53-1296 25673 matched medium (2007 release stored copy). Name 'Cindee Lind 9th' (stored copy) -> flag.
+3442 Battleship NC: Kingfisher 25796 matched medium. Museum: sits on fantail, catapults removed -> DB 'on catapult' wrong -> FORCEDESC.
+3431 Bethany Beach TS: UH-1H 25676 unverified (unreachable) -> retry.
+3512 Wedell-Williams: Model 44 replica 26050 matched medium; museum calls racers replicas -> DBI replica. MISSING: replica 'Gilmore #121'. Flag possible conflation with 2014 Model 22 replica.
+3423 130th AW: P-51D 25665 unverified (stored copies).
+3450 SC Historic Aviation Foundation: B-25C 25849 matched high; museum page gives 41-13285 -> tail patch + FORCEDESC (DB says unpublished).
+3509 Southern Heritage Air: Pratt Sport Spitfire 26045 unverified; own desc says scaled reproduction -> DBI replica. MISSING: P-51D 'Charlotte's Chariot II', SNJ-5/AT-6 'The Pilot Maker', L-5, Yak-9U-M (2000 replica), Waco (ride ship?) [planes page stored copy].
+DBI_ADD: di(26050,{"is_replica":True},"Own description: a replica; the museum calls its racers replicas.")
+DBI_ADD: di(26045,{"is_replica":True},"Own description: a scaled homebuilt reproduction of a Spitfire.")
+3865 JBER Richardson H-21: 27295 unverified (403); serial 52-8696 vs 53-4369 conflict flag.
+3759 Minuteman Missile NHS: Minuteman II 27100 matched high (NPS). Drop aliases Minuteman III/MinutemanIII. Flag 'last intact' claim.
+3857 VFW 9439 Casper: UH-1H 27253 unverified.
+3837 Minuteman Delta-09: 27193 matched high; NPS page says both 'replica' and 'deactivated training missile' -> flag. Likely overlap with 3759 (same missile, two museum records?) -> check.
+3869 Pike's Lodge: DC-6B cockpit 27313 unverified (site silent).
+3856 Rock Springs VMP: F-101B 27252 unverified.
+3858 Camp Guernsey: F-86L 27254 unverified; NMUSAF loan says WY ANG Cheyenne -> location flag.
+3749 133rd ACS Fort Dodge: F-84F 26994 unverified (403; WebFetch approval unanswered) -> retry.
+3846 Bert Mooney Airport: F-86L 27216 unverified (proxy 502; WebFetch approval) -> retry.
+3847 Legion 64 Dutton: F-104D 27217 unverified (TLS; WebFetch approval) -> retry.
+3848 Valley County Pioneer Museum: T-33A 27218 unverified (TLS reset; WebFetch approval) -> retry.
+3741 Minnesota History Center: JN-4 26908 matched high; museum calls it life-size replica -> R_ + FORCEDESC. MISSING: C-47 fuselage (D-Day theater, partial).
+3859 Riverton Airport: T-33A 27255 unverified (city silent; airport site reset/approval) -> retry.
+3870 Fairbanks Intl: JN-4 27314 matched medium; DOT&PF 2013 release: JN-4D, Eielson's original 1923 Jenny, UA Museum loan -> variant D + FORCEDESC.
+3850 RMMMH Missoula: UH-1H 27229 unverified; DB website is Historical Museum at Fort Missoula (different museum) -> flag website (fortmissoula.org from visitmt, plain http).
+3737 Camp Ripley: UH-1H 26896 unverified (502; approval) -> retry.
+3864 JBER Boniface Gate: F-15A mockup 27294 unverified; own desc says full-scale mockup -> DBI replica.
+3863 JBER Government Hill: F-4C 27293 matched medium (2021 article stored copy; moved inside gate for overhaul, return unconfirmed -> flag). 'pair' claim unverified.
+3845 Lions Park Great Falls: F-102A 27215 matched medium; city page says F-106 (likely mislabel) -> flag.
+3854 Wyoming National Guard Museum: T-33A 27246 matched medium (type only). Flag 'Bishop Blvd' vs Pershing Blvd.
+DBI_ADD: di(27294,{"is_replica":True},"Own description: a full-scale F-15A mockup (NMUSAF loan A2-FTA1).")
+3940 NMM Soest F-104G D-8245 29653 matched high (NMM catalogue 21188). c/n 10895 -> patch construction_number.
+3953 Rijksmuseum Bantam K-123 29652 matched high (on display 3.2).
+3896 Mirage-Verein Buochs: Mirage IIIRS R-2109 30872 matched high; series no. 1034 -> patch c/n. MISSING: Mirage IIIS J-2313 (page title+photo only).
+3897 Runway 34: Mirage III 30887 matched medium; venue says 'Mirage III S'; J-2314 photo-read; alias Shahak wrong -> flags. MISSING: Il-14 (restaurant centrepiece), Mi-8 'Heligrill' (location temp).
+3872 Kenai Airport: T-33A 27326 unverified (city plan mentions vintage AF jet on Airport Triangle, no type).
+4007 Dandong Korean War Memorial: MiG-15bis 27787 matched medium (object 2561). MISSING: Y-5, Tu-2, JJ-6, J-6 (large-weapons list). DB desc 'blocks retrieval' outdated -> FORCEDESC if f.
+3898 Breitling Orbiter capsule 30797 unverified (unreachable/approval) -> retry.
+4005 China Space Museum Shenzhou 4 27764 unverified (503/approval) -> retry.

@@ -1,0 +1,19 @@
+{
+  "museum_id": 3940,
+  "aircraft_patches": [
+    {
+      "id": 29653,
+      "expect": [
+        "F-104",
+        "D-8245"
+      ],
+      "set": {
+        "construction_number": "10895"
+      },
+      "why": "NMM collection record 21188 gives Fokker line number 10895 for D-8245."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
