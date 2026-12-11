@@ -1,0 +1,27 @@
+{
+ "21807": {
+  "url": "https://www.classicjets.com/F4U-1Corsair.htm",
+  "serial": "02270",
+  "variant_site": "Chance Vought F4U-1 Corsair",
+  "status": "on_display",
+  "f": "An early-production F4U-1 (BuNo 02270) that came down short of fuel in a shallow lagoon near Quoin Hill airstrip on Efate, Vanuatu, on 5 May 1944; its pilot, 2nd Lt James Vittitoe, survived. The wreck lay there until 2009, after which it was recovered and brought to Hangar 107 at Parafield, where volunteers continue to restore it. The museum describes it as possibly the oldest Corsair still in existence.",
+  "issues": [
+   "Museum's current-status page (projects/CJFM projects.html) says the F4U-1 Corsair is displayed while restoration work continues; DB status on_display is fine, but under_restoration would also fit"
+  ],
+  "confidence": "high"
+ },
+ "21808": {
+  "url": "https://www.classicjets.com/projects/CJFM%20projects.html",
+  "serial": null,
+  "variant_site": "Bell P-39 Airacobra (variant not stated)",
+  "status": "under_restoration",
+  "f": "A P-39 Airacobra that the museum is rebuilding at Parafield. Progress photos show the rollover frame, the engine bay, the doors, the spinner and the gun-bay frames, along with some recovered rear-fuselage and rudder wreckage. This is a different airframe from the museum's earlier P-39, which went to the Zadorozhny museum near Moscow.",
+  "issues": [
+   "mismatch vs DB: variant - the museum does not publish the sub-variant; DB 'Q' is unverified",
+   "serial: none published by the museum",
+   "DB alias 'P-400' names a different export variant; check whether it belongs on this record",
+   "oldprojects.htm lists an earlier P-39 that went to the Vadim Zadorozhny museum in Moscow; that is a separate airframe and should not be confused with this one"
+  ],
+  "confidence": "medium"
+ }
+}

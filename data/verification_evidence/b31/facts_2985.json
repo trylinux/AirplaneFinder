@@ -1,0 +1,30 @@
+{
+ "22868": {
+  "url": "https://f7museum.se/jet-flygplanens-tidevarv/",
+  "serial": "32603",
+  "variant_site": "Saab J 32B Lansen",
+  "status": "on_display",
+  "f": "A Lansen shown outdoors at the Såtenäs base gate alongside the museum's Viggen and Gripen. It reached the Swedish Air Force in 1960 and has stood preserved at Såtenäs since May 2000.",
+  "issues": [
+   "mismatch vs DB: variant - museum page calls its outdoor Lansen a J 32B while DB has J 32 D; airhistory.net (secondary) lists 32603 as J32D, so possibly a J 32B converted to J 32D - verify",
+   "serial not published by museum; 32603 settled via airhistory.net photo 815590 (secondary, stored copy)",
+   "stored copy",
+   "museum announced closure until further notice (Aug 2024); aircraft is outdoors at gate, photographed May 2025",
+   "museum site carries injected spam/casino links (likely compromised)"
+  ],
+  "confidence": "medium"
+ },
+ "22869": {
+  "url": "https://f7museum.se/jet-flygplanens-tidevarv/",
+  "serial": "39113",
+  "variant_site": "Saab JAS 39A Gripen",
+  "status": "on_display",
+  "f": "The museum's own JAS 39A Gripen, displayed outside alongside a Viggen and a Lansen, representing F 7's role as the first Swedish wing to operate the Gripen from 1997-98. It serves as a gate guardian at Såtenäs.",
+  "issues": [
+   "serial not published by museum; 39113 settled via airhistory.net photo 506761 (secondary, stored copy)",
+   "stored copy",
+   "museum announced closure until further notice (Aug 2024); aircraft is outdoors at gate"
+  ],
+  "confidence": "medium"
+ }
+}

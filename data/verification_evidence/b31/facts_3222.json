@@ -1,0 +1,8 @@
+{
+ "24418": {"url": null, "serial": null, "variant_site": null, "status": "on_display", "f": null,
+  "issues": ["unverified: site unreachable (curl via proxy: CONNECT 502; WebFetch not permitted this run)", "DB alias 'Prowler' belongs to the EA-6B, not the A-6E; review alias list"],
+  "confidence": "low"},
+ "24417": {"url": null, "serial": null, "variant_site": null, "status": "on_display", "f": null,
+  "issues": ["unverified: site unreachable (curl via proxy: CONNECT 502; WebFetch not permitted this run)"],
+  "confidence": "low"}
+}

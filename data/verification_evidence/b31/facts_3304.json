@@ -1,0 +1,29 @@
+{
+ "24730": {
+  "url": "https://www.dvidshub.net/image/6745244/team-jstars-maintainers-tow-f-4c-phantom-ii-wing-hq-permanent-static-display",
+  "serial": "66-7566 (painted marking; true identity per DB 63-7559 not confirmed first-party)",
+  "variant_site": "F-4C Phantom II (tow/dedication captions); restoration caption of 11 May 2021 calls it F-4D",
+  "status": "on_display",
+  "f": "Restored by the Georgia Air National Guard's 116th Maintenance Squadron in spring 2021, this Phantom wears Southeast Asia camouflage with GEORGIA on the fin. It was towed on 21 July 2021 to a permanent pad outside the 116th/461st Air Control Wing headquarters to represent the 116th Tactical Fighter Wing's 1983-1986 F-4 era, and was formally dedicated on 1 October 2021 alongside the 128th's 80th anniversary.",
+  "issues": [
+   "first-party via operator: 116th Wing public affairs photos on DVIDS (robins.af.mil and 116acw.ang.af.mil return 403 to curl)",
+   "mismatch vs DB: painted marking reads 66-7566 / '7566' on nose gear door and fin (read from photos and DVIDS alt text), DB description and alias say falsely marked as 68-566",
+   "variant: unit captions inconsistent (F-4C on 21 Jul 2021 tow photo, F-4D on 11 May 2021 restoration photo); DB F-4C kept, true serial 63-7559 not stated by unit",
+   "related robins.af.mil history article was a WebFetch stored copy but contributes nothing to this record"
+  ],
+  "confidence": "medium"
+ },
+ "24731": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "robins.af.mil and 116acw.ang.af.mil return 403 to curl; no 116th Wing or Robins first-party page about an F-105 at the wing display found in 5 domain-limited searches (Robins F-105 hits relate to the separate Museum of Aviation)",
+   "DB claim of 2020 move from Dobbins rests on Joe Baugher only; 2021 unit photos of the wing HQ pad show only the F-4"
+  ],
+  "confidence": "low"
+ }
+}

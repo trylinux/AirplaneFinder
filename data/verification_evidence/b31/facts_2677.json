@@ -1,0 +1,28 @@
+{
+ "20163": {
+  "url": "https://www.wingsofhonor.org/bt-13a-vultee-valiant.html",
+  "serial": "41-10643 (civil N4566V)",
+  "variant_site": "Vultee BT-13A Valiant",
+  "status": "on_display",
+  "f": "Built late in 1941 and accepted by the USAAF in January 1942, this BT-13A trained basic pilots at Shaw and later Gunter Army Airfields before being sold surplus in 1944. As civil N4566V it became the first aircraft of Frontier/Monarch Airlines, then spent decades disassembled and stored, including over 20 years in Colorado, before the museum bought it in August 2021; it is shown unrestored as a static exhibit.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives USAAF 41-10643 / N-4566V, DB has 42-1574 (sourced from Wikipedia survivor list)",
+   "mismatch vs DB: provenance - museum says purchased August 2021 from owners in Colorado and served at Shaw and Gunter AAFs; DB description says anonymous donation October 2022 and Walnut Ridge AAF service - DB description should be rewritten",
+   "DB tail_number and description need correction; 42-1574 may belong to a different airframe"
+  ],
+  "confidence": "high"
+ },
+ "20164": {
+  "url": "https://www.wingsofhonor.org/bt-13b-vultee-valiant.html",
+  "serial": "42-90369",
+  "variant_site": "Vultee BT-13B Valiant",
+  "status": "on_display",
+  "f": "Delivered to the USAAF in April 1944, this BT-13B passed through Woodward AAF in Oklahoma and then Fort Sumner and Alamogordo in New Mexico before leaving the inventory in October 1945. It was sold as surplus in 1947 and went through several private owners in Oregon, Indiana, Kentucky, Washington and Mississippi before community donations brought it to the museum.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives USAAF 42-90369; DB has N58577 with c/n 79-1366 and calls it a Navy SNV-2. airport-data.com (secondary, FAA-derived) confirms N58577 is a 1943 BT-13B (SNV-2) c/n 79-1366 registered to Walnut Ridge Army Flying School Museum Inc, but museum's 1944 USAAF delivery history does not mention Navy service - identity conflict between museum history and registration unresolved (FAA registry returned 403)",
+   "DB provenance 'came from Newport, AR' not on museum page (museum lists last prior owner Michael Mars of Jackson, MS)",
+   "add 42-90369 as alias/military serial once reconciled"
+  ],
+  "confidence": "medium"
+ }
+}

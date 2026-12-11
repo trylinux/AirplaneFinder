@@ -1,0 +1,29 @@
+{
+ "22991": {
+  "url": "https://kalixlinjen.se/hkp-6/",
+  "serial": "06268",
+  "variant_site": "Agusta-Bell Hkp 6A (AB 206)",
+  "status": "on_display",
+  "f": "Army-variant Hkp 6A, museum airframe number 68, that rolled over on landing north of Tärendö in 1984 when the main rotor struck the cabin, killing one person; it was rebuilt and flew on until 2001. It now stands outdoors in Swedish Armed Forces camouflage on the meadow below the museum buildings.",
+  "issues": [
+   "mismatch vs DB: serial — museum identifies its example as no. 68 (code 68 visible in museum photos), i.e. 06268; DB has 06269",
+   "mismatch vs DB: construction number — secondary source airhistory.net (stored copy) gives 06268 as c/n 8085; DB has 8091",
+   "serial confirmed via airhistory.net photo 817081 at Marieberg/Kalix (stored copy); site text gives only 'no 68'",
+   "site says service until 2001, airhistory says 2004"
+  ],
+  "confidence": "medium"
+ },
+ "22990": {
+  "url": "https://kalixlinjen.se/saab-35-draken/",
+  "serial": "35551",
+  "variant_site": "Saab 35 Draken (variant not stated by museum; J 35F-2 per airhistory.net)",
+  "status": "on_display",
+  "f": "Non-airworthy J 35F-2 posed nose-down in the grass as a crash scene on the meadow below the museum, wearing fin code 07. Delivered in 1969, it flew with F13, F12 and F10 before coming to Kalix around 2010.",
+  "issues": [
+   "museum page is type-generic: no serial or variant given; museum photos show fin code 07 (photo-only)",
+   "serial 35551 and variant J 35F-2 taken from secondary source airhistory.net photo 817095 at Marieberg/Kalix (stored copy)",
+   "displayed as a crash diorama (partially buried), not as an intact airframe"
+  ],
+  "confidence": "medium"
+ }
+}

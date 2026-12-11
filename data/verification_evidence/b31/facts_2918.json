@@ -1,0 +1,26 @@
+{
+ "21794": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - carnarvonmuseum.org.au (first-party, museum's own site) has no collection/exhibit pages; sitemap checked (about, news, gallery, videos, posts) and none mention a command module",
+   "replica not noted: DB is_replica=false but DB description calls it a full-scale replica/simulator - flag inconsistency"
+  ],
+  "confidence": "low"
+ },
+ "21795": {
+  "url": "https://www.carnarvonmuseum.org.au/phase-four-lunar-module-display-opening-night-photos/",
+  "serial": null,
+  "variant_site": "Lunar Module (display)",
+  "status": "on_display",
+  "f": "The museum's lunar module display was its fourth development phase, marked with an opening-night event around September 2021.",
+  "issues": [
+   "unverified: not listed (site has no complete list) - only first-party evidence is a 2021 photo-gallery page titled 'Phase Four - Lunar Module Display Opening Night Photos' with no text; replica/original status not stated by museum",
+   "replica not noted: DB is_replica=false but DB description calls it a full-scale replica - flag inconsistency"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "21519": {
+  "url": "https://rcmphc.com/visit/museum",
+  "serial": "CF-MPH",
+  "variant_site": "Beechcraft D18S",
+  "status": "on_display",
+  "f": "This twin-engine Beech D18S flew with the RCMP air arm, one of a pair the Force acquired in 1946, and was retired around 1970. It long stood on display outside the old RCMP museum at Depot Division and in 2023 was relocated to a new outdoor spot beside the Heritage Centre.",
+  "issues": [
+   "first-party (rcmphc.com, museum's current domain; rcmpheritagecentre.com redirects there) names a vintage RCMP Beechcraft D18S on display but gives no registration",
+   "serial CF-MPH settled from secondary source explorenorth.com (CF-MPH, D18S, displayed on stand at RCMP Depot Regina)",
+   "2023 relocation to outside the Heritage Centre per secondary source CTV News Regina (Apr 2023); no registration in that article",
+   "mismatch vs DB: variant - museum calls it D18S; DB variant 'Expeditor Mk 3N' (RCAF military designation) not supported by museum or secondary source, which describe a civil D18S bought by the RCMP in 1946",
+   "old museum airframe page (/en/the-final-flight-of-the-legendary-beechcraft/plane-45) now 404"
+  ],
+  "confidence": "medium"
+ },
+ "21520": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no Otter or CF-MPW mention anywhere on rcmphc.com (all sitemap pages checked, incl. self-guided gallery tour); only aircraft named is the Beechcraft D18S"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "museum_id": 2677,
+  "aircraft_patches": [
+    {
+      "id": 20163,
+      "expect": [
+        "BT-13",
+        "42-1574"
+      ],
+      "set": {
+        "tail_number": "41-10643",
+        "aliases": [
+          "BT-13A",
+          "BT13",
+          "BT13A",
+          "BT-15",
+          "SNV",
+          "Valiant",
+          "Vibrator",
+          "Vultee Vibrator",
+          "VulteeVibrator",
+          "N4566V",
+          "N-4566V"
+        ]
+      },
+      "why": "The museum's Vehicles on Display page gives this BT-13A as 41-10643, later civil N-4566V; 42-1574 came from a survivor list."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
