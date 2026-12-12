@@ -35,8 +35,45 @@ function route() {
   try { return new URL((location.hash.slice(1)||'/'),location.origin); }catch {return new URL('/',location.origin);}
 }
 function navigate(path) {location.hash=path;}
-function aircraftCard(a, extra='') {
-  return `<a class="m-list-item" href="#/aircraft/${a.id}"><div class="m-list-title">${escHtml(a.full_designation || a.model)} ${a.tail_number?pill(a.tail_number):''}</div><div class="m-list-meta">${escHtml([a.manufacturer,a.model_name,a.aircraft_name].filter(Boolean).join(' · '))}</div>${extra}</a>`;
+function classificationTags(a) {
+  const extent = OfflineCatalog.airframeExtent(a);
+  const tags = [];
+  if (a.is_replica === true) tags.push('Replica');
+  if (extent && extent !== 'complete') tags.push(OfflineCatalog.extentLabels[extent]);
+  if (!tags.length) return '';
+  return `<div class="record-tags">${tags.map(tag => `<span class="record-tag">${escHtml(tag)}</span>`).join('')}</div>`;
+}
+function airframePlate(a) {
+  const extent = OfflineCatalog.airframeExtent(a);
+  const authenticity = a.is_replica === true ? 'Replica' : a.is_replica === false ? 'Original' : 'Not recorded';
+  return `<dl class="record-plate">
+    <div><dt>Airframe extent</dt><dd>${escHtml(OfflineCatalog.extentLabels[extent] || 'Not recorded')}</dd></div>
+    <div><dt>Original or replica</dt><dd>${escHtml(authenticity)}</dd></div>
+  </dl>`;
+}
+function exhibitEntry(record, exhibit) {
+  const level = OfflineCatalog.presenceLevel(exhibit);
+  const stale = exhibit.presence_confidence === 'confirmed' && level !== 'confirmed';
+  const checked = OfflineCatalog.verificationTime(exhibit.verified_at);
+  const date = Number.isFinite(checked)
+    ? `<time datetime="${escHtml(exhibit.verified_at)}">${escHtml(new Date(checked).toLocaleDateString(undefined, {timeZone:'UTC', dateStyle:'medium'}))}</time>`
+    : '';
+  const presence = stale ? 'Listed · older confirmation' : OfflineCatalog.presenceLabels[level];
+  let verification = date ? `Checked ${date}` : '';
+  if (stale) verification = date ? `Confirmation expired · Last checked ${date}` : 'Confirmation expired · No check date';
+  const evidenceLink = source(exhibit.verified_url, 'View evidence');
+  return `<article class="exhibit-entry">
+    ${record}
+    <div class="exhibit-evidence">
+      <div class="exhibit-labels">${pill(pretty(exhibit.display_status))}
+        <span class="presence presence-${level}">${escHtml(presence)}</span></div>
+      ${verification ? `<p class="evidence-note">${verification}</p>` : ''}
+      ${evidenceLink ? `<p class="evidence-link">${evidenceLink}</p>` : ''}
+    </div>
+  </article>`;
+}
+function aircraftCard(a) {
+  return `<a class="m-list-item" href="#/aircraft/${a.id}"><div class="m-list-title">${escHtml(a.full_designation || a.model)} ${a.tail_number?pill(a.tail_number):''}</div><div class="m-list-meta">${escHtml([a.manufacturer,a.model_name,a.aircraft_name].filter(Boolean).join(' · '))}</div>${classificationTags(a)}</a>`;
 }
 function museumCard(m,extra='') {
   return `<a class="m-list-item" href="#/museums/${m.id}"><div class="m-list-title">${escHtml(m.name)}</div><div class="m-list-meta">${escHtml(place(m))}${m.access_type!=='public'?pill(pretty(m.access_type)):''}</div>${extra}</a>`;
@@ -45,6 +82,29 @@ function searchForm(q,placeholder,filters='') {
   return `<form id="search-form"><div class="m-search"><input name="q" aria-label="Search" value="${escHtml(q)}" placeholder="${escHtml(placeholder)}"><button>Search</button></div>${filters}</form>`;
 }
 function options(values,selected,all) {return `<option value="">${escHtml(all)}</option>`+values.map(v=>`<option value="${escHtml(v)}" ${v===selected?'selected':''}>${escHtml(v)}</option>`).join('');}
+function filterSelect(name, label, selected, choices) {
+  const options = choices.map(([value, label]) =>
+    `<option value="${escHtml(value)}" ${value === selected ? 'selected' : ''}>${escHtml(label)}</option>`);
+  return `<label>${escHtml(label)}<select name="${name}">${options.join('')}</select></label>`;
+}
+function aircraftFilters(filters, sort) {
+  const activeCount = Object.values(filters).filter(Boolean).length;
+  return `<details class="catalog-filters">
+    <summary>Aircraft filters${activeCount ? ` <span class="filter-count">${activeCount} active</span>` : ''}</summary>
+    <div class="filters filter-controls">
+      ${filterSelect('completeness', 'Airframe extent', filters.completeness,
+        [['', 'Any extent'], ['complete', 'Complete'], ['partial', 'Any partial'],
+          ['cockpit', 'Cockpit / nose'], ['fuselage', 'Fuselage only'], ['section', 'Partial section'], ['wreckage', 'Wreckage']])}
+      ${filterSelect('replica', 'Original or replica', filters.replica,
+        [['', 'All records'], ['false', 'Originals'], ['true', 'Replicas']])}
+      ${filterSelect('presence', 'Minimum presence confidence', filters.presence,
+        [['', 'Any confidence'], ['confirmed', 'Confirmed'], ['listed', 'At least listed'], ['reported', 'At least reported']])}
+      ${filterSelect('sort', 'Sort', sort, [['name', 'Designation'], ['manufacturer', 'Manufacturer'], ['tail', 'Registration']])}
+    </div>
+    <p class="muted">Presence filters use on-display exhibits.</p>
+    <button class="m-btn secondary" type="submit">Apply filters</button>
+  </details>`;
+}
 function bindSearch(path) {$('#search-form').onsubmit=e=>{e.preventDefault();navigate(path+'?'+new URLSearchParams(new FormData(e.target)));};}
 function paged(rows,render,params) {
   const pages=Math.max(1,Math.ceil(rows.length/30)), page=Math.max(1,Math.min(pages,Number(params.get('page'))||1));
@@ -54,7 +114,7 @@ function paged(rows,render,params) {
 function dashboard() {
   $('#content').innerHTML=head('Dashboard','Find historic aircraft and the museums that display them.')+
     `<span class="offline-badge">Catalog available offline</span>
-    <div class="m-stats"><a class="m-stat" href="#/aircraft"><div class="m-stat-num">${fmt(catalog.aircraft.length)}</div><div class="m-stat-label">Aircraft</div></a>
+    <div class="m-stats"><a class="m-stat" href="#/aircraft"><div class="m-stat-num">${fmt(catalog.aircraft.length)}</div><div class="m-stat-label">Aircraft records</div></a>
     <a class="m-stat" href="#/museums"><div class="m-stat-num">${fmt(catalog.museums.length)}</div><div class="m-stat-label">Museums</div></a>
     <a class="m-stat m-stat-wide" href="#/globe"><div class="m-stat-num">${new Set(catalog.museums.map(m=>m.country)).size}</div><div class="m-stat-label">Countries · Explore the globe</div></a></div>`+
     card('Quick search',searchForm('','Aircraft, model, alias, or tail number'))+
@@ -64,12 +124,14 @@ function dashboard() {
 }
 function directory(kind,params) {
   const isAircraft=kind==='aircraft',q=params.get('q')||'',country=params.get('country')||'',sort=params.get('sort')||'name';
-  let rows=isAircraft?model.searchAircraft(q):model.searchMuseums(q);
-  if(country)rows=rows.filter(m=>m.country===country);
+  const criteria = Object.fromEntries(['completeness','replica','presence'].map(key => [key, params.get(key) || '']));
+  let rows=isAircraft?model.searchAircraft(q, criteria):model.searchMuseums(q);
+  if(!isAircraft && country)rows=rows.filter(m=>m.country===country);
   rows.sort((a,b)=>String(sort==='manufacturer'?a.manufacturer:sort==='tail'?a.tail_number:isAircraft?(a.full_designation||a.model):a.name).localeCompare(String(sort==='manufacturer'?b.manufacturer:sort==='tail'?b.tail_number:isAircraft?(b.full_designation||b.model):b.name),undefined,{numeric:true})||a.id-b.id);
-  const sortOptions=isAircraft?['name','manufacturer','tail']:['name'];
-  const filters=`<div class="filters">${!isAircraft?`<label>Country<select name="country">${options([...new Set(catalog.museums.map(m=>m.country))].sort(),country,'All countries')}</select></label>`:''}<label>Sort<select name="sort">${sortOptions.map(v=>`<option value="${v}" ${sort===v?'selected':''}>${pretty(v)}</option>`).join('')}</select></label></div>`;
-  $('#content').innerHTML=head(isAircraft?'Aircraft':'Museums',`${fmt(rows.length)} records in your offline catalog.`)+
+  const filters=isAircraft?aircraftFilters(criteria, sort):
+    `<div class="filters"><label>Country<select name="country">${options([...new Set(catalog.museums.map(m=>m.country))].sort(),country,'All countries')}</select></label></div>`;
+  const resultCount = `${fmt(rows.length)} matching ${rows.length === 1 ? 'record' : 'records'} in your offline catalog.`;
+  $('#content').innerHTML=head(isAircraft?'Aircraft':'Museums',resultCount)+
     (!isAircraft?'<div class="actions"><a class="m-btn secondary" href="#/globe">Discovery globe</a></div>':'')+
     card('Search & filter',searchForm(q,isAircraft?'Model, name, alias, tail #':'Museum, city, or country',filters))+card('Directory',paged(rows,isAircraft?aircraftCard:museumCard,params));
   bindSearch('/'+kind);
@@ -77,22 +139,23 @@ function directory(kind,params) {
 function specs(row,fields) {return '<dl class="specs">'+fields.filter(([key])=>row[key]!=null&&row[key]!=='').map(([key,title])=>`<div><dt>${escHtml(title)}</dt><dd>${escHtml(pretty(row[key]))}</dd></div>`).join('')+'</dl>';}
 function aircraftDetail(id) {
   const a=model.aircraft.get(id);if(!a)return missing();
-  const type=model.types.get(a.type_id),links=catalog.exhibits.filter(e=>e.aircraft_id===id),history=catalog.history.filter(h=>h.aircraft_id===id);
+  const type=model.types.get(a.type_id),links=model.exhibitsForAircraft(id),history=catalog.history.filter(h=>h.aircraft_id===id);
   $('#content').innerHTML=`<a class="d-back" href="#/aircraft">← Back to aircraft</a>`+head(label(a),[a.manufacturer,a.model_name,a.aircraft_name].filter(Boolean).join(' · '))+
+    airframePlate(a)+
     `<div class="actions"><button class="m-btn" data-add="${id}">Add to trip</button><a class="m-btn secondary" href="https://airplane.museum/admin/aircraft">Edit online</a></div>`+
+    card('Museum locations',links.map(e=>exhibitEntry(museumCard(model.museums.get(e.museum_id)), e)).join('')||empty('No museum location recorded in this copy.'))+
     card('Airframe details',specs(a,[['manufacturer','Manufacturer'],['model','Model'],['variant','Variant'],['tail_number','Registration'],['construction_number','Construction number'],['operator_country','Operator'],['year_built','Year built'],['aircraft_type','Type'],['role_type','Role']]))+
     (type?card('About the '+(type.designation||type.display_name),`<p class="prose">${escHtml(type.description)}</p><div class="actions">${source(type.source_url,type.source_name||'Source')}${source(type.wikipedia_url,'Wikipedia')}</div>`+specs(type,[['first_flight_year','First flight'],['number_built','Number built'],['crew','Crew'],['engines','Powerplant'],['max_speed_kmh','Max speed (km/h)'],['range_km','Range (km)']])):'')+
     (a.description?card('About this airframe',`<p class="prose">${escHtml(a.description)}</p>`):'')+
-    card('Museum locations',links.map(e=>museumCard(model.museums.get(e.museum_id),`<div>${pill(pretty(e.display_status))}</div>`)).join('')||empty('No museum location recorded in this copy.'))+
     (a.aliases?.length?card('Also known as',a.aliases.map(pill).join('')):'')+
     card('History',history.sort((x,y)=>(x.event_year||0)-(y.event_year||0)||x.id-y.id).map(h=>`<div class="stop"><h3>${escHtml(h.event_year||'Date unknown')} · ${escHtml(h.title)}</h3><p class="prose">${escHtml(h.description)}</p>${source(h.source_url,h.source_name||'Source')}</div>`).join('')||empty('No published milestones in this copy.'));
 }
 function museumDetail(id) {
   const m=model.museums.get(id);if(!m)return missing();
-  const links=catalog.exhibits.filter(e=>e.museum_id===id);
+  const links=model.exhibitsAtMuseum(id);
   $('#content').innerHTML=`<a class="d-back" href="#/museums">← Back to museums</a>`+head(m.name,place(m))+
     card('Visiting',`<p>${pill(pretty(m.access_type||'public'))}</p><p>${escHtml(m.address||'Address not recorded.')}</p><p class="muted">Confirm opening times and visitor access before traveling.</p><div class="actions">${source(m.website,'Museum website')}${OfflineCatalog.located(m)?source(`https://www.google.com/maps/dir/?api=1&destination=${m.latitude},${m.longitude}`,'Directions online'):''}</div>${OfflineCatalog.located(m)?`<button class="m-btn secondary" data-start="${id}">Start a trip here</button>`:''}`)+
-    card(`Collection · ${links.length}`,links.map(e=>aircraftCard(model.aircraft.get(e.aircraft_id),pill(pretty(e.display_status)))).join('')||empty('No aircraft recorded in this copy.'));
+    card(`Collection · ${links.length}`,links.map(e=>exhibitEntry(aircraftCard(model.aircraft.get(e.aircraft_id)), e)).join('')||empty('No aircraft recorded in this copy.'));
 }
 function originFields() {return `<div class="filters"><label>Latitude<input class="m-input" name="latitude" type="number" min="-90" max="90" step="any" required value="${escHtml(draft.latitude)}"></label><label>Longitude<input class="m-input" name="longitude" type="number" min="-180" max="180" step="any" required value="${escHtml(draft.longitude)}"></label></div><div class="actions"><button type="button" class="m-btn secondary" data-location="1">Use my location</button><a class="m-btn secondary" href="#/museums">Choose a museum</a></div><p class="muted">Location can work offline. New city/postal-code lookup requires the website.</p>`;}
 function readOrigin(form) {const values=new FormData(form);if(values.get('latitude')===''||values.get('longitude')==='')throw Error('Enter both coordinates.');draft.latitude=Number(values.get('latitude'));draft.longitude=Number(values.get('longitude'));return {latitude:draft.latitude,longitude:draft.longitude};}
@@ -112,7 +175,7 @@ async function trips() {
     card('Aircraft to see',`<div id="targets">${tripTargets()}</div><form id="trip-search" class="m-search"><input name="q" aria-label="Find aircraft for trip" placeholder="Search aircraft or model"><button>Search</button></form><div id="trip-matches"></div>`)+
     card('Plan your visit',`<form id="trip-form">${originFields()}<div class="filters"><label>Radius (miles)<input name="radius" type="number" min="1" max="5000" value="${draft.radius}" required></label><label>Maximum stops<input name="stops" type="number" min="1" max="8" value="${draft.stops}" required></label></div><label class="check"><input name="round" type="checkbox" ${draft.round?'checked':''}> Return to start</label><button class="m-btn" type="submit">Build offline itinerary</button></form>`)+
     `<div id="trip-result"></div>`+card('Saved trips','<div id="saved-trips">Loading…</div>');
-  $('#trip-search').onsubmit=e=>{e.preventDefault();const rows=model.searchAircraft(new FormData(e.target).get('q')).slice(0,8);$('#trip-matches').innerHTML=rows.map(a=>`<div class="m-list-item"><div class="m-list-title">${escHtml(label(a))}</div><div class="actions"><button class="m-btn secondary" data-add="${a.id}">This airframe</button><button class="m-btn secondary" data-model="${a.id}">Any ${escHtml(a.model)}</button></div></div>`).join('')||empty('No matches.');};
+  $('#trip-search').onsubmit=e=>{e.preventDefault();const rows=model.searchAircraft(new FormData(e.target).get('q')).slice(0,8);$('#trip-matches').innerHTML=rows.map(a=>`<div class="m-list-item"><div class="m-list-title">${escHtml(label(a))}</div>${classificationTags(a)}<div class="actions"><button class="m-btn secondary" data-add="${a.id}">This airframe</button><button class="m-btn secondary" data-model="${a.id}">Any ${escHtml(a.model)}</button></div></div>`).join('')||empty('No matches.');};
   $('#trip-form').onsubmit=e=>{e.preventDefault();try {
     const origin=readOrigin(e.target),form=new FormData(e.target);draft.radius=Number(form.get('radius'));draft.stops=Number(form.get('stops'));draft.round=form.has('round');
     currentTrip=model.plan({origin,targets,max_stops:draft.stops,radius_miles:draft.radius,round_trip:draft.round});renderTrip(currentTrip);
