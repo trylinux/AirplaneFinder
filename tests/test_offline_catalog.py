@@ -1,6 +1,7 @@
 import gzip
 import hashlib
 import json
+from datetime import datetime, timedelta, timezone
 
 from models import AircraftFact, AircraftHistoryEvent, AircraftType
 from offline_catalog import KINDS, database_snapshot, publish_snapshot
@@ -56,6 +57,35 @@ def test_new_snapshot_handles_deletions_and_preserves_inflight_version(client, m
     assert client.get('/api/v1/offline/manifest').json['revision'] == second['revision']
     assert client.get(first['download_path']).status_code == 200
     assert json.loads(gzip.decompress(client.get(second['download_path']).data))['aircraft'] == []
+
+
+def test_snapshot_exports_airframe_extent_and_per_museum_presence(
+        client, make_aircraft, make_museum, make_link, db_session, tmp_path):
+    aircraft = make_aircraft(completeness='cockpit', is_replica=True)
+    recent = make_link(aircraft, make_museum(name='Recent Museum'))
+    recent.presence_confidence = 'confirmed'
+    recent.verified_at = datetime.now(timezone.utc).date()
+    recent.verified_url = 'https://example.org/collection'
+    stale = make_link(aircraft, make_museum(name='Stale Museum'))
+    stale.presence_confidence = 'confirmed'
+    stale.verified_at = recent.verified_at - timedelta(days=731)
+    stale.verified_url = 'file:///old-source'
+    db_session.commit()
+
+    manifest = publish_snapshot(database_snapshot(), tmp_path)
+    client.application.config['OFFLINE_CATALOG_DIR'] = str(tmp_path)
+    document = json.loads(gzip.decompress(client.get(manifest['download_path']).data))
+
+    record = document['aircraft'][0]
+    assert record['completeness'] == 'cockpit'
+    assert record['is_replica'] is True
+    exhibits = {link['id']: link for link in document['exhibits']}
+    assert exhibits[recent.id]['presence_effective'] == 'confirmed'
+    assert exhibits[recent.id]['verified_at'] == recent.verified_at.isoformat()
+    assert exhibits[recent.id]['verified_url'] == recent.verified_url
+    assert exhibits[stale.id]['presence_confidence'] == 'confirmed'
+    assert exhibits[stale.id]['presence_effective'] == 'listed'
+    assert exhibits[stale.id]['verified_url'] is None
 
 
 def test_unchanged_snapshot_keeps_revision_and_timestamp(tmp_path):

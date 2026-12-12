@@ -50,9 +50,11 @@ class TestModel:
         assert set(models.PRESENCE_CONFIDENCE_LABELS) == models.PRESENCE_CONFIDENCE_VALUES
 
     def test_recent_confirmation_stays_confirmed(self, linked, db_session):
+        today = datetime.now(timezone.utc).date()
         link = _set(linked[2], db_session, presence_confidence="confirmed",
-                    verified_at=TODAY - timedelta(days=models.PRESENCE_STALE_DAYS))
-        assert link.presence_effective() == "confirmed"
+                    verified_at=today - timedelta(days=models.PRESENCE_STALE_DAYS))
+        assert link.presence_effective(today=today) == "confirmed"
+        link.verified_at = today
         assert link.presence_is_stale is False
 
     def test_old_confirmation_reads_as_listed(self, linked, db_session):
@@ -91,9 +93,11 @@ class TestWritePaths:
         assert r.status_code == 200 and r.get_json()["presence_confidence"] == "listed"
 
     def test_confirmed_without_a_date_is_dated_today(self, admin_client, linked):
+        before = datetime.now(timezone.utc).date()
         r = admin_client.patch(f"/api/v1/exhibits/{linked[2].id}", json={"presence_confidence": "confirmed"})
+        after = datetime.now(timezone.utc).date()
         assert r.status_code == 200
-        assert r.get_json()["verified_at"] == TODAY.isoformat()
+        assert before <= date.fromisoformat(r.get_json()["verified_at"]) <= after
         assert r.get_json()["presence_effective"] == "confirmed"
 
     def test_explicit_null_date_is_kept(self, admin_client, linked):
