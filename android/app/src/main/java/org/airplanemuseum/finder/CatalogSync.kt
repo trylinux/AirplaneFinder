@@ -17,7 +17,7 @@ object CatalogSync {
             val manifest = context.assets.open("seed/manifest.json").bufferedReader().use { JSONObject(it.readText()) }
             // AAPT transparently expands assets ending in .gz; retain exact checksum bytes.
             val packed = context.assets.open("seed/catalog.snapshot").use { SnapshotProtocol.readLimited(it, SnapshotProtocol.MAX_PACKED) }
-            database.replace(SnapshotProtocol.decode(packed, manifest), manifest)
+            database.replace(packed, manifest)
         }
     }
     fun enqueue(context: Context, manual: Boolean = false) {
@@ -72,7 +72,7 @@ object CatalogSync {
         val old = database.catalog().meta()?.let { JSONObject(it.manifest) }
         if (revision != old?.optString("revision")) {
             val bytes = download(path, SnapshotProtocol.MAX_PACKED)
-            database.replace(SnapshotProtocol.decode(bytes, manifest), manifest)
+            database.replace(bytes, manifest)
         }
         context.getSharedPreferences("sync", Context.MODE_PRIVATE).edit()
             .putString("last_checked", Instant.now().toString()).remove("error").apply()

@@ -2,7 +2,6 @@ package org.airplanemuseum.finder
 
 import android.content.Context
 import androidx.room.*
-import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.io.FileInputStream
@@ -31,12 +30,20 @@ interface CatalogDao {
 @Database(entities = [CatalogRecord::class, CatalogMeta::class, SavedTrip::class], version = 1, exportSchema = true)
 abstract class CatalogDatabase : RoomDatabase() {
     abstract fun catalog(): CatalogDao
-    fun replace(document: JSONObject, manifest: JSONObject) {
-        val rows = SnapshotProtocol.validate(document, manifest)
+    fun replace(bytes: ByteArray, manifest: JSONObject) {
         runInTransaction {
-            catalog().clearCatalog()
-            rows.chunked(500).forEach { catalog().insertRecords(it) }
-            catalog().setMeta(CatalogMeta(manifest = manifest.toString()))
+            val dao = catalog()
+            val batch = ArrayList<CatalogRecord>(500)
+            dao.clearCatalog()
+            SnapshotProtocol.readRecords(bytes, manifest) { record ->
+                batch.add(record)
+                if (batch.size == 500) {
+                    dao.insertRecords(batch)
+                    batch.clear()
+                }
+            }
+            if (batch.isNotEmpty()) dao.insertRecords(batch)
+            dao.setMeta(CatalogMeta(manifest = manifest.toString()))
         }
     }
     fun openDocument(context: Context): InputStream {
