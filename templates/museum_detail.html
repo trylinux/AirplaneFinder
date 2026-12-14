@@ -17,7 +17,16 @@
     <h1 class="d-title">{{ museum.name }}</h1>
     <p class="d-place-loc" style="font-size:21px;margin-top:12px">{{ place }}</p>
 
-    <section class="d-section">
+    {% if events %}
+    {# Tabs only exist when there is a second panel. Without JS both panels
+       show in order and these are plain in-page links. #}
+    <nav class="d-tabs" role="tablist" aria-label="Museum sections">
+        <a href="#aircraft" id="tabbtn-aircraft" role="tab" aria-controls="aircraft" aria-selected="true">Aircraft <span class="num">{{ links | length }}</span></a>
+        <a href="#events" id="tabbtn-events" role="tab" aria-controls="events" aria-selected="false" tabindex="-1">Events <span class="num">{{ events | length }}</span></a>
+    </nav>
+    {% endif %}
+
+    <section class="d-section" id="aircraft"{% if events %} role="tabpanel" aria-labelledby="tabbtn-aircraft"{% endif %}>
         <h2><span>On display <span class="num" style="color:var(--ink-2)">{{ links | length }}</span></span></h2>
         {% if links %}
         {% set levels = links | map(attribute='presence_level') | list %}
@@ -55,6 +64,47 @@
         {% endif %}
     </section>
 
+    {% if events %}
+    <section class="d-section" id="events" role="tabpanel" aria-labelledby="tabbtn-events">
+        <h2><span>Events <span class="num" style="color:var(--ink-2)">{{ events | length }}</span></span></h2>
+        <div class="table-scroll">
+        <table class="register ev-list">
+            <thead><tr><th>When</th><th>Event</th><th>Here as</th></tr></thead>
+            <tbody>
+            {% for it in events %}
+            {% set ev = it.event %}{% set nxt = it.next %}
+            <tr class="ev-row ev-{{ ev.status }}">
+                <td class="ev-when">
+                    {% if ev.status in ('paused', 'discontinued') %}
+                        <span class="ev-flag">{{ ev.status_label }}</span>
+                    {% elif nxt and nxt.cancelled %}
+                        <span class="ev-flag">{{ nxt.year }} cancelled</span>
+                    {% elif nxt and nxt.is_dated %}
+                        <span class="num">{{ nxt.label }}</span>{% if nxt.tentative %} <span class="ev-flag">Tentative</span>{% endif %}
+                    {% elif nxt %}
+                        <span class="ev-tba">{{ nxt.label }}</span>
+                    {% else %}
+                        <span class="ev-tba">Next date not announced</span>
+                    {% endif %}
+                    {% if it.last %}<span class="ev-last">Last held {{ it.last.label }}</span>{% endif %}
+                </td>
+                <td>
+                    {% set url = ev.website | safe_http_url %}
+                    {% if url %}<a class="d-item-title" href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ ev.name }} ↗</a>{% else %}<span class="d-item-title">{{ ev.name }}</span>{% endif %}
+                    <span class="ev-meta">{{ ev.category_label }}{% if ev.frequency %} · {{ ev.frequency }}{% endif %}</span>
+                    {% if ev.description %}<span class="ev-desc">{{ ev.description }}</span>{% endif %}
+                    {% if it.partners %}<span class="ev-meta">Also at {% for m in it.partners %}<a href="/museums/{{ m.id }}#events">{{ m.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}
+                </td>
+                <td><span class="ev-role ev-role-{{ it.role }}">{{ it.role_label }}</span></td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div>
+        <p class="d-note">Dates come from each event's organiser and do change. Check the event's own website before you travel.</p>
+    </section>
+    {% endif %}
+
     {% include "_sources.html" %}
   </article>
 
@@ -67,6 +117,7 @@
                 {% if museum.address %}<dt>Address</dt><dd style="font-family:var(--serif)">{{ museum.address }}{% if museum.postal_code %}, {{ museum.postal_code }}{% endif %}</dd>
                 {% elif museum.postal_code %}<dt>Postcode</dt><dd class="mono">{{ museum.postal_code }}</dd>{% endif %}
                 {% if museum.region %}<dt>Region</dt><dd>{{ museum.region }}</dd>{% endif %}
+                {% if next_event %}<dt>Next event</dt><dd><a href="#events" class="js-open-events">{{ next_event.event.name }}</a><br><span class="num">{{ next_event.next.label }}</span></dd>{% endif %}
                 {% if museum.latitude is not none and museum.longitude is not none %}
                 <dt>Position</dt><dd class="num">{{ '%.4f' % museum.latitude }}, {{ '%.4f' % museum.longitude }}</dd>
                 {% endif %}
@@ -108,6 +159,40 @@
 <script src="{{ url_for('static', filename='js/location-inset.js') }}?v=inset-1"></script>
 {% endif %}
 <script nonce="{{ csp_nonce }}">
+(function () {
+    /* Aircraft / Events tabs. Server renders both panels; JS hides one.
+       The URL hash picks the tab, so /museums/34#events links straight in. */
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.d-tabs [role=tab]'));
+    if (!tabs.length) return;
+    function show(id, focus) {
+        tabs.forEach(function (t) {
+            var on = t.getAttribute('aria-controls') === id;
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            t.tabIndex = on ? 0 : -1;
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+            if (on && focus) t.focus();
+        });
+    }
+    tabs.forEach(function (t, i) {
+        t.addEventListener('click', function (e) {
+            e.preventDefault();
+            show(t.getAttribute('aria-controls'));
+            history.replaceState(null, '', '#' + t.getAttribute('aria-controls'));
+        });
+        t.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+            show(next.getAttribute('aria-controls'), true);
+        });
+    });
+    document.querySelectorAll('.js-open-events').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+            e.preventDefault(); show('events'); history.replaceState(null, '', '#events');
+            document.getElementById('tabbtn-events').scrollIntoView({block: 'start'});
+        });
+    });
+    show(location.hash === '#events' ? 'events' : 'aircraft');
+})();
 (function () {
     /* Whole row opens the aircraft; the designation is a real link too. */
     document.querySelectorAll('#ac-list tr[data-href]').forEach(function (row) {

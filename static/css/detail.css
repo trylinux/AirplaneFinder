@@ -240,3 +240,31 @@ a.learn-mention:hover { color: var(--magenta); }
 .d-learn { margin-top: 24px; }
 .d-learn h2 { font-family: var(--display); font-size: 20px; margin: 0; }
 .type-learn { font-family: var(--ui); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; margin-left: 6px; color: var(--magenta); }
+
+/* Museum page: Aircraft / Events tabs and the events register. */
+.d-tabs { display: flex; gap: 4px; margin-top: 34px; border-bottom: 2px solid var(--ink); }
+.d-tabs a {
+    padding: 8px 16px 7px; margin-bottom: -2px; border: 2px solid transparent; border-bottom: 0;
+    font-family: var(--display); font-size: 16px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2);
+}
+.d-tabs a[aria-selected="true"] { border-color: var(--ink); background: var(--paper-2); color: var(--ink); padding-bottom: 9px; }
+.d-tabs a .num { margin-left: 6px; font-family: var(--ui); font-weight: 500; letter-spacing: 0; }
+.d-tabs + .d-section { margin-top: 28px; }
+.d-tabs ~ #events:not([hidden]) { margin-top: 28px; }
+.ev-list td { vertical-align: top; }
+.ev-when { white-space: nowrap; min-width: 9.5em; }
+.ev-when .num { font-weight: 500; }
+.ev-last, .ev-meta { display: block; font-family: var(--ui); font-size: 14px; color: var(--ink-2); margin-top: 3px; }
+.ev-meta a { color: var(--magenta); }
+.ev-desc { display: block; font-family: var(--serif); font-size: 16px; line-height: 1.45; margin-top: 5px; max-width: var(--measure); }
+.ev-tba { font-family: var(--ui); font-size: 15px; color: var(--ink-2); white-space: normal; }
+.ev-flag { display: inline-block; font-family: var(--display); font-size: 12px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; border: 1px solid var(--ink-2); color: var(--ink-2); padding: 1px 6px; }
+.ev-role { font-family: var(--ui); font-size: 14px; white-space: nowrap; }
+.ev-role-host { color: var(--magenta); font-weight: 600; }
+.ev-paused td, .ev-discontinued td { color: var(--ink-2); }
+@media (max-width: 700px) {
+    .ev-list thead { display: none; }
+    .ev-list tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .ev-list td { display: block; border: 0; padding: 2px 0; }
+    .ev-when { white-space: normal; }
+}
