@@ -1,0 +1,44 @@
+{
+ "3082": {
+  "url": "http://www.twinbeech.com/a-26hellsbelle.htm",
+  "serial": "N126HK",
+  "variant_site": "Douglas A-26C Invader",
+  "status": "on_display",
+  "f": "A glass-nosed 1945 A-26C named Hell's Belle, bought in 2024 from a Carson City collection where it had sat outdoors; it was never converted to a tanker or executive aircraft and has only about 1,600 hours. Volunteers are refitting its wartime bomb racks and gunner's equipment, and it flies to California airshows and flew to AirVenture in 2026.",
+  "issues": [
+   "registration not given on museum pages; N126HK confirmed via secondary source vintageaviationnews.com (Stockton Field Aviation Museum Acquires A-26C)",
+   "airworthy flying exhibit, frequently away at airshows",
+   "DB aircraft_name null; museum names it Hell's Belle",
+   "source note: first-party: Vintage Aircraft/twinbeech.com, operator of the museum; also events.html"
+  ],
+  "confidence": "high"
+ },
+ "3083": {
+  "url": "http://www.twinbeech.com/STOCKTON_FIELD_PAGE.htm",
+  "serial": "41-27603",
+  "variant_site": "Beechcraft AT-11 Kansan",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "restoration page for 41-27603 is dead (404); only an old menu link remains",
+   "old shop page describes the AT-11 restoration as a customer's aircraft, not museum-owned; current For Sale page lists a 1942 AT-11 project (identity not stated) - possibly elsewhere/sold",
+   "source note: first-party menu link 'Restoration of AT-11 41-27603'; target at-11project.htm returns 404"
+  ],
+  "confidence": "low"
+ },
+ "3084": {
+  "url": "http://www.twinbeech.com/PV-1superventuraN183PL.htm",
+  "serial": "N183PL",
+  "variant_site": "Lockheed PV-1 Ventura (civil 'Super Ventura' executive conversion)",
+  "status": "under_restoration",
+  "f": "An executive-converted Ventura fitted out for 14 occupants with a couch, club seating and bar, still certified for single-pilot operation. Its systems were found largely intact; the wheels and brakes have been overhauled and both engine QECs removed to be rebuilt with R-2800CB engines.",
+  "issues": [
+   "page presents it as Taigh Ramey/Vintage Aircraft project; museum ownership not stated",
+   "not listed on museum event pages (which list A-26, D-18S, L-5); page last updated c.2024",
+   "DB aliases include unrelated types (Shooting Star, T-33, T-Bird, Seastar, Lodestar) - alias hygiene",
+   "source note: first-party: Vintage Aircraft/twinbeech.com"
+  ],
+  "confidence": "medium"
+ }
+}

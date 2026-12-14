@@ -1,0 +1,48 @@
+{
+ "28261": {
+  "url": "https://erzsebettaborok.hu/zankai-haditechnikai-park/",
+  "serial": "4405",
+  "variant_site": "MiG-21 MF (park text)",
+  "status": "on_display",
+  "f": "Outdoor exhibit in the Zánka camp military-technology park, opened as a camp programme venue from summer 2025 with Ministry of Defence support. Photographed in Hungarian Air Force green/sand camouflage with red nose number 4405.",
+  "issues": [
+   "mismatch vs DB: variant - operator text calls it MiG-21 MF, DB/OSM say bis(z); photo shows a deep dorsal spine more consistent with bis, unresolved",
+   "serial 4405 read only from operator photo (not in DB)"
+  ],
+  "confidence": "medium"
+ },
+ "28262": {
+  "url": "https://erzsebettaborok.hu/zankai-haditechnikai-park/",
+  "serial": null,
+  "variant_site": "Mi-24 D",
+  "status": "on_display",
+  "f": "Attack helicopter displayed in the Zánka camp military-technology park, which children and accompanying adults at the Erzsébet camp can visit after registering.",
+  "issues": [
+   "no serial visible on operator page/photos"
+  ],
+  "confidence": "medium"
+ },
+ "28263": {
+  "url": "https://erzsebettaborok.hu/zankai-haditechnikai-park/",
+  "serial": "10435",
+  "variant_site": "Mi-8 (sub-variant not stated)",
+  "status": "on_display",
+  "f": "Transport helicopter in the Zánka park wearing Hungarian sand/green camouflage, side number 10435, used as a stop on guided group tours.",
+  "issues": [
+   "not named in the operator text (which lists MiG-21 MF, Mi-24 D, V750); presence confirmed only from an operator photo",
+   "serial 10435 read only from photo; T sub-variant not verified"
+  ],
+  "confidence": "medium"
+ },
+ "28264": {
+  "url": "https://erzsebettaborok.hu/zankai-haditechnikai-park/",
+  "serial": null,
+  "variant_site": "V750 air-defence missile",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "operator text names a V750 missile only; VU sub-variant and SZM-63 launcher not verified, no photo"
+  ],
+  "confidence": "medium"
+ }
+}

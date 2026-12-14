@@ -1,0 +1,134 @@
+{
+  "museum_id": 33,
+  "aircraft_patches": [
+    {
+      "id": 15759,
+      "expect": [
+        "Hudson",
+        "A16-199"
+      ],
+      "set": {
+        "variant": "IV"
+      },
+      "why": "Hudson Mk IV per RAF Museum Collections Online."
+    },
+    {
+      "id": 15764,
+      "expect": [
+        "Twin Pioneer",
+        "XL993"
+      ],
+      "set": {
+        "variant": "CC.2"
+      },
+      "why": "Twin Pioneer CC.2 per RAF Museum Collections Online."
+    },
+    {
+      "id": 15782,
+      "expect": [
+        "B-24",
+        "KN751"
+      ],
+      "set": {
+        "variant": "B.VIII",
+        "aliases": [
+          "B24L",
+          "B-24L",
+          "Liberator VI",
+          "B24",
+          "Liberator",
+          "Liberator Express",
+          "LiberatorExpress",
+          "Privateer",
+          "Liberator B.VIII"
+        ]
+      },
+      "why": "Liberator B.VIII per RAF Museum Collections Online."
+    },
+    {
+      "id": 15798,
+      "expect": [
+        "Cadet",
+        "XA302"
+      ],
+      "set": {
+        "model": "Type 31",
+        "variant": null,
+        "model_name": "Tandem Tutor",
+        "aliases": [
+          "Cadet TX3",
+          "Slingsby T31B",
+          "T31B",
+          "Cadet",
+          "Cadet TX.3",
+          "T.31"
+        ]
+      },
+      "why": "XA302 is a Slingsby Type 31 Tandem Tutor per RAF Museum Collections Online."
+    },
+    {
+      "id": 15757,
+      "expect": [
+        "Tempest",
+        "NV778"
+      ],
+      "set": {
+        "variant": "TT.5",
+        "aliases": [
+          "Tempest V",
+          "Tempest TT5",
+          "Tempest"
+        ]
+      },
+      "why": "NV778 is a Tempest TT.5 per RAF Museum Collections Online."
+    },
+    {
+      "id": 15734,
+      "expect": [
+        "R.E.8",
+        null
+      ],
+      "set": {
+        "tail_number": "A3930"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 15766,
+      "expect": [
+        "Snipe",
+        null
+      ],
+      "set": {
+        "tail_number": "E6655"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15766,
+      "expect": [
+        "Snipe",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-426309/)."
+    },
+    {
+      "aircraft_id": 15776,
+      "expect": [
+        "Wallace",
+        "K6035"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://collections.rafmuseum.org.uk/collection/object/object-3415/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

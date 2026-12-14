@@ -1,0 +1,91 @@
+{
+ "8464": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": "N9645 (c/n 5-AT-8)",
+  "variant_site": "Ford 5-AT-B Tri-Motor",
+  "status": "on_display",
+  "f": "Flyable 1929-era Tri-Motor bought from the Evergreen Aviation and Space Museum in Oregon, arriving at Port Clinton in July 2014. It previously carried the name City of Wichita and was earmarked for lease to the EAA for touring.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "site spec table also shows NC-9684 for this airframe, conflicting with N9645 (NC9684 is the DB registration of record 8465); likely a site copy error but worth checking",
+   "status not confirmed: page only says flyable and to be leased to EAA; DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "8465": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": "N9667 (serial #13)",
+  "variant_site": "Ford 5-AT-40 Tri-Motor (Island Airlines)",
+  "status": "under_restoration",
+  "f": "Former Island Airlines Tri-Motor that served the Lake Erie islands, being returned to flying condition in the museum hangar by the Tri-Motor Heritage Foundation and EAA Chapter 1247 in a restoration lasting more than a decade.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "mismatch vs DB: serial - site gives registration N9667 and serial #13, DB has N9684 / c/n 5-AT-40 (site uses 5-AT-40 as the type designation, not c/n); needs FAA registry check",
+   "DB claim of autumn 2026 engine runs not verifiable from stored copy"
+  ],
+  "confidence": "low"
+ },
+ "8463": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": null,
+  "variant_site": "North American B-25J Mitchell",
+  "status": "on_display",
+  "f": "B-25J accepted into service in 1945 from the Kansas City plant, later flown under names including The Devil Made Me Do It, Man Of War and Martha Jean. The museum bought it in 2011 and named it after benefactor George V. Woodling once its restoration finished in spring 2012.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "serial 44-86777 not published on museum page; unverified",
+   "DB description says acquired 2010, museum says purchased 2011",
+   "status not stated by museum; DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "8467": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "unverified: not listed in stored copy of collection page (copy likely predates the 2022 acquisition); not marked not_on_site"
+  ],
+  "confidence": "low"
+ },
+ "8468": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": null,
+  "variant_site": "Boeing-Stearman Model 75 (PT-17)",
+  "status": "on_display",
+  "f": "Stearman formerly owned by the late Jim Drakage and named for Tuskegee Airman Lt. Col. (Ret.) Harold H. Brown; the museum described it as its newest addition.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "no serial/registration published",
+   "status not stated by museum; DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "8469": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": null,
+  "variant_site": "Denight Special DDT Midget pylon racer #97",
+  "status": "on_display",
+  "f": "Midget-class racer designed by Nick D'Apuzzo and built by Bart Denight, debuting at the 1949 Cleveland National Air Races at about 190 mph and later racing as Miss Dallas. Restored by Ed Fisher, it was bought back from a Texas owner by the Society of Air Racing Historians and donated to the museum in 2017.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "status not stated by museum; DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "8466": {
+  "url": "http://www.libertyaviationmuseum.org/collection/aircraft.html",
+  "serial": "BuNo 91436 / N9569Z",
+  "variant_site": "General Motors (Eastern Aircraft) TBM-3E Avenger",
+  "status": "on_display",
+  "f": "Trenton-built TBM-3E accepted by the Navy in August 1945 too late for combat and stricken in 1956. In civil hands it sprayed crops, fought fires and served as a wind machine in Phoenix before an auction in 1985, a Florida rebuild, and work by Charlie Cartledge's team in Wadsworth, Ohio; Lake Erie Warbirds now fly it at events.",
+  "issues": [
+   "source is a WebFetch stored copy of unknown date (live site fails TLS for curl; live WebFetch of collection pages returned ROBOTS_UNREACHABLE); content appears to predate 2022",
+   "museum page does not say whether the museum owns it (operated by Lake Erie Warbirds)"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,1095 @@
+{
+ "71": {
+  "url": "https://www.marchfield.org/u-9a-aero-commander/",
+  "serial": "52-6218",
+  "variant_site": "U-9A Aero Commander (ex YL-26A)",
+  "status": "on_display",
+  "f": "Served the US Army from 1952 as a YL-26A liaison transport and was redesignated U-9A in the 1962 tri-service renumbering, ending its career at Fort Eustis, Virginia. It was repainted in its original Army green-and-white scheme in 2002 and is on loan from the NMUSAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "72": {
+  "url": "https://www.marchfield.org/an-2-colt/",
+  "serial": "ANATDSR-IR-16550",
+  "variant_site": "An-2 Colt (1975 build)",
+  "status": "on_display",
+  "f": "A 1975-built An-2 that had been left abandoned in Bahia de los Angeles, Baja California, where the local ejido claimed it. Volunteer Mike Alex donated it to the museum in October 2000.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "73": {
+  "url": "https://www.marchfield.org/c-45j-expediter/",
+  "serial": "BuNo 44588",
+  "variant_site": "C-45J / SNB (Navy Beech 18)",
+  "status": "on_display",
+  "f": "Ex-US Navy SNB, Bureau Number 44588, which left military service in 1960 and later flew on a civil registration. It was flown into the museum from Moore Field, Texas, on 1 May 1981 with about 13,400 total hours and is on NMUSAF loan.",
+  "issues": [
+   "museum page identifies it as a Navy SNB; DB C-45J is the post-1962 designation for the same type - acceptable"
+  ],
+  "confidence": "high"
+ },
+ "74": {
+  "url": "https://www.marchfield.org/t-34a-mentor-2/",
+  "serial": "52-7648",
+  "variant_site": "T-34A Mentor",
+  "status": "on_display",
+  "f": "Built in 1953 and used as a USAF primary trainer, 52-7648 later flew with the Civil Air Patrol and the March AFB Aero Club before joining the museum in 2022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "75": {
+  "url": "https://www.marchfield.org/t-34a-mentor/",
+  "serial": "53-3347",
+  "variant_site": "T-34A Mentor",
+  "status": "on_display",
+  "f": "A 1953 T-34A that trained Air Force pilots, later based at Barksdale AFB and then with the March AFB Aero Club, before transfer to the museum in 2022.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "76": {
+  "url": "https://www.marchfield.org/ah-1f-cobra/",
+  "serial": "69-16416",
+  "variant_site": "AH-1F Cobra",
+  "status": "on_display",
+  "f": "US Army AH-1F 69-16416, nicknamed \"Sweet Sixteen\" by its Gulf War crew after the last digits of its serial and its record of never being hit despite combat in both Vietnam and the Gulf. It is on loan from the US Army.",
+  "issues": [
+   "DB aircraft_name empty; museum gives nickname \"Sweet Sixteen\""
+  ],
+  "confidence": "high"
+ },
+ "77": {
+  "url": "https://www.marchfield.org/p-39q-airacobra/",
+  "serial": "42-2000 (core airframe, as printed)",
+  "variant_site": "P-39Q Airacobra (composite)",
+  "status": "on_display",
+  "f": "A composite Airacobra built around a P-39Q delivered from Buffalo in June 1943, combined with P-39 parts David Tallichet recovered from New Guinea jungle in the 1970s. The Q-model served with stateside units in South Carolina and Washington and has been at the museum on NMUSAF loan since 1985.",
+  "issues": [
+   "serial: DB tail_number null; museum prints core airframe as 42-2000 (looks truncated - verify full serial)"
+  ],
+  "confidence": "medium"
+ },
+ "78": {
+  "url": "https://www.marchfield.org/p-59a-airacomet/",
+  "serial": "44-22614",
+  "variant_site": "P-59A Airacomet",
+  "status": "on_display",
+  "f": "Accepted in September 1944 and flown by the 412th Fighter Group at Muroc, 44-22614 came to March Field in 1945 and was retired months later. Returned as a truckload of parts in 1980, it was rebuilt by volunteers over 17 years and is described as the only surviving production P-59A.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "79": {
+  "url": "https://www.marchfield.org/oh-58-kiowa/",
+  "serial": null,
+  "variant_site": "OH-58A Kiowa",
+  "status": "on_display",
+  "f": "A Gulf War veteran that flew with the 3rd Armored Cavalry Regiment in Iraq, later lent to the Riverside County Sheriff's aviation unit under a GSA program and transferred to the museum in 2018.",
+  "issues": [
+   "serial: DB 71-61668 not stated on museum page - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "80": {
+  "url": "https://www.marchfield.org/uh-1b-iroquois-huey/",
+  "serial": "62-12537",
+  "variant_site": "UH-1B Iroquois",
+  "status": "on_display",
+  "f": "Spent decades bolted to a tower in Rialto as a San Bernardino County rappelling trainer before the sheriff's aviation unit handed it over. Paint stripping during restoration revealed 1st Squadron, 4th Cavalry insignia, battle repairs and an M75 grenade-launcher nose, marking it as a Vietnam gunship of D Troop.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "81": {
+  "url": "https://www.marchfield.org/uh-1d-iroquois/",
+  "serial": "66-925",
+  "variant_site": "UH-1D Iroquois",
+  "status": "on_display",
+  "f": "UH-1D 66-925 flew with the 187th Assault Helicopter Company in Vietnam; on 22 November 1967 its pilot, Major Evart Robeson, was mortally wounded by ground fire while inserting 25th Infantry Division troops north of Saigon.",
+  "issues": [
+   "serial: DB tail_number null; museum gives 66-925 (i.e. 66-00925) - add"
+  ],
+  "confidence": "high"
+ },
+ "82": {
+  "url": "https://www.marchfield.org/uh-1f-iroquois/",
+  "serial": "63-13143",
+  "variant_site": "UH-1F Iroquois",
+  "status": "on_display",
+  "f": "An Air Force UH-1F, the turbine Huey variant built to support ICBM sites, restored in 1999 in the markings of its SAC missile-support role.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "83": {
+  "url": "https://www.marchfield.org/b-8m-gyrocopter-2/",
+  "serial": null,
+  "variant_site": "Bensen B-8M Gyrocopter",
+  "status": "on_display",
+  "f": "A Bensen B-8M donated on 19 January 1991 by Adeline Weigandt of Huntington Beach and listed as on loan from the NMUSAF.",
+  "issues": [
+   "museum lists three B-8M pages; this record matches page 2 (1991 Weigandt donation)"
+  ],
+  "confidence": "high"
+ },
+ "84": {
+  "url": "https://www.marchfield.org/b-17g-flying-fortress/",
+  "serial": "44-6393",
+  "variant_site": "B-17G Flying Fortress \"Starduster\"",
+  "status": "on_display",
+  "f": "Douglas-built B-17G accepted in July 1944 that became General Ira Eaker's personal transport \"Starduster\" in the Mediterranean, with turrets removed. It flew VIP duties until 1956, then 25 years as a Bolivian cargo aircraft before the USAF reacquired it in 1981 for restoration at March.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "85": {
+  "url": "https://www.marchfield.org/b-29a-superfortress/",
+  "serial": "44-61669",
+  "variant_site": "B-29A Superfortress",
+  "status": "on_display",
+  "f": "Renton-built B-29A delivered in May 1945 that flew combat missions against Japan from Guam with the 330th Bomb Group. After later Navy use it was recovered from China Lake and flown from Barstow to March in January 1981; on NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "86": {
+  "url": "https://www.marchfield.org/b-47e-stratojet/",
+  "serial": "53-2275",
+  "variant_site": "B-47E Stratojet",
+  "status": "on_display",
+  "f": "Delivered on 14 February 1955, 53-2275 served at Guam, March, Davis-Monthan and Forbes before retirement in 1964 and use as a Navy drone target. It was recovered from China Lake and trucked to the museum in 1988.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "87": {
+  "url": "https://www.marchfield.org/b-52d-stratofortress/",
+  "serial": "55-0679",
+  "variant_site": "B-52D Stratofortress",
+  "status": "on_display",
+  "f": "Wichita-built B-52D delivered in June 1957 that flew 175 combat missions over Vietnam between 1966 and 1973. A 1975 ground accident at March broke a wing spar and grounded it; it then served as a weapons-loading trainer before going to the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "88": {
+  "url": "https://www.marchfield.org/kc-97l-stratofreighter/",
+  "serial": "53-0363",
+  "variant_site": "KC-97L Stratofreighter (built as KC-97G)",
+  "status": "on_display",
+  "f": "Built at Seattle as a KC-97G and delivered in September 1956, 53-0363 was flown from Davis-Monthan to March by museum volunteers in July 1980.",
+  "issues": [
+   "museum page writes serial as 53-363 (same airframe)"
+  ],
+  "confidence": "high"
+ },
+ "89": {
+  "url": "https://www.marchfield.org/kc-135a-stratotanker/",
+  "serial": "55-3130",
+  "variant_site": "KC-135A Stratotanker \"Old Grandad\"",
+  "status": "on_display",
+  "f": "The thirteenth KC-135 built, delivered in August 1957 and retired 35 years later as the fleet's oldest example. It flew in from Carswell AFB in December 1992 with about 14,100 hours.",
+  "issues": [
+   "name spelling: DB \"Old Granddad\" vs museum \"Old Grandad\""
+  ],
+  "confidence": "high"
+ },
+ "90": {
+  "url": "https://www.marchfield.org/cessna-a-37-dragonfly/",
+  "serial": "71-0790",
+  "variant_site": "A-37B Dragonfly",
+  "status": "on_display",
+  "f": "Built in 1971 for the South Vietnamese Air Force and flown in the war's last phase, it passed to the postwar Vietnamese air force, was sold to a French buyer in the 1980s and imported to the US. After seizure by the Justice Department it was donated to the museum in 1991.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "91": {
+  "url": "https://www.marchfield.org/t-37a-tweety-bird/",
+  "serial": null,
+  "variant_site": "T-37A (per museum)",
+  "status": "on_display",
+  "f": "Served at Webb AFB, Texas, with the 3560th Pilot Training Wing from 1961 to 1966, at the same time as the museum's T-38A. On NMUSAF loan.",
+  "issues": [
+   "variant: museum lists T-37A, DB T-37B (all As were converted to B standard - plausibly fine)",
+   "serial: DB 57-2316 not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "92": {
+  "url": "https://www.marchfield.org/o-1-bird-dog/",
+  "serial": null,
+  "variant_site": "O-1 Bird Dog",
+  "status": "on_display",
+  "f": "Its serial and service history are unknown; probably built for the Army in the early 1950s and later transferred to the USAF. It is finished in the colours of the CIA/USAF \"Raven\" forward air controllers and is on NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "93": {
+  "url": "https://www.marchfield.org/o-2-c-337-super-skymaster/",
+  "serial": null,
+  "variant_site": "O-2A Super Skymaster",
+  "status": "on_display",
+  "f": "An O-2A that flew in Vietnam and Laos and afterwards served the California Department of Forestry as a fire-spotting and command aircraft.",
+  "issues": [
+   "serial: DB 68-11067 not stated by museum - unverified",
+   "museum has a second, contentless O-2/C-337 page (o-2-c-337-super-skymaster-2) - see missing list / possible duplicate page"
+  ],
+  "confidence": "medium"
+ },
+ "94": {
+  "url": "https://www.marchfield.org/o-2b-skymaster/",
+  "serial": "67-21465",
+  "variant_site": "O-2B Skymaster",
+  "status": "on_display",
+  "f": "Delivered in January 1967, the 26th of 31 O-2Bs, it flew psychological-warfare leaflet and loudspeaker missions in Vietnam. Recalled from storage in 1973, it served the California ANG's 163rd TASG, moving with it to March in 1975, and retired in 1982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "95": {
+  "url": "https://www.marchfield.org/u-3a-blue-canoe/",
+  "serial": "58-2112",
+  "variant_site": "U-3A Blue Canoe",
+  "status": "on_display",
+  "f": "One of 25 USAF U-3As handed to the US Army, it served with the Army's AVDOC through the 1970s. On loan from Richard Oldham of Quartzsite, Arizona.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "96": {
+  "url": "https://www.marchfield.org/pt-6a-consolidated/",
+  "serial": "30-385",
+  "variant_site": "PT-6A (Consolidated/Fleet)",
+  "status": "on_display",
+  "f": "One of only ten PT-6As, built in June 1930 and assigned to the 13th School Group at March Field, making it the oldest collection aircraft known to have served there. Sold into civil hands in the 1930s, it was bought by the museum in December 2000.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "97": {
+  "url": "https://www.marchfield.org/c-131d-samaritan/",
+  "serial": "54-2808",
+  "variant_site": "C-131D Samaritan",
+  "status": "on_display",
+  "f": "Delivered in October 1954 as a VIP transport at Bolling AFB, it later served at Langley and Andrews and from 1975 with the Air Guard in Florida. Retired in 1989 and flown to the museum; on NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "120": {
+  "url": "https://www.marchfield.org/sr-71a-blackbird/",
+  "serial": "61-7975",
+  "variant_site": "SR-71A Blackbird",
+  "status": "on_display",
+  "f": "Delivered in 1967, 61-7975 flew 82 sorties during the Vietnam War plus many later reconnaissance missions. On loan from the NMUSAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "125": {
+  "url": "https://www.marchfield.org/f-102a-delta-dagger/",
+  "serial": "56-1114",
+  "variant_site": "F-102A Delta Dagger",
+  "status": "on_display",
+  "f": "Entered service in May 1957 and flew with units in New York, Ohio, Michigan, then South Dakota and Fresno ANG until 1970. It stood on a pedestal at March from 1988 and was restored by 2000 in 114th Fighter Group California ANG colours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "126": {
+  "url": "https://www.marchfield.org/c-7a-caribou/",
+  "serial": "63-9757",
+  "variant_site": "C-7A Caribou (ex CV-2B)",
+  "status": "on_display",
+  "f": "Delivered to the Army as a CV-2B in January 1965 and flown at An Khe, Vietnam, it passed to the USAF's 537th TAS in 1967 and later Air Force Reserve units. It was displayed at Hill Aerospace Museum from 1991 until moving to March in 2024, with restoration to 357th TAS markings planned.",
+  "issues": [
+   "c/n 220 per museum page; DB construction_number empty"
+  ],
+  "confidence": "high"
+ },
+ "127": {
+  "url": "https://www.marchfield.org/douglas-a-26-invader/",
+  "serial": "44-35224",
+  "variant_site": "A-26C Invader",
+  "status": "on_display",
+  "f": "Tulsa-built A-26C delivered in March 1945 that flew Korean War combat with the 13th Bomb Squadron from Kunsan. Retired in 1958, it was flown to March in 1981 and restored to Korean War configuration in 1999.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "128": {
+  "url": "https://www.marchfield.org/ea-1e-skyraider/",
+  "serial": "BuNo 132789",
+  "variant_site": "EA-1E (AD-5W) Skyraider",
+  "status": "on_display",
+  "f": "A 1956 AD-5W early-warning Skyraider, BuNo 132789, that flew carrier deployments with VAW-12 from Quonset Point. It arrived in May 2006 on loan from the National Naval Aviation Museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "129": {
+  "url": "https://www.marchfield.org/c-54q-skymaster-r5-d/",
+  "serial": "BuNo 56514 (USAAF 42-72636)",
+  "variant_site": "C-54Q Skymaster / R5D-3",
+  "status": "on_display",
+  "f": "Delivered in May 1945 as C-54D 42-72636 and transferred the same day to the Navy as R5D-3 BuNo 56514, it evacuated Okinawa wounded with VRE-1. After service to 1965 and storage, it was a fire bomber at Hemet-Ryan from 1973 until flying to the museum in 1994.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "130": {
+  "url": "https://www.marchfield.org/ta-4j-skyhawk/",
+  "serial": null,
+  "variant_site": "TA-4J Skyhawk",
+  "status": "on_display",
+  "f": "One of the last Skyhawks in active Navy service; its final flight on 24 April 2003 took it from VC-8 at Roosevelt Roads, Puerto Rico, to the museum. On loan from the US Navy.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "131": {
+  "url": "https://www.marchfield.org/vc-47-skytrain/",
+  "serial": "43-15579",
+  "variant_site": "VC-47A Skytrain \"Grizzly\"",
+  "status": "on_display",
+  "f": "Delivered in April 1944, it later served the California ANG as \"Grizzly\", the personal transport of Governors Warren, Knight and Pat Brown, until 1972. The museum moved it by road with the fuselage used as a trailer and reassembled it.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "132": {
+  "url": "https://www.marchfield.org/ercoupe-415/",
+  "serial": "N2640H",
+  "variant_site": "Ercoupe 415C",
+  "status": "on_display",
+  "f": "A 1946-built Ercoupe 415C, registered N2640H.",
+  "issues": [
+   "variant: museum gives 415C; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "134": {
+  "url": "https://www.marchfield.org/pt-19b-cornell/",
+  "serial": "T43-5598 (alt. 43-55985)",
+  "variant_site": "PT-19B Cornell",
+  "status": "on_display",
+  "f": "A PT-19B whose route to the museum is undocumented; the museum quotes its serial as T43-5598, noting another source gives 43-55985. On USAF loan.",
+  "issues": [
+   "serial: DB tail_number null; museum gives T43-5598 / 43-55985 (conflicting)"
+  ],
+  "confidence": "medium"
+ },
+ "135": {
+  "url": "https://www.marchfield.org/fo-141-gnat/",
+  "serial": "E1076",
+  "variant_site": "Folland Gnat (Fo.141, HAL-assembled)",
+  "status": "on_display",
+  "f": "Assembled by HAL and flown by No. 2 Squadron Indian Air Force in the 1965 and 1971 wars; Flt Lt V.P. Vadera flew it on 20 combat missions in 1971. It was imported by the Military Aircraft Recovery Company, which donated it to the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "136": {
+  "url": "https://www.marchfield.org/mq-1b-predator/",
+  "serial": null,
+  "variant_site": "MQ-1B Predator",
+  "status": "on_display",
+  "f": "Exhibited courtesy of the 163rd Attack Wing at March Air Reserve Base.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "137": {
+  "url": "https://www.marchfield.org/f-16-fighting-falcon/",
+  "serial": "79-0365",
+  "variant_site": "F-16A Block 10",
+  "status": "on_display",
+  "f": "Entered service with the 428th TFS at Nellis in January 1981, later with the 89th FS at Wright-Patterson, and went to AMARC in 1994. Museum staff recovered it in 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "138": {
+  "url": "https://www.marchfield.org/fb-111a-aardvark/",
+  "serial": "68-0245",
+  "variant_site": "FB-111A Aardvark",
+  "status": "on_display",
+  "f": "Served with SAC's 509th and 380th Bomb Wings until 1991, logging 5,685 hours. Displayed with its original \"Ready Teddy\" nose art in dark camouflage.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "139": {
+  "url": "https://www.marchfield.org/yf-14a-tomcat/",
+  "serial": "BuNo 157990",
+  "variant_site": "YF-14A Tomcat (pre-production)",
+  "status": "on_display",
+  "f": "The eleventh of twelve pre-production F-14As, used in carrier-suitability trials aboard USS Independence and later by General Dynamics Pomona for missile-fit testing before being lent to the museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "140": {
+  "url": "https://www.marchfield.org/ea-6b-prowler/",
+  "serial": "BuNo 161882",
+  "variant_site": "EA-6B ICAP II Prowler",
+  "status": "on_display",
+  "f": "Served with all Marine Corps Prowler squadrons; its final flight, in February 2014 with VAQ-131, was from NAS Whidbey Island to MCAS Miramar. Displayed in VMAQ-2 \"Death Jesters\" colours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "141": {
+  "url": "https://www.marchfield.org/hu-16e-albatross/",
+  "serial": "1293",
+  "variant_site": "HU-16E Albatross",
+  "status": "on_display",
+  "f": "A Coast Guard HU-16E last flown in \"Cape Cod\" markings; after a decade in storage and four days of repairs it was flown to the museum in 1981.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "142": {
+  "url": "https://www.marchfield.org/hispano-ha-200-saeta/",
+  "serial": null,
+  "variant_site": "HA-200 Saeta",
+  "status": "under_restoration",
+  "f": "Served with 203 Squadron of the Spanish Air Force before civil import to the US in the 1980s. Bought from a Tucson owner and brought to the museum in 2024, where it is being restored to Spanish Air Force colours.",
+  "issues": [
+   "status: museum says restoration in progress; DB on_display"
+  ],
+  "confidence": "medium"
+ },
+ "143": {
+  "url": "https://www.marchfield.org/oh-6a-cayuse/",
+  "serial": "68-17252",
+  "variant_site": "OH-6A Cayuse",
+  "status": "on_display",
+  "f": "Delivered in October 1969 and flown in Vietnam with the 25th Infantry and C Troop, 1/9th Cavalry, surviving four shoot-downs in about 1,340 combat hours. Later with the Army demo team and New York Guard, it was donated by the Riverside County Sheriff in 2001 and restored in 2004.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "144": {
+  "url": "https://www.marchfield.org/c-141b-starlifter/",
+  "serial": "65-0257",
+  "variant_site": "C-141B Starlifter \"Spirit of the Inland Empire\"",
+  "status": "on_display",
+  "f": "\"Spirit of the Inland Empire\" entered service in 1966 and, after 44,130 flight hours, retired and was moved across the runway to the museum on 10 November 1999.",
+  "issues": [
+   "DB aircraft_name empty; museum names it \"Spirit of the Inland Empire\""
+  ],
+  "confidence": "high"
+ },
+ "145": {
+  "url": "https://www.marchfield.org/d-21-drone/",
+  "serial": null,
+  "variant_site": "D-21B",
+  "status": "on_display",
+  "f": "A D-21B ramjet reconnaissance drone delivered to the museum on 19 July 2007 on loan from the NMUSAF.",
+  "issues": [
+   "serial: DB '#537' not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "146": {
+  "url": "https://www.marchfield.org/f-104-starfighter/",
+  "serial": "56-0755",
+  "variant_site": "F-104A Starfighter",
+  "status": "on_display",
+  "f": "Assigned to the Edwards test pilot school and used as a chase aircraft for the X-15 and XB-70 programmes. On NMUSAF loan.",
+  "issues": [
+   "variant: museum page title says F-104 without suffix; DB A plausible"
+  ],
+  "confidence": "high"
+ },
+ "147": {
+  "url": "https://www.marchfield.org/r50-5-lodestar/",
+  "serial": "BuNo 12473",
+  "variant_site": "R5O-5 Lodestar",
+  "status": "on_display",
+  "f": "Built in 1942 for the Navy as an R5O-5 and converted to an executive transport after the war, it flew in from Wyoming on 31 August 1983 and was restored in Navy colours in 1999.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "148": {
+  "url": "https://www.marchfield.org/t-33a-shooting-star/",
+  "serial": "58-0513",
+  "variant_site": "T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Delivered on 31 October 1958, it last served with the 84th FITS at Castle AFB flying ECM and NORAD target missions, and was flown to the museum on 2 March 1987 by the squadron commander.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "149": {
+  "url": "https://www.marchfield.org/lockheed-tv-1-seastar/",
+  "serial": null,
+  "variant_site": "TV-1 Seastar (per museum title)",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "status: museum lists it as Under Restoration; DB on_display",
+   "museum page has no content beyond the title"
+  ],
+  "confidence": "medium"
+ },
+ "150": {
+  "url": "https://www.marchfield.org/a-7d-corsair-ii/",
+  "serial": "69-6188",
+  "variant_site": "A-7D Corsair II",
+  "status": "on_display",
+  "f": "Built in Dallas and delivered on 1 June 1970; on NMUSAF loan since 14 May 2002.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "151": {
+  "url": "https://www.marchfield.org/eb-57b-canberra/",
+  "serial": "52-1519",
+  "variant_site": "EB-57B Canberra",
+  "status": "on_display",
+  "f": "After Pacific service including Clark and Phan Rang, 52-1519 was stored at Davis-Monthan from 1969 and converted to an EB-57B electronic-countermeasures aircraft in 1973, flying with the Vermont ANG's 158th DSEG until 1981.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "152": {
+  "url": "https://www.marchfield.org/f-101b-voodoo/",
+  "serial": "59-0418",
+  "variant_site": "F-101B Voodoo",
+  "status": "on_display",
+  "f": "Delivered in 1960 to the 49th FIS at Griffiss AFB, it later flew with the 60th FIS at Otis and the 107th TFG at Niagara Falls before retiring to the museum in 1982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "153": {
+  "url": "https://www.marchfield.org/f-4c-phantom-ii/",
+  "serial": "63-7693",
+  "variant_site": "F-4C Phantom II",
+  "status": "on_display",
+  "f": "Delivered in February 1965, it flew with units at George AFB, Ubon and Da Nang during the Vietnam War, then Luke AFB and finally the 1633rd TASG at Ontario. On NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "154": {
+  "url": "https://www.marchfield.org/f-4e-phantom-ii/",
+  "serial": "68-0382",
+  "variant_site": "F-4E Phantom II",
+  "status": "on_display",
+  "f": "Delivered in 1969, it served with the 36th, 86th and 347th TFWs before ending with the California ANG's 163rd TFG at March. Retired in 1993 with nacelle damage after 5,000-plus hours and towed to the museum largely complete.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "155": {
+  "url": "https://www.marchfield.org/kc-10a-extender/",
+  "serial": "84-0185",
+  "variant_site": "KC-10A Extender",
+  "status": "on_display",
+  "f": "Built at Long Beach and delivered to March AFB in September 1984, later serving at Travis AFB, it was flown to the museum in 2023 for permanent display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "156": {
+  "url": "https://www.marchfield.org/rf-4c-phantom-ii/",
+  "serial": "63-7746",
+  "variant_site": "RF-4C Phantom II",
+  "status": "on_display",
+  "f": "Delivered in August 1965 and flown by several ANG reconnaissance units, finally the 163rd TRG at March, it retired in August 1996 with over 6,000 hours and was towed to the museum with optics and engines intact.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "157": {
+  "url": "https://www.marchfield.org/mig-15-fagot/",
+  "serial": null,
+  "variant_site": "MiG-15UTI (two-seat trainer, \"Midget\")",
+  "status": "on_display",
+  "f": "A two-seat MiG-15 trainer donated by Jesse Siglow.",
+  "issues": [
+   "variant: museum says two-seat trainer (MiG-15UTI); DB variant empty and model_name 'Fagot' (trainer NATO name is 'Midget')"
+  ],
+  "confidence": "medium"
+ },
+ "158": {
+  "url": "https://www.marchfield.org/mig-17-fresco/",
+  "serial": null,
+  "variant_site": "MiG-17",
+  "status": "on_display",
+  "f": "A MiG-17 donated by Nancy and Walter Jarrett.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "159": {
+  "url": "https://www.marchfield.org/mig-17-fresco-2/",
+  "serial": null,
+  "variant_site": "MiG-17F",
+  "status": "on_display",
+  "f": "A Royal Moroccan Air Force MiG-17F, a 1973 war veteran, imported in 1983 with King Hassan II's approval and first shown in Mesa in North Vietnamese colours. It moved to the Museum of Flight in 1991 and to March in late 2023, where it was restored in Moroccan markings.",
+  "issues": [
+   "serial: DB '1605' not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "160": {
+  "url": "https://www.marchfield.org/mig-19-farmer/",
+  "serial": null,
+  "variant_site": "MiG-19",
+  "status": "on_display",
+  "f": "Donated by Lillie Hornak in October 2001, it arrived from Chino in pieces and was reassembled by volunteers. Papers suggest it served in Vietnam, later flew with Chinese pilots, and ended as a mechanics' training airframe.",
+  "issues": [
+   "serial: DB '0409' not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "161": {
+  "url": "https://www.marchfield.org/mig-21f-13-fishbed/",
+  "serial": null,
+  "variant_site": "MiG-21F-13",
+  "status": "on_display",
+  "f": "A Czechoslovak-built MiG-21F-13 that served with that country's air force, donated by Lillie Hornak in 2002.",
+  "issues": [
+   "serial: DB '1101' not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "162": {
+  "url": "https://www.marchfield.org/mig-23-flogger/",
+  "serial": null,
+  "variant_site": "MiG-23BN Flogger-H",
+  "status": "on_display",
+  "f": "A MiG-23BN in Iraqi Air Force colours with the duck-bill nose, donated by Lillie Hornak.",
+  "issues": [
+   "serial: DB '0393215744' not stated by museum - unverified"
+  ],
+  "confidence": "medium"
+ },
+ "163": {
+  "url": "https://www.marchfield.org/cq-10a-uav-snow-goose/",
+  "serial": null,
+  "variant_site": "CQ-10A Snow Goose",
+  "status": "on_display",
+  "f": "A museum-owned CQ-10A Snow Goose unmanned powered-parafoil cargo aircraft.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "164": {
+  "url": "https://www.marchfield.org/ct-39a-sabreliner/",
+  "serial": "62-4465",
+  "variant_site": "CT-39A Sabreliner",
+  "status": "on_display",
+  "f": "The command aircraft of General Jerome O'Malley, head of Tactical Air Command; it was retired and flown to March in May 1985 after O'Malley died in the crash of another T-39 that April.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "165": {
+  "url": "https://www.marchfield.org/f-86-a-north-american/",
+  "serial": "49-1324",
+  "variant_site": "F-86A Sabre",
+  "status": "on_display",
+  "f": "Delivered in October 1950 to the 3595th wing at Nellis, which trained pilots to fight MiG-15s in Korea. After ANG service and years on outdoor display ending in Salt Lake City, it was rescued from scrapping by the museum in 2022 and restored.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "166": {
+  "url": "https://www.marchfield.org/f-86h-sabre/",
+  "serial": "53-1304",
+  "variant_site": "F-86H Sabre",
+  "status": "on_display",
+  "f": "Built at Columbus and delivered in April 1955, it wears the orange markings of its first unit, the 413th Fighter Day Group at George AFB.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "167": {
+  "url": "https://www.marchfield.org/f-86l-sabre/",
+  "serial": "50-0560",
+  "variant_site": "F-86L Sabre (ex F-86D)",
+  "status": "on_display",
+  "f": "Delivered as an F-86D in December 1952 and converted to F-86L in 1957 with the 3555th training wing, it retired at Norton AFB. Later a park display at Oro Grande, it was salvaged and restored by the museum in 1996.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "168": {
+  "url": "https://www.marchfield.org/f-100c-super-sabre/",
+  "serial": "54-1786",
+  "variant_site": "F-100C Super Sabre",
+  "status": "on_display",
+  "f": "Delivered in September 1955 to the 450th wing at Foster AFB, it served at bases including in Vietnam and ended in Tulsa before retiring in 1975. On NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "169": {
+  "url": "https://www.marchfield.org/snj-4-texan/",
+  "serial": "BuNo 51360",
+  "variant_site": "SNJ-4 Texan",
+  "status": "on_display",
+  "f": "Delivered to NAS Pensacola in 1943 and later at NAS Glenview, it retired in 1957 and reached the museum in 1982. In 2013 it was repainted in its first wartime Navy markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "170": {
+  "url": "https://www.marchfield.org/t-28a-trojan-2/",
+  "serial": "49-1617",
+  "variant_site": "T-28A Trojan",
+  "status": "on_display",
+  "f": "Sold to the Mexican Air Force in 1950; donated by the California Air Heritage Foundation.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "171": {
+  "url": "https://www.marchfield.org/t-28a-trojan/",
+  "serial": "50-0203",
+  "variant_site": "T-28A Trojan",
+  "status": "on_display",
+  "f": "Also sold to the Mexican Air Force in 1950, it was retrieved by museum staff from a paintball field in Albuquerque.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "172": {
+  "url": "https://www.marchfield.org/b-25j-mitchell/",
+  "serial": "44-31032",
+  "variant_site": "B-25J Mitchell (served as TB-25J/N)",
+  "status": "on_display",
+  "f": "Delivered in 1945 and used as a TB-25J/N trainer at Vance AFB until 1958, it became civil N3174AG and appeared in the 1970 film Catch-22 as \"Free, Fast and Ready\". On NMUSAF loan.",
+  "issues": [
+   "variant: museum titles it B-25J; DB TB-25J reflects later trainer conversion - acceptable"
+  ],
+  "confidence": "high"
+ },
+ "173": {
+  "url": "https://www.marchfield.org/f-89j-scorpion/",
+  "serial": "52-1949",
+  "variant_site": "F-89J Scorpion",
+  "status": "on_display",
+  "f": "Delivered in November 1954 to the 65th FIS in Alaska, later with Wisconsin and Iowa ANG, it retired in 1969 and reached the museum in June 1981.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "174": {
+  "url": "https://www.marchfield.org/t-38a-talon/",
+  "serial": "60-0593",
+  "variant_site": "T-38A Talon",
+  "status": "on_display",
+  "f": "Delivered to Webb AFB in November 1961, it later served at Tyndall, Moody and Columbus before Sheppard AFB from 1974 until retirement in 1991.",
+  "issues": [
+   "variant: DB GT-38A (ground trainer) vs museum T-38A"
+  ],
+  "confidence": "medium"
+ },
+ "175": {
+  "url": "https://www.marchfield.org/ya-9a/",
+  "serial": "71-1368",
+  "variant_site": "YA-9A",
+  "status": "on_display",
+  "f": "The second of two YA-9A prototypes that lost the close-support contest to the A-10; both went briefly to NASA Dryden and retired in 1973. On NMUSAF loan since 1981; its sister is at Edwards AFB.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "176": {
+  "url": "https://www.marchfield.org/uh-21-workhorse/",
+  "serial": "53-4326",
+  "variant_site": "H-21B Workhorse",
+  "status": "on_display",
+  "f": "An Arctic rescue H-21B retired in June 1963; in 1985 a federal-local task force seized it from drug smugglers and it was donated to the museum in 1991.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "177": {
+  "url": "https://www.marchfield.org/f-84c-thunderjet/",
+  "serial": "47-1595",
+  "variant_site": "F-84C Thunderjet",
+  "status": "on_display",
+  "f": "Delivered in December 1948 and retired in 1953, it then spent 27 years as an instructional airframe at Glendale College before donation to the museum in 1982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "178": {
+  "url": "https://www.marchfield.org/f-84f-thunderstreak/",
+  "serial": "51-9432",
+  "variant_site": "F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Built by General Motors at Kansas City and delivered in October 1954, it has been restored in the wing commander's markings of the 12th Strategic Fighter Wing at Bergstrom AFB.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "179": {
+  "url": "https://www.marchfield.org/f-105b-thunderchief/",
+  "serial": "57-5803",
+  "variant_site": "F-105B Thunderchief",
+  "status": "on_display",
+  "f": "A B-model Thunderchief, 57-5803, on NMUSAF loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "180": {
+  "url": "https://www.marchfield.org/f-105d-thunderchief/",
+  "serial": "62-4383",
+  "variant_site": "F-105D Thunderchief",
+  "status": "on_display",
+  "f": "Served with PACAF, TAC and the Air Force Reserve before retiring in January 1984 with 5,049 hours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "181": {
+  "url": "https://www.marchfield.org/tg-2-glider/",
+  "serial": null,
+  "variant_site": "TG-2 glider",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no airframe-specific info on museum page beyond NMUSAF loan"
+  ],
+  "confidence": "high"
+ },
+ "182": {
+  "url": "https://www.marchfield.org/hh-34j-choctaw/",
+  "serial": "BuNo 148943",
+  "variant_site": "HH-34J Choctaw (ex SH-34J)",
+  "status": "on_display",
+  "f": "Built as a Navy SH-34J and one of 14 transferred to the Air Force as HH-34J rescue helicopters, it flew mostly with the 304th ARRS at Portland. After display at Luke AFB and Hill Aerospace Museum it came to March in September 2013.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "183": {
+  "url": "https://www.marchfield.org/pt-17-stearman/",
+  "serial": "42-16388",
+  "variant_site": "PT-17 Stearman (now PT-13 configuration)",
+  "status": "on_display",
+  "f": "Built as a PT-17 with a Continental R-670 and later re-engined to PT-13 configuration. On NMUSAF loan.",
+  "issues": [
+   "variant: museum titles it PT-17 (built as PT-17, converted to PT-13 config); DB PT-13D - check"
+  ],
+  "confidence": "medium"
+ },
+ "184": {
+  "url": "https://www.marchfield.org/l-5-sentinel/",
+  "serial": "42-15046 (Vultee c/n 76-249)",
+  "variant_site": "L-5 Sentinel",
+  "status": "on_display",
+  "f": "Delivered as 42-15046 in May 1943, among the first Sentinels ordered as O-62s, it served liaison, air-commando training and forest-fire patrol units before surplus disposal in November 1945.",
+  "issues": [
+   "serial: DB tail_number null; museum gives USAAF 42-15046 - add"
+  ],
+  "confidence": "high"
+ },
+ "185": {
+  "url": "https://www.marchfield.org/bt-13-valiant/",
+  "serial": "41-21487",
+  "variant_site": "BT-13A Valiant",
+  "status": "on_display",
+  "f": "Received by the USAAF in June 1941 at Cochran Field, Georgia, it was wrecked in May 1943 and surplused that September; the museum got it in October 1980.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "186": {
+  "url": "https://www.marchfield.org/bt-13a-japanese-aichi-d3a-val/",
+  "serial": "41-1306 (civil N54865, c/n 74-1414)",
+  "variant_site": "BT-13A modified as Aichi D3A \"Val\"",
+  "status": "on_display",
+  "f": "Converted with extended wingtips, fake dive brakes and wheel spats to portray a Japanese Val dive-bomber for the 1970 film Tora! Tora! Tora!. On NMUSAF loan.",
+  "issues": [
+   "serial: DB tail_number holds civil reg N54865; museum primary ID is USAAF 41-1306 (c/n 74-1414 also given, DB construction_number empty)",
+   "movie replica (Val conversion) should be noted"
+  ],
+  "confidence": "high"
+ },
+ "187": {
+  "url": "https://www.marchfield.org/yak-52/",
+  "serial": null,
+  "variant_site": "Yak-52",
+  "status": "on_display",
+  "f": "Donated by David Mudlinger of Hemet, California.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "188": {
+  "url": "https://www.marchfield.org/beech-at-11-kansan/",
+  "serial": null,
+  "variant_site": "AT-11 Kansan",
+  "status": "under_restoration",
+  "f": "A bombardier-training Beech 18 with glazed nose and bomb bay, on loan from Richard Oldham of Quartzsite, Arizona, and under restoration to wartime configuration.",
+  "issues": [
+   "status: museum says under restoration; DB on_display"
+  ],
+  "confidence": "high"
+ },
+ "206": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (no A-6E/154162 page in collection index) - possibly bad seed or moved"
+  ],
+  "confidence": "medium"
+ },
+ "49": {
+  "url": "https://www.marchfield.org/f-15-eagle/",
+  "serial": "76-0008",
+  "variant_site": "F-15A Eagle",
+  "status": "on_display",
+  "f": "Last used as a training airframe at Sheppard AFB, it arrived on 11 May 2006. On NMUSAF loan.",
+  "issues": [
+   "variant: museum page says F-15 without suffix; 76-0008 is an F-15A - fine"
+  ],
+  "confidence": "high"
+ },
+ "133": {
+  "url": "https://www.marchfield.org/c-123k-provider/",
+  "serial": "54-0612",
+  "variant_site": "C-123K Provider",
+  "status": "on_display",
+  "f": "Delivered in December 1955 and used in Europe and in the Congo during 1965, later with the 1st Air Commando Squadron and Reserve at Rickenbacker. Retired in 1981, it flew into March to join the collection.",
+  "issues": [
+   "museum writes serial as 54-612"
+  ],
+  "confidence": "high"
+ },
+ "38506": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (no VH-3A/Nixon helicopter page in collection index); DB says under_restoration, Nixon Library-owned - may be in restoration off-list or elsewhere"
+  ],
+  "confidence": "low"
+ },
+ "38576": {
+  "url": "https://www.marchfield.org/1903-wright-flyer-i-replica/",
+  "serial": null,
+  "variant_site": "1903 Wright Flyer I (full-scale replica)",
+  "status": "on_display",
+  "f": "A full-scale replica built 1979-1993 by the AIAA Los Angeles Section from Smithsonian plans for wind-tunnel testing at NASA Ames in 1999. Toured during the 2003 centennial and shown at the FAA regional office in Lawndale before arriving in June 2018.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38577": {
+  "url": "https://www.marchfield.org/agm-86-alcm/",
+  "serial": null,
+  "variant_site": "AGM-86 ALCM (two mock-ups)",
+  "status": "on_display",
+  "f": "The museum holds two AGM-86 training shapes used to practise loading and transport.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38578": {
+  "url": "https://www.marchfield.org/aqm-81a-firebolt/",
+  "serial": null,
+  "variant_site": "AQM-81A Firebolt",
+  "status": "on_display",
+  "f": "An AQM-81A Firebolt hybrid-rocket target drone on loan from the NMUSAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38579": {
+  "url": "https://www.marchfield.org/b-8m-gyrocopter-1/",
+  "serial": "N7041J (c/n DD-0082-1)",
+  "variant_site": "Bensen B-8M Gyrocopter (1988)",
+  "status": "on_display",
+  "f": "A 1988 Bensen B-8M, registered N7041J, on loan from Timothy Smith of Moreno Valley.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38580": {
+  "url": "https://www.marchfield.org/b-8m-gyrocopter-3/",
+  "serial": null,
+  "variant_site": "Bensen B-8M Gyrocopter (1970)",
+  "status": "on_display",
+  "f": "A 1970 Bensen B-8M donated by Timothy B. Smith of Moreno Valley on 4 June 2024.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38581": {
+  "url": "https://www.marchfield.org/c-119g-flying-boxcar/",
+  "serial": "RCAF 22122",
+  "variant_site": "C-119G Flying Boxcar",
+  "status": "on_display",
+  "f": "Ex-RCAF 22122, it became a Forest Service contract firebomber in Montana; the operator donated it in 1988 in a C-130 exchange deal that later led to prosecutions, but the museum kept the aircraft.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38582": {
+  "url": "https://www.marchfield.org/cessna-152/",
+  "serial": "N94469",
+  "variant_site": "Cessna 152",
+  "status": "on_display",
+  "f": "Cessna 152 N94469, painted in US Air Force Academy colours and donated by Michael Ford in 2018.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38583": {
+  "url": "https://www.marchfield.org/fokker-d-vi/",
+  "serial": null,
+  "variant_site": "Fokker D.VI replica (Aerodrome Airplanes kit)",
+  "status": "on_display",
+  "f": "A flying replica from an Aerodrome Airplanes design, built by Father Conrad Nordquist and donated in 2020; it wears German markings from the Russian front.",
+  "issues": [
+   "scale conflict on museum page: title says 7/8, text says 3/4"
+  ],
+  "confidence": "medium"
+ },
+ "38584": {
+  "url": "https://www.marchfield.org/jn-4-curtiss-jenny/",
+  "serial": "N593JN",
+  "variant_site": "JN-4D Jenny (2/3 scale replica)",
+  "status": "on_display",
+  "f": "A 67-percent-scale flying JN-4D replica, N593JN, built by Gary Stenkie and bought by the museum in 2018.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38585": {
+  "url": "https://www.marchfield.org/lgm-30-minuteman-ii-missile/",
+  "serial": null,
+  "variant_site": "LGM-30 Minuteman II",
+  "status": "on_display",
+  "f": "For 35 years it stood near the 15th Air Force Combat Operations Center on March AFB and was moved to the museum when the base downsized in 1992.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38586": {
+  "url": "https://www.marchfield.org/lockheed-pv-2-harpoon/",
+  "serial": "BuNo 37216",
+  "variant_site": "PV-2 Harpoon",
+  "status": "on_display",
+  "f": "Delivered to the Navy in 1944 and donated by Tony Ray Rocha.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38587": {
+  "url": "https://www.marchfield.org/nieuport-11-replica/",
+  "serial": null,
+  "variant_site": "Nieuport 11 (7/8 replica)",
+  "status": "on_display",
+  "f": "A 7/8-scale replica built by Richard Felter in Lafayette Escadrille colours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38588": {
+  "url": "https://www.marchfield.org/nieuport-11-replica-2/",
+  "serial": null,
+  "variant_site": "Nieuport 11 (7/8 replica)",
+  "status": "on_display",
+  "f": "A 7/8-scale replica marked as the aircraft of Lafayette Escadrille ace Raoul Lufbery.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38589": {
+  "url": "https://www.marchfield.org/oq-2-rp-5-radioplane/",
+  "serial": null,
+  "variant_site": "OQ-2 / RP-5 Radioplane",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no airframe-specific info on museum page"
+  ],
+  "confidence": "high"
+ },
+ "38590": {
+  "url": "https://www.marchfield.org/p-51d-mustang-replica/",
+  "serial": null,
+  "variant_site": "P-51D Mustang (full-size non-flying replica)",
+  "status": "on_display",
+  "f": "A full-size, non-flying P-51D replica.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38591": {
+  "url": "https://www.marchfield.org/p-6-hawk-replica/",
+  "serial": "32-240 (markings)",
+  "variant_site": "P-6E Hawk (7/8 replica)",
+  "status": "on_display",
+  "f": "A Chevrolet V-8 powered 7/8-scale replica built and flown by former Marine pilot Donald Sauser, marked as Capt. Ross Hoyt's \"Snow Owl\" P-6E 32-240; his widow gave it to the museum in 2002.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38592": {
+  "url": "https://www.marchfield.org/sd-5-osprey/",
+  "serial": null,
+  "variant_site": "Fairchild SD-5 Osprey",
+  "status": "on_display",
+  "f": "Possibly the last of the fifteen SD-5 prototypes, on long-term loan from Richard Oldham of Quartzsite, Arizona.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38593": {
+  "url": "https://www.marchfield.org/solid-rocket-booster-srb/",
+  "serial": null,
+  "variant_site": "Space Shuttle SRB",
+  "status": "on_display",
+  "f": "Obtained from NASA after display at Kennedy Space Center.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

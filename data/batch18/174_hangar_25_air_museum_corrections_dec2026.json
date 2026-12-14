@@ -1,0 +1,19 @@
+{
+  "museum_id": 174,
+  "aircraft_patches": [
+    {
+      "id": 7036,
+      "expect": [
+        "T-37",
+        "55-4305"
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "T-37B 55-4305 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

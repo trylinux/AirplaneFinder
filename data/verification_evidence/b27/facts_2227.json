@@ -1,0 +1,43 @@
+{
+ "18036": {
+  "url": "https://jabog34allgaeu.de/",
+  "serial": "20+05 (code worn; per site photos)",
+  "variant_site": "F-104G Starfighter",
+  "status": "on_display",
+  "f": "Green-camouflaged Starfighter wearing the code 20+05, kept inside the association's hardened aircraft shelter at the former Memmingerberg base and shown with access ladders so visitors can sit in the cockpit.",
+  "issues": [
+   "serial: museum site gives no serial or c/n; only the painted code 20+05 is visible in photos (2015 and Shelterfest 2026 galleries), so DB identity 20+98 / c/n 6619 cannot be confirmed from first-party sources",
+   "site links an external page about F-104G 22+58 but does not claim it as its own exhibit",
+   "a second F-104G coded 23+34 stands on an outdoor plinth (see missing list) - make sure DB record is the shelter aircraft, not the plinth one",
+   "first-party: jabog34allgaeu.de (association's own site); serial read from photos only"
+  ],
+  "confidence": "medium"
+ },
+ "18037": {
+  "url": "https://jabog34allgaeu.de/",
+  "serial": "DD-234 (code, per site photos)",
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "Ex-Luftwaffe Thunderstreak carrying the code DD-234, displayed in Shelter 23; it wore camouflage in 2015 photos but appears in bare-metal finish in the 2026 Shelterfest images.",
+  "issues": [
+   "serial: DB has no serial; site photos show code DD-234 (photo-only, no Werknummer published)",
+   "a second F-84F, DD-113, was put on an outdoor plinth on 10.07.2025 (Aktuelles page) - not in DB, see missing list; ensure this record is the shelter aircraft",
+   "DB description says no serial is published - true for text, but the code is visible in photos",
+   "first-party: jabog34allgaeu.de; serial read from photos only"
+  ],
+  "confidence": "medium"
+ },
+ "18038": {
+  "url": "https://jabog34allgaeu.de/",
+  "serial": null,
+  "variant_site": "Panavia Tornado PA200 (IDS), 'Last Call' special scheme",
+  "status": "on_display",
+  "f": "A Tornado in the colourful 'Last Call' farewell scheme marking the end of JaboG 34 flying, with a tail painting of Alpine peaks and a 43-years-of-JaboG-34 nose badge; it sits in Shelter 23 and visitors may climb into the cockpit.",
+  "issues": [
+   "serial: code ends '+56' but the leading digit(s) are hidden by a boarding ladder in all site photos (x4+56); not settled - one WebSearch found nothing",
+   "variant: site says only 'PA200 Tornado'; IDS is plausible for JaboG 34 but not stated",
+   "first-party: jabog34allgaeu.de; partial code read from photos only"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,97 @@
+{
+  "museum_id": 1878,
+  "aircraft_patches": [
+    {
+      "id": 16368,
+      "expect": [
+        "CM-170",
+        null
+      ],
+      "set": {
+        "tail_number": "218"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 16369,
+      "expect": [
+        "Alouette III",
+        null
+      ],
+      "set": {
+        "tail_number": "202"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 16371,
+      "expect": [
+        "FR172",
+        null
+      ],
+      "set": {
+        "tail_number": "203"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16354,
+      "expect": [
+        "Gannet",
+        "XA460"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ulsteraviationsociety.org/fairey-gannet-ecm6-as4)."
+    },
+    {
+      "aircraft_id": 16356,
+      "expect": [
+        "F4F",
+        "JV482"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ulsteraviationsociety.org/wildcat-fm1)."
+    },
+    {
+      "aircraft_id": 16358,
+      "expect": [
+        "Meteor",
+        "WA634"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ulsteraviationsociety.org/gloster-meteor)."
+    },
+    {
+      "aircraft_id": 16360,
+      "expect": [
+        "Sea Prince",
+        "WF122"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ulsteraviationsociety.org/percival-sea-prince-t1)."
+    },
+    {
+      "aircraft_id": 16364,
+      "expect": [
+        "SB.4",
+        "G-14-1"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.ulsteraviationsociety.org/short-jet-sb4)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

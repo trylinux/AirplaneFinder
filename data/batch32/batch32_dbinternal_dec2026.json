@@ -1,0 +1,34 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 26049,
+      "museum_id": 3511,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale reproduction."
+    },
+    {
+      "id": 26554,
+      "museum_id": 3611,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica of the Wright Flyer."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

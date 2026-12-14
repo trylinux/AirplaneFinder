@@ -1,0 +1,164 @@
+{
+ "1919": {
+  "url": "https://uss-hornet.org/exhibits/sh-3h-seaking/",
+  "serial": "148999",
+  "variant_site": "Sikorsky SH-3H Sea King",
+  "status": "on_display",
+  "f": "Built in 1961 and flown mostly from East Coast bases, this helicopter picked up the Gemini IV crew in June 1965 and later played the lead recovery helicopter in the film Apollo 13, painted as the USS Iwo Jima aircraft. After a spell at Davis-Monthan it came to the Hornet on permanent loan from the National Naval Aviation Museum in 2005 and was lifted aboard in 2006.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "370": {
+  "url": "https://uss-hornet.org/exhibits/sbd-4-dauntless/",
+  "serial": "10508",
+  "variant_site": "Douglas SBD-4 Dauntless",
+  "status": "under_restoration",
+  "f": "This Dauntless flew in combat with VB-13 from Saratoga and Guadalcanal in 1943, then served with Marine squadron VMSB-141 before passing to the Royal New Zealand Air Force as a trainer. Only the fuselage and tail belong to BuNo 10508; the wings, which show saltwater and bullet damage, came from other airframes. It is on loan from the National Naval Aviation Museum and is being restored tail-first, with a plan to suspend the fuselage from the hangar overhead.",
+  "issues": [
+   "museum page gives arrival date as September 2026 (as rendered); restoration in progress, not yet displayed"
+  ],
+  "confidence": "high"
+ },
+ "1920": {
+  "url": "https://uss-hornet.org/exhibits/f8u-1-crusader/",
+  "serial": null,
+  "variant_site": "Vought F8U-1 Crusader",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic and gives no BuNo; DB tail_number also null",
+   "secondary source (silverhawkauthor.com) gives BuNo 143703 (F8U-1/F-8A, NL-412, VF-154) - candidate value for tail_number"
+  ],
+  "confidence": "medium"
+ },
+ "1921": {
+  "url": "https://uss-hornet.org/exhibits/tbm-3e-avenger/",
+  "serial": null,
+  "variant_site": "General Motors (Eastern) TBM-3E Avenger",
+  "status": "on_display",
+  "f": "The Aircraft Carrier Hornet Foundation bought this Avenger in 1998, and volunteers restored it using donated funds. It wears VT-17 markings, though nothing indicates this airframe actually served with that squadron.",
+  "issues": [
+   "museum gives no BuNo; DB tail_number null",
+   "secondary source (silverhawkauthor.com) gives BuNo 85560, c/n 2379, civil N6830C, and calls it TBM-3 - candidate tail_number"
+  ],
+  "confidence": "medium"
+ },
+ "1928": {
+  "url": "https://uss-hornet.org/exhibits/apollo-test-capsule-cm-011/",
+  "serial": "CM-011",
+  "variant_site": "North American Apollo Command Module Block I",
+  "status": "on_display",
+  "f": "CM-011 flew the uncrewed suborbital AS-202 mission in August 1966 and was recovered by USS Hornet herself after splashing down near Wake Island. A later 50-foot drop test left a crack still visible in its base, and its heat shield was removed for lab work. It has been aboard since August 2004 on loan from the Smithsonian National Air and Space Museum.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "1922": {
+  "url": "https://uss-hornet.org/exhibits/fm-2-wildcat/",
+  "serial": null,
+  "variant_site": "General Motors (Eastern) FM-2 Wildcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic and gives no BuNo; DB serial 55052 is corroborated by secondary source (silverhawkauthor.com) only"
+  ],
+  "confidence": "medium"
+ },
+ "1923": {
+  "url": "https://uss-hornet.org/exhibits/f-14a-tomcat/",
+  "serial": "162689",
+  "variant_site": "Grumman F-14A Tomcat",
+  "status": "on_display",
+  "f": "Built in 1986, this Tomcat served with VF-14, VF-41 and VF-101; while with VF-41 aboard USS Theodore Roosevelt it led the opening strike of Desert Storm. It retired in April 2002 and was delivered to the museum straight from VF-101.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "1924": {
+  "url": "https://uss-hornet.org/exhibits/fa-18c/",
+  "serial": "163502",
+  "variant_site": "McDonnell Douglas F/A-18C Hornet",
+  "status": "on_display",
+  "f": "A VFA-81 Sunliners jet that Lt. Nick Mongillo flew on 17 January 1991, the opening day of Desert Storm, when the squadron downed two Iraqi MiG-21s. On loan from the National Naval Aviation Museum, it was flown from Pensacola to Oakland inside a C-5 Galaxy and arrived aboard in April 2025.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "1925": {
+  "url": "https://uss-hornet.org/exhibits/hup-1-retriever/",
+  "serial": null,
+  "variant_site": "Piasecki HUP-1 Retriever",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic and gives no BuNo; DB serial 124915 is corroborated by secondary source (silverhawkauthor.com) only"
+  ],
+  "confidence": "medium"
+ },
+ "1926": {
+  "url": "https://uss-hornet.org/exhibits/sh-2-seasprite/",
+  "serial": null,
+  "variant_site": "Kaman SH-2 Seasprite (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; no variant or BuNo given (DB also lacks both)",
+   "secondary source (silverhawkauthor.com) gives SH-2F BuNo 149021 - candidate variant/tail_number"
+  ],
+  "confidence": "medium"
+ },
+ "1927": {
+  "url": "https://uss-hornet.org/exhibits/t-28b-trojan/",
+  "serial": "529263",
+  "variant_site": "North American T-28B Trojan",
+  "status": "on_display",
+  "f": "Displayed on the flight deck, this Trojan has been restored to Navy training colours with the green markings used to identify instrument trainers.",
+  "issues": [
+   "museum and DB agree on 529263, but it is outside the T-28B BuNo range; secondary source (silverhawkauthor.com) says the aircraft is painted as BuNo 138349 (code 349) - true identity unsettled"
+  ],
+  "confidence": "medium"
+ },
+ "39168": {
+  "url": "https://uss-hornet.org/exhibits/fj-2-fury/",
+  "serial": null,
+  "variant_site": "North American FJ-2 Fury (flight deck)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; BuNo 132057 not given by museum (secondary source silverhawkauthor.com agrees on 132057 but captions it FJ-3; 132057 falls in the FJ-2 BuNo block, so FJ-2 stands)",
+   "DB VMF-312/WR-5 markings and Patriots Point history not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "39169": {
+  "url": "https://uss-hornet.org/exhibits/f-11-tiger/",
+  "serial": "141821",
+  "variant_site": "Grumman F11F-1 (F-11A) Tiger, cockpit section",
+  "status": "on_display",
+  "f": "Accepted from Grumman Bethpage in March 1958, this Tiger flew with VF-51, VF-121 and VF-111 and spent time with FASRON 10 at Moffett Field. After storage at Litchfield Park in 1961 and overhaul at Cherry Point, it finished its career with training squadron VT-26 at Chase Field until late 1964. The museum exhibits its cockpit section.",
+  "issues": [
+   "DB description order is wrong: museum chronology has storage at Litchfield Park in 1961 BEFORE service with VT-26 (TARON 26) from 1962 to 1964",
+   "museum does not state side number 205 or that only the nose survives (page title says 'Cockpit')"
+  ],
+  "confidence": "high"
+ },
+ "1929": {
+  "url": "https://uss-hornet.org/exhibits/gemini-boilerplate/",
+  "serial": "MSC-307",
+  "variant_site": "McDonnell Gemini boilerplate",
+  "status": "on_display",
+  "f": "A non-flight Gemini boilerplate that was probably used to check the capsule's size and shape and to train recovery crews for splashdowns; it was never fitted out for astronauts. It is held under accession L2012.002.004 courtesy of the W Foundation.",
+  "issues": [
+   "boilerplate, not flight hardware (DB description notes this)"
+  ],
+  "confidence": "medium"
+ },
+ "1930": {
+  "url": "https://uss-hornet.org/exhibits/gemini-boilerplate/",
+  "serial": "MSC-302",
+  "variant_site": "McDonnell Gemini boilerplate",
+  "status": "under_restoration",
+  "f": "A Gemini test and training boilerplate (accession 2012.042.001) that volunteers are rebuilding with a representative cockpit interior. The museum intends it to become an interactive exhibit where visitors can sit inside and work the instrument panel.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum describes it as being rebuilt as an interactive exhibit, completion targeted 2026)"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,212 @@
+{
+  "museum_id": 32,
+  "aircraft_patches": [
+    {
+      "id": 65,
+      "expect": [
+        "Lancaster",
+        "KB726"
+      ],
+      "set": {
+        "tail_number": "KB944",
+        "aliases": [
+          "Lancaster",
+          "Lanc",
+          "Avro Lancaster",
+          "KB726"
+        ]
+      },
+      "why": "The museum's Lancaster is KB944 (artifact 1967.0640) per the museum's collection page; KB726 is the Mynarski aircraft lost in 1944."
+    },
+    {
+      "id": 21130,
+      "expect": [
+        "DHC-3",
+        "3408"
+      ],
+      "set": {
+        "tail_number": "9408"
+      },
+      "why": "RCAF 9408 per the museum's collection page; DB had 3408."
+    },
+    {
+      "id": 69,
+      "expect": [
+        "Mosquito",
+        null
+      ],
+      "set": {
+        "variant": "B.XX",
+        "tail_number": "KB336",
+        "aliases": [
+          "Mosquito",
+          "Mossie",
+          "Wooden Wonder",
+          "WoodenWonder",
+          "B.35",
+          "Mosquito B.XX",
+          "Mosquito B20"
+        ]
+      },
+      "why": "Mosquito B.XX KB336 per the museum's collection page."
+    },
+    {
+      "id": 21118,
+      "expect": [
+        "CF-104",
+        "12700"
+      ],
+      "set": {
+        "model": "F-104",
+        "variant": "A",
+        "aliases": [
+          "CF104",
+          "CF-104",
+          "F-104",
+          "F104",
+          "Starfighter",
+          "Star Fighter",
+          "F104A"
+        ]
+      },
+      "why": "Lockheed-built F-104A 12700, the pattern aircraft for the CF-104 per the museum's collection page."
+    },
+    {
+      "id": 21125,
+      "expect": [
+        "CF-188",
+        "188901"
+      ],
+      "set": {
+        "variant": "B",
+        "aliases": [
+          "CF188",
+          "CF-188",
+          "CF-18",
+          "CF18",
+          "F/A-18",
+          "FA18",
+          "Hornet",
+          "CF188A",
+          "CF-18B",
+          "CF18B"
+        ]
+      },
+      "why": "Two-seat CF-188B per the museum's collection page."
+    },
+    {
+      "id": 21093,
+      "expect": [
+        "Swordfish",
+        "NS122"
+      ],
+      "set": {
+        "variant": "II"
+      },
+      "why": "Swordfish Mk II per the museum's collection page; NS122 is a representative serial chosen by the museum."
+    },
+    {
+      "id": 21064,
+      "expect": [
+        "4EM",
+        "CF-AMB"
+      ],
+      "set": {
+        "model_name": "Senior Speedmail"
+      },
+      "why": "Stearman 4EM Senior Speedmail per the museum's collection page."
+    },
+    {
+      "id": 21172,
+      "expect": [
+        "AOP",
+        null
+      ],
+      "set": {
+        "tail_number": "VF582"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21119,
+      "expect": [
+        "CC-130",
+        null
+      ],
+      "set": {
+        "tail_number": "130307"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21103,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "construction_number": "10132"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21102,
+      "expect": [
+        "Me 163",
+        null
+      ],
+      "set": {
+        "tail_number": "191916"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21048,
+      "expect": [
+        "Pup",
+        null
+      ],
+      "set": {
+        "tail_number": "B2167"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21049,
+      "expect": [
+        "Triplane",
+        null
+      ],
+      "set": {
+        "tail_number": "N5492"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 21170,
+      "expect": [
+        "Ornithopter",
+        null
+      ],
+      "set": {
+        "tail_number": "C-GPTR"
+      },
+      "why": "Identifier per the museum's collection page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 69,
+      "expect": [
+        "Mosquito",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://ingenium.ca/aviation/en/collection-highlight/de-havilland-d-h-98-mosquito-b-xx/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,16 @@
+{
+  "27294": {
+    "url": null,
+    "serial": null,
+    "variant_site": null,
+    "status": "on_display",
+    "f": null,
+    "issues": [
+      "unverified: not listed (site has no complete list) - first-party site is jber.jb.mil (Joint Base Elmendorf-Richardson, the operator); no static-display or gate-guard page found for the Boniface Gate F-15",
+      "plain curl of jber.jb.mil returned 403; WebFetch of the homepage was a stored copy",
+      "replica not noted: DB description calls this a full-scale F-15A mockup (NMUSAF loan item A2-FTA1) but is_replica is false",
+      "painted marking 43-0139 (per DB) not confirmed on any first-party page; jber.jb.mil 2008 article (stored copy) only covers real F-15As 74-0084 and 74-0082 going to the Alaska Aviation Heritage Museum, which are a different display"
+    ],
+    "confidence": "low"
+  }
+}

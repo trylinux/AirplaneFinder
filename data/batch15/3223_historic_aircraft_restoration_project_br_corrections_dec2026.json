@@ -1,0 +1,30 @@
+{
+  "museum_id": 3223,
+  "aircraft_patches": [
+    {
+      "id": 24437,
+      "expect": [
+        "PT-13",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Stearman",
+          "Kaydet",
+          "PT13",
+          "Boeing-Stearman",
+          "Model 75",
+          "N2S",
+          "PT-17",
+          "Yellow Peril",
+          "YellowPeril",
+          "N2S-2"
+        ]
+      },
+      "why": "The National Park Service calls it a Navy N2S-2."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

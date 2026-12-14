@@ -1,0 +1,85 @@
+{
+ "16774": {
+  "url": "https://www.airforcemuseumsoellingen.de/de/tour/f-86-sabre/exhibit/",
+  "serial": "Canadair c/n 1611; BB-281 (earlier BB-381, later JB-371)",
+  "variant_site": "Canadair F-86 Sabre Mk 6",
+  "status": "on_display",
+  "f": "Canadair completed this Mk 6 in August 1957 and delivered it new to the Luftwaffe, so it never served with the RCAF. It flew with Waffenschule 10 at Oldenburg as BB-381 and then BB-281, moved to JG 72 at Leck as JB-371 in 1959, and after retirement stood for years on a plinth at Lauda-Koenigshofen before coming to the museum.",
+  "issues": [
+   "DB construction_number null; museum gives Canadair serial 1611 - consider adding",
+   "museum also records codes BB-381 and JB-371 (aliases)"
+  ],
+  "confidence": "high"
+ },
+ "16777": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-104 Starfighter cockpit section (no serial given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - site photos show a walk-up Starfighter cockpit section used for visitor sit-ins, but no page identifies it as 24+11",
+   "DB description claims the museum's own listing places 24+11 here; no such listing found on the current site",
+   "possible conflict with 916-starfighter fate list (cockpit at Cochem) remains unresolved"
+  ],
+  "confidence": "low"
+ },
+ "16778": {
+  "url": "https://www.airforcemuseumsoellingen.de/de/tour/f-104-starfighter/exhibit/",
+  "serial": "24+19 (c/n 683D-8161)",
+  "variant_site": "F-104G (Fokker-built; RF-104G conversion, later back to fighter-bomber)",
+  "status": "on_display",
+  "f": "Fokker built this F-104G under licence and it first flew in October 1963 as KG+261, then served as a reconnaissance RF-104G coded EA+249 with AG 51. From 1971 it flew as 24+19 with JaboG 36, 33 and 34; its special paint marks the 1984 JaboG 34 / Memmingen double anniversary, when it briefly wore 25+50. Retired at the end of 1984, it was restored by museum volunteers and joined the collection in 2002.",
+  "issues": [
+   "museum adds earlier codes KG+261, EA+249 and one-day code 25+50 (aliases)",
+   "model 683-04-10 per museum; variant G consistent"
+  ],
+  "confidence": "high"
+ },
+ "16775": {
+  "url": "https://www.airforcemuseumsoellingen.de/de/tour/g-91-gina/general/",
+  "serial": null,
+  "variant_site": "Fiat G.91 (single-seat; variant and serial not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists a G.91 among its four display jets but publishes no exhibit page, serial or variant; 31+42 and R/3 not confirmed (photo shows a single-seat Luftwaffe G.91, consistent with R/3)"
+  ],
+  "confidence": "medium"
+ },
+ "16776": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - no G.91T cockpit section mentioned anywhere on the museum site"
+  ],
+  "confidence": "low"
+ },
+ "16780": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - museum site does not mention a Piaggio/FWP.149D or D-EOAO; its exhibition text names only four jets plus cockpits, engines and a simulator"
+  ],
+  "confidence": "low"
+ },
+ "16779": {
+  "url": "https://www.airforcemuseumsoellingen.de/de/tour/t-33-silverstar/exhibit/",
+  "serial": null,
+  "variant_site": "T-33 Silver Star (museum calls it an ex-Luftwaffe airframe)",
+  "status": "on_display",
+  "f": "This T-33 is a former Luftwaffe airframe that was later used for firing trials and as an instructional airframe before reaching the museum in very poor condition. Volunteers stripped many layers of paint and repaired structural damage, and it is being finished in the markings of the Canadian 'Kiwi' trainers once flown at Baden.",
+  "issues": [
+   "mismatch vs DB: identity - museum says ex-Luftwaffe T-33, not an ex-Canadian Forces CT-133; 21613 is therefore a Canadian-style marking, not its real identity (replica marking not noted)",
+   "real serial not published by museum",
+   "museum text says it is in the final phases of restoration while displayed; consider noting under_restoration"
+  ],
+  "confidence": "medium"
+ }
+}

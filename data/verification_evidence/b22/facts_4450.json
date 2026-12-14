@@ -1,0 +1,75 @@
+{
+ "28763": {
+  "url": "https://www.chiran-tokkou.jp/zerosen.html",
+  "serial": null,
+  "variant_site": "Navy Type 0 carrier fighter (A6M) Model 52 Hei / 52c",
+  "status": "on_display",
+  "f": "This Zero went into the sea in May 1945 about 500 m off Teuchi harbour, Koshikijima, at roughly 35 m depth, and was raised by Chiran town in June 1980. After 35 years underwater it is shown in heavily corroded, unrestored condition, with separate parts from the same airframe displayed alongside; it sits in the one gallery (with the lobby) where visitors may take photos.",
+  "issues": [
+   "DB completeness 'complete' conflicts with DB description (forward half of airframe only) - consider 'partial'",
+   "DB spells harbour 'Tenouchi'; museum names it Teuchi (手打港)",
+   "museum gives no serial"
+  ],
+  "confidence": "high"
+ },
+ "28767": {
+  "url": "https://www.chiran-tokkou.jp/olddiary/2020diary.html",
+  "serial": null,
+  "variant_site": "Army Type 97 Fighter (Ki-27) replica",
+  "status": "on_display",
+  "f": "A replica of the Type 97 fighter, the type most often flown on special-attack sorties from Chiran, is displayed in the open at a surviving revetment site in Kamibeppu, Chiran, away from the main museum building.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum calls it a replica (レプリカ)",
+   "listed only in the museum's daily diary (7 Dec 2020), not in the floor guide; c. July 2020 install date and coordinates not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "28766": {
+  "url": "https://www.chiran-tokkou.jp/monument.html",
+  "serial": null,
+  "variant_site": "Army Type 1 Fighter Hayabusa (Ki-43) film replica",
+  "status": "on_display",
+  "f": "An outdoor Hayabusa in Chiran Peace Park built for the 2007 film 'For Those We Love', given deliberately weathered paint to look used; the museum has cleaned moss and rust from its concrete base and fittings.",
+  "issues": [
+   "replica not noted: DB is_replica=false but this is a film prop",
+   "mismatch vs DB: scale - museum diary (17 Jun 2018) calls it full-size (実寸大); DB says nine-tenths scale",
+   "museum gives no sub-variant; DB variant null is acceptable"
+  ],
+  "confidence": "medium"
+ },
+ "28765": {
+  "url": "https://www.chiran-tokkou.jp/relics.html",
+  "serial": null,
+  "variant_site": "Army Type 1 Fighter Hayabusa Ki-43-IIIa (キ43-Ⅲ甲), full-size film replica",
+  "status": "on_display",
+  "f": "A detailed full-size Ki-43-IIIa made for the May 2007 film 'For Those We Love', standing at the centre of the relics room where the Ki-61 Hien was shown until it went back to its owner, the Japan Aeronautic Association, in 2015.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum states it is a film-made reproduction"
+  ],
+  "confidence": "high"
+ },
+ "28762": {
+  "url": "https://www.chiran-tokkou.jp/hayate.html",
+  "serial": "1446",
+  "variant_site": "Army Type 4 Fighter Hayate Ki-84 Ko (Ki-84-Ia)",
+  "status": "on_display",
+  "f": "Built in August 1944 and captured by US forces in the Philippines in January 1945, this Hayate was test-flown in the US, sold to a private American museum, flown home to Japan in 1973, then passed through owners in Utsunomiya, Arashiyama (Kyoto) and Shirahama before Chiran town bought it in 1997. It is the sole survivor of the type, underwent a conservation survey with the Tokyo National Research Institute for Cultural Properties, and was certified an Important Aviation Heritage by the Japan Aeronautic Association on 14 February 2023.",
+  "issues": [
+   "serial 1446 confirmed by museum's own 2022 publication title (疾風(1446号機)保存状態調査報告書Ⅰ, diary 1 Apr 2022), not on the Hayate room page",
+   "DB's 'wing spar cut' refutation not verifiable on the museum website (only in the paid survey report)"
+  ],
+  "confidence": "high"
+ },
+ "28764": {
+  "url": "https://www.chiran-tokkou.jp/todaysdiary/2024/06",
+  "serial": null,
+  "variant_site": "JASDF Fuji T-3",
+  "status": "on_display",
+  "f": "A JASDF T-3 trainer that served at Hofu air base, Yamaguchi, was retired in 2005 and loaned to Chiran town that May; it stands beside the 'Tokoshie ni' statue along the approach to the museum.",
+  "issues": [
+   "serial 81-5502 not given by museum (diary 16 Jun 2024 only); keep DB value, unconfirmed",
+   "T-6G predecessor and silver repaint not confirmed by museum"
+  ],
+  "confidence": "medium"
+ }
+}

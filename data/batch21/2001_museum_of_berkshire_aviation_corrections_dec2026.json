@@ -1,0 +1,86 @@
+{
+  "museum_id": 2001,
+  "aircraft_patches": [
+    {
+      "id": 15374,
+      "expect": [
+        "Magister",
+        "T9841"
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Hawk Trainer",
+          "G-AKKY",
+          "L6906",
+          "M.14",
+          "Maggie",
+          "Magister",
+          "BAPC 44"
+        ]
+      },
+      "why": "The museum calls its Magister a reconstruction built around parts of T9841 (BAPC 44)."
+    },
+    {
+      "id": 15376,
+      "expect": [
+        "Jet Gyrodyne",
+        "XJ389"
+      ],
+      "set": {
+        "construction_number": "F9420",
+        "aliases": [
+          "G-AJJP",
+          "XD759"
+        ]
+      },
+      "why": "c/n F9420 and earlier serial XD759 per the museum."
+    },
+    {
+      "id": 15378,
+      "expect": [
+        "M.100",
+        "XS941"
+      ],
+      "set": {
+        "construction_number": "100/1008",
+        "aliases": [
+          "M100",
+          "Student",
+          "G-MIOO",
+          "G-APLK",
+          "G-35-4"
+        ]
+      },
+      "why": "c/n 100/1008 and B-condition mark G-35-4 per the museum."
+    },
+    {
+      "id": 15375,
+      "expect": [
+        "Gannet",
+        "XG883"
+      ],
+      "set": {
+        "construction_number": "F9412"
+      },
+      "why": "c/n F9412 per the museum."
+    },
+    {
+      "id": 15377,
+      "expect": [
+        "Scout",
+        "XP895"
+      ],
+      "set": {
+        "aliases": [
+          "XP849",
+          "Scout"
+        ]
+      },
+      "why": "'Wasp' is a different type; this is a Scout AH.1 (XP895 painted as XP849)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

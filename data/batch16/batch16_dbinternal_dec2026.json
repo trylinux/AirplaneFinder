@@ -1,0 +1,190 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 26149,
+      "museum_id": 3518,
+      "expect": [
+        "Quadruplane",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a reproduction (Aviation Museum of Kentucky)."
+    },
+    {
+      "id": 18718,
+      "museum_id": 2320,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a full-size replica (D-Day Wings)."
+    },
+    {
+      "id": 5625,
+      "museum_id": 103,
+      "expect": [
+        "Poliplano",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a replica of the 1911 original (FARD)."
+    },
+    {
+      "id": 26145,
+      "museum_id": 3518,
+      "expect": [
+        "PT-17",
+        "N61818"
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "A biplane type (own description); wing_type said monoplane."
+    },
+    {
+      "id": 26147,
+      "museum_id": 3518,
+      "expect": [
+        "RNF",
+        "N11456"
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "A biplane type (own description); wing_type said monoplane."
+    },
+    {
+      "id": 26150,
+      "museum_id": 3518,
+      "expect": [
+        "Moonbeam",
+        null
+      ],
+      "set": {
+        "wing_type": "biplane"
+      },
+      "why": "A biplane type (own description); wing_type said monoplane."
+    },
+    {
+      "id": 14332,
+      "museum_id": 1932,
+      "expect": [
+        "Lightning",
+        "XS457"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: nose section only (Binbrook)."
+    },
+    {
+      "id": 14333,
+      "museum_id": 1932,
+      "expect": [
+        "Lightning",
+        "XR757"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: nose section only (Binbrook)."
+    },
+    {
+      "id": 14334,
+      "museum_id": 1932,
+      "expect": [
+        "Lightning",
+        "XS933"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: nose section only (Binbrook)."
+    },
+    {
+      "id": 14335,
+      "museum_id": 1932,
+      "expect": [
+        "Lightning",
+        "XN728"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: nose section only (Binbrook)."
+    },
+    {
+      "id": 14336,
+      "museum_id": 1932,
+      "expect": [
+        "Lightning",
+        "ZF595"
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "Own description: centre fuselage only (Binbrook)."
+    },
+    {
+      "id": 28930,
+      "museum_id": 4224,
+      "expect": [
+        "F-4",
+        "47-8336"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: only the front cockpit survives, as a walk-in exhibit (Gifu)."
+    },
+    {
+      "id": 28932,
+      "museum_id": 4224,
+      "expect": [
+        "T-2",
+        "29-5104"
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "Own description: instrument panel only (Gifu)."
+    },
+    {
+      "id": 16407,
+      "museum_id": 1879,
+      "expect": [
+        "M.65",
+        "G-AKGE"
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "Own description: fuselage only (Ulster)."
+    },
+    {
+      "id": 16408,
+      "museum_id": 1879,
+      "expect": [
+        "M.65",
+        "G-ALCS"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: cockpit section only (Ulster)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

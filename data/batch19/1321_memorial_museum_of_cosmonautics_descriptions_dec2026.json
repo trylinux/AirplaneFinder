@@ -1,0 +1,44 @@
+{
+  "_note": "Descriptions for Memorial Museum of Cosmonautics (museum id 1321), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 1321,
+  "source_slug": "museum-1321",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 11815,
+      "expect": [
+        "Soyuz",
+        null
+      ],
+      "url": "https://kosmo-museum.ru/exhibits/27",
+      "description": "Descent module of Soyuz-37, which carried the Soviet-Vietnamese crew of Gorbatko and Pham Tuan to Salyut-6 in August 1980. It was later used by Popov and Ryumin to land in October 1980 at the end of their record 185-day mission."
+    },
+    {
+      "id": 11819,
+      "expect": [
+        "Vostok",
+        null
+      ],
+      "url": "https://kosmo-museum.ru/exhibits/11",
+      "description": "The genuine ejectable container that brought Belka, Strelka and other test animals back to Earth on 20 August 1960 after the Second Korabl-Sputnik flight. Dents and damage from the landing are still visible on its walls, and stuffed Belka and Strelka are displayed with it."
+    },
+    {
+      "id": 11821,
+      "expect": [
+        "Mir",
+        null
+      ],
+      "url": "https://kosmo-museum.ru/exhibits/36",
+      "description": "Walk-in example of the Mir base block, billed as the museum's most visited exhibit, where visitors can see crew sleeping and work stations, the galley table and the toilet. Shown in the 'Space home in orbit' hall next to a Mir special airlock module."
+    },
+    {
+      "id": 11822,
+      "expect": [
+        "Soyuz",
+        null
+      ],
+      "url": "https://kosmo-museum.ru/exhibits/20",
+      "description": "Full-size Soyuz built from three sections: an orbital (habitation) module, an instrument-propulsion module and the real descent module of Soyuz TMA-4. Gennady Padalka launched and landed in that descent module in 2004."
+    }
+  ]
+}

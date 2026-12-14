@@ -1,0 +1,28 @@
+{
+  "museum_id": 2139,
+  "aircraft_patches": [
+    {
+      "id": 17251,
+      "expect": [
+        "Po-2",
+        "D-EEPO"
+      ],
+      "set": {
+        "aliases": [
+          "Po2",
+          "U-2",
+          "U2",
+          "Mule",
+          "Kukuruznik",
+          "Po-2",
+          "CSS-13"
+        ],
+        "year_built": 1952
+      },
+      "why": "Listed by the museum as a 1952 CSS-13 (Polish licence-built Po-2)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

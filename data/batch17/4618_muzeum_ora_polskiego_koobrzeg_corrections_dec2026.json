@@ -1,0 +1,20 @@
+{
+  "museum_id": 4618,
+  "aircraft_patches": [
+    {
+      "id": 30108,
+      "expect": [
+        "Fw 190",
+        null
+      ],
+      "set": {
+        "variant": "F-8/R1",
+        "completeness": "wreckage"
+      },
+      "why": "Fw 190 F-8/R1 wreck (III./SG 1, shot down 4 Mar 1945), per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,76 @@
+{
+ "15375": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/gannet.htm",
+  "serial": "XG883",
+  "variant_site": "Fairey Gannet T.5",
+  "status": "on_display",
+  "f": "A Gannet T.5 trainer (c/n F9412) that first flew in May 1957 and served with 849 Naval Air Squadron at Culdrose and Brawdy before long storage at Yeovilton. It spent 1983-1996 at the Wales Aircraft Museum at Cardiff before moving to Woodley in March 1996; its centre-cockpit instrument panel has been restored.",
+  "issues": [
+   "site gives c/n F9412 (DB construction_number empty)",
+   "site does not say whether it is displayed outside; DB 'displayed outside' not confirmed"
+  ],
+  "confidence": "high"
+ },
+ "15376": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/gyrodyne.htm",
+  "serial": "XJ389",
+  "variant_site": "Fairey Jet Gyrodyne (prototype)",
+  "status": "on_display",
+  "f": "The sole Jet Gyrodyne, converted from the Gyrodyne G-AJJP (c/n F9420) and first flown in its tip-jet form at White Waltham in January 1954. It was first allotted the serial XD759, changed to XJ389 to avoid a duplication, and is on loan from the RAF Museum reserve collection.",
+  "issues": [
+   "site gives c/n F9420 and earlier serial XD759 (not in DB aliases)",
+   "on loan from RAF Museum reserve collection (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "15378": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/student.htm",
+  "serial": "G-MIOO",
+  "variant_site": "Miles M.100 Student",
+  "status": "on_display",
+  "f": "The only M.100 Student built, a private-venture jet trainer that first flew in May 1957. It crashed at Duxford on 24 August 1989 after an engine failure on take-off and was later restored to static condition by museum volunteers; its identities ran 100/1008, G-35-4, G-APLK, XS941, G-APLK and G-MIOO.",
+  "issues": [
+   "site does not specify Mk 2 (DB variant '2' unconfirmed by museum)",
+   "site gives c/n 100/1008 and class B mark G-35-4 (not in DB)",
+   "site displays it as G-MIOO; DB tail XS941 is one of its former marks"
+  ],
+  "confidence": "high"
+ },
+ "15374": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/magister.htm",
+  "serial": "L6906",
+  "variant_site": "Miles M.14A Hawk Trainer 3 (Magister)",
+  "status": "on_display",
+  "f": "A largely scratch-built non-flying reconstruction finished as L6906, built by Graham Johnson in Bristol between 1967 and about 1979 around surviving parts of Magister I T9841 (c/n 2078), which had flown postwar with the BOAC Speedbird club as G-AKKY until 1964. It was handed over to the Berkshire Aviation Group at Wroughton in June 1987 and carries BAPC 44.",
+  "issues": [
+   "replica not noted: museum describes it as a constructed replica built around remnants of T9841/G-AKKY; DB is_replica=false",
+   "museum lists it under serial L6906 (DB tail T9841 is the original identity)",
+   "site gives c/n 2078 and BAPC 44 (not in DB)",
+   "site typo '19841' for T9841"
+  ],
+  "confidence": "high"
+ },
+ "15373": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/martinet.htm",
+  "serial": "MS902",
+  "variant_site": "Miles M.25 Martinet TT.1",
+  "status": "on_display",
+  "f": "Built at Woodley in 1943 and shipped to Iceland that December, where it served RAF station flights and 251 Squadron before passing to the Akureyri flying club as TF-SHC in 1949. It crashed at Kopasker in July 1951, the wreck was recovered to Reykjavik in 1977, and it returned to Woodley in March 1996 for restoration.",
+  "issues": [
+   "wreck recovery restoration; completeness 'complete' in DB not confirmed by site"
+  ],
+  "confidence": "high"
+ },
+ "15377": {
+  "url": "https://museumofberkshireaviation.co.uk/html/exhibits/scout.htm",
+  "serial": "XP849",
+  "variant_site": "Westland Scout (mark not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page shows only 'XP849' and photos; real identity XP895 (wearing XP849, at Woodley since 13/10/2010) confirmed via secondary source demobbed.org.uk; the real XP849 was exported to New Zealand as ZK-HQU",
+   "alias 'Wasp' in DB is a different type"
+  ],
+  "confidence": "medium"
+ }
+}

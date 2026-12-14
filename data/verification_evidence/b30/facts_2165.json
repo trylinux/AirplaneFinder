@@ -1,0 +1,29 @@
+{
+ "17392": {
+  "url": "https://museum-peenemuende.de/das-museum/ausstellungen/",
+  "serial": null,
+  "variant_site": "A4 (V-2) rocket, replica",
+  "status": "on_display",
+  "f": "A full-size reproduction of the A4 ballistic missile stands in the museum's open-air grounds at the former Peenemünde power station, where the original rocket was developed.",
+  "issues": [
+   "mismatch vs DB: replica not noted (is_replica=false, though DB description and museum both say replica)",
+   "first-party: museum's own Ausstellungen page (museum-peenemuende.de) states Fi103/V1 and A4/V2 are shown as replicas (Nachbauten) in the outdoor area; no per-object page or complete aircraft list exists",
+   "note: page also carries injected third-party spam links (site likely compromised; content otherwise consistent)"
+  ],
+  "confidence": "medium"
+ },
+ "17391": {
+  "url": "https://museum-peenemuende.de/das-museum/ausstellungen/",
+  "serial": null,
+  "variant_site": "Fieseler Fi 103 (V-1) cruise missile, replica",
+  "status": "on_display",
+  "f": "A full-size reproduction of the Fi 103 flying bomb is exhibited outdoors among the museum's large exhibits; the Luftwaffe test site at Peenemünde West trialled the original.",
+  "issues": [
+   "mismatch vs DB: replica not noted (is_replica=false, though DB description and museum both say replica)",
+   "first-party: museum's own Ausstellungen page (museum-peenemuende.de) states Fi103/V1 and A4/V2 are shown as replicas (Nachbauten) in the outdoor area; no per-object page or complete aircraft list exists",
+   "launch-ramp detail in DB description not confirmed by museum site",
+   "note: page also carries injected third-party spam links (site likely compromised)"
+  ],
+  "confidence": "medium"
+ }
+}

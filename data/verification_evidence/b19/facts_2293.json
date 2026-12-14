@@ -1,0 +1,105 @@
+{
+ "19221": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/alouette-2-n-341/",
+  "serial": "1306",
+  "variant_site": "Sud Aviation SE 3130 Alouette II",
+  "status": "on_display",
+  "f": "An Alouette II helicopter that previously served with an army helicopter unit at Chambery before being brought to Avord in 2016, where it now sits on its skids at its display spot.",
+  "issues": [
+   "mismatch vs DB: serial - museum identifies the airframe as n°1306 (album title '1306-171'); DB tail '341' appears to come from the unit name 'CIEH 341' in a photo caption / the album URL slug"
+  ],
+  "confidence": "medium"
+ },
+ "19222": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/embraer-emb-121-xingu-n-70/",
+  "serial": "70",
+  "variant_site": "Embraer EMB-121 Xingu",
+  "status": "on_display",
+  "f": "A former French Navy (11F) Xingu whose fuselage was sectioned and fitted out by association volunteers with a new floor, lighting, pilot seat and restored radome so visitors can see inside the cabin.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19223": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/jaguar-a-n-22/",
+  "serial": "A22",
+  "variant_site": "SEPECAT Jaguar A",
+  "status": "on_display",
+  "f": "This Jaguar A flew with the 7th and 11th fighter wings, including an African deployment to Bangui in 1995, and later carried 11-RL codes at Chateaudun. It was dismantled there and trucked to Avord in November 2016, where it is shown with its ventral tank and refuelling probe.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19224": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/mirage-2000n-n-339/",
+  "serial": "339",
+  "variant_site": "Dassault Mirage 2000N",
+  "status": "on_display",
+  "f": "Formerly coded 4-AD with Escadron 1/4 Dauphine at Luxeuil (later 116-AD), this Mirage 2000N was stored at Chateaudun before the association rescued it from scrapping. It was moved to Avord in November 2020 and has been fitted with drop tanks, rocket pods and Magic missile mock-ups.",
+  "issues": [
+   "DB description's Fondation du Patrimoine restoration appeal is not mentioned on the museum site (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "19225": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/mirage-f1-ct-260/",
+  "serial": "260",
+  "variant_site": "Dassault Mirage F1CT",
+  "status": "on_display",
+  "f": "This F1CT served with escadrons Alsace (13-SO) and 2/30 Normandie-Niemen (30-QB), including time in Chad, and made its last flight at Colmar in 2009. At Avord it has appeared at base airshows and is displayed with an ejection seat refitted and inert practice bombs under the wings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19226": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/mirage-iiib-214/",
+  "serial": "214",
+  "variant_site": "Dassault Mirage IIIB",
+  "status": "under_restoration",
+  "f": "A two-seat Mirage IIIB that trained pilots at Avord in the 1960s-70s before service at Dijon and Colmar. It stood as a gate guardian at the entrance to Avord from 2002 until autumn 2025, when it was moved to the future museum site for a refurbishment ahead of the planned 2028 opening.",
+  "issues": [
+   "mismatch vs DB: status - museum reports the aircraft was taken off its plinth in 2025 and is being restored (wheels/brakes rebuilt, May 2026) for display from 2028"
+  ],
+  "confidence": "high"
+ },
+ "19227": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/mirage-iiie-489/",
+  "serial": "489",
+  "variant_site": "Dassault Mirage IIIE",
+  "status": "on_display",
+  "f": "This Mirage IIIE carried 3-IL, 13-QF and 2-LH codes during its service career. After being moved through the streets of Avord to the association, it was restored, with its afterburner section reinstalled in late 2020.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "19228": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/mystere-iva-63/",
+  "serial": "63",
+  "variant_site": "Dassault Mystere IVA",
+  "status": "on_display",
+  "f": "Previously displayed at Cambrai, Creil, Rochefort and Chateaudun, this Mystere IVA was dismantled at the Varennes-sur-Allier depot in 2015 and brought to Avord, where volunteers reassembled it and repaired corroded wing panels.",
+  "issues": [
+   "DB variant field is null; museum designation is Mystere IVA"
+  ],
+  "confidence": "medium"
+ },
+ "19229": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: the 'Nos avions' album (9 aircraft) has no Alpha Jet; the only Alpha Jet on the site is a Patrouille de France scale model in a display case",
+   "DB description (ex-BA 705 Tours, Fondation du Patrimoine appeal) not supported by the museum site; possible bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19230": {
+  "url": "http://www.poleaeronautiqueavord.fr/album-photos/paysages/drone-cac-systemes-fox/",
+  "serial": "679",
+  "variant_site": "CAC Systemes Fox drone",
+  "status": "on_display",
+  "f": "A Fox target drone, number 679, shown mounted on its launch ramp.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives the drone's number as 679; DB tail is null and description says the number is unpublished"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "18131": {
+  "url": "https://www.zeppelin-museum.de/ausstellungen/technikrundgang",
+  "serial": null,
+  "variant_site": "LZ 129 Hindenburg (33 m partial reconstruction, Teilrekonstruktion)",
+  "status": "on_display",
+  "f": "A 33-metre, full-scale partial rebuild of the Hindenburg forms the centrepiece of the museum's technology tour; visitors climb the gangway into passenger areas recreated from the original plans, with frame and outer skin left visible and original materials used to show the structure.",
+  "issues": [
+   "replica not noted: museum calls it a partial reconstruction (Teilrekonstruktion), but DB is_replica=false",
+   "serial: museum gives no registration; DB tail D-LZ129 not confirmed by site",
+   "not a complete aircraft list on site (permanent-exhibition page only); first-party zeppelin-museum.de"
+  ],
+  "confidence": "high"
+ },
+ "18132": {
+  "url": "https://www.zeppelin-museum.de/ausstellungen/technikrundgang",
+  "serial": null,
+  "variant_site": "LZ 129 Hindenburg rudder bearing arm (Ruderlagerarm, part of the tail unit)",
+  "status": "on_display",
+  "f": "The largest surviving piece of the Hindenburg wreck, a rudder bearing arm from the tail assembly, is shown in the crew-life section alongside material on the 6 May 1937 Lakehurst disaster.",
+  "issues": [
+   "DB description places it inside the reconstruction; site places it in the crew/working-life area of the exhibition (minor)",
+   "first-party zeppelin-museum.de"
+  ],
+  "confidence": "high"
+ }
+}

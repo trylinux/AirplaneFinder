@@ -1,0 +1,31 @@
+{
+  "museum_id": 2340,
+  "aircraft_patches": [
+    {
+      "id": 19140,
+      "expect": [
+        "G.91",
+        "MM6283"
+      ],
+      "set": {
+        "construction_number": "NC.170"
+      },
+      "why": "c/n NC.170 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19115,
+      "expect": [
+        "Mirage III",
+        "526"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.musee-a5e.com/mirage3e_526htm)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

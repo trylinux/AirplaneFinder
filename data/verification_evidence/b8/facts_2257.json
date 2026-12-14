@@ -1,0 +1,429 @@
+{
+ "18156": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/381",
+  "serial": "F-WTSB (Concorde 201)",
+  "variant_site": "Aérospatiale/BAC Concorde 201",
+  "status": "on_display",
+  "f": "The first Concorde built to production standard, used for the flight-test campaign leading to the October 1975 certificate of airworthiness and later for presidential trips. Owned by the Académie de l'air et de l'espace and deposited at Aeroscopia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18157": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/504",
+  "serial": "F-BVFC (serial 9)",
+  "variant_site": "Aérospatiale/BAC Concorde (209)",
+  "status": "on_display",
+  "f": "Joined Air France in August 1976 and flew two round-the-world tours in 1989 and 1993. Its final flight, Roissy to Toulouse-Blagnac, was on 27 June 2003. Owned by Airbus Operations SAS.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18158": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/402",
+  "serial": "F-WUAB (MSN 238)",
+  "variant_site": "Airbus A300B4 (A300B)",
+  "status": "on_display",
+  "f": "MSN 238 first flew in February 1983 as F-WZMN and was delivered in 1984 as N210PA. It was later saved from scrapping, returned to Toulouse, and repainted in the Airbus Industrie colours of the 1972 prototype under the registration F-WUAB.",
+  "issues": [
+   "DB aliases include 'Beluga', 'Super Transporter', 'SuperTransporter', which belong to the A300-600ST, not this A300B4; remove"
+  ],
+  "confidence": "high"
+ },
+ "18159": {
+  "url": "https://aatlse.org/fr/appareils/377-sgt-super-guppy-2",
+  "serial": "F-BPPA (SGT n°2)",
+  "variant_site": "Aero Spacelines 377 SGT Super Guppy Turbine (SGT 201)",
+  "status": "on_display",
+  "f": "The second SGT, flown by Airbus from the early 1970s until its last flight on 15 March 1996. It was moved into Aeroscopia in March 2014, and visitors can enter the hold from a platform where a documentary is shown. Owned by Ailes Anciennes Toulouse; it was painted grey in 2013 and never wore paint in service.",
+  "issues": [
+   "Construction number per site: 2 (SGT n°2), DB construction_number empty"
+  ],
+  "confidence": "high"
+ },
+ "18160": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/403",
+  "serial": null,
+  "variant_site": "Aérospatiale SN 601 Corvette",
+  "status": "on_display",
+  "f": "Operated by the airline Gallic from December 1989 to October 1998, then taken over by Airbus in March 2003. Owned by Airbus Operations SAS.",
+  "issues": [
+   "Museum does not publish serial/registration"
+  ],
+  "confidence": "medium"
+ },
+ "18161": {
+  "url": "https://aatlse.org/fr/appareils/falcon-10",
+  "serial": "02",
+  "variant_site": "Dassault Falcon 10 (Mystère 10) prototype 02",
+  "status": "on_display",
+  "f": "Second prototype, first flown 16 October 1971 with the production Garrett engines; from 1973 it carried a Larzac in its right nacelle to develop that engine for the Alpha Jet. It then served as an instructional airframe before AAT restored it and placed it in the main hall.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18162": {
+  "url": "https://aatlse.org/fr/appareils/cm170-magister-armee-de-lair",
+  "serial": "103",
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": "No. 103 arrived by air from Châteaudun in 1983 and spent years as a teaching airframe at IUT Rangueil. Reclaimed by AAT in 2014, it is displayed near the Concorde in Air Force colours.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18163": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/398",
+  "serial": "002 / F-WZRA",
+  "variant_site": "Aérospatiale/Westland SA 340 Gazelle prototype 002",
+  "status": "on_display",
+  "f": "The second Gazelle prototype and the only one with a T-tail; it was the first to fly with the fenestron. It came from CEAT ground testing in 1998 and was restored by AAT; it stands near the Concorde.",
+  "issues": [
+   "serial mismatch: DB tail_number '01' but museum and AAT identify it as prototype 002 (registration F-WZRA)"
+  ],
+  "confidence": "high"
+ },
+ "18164": {
+  "url": "https://aatlse.org/fr/appareils/mirage-iiic-alu",
+  "serial": "90",
+  "variant_site": "Dassault Mirage IIIC",
+  "status": "under_restoration",
+  "f": "No. 90 is the natural-metal Mirage IIIC; its cockpit, badly corroded after years as a gate guard at the CEV, has been restored and it is awaiting repaint.",
+  "issues": [
+   "status mismatch: Aeroscopia's inventory (D.2014.7.1) is No. 86, and AAT says only No. 86 is exhibited in Aeroscopia; No. 90 is at the AAT site/workshop (DB museum 2258) — not_on_site here; likely belongs under museum 2258 (possible duplicate there)"
+  ],
+  "confidence": "medium"
+ },
+ "18165": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/390",
+  "serial": "88",
+  "variant_site": "Nord N.1101 Noralpha (Ramier I)",
+  "status": "on_display",
+  "f": "No. 88 came from ground testing at CEAT Toulouse in 1986. After a second restoration finished in 2014 it wears the markings of aircraft No. 8, shown by SNCAN at the 1946 Salon.",
+  "issues": [
+   "variant mismatch: museum calls it Nord 1101 (DB has 1100)",
+   "serial 88 missing from DB (DB alias '8' is the livery number, not the serial)"
+  ],
+  "confidence": "high"
+ },
+ "18166": {
+  "url": "https://aatlse.org/fr/appareils/f104g-starfighter",
+  "serial": "7060",
+  "variant_site": "Lockheed F-104G Starfighter (MBB-built)",
+  "status": "on_display",
+  "f": "Ex-JG 34 airframe that came from Manching via the Koblenz army museum in 1989, with 3,684 flying hours. After six years of anti-corrosion restoration it was shown from 2015, taken back to the AAT field in January 2020 for its markings, and returned to the hall in May 2021.",
+  "issues": [
+   "serial 7060 (per AAT) missing from DB",
+   "AAT appareil page still says it left Aeroscopia in Jan 2020; AAT news of May 2021 records its return — on_display accepted"
+  ],
+  "confidence": "medium"
+ },
+ "18167": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/388",
+  "serial": "3001",
+  "variant_site": "Mikoyan-Gurevich MiG-15bis",
+  "status": "on_display",
+  "f": "Serial 3001, traded in 1999 from a Czech museum for a Fouga Magister. Its rebuild took thousands of hours; it has been in Aeroscopia since January 2015, beneath the A300's wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18168": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/385",
+  "serial": "24",
+  "variant_site": "Morane-Saulnier MS.760 Paris 1R",
+  "status": "on_display",
+  "f": "No. 24 first flew in February 1959 and was retired in April 1997. Dismantled at Châteaudun and restored by AAT over about three years, it carries its 1979 colours from squadron 06.330 Albret at Mont-de-Marsan.",
+  "issues": [
+   "variant: museum gives Paris 1R; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18169": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/389",
+  "serial": "19",
+  "variant_site": "Vought F-8P Crusader",
+  "status": "on_display",
+  "f": "No. 19 was delivered to the French Navy in late 1964 and arrived at AAT by road in 2002; its four-year restoration was completed in 2006. Its J57 engine is displayed with it.",
+  "issues": [
+   "variant: museum labels it F-8P (final upgrade standard) vs DB F-8E(FN)",
+   "serial 19 now confirmed by museum and AAT"
+  ],
+  "confidence": "high"
+ },
+ "18170": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/397",
+  "serial": "3130-05",
+  "variant_site": "SNCASE SE.3130 Alouette II Marine",
+  "status": "on_display",
+  "f": "The fifth Alouette II, taken off the assembly line and fitted with four wheels to become the Marine-version prototype. AAT recovered it as a wreck in May 2005 and restored it over five years.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18171": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/383",
+  "serial": "337-0995",
+  "variant_site": "Cessna 337D Super Skymaster",
+  "status": "on_display",
+  "f": "Serial 0995, donated by the family of an AAT member who used it for personal travel. It was lent to the lycée Saint-Exupéry as a teaching aid from 2009, taken back in early 2014, and painted as a USAF O-2A.",
+  "issues": [
+   "serial 0995 not in DB tail/cn fields",
+   "DB description's 'needs checking' resolved: aircraft is on display in Aeroscopia (lycée loan ended 2014)"
+  ],
+  "confidence": "high"
+ },
+ "18172": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/393",
+  "serial": "AT-031",
+  "variant_site": "Fairchild Swearingen SA226-AT Merlin IVA",
+  "status": "on_display",
+  "f": "Bought second-hand in the US by Météo-France (previously the Kentucky governor's aircraft) and fitted with research instruments; it flew for the CAM from 1987 and then SAFIRE until 2003. AAT received it in April 2009.",
+  "issues": [
+   "serial AT-031 missing from DB"
+  ],
+  "confidence": "high"
+ },
+ "18173": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/435",
+  "serial": null,
+  "variant_site": "Mignet HM.293A Pou-du-Ciel (built by Rodolphe Grunberg)",
+  "status": "on_display",
+  "f": "The Pou-du-Ciel in Aeroscopia is an HM.293A built by Rodolphe Grunberg, who redrew the Pou-du-Ciel plans for current regulations; it belongs to the Ville de Blagnac.",
+  "issues": [
+   "identity mismatch: DB describes René Mouliné's F-JKHW given to AAT in Jan 2019, but the museum's inventory (D.2016.2.1, deposited 2016) is Grunberg-built and owned by Ville de Blagnac; AAT does not place F-JKHW in Aeroscopia — F-JKHW likely at AAT site (museum 2258); tail_number/description need correcting"
+  ],
+  "confidence": "medium"
+ },
+ "18174": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/29701",
+  "serial": "1",
+  "variant_site": "Chagnes MicroStar (VariViggen derivative)",
+  "status": "on_display",
+  "f": "Léo Chagnes built this jet-powered VariViggen derivative, the only one with turbojets, in four years; it first flew on 20 July 1979. After its final flight in August 2007 AAT collected it at Lasbordes in June 2015 and put it in Aeroscopia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18175": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51437",
+  "serial": "351402",
+  "variant_site": "Saab J 35OE Draken",
+  "status": "on_display",
+  "f": "Former Swedish J 35D delivered to Austria in 1989 and flown from Zeltweg until 2005. It arrived dismantled at Toulouse in December 2007 and, once reassembled and repainted, entered the hall in January 2020.",
+  "issues": [
+   "serial 351402 missing from DB"
+  ],
+  "confidence": "high"
+ },
+ "18176": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/395",
+  "serial": "117",
+  "variant_site": "Wassmer WA-28E Espadon",
+  "status": "on_display",
+  "f": "WA 28E No. 117, built in 1977 as the last glider of the series. Donated to AAT in March 2013, it hangs from the roof structure.",
+  "issues": [
+   "variant: museum gives WA 28E; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18177": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/382",
+  "serial": null,
+  "variant_site": "Blériot XI (replica)",
+  "status": "on_display",
+  "f": "A reproduction built by Gérard Lejeune in the 2000s, owned by AAT and suspended in the hall.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18178": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/396",
+  "serial": "208",
+  "variant_site": "Best Off Skyranger",
+  "status": "on_display",
+  "f": "No. 208, assembled in Madagascar in 1999 and flown on long-distance raids, including Madagascar to France in 2000-2001. Grounded in 2009, it was shown at Le Bourget before AAT received it in 2014; it hangs above the Concorde.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18179": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/394",
+  "serial": "1",
+  "variant_site": "Vergès VJ 01 Gringo",
+  "status": "on_display",
+  "f": "An all-metal single-seat homebuilt by José Vergès, donated to AAT in 2013 for display in Aeroscopia, where it is suspended.",
+  "issues": [
+   "designation: museum and AAT call it VJ 01 (DB VG-1)"
+  ],
+  "confidence": "high"
+ },
+ "18180": {
+  "url": "https://aatlse.org/preparation-de-la-reouverture-daeroscopia/",
+  "serial": null,
+  "variant_site": "Morane-Saulnier Type G (Réplic'air replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Not in museum's online inventory; presence confirmed only by AAT pages (aeroscopia page: Réplic'Air Morane-Saulnier G; May 2021 news places MS.880 next to the Morane G)",
+   "replica status noted in DB"
+  ],
+  "confidence": "medium"
+ },
+ "18181": {
+  "url": "https://aatlse.org/preparation-de-la-reouverture-daeroscopia/",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 109G",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Not in museum's online inventory; AAT pages confirm an Airbus-heritage Bf 109, called Bf109G in May 2021 news — DB variant could be set to G; serial unpublished"
+  ],
+  "confidence": "medium"
+ },
+ "18182": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/505",
+  "serial": "1",
+  "variant_site": "Lisiewicz/Cavaroc RC-01 Spirit of Cavaroc (Minishinden)",
+  "status": "on_display",
+  "f": "A one-off canard design built from 1985 at Figeac. Its owner, Mr Lisiewicz, donated it to AAT; it was collected in May 2016 and installed in Aeroscopia at the end of June 2016.",
+  "issues": [
+   "registration F-PYND not shown by museum or AAT (unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "18183": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51180",
+  "serial": "1",
+  "variant_site": "Airbus E-Fan 1.2",
+  "status": "on_display",
+  "f": "Built by Aero Composites Saintonge at Saint-Sulpice-de-Royan between October 2012 and June 2013, then shown on the Airbus stand at the 2013 Paris Air Show. Airbus handed it to AAT in December 2019 and it was reassembled inside Aeroscopia.",
+  "issues": [
+   "variant: museum gives E-Fan 1.2; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "18184": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/401",
+  "serial": "F-BTOE (n°280)",
+  "variant_site": "Sud Aviation SE 210 Caravelle 12",
+  "status": "on_display",
+  "f": "Caravelle 12 No. 280, first flown on 8 March 1973 and later operated by Air Inter and Air France. Owned by Airbus Operations SAS.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18185": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/2",
+  "serial": "MSN 1",
+  "variant_site": "Airbus A400M Atlas",
+  "status": "on_display",
+  "f": "MSN 1, nicknamed Grizzly, made the type's first flight in December 2009. It was retired after four years and 475 test flights and prepared for display.",
+  "issues": [
+   "museum does not state registration F-WWMT (unverified); location claim in DB description (Transall replaced it on stand) not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "18186": {
+  "url": "https://aatlse.org/fr/appareils/transall-c160-2",
+  "serial": "F-RAGL (R212 / 64-GL)",
+  "variant_site": "Transall C-160R",
+  "status": "on_display",
+  "f": "R212 was the last C-160 in French Air Force service and wore the farewell-tour livery in spring 2022. It made its last flight to Blagnac on 27 June 2022 and was moved into the museum on 14 November 2022.",
+  "issues": [
+   "serial R212 missing from DB"
+  ],
+  "confidence": "high"
+ },
+ "18187": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51185",
+  "serial": "MSN 098",
+  "variant_site": "ATR 72 (series -200, -500, then -600 test aircraft)",
+  "status": "on_display",
+  "f": "MSN 098 was the first ATR 72 built at Saint-Martin. It flew first on 27 October 1988 and served as ATR's test aircraft for over 30 years, progressing from -200 to -500 and certifying the -600 series. It made its last flight on 30 September 2018.",
+  "issues": [
+   "DB says 'the first ATR 72-600': museum says first ATR 72 built, later converted and used to certify the -600; nuance only"
+  ],
+  "confidence": "high"
+ },
+ "18188": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51183",
+  "serial": "MSN 360",
+  "variant_site": "Airbus A340-600",
+  "status": "on_display",
+  "f": "The first A340-600, rolled out on 23 March 2001. Between its first flight on 23 April 2001 and its last on 14 September 2016 it made 1,053 flights.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18189": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51186",
+  "serial": "F-WWAI (MSN 1)",
+  "variant_site": "Airbus A320-111",
+  "status": "on_display",
+  "f": "The first A320, which flew on 22 February 1987 and later tested 29 different engines. It flew last on 29 July 2016. For display it was returned to its original colours, its small winglets were removed, and its first registration F-WWAI was restored.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18190": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51182",
+  "serial": "MSN 002",
+  "variant_site": "Airbus A380-800",
+  "status": "on_display",
+  "f": "The third A380 to fly, on 3 November 2005, and used with MSN 007 for the endurance and route-proving flights in a three-class cabin. It made its 94th and final flight on 10 May 2012.",
+  "issues": [
+   "museum does not state registration F-WXXL (unverified)"
+  ],
+  "confidence": "high"
+ },
+ "18191": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51184",
+  "serial": "MSN 003",
+  "variant_site": "ATR 42-300",
+  "status": "on_display",
+  "f": "The first production ATR 42, first flown on 30 April 1985 and operated by several airlines including Air Littoral until 2013. It was stored at Francazal before joining the museum in June 2019 and was painted in the colours of the first prototype.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38572": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/53259",
+  "serial": "F-GSTD (MSN 776)",
+  "variant_site": "Airbus A300-600ST Beluga (n°4)",
+  "status": "on_display",
+  "f": "The fourth Beluga, flown from 9 June 1998 until its last flight on 17 September 2025. Owned by Airbus Operations SAS and deposited at the museum.",
+  "issues": [
+   "museum inventory confirms airframe; current visitor access to hold not stated"
+  ],
+  "confidence": "high"
+ },
+ "18204": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/4",
+  "serial": "86",
+  "variant_site": "Dassault Mirage IIIC",
+  "status": "on_display",
+  "f": "No. 86 served with EC 3/10 Vexin at Djibouti and arrived at AAT in 1990. It wears the desert livery of No. 27 and was fully repainted in 2010.",
+  "issues": [
+   "DB 'needs checking' resolved: No. 86 is the one in Aeroscopia",
+   "livery is that of No. 27 (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "18215": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/392",
+  "serial": "A4",
+  "variant_site": "SEPECAT Jaguar A",
+  "status": "on_display",
+  "f": "Jaguar A4, wrecked when the January 2009 storm overturned it at the Toulouse flight test centre. AAT rescued it from scrapping in July 2009, rebuilt it with recovered parts, and it is displayed in Aeroscopia.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18235": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51438",
+  "serial": "410",
+  "variant_site": "Morane-Saulnier MS.880B Rallye (built as MS.881)",
+  "status": "on_display",
+  "f": "No. 410, built in September 1965 as an MS.881, was converted to MS.880B in 1987 and grounded after an engine failure in October 2007. AAT collected it at Lasbordes in June 2015, and it has been exhibited next to the Morane G since May 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18245": {
+  "url": "https://documentation.musee-aeroscopia.fr/index.php/Detail/objects/51190",
+  "serial": "168 / CB 10-01 (F-PIHT)",
+  "variant_site": "Chagnes-Druine CB 10 Turbulent (D.31)",
+  "status": "on_display",
+  "f": "A tricycle-gear Turbulent built by Léo Chagnes, certified in July 1957 as F-PIHT and given a special Ministry of Air prize that year. AAT acquired it in 2019 and placed it in the hall between the Super Guppy and the Jaguar A.",
+  "issues": [
+   "museum labels it 'CB 10-01'; AAT gives serial 168 and F-PIHT"
+  ],
+  "confidence": "high"
+ }
+}

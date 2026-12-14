@@ -1,0 +1,73 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 12 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 24779,
+      "expect": [
+        "F-14",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24771 (F-14A BuNo 160909)."
+    },
+    {
+      "id": 24780,
+      "expect": [
+        "A-6",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24770 (A-6E 155648)."
+    },
+    {
+      "id": 24781,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24769 (A-4A 139956)."
+    },
+    {
+      "id": 24782,
+      "expect": [
+        "OV-1",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24772 (OV-1C 61-2700)."
+    },
+    {
+      "id": 24783,
+      "expect": [
+        "S-3",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24768 (S-3B 159743)."
+    },
+    {
+      "id": 24784,
+      "expect": [
+        "C-141",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC's complete aircraft list has one of this type; this record repeats 24767 (C-141, 66-0186 per the museum)."
+    },
+    {
+      "id": 24786,
+      "expect": [
+        "JetStar",
+        null
+      ],
+      "museum_id": 3301,
+      "why": "AHTC has exactly two JetStars, c/n 5048 (24776) and 5086 (24777); this generic third record repeats one of them."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

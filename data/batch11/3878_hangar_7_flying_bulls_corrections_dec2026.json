@@ -1,0 +1,30 @@
+{
+  "museum_id": 3878,
+  "aircraft_patches": [
+    {
+      "id": 27366,
+      "expect": [
+        "CL-13",
+        "F-AYSB"
+      ],
+      "set": {
+        "tail_number": "N80FS",
+        "model": "CL-13B",
+        "aliases": [
+          "F86",
+          "Sabre Mk6",
+          "CL-13",
+          "CL13",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "F-AYSB"
+        ]
+      },
+      "why": "CL-13B Sabre Mk.6 N80FS per the museum's own page; F-AYSB is a former registration."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,44 @@
+{
+ "25451": {
+  "url": null,
+  "serial": null,
+  "variant_site": "A4D/A-4F Skyhawk (menu label only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site menu links an 'A4D/A-4F Skyhawk' entry (https://p47millville.org/exhibits/a4d-a-4f-skyhawk/) but that page now holds Link Trainer content; no Skyhawk text, photo or serial found",
+   "serial 154200 not confirmed by museum",
+   "variant: menu label says A4D/A-4F, DB says A-4F; first-party: p47millville.org"
+  ],
+  "confidence": "low"
+ },
+ "25452": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a C-23/Sherpa anywhere on p47millville.org (site search for sherpa and C-23 returned nothing)",
+   "serial 85-25343 not confirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "25450": {
+  "url": "https://p47millville.org/exhibits/c47/",
+  "serial": "43-48332",
+  "variant_site": "C-47B-20-DK (forward fuselage/nose section only, per nose data stencil)",
+  "status": "on_display",
+  "f": "The museum's C-47 exhibit is a restored forward fuselage and cockpit mounted on a trailer, painted as '7D' 'Daly Express' of the 436th Troop Carrier Group. Its nose data stencil identifies it as a C-47B-20-DK.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 nose stencil in a museum photo reads AAF serial 43-48332 (C-47B-20-DK), not BuNo 50837 / N375AS; stencil may be cosmetic, serial read from photo only",
+   "mismatch vs DB: variant \u2014 DB R4D-6; museum markings say C-47B-20-DK",
+   "exhibit is a nose/cockpit section, not a complete airframe; DB does not note this",
+   "secondary: airhistory.net lists BuNo 50837 as c/n 15563/27008, which does not correspond to 43-48332 \u2014 DB identity likely wrong for this exhibit",
+   "first-party: p47millville.org"
+  ],
+  "confidence": "low"
+ }
+}

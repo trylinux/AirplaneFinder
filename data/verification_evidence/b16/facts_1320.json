@@ -1,0 +1,130 @@
+{
+ "12585": {
+  "url": "https://vdnh.ru/places/samolet-yak-42/",
+  "serial": "CCCP-42304",
+  "variant_site": "Yakovlev Yak-42",
+  "status": "on_display",
+  "f": "This Yak-42 has stood on VDNKh's Industry Square since 1981; it set a non-stop distance record of 4,730 km (Ramenskoye to Chita) and was exhibited at the 1979 Paris Air Show. After stints as a museum and an art gallery, it reopened to visitors in October 2021 with its original cockpit used for simulated flights.",
+  "issues": [
+   "works number 11820201 not given by museum (registration CCCP-42304 matches)"
+  ],
+  "confidence": "high"
+ },
+ "12586": {
+  "url": "https://vdnh.ru/places/vertolet-mi-8/",
+  "serial": null,
+  "variant_site": "Mil Mi-8T",
+  "status": "on_display",
+  "f": "Transport/assault Mi-8T handed to VDNKh by Russian Helicopters in 2015; visitors can tour it and learn its controls.",
+  "issues": [
+   "museum gives no works number or bort; DB serial 4231 / bort 70 unconfirmed",
+   "not the same airframe as the Mi-8T cockpit simulator RA-25316 (see missing list)"
+  ],
+  "confidence": "medium"
+ },
+ "12587": {
+  "url": "https://vdnh.ru/places/istrebitel-su-27/",
+  "serial": null,
+  "variant_site": "Sukhoi Su-27",
+  "status": "on_display",
+  "f": "A real Su-27 fighter at VDNKh whose preserved cockpit is used for a guided VR flight experience, with visitors inspecting the aircraft before climbing in.",
+  "issues": [
+   "museum gives no works number or bort; DB serial 36911027311 / bort 27 unconfirmed"
+  ],
+  "confidence": "medium"
+ },
+ "12588": {
+  "url": "https://vdnh.ru/places/maket-kosmicheskogo-korablya-buran/",
+  "serial": "BTS-001",
+  "variant_site": "Buran BTS-001 mock-up",
+  "status": "on_display",
+  "f": "Full-size Buran mock-up housing an interactive museum, including a reconstructed command deck with a mannequin in a Strizh suit and a landing simulator in the lower nose deck.",
+  "issues": [
+   "operated by VDNKh as the separate 'Buran' interactive museum complex, not inside pavilion 34"
+  ],
+  "confidence": "high"
+ },
+ "12589": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "Vostok launch vehicle, 1:1 mock-up",
+  "status": "on_display",
+  "f": "A 38 m full-scale Vostok rocket mock-up erected in front of the Kosmos pavilion in 1967 when the hall took on its space theme.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "12590": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "BOR-4 winged spacecraft (NPO Molniya)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum does not say whether this example is flown hardware or a test/mock-up article"
+  ],
+  "confidence": "medium"
+ },
+ "12591": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "Soyuz TMA-10M descent module (original)",
+  "status": "on_display",
+  "f": "The genuine Soyuz TMA-10M descent module, which landed near Zhezkazgan on 11 March 2014 carrying Oleg Kotov, Sergei Ryazansky and NASA's Michael Hopkins home from the ISS.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "12592": {
+  "url": "https://vdnh.ru/news/1162/",
+  "serial": null,
+  "variant_site": "Vostok spacecraft, demonstration-technological model",
+  "status": "on_display",
+  "f": "A Vostok built at the Experimental Machine-Building Plant alongside Vostok-1 from original components, comprising the descent module and part of the instrument section (about 2.5 t). It came from the RKK Energia museum in Korolyov and was added to the pavilion ahead of a Cosmonautics Day anniversary.",
+  "issues": [
+   "museum calls it a technological duplicate/demonstration model, not a flown capsule; DB 'Vostok-1 capsule' wording should say so",
+   "includes part of the instrument module, not only the descent module"
+  ],
+  "confidence": "high"
+ },
+ "12593": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "Mir orbital complex, full-scale mock-up (base block + Kvant, Kvant-2, Kristall)",
+  "status": "on_display",
+  "f": "A 30.9 t full-scale mock-up of Mir showing the base block with three of its six modules: Kvant, Kvant-2 and Kristall.",
+  "issues": [
+   "centre notes the Mir exhibit is currently closed to visitors for technical reasons (likely interior access only)"
+  ],
+  "confidence": "high"
+ },
+ "12594": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "TKS (shown with the Almaz station exhibit)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum mentions TKS only within the Almaz exhibit text (designer credit); no separate TKS item"
+  ],
+  "confidence": "medium"
+ },
+ "12595": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "Almaz orbital station, full-size article (натурный образец)",
+  "status": "on_display",
+  "f": "A full-size Almaz military station article shown in the 'Space Boulevard' section, credited to Chelomey and Efremov.",
+  "issues": [
+   "mismatch vs DB: museum describes it as a full-size article/real sample, DB says mock-up"
+  ],
+  "confidence": "medium"
+ },
+ "12596": {
+  "url": "https://vdnh.ru/cosmos/",
+  "serial": null,
+  "variant_site": "Lunokhod-2 mock-up with landing stage",
+  "status": "on_display",
+  "f": "A Lunokhod-2 mock-up mounted on its landing stage in the Solar System exploration zone, displayed beside a Luna-20 regolith sample.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

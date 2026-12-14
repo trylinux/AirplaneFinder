@@ -1,0 +1,19 @@
+{
+  "museum_id": 3389,
+  "aircraft_patches": [
+    {
+      "id": 25546,
+      "expect": [
+        "PT-26",
+        null
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "PT-26A per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,137 @@
+{
+  "museum_id": 2956,
+  "aircraft_patches": [
+    {
+      "id": 22569,
+      "expect": [
+        "DH.98",
+        "NZ2328"
+      ],
+      "set": {
+        "tail_number": "HR339",
+        "aliases": [
+          "Mosquito",
+          "NZ2382",
+          "HR339",
+          "DH98",
+          "Mossie",
+          "Wooden Wonder",
+          "WoodenWonder",
+          "NZ2328",
+          "TE758"
+        ]
+      },
+      "why": "The museum identifies the composite as HR339; NZ2328 (ex TE758) supplied the fuselage."
+    },
+    {
+      "id": 22570,
+      "expect": [
+        "DH.100",
+        "NZ5775"
+      ],
+      "set": {
+        "aliases": [
+          "Vampire",
+          "NZ5758",
+          "INST196",
+          "Sea Vampire",
+          "SeaVampire",
+          "INST195"
+        ]
+      },
+      "why": "NZ5775 became INST195 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22570,
+      "expect": [
+        "DH.100",
+        "NZ5775"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Cosmetically restored but kept disassembled for lack of space, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22574,
+      "expect": [
+        "UH-12",
+        "ZK-HIK"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration ongoing in the workshop, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22578,
+      "expect": [
+        "Harvard",
+        "NZ1058"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration ongoing in the workshop, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22580,
+      "expect": [
+        "PA-25",
+        "ZK-BZK"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Partly restored, waiting in the workshop, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22581,
+      "expect": [
+        "R22",
+        "ZK-HDB"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Composite restoration ongoing, still needs an engine, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22583,
+      "expect": [
+        "S.25",
+        "NZ4112"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Cockpit section under restoration in the workshop, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22584,
+      "expect": [
+        "PL-12",
+        "ZK-DMX"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Stored in the workshop, restoration on hold, per the museum's own page."
+    },
+    {
+      "aircraft_id": 22585,
+      "expect": [
+        "Viscount",
+        "ZK-BRF"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "On display in the hangar, cosmetically complete, per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,31 @@
+{
+  "museum_id": 3013,
+  "aircraft_patches": [
+    {
+      "id": 23048,
+      "expect": [
+        "Baby",
+        null
+      ],
+      "set": {
+        "variant": "IIB"
+      },
+      "why": "Grunau Baby IIB per the museum operator (SVS)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23061,
+      "expect": [
+        "Motorspatz",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "In storage per the operator's 2023 inventory (SVS PDF)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

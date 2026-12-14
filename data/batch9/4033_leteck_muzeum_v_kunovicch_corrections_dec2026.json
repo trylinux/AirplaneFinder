@@ -1,0 +1,88 @@
+{
+  "museum_id": 4033,
+  "aircraft_patches": [
+    {
+      "id": 28059,
+      "expect": [
+        "L-410",
+        "OK-YKE"
+      ],
+      "set": {
+        "aircraft_name": "Matylda"
+      },
+      "why": "Prototype 001 is 'Matylda' per the museum's own page."
+    },
+    {
+      "id": 28060,
+      "expect": [
+        "L-410",
+        null
+      ],
+      "set": {
+        "aircraft_name": "Zuzka"
+      },
+      "why": "Prototype 004 is 'Zuzka' per the museum's own page."
+    },
+    {
+      "id": 28064,
+      "expect": [
+        "Z-37",
+        null
+      ],
+      "set": {
+        "manufacturer": "Let",
+        "construction_number": "06-15",
+        "tail_number": "DDR-SNK"
+      },
+      "why": "Let Kunovice-built Z-37, DDR-SNK, c/n 06-15, per the museum's own page."
+    },
+    {
+      "id": 28072,
+      "expect": [
+        "Mi-4",
+        null
+      ],
+      "set": {
+        "tail_number": "1874"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28073,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "set": {
+        "tail_number": "5530"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 28074,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "set": {
+        "tail_number": "0510"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 38502,
+      "expect": [
+        "Mi-8",
+        "0835"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.muzeum-kunovice.cz/novy-exponat-prezidentsky-vrtulnik/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

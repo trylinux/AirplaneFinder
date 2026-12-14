@@ -1,0 +1,20 @@
+{
+  "museum_id": 3301,
+  "aircraft_patches": [
+    {
+      "id": 24787,
+      "expect": [
+        "T-18",
+        null
+      ],
+      "set": {
+        "tail_number": "N828F",
+        "construction_number": "REF619"
+      },
+      "why": "N828F, S/N REF619, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

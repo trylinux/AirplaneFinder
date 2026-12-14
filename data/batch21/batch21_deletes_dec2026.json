@@ -1,0 +1,19 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 21 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 26472,
+      "expect": [
+        "F-111",
+        "68-0239"
+      ],
+      "museum_id": 3602,
+      "why": "K. I. Sawyer: duplicate of 26469 -- both are serial 68-0239 at the same museum, and 26472's own aliases and description call it an FB-111A (26469 is the FB-111A record)."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

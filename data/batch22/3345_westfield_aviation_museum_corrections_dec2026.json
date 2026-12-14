@@ -1,0 +1,19 @@
+{
+  "museum_id": 3345,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25185,
+      "expect": [
+        "M-100",
+        "N39803"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says the Aer-Pegaso is on loan for restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

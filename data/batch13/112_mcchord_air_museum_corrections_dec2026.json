@@ -1,0 +1,107 @@
+{
+  "museum_id": 112,
+  "aircraft_patches": [
+    {
+      "id": 5694,
+      "expect": [
+        "OA-10",
+        "43-43847"
+      ],
+      "set": {
+        "manufacturer": "Consolidated",
+        "aliases": [
+          "SA-10A",
+          "PBV-1A",
+          "OA10",
+          "SA10A",
+          "PBV1A",
+          "OA10A",
+          "Catalina",
+          "33993"
+        ]
+      },
+      "why": "Built by Consolidated (Navy 33993) per the museum's collection page and history."
+    },
+    {
+      "id": 5681,
+      "expect": [
+        "B-18",
+        "37-0505"
+      ],
+      "set": {
+        "variant": "B",
+        "aliases": [
+          "B18",
+          "B18A",
+          "Bolo",
+          "B-18B"
+        ]
+      },
+      "why": "Converted to B-18B in Jan 1943 per the museum's aircraft page."
+    },
+    {
+      "id": 5683,
+      "expect": [
+        "UC-45",
+        "89484"
+      ],
+      "set": {
+        "aliases": [
+          "JRB-5",
+          "Model 18",
+          "UC45",
+          "JRB5",
+          "UC45J",
+          "Expediter",
+          "Expeditor",
+          "Kansan",
+          "Navigator",
+          "Twin Beech",
+          "TwinBeech",
+          "Voyager",
+          "52-10613"
+        ]
+      },
+      "why": "Painted as C-45H 52-10613 per the museum."
+    },
+    {
+      "id": 5690,
+      "expect": [
+        "F-86",
+        "52-3669"
+      ],
+      "set": {
+        "aliases": [
+          "Sabre Dog",
+          "F86",
+          "F86D",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "51-5976"
+        ]
+      },
+      "why": "Painted as 51-5976 per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 5696,
+      "expect": [
+        "HH-43",
+        "58-1833"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Its page on the museum site says NOT ON DISPLAY."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

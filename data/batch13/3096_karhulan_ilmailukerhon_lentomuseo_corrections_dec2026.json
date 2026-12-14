@@ -1,0 +1,100 @@
+{
+  "museum_id": 3096,
+  "aircraft_patches": [
+    {
+      "id": 23501,
+      "expect": [
+        "Gauntlet",
+        "GL-400"
+      ],
+      "set": {
+        "tail_number": "GT-400",
+        "aliases": [
+          "GlosterGauntlet",
+          "Gauntlet II",
+          "Gauntlet",
+          "OH-XGT"
+        ]
+      },
+      "why": "GT-400 / OH-XGT per the museum's own page (DB had GL-400)."
+    },
+    {
+      "id": 23504,
+      "expect": [
+        "PIK-7",
+        "H-57"
+      ],
+      "set": {
+        "manufacturer": "Harakka",
+        "model": "Harakka",
+        "variant": "II",
+        "aliases": [
+          "Harakka II",
+          "Harakka",
+          "HarakkaII"
+        ]
+      },
+      "why": "H-57 is a plain Harakka II per the museum; PIK-7 is the Harakka III (H-34, 23505)."
+    },
+    {
+      "id": 23510,
+      "expect": [
+        "Moottori-Harakka",
+        null
+      ],
+      "set": {
+        "manufacturer": "Alanne",
+        "tail_number": "OH-U276"
+      },
+      "why": "Alanne Moottoriharakka OH-U276 per the museum's own page."
+    },
+    {
+      "id": 23508,
+      "expect": [
+        "Harakka",
+        null
+      ],
+      "set": {
+        "tail_number": "H-12"
+      },
+      "why": "H-12 per the museum's own page."
+    },
+    {
+      "id": 23512,
+      "expect": [
+        "PIK-5",
+        null
+      ],
+      "set": {
+        "tail_number": "OH-151"
+      },
+      "why": "OH-151 per the museum's own page."
+    },
+    {
+      "id": 23514,
+      "expect": [
+        "Ka 6",
+        null
+      ],
+      "set": {
+        "tail_number": "OH-242"
+      },
+      "why": "OH-242 per the museum's own page."
+    },
+    {
+      "id": 23515,
+      "expect": [
+        "KK-1",
+        null
+      ],
+      "set": {
+        "tail_number": "OH-LKF",
+        "variant": "e"
+      },
+      "why": "OH-LKF per the museum's own page. KK-1e; the variant field held 'e Utu'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,16 @@
+{
+  "museum_id": 319,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.field-of-dreams.org/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "field-of-dreams.org (http and https, www and bare) now redirects to an unrelated gambling login page; the domain has lapsed or been taken over and no first-party replacement exists. Cleared so the site does not link to it."
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "15999": {
+  "url": "https://lvv.ac.uk/case-studies/hawk-aircraft-digital-twin-demonstrator",
+  "serial": "XX184",
+  "variant_site": "BAE Hawk T1A",
+  "status": "on_display",
+  "f": "Former RAF 100 Squadron Hawk XX184, built in 1977 and transferred to the University of Sheffield by Dstl in 2018 after retirement. It is used as the centrepiece of a digital-twin research demonstrator, with its starboard wing instrumented with roughly 55 accelerometers to produce a public vibration dataset.",
+  "issues": [
+   "mismatch vs DB: variant \u2014 museum calls it Hawk T1A, DB has Hawk T.1",
+   "first-party: lvv.ac.uk (University of Sheffield LVV); arrival also announced at https://lvv.ac.uk/announcements/the-lvv-now-has-an-raf-hawk-t1a",
+   "status: research airframe in lab, viewing by arrangement only; 'CQ' code not confirmed on site"
+  ],
+  "confidence": "high"
+ },
+ "16000": {
+  "url": "https://lvv.ac.uk/announcements/the-lvv-takes-delivery-of-a-lynx-ah9a-helicopter",
+  "serial": null,
+  "variant_site": "Westland Lynx AH9A",
+  "status": "on_display",
+  "f": "Ex-Army Air Corps Lynx AH9A delivered to the LVV in early 2019 for research and test work by the Dynamics Research Group, housed alongside the lab's Hawk.",
+  "issues": [
+   "serial ZE376 not given on museum site (unverified; one site-restricted search found nothing)",
+   "unverified: presence only confirmed by 2019 announcement; not listed (site has no complete list)",
+   "first-party: lvv.ac.uk (University of Sheffield LVV)"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 14833,
+      "museum_id": 1921,
+      "expect": [
+        "Fi 103",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "BAPC.235",
+          "V-1",
+          "V1",
+          "Doodlebug",
+          "Buzz Bomb",
+          "BuzzBomb",
+          "FZG 76",
+          "Kirschkern",
+          "Vergeltungswaffe 1"
+        ]
+      },
+      "why": "HM14 / Flying Flea is the Mignet HM.14, not this Fi 103."
+    },
+    {
+      "id": 22743,
+      "museum_id": 2965,
+      "expect": [
+        "DH.100",
+        "NZ5772"
+      ],
+      "set": {
+        "aliases": [
+          "Vampire",
+          "WA452",
+          "INST203"
+        ]
+      },
+      "why": "Sea Vampire is the naval variant, not this ex-RAF FB.5."
+    },
+    {
+      "id": 15372,
+      "museum_id": 1830,
+      "expect": [
+        "Fi 103",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size V-1 replica on an original launch-ramp section."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

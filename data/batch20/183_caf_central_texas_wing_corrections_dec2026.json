@@ -1,0 +1,19 @@
+{
+  "museum_id": 183,
+  "aircraft_patches": [
+    {
+      "id": 6925,
+      "expect": [
+        "AT-6",
+        null
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "The wing lists it as an AT-6A."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

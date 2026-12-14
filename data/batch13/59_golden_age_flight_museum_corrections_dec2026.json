@@ -1,0 +1,84 @@
+{
+  "museum_id": 59,
+  "aircraft_patches": [
+    {
+      "id": 2815,
+      "expect": [
+        "240",
+        "N396CG"
+      ],
+      "set": {
+        "construction_number": "93"
+      },
+      "why": "c/n 93 per the museum's own page."
+    },
+    {
+      "id": 2826,
+      "expect": [
+        "Hummingbird",
+        null
+      ],
+      "set": {
+        "tail_number": "N68584",
+        "variant": "PG-185B"
+      },
+      "why": "N68584, PG-185B, per the museum's own page."
+    },
+    {
+      "id": 2827,
+      "expect": [
+        "KB-2",
+        null
+      ],
+      "set": {
+        "variant": "G"
+      },
+      "why": "KB-2G (unpowered tow trainer) per the museum's own page."
+    },
+    {
+      "id": 2824,
+      "expect": [
+        "Ultralight",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Weedhopper",
+          "JC-24B",
+          "Chotia Weedhopper"
+        ]
+      },
+      "why": "Chotia JC-24B per the museum's own page."
+    },
+    {
+      "id": 2814,
+      "expect": [
+        "Dragonfly",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Dragonfly",
+          "BB-1",
+          "Bowlus/Nelson BB-1"
+        ]
+      },
+      "why": "Bowlus/Nelson BB-1 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 2828,
+      "expect": [
+        "Diamant",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://goldenageflightmuseum.org/collection/diamant-19-sailplane/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

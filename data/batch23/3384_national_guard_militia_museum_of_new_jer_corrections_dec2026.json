@@ -1,0 +1,16 @@
+{
+  "museum_id": 3384,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://nj.gov/military/museum"
+    },
+    "set": {
+      "website": "https://njmilitiamuseum.gov/"
+    },
+    "why": "nj.gov/military/museum returns 404 after the January 2026 department split; njmilitiamuseum.gov is the museum's site."
+  }
+}

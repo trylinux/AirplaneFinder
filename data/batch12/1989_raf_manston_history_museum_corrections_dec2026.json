@@ -1,0 +1,63 @@
+{
+  "museum_id": 1989,
+  "aircraft_patches": [
+    {
+      "id": 15676,
+      "expect": [
+        "T-33",
+        "21231"
+      ],
+      "set": {
+        "aliases": [
+          "T33",
+          "T33AN",
+          "Silver Star",
+          "TR-415",
+          "117415",
+          "TR415",
+          "CT-133",
+          "Shooting Star",
+          "Shooting-Star",
+          "ShootingStar",
+          "SilverStar",
+          "T-Bird",
+          "G-BYOY"
+        ]
+      },
+      "why": "G-BYOY per the museum's own page."
+    },
+    {
+      "id": 15675,
+      "expect": [
+        "TS-11",
+        "1625"
+      ],
+      "set": {
+        "aliases": [
+          "TS11",
+          "Iskra",
+          "G-BXVZ"
+        ]
+      },
+      "why": "G-BXVZ per the museum's own page."
+    },
+    {
+      "id": 15677,
+      "expect": [
+        "AOP",
+        "RT486"
+      ],
+      "set": {
+        "aliases": [
+          "Auster 5",
+          "Auster",
+          "G-AJGJ"
+        ]
+      },
+      "why": "G-AJGJ per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

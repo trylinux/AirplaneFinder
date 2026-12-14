@@ -1,0 +1,76 @@
+{
+  "museum_id": 2052,
+  "aircraft_patches": [
+    {
+      "id": 14208,
+      "expect": [
+        "Britannia",
+        "VX447"
+      ],
+      "set": {
+        "tail_number": "G-ALRX",
+        "completeness": "cockpit"
+      },
+      "why": "The museum identifies it as G-ALRX, forward fuselage only (VX447 was never taken up)."
+    },
+    {
+      "id": 14206,
+      "expect": [
+        "Beaufighter",
+        "BAPC.463"
+      ],
+      "set": {
+        "variant": "Mk IIF",
+        "completeness": "cockpit"
+      },
+      "why": "Mk IIF, sectioned forward fuselage only, per the museum."
+    },
+    {
+      "id": 14214,
+      "expect": [
+        "F.2B Fighter",
+        null
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "The museum's F.2B is the original bare frame."
+    },
+    {
+      "id": 14212,
+      "expect": [
+        "Boxkite",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum lists it as a flying model (replica)."
+    },
+    {
+      "id": 14213,
+      "expect": [
+        "Scout",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum lists it as a replica."
+    },
+    {
+      "id": 14215,
+      "expect": [
+        "Babe",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum lists it as a replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

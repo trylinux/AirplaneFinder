@@ -1,0 +1,42 @@
+{
+ "25000": {
+  "url": "https://mofts.org/collection/btd-1-destroyer/",
+  "serial": null,
+  "variant_site": "Douglas BTD-1 Destroyer",
+  "status": "on_display",
+  "f": "The sole surviving BTD-1 Destroyer, on loan to the museum from the National Naval Aviation Museum in Pensacola. Volunteers spent two years taking it apart in New York before it was trucked to Rome, Georgia, in September 2015, still in pieces.",
+  "issues": [
+   "serial not published by museum; BuNo 04959 / c/n 1891 confirmed as a BTD-1 by secondary source AirHistory.net photo 128937 (Rome GA, 2017; stored copy) \u2014 c/n matches DB",
+   "mismatch vs DB: variant alias \u2014 museum and secondary sources call it a BTD-1; DB alias 'XBTD-2' (and the DB description's XBTD-2 identification) looks wrong and should be dropped",
+   "status: museum has no explicit display statement; on_display inferred only from a photo on the Plan Your Visit page of a school group at the BTD-1 outdoors; Wikipedia (stored copy) says it is undergoing restoration in Dallas GA \u2014 could be under_restoration",
+   "DB description refers to 'the move from Rome to Dallas'; museum is at Paulding County Airport, Dallas, GEORGIA (Rome hangar is its second site)"
+  ],
+  "confidence": "medium"
+ },
+ "25001": {
+  "url": "https://mofts.org/collection/f-14-tomcat/",
+  "serial": "164346",
+  "variant_site": "Grumman F-14 Tomcat (variant not stated; BuNo 164346 falls in the F-14D new-build range \u2014 inference)",
+  "status": "on_display",
+  "f": "BuNo 164346, nicknamed \"Sweet Little Miss\", reached the Navy in February 1992 and flew in Operation Iraqi Freedom from USS Abraham Lincoln and USS Theodore Roosevelt. The museum credits it with being on the Lincoln for the 'Mission Accomplished' speech and with making the last operational Tomcat carrier landing on 28 June 2006.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum publishes BuNo 164346; DB tail_number is null and DB description wrongly says no BuNo has been published",
+   "mismatch vs DB: variant null in DB; 164346 delivered 1992 implies F-14D (BuNo-range inference, not stated by museum)",
+   "DB description's 'outdoor gate display' is unverified; museum only says aircraft are shown in the outdoor area at Paulding County Airport",
+   "museum's 'last operational carrier landing' claim not independently checked"
+  ],
+  "confidence": "high"
+ },
+ "25002": {
+  "url": "https://mofts.org/collection/t-34c-turbo-mentor/",
+  "serial": null,
+  "variant_site": "Beechcraft T-34C Turbo-Mentor",
+  "status": "on_display",
+  "f": "Built in 1978, this T-34C finished its flying career parked with five sister aircraft on a remote corner of the NAS Oceana flight line, where such trainers handled instrument checks, spin-recovery refreshers and range safety-observer duty for Hornet squadrons. The museum recovered it from Oceana in June 2013.",
+  "issues": [
+   "serial not published by museum (DB also null)",
+   "status not stated explicitly by museum; listed in collection, outdoor display at Paulding assumed"
+  ],
+  "confidence": "medium"
+ }
+}

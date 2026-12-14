@@ -1,0 +1,296 @@
+{
+  "museum_id": 4489,
+  "aircraft_patches": [
+    {
+      "id": 31039,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "variant": "F-13",
+        "tail_number": "2318"
+      },
+      "why": "Ex-Hungarian MiG-21F-13, serial 2318, seized by Keelung customs in 1990, per the museum's own page."
+    },
+    {
+      "id": 31004,
+      "expect": [
+        "720",
+        null
+      ],
+      "set": {
+        "construction_number": "18351"
+      },
+      "why": "18351 is the Boeing c/n per the museum's own page."
+    },
+    {
+      "id": 31014,
+      "expect": [
+        "B-26",
+        null
+      ],
+      "set": {
+        "variant": "C",
+        "tail_number": "44-35444"
+      },
+      "why": "Ex-USAF 44-35444, B-26C, per the museum's own page."
+    },
+    {
+      "id": 31009,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "48806"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31011,
+      "expect": [
+        "S-2",
+        null
+      ],
+      "set": {
+        "tail_number": "2102"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31012,
+      "expect": [
+        "S-2",
+        null
+      ],
+      "set": {
+        "tail_number": "2206"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31013,
+      "expect": [
+        "HU-16",
+        null
+      ],
+      "set": {
+        "tail_number": "1023"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31016,
+      "expect": [
+        "T-CH-1",
+        null
+      ],
+      "set": {
+        "tail_number": "0742"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31017,
+      "expect": [
+        "T-28",
+        null
+      ],
+      "set": {
+        "tail_number": "2823"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31018,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "set": {
+        "tail_number": "9301"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31019,
+      "expect": [
+        "U-3",
+        null
+      ],
+      "set": {
+        "tail_number": "3601"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31020,
+      "expect": [
+        "U-6",
+        null
+      ],
+      "set": {
+        "tail_number": "8011"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31021,
+      "expect": [
+        "AT-6",
+        null
+      ],
+      "set": {
+        "tail_number": "214"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31022,
+      "expect": [
+        "AT-11",
+        null
+      ],
+      "set": {
+        "tail_number": "005"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31024,
+      "expect": [
+        "OH-6",
+        null
+      ],
+      "set": {
+        "tail_number": "906"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31025,
+      "expect": [
+        "OH-13",
+        null
+      ],
+      "set": {
+        "tail_number": "1101"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31026,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "tail_number": "304"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31027,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "tail_number": "054"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31028,
+      "expect": [
+        "F-86",
+        null
+      ],
+      "set": {
+        "tail_number": "353"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31031,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "set": {
+        "tail_number": "1270"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31032,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "set": {
+        "tail_number": "5353"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31033,
+      "expect": [
+        "XA-3",
+        null
+      ],
+      "set": {
+        "tail_number": "0901"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31034,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "3025"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31035,
+      "expect": [
+        "T-38",
+        null
+      ],
+      "set": {
+        "tail_number": "3842"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31036,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "tail_number": "1765"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 31037,
+      "expect": [
+        "J-5",
+        null
+      ],
+      "set": {
+        "tail_number": "83065"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

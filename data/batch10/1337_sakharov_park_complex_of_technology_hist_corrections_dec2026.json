@@ -1,0 +1,30 @@
+{
+  "museum_id": 1337,
+  "aircraft_patches": [
+    {
+      "id": 12476,
+      "expect": [
+        "Tu-16",
+        "10"
+      ],
+      "set": {
+        "variant": "KSR-2A"
+      },
+      "why": "Tu-16KSR-2A per the museum's own page."
+    },
+    {
+      "id": 12489,
+      "expect": [
+        "RT-2",
+        null
+      ],
+      "set": {
+        "variant": "P"
+      },
+      "why": "RT-2P (8K98P) per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

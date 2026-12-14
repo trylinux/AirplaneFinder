@@ -1,0 +1,160 @@
+{
+  "museum_id": 65,
+  "aircraft_patches": [
+    {
+      "id": 520,
+      "expect": [
+        "AV-8",
+        "ZD668"
+      ],
+      "set": {
+        "model": "Harrier",
+        "variant": "GR3",
+        "aliases": [
+          "AV-8A",
+          "Harrier",
+          "AV8",
+          "AV8A",
+          "Harrier II",
+          "HarrierII",
+          "Matador",
+          "Harrier GR3",
+          "GR.3"
+        ]
+      },
+      "why": "ZD668 is an RAF Harrier GR3 (No. 4 Sqn, 233 OCU) per the museum's aircraft page; airhistory.net confirms."
+    },
+    {
+      "id": 548,
+      "expect": [
+        "MiG-27",
+        null
+      ],
+      "set": {
+        "manufacturer": "RS Systems",
+        "model": "FQM-117",
+        "variant": "A",
+        "model_name": null,
+        "role_type": "drone",
+        "aliases": [
+          "MiG-27",
+          "Flogger",
+          "MiG27",
+          "Bahadur",
+          "Flogger-D",
+          "Flogger-J",
+          "FQM117A",
+          "RCMAT"
+        ]
+      },
+      "why": "Foam radio-controlled target drone shaped as a 1/9-scale MiG-27 per the museum's aircraft page."
+    },
+    {
+      "id": 547,
+      "expect": [
+        "KD6G",
+        null
+      ],
+      "set": {
+        "manufacturer": "Globe"
+      },
+      "why": "Built by Globe Aircraft per the museum's aircraft page."
+    },
+    {
+      "id": 549,
+      "expect": [
+        "MQM-61",
+        null
+      ],
+      "set": {
+        "manufacturer": "Beechcraft"
+      },
+      "why": "Credited to Beechcraft per the museum's aircraft page."
+    },
+    {
+      "id": 489,
+      "expect": [
+        "CG-4",
+        null
+      ],
+      "set": {
+        "manufacturer": "Northwestern"
+      },
+      "why": "Built by Northwestern Aeronautical per the museum's aircraft page."
+    },
+    {
+      "id": 467,
+      "expect": [
+        "PBY-5",
+        null
+      ],
+      "set": {
+        "manufacturer": "Canadian Vickers",
+        "aliases": [
+          "PBY-5A",
+          "Catalina",
+          "Super Catalina",
+          "PBY5",
+          "PBY5A",
+          "OA-10",
+          "OA10"
+        ]
+      },
+      "why": "Canadian Vickers-built PBY-5A (OA-10) per the museum's aircraft page."
+    },
+    {
+      "id": 494,
+      "expect": [
+        "L-5",
+        null
+      ],
+      "set": {
+        "tail_number": "42-98228"
+      },
+      "why": "USAAF serial per the museum's aircraft page."
+    },
+    {
+      "id": 433,
+      "expect": [
+        "PC-3",
+        "NC-15287"
+      ],
+      "set": {
+        "tail_number": "N15287",
+        "aliases": [
+          "PC-3",
+          "PC3",
+          "NC-15287",
+          "NC15287"
+        ]
+      },
+      "why": "Current FAA registration N15287 per the museum's aircraft page."
+    },
+    {
+      "id": 483,
+      "expect": [
+        "TG-4",
+        "N54567"
+      ],
+      "set": {
+        "construction_number": "136"
+      },
+      "why": "c/n 136 per the museum's aircraft page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 469,
+      "expect": [
+        "F4U",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://yanksair.org/exhibition/vought-f4u-4-corsair/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

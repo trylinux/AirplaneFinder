@@ -1,0 +1,19 @@
+{
+  "museum_id": 4010,
+  "aircraft_patches": [
+    {
+      "id": 27805,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "variant": "H"
+      },
+      "why": "UH-1H per NUAA."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

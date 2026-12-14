@@ -1,0 +1,37 @@
+{
+  "museum_id": 1627,
+  "aircraft_patches": [
+    {
+      "id": 13794,
+      "expect": [
+        "MiG-27",
+        null
+      ],
+      "set": {
+        "tail_number": "TS575",
+        "aliases": [
+          "MiG27ML",
+          "Bahadur",
+          "MiG27",
+          "Flogger",
+          "Flogger-D",
+          "Flogger-J",
+          "TS-575"
+        ]
+      },
+      "why": "The school's LENS Feb-Mar 2023 newsletter says the MiG-27 ML gifted by the IAF in 2021 and displayed at the entrance bears the number TS 575. The TS-509 aliases belong to an airframe placed elsewhere by the DB's own description."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://loyolaschool.org"
+    },
+    "set": {
+      "website": "https://www.loyolaschooltrivandrum.com/"
+    },
+    "why": "The listed loyolaschool.org belongs to Loyola Elementary School in Los Altos, California, a different school; this is Loyola School Thiruvananthapuram's own site."
+  }
+}

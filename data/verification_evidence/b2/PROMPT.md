@@ -1,0 +1,17 @@
+Verify one museum's records on the user's aviation catalog airplane.museum against the museum's OWN website. Read-only research: do not call any airplane.museum write endpoint; touch only files in /home/claude/v/b2/.
+
+INPUT: /home/claude/v/b2/db_{MID}.json — `museum` (name, website) and `aircraft` (id, manufacturer, model, variant, model_name, aircraft_name, tail_number, construction_number, display_status, description, aliases).
+
+OUTPUT 1: /home/claude/v/b2/facts_{MID}.json — object keyed by DB aircraft id (string), re-saved after every record:
+{"url": museum page for this airframe or null, "serial": serial/registration per museum or null, "variant_site": type+variant per museum, "status": "on_display|in_storage|under_restoration|not_on_site|elsewhere", "f": "1-3 sentence airframe-specific description IN YOUR OWN WORDS (no copied sentences; no meta like 'the page says'; null if the page is type-generic)", "issues": ["mismatch vs DB: serial, variant, status, replica not noted, possible duplicate, not listed by museum"], "confidence": "high|medium|low"}
+OUTPUT 2: /home/claude/v/b2/missing_{MID}.json — list of aircraft the museum lists that match NO DB record: {"manufacturer","model","variant","name","serial","status","url","note"}.
+
+METHOD
+1. Find the museum's collection index (aircraft list / collection pages). Try plain `curl -sL` first (works for some sites; never set a fake User-Agent or try to bypass blocks). If curl is blocked (403/000), use WebFetch on index pages, and WebSearch with allowed_domains set to the museum's domain to locate individual pages.
+2. Match site items to DB records: serial/registration first, then designation. Re-verify model AND variant before accepting a match — short serials collide and designation-only matching swaps variants. One site item ↔ at most one DB record.
+3. DB records the museum doesn't list: status "not_on_site", say so in issues (could be loaned, stored, or a bad seed record).
+4. Prefer the museum's own pages. Secondary sources only to settle a serial, and say which in issues.
+
+PACING / BUDGET: WebSearch is shared by 5 agents (~200 per turn total) — use at most 35. WebFetch one at a time, `sleep 15` between fetches to the same domain. On error wait 60 s, retry once, then move on. Don't stop early: every DB record gets an entry.
+
+FINISH: reply under 350 words: counts (matched / not_on_site / missing-from-DB), and a bullet list of every identity, serial or status mismatch and every likely duplicate (DB id, model, finding). {EXTRA}

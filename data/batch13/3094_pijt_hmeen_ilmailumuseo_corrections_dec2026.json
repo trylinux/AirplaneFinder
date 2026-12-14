@@ -1,0 +1,33 @@
+{
+  "museum_id": 3094,
+  "aircraft_patches": [
+    {
+      "id": 23572,
+      "expect": [
+        "Fokker C.V",
+        "FO-75"
+      ],
+      "set": {
+        "variant": "E"
+      },
+      "why": "C.V-E per the museum's aircraft list."
+    },
+    {
+      "id": 23573,
+      "expect": [
+        "MiG-3",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MiG3",
+          "1"
+        ]
+      },
+      "why": "Code '1' per the museum's aircraft list."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,46 @@
+211 VVA Ch 854 Lavaca County: AH-1F 7456 unverified (chapter page silent).
+221 Am Legion Post 430 Odessa: T-33A 7436 unverified (txlegion directory). Flag: description says Schlemeyer Field vs post at 2701 E 8th St; BuNo 156080 mentioned on a USAF T-33A - odd.
+246 Elk City Regional Business Airport: T-33A 7618 unverified (city airport page silent).
+215 Hale County Airport Plainview: T-33A 7451 unverified (city pages silent).
+217 Permian Basin VVM: UH-1H 7448 matched medium (About page 'Last Dust Off'; serial secondary airhistory stored copy).
+218 Henderson Park Brenham: F-111A 7447 matched medium (city park page; 66-0012 secondary aerialvisuals).
+222 Am Legion Post 224 Dumas: RF-4C 7435 unverified (directory + wix site silent).
+210 Am Legion Post 521 Pasadena: F-4D 7457 present per photo + 'Project Plane' (serial 65777 photo-read -> flag only; NODESC). Thunderbird-style paint.
+223 Window on the Plains Dumas: F-84F 7434 unverified; own description says displayed by Am Legion Post 224 (MID 222) -> HOLD: possible relink to 222.
+232 Woolaroc: Travel Air 5000 7566 matched high (museum pages + 2023 guide; NX869 unpublished).
+251 Pottawatomie County Veterans Memorial: UH-1D 7623 matched medium (homepage + exhibit list; 'D'/282 secondary stored copy). Missing: AIM-7 Sparrow (missile).
+276 Amelia Earhart Hangar Museum: Electra 10-E 'Muriel' 7645 matched high.
+269 Merville Battery: C-47A 58 43-15073 matched high (museum page + the-snafu-special.com C-47A-80-DL). Decision: aircraft_name 'The SNAFU Special'. c/n 19539 not found in saved pages - not set. ALLOW 269 the-snafu-special.com.
+266 Autry Tech Enid: O-2A 7643 unverified (site silent).
+277 B-29 Doc Hangar: B-29 7658 44-69972 matched high. N69972 unconfirmed.
+292 Dodge City Regional Airport: A-26C 7926 unverified (city page silent).
+281 Kansas Museum of History: Longren No.5 7784 matched high. Decision W(281 -> kansashistory.gov/museum). DB description 'moved to floor level Nov 2025' unsupported (FY2023 report: lowered for cleaning, to be rehung) -> check description replaced. Missing: 1946 Funk two-seater (lobby).
+288 High Plains Museum Goodland: Purvis-Wilson 7746 unverified (2012 city news only). Decision W(288 -> goodlandks.gov page, redirect). DBI: own description says replica -> di(7746 is_replica). Flag 1909 vs 1910 patent date.
+294 Emporia All Veterans Memorial: UH-1H 7928 matched medium (city page; 68-15652 secondary stored copy).
+DBI_ADD: di(7746,{"is_replica":True},"Own description: a replica built by Harold Norton in 1976.")
+291 Riverside Park Independence: F-100F 7925 unverified (city pages + park map silent).
+301 Kauai Veterans Center: A-4E 7936 unverified (site silent).
+319 Western Slope Vietnam War Memorial Park: UH-1 8148 unverified (website hijacked -> easyslotonline.com). Decision W(319 -> None) clear website. Flag tail 70-16329 vs description 'painted as 68-16307'.
+300 US Army Museum of Hawaii: AH-1S 7989 unverified (society site silent; garrison stored copy). RETRY candidate (.mil reset/403).
+283 Pioneer-Krier Museum: Acromaster N5400E 7908 matched medium (2007 exhibit page; About page 2017 names only 'Flying Chipmunk' + 'Great Lakes'). HOLD/flag: 'Great Lakes' may be this airframe; Chipmunk N6311V went to Air Power Museum. NOMISS 283.
+212 Del Valle HS: RF-4C 7455 unverified (district site silent).
+320 Cripple Creek Veterans Memorial: UH-1M 8016 unverified (city site silent).
+290 Eisenhower Park F-14 WaKeeney: F-14A 7924 present (stored copy town page). DB under_restoration (hail 2017, restoration ongoing Jun 2026) vs page on display -> NOSTATUS 290 (keep DB); NODESC 7924.
+324 Homelake VCLC: A-7D 8021 unverified (stored copy; no aircraft).
+318 Costilla County Veterans Park: T-33A 8015 matched medium (stored copy county page). Serial conflict secondary: 57-6560 vs TV-2 BuNo 138064/53-5665 - flag; NODESC 8015.
+323 Spanish Peaks VCLC: AH-1F 8128 present per operator (sprhc.org) photo only -> NODESC 8128; serial unconfirmed. ALLOW 323 sprhc.org.
+304 Wings Over the Rockies Exploration of Flight: SNJ-5 8196 not_on_site medium (exhibit page 404; location exhibit index has no aircraft; privately owned flight-experience aircraft). HOLD for user: delete/move candidate - not added to DEL.
+328 Nebraska Vietnam Veterans Memorial: UH-1H 8241 68-15532 matched high.
+302 USS Bowfin: Regulus I 7990 unverified (site silent).
+234 Cimarron Field Museum: PT-26 7501 matched low (stored copies; reg N9279H on museum page - stored copy -> flag only). Status flag: appears airworthy/private, DB under_restoration kept. Flag description says PT-26 flown at Cimarron vs homepage PT-19; city Edmond vs Yukon.
+356 Saint Louis Science Center: F/A-18B 8412 matched high (Planetarium Grounds page; BuNo secondary).
+325 Montrose Regional Airport: A-7D 8023 unverified (county + airport sites silent; c/n D-201 secondary).
+391 Grimes Flying Lab Museum: C-45H 8460 N8640E matched medium (homepage; still flown at events).
+363 Mahaffey Museum Complex Ft Leonard Wood: UH-1 8392 unverified (garrison TLS fail; stored copies, no aircraft). RETRY.
+376 VFW Post 5077 O'Fallon: AH-1G 8423 unverified (post site silent).
+388 NASA Glenn Visitor Center: Skylab 3 Apollo CM 8525 matched high. Flag variant CSM vs CM (command module only).
+367 Freedom of Flight Museum Webb City: T-33 8323 unverified (site silent). Flag: description 'donated 2021' vs Joplin Globe 2013 Oregon auction purchase; temporarily outside old Joplin terminal, pedestal planned.
+375 James J. Eagan Center: F-101F 8391 matched medium (city park page 'F-101 Voodoo memorial'; serial/variant secondary). NODESC 8391. Flag marker '56-259' vs 58-0269.
+383 The Roasterie KC: DC-3 'Betty' 8416 matched medium (owner pages). Decision aircraft_name 'Betty'. Flag identity: secondary (stored copy) says C-47A 43-15982 / N838M wearing NC5931 display marks.
+364 Rosecrans ANGB: C-130H '1391' 8411 present per DVIDS 2018 (secondary); stored copies only. NODESC 8411. RETRY.
+265 Tulsa Tech Riverside: T-33A 7642 unverified (full sitemap silent).

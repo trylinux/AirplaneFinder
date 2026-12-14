@@ -1,0 +1,827 @@
+{
+ "17917": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "D-ILUX (civil registration, photo)",
+  "variant_site": "Rockwell Aero Commander 680F",
+  "status": "on_display",
+  "f": "Yellow Aero Commander 680F in 'Museum Airline' colours, registered D-ILUX, mounted on a curved pylon outdoors.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17918": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "OK-02 (marking on tail, photo)",
+  "variant_site": "Aero L-29 Delfin",
+  "status": "on_display",
+  "f": "L-29 Delfin trainer in white and red Czechoslovak aerobatic-style scheme marked OK-02, suspended from the Liller Halle roof.",
+  "issues": [
+   "possible duplicate: 17973 is a second L-29; museum shows only one"
+  ],
+  "confidence": "medium"
+ },
+ "17919": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17920": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/antonov-an-2/",
+  "serial": "RA-4xxxx (Russian civil registration, partly legible in photo; DB RA-41343 not contradicted)",
+  "variant_site": "Antonov An-2",
+  "status": "on_display",
+  "f": "An-2 biplane in Aeroflot-style colours, presented to the museum by the mayor of Kursk, Speyer's Russian twin town.",
+  "issues": [
+   "museum page places it in 'Halle 1' though gallery photo shows it outdoors"
+  ],
+  "confidence": "medium"
+ },
+ "17921": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/antonov-an-22/",
+  "serial": null,
+  "variant_site": "Antonov An-22 Antei",
+  "status": "on_display",
+  "f": "An-22 Antei heavy turboprop freighter that landed at Speyer airfield on 29 December 1999 in front of thousands of spectators and was then moved onto the museum site, where it stands outdoors.",
+  "issues": [
+   "mismatch vs DB: variant — record stored as An-2 but is the An-22 (seed bug An-26/An-22 -> An-2)",
+   "serial UR-64460 not shown on museum page"
+  ],
+  "confidence": "high"
+ },
+ "17922": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": null,
+  "variant_site": "Antonov An-26 (nose lettering 'AN-26', East German markings on fin; photo)",
+  "status": "on_display",
+  "f": "Ex-East German An-26 transport in white with a red cheatline, displayed raised on pylons on the outdoor site.",
+  "issues": [
+   "mismatch vs DB: variant — stored as An-2 but is an An-26 (known seed bug)",
+   "Luftwaffe code 52+04 not visible in museum photos; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "17923": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "D-ITMS (civil registration, photo)",
+  "variant_site": "Beech 50 Twin Bonanza",
+  "status": "on_display",
+  "f": "Twin Bonanza in yellow and white with German civil registration D-ITMS, hung from the hall roof.",
+  "issues": [
+   "museum calls it 'Beech 50'; DB E50 not contradicted"
+  ],
+  "confidence": "medium"
+ },
+ "17924": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17925": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/boeing-747-jumbo-jet/",
+  "serial": "D-ABYM (civil registration, photo)",
+  "variant_site": "Boeing 747 (ex-Lufthansa, built 1978)",
+  "status": "on_display",
+  "f": "Ex-Lufthansa 747 built in 1978; in 2002 it flew to Karlsruhe/Baden-Baden, was dismantled and its fuselage floated up the Rhine on a pontoon. It now sits high on a steel frame and visitors can climb onto its left wing about 20 m up.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17926": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "23042 (RCAF serial on fin, photo)",
+  "variant_site": "Canadair F-86 Sabre",
+  "status": "on_display",
+  "f": "Canadair Sabre in gold RCAF Golden Hawks aerobatic-team colours, serial 23042, suspended in the Liller Halle.",
+  "issues": [
+   "variant Mk 6 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "17927": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/canadair-cl-215/",
+  "serial": null,
+  "variant_site": "Canadair CL-215",
+  "status": "elsewhere",
+  "f": "1967-built CL-215 water bomber in French Sécurité Civile yellow and red, displayed on the outdoor site at Sinsheim.",
+  "issues": [
+   "mismatch vs DB: status — museum page places this aircraft at Technik Museum Sinsheim (outdoor area), not Speyer; elsewhere (Technik Museum Sinsheim)",
+   "registration F-ZBAR appears in museum photo; consistent with DB"
+  ],
+  "confidence": "high"
+ },
+ "17928": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "13-QJ (French Air Force unit code, photo); DB 432 not visible",
+  "variant_site": "Dassault Mirage III E",
+  "status": "on_display",
+  "f": "Ex-French Air Force Mirage IIIE coded 13-QJ, hung nose-down from the Liller Halle roof.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17929": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17930": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "J-1081 (Swiss AF serial, visible in background of Mirage photo)",
+  "variant_site": "de Havilland Vampire",
+  "status": "on_display",
+  "f": "Ex-Swiss Air Force Vampire J-1081 in natural metal with red trim, hung in the Liller Halle.",
+  "issues": [
+   "variant FB.6 not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "17931": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "F-BTTB (civil registration, photo)",
+  "variant_site": "Dassault Mercure (Air Inter)",
+  "status": "on_display",
+  "f": "Ex-Air Inter Mercure F-BTTB raised on stilts with a stair-and-walkway entrance, open to visitors.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17932": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "possible duplicate: two Alpha Jet A records with no serial"
+  ],
+  "confidence": "low"
+ },
+ "17933": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "possible duplicate: two Alpha Jet A records with no serial"
+  ],
+  "confidence": "low"
+ },
+ "17934": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": null,
+  "variant_site": "Dornier Do 24 (fuselage/hull)",
+  "status": "on_display",
+  "f": "Camouflaged Do 24 flying-boat hull resting on the grass beside a hangar without wings.",
+  "issues": [
+   "serial 2653 not visible"
+  ],
+  "confidence": "low"
+ },
+ "17935": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "F-BFGX (civil registration, photo)",
+  "variant_site": "Douglas DC-3 (Air Inter colours)",
+  "status": "on_display",
+  "f": "DC-3 in Air Inter colours, registered F-BFGX, mounted on a pylon near the entrance.",
+  "issues": [
+   "museum photos show it as a civil DC-3; DB calls it C-47"
+  ],
+  "confidence": "medium"
+ },
+ "17936": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17937": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "UA+112 (German Navy pre-1968 code, photo)",
+  "variant_site": "Fairey Gannet",
+  "status": "on_display",
+  "f": "German Navy Gannet in grey and white, coded UA+112 with the naval anchor badge, mounted on a pylon among trees.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17938": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17939": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17940": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17941": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17942": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17943": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17944": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17945": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17946": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "D-AQUI (civil marks, photo; may be Sinsheim example)",
+  "variant_site": "Junkers Ju 52/3m",
+  "status": "on_display",
+  "f": "Ju 52/3m in Lufthansa silver marked D-AQUI 'Berlin-Tempelhof', hung over a car display.",
+  "issues": [
+   "the gallery photo on the Speyer aircraft page shows D-AQUI, contradicting the DB note that D-AQUI is the Sinsheim aircraft; hall not identifiable",
+   "possible duplicate: museum blog says Speyer shows one Ju 52 (both museums have one each); DB has two (17946, 17947)"
+  ],
+  "confidence": "low"
+ },
+ "17947": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "possible duplicate of 17946: Eichhorn interview on museum blog implies one Ju 52 at Speyer",
+   "code CA-JY / c/n 6821 not on museum site"
+  ],
+  "confidence": "low"
+ },
+ "17948": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17949": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "'43' on fin, USAF serial partly legible (photo); not 25+66",
+  "variant_site": "Lockheed T-33A in USAF markings",
+  "status": "on_display",
+  "f": "Weathered natural-metal T-33 in US Air Force markings with fin number 43, parked on the grass outdoors.",
+  "issues": [
+   "mismatch vs DB: serial — photo shows USAF markings, no Luftwaffe code 25+66 visible"
+  ],
+  "confidence": "low"
+ },
+ "17950": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "26+63 (Luftwaffe code, photo)",
+  "variant_site": "Lockheed F-104G Starfighter",
+  "status": "on_display",
+  "f": "F-104G in a red-and-white display scheme coded 26+63, mounted on a pylon.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17951": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "28+27 (Luftwaffe code, photo)",
+  "variant_site": "Lockheed F-104G Starfighter",
+  "status": "on_display",
+  "f": "Camouflaged Luftwaffe F-104G coded 28+27 on stands in front of the Liller Halle with underwing tanks.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17952": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "153072 appears on the US Navy Blue Angels Phantom, not a Starfighter",
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: 153072 is the BuNo painted on the museum's Blue Angels F-4 Phantom (photo); no third F-104 seen",
+   "likely bad seed record / duplicate of 17954"
+  ],
+  "confidence": "medium"
+ },
+ "17953": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "63-7446 (USAF tail '37446', photo)",
+  "variant_site": "McDonnell F-4C Phantom II (Michigan ANG tail)",
+  "status": "on_display",
+  "f": "USAF F-4C with a yellow-and-black checkered Michigan tail band, serial 37446, raised on pylons outdoors.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "17954": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "153072 (US Navy BuNo, photo)",
+  "variant_site": "McDonnell Douglas F-4 Phantom II, US Navy Blue Angels",
+  "status": "on_display",
+  "f": "Phantom in US Navy Blue Angels blue and gold carrying BuNo 153072, on low stands near the café terrace.",
+  "issues": [
+   "mismatch vs DB: serial — 58-0265 is the F-101B's serial; aircraft carries 153072",
+   "mismatch vs DB: variant — Navy BuNo implies F-4J/N rather than F-4C (not stated on site)"
+  ],
+  "confidence": "medium"
+ },
+ "17955": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "58-0265 (tail '80265', photo)",
+  "variant_site": "McDonnell F-101B Voodoo, Texas ANG",
+  "status": "on_display",
+  "f": "USAF F-101B Voodoo in Texas Air National Guard markings, tail number 80265, on stands in front of the Liller Halle.",
+  "issues": [
+   "mismatch vs DB: serial — DB 74-0109; aircraft shows 80265 (58-0265)"
+  ],
+  "confidence": "medium"
+ },
+ "17956": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "DB serial 19310 unverified; 74-0109 (on F-101 record) may belong here"
+  ],
+  "confidence": "low"
+ },
+ "17957": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "yellow '3' with name 'Nesthäkchen' (photo); NO+DS not seen",
+  "variant_site": "Messerschmitt Bf 109 G",
+  "status": "on_display",
+  "f": "Bf 109 G in mottled grey camouflage with a yellow nose band, white 3 and the name 'Nesthäkchen', shown with its engine cowling open beside mannequins.",
+  "issues": [
+   "mismatch vs DB: markings — shown as white 3 'Nesthäkchen', not NO+DS",
+   "Eichhorn interview on museum blog confirms the 'Nesthäkchen' 109 is at Speyer"
+  ],
+  "confidence": "medium"
+ },
+ "17958": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17959": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "alias 22+02 is the Luftwaffe code on the museum's MiG-23BN, not on an Me 262"
+  ],
+  "confidence": "low"
+ },
+ "17960": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17961": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "22+02 (Luftwaffe code, photo); DB '45' unverified",
+  "variant_site": "Mikoyan MiG-23BN (ex-NVA, Bundeswehr code)",
+  "status": "on_display",
+  "f": "Ex-East German MiG-23BN in white with shark-mouth nose art and Luftwaffe code 22+02, mounted almost vertically on a pole.",
+  "issues": [
+   "mismatch vs DB: serial — shows Luftwaffe code 22+02"
+  ],
+  "confidence": "medium"
+ },
+ "17962": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "possible duplicate: only one MiG-23 seen",
+   "CCCP-06181 style Aeroflot marks appear on the museum's Aeroflot Mi-8 (photo shows 'CCCP-…181'), not on a MiG-23"
+  ],
+  "confidence": "low"
+ },
+ "17963": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": null,
+  "variant_site": "Mil Mi-2 (Aeroflot colours)",
+  "status": "on_display",
+  "f": "Mi-2 light helicopter in blue-and-white Aeroflot colours, hung inside a hall.",
+  "issues": [
+   "serial 637 not visible"
+  ],
+  "confidence": "low"
+ },
+ "17964": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "Aeroflot marks 'CCCP-…181' seen on an Mi-8 in photos; 98+34 not seen",
+  "variant_site": "Mil Mi-8 (Aeroflot colours)",
+  "status": "on_display",
+  "f": "Mi-8 in white Aeroflot livery with red trim, displayed raised outdoors near the An-22.",
+  "issues": [
+   "mismatch vs DB: serial — photographed Mi-8 wears Aeroflot civil marks, not Luftwaffe 98+34 (identification medium-low)"
+  ],
+  "confidence": "low"
+ },
+ "17965": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17966": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": null,
+  "variant_site": "Mil Mi-24 (green camouflage, stub wings; photo)",
+  "status": "on_display",
+  "f": "Camouflaged Mi-24 attack helicopter with stub wings, raised outdoors beside the Liller Halle.",
+  "issues": [
+   "mismatch vs DB: variant — stored as Mi-2 but is a Mi-24 (known seed bug)"
+  ],
+  "confidence": "low"
+ },
+ "17967": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17968": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17969": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17970": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17971": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": null,
+  "variant_site": "Pfalz D.III (reproduction)",
+  "status": "on_display",
+  "f": "Full-size Pfalz D.III reproduction in silver-grey with iron crosses, standing on the hall floor; Speyer was home to the Pfalz works.",
+  "issues": [
+   "replica noted in DB",
+   "SP-ZBH not visible; hall in photo not identifiable"
+  ],
+  "confidence": "low"
+ },
+ "17972": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17973": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "possible duplicate of 17918 (only one L-29, OK-02, shown)"
+  ],
+  "confidence": "low"
+ },
+ "17974": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17975": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17976": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "75+35 looks like the Bundeswehr code on the Alouette II (shown as '7535'); not a Draken serial"
+  ],
+  "confidence": "low"
+ },
+ "17977": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17978": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17979": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "75+35 (Army code painted '7535', photo)",
+  "variant_site": "Aérospatiale Alouette II (German Army 'HEER')",
+  "status": "on_display",
+  "f": "German Army Alouette II in olive drab, marked 7535 and HEER, suspended in the Liller Halle.",
+  "issues": [
+   "mismatch vs DB: serial — DB 50+99; aircraft shows 7535 (75+35)"
+  ],
+  "confidence": "medium"
+ },
+ "17980": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "OY-TOR unverified"
+  ],
+  "confidence": "low"
+ },
+ "17981": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)",
+   "D-ANAF is the Viscount's registration (photo), not the SP-91's"
+  ],
+  "confidence": "low"
+ },
+ "17982": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/transall-c-160/",
+  "serial": null,
+  "variant_site": "Transall C-160 (Luftwaffe)",
+  "status": "on_display",
+  "f": "Luftwaffe Transall last flown by LTG 61 at Penzing; retired in 2011 after 12,400 flight hours, 9,046 landings and 2,583 missions and flown to Speyer on 13 April 2011. Volunteers later got its engines running again for BRAZZELTAG 2019, and it is now shown with guided tours.",
+  "issues": [
+   "mismatch vs DB: serial — D-EAAQ is a German civil mark, implausible; museum gives no code"
+  ],
+  "confidence": "high"
+ },
+ "17983": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17984": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/ausstellungen/flugzeuge-speyer/",
+  "serial": "D-ANAF (civil registration, photo)",
+  "variant_site": "Vickers Viscount 814 (Lufthansa)",
+  "status": "on_display",
+  "f": "Lufthansa Viscount 814 registered D-ANAF, raised on stilts with a boarding stair so visitors can walk through it.",
+  "issues": [
+   "mismatch vs DB: serial — DB D-ESUU; aircraft shows D-ANAF"
+  ],
+  "confidence": "high"
+ },
+ "17985": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17986": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17987": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17988": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exhibit page or identifiable photo on the museum site (site documents only ~8 aircraft individually; absence is weak evidence)"
+  ],
+  "confidence": "low"
+ },
+ "17989": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/space-shuttle-buran/",
+  "serial": "OK-GLI",
+  "variant_site": "Buran prototype OK-GLI",
+  "status": "on_display",
+  "f": "OK-GLI is the Buran prototype built for atmospheric flight tests. The museum credits it with 25 test flights. Visitors can look inside it in Halle 2.",
+  "issues": [
+   "museum says 25 test flights; DB description says 24"
+  ],
+  "confidence": "high"
+ },
+ "17990": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/sojus-tm-19-kapsel/",
+  "serial": null,
+  "variant_site": "Soyuz TM-19 descent capsule",
+  "status": "on_display",
+  "f": "The original TM-19 landing capsule that brought Ulf Merbold back from Mir on 4 November 1994. It was obtained from RKK Energia, and cosmonaut Igor Volk brought it from Korolyov to Speyer.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "17991": {
+  "url": "https://speyer.technik-museum.de/de/entdecken/exponate/bor-5-testflugkoerper/",
+  "serial": null,
+  "variant_site": "BOR-5 test vehicle (1:8 Buran model)",
+  "status": "on_display",
+  "f": "This 1:8-scale BOR-5 Buran test model flew on 27 June 1988, reaching a suborbital peak of 210 km before landing by parachute. Its scorch marks come from re-entry. It is shown in the space hall.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

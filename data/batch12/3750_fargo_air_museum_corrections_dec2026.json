@@ -1,0 +1,66 @@
+{
+  "museum_id": 3750,
+  "aircraft_patches": [
+    {
+      "id": 26996,
+      "expect": [
+        "F-86",
+        "53-1253"
+      ],
+      "set": {
+        "aliases": [
+          "F86",
+          "F86H",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "Sabre Dog",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "53-1121"
+        ]
+      },
+      "why": "Will be painted as F-86F 53-1121 after restoration, per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26996,
+      "expect": [
+        "F-86",
+        "53-1253"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fargoairmuseum.org/savethesabre)."
+    },
+    {
+      "aircraft_id": 27002,
+      "expect": [
+        "B-25",
+        "44-30010"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fargoairmuseum.org/projects)."
+    },
+    {
+      "aircraft_id": 27011,
+      "expect": [
+        "BT-13",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://fargoairmuseum.org/projects)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

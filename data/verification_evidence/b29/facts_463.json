@@ -1,0 +1,25 @@
+{
+ "8811": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (museumangkut.com: curl connection reset/timeout on https, http and www; WebFetch robots.txt unreachable x2)"
+  ],
+  "confidence": "low"
+ },
+ "8812": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (museumangkut.com: curl connection reset/timeout on https, http and www; WebFetch robots.txt unreachable x2)",
+   "DB description says full-size mock-up, not a real airframe, but is_replica=false: replica not noted"
+  ],
+  "confidence": "low"
+ }
+}

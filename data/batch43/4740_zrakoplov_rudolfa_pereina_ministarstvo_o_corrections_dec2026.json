@@ -1,0 +1,19 @@
+{
+  "museum_id": 4740,
+  "aircraft_patches": [
+    {
+      "id": 31279,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "26112"
+      },
+      "why": "Every MORH article on Peresin's aircraft (2019-2024) gives its code as 26 112."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

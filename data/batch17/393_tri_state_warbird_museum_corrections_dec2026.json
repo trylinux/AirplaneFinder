@@ -1,0 +1,43 @@
+{
+  "museum_id": 393,
+  "aircraft_patches": [
+    {
+      "id": 8530,
+      "expect": [
+        "Fw 190",
+        "583661"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Flug Werk reproduction per the museum."
+    },
+    {
+      "id": 8531,
+      "expect": [
+        "HU-16",
+        "149836"
+      ],
+      "set": {
+        "year_built": 1951,
+        "aliases": [
+          "UF-1",
+          "SA-16",
+          "Albatross",
+          "BuNo 149836",
+          "N7026C",
+          "HU16",
+          "HU16C",
+          "UF1",
+          "SA16",
+          "51-0017",
+          "SA-16A"
+        ]
+      },
+      "why": "Accepted by the USAF Oct 1951 as SA-16A 51-0017, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

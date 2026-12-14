@@ -1,0 +1,73 @@
+{
+ "18023": {
+  "url": "https://nva-museum-ruegen.de/",
+  "serial": null,
+  "variant_site": "Antonov An-2 (variant not stated)",
+  "status": "on_display",
+  "f": "An An-2 biplane parked outdoors on the grass beside the NVA-Museum exhibition hall in Prora, finished in an overall olive-drab military scheme rather than civil colours.",
+  "issues": [
+   "serial not legible on museum photo; LY-ADM and variant An-2R only from secondary sources (airhistory.net stored copy, aviationmuseum.eu)",
+   "mismatch vs DB: description says Lithuanian civil markings, but museum photo shows olive-drab military paint (airhistory lists it in East German Air Force markings)",
+   "relinked from Grimmen today: presence at Prora confirmed by museum's own gallery photo (image file named for the An-2)",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "18024": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not shown anywhere on nva-museum-ruegen.de or oldtimer-museum-ruegen.de (gallery only)",
+   "relinked from Grimmen today on secondary evidence: airhistory.net photo of 16 Oct 2024 shows Il-14P \"DM-SAD\" (quoted = painted/non-genuine marks) c/n 14803010 in Interflug colours at Prora NVA Museum (stored copy); aviationmuseum.eu's NVA Museum Rügen list omits it",
+   "DB description says Deutsche Lufthansa (Ost)/Interflug era; secondary shows Interflug",
+   "stored copy"
+  ],
+  "confidence": "low"
+ },
+ "18028": {
+  "url": "https://nva-museum-ruegen.de/",
+  "serial": null,
+  "variant_site": "Mil Mi-2 (PZL-Swidnik, variant not stated)",
+  "status": "on_display",
+  "f": "A Polish-built Mi-2 light helicopter displayed outdoors on the grounds of the NVA-Museum in Prora, painted overall olive green with no civil registration visible.",
+  "issues": [
+   "mismatch vs DB: serial - museum photo shows no HA-BCI civil marks; airhistory.net (stored copy) gives serial 9481, c/n 562247032, East German Air Force markings, ex Grimmen, arrived July 2021; aviationmuseum.eu gives HA-BCI/377 - identity unresolved",
+   "mismatch vs DB: description says Hungarian civil markings, photo shows military olive green",
+   "relinked from Grimmen today: presence at Prora confirmed by museum's own gallery photo (image file named for the Mi-2)",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "18027": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "not shown on museum sites; the only helicopter in the indoor gallery is a Bo 105, not the Mi-8",
+   "relinked from Grimmen today on secondary evidence: airhistory.net (stored copy) shows Mi-8TB serial 9375, c/n 10592, Germany-Army markings, ex Grimmen ex Borkheide, arrived Prora July 2021; aviationmuseum.eu lists Mi-8TB '938'",
+   "mismatch vs DB: variant - secondary says Mi-8TB (DB: Mi-8T); serial format 9375 vs DB 93+75 (same airframe likely, Bundeswehr-style vs NVA-style)",
+   "stored copy"
+  ],
+  "confidence": "low"
+ },
+ "16887": {
+  "url": "https://nva-museum-ruegen.de/",
+  "serial": "529",
+  "variant_site": "Mikoyan-Gurevich MiG-21 (variant not stated)",
+  "status": "on_display",
+  "f": "An ex-NVA MiG-21 coded 529, still in its camouflage paint, kept inside the Prora exhibition hall next to a row of NVA uniform displays. It was the very first exhibit moved into the new hall in September 2019.",
+  "issues": [
+   "serial 529 read from museum photos only",
+   "variant MF only from secondary (airhistory.net stored copy, aviationmuseum.eu); Ankum provenance not verified",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ }
+}

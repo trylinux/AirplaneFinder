@@ -1,0 +1,19 @@
+{
+  "museum_id": 4635,
+  "aircraft_patches": [
+    {
+      "id": 30133,
+      "expect": [
+        "B-24",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's exhibition page calls the hall centrepiece a 1:1-scale replica of a B-24J Liberator."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

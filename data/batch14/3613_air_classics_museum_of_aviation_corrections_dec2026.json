@@ -1,0 +1,80 @@
+{
+  "museum_id": 3613,
+  "aircraft_patches": [
+    {
+      "id": 26578,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P40",
+          "Kitty Hawk",
+          "Kittyhawk",
+          "Tomahawk",
+          "War Hawk",
+          "Warhawk",
+          "replica"
+        ]
+      },
+      "why": "The museum labels its P-40 a replica (on loan from the Illinois Signal Corps museum)."
+    },
+    {
+      "id": 26579,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P51",
+          "P51D",
+          "Mustang",
+          "replica"
+        ]
+      },
+      "why": "The museum labels its P-51D a replica (on loan from the Illinois Signal Corps museum)."
+    },
+    {
+      "id": 26580,
+      "expect": [
+        "P-47",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P47",
+          "P47D",
+          "Jug",
+          "Thunderbolt",
+          "replica"
+        ]
+      },
+      "why": "The museum labels its P-47D a replica (on loan from the Illinois Signal Corps museum)."
+    },
+    {
+      "id": 26581,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Me 109",
+          "Mezek",
+          "replica"
+        ]
+      },
+      "why": "The museum labels its Bf 109 a replica (on loan from the Illinois Signal Corps museum)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

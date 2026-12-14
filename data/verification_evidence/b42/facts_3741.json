@@ -1,0 +1,16 @@
+{
+ "26908": {
+  "url": "https://www.mnhs.org/historycenter/activities/more",
+  "serial": null,
+  "variant_site": "Curtiss JN-4 \"Jenny\" (no sub-variant given)",
+  "status": "on_display",
+  "f": "A full-size reproduction of a Curtiss JN-4 Jenny is suspended above the History Center's main rotunda. The museum uses it to recall the barnstorming era, Jenny deliveries for Dayton's department store, and Charles Lindbergh's first solo flight in a Jenny.",
+  "issues": [
+   "mismatch vs DB: replica not noted (museum calls it a life-size replica; DB is_replica=false)",
+   "mismatch vs DB: variant (museum says only 'Model JN-4'; DB variant 'H' unsupported)",
+   "DB description cites Aerial Visuals and 'Great Hall rotunda'; museum says main rotunda",
+   "first-party: mnhs.org (Minnesota Historical Society, operator)"
+  ],
+  "confidence": "high"
+ }
+}

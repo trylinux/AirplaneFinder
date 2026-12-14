@@ -1,0 +1,241 @@
+{
+  "museum_id": 22,
+  "aircraft_patches": [
+    {
+      "id": 5740,
+      "expect": [
+        "M6A",
+        null
+      ],
+      "set": {
+        "construction_number": "28"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5743,
+      "expect": [
+        "Sisu",
+        null
+      ],
+      "set": {
+        "tail_number": "N1100Z"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5744,
+      "expect": [
+        "Sport",
+        null
+      ],
+      "set": {
+        "tail_number": "NC9325"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5749,
+      "expect": [
+        "Model 35",
+        null
+      ],
+      "set": {
+        "tail_number": "N80040"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5759,
+      "expect": [
+        "CF",
+        null
+      ],
+      "set": {
+        "tail_number": "NR11036"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5767,
+      "expect": [
+        "BA-100",
+        null
+      ],
+      "set": {
+        "tail_number": "NX18979"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5771,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "set": {
+        "tail_number": "51-1963"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5794,
+      "expect": [
+        "M-2",
+        null
+      ],
+      "set": {
+        "tail_number": "NC1475"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5803,
+      "expect": [
+        "GC-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N80518"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5822,
+      "expect": [
+        "H.III",
+        null
+      ],
+      "set": {
+        "construction_number": "32"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    },
+    {
+      "id": 5823,
+      "expect": [
+        "H.III",
+        null
+      ],
+      "set": {
+        "construction_number": "31"
+      },
+      "why": "Identifier from the NASM collection object page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 5821,
+      "expect": [
+        "Ho 229",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000)."
+    },
+    {
+      "aircraft_id": 5841,
+      "expect": [
+        "B-26",
+        "41-31773"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://airandspace.si.edu/collection-objects/martin-b-26b-25-ma-marauder-flak-bait/nasm_A)."
+    },
+    {
+      "aircraft_id": 5844,
+      "expect": [
+        "F-4",
+        "157307"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://airandspace.si.edu/collection-objects/mcdonnell-f-4s-phantom-ii/nasm_A19890038000)."
+    },
+    {
+      "aircraft_id": 5867,
+      "expect": [
+        "JRS",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://airandspace.si.edu/collection-objects/sikorsky-jrs-1/nasm_A19610112000)."
+    }
+  ],
+  "relinks": [
+    {
+      "aircraft_id": 5749,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "Model 35",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/beechcraft-35-bonanza/nasm_A19500080000) places the object in the National Mall building."
+    },
+    {
+      "aircraft_id": 5755,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "Model 47",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/bell-47b/nasm_A20050066000) places the object in the National Mall building."
+    },
+    {
+      "aircraft_id": 5773,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "180",
+        "N1538C"
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/cessna-180/nasm_A19760976000) places the object in the National Mall building."
+    },
+    {
+      "aircraft_id": 5776,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "Phase II",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/cosmos-phase-ii/nasm_A20060594000) places the object in the National Mall building."
+    },
+    {
+      "aircraft_id": 5830,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "MXY7",
+        null
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/kugisho-mxy7-ohka-cherry-blossom-22/nasm_A19480180000) places the object in the National Mall building."
+    },
+    {
+      "aircraft_id": 5833,
+      "from_museum_id": 22,
+      "to_museum_id": 21,
+      "expect": [
+        "Model 23",
+        "N802L"
+      ],
+      "display_status": "on_display",
+      "why": "NASM collection page (https://airandspace.si.edu/collection-objects/lear-jet-23/nasm_A19780122000) places the object in the National Mall building."
+    }
+  ],
+  "deletes": []
+}

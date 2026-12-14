@@ -1,0 +1,40 @@
+{
+  "museum_id": 42,
+  "aircraft_patches": [
+    {
+      "id": 10147,
+      "expect": [
+        "B-25",
+        "44-30854"
+      ],
+      "set": {
+        "variant": "N",
+        "model": "TB-25",
+        "aliases": [
+          "TB-25J",
+          "Mitchell",
+          "B25",
+          "B25J",
+          "TB25J",
+          "40-2344",
+          "TB-25N"
+        ]
+      },
+      "why": "TB-25J converted to TB-25N in 1954, painted as Doolittle's 40-2344, per the museum's own page."
+    },
+    {
+      "id": 10141,
+      "expect": [
+        "F-101",
+        "56-0250"
+      ],
+      "set": {
+        "model": "JF-101"
+      },
+      "why": "JF-101B per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

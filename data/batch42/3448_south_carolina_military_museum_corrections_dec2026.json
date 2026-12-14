@@ -1,0 +1,16 @@
+{
+  "museum_id": 3448,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://scguard.ng.mil"
+    },
+    "set": {
+      "website": "https://www.scmilitarymuseum.com/"
+    },
+    "why": "The museum's own site is scmilitarymuseum.com; scguard.ng.mil is the operator's general site and is unreachable from here."
+  }
+}

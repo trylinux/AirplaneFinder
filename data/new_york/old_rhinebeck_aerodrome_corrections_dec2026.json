@@ -1,0 +1,70 @@
+{
+  "museum_id": 3221,
+  "aircraft_patches": [
+    {
+      "id": 24638,
+      "expect": [
+        "2T-1",
+        "N304Y"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "N304Y belongs to the original 2T-1MS (24640), not the homebuilt."
+    },
+    {
+      "id": 24640,
+      "expect": [
+        "2T-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N304Y",
+        "aliases": [
+          "2T-1MS",
+          "Sport Trainer",
+          "SportTrainer",
+          "NC304Y"
+        ]
+      },
+      "why": "N304Y (NC304Y) is the 1931 2T-1MS per the museum's own page."
+    },
+    {
+      "id": 24639,
+      "expect": [
+        "2T-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N108CH"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24629,
+      "expect": [
+        "Finch",
+        "N24197"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://oldrhinebeck.org/fleet-finch-16-b/)."
+    },
+    {
+      "aircraft_id": 24630,
+      "expect": [
+        "Finch",
+        "N666J"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://oldrhinebeck.org/fleet-finch-16-b-2/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

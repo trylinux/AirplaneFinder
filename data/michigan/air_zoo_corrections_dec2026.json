@@ -1,0 +1,30 @@
+{
+  "museum_id": 40,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26344,
+      "expect": [
+        "PBY",
+        "46602"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.airzoo.org/aircraft-spacecraft)."
+    },
+    {
+      "aircraft_id": 26389,
+      "expect": [
+        "SBD",
+        "01612"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.airzoo.org/sbd-1)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

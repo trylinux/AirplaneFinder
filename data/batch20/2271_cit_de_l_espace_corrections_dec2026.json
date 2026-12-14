@@ -1,0 +1,74 @@
+{
+  "museum_id": 2271,
+  "aircraft_patches": [
+    {
+      "id": 18669,
+      "expect": [
+        "Apollo LM",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's garden page describes its spacecraft, including the Apollo LM, as full-size replicas."
+    },
+    {
+      "id": 18668,
+      "expect": [
+        "Ariane 5",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's garden page describes its spacecraft, including the Ariane 5, as full-size replicas."
+    },
+    {
+      "id": 18675,
+      "expect": [
+        "Chang'e 4",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's garden page describes its spacecraft, including the Chang'e 4 lander and Yutu-2 rover, as full-size replicas."
+    },
+    {
+      "id": 18674,
+      "expect": [
+        "Sentinel",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's garden page describes its spacecraft, including the Sentinel, as full-size replicas."
+    },
+    {
+      "id": 18673,
+      "expect": [
+        "XMM-Newton",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's garden page describes its spacecraft, including the XMM-Newton, as full-size replicas."
+    },
+    {
+      "id": 18671,
+      "expect": [
+        "Soyuz",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls its Soyuz a reproduction; it is not a flown descent module."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

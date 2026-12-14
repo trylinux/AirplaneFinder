@@ -1,0 +1,148 @@
+{
+ "24805": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/b-767-the-spirit-of-delta",
+  "serial": "N102DA / 22214",
+  "variant_site": "Boeing 767 (Ship 102, 'The Spirit of Delta')",
+  "status": "on_display",
+  "f": "Delta's first 767, paid for by an employee-led fundraising drive and handed to the airline in December 1982. It flew for over 23 years, including special Olympic and 75th-anniversary schemes, before retiring in 2006 and being towed into the museum's Spirit Hangar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24806": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-outside/outside-exhibits/boeing-747-400",
+  "serial": "N661US (first registered N401PW) / 23719",
+  "variant_site": "Boeing 747-451 (Ship 6301)",
+  "status": "on_display",
+  "f": "The first 747-400 to come off Boeing's line, it flew engine tests for Pratt & Whitney as N401PW before going to Northwest as N661US in 1989 and passing to Delta in the 2008 merger. Retired in 2015 after more than 61 million miles, it opened in 2017 as the walk-through 747 Experience.",
+  "issues": [
+   "DB aliases 'SCA' / 'Shuttle Carrier Aircraft' are wrong for this airframe (SCAs were 747-100/-100SR); remove",
+   "museum gives first registration N401PW; consider adding as alias"
+  ],
+  "confidence": "high"
+ },
+ "24807": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-outside/outside-exhibits/boeing-757",
+  "serial": "N608DL / 22815",
+  "variant_site": "Boeing 757-232 (Ship 608)",
+  "status": "on_display",
+  "f": "Built in 1985 with PW2037 engines, Ship 608 flew Delta domestic routes until 2013, including a spell with the low-cost Song subsidiary. It came out of desert storage in 2014, was repainted in the original 'widget' livery, and sits near the museum gate outside the secure visitor area.",
+  "issues": [
+   "mismatch vs DB: serial/registration - museum gives N608DL, DB tail_number N608DA (serial 22815 agrees); Delta 757 regs use the -DL suffix, so DB looks wrong. FAA registry not reachable (403) to confirm",
+   "viewing restricted: outside the museum security area"
+  ],
+  "confidence": "high"
+ },
+ "24808": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/douglas-dc-3",
+  "serial": "NC28341 / 3278",
+  "variant_site": "Douglas DC-3-G202A (Ship 41)",
+  "status": "on_display",
+  "f": "One of five new DC-3s Delta bought in 1940-41, Ship 41 entered service in January 1941 and was later found flying cargo in Puerto Rico as N29PR. Delta bought it back in 1993 and volunteers restored it to 1940 configuration, with its first flight after restoration in November 1999.",
+  "issues": [
+   "DB tail_number is null; museum gives NC28341 - populate",
+   "variant: museum (and registry per DB description) give DC-3-G202A; DB alias 'DC-3-357' conflicts - verify which designation to keep",
+   "DB model_name holds the registration 'N28341' - field misuse"
+  ],
+  "confidence": "high"
+ },
+ "24809": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-outside/outside-exhibits/dc-7b-ship-717",
+  "serial": "N4887C / 45351",
+  "variant_site": "Douglas DC-7B (Ship 717)",
+  "status": "on_display",
+  "f": "Delivered to Delta in November 1957, Ship 717 is the airline's only surviving DC-7. After Delta it served travel clubs and then spent about three decades as a Forest Service fire tanker before the museum acquired it and flew it to Atlanta in November 2019.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24810": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-outside/outside-exhibits/mcdonnell-douglas-dc-9",
+  "serial": "N675MC / 47651",
+  "variant_site": "McDonnell Douglas DC-9-51 (Ship 9880)",
+  "status": "on_display",
+  "f": "A 1975 DC-9-51 that flew for Austrian, Muse Air, TranStar, Eastern and Continental before Northwest took it as Ship 9880 in 1992; it reached Delta in the 2008 merger and retired in November 2013. It joined the museum in April 2014 and is parked by the museum gate.",
+  "issues": [
+   "mismatch vs DB: aircraft_name 'Ship 675' - museum fleet number is Ship 9880",
+   "partial airframe unclear: DB description says only tail/rear fuselage displayed while completeness='complete'; museum lists it among the parked retired fleet but also refers to 'the museum's DC-9 tail' - confirm which and set completeness accordingly",
+   "manufacturer: museum credits McDonnell Douglas (built 1975), DB has Douglas"
+  ],
+  "confidence": "medium"
+ },
+ "24811": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/prototype-lockheed-l-1011",
+  "serial": "1001 (no registration given)",
+  "variant_site": "Lockheed L-1011-1 TriStar prototype (forward fuselage section)",
+  "status": "on_display",
+  "f": "A roughly 65-ft forward section, cockpit to wing, of the first TriStar built, which flew only Lockheed tests from November 1970. Delta salvaged it in 1989 and used it as a film set and later the museum store; it now serves as a rentable conference room in Hangar 2.",
+  "issues": [
+   "partial airframe: forward fuselage only, but DB completeness='complete' - change to partial",
+   "museum gives no registration; DB N1011 is historic per DB note"
+  ],
+  "confidence": "high"
+ },
+ "24812": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/convair-880-prototype",
+  "serial": "N801TW / N8489H / N871TW; c/n 01",
+  "variant_site": "Convair 880-22 prototype (cockpit only; briefly 880-M 1961-64)",
+  "status": "on_display",
+  "f": "The cockpit of the first Convair 880, which flew in January 1959, served as Convair's test aircraft and then flew for TWA from 1965 to 1973. Delta TechOps refurbished the flight deck in Delta colours in 1990; after years at Underground Atlanta it moved to the museum in 2015.",
+  "issues": [
+   "mismatch vs DB: registration - museum gives N801TW, later N8489H (1961) and N871TW (1964); DB tail N880AJ (from Aerial Visuals) is not mentioned by museum - replace or demote to alias",
+   "partial airframe: cockpit/nose only, but DB completeness='complete' - change to partial"
+  ],
+  "confidence": "high"
+ },
+ "24813": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/stinson-sr-8e-reliant",
+  "serial": "NC16181 / 9755",
+  "variant_site": "Stinson SR-8E Reliant",
+  "status": "on_display",
+  "f": "A 1936 gull-wing Reliant that Northeast Airlines used as an instrument trainer in 1941-42 rather than on scheduled routes. Retired Delta captain George Massey and his wife donated it in 2004, and it was repainted in 1940s Northeast blue-and-orange colours in 2005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24814": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/travel-air-6b-sedan",
+  "serial": "NC8878 (originally 477W) / 6B-2040",
+  "variant_site": "Curtiss-Wright Travel Air 6B Sedan (1931)",
+  "status": "on_display",
+  "f": "Built in 1931, this 6B carried pipeline-company executives and then hauled smokejumpers in Montana for three decades. Restored by a Delta captain and bought by Delta in 1985, it wears the registration and colours of the Travel Air that flew Delta's first passengers in 1929.",
+  "issues": [
+   "museum gives original registration 477W; NC8878 is a commemorative re-use - consider alias"
+  ],
+  "confidence": "high"
+ },
+ "24815": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/northwest-airways-waco-125",
+  "serial": "NC4576 / 1397",
+  "variant_site": "Waco 125 (Waco 10 with Siemens-Halske SH-12 engine)",
+  "status": "on_display",
+  "f": "A 1928 Siemens-engined Waco 10, the sole survivor of roughly 21 built, bought by Northwest Airways for charters, demos and training. A Northwest pilot and his wife restored it after 1957; it hung at Minneapolis-St. Paul airport from 1985 and came to the Delta museum in 2011.",
+  "issues": [
+   "mismatch vs DB: registration - museum gives NC4576, DB alias has NC4546 (from Aerial Visuals); likely transcription error, correct alias",
+   "DB tail_number null; c/n 1397 agrees"
+  ],
+  "confidence": "high"
+ },
+ "24816": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the complete Aircraft Inside/Outside lists and the visitor brochure map; possibly stored, loaned out or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "24817": {
+  "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/huff-daland-duster-model",
+  "serial": null,
+  "variant_site": "Huff Daland Duster (full-scale replica)",
+  "status": "on_display",
+  "f": "A full-scale model built by hand in about nine months by retired Delta technician Art Arace and museum volunteers, finished for the 2014 museum renovation. It wears the Thor logo of Huff Daland Dusters, the crop-dusting firm that became Delta.",
+  "issues": [
+   "replica not noted: museum calls it a model/replica but DB is_replica=false - set true"
+  ],
+  "confidence": "high"
+ }
+}

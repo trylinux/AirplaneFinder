@@ -1,0 +1,16 @@
+{
+ "30988": {
+  "url": "https://web.ncku.edu.tw/p/404-1000-173581.php?Lang=zh-tw",
+  "serial": "NA-506",
+  "variant_site": "Bell UH-1H",
+  "status": "on_display",
+  "f": "Ex-Army UH-1H that served about 25 years with the Taiwanese army before moving to the National Airborne Service Corps around 2002, where as NA-506 it flew some 15 years of rescue and medevac work including Typhoon Morakot relief. Retired as UH-60M Black Hawks arrived, it was flown from Taitung to Tainan on 12 Dec 2017 and landed directly on the lawn outside the Aeronautics and Astronautics department building, donated for teaching and research.",
+  "issues": [
+   "first-party: NCKU news center (web.ncku.edu.tw) and College of Engineering (eng.ncku.edu.tw) 2017-12-12 articles",
+   "mismatch vs DB: serial - NA-506 is the airframe's NASC registration (編號NA506); should be tail_number, not an unexplained alias",
+   "location detail: placed in front of the Aeronautics & Astronautics dept building on the Tzu-Chiang (自強) campus, not the main campus proper",
+   "status not re-confirmed after 2017 (no current exhibit page; site has no aircraft list); prior Army serial not given"
+  ],
+  "confidence": "medium"
+ }
+}

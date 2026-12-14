@@ -1,0 +1,19 @@
+{
+  "museum_id": 2332,
+  "aircraft_patches": [
+    {
+      "id": 18913,
+      "expect": [
+        "RA-14",
+        "F-PJCN"
+      ],
+      "set": {
+        "construction_number": "110"
+      },
+      "why": "No. 110 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

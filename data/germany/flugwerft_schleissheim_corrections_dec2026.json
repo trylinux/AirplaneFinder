@@ -1,0 +1,64 @@
+{
+  "museum_id": 35,
+  "aircraft_patches": [
+    {
+      "id": 17769,
+      "expect": [
+        "D.VII",
+        null
+      ],
+      "set": {
+        "tail_number": "4404/18"
+      },
+      "why": "Identifier from the Deutsches Museum digital collection record; DB field was blank."
+    },
+    {
+      "id": 17779,
+      "expect": [
+        "Krähe",
+        null
+      ],
+      "set": {
+        "tail_number": "D-KORL"
+      },
+      "why": "Identifier from the Deutsches Museum digital collection record; DB field was blank."
+    },
+    {
+      "id": 17800,
+      "expect": [
+        "205",
+        null
+      ],
+      "set": {
+        "tail_number": "D-ELFU"
+      },
+      "why": "Identifier from the Deutsches Museum digital collection record; DB field was blank."
+    },
+    {
+      "id": 17830,
+      "expect": [
+        "Ar 66",
+        null
+      ],
+      "set": {
+        "construction_number": "1258"
+      },
+      "why": "Identifier from the Deutsches Museum digital collection record; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 17830,
+      "expect": [
+        "Ar 66",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.deutsches-museum.de/flugwerft-schleissheim/ausstellung/militaerluftfahrt/arado)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

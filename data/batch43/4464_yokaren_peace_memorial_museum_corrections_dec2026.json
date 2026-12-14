@@ -1,0 +1,19 @@
+{
+  "museum_id": 4464,
+  "aircraft_patches": [
+    {
+      "id": 29636,
+      "expect": [
+        "A6M",
+        "A60-05"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's blog calls it a full-scale Zero model (実物大零戦模型) built as a 5th-anniversary project."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

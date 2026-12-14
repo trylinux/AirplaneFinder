@@ -1,0 +1,19 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 24 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 7631,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "museum_id": 257,
+      "why": "American Military Heritage Museum, Enid: the museum's own page says 'The MIG exhibit has been relocated to another museum' and a War on Terrorism exhibit now stands in its place. Destination not given, so no relink target."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

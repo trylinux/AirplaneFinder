@@ -1,0 +1,123 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 9548,
+      "museum_id": 648,
+      "expect": [
+        "UH-1",
+        "541"
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH 1",
+          "Huey",
+          "541",
+          "UH1H",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not this UH-1H."
+    },
+    {
+      "id": 9549,
+      "museum_id": 648,
+      "expect": [
+        "A-37",
+        "3724"
+      ],
+      "set": {
+        "aliases": [
+          "A37",
+          "A 37",
+          "Dragonfly",
+          "3724",
+          "A37B",
+          "Super Tweet",
+          "SuperTweet",
+          "Tweety Bird",
+          "TweetyBird"
+        ]
+      },
+      "why": "T-37 / Tweet is the trainer the A-37 was derived from, not this A-37B."
+    },
+    {
+      "id": 31620,
+      "museum_id": 4902,
+      "expect": [
+        "An-24",
+        null
+      ],
+      "set": {
+        "variant": null,
+        "aliases": [
+          "An24",
+          "YR-BMC",
+          "Coke"
+        ]
+      },
+      "why": "'Coke' is the An-24's NATO reporting name, not a variant."
+    },
+    {
+      "id": 30535,
+      "museum_id": 4473,
+      "expect": [
+        "A300",
+        "HL7240"
+      ],
+      "set": {
+        "aliases": [
+          "A300",
+          "A300-600R",
+          "A300600R",
+          "HL7240"
+        ]
+      },
+      "why": "Beluga/Super Transporter is the A300-600ST; this is passenger A300-600R HL7240."
+    },
+    {
+      "id": 3084,
+      "museum_id": 96,
+      "expect": [
+        "PV-1",
+        "N183PL"
+      ],
+      "set": {
+        "aliases": [
+          "PV-1",
+          "Ventura",
+          "PV1",
+          "Harpoon",
+          "Lodestar"
+        ]
+      },
+      "why": "T-33/Shooting Star/Seastar aliases belong to Lockheed jets, not this PV-1."
+    },
+    {
+      "id": 7343,
+      "museum_id": 6312,
+      "expect": [
+        "F-15",
+        "76-0108"
+      ],
+      "set": {
+        "aliases": [
+          "F15",
+          "F15A",
+          "Baz",
+          "Eagle",
+          "Raam"
+        ]
+      },
+      "why": "Strike Eagle and Ra'am are the F-15E/F-15I, not this USAF F-15A."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

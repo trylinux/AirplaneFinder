@@ -1,0 +1,95 @@
+{
+ "8545": {
+  "url": "https://www.wacoairmuseum.org/self-guided-tour-stop-3",
+  "serial": null,
+  "variant_site": "Waco \"Cootie\"",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed only by audio tour stop 3 title; serial N920W not shown on site",
+   "replica not noted: DB description calls it a replica of the 1920 Cootie but is_replica=false"
+  ],
+  "confidence": "medium"
+ },
+ "8544": {
+  "url": "https://www.wacoairmuseum.org/self-guided-tour-stop-5",
+  "serial": null,
+  "variant_site": "Waco Model 4",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed only by audio tour stop 5 title; serial N1921V not shown on site"
+  ],
+  "confidence": "medium"
+ },
+ "8543": {
+  "url": "https://www.wacoairmuseum.org/self-guided-tour-stop-6",
+  "serial": null,
+  "variant_site": "Waco 9 (stop titled \"WACO 9's\", plural)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed only by audio tour stop 6 title; serial C116 not shown on site",
+   "stop title is plural ('WACO 9's') - museum may hold more than one Waco 9; only one in DB"
+  ],
+  "confidence": "medium"
+ },
+ "8539": {
+  "url": "https://www.wacoairmuseum.org/self-guided-tour-stop-12",
+  "serial": null,
+  "variant_site": "Waco UMF-3 (1934)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - site tour stop 12 names a 1934 UMF-3; DB variant null (year 1934 agrees with DB/FAA)",
+   "serial N14041 not shown on site"
+  ],
+  "confidence": "medium"
+ },
+ "8538": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; collection appears only as titles of audio self-guided tour stops, no text or serials)",
+   "tour stop 8 ('International Aerobatic Competition') may refer to the Taperwing, but the aircraft is not named"
+  ],
+  "confidence": "low"
+ },
+ "8542": {
+  "url": "https://www.wacoairmuseum.org/self-guided-tour-stop-7",
+  "serial": null,
+  "variant_site": "Waco 10 (GXE is the 1928 redesignation of the OX-5 Waco 10)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type matched via audio tour stop 7 title 'The WACO 10' (Waco 10 = GXE); serial N4899 not shown on site"
+  ],
+  "confidence": "medium"
+ },
+ "8541": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; collection appears only as titles of audio self-guided tour stops, no text or serials)",
+   "tour stop 15 ('The Last WACO Airplane') could plausibly be this aircraft, but type is not named"
+  ],
+  "confidence": "low"
+ },
+ "8540": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; collection appears only as titles of audio self-guided tour stops, no text or serials)"
+  ],
+  "confidence": "low"
+ }
+}

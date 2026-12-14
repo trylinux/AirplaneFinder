@@ -1,0 +1,24 @@
+{
+  "museum_id": 2067,
+  "aircraft_patches": [
+    {
+      "id": 15190,
+      "expect": [
+        "Javelin",
+        "XH903"
+      ],
+      "set": {
+        "aliases": [
+          "Javelin FAW9",
+          "Javelin",
+          "G.101",
+          "FAW.7"
+        ]
+      },
+      "why": "Built as a FAW.7, converted to FAW.9, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

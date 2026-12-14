@@ -1,0 +1,16 @@
+{
+  "museum_id": 73,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.history.army.mil/museums/fieldMuseums/fortIrwin/index.html"
+    },
+    "set": {
+      "website": "https://home.army.mil/irwin/my-fort/general-robert-w-cone-ntc-11th-acr-heritage-center"
+    },
+    "why": "The museum reopened in August 2021 as the General Robert W. Cone NTC & 11th ACR Heritage Center; this is its current Army page."
+  }
+}

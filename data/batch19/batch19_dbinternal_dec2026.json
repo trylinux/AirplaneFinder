@@ -1,0 +1,61 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 7185,
+      "museum_id": 172,
+      "expect": [
+        "AS.58",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: 'A replica under construction'."
+    },
+    {
+      "id": 25566,
+      "museum_id": 3390,
+      "expect": [
+        "14-13",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "tail_number": "N42DL",
+        "construction_number": "LA421"
+      },
+      "why": "Own description: 'A REPLICA Cruisair Senior ... registered N42DL, construction number LA421'."
+    },
+    {
+      "id": 17052,
+      "museum_id": 2172,
+      "expect": [
+        "MiG-21",
+        "9510"
+      ],
+      "set": {
+        "operator_country": "HU"
+      },
+      "why": "Own description: ex-Hungarian Air Force."
+    },
+    {
+      "id": 6657,
+      "museum_id": 133,
+      "expect": [
+        "F-4",
+        "68-0594"
+      ],
+      "set": {
+        "model": "RF-4",
+        "variant": "C"
+      },
+      "why": "Own description and alias (RF-4C-40-MC): an RF-4C; stored as F-4/C."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

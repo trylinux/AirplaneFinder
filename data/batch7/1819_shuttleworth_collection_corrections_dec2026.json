@@ -1,0 +1,19 @@
+{
+  "museum_id": 1819,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16019,
+      "expect": [
+        "DH.88",
+        "G-ACSS"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.shuttleworth.org/discover/collection/aircraft/de-havilland-dh88-comet)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,42 @@
+{
+ "17257": {
+  "url": "https://www.grade-museum.de/seite/234756/iljuschin-il-18.html",
+  "serial": "DDR-STE (Werknummer 10 20 05 101)",
+  "variant_site": "Ilyushin Il-18 (variant not stated)",
+  "status": "on_display",
+  "f": "Former Interflug airliner DDR-STE that ended a career of more than 34,000 flight hours and about 20,500 landings by touching down on the 800 m grass strip at Borkheide on 16 November 1989. It was then handed to the municipality and now houses the Hans Grade museum exhibition on board.",
+  "issues": [
+   "construction_number missing in DB: site gives Werknummer '10 20 05 101'",
+   "variant V not confirmed by museum (site says only IL-18)",
+   "museum closed for the 2026 season due to restoration/construction on a new site (Aktuelles page)",
+   "source note: first-party: grade-museum.de, Hans-Grade-Gesellschaft Borkheide e.V."
+  ],
+  "confidence": "high"
+ },
+ "17258": {
+  "url": "https://www.grade-museum.de/seite/234767/kamow-ka-26.html",
+  "serial": null,
+  "variant_site": "Kamov Ka-26",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial unverified: museum page is type-generic and does not give registration D-HOAJ; a web search did not tie D-HOAJ to Borkheide",
+   "linked data-sheet page (ka-26-flugdaten) returns 404",
+   "museum closed for the 2026 season",
+   "source note: first-party: grade-museum.de"
+  ],
+  "confidence": "medium"
+ },
+ "17259": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - Zlin Z-37 / D-EOYX not mentioned anywhere on grade-museum.de, which only features the Il-18 and Ka-26",
+   "possible bad seed record; check secondary sources"
+  ],
+  "confidence": "low"
+ }
+}

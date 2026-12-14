@@ -1,0 +1,190 @@
+{
+ "26566": {
+  "url": "https://airclassicsmuseum.org/republic-aviation-f-105d-thunderchief/",
+  "serial": null,
+  "variant_site": "Republic F-105D Thunderchief",
+  "status": "on_display",
+  "f": "F-105D strike fighter shown at the museum on loan from the US Air Force through the City of Aurora.",
+  "issues": [
+   "unverified: serial not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "26567": {
+  "url": "https://airclassicsmuseum.org/mcdonnell-douglas-f48-phantom-2/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas F-4B Phantom II",
+  "status": "on_display",
+  "f": "Navy F-4B Phantom II displayed on loan from the National Naval Aviation Museum in Pensacola.",
+  "issues": [
+   "unverified: serial not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "26568": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Collection page aircraft list (11 aircraft); could be loaned out, stored, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "26569": {
+  "url": "https://airclassicsmuseum.org/mcdonnell-douglas-ta-4j-skyhawk/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas TA-4J Skyhawk",
+  "status": "on_display",
+  "f": "Two-seat TA-4J trainer Skyhawk, an unarmed A-4F-derived variant with a lower-thrust J52, lent by the National Naval Aviation Museum.",
+  "issues": [
+   "unverified: serial not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "26570": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Collection page aircraft list (11 aircraft); could be loaned out, stored, or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "26571": {
+  "url": "https://airclassicsmuseum.org/ling-temco-vought-a7e-corsair-2/",
+  "serial": null,
+  "variant_site": "LTV A-7E Corsair II",
+  "status": "on_display",
+  "f": "Delivered to the Navy in December 1973, this A-7E spent its whole career at NAS Cecil Field, starting with training squadron VA-174, and now wears VA-72 Bluehawks markings. After VA-72 was disbanded following Desert Storm it went into storage at NAS Memphis; it is on loan from the National Naval Aviation Museum.",
+  "issues": [
+   "unverified: serial not published by museum (delivery date Dec 1973 is consistent with BuNo 158842 but not confirmed)"
+  ],
+  "confidence": "high"
+ },
+ "26572": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Collection page aircraft list (11 aircraft); could be loaned out, stored, or a bad seed record",
+   "museum lists only one A-7 (an A-7E); About Us mentions visitors can sit in 'an A-7' - possibly a cockpit section, not confirmed as this A-7D"
+  ],
+  "confidence": "medium"
+ },
+ "26573": {
+  "url": "https://airclassicsmuseum.org/north-american-aviation-rf-86f-sabre/",
+  "serial": null,
+  "variant_site": "North American RF-86F Sabre",
+  "status": "on_display",
+  "f": "Reconnaissance RF-86F Sabre, described by the museum as one of only two survivors of the variant in the US; on loan from the National Naval Aviation Museum.",
+  "issues": [
+   "unverified: serial not published by museum",
+   "DB operator_country US but DB description and serial 62-6421 indicate ex-JASDF; museum does not state prior operator"
+  ],
+  "confidence": "high"
+ },
+ "26574": {
+  "url": "https://airclassicsmuseum.org/north-american-t39-sabreliner/",
+  "serial": null,
+  "variant_site": "North American T-39 Sabreliner (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: serial not published by museum",
+   "museum page does not state the sub-variant (T-39A per DB) or GCT-39A instructional status"
+  ],
+  "confidence": "medium"
+ },
+ "26575": {
+  "url": "https://airclassicsmuseum.org/bell-uh-1h-iroquois/",
+  "serial": null,
+  "variant_site": "Bell UH-1H Iroquois",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: serial not published by museum",
+   "museum lists a single UH-1H; assignment to this record (68-16215) vs 26576 (68-16265) is arbitrary without serials",
+   "possible duplicate with 26576"
+  ],
+  "confidence": "medium"
+ },
+ "26576": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Collection page aircraft list (11 aircraft); could be loaned out, stored, or a bad seed record; museum lists only one UH-1H, matched to 26575",
+   "possible duplicate of 26575"
+  ],
+  "confidence": "medium"
+ },
+ "26577": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Collection page aircraft list (11 aircraft); could be loaned out, stored, or a bad seed record; only a UH-1H is listed"
+  ],
+  "confidence": "medium"
+ },
+ "26578": {
+  "url": "https://airclassicsmuseum.org/curtiss-wright-corp-p-40-warhawk-replica/",
+  "serial": null,
+  "variant_site": "Curtiss P-40 Warhawk (replica)",
+  "status": "on_display",
+  "f": "Replica P-40 Warhawk lent by the Illinois Signal Corps Military History Museum of Burbank, IL.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it a replica",
+   "DB description says presence uncertain/departed; museum currently lists it"
+  ],
+  "confidence": "high"
+ },
+ "26579": {
+  "url": "https://airclassicsmuseum.org/collection/",
+  "serial": null,
+  "variant_site": "North American P-51D Mustang (replica)",
+  "status": "on_display",
+  "f": "Replica P-51D Mustang on loan from the Illinois Signal Military History Museum.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it a replica",
+   "DB description says presence uncertain/departed; museum currently lists it",
+   "no individual page; listed on Collection page"
+  ],
+  "confidence": "high"
+ },
+ "26580": {
+  "url": "https://airclassicsmuseum.org/republic-p-47d-thunderbolt-replica/",
+  "serial": null,
+  "variant_site": "Republic P-47D Thunderbolt (replica, bubble-top)",
+  "status": "on_display",
+  "f": "Bubble-canopy P-47D replica lent by the Illinois Signal Corps Military History Museum of Burbank, IL.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it a replica",
+   "DB description says presence uncertain/departed; museum currently lists it"
+  ],
+  "confidence": "high"
+ },
+ "26581": {
+  "url": "https://airclassicsmuseum.org/collection/",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 109 (replica, variant not stated)",
+  "status": "on_display",
+  "f": "Replica Bf 109 on loan from the Illinois Signal Military History Museum.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it a replica",
+   "DB description says presence uncertain/departed; museum currently lists it",
+   "no individual page; listed on Collection page"
+  ],
+  "confidence": "high"
+ }
+}

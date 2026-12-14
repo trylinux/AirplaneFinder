@@ -1,0 +1,17 @@
+{
+  "museum_id": 4439,
+  "source_date": "2026-12",
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://www.ejair.ac.jp/"
+    },
+    "why": "The college's own site; the record had none (it lists no aircraft)."
+  },
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

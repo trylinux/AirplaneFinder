@@ -1,0 +1,20 @@
+{
+  "museum_id": 6245,
+  "source_date": "2026-12",
+  "aircraft_patches": [
+    {
+      "id": 37650,
+      "expect": [
+        "F-4",
+        "Phantom II"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'Phantom II' is the type name, not a serial."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

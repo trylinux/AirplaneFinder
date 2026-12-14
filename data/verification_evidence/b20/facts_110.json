@@ -1,0 +1,97 @@
+{
+ "5702": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "AH-1S Cobra",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum's collection/display list includes it)",
+   "serial not published by museum; DB 77-22791 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "5698": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "A6M2 \"Tora\" Zero (Harvard replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: museum lists it only as A6M2 \"Tora\" Zero; DB correctly records it as a converted Harvard IV",
+   "serial not published by museum; DB N15796 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "5703": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "HH-1K Huey",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum's collection/display list includes it)",
+   "serial not published by museum; DB BuNo 157183 unverified (already low-confidence in DB)"
+  ],
+  "confidence": "medium"
+ },
+ "5704": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "HH-43 Huskie",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum's collection/display list includes it)",
+   "serial not published by museum; DB has no serial"
+  ],
+  "confidence": "medium"
+ },
+ "5699": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "L-39ZO Albatros",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum; DB has no serial"
+  ],
+  "confidence": "medium"
+ },
+ "5705": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "OH-6A Cayuse",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum; DB has no serial"
+  ],
+  "confidence": "medium"
+ },
+ "5701": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "P-51D Mustang",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum's collection/display list includes it)",
+   "serial not published by museum; DB 44-73436 / N51KD unverified",
+   "name 'American Beauty' not shown on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "5700": {
+  "url": "https://www.olympicflightmuseum.com/collection",
+  "serial": null,
+  "variant_site": "UH-1H \"Huey\"",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial not published by museum; DB has no serial",
+   "museum also rents a 'UH-1 Huey Mobile' display (rentals page) \u2014 unclear whether this is the same airframe"
+  ],
+  "confidence": "medium"
+ }
+}

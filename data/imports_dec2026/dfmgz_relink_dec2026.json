@@ -1,0 +1,21 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Move Bf 109 G-12 D-FMGZ to Flugmuseum Messerschmitt (2212). Needs --apply --delete (relink removes the old link).",
+  "deletes": [],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 17246,
+      "from_museum_id": 2139,
+      "to_museum_id": 2212,
+      "expect": [
+        "Bf 109",
+        "D-FMGZ"
+      ],
+      "display_status": "on_display",
+      "why": "The Messerschmitt Foundation bought D-FMGZ in 2018 and it has been back at Manching since April 2024, per the Flugmuseum Messerschmitt's own site. Location wins."
+    }
+  ]
+}

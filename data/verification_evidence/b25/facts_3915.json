@@ -1,0 +1,50 @@
+{
+ "28167": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no L-39 in the park's 32-item vehicle list (jarmulista, 6 pages); DB record likely from OSM mapping, could be a misidentified airframe (e.g. the MiG-15UTI or MiG-21UM) or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "28168": {
+  "url": "http://harckocsi.com/hu/jarmulista/mi-8/",
+  "serial": null,
+  "variant_site": "Mi-8 (no variant given)",
+  "status": "on_display",
+  "f": "This Mi-8 sits on the park grounds with its upper engine cowlings opened, exposing both turboshafts and the main gearbox to visitors.",
+  "issues": [
+   "site page is a placeholder with generic specs and no serial; description based on gallery photos",
+   "possible duplicate/misidentification: DB note says three Mi-8 airframes mapped, but site lists one Mi-8 plus separate Mi-24 and Mi-2 pages; the other OSM 'Mi-8's are likely the Mi-24 and Mi-2 (both missing from DB)"
+  ],
+  "confidence": "medium"
+ },
+ "28165": {
+  "url": "http://harckocsi.com/hu/jarmulista/mig-21-mf/",
+  "serial": null,
+  "variant_site": "MiG-21MF",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (site lists MiG-21MF; DB variant null)",
+   "site also lists a separate MiG-21UM trainer page, not in DB",
+   "possible duplicate: DB note claims four MiG-21 airframes; site lists only two MiG-21 entries (MF, UM)",
+   "site page text is type-generic; gallery lead photo appears to be an in-service shot (code 6021), not used as serial"
+  ],
+  "confidence": "medium"
+ },
+ "28166": {
+  "url": "http://harckocsi.com/hu/jarmulista/mig-23/",
+  "serial": "01 (tactical number, read from photo)",
+  "variant_site": "MiG-23 (no variant given)",
+  "status": "on_display",
+  "f": "A weathered single-seat MiG-23 in faded green-and-tan camouflage, parked outdoors among the helicopters with red tactical number 01 on its nose.",
+  "issues": [
+   "serial read only from site gallery photo (tactical code 01); no serial in page text"
+  ],
+  "confidence": "medium"
+ }
+}

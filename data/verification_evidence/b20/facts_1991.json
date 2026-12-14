@@ -1,0 +1,103 @@
+{
+ "15205": {
+  "url": "https://www.kbobm.org/grounds.html",
+  "serial": null,
+  "variant_site": "Heinkel He 111 H-16 (grounds page); home page says He 111H-6",
+  "status": "on_display",
+  "f": "Licence-built Heinkel bomber shown on the grass of the museum grounds; it is one of the airframes that flew in the 1969 film Battle of Britain, much of which was shot at Hawkinge.",
+  "issues": [
+   "variant: site presents it as a Heinkel He 111 (H-16 on grounds page, H-6 on home page) and never mentions the CASA 2.111B identity; site is internally inconsistent",
+   "serial B.2I-103 / A1+DA not stated by museum",
+   "completeness: complete airframe (outdoor display)"
+  ],
+  "confidence": "medium"
+ },
+ "15208": {
+  "url": "https://www.kbobm.org/grounds.html",
+  "serial": null,
+  "variant_site": "Junkers Ju 52/3m (CASA 352L)",
+  "status": "on_display",
+  "f": "Spanish-built CASA 352L transport displayed on the grass in the museum grounds to represent a Luftwaffe Ju 52/3m.",
+  "issues": [
+   "serial T.2B-272 / G-AFAP not stated by museum",
+   "completeness: complete airframe (outdoor display)"
+  ],
+  "confidence": "high"
+ },
+ "15204": {
+  "url": "https://www.kbobm.org/dowding_hangar.html",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 109E (remains, Oblt Ulrich Steinhilper, JG 52)",
+  "status": "on_display",
+  "f": "Substantial recovered remains of the Bf 109E flown by Oberleutnant Ulrich Steinhilper of JG 52, who baled out over England in 1940 and survived the war.",
+  "issues": [
+   "completeness: WRECKAGE/remains only, not a complete airframe",
+   "match is by type only: museum lists several Bf 109E remains (Steinhilper substantial remains; wings from Meyer, Hempel, Daehne aircraft) and three Bf 109E film replicas; DB record matched to the Steinhilper remains as the only 'substantial' one",
+   "serial 4853 not stated by museum and not confirmed by a secondary source (aviation-safety.net blocked/unhelpful)",
+   "possible ambiguity: DB aliases include Buchon/Avia S-199 - the museum's three Bf 109E film replicas (rebuilt from cockpit forward) are not in DB"
+  ],
+  "confidence": "low"
+ },
+ "15206": {
+  "url": "https://www.kbobm.org/grounds.html",
+  "serial": null,
+  "variant_site": "Bristol Blenheim Mk IV (Bolingbroke)",
+  "status": "on_display",
+  "f": "Canadian-built Bolingbroke displayed outdoors to represent a Blenheim Mk IV; the museum describes it as its Blenheim project.",
+  "issues": [
+   "serial/markings L9446 LA-N not stated by museum",
+   "introduction page calls it 'our Bristol Blenheim project' - may be partly under restoration",
+   "completeness: composite airframe"
+  ],
+  "confidence": "high"
+ },
+ "15210": {
+  "url": "https://www.kbobm.org/dowding_hangar.html",
+  "serial": null,
+  "variant_site": "Fieseler Storch",
+  "status": "on_display",
+  "f": "Czech-built Storch made for the Luftwaffe, captured in Berlin in May 1945 and test-flown by Captain Eric 'Winkle' Brown; the museum credits it as the only Luftwaffe aircraft ever landed on a Royal Navy carrier. It is the museum's newest arrival and is suspended from the roof of the Lord Dowding Memorial Hangar.",
+  "issues": [
+   "mismatch vs DB: location - museum says hung from the roof inside the Lord Dowding Hangar; DB says displayed outside",
+   "serial VP546 / WNr 475081 / GM+AK not stated by museum (VP546/475081 historically the RAF Museum Storch - likely on loan; unconfirmed)",
+   "DB variant C-7 not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "15207": {
+  "url": "https://www.kbobm.org/stuart_buttle_hangar.html",
+  "serial": null,
+  "variant_site": "North American Harvard",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum only mentions 'an original North American Harvard' training aircraft in the Stuart-Buttle Hangar; no serial or markings (FX442 / N7033 / TO-M) given",
+   "variant IIB not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "15211": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - but absent from every building/grounds description on the museum site",
+   "likely bad seed record / possible misattribution: post-war Sea Fury does not fit this Battle of Britain collection; secondary source (warbirdregistry.org VW589 page) places VW589 on a house roof in Malta (Dave Pope), last info 1997, no link to Hawkinge"
+  ],
+  "confidence": "low"
+ },
+ "15209": {
+  "url": "https://www.kbobm.org/stuart_buttle_hangar.html",
+  "serial": null,
+  "variant_site": "de Havilland Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum only mentions an original Tiger Moth trainer in the Stuart-Buttle Hangar; false serial N9181 not stated",
+   "variant Mk II not stated by museum"
+  ],
+  "confidence": "medium"
+ }
+}

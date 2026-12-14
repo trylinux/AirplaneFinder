@@ -1,0 +1,17 @@
+{
+ "21176": {
+  "url": "https://www.pwnhc.ca/en/collections/object-showcase/airplane",
+  "serial": "CF-BNI",
+  "variant_site": "de Havilland Fox Moth (no sub-variant given)",
+  "status": "on_display",
+  "f": "A composite Fox Moth rebuilt from the remains of three aircraft that crashed in the Northwest Territories, with the reconstruction finished in 1984 (accession 984.059.001). It is finished to represent CF-BNI, a Fox Moth owned by Jim McAvoy that went down at Porridge Lake north of Yellowknife in 1946.",
+  "issues": [
+   "mismatch vs DB: serial - DB tail_number is blank, but the museum (first-party, pwnhc.ca, operated by the GNWT) says the rebuild is modeled after registration CF-BNI (McAvoy, crashed Porridge Lake 1946); DB description's doubt about CF-BNI appears unfounded and should be revised",
+   "variant: museum gives only 'Fox Moth', DH.83C sub-variant not confirmed by site",
+   "composite reconstruction (not a single original airframe) - DB description already notes this",
+   "status: Objects Showcase page does not state gallery location; on_display kept from DB",
+   "unverified: not listed (site has no complete list) - Objects Showcase is a selection, not a full aircraft list"
+  ],
+  "confidence": "medium"
+ }
+}

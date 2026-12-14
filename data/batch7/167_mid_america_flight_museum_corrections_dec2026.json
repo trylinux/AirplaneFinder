@@ -1,0 +1,30 @@
+{
+  "museum_id": 167,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7091,
+      "expect": [
+        "B-17",
+        "44-85718"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://midamericaflightmuseum.com/portfolio-items/boeing-b-17g-flying-fortress/)."
+    },
+    {
+      "aircraft_id": 7107,
+      "expect": [
+        "DC-3",
+        "N5106X"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://midamericaflightmuseum.com/portfolio-items/c-47-sky-king/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

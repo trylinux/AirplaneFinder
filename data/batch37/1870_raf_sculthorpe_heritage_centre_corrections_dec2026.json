@@ -1,0 +1,19 @@
+{
+  "museum_id": 1870,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15704,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The centre's own F-5 page says it 'will be' the new home of the ex-Alconbury gate guard and is crowdfunding its relocation and refurbishment; the centre is closed for 2026. Nothing on the site shows it on display."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

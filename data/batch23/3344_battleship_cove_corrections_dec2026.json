@@ -1,0 +1,32 @@
+{
+  "museum_id": 3344,
+  "aircraft_patches": [
+    {
+      "id": 25183,
+      "expect": [
+        "QH-50",
+        null
+      ],
+      "set": {
+        "variant": "D",
+        "is_replica": true
+      },
+      "why": "The museum: its second drone is a QH-50D 'SNOOPY', built by the Gyrodyne Helicopter Historical Foundation from original production parts."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25179,
+      "expect": [
+        "UH-1",
+        "66-00609"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum says Huey 609 is currently undergoing a complete restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

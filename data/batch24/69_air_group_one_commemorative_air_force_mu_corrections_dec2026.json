@@ -1,0 +1,16 @@
+{
+  "museum_id": 69,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://ag1caf.org"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "ag1caf.org now serves unrelated French marketing pages; the unit is not in the CAF HQ unit directory and no other official site was found."
+  }
+}

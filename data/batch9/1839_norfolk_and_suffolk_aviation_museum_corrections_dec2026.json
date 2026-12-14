@@ -1,0 +1,31 @@
+{
+  "museum_id": 1839,
+  "aircraft_patches": [
+    {
+      "id": 15605,
+      "expect": [
+        "MiG-15",
+        "3794"
+      ],
+      "set": {
+        "variant": "bis",
+        "construction_number": "623794"
+      },
+      "why": "MiG-15bis c/n 623794 (Czech 3794) per the museum's own page."
+    },
+    {
+      "id": 15640,
+      "expect": [
+        "Jaguar",
+        "XX108"
+      ],
+      "set": {
+        "variant": "GR.1B"
+      },
+      "why": "GR.1B per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

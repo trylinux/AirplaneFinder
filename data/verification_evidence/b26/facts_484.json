@@ -1,0 +1,41 @@
+{
+ "8693": {
+  "url": "https://aau.ac.id/gubernur-aau-resmikan-bangunan-fasilitas-baru-dan-tanda-tangani-prasasti-pesawat-f-86-sabre/",
+  "serial": "TS-8616",
+  "variant_site": "F-86 (Avon) Sabre",
+  "status": "on_display",
+  "f": "An Avon Sabre in red-and-white trim carrying serial TS-8616 and nose number 16, mounted on the field beside the Tugu Adi Sakti at AAU headquarters. The academy's governor signed its commemorative plaque on 19 August 2025, and it was among the monument aircraft cleaned and repainted in late 2023.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; TS-8616 read from AAU article photo)",
+   "source note: first-party: AAU"
+  ],
+  "confidence": "medium"
+ },
+ "8695": {
+  "url": "https://aau.ac.id/aau-fasilitasi-alumni-gelar-reuni/",
+  "serial": "TL-0416",
+  "variant_site": "A-4 Skyhawk (two-seat airframe in photos; visit articles call the campus monument A-4E)",
+  "status": "on_display",
+  "f": "A two-seat Skyhawk in blue camouflage with underwing stores, kept as a monument in front of Gedung Handrawina on the AAU campus. Staff polished it for an alumni reunion in 2022 and repainted it during the 2023 heritage refurbishment; the tail number ending -0416 is visible in those photos.",
+  "issues": [
+   "serial digits -0416 read from photo only; prefix (TL/TT) not legible",
+   "variant: site text says A-4/A-4E, photos show two-seat TA-4 canopy",
+   "source note: first-party: AAU); photos in https://aau.ac.id/aau-lestarikan-aset-sejarah-2/ (first-party: AAU"
+  ],
+  "confidence": "medium"
+ },
+ "8694": {
+  "url": "https://aau.ac.id/ratusan-siswa-sma-n-dan-smp-n-kunjungi-aau/",
+  "serial": null,
+  "variant_site": "A-4E Skyhawk (text only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "possible duplicate of 8695: AAU's 2023 heritage list names a single A4 Skyhawk and the only Skyhawk photographed is the two-seat -0416; visit articles' 'A-4E Skyhawk monument' may be that same airframe",
+   "serial TT-0411 not found on AAU site or in secondary search",
+   "source note: first-party: AAU"
+  ],
+  "confidence": "low"
+ }
+}

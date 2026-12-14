@@ -1,0 +1,16 @@
+{
+  "museum_id": 2633,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://muze.thk.org.tr/"
+    },
+    "set": {
+      "website": "https://www.thk.org.tr/ankara_parasut_kulesivemuze"
+    },
+    "why": "muze.thk.org.tr now serves only a donation page; the museum's page is on the owner's site, thk.org.tr."
+  }
+}

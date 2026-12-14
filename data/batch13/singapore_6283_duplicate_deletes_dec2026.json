@@ -1,0 +1,172 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Duplicate museum: 6283 = 526 (Singapore Air Force Museum). Deletes the 18 placeholder aircraft on 6283; remove the empty museum record 6283 afterwards.",
+  "deletes": [
+    {
+      "id": 38151,
+      "museum_id": 6283,
+      "expect": [
+        "Hunter",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8906/8907 Hunter at 526."
+    },
+    {
+      "id": 38152,
+      "museum_id": 6283,
+      "expect": [
+        "Hunter",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8906/8907 Hunter at 526."
+    },
+    {
+      "id": 38153,
+      "museum_id": 6283,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8902 A-4S 607 at 526."
+    },
+    {
+      "id": 38154,
+      "museum_id": 6283,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8903 A-4SU 929 at 526."
+    },
+    {
+      "id": 38155,
+      "museum_id": 6283,
+      "expect": [
+        "TA-4",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8904 TA-4S 651 at 526."
+    },
+    {
+      "id": 38156,
+      "museum_id": 6283,
+      "expect": [
+        "TA-4",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8905 TA-4SU 900 at 526."
+    },
+    {
+      "id": 38157,
+      "museum_id": 6283,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8908 F-5S 800 at 526."
+    },
+    {
+      "id": 38158,
+      "museum_id": 6283,
+      "expect": [
+        "E-2",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8909 E-2C 015 at 526."
+    },
+    {
+      "id": 38159,
+      "museum_id": 6283,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8910 T-33A 364 at 526."
+    },
+    {
+      "id": 38160,
+      "museum_id": 6283,
+      "expect": [
+        "Strikemaster",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8913 Strikemaster Mk.84 301 at 526."
+    },
+    {
+      "id": 38161,
+      "museum_id": 6283,
+      "expect": [
+        "S-211",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8916 S.211 384 at 526."
+    },
+    {
+      "id": 38162,
+      "museum_id": 6283,
+      "expect": [
+        "SF-260",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8915 SF.260MS 123 at 526."
+    },
+    {
+      "id": 38163,
+      "museum_id": 6283,
+      "expect": [
+        "172",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8914 172K 110 at 526."
+    },
+    {
+      "id": 38164,
+      "museum_id": 6283,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8911/8912 UH-1 at 526."
+    },
+    {
+      "id": 38165,
+      "museum_id": 6283,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8911/8912 UH-1 at 526."
+    },
+    {
+      "id": 38166,
+      "museum_id": 6283,
+      "expect": [
+        "AS332",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8919 AS332M1 297 at 526."
+    },
+    {
+      "id": 38167,
+      "museum_id": 6283,
+      "expect": [
+        "AS550",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8918 AS550 210 at 526."
+    },
+    {
+      "id": 38168,
+      "museum_id": 6283,
+      "expect": [
+        "SE.3160",
+        null
+      ],
+      "why": "Museum 6283 is a second record for the Singapore Air Force Museum (526): same address, coordinates and site. This serial-less entry repeats 8917 SE.3160 200 at 526."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

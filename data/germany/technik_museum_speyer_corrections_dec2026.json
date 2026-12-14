@@ -1,0 +1,42 @@
+{
+  "museum_id": 2108,
+  "aircraft_patches": [
+    {
+      "id": 17921,
+      "expect": [
+        "An-2",
+        "UR-64460"
+      ],
+      "set": {
+        "model": "An-22",
+        "model_name": "Antei",
+        "aliases": [
+          "An-2",
+          "An2",
+          "Colt",
+          "Kukuruznik",
+          "PZL An-2",
+          "Y-5",
+          "An22",
+          "Antheus"
+        ]
+      },
+      "why": "UR-64460 is the museum's An-22 Antei per the museum's own page; the type was truncated to An-2 at import."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 17927,
+      "from_museum_id": 2108,
+      "to_museum_id": 2109,
+      "expect": [
+        "CL-215",
+        "F-ZBAR"
+      ],
+      "display_status": "on_display",
+      "why": "Technik Museum's CL-215 page places it at Sinsheim."
+    }
+  ],
+  "deletes": []
+}

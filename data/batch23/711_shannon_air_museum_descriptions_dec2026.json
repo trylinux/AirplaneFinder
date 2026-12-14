@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Shannon Air Museum (museum id 711), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 711,
+  "source_slug": "museum-711",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 10263,
+      "expect": [
+        "V-1",
+        "NC16099"
+      ],
+      "url": "https://shannonairmuseum.com/exhibits",
+      "description": "Built to order in 1936 for newspaper magnate William Randolph Hearst Sr., this is the sole known surviving V-1AD. It went to a Panamanian carrier in 1939 and then served U.S. government needs across Central and South America during World War II."
+    },
+    {
+      "id": 10267,
+      "expect": [
+        "Robin",
+        null
+      ],
+      "url": "https://shannonairmuseum.com/exhibits",
+      "description": "This Robin is fitted with a 165 hp Wright J-6 radial and carries a pilot up front with two passengers on wicker seats behind."
+    }
+  ]
+}

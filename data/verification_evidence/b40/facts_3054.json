@@ -1,0 +1,17 @@
+{
+ "23307": {
+  "url": "http://starfighter.no/cf-104/800/800.html",
+  "serial": "104800 (RNoAF 800, ex-RCAF 12800; c/n 683A-1100)",
+  "variant_site": "Canadair CF-104 Starfighter",
+  "status": "in_storage",
+  "f": "Ex-RCAF 12800, this CF-104 joined the Norwegian 334 Squadron in February 1974 and was withdrawn in May 1983. It was then stored at Bodø and passed to the Asphaugen upper-secondary school (later Bodø Videregående Skole aviation department) as an instructional airframe, with a tentative note that it returned to storage at Bodø Main Air Station around 2010.",
+  "issues": [
+   "first-party: starfighter.no (Starfighterens Venner / Friends of the Starfighter); site is a history/enthusiast site, not a complete collection list",
+   "mismatch vs DB: status - site describes 800 as a school instructional airframe, later possibly stored at Bodø air station ('from 2010 ?'); nothing ties it to the group or to on_display",
+   "mismatch vs DB: description - 'kept in a hardened shelter at Bodø' is what the site says of CF-104 104870, not 800; loan from Forsvarsmuseet not confirmed for 800",
+   "identity check: serial 104800 and c/n 683A-1100 match the site",
+   "group's own aircraft is CF-104D 104637, absent from DB (see missing file)"
+  ],
+  "confidence": "low"
+ }
+}

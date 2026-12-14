@@ -1,0 +1,16 @@
+{
+  "museum_id": 316,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "city": "Canon City"
+    },
+    "set": {
+      "city": "Penrose"
+    },
+    "why": "The county gives the park's address as 60298 US Highway 50, Penrose, CO 81240, at Fremont County Airport."
+  }
+}

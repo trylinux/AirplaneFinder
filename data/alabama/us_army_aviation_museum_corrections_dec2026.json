@@ -1,0 +1,162 @@
+{
+  "museum_id": 656,
+  "aircraft_patches": [
+    {
+      "id": 9802,
+      "expect": [
+        "TAH-1",
+        "70-15979"
+      ],
+      "set": {
+        "model": "NAH-1",
+        "variant": "S",
+        "aliases": [
+          "TAH1S",
+          "NTAH-1S",
+          "TAH1",
+          "NTAH1S",
+          "Cobra",
+          "Huey",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey",
+          "TAH-1S",
+          "NAH-1S",
+          "NAH1S"
+        ]
+      },
+      "why": "Museum designates 70-15979 an NAH-1S per the museum's collection page (Sep 2026)."
+    },
+    {
+      "id": 9803,
+      "expect": [
+        "OH-4",
+        "62-4201"
+      ],
+      "set": {
+        "model": "YOH-4",
+        "variant": "A",
+        "aliases": [
+          "OH4A",
+          "YOH-4A",
+          "Bell 206",
+          "OH4",
+          "YOH4A",
+          "OH-4A"
+        ]
+      },
+      "why": "62-4201 is the YOH-4A prototype per the museum's collection page (Sep 2026)."
+    },
+    {
+      "id": 9859,
+      "expect": [
+        "MQM-57",
+        null
+      ],
+      "set": {
+        "tail_number": "64-1331"
+      },
+      "why": "Serial per the museum's collection page (Sep 2026)."
+    },
+    {
+      "id": 9881,
+      "expect": [
+        "MQ-5",
+        null
+      ],
+      "set": {
+        "tail_number": "357"
+      },
+      "why": "Serial per the museum's collection page (Sep 2026)."
+    },
+    {
+      "id": 9758,
+      "expect": [
+        "MQ-1",
+        "107"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "Tail '107' was copied from the RQ-5A record; the museum gives no serial for the MQ-1C."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 9843,
+      "expect": [
+        "T-28",
+        "53-7747"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the Main Gallery per the museum's collection page (Sep 2026)."
+    },
+    {
+      "aircraft_id": 9883,
+      "expect": [
+        "AH-64",
+        "00-05198"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the Main Gallery per the museum's collection page (Sep 2026)."
+    },
+    {
+      "aircraft_id": 9887,
+      "expect": [
+        "O-2",
+        "67-21414"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the Training Support Facility open-house display per the museum's collection page (Sep 2026)."
+    },
+    {
+      "aircraft_id": 9855,
+      "expect": [
+        "OH-23",
+        "62-12508"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed in the Training Support Facility open-house display per the museum's collection page (Sep 2026)."
+    },
+    {
+      "aircraft_id": 9886,
+      "expect": [
+        "S-72",
+        "N740"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Listed under aircraft not on display per the museum's collection page (Sep 2026)."
+    },
+    {
+      "aircraft_id": 9787,
+      "expect": [
+        "H-23",
+        "51-16142"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Listed in TSF non-public storage per the museum's collection page (Sep 2026)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

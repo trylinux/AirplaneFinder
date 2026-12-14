@@ -1,0 +1,19 @@
+{
+  "museum_id": 160,
+  "aircraft_patches": [
+    {
+      "id": 6715,
+      "expect": [
+        "AC-130",
+        "69-6572"
+      ],
+      "set": {
+        "aircraft_name": "Gravedigger"
+      },
+      "why": "Named 'Gravedigger' per the base's article."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

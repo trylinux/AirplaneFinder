@@ -1,0 +1,42 @@
+{
+ "29378": {
+  "url": "https://yamato-museum.com/%E9%A4%A8%E5%86%85%E6%A1%88%E5%86%85/",
+  "serial": null,
+  "variant_site": "Mitsubishi/Nakajima A6M Zero Type 62 (零式艦上戦闘機六二型)",
+  "status": "on_display",
+  "f": "A genuine Type 62 Zero carrier fighter shown in the ground-floor Large Objects Exhibition Room of the reopened museum, alongside the Kaiten Type 10 prototype. In 2009 Japan's Ministry of Economy, Trade and Industry recognised it as a Heritage of Industrial Modernization item.",
+  "issues": [
+   "museum site (floor guide, EN landing page, 2009 heritage notice) confirms type and on-display status but publishes no serial/c/n or tail marking; DB serial 82729 and marking 210-118 unverified from first-party pages",
+   "museum calls it Type 62 (六二型); DB variant 62 consistent (alias A6M6 is a DB interpretation, not stated by museum)"
+  ],
+  "confidence": "medium"
+ },
+ "29379": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of Zuiun/E16A anywhere on yamato-museum.com (site search, floor guide, outdoor exhibits, satellite pages, notices); Jan-Apr 2026 display and storage history in DB not confirmable from first-party pages",
+   "replica: DB description notes full-scale replica; ensure replica flag set"
+  ],
+  "confidence": "low"
+ },
+ "29380": {
+  "url": "https://yamato-museum.com/satellite/",
+  "serial": null,
+  "variant_site": "Mitsubishi Type 0 Observation Seaplane (零式観測機, F1M) full-scale replica",
+  "status": "on_display",
+  "f": "A full-scale replica of the Type Zero observation seaplane forming the centrepiece of the Yamato Museum Satellite, the temporary gallery on the ground floor of Vew Port Kure, where visitors could view the cockpit from a boarding stair. A real right-wing auxiliary float, donated by a resident of the Hiro district, is shown beside it. The Satellite was extended past the main museum's reopening and is due to close on 20 December 2026, with cockpit-boarding sessions and propeller-turning demonstrations held in its final weeks.",
+  "issues": [
+   "mismatch vs DB: status - DB in_storage, but museum (satellite page; notices 2026-02-25 and 2026-10-16) shows Satellite reopened 23 Apr 2026 and remains open with the replica on display until final day 20 Dec 2026; status will likely change after that date (future not announced)",
+   "DB description wrong: says Satellite closed when main museum reopened 23 Apr 2026 - museum says it reopened that day and closes 20 Dec 2026",
+   "replica: museum labels it 実物大模型 (full-scale replica); ensure replica flag set",
+   "displayed at museum-operated Satellite (Vew Port Kure 1F, Kure), not main building",
+   "closure event: https://yamato-museum.com/info/museum-satellite-event202612/"
+  ],
+  "confidence": "high"
+ }
+}

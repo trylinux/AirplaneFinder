@@ -1,0 +1,19 @@
+{
+  "museum_id": 299,
+  "aircraft_patches": [
+    {
+      "id": 7991,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The garrison's Hawaii Army Weekly (1 Apr 2016) calls the P-40 a film prop."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

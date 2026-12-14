@@ -1,0 +1,19 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 18 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 7194,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "museum_id": 173,
+      "why": "The Texas Air & Space Museum says this P-51D was on loan 2010-2015 and then sold by its owner; it is no longer at the museum."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

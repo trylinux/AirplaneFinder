@@ -1,0 +1,30 @@
+{
+ "8013": {
+  "url": "https://rmwcaf.org/warbird-rides/",
+  "serial": "BuNo 53503 (N53503)",
+  "variant_site": "General Motors TBM-3 Avenger (page headings say TBM-3; 'TBM 3E' only in an image filename)",
+  "status": "on_display",
+  "f": "Built in 1945 and delivered to the Navy too late for combat, this Avenger served with VT-17 and VT-82, then went to the Royal Canadian Navy aboard HMCS Magnificent before crop-dusting work in the 1960s. The Rocky Mountain unit took it on from CAF headquarters in 1984 and spent about four years restoring it in VT-84 colours as aircraft 309, and it has flown with the wing since 1990, offering rides and holding both Colorado and National historic-register listings.",
+  "issues": [
+   "first-party: rmwcaf.org (wing's own site; also /our-wings-history/)",
+   "variant: site text says TBM-3 only; DB TBM-3E not confirmed in text (consistent, not a mismatch)",
+   "status: airworthy ride aircraft based at Grand Junction; may be away at events",
+   "DB 'registered to CAF headquarters' and NRHP year 2017 not stated on site"
+  ],
+  "confidence": "high"
+ },
+ "8014": {
+  "url": "https://rmwcaf.org/warbird-rides/",
+  "serial": null,
+  "variant_site": "Piper J-3 Cub (1946), Continental A-65 i.e. J-3C-65",
+  "status": "on_display",
+  "f": "A 1946-built J-3 Cub nicknamed the 'Yellow Brick', acquired by the wing in 1996 and kept in its own volunteer-built hangar since 2000. It remains airworthy and is flown on paid rides as a stand-in for the wartime L-4 Grasshopper trainer.",
+  "issues": [
+   "first-party: rmwcaf.org (/warbird-rides/, /our-wings-history/)",
+   "serial: site gives no registration or c/n; N6125H / c/n 19286 unverified (FAA registry returned 403)",
+   "history: 1946 build is post-war, so DB 'Flown as an L-4 Grasshopper' is likely wrong; site only says the type was known as the Grasshopper/L-4",
+   "status: airworthy ride aircraft; may be away at events"
+  ],
+  "confidence": "medium"
+ }
+}

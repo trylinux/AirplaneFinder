@@ -1,0 +1,41 @@
+{
+  "museum_id": 3894,
+  "aircraft_patches": [
+    {
+      "id": 30873,
+      "expect": [
+        "DH-100",
+        "J-1157"
+      ],
+      "set": {
+        "variant": "Mk 6"
+      },
+      "why": "Vampire Mk 6 per the museum."
+    },
+    {
+      "id": 30876,
+      "expect": [
+        "DH-112",
+        "J-1584"
+      ],
+      "set": {
+        "variant": "Mk 1"
+      },
+      "why": "Venom Mk 1 per the museum."
+    },
+    {
+      "id": 30882,
+      "expect": [
+        "F-5",
+        "J-3057"
+      ],
+      "set": {
+        "model_name": "Tiger II"
+      },
+      "why": "F-5E is the Tiger II (Freedom Fighter is the F-5A/B)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

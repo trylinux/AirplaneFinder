@@ -1,0 +1,109 @@
+{
+ "11814": {
+  "url": "https://kosmo-museum.ru/exhibits/12",
+  "serial": "Вс 882/1 (museum accession no.)",
+  "variant_site": "Vostok descent module, attributed to Gagarin's Vostok (12 Apr 1961)",
+  "status": "on_display",
+  "f": "Vostok descent-module exhibit in the 'Morning of the Space Era' hall, which the museum labels as the capsule of Gagarin's first crewed flight. Its accession number is in the auxiliary (Вс) series, the series the museum also uses for its Mir walk-through mock-up.",
+  "issues": [
+   "mismatch vs DB: identity — museum ties its Vostok descent module to Gagarin's Vostok-1, not 3KA No.2 / Zvezdochka (Korabl-Sputnik 5)",
+   "secondary (waymarking.com listing) places Vostok 3KA-2, bought at Sotheby's 2011, at the Moscow Planetarium, not this museum",
+   "museum news (kosmo-museum.ru/news/spuskaemyy-apparat-korablya-vostok-pokinul-muzey-kosmonavtiki, 21 Jun 2021): the genuine Gagarin capsule, on loan for the 'ПЕРВЫЙ' exhibition, returned to RKK Energia's museum in Korolyov",
+   "replica not noted: Вс (auxiliary-fund) accession suggests the hall item may be a copy/mock-up; flown-vehicle claim in DB not supported",
+   "status uncertain: exposition page still lists the item but may be stale"
+  ],
+  "confidence": "low"
+ },
+ "11815": {
+  "url": "https://kosmo-museum.ru/exhibits/27",
+  "serial": "Гик 2401 (museum accession no.)",
+  "variant_site": "Soyuz-37 descent module",
+  "status": "on_display",
+  "f": "Descent module of Soyuz-37, which carried the Soviet-Vietnamese crew of Gorbatko and Pham Tuan to Salyut-6 in August 1980. It was later used by Popov and Ryumin to land in October 1980 at the end of their record 185-day mission.",
+  "issues": [
+   "DB aliases wrong family: Soyuz-37 was a 7K-T ship, not Soyuz TM/TMA"
+  ],
+  "confidence": "high"
+ },
+ "11816": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /exposition shows ~46 hall highlights only)",
+   "Soyuz TM-7 not found on museum site; DB aliases mix TM and TMA"
+  ],
+  "confidence": "low"
+ },
+ "11817": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /exposition shows ~46 hall highlights only)",
+   "Raduga only appears on site as a 1976 Soyuz-22 stamp experiment name, not this Mir return capsule"
+  ],
+  "confidence": "low"
+ },
+ "11818": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /exposition shows ~46 hall highlights only)",
+   "Bion only mentioned generically in an animals-in-space article; no Kosmos-1514 exhibit page"
+  ],
+  "confidence": "low"
+ },
+ "11819": {
+  "url": "https://kosmo-museum.ru/exhibits/11",
+  "serial": "Кп 411 (museum accession no.)",
+  "variant_site": "Ejectable animal container of the Second Korabl-Sputnik (Vostok 1K)",
+  "status": "on_display",
+  "f": "The genuine ejectable container that brought Belka, Strelka and other test animals back to Earth on 20 August 1960 after the Second Korabl-Sputnik flight. Dents and damage from the landing are still visible on its walls, and stuffed Belka and Strelka are displayed with it.",
+  "issues": [
+   "DB generic 'type used on Korabl-Sputnik flights' — site confirms this is the actual flown Korabl-Sputnik 2 container; variant could be set to Korabl-Sputnik 2 / 1K"
+  ],
+  "confidence": "high"
+ },
+ "11820": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; /exposition shows ~46 hall highlights only)",
+   "site mentions a 'lunar ship' mock-up only as a touring item at the 2017 PROКОСМОС exhibition in St Petersburg (static_pages/virtualnye-vystavki); not in permanent exposition list; Krechet lunar suit (exhibits/47) is shown"
+  ],
+  "confidence": "low"
+ },
+ "11821": {
+  "url": "https://kosmo-museum.ru/exhibits/36",
+  "serial": "Вс 2724 (museum accession no.)",
+  "variant_site": "Mir orbital complex base block (walk-through)",
+  "status": "on_display",
+  "f": "Walk-in example of the Mir base block, billed as the museum's most visited exhibit, where visitors can see crew sleeping and work stations, the galley table and the toilet. Shown in the 'Space home in orbit' hall next to a Mir special airlock module.",
+  "issues": [
+   "replica: collections/1 describes a full-scale mock-up of the Mir living compartment; Вс (auxiliary) accession number — consistent with DB 'mock-up'"
+  ],
+  "confidence": "high"
+ },
+ "11822": {
+  "url": "https://kosmo-museum.ru/exhibits/20",
+  "serial": "Кп 3700; Вр 1443/1, 1443/2 (museum accession nos.)",
+  "variant_site": "Soyuz spacecraft, full-size: orbital module + flown Soyuz TMA-4 descent module + instrument/propulsion module",
+  "status": "on_display",
+  "f": "Full-size Soyuz built from three sections: an orbital (habitation) module, an instrument-propulsion module and the real descent module of Soyuz TMA-4. Gennady Padalka launched and landed in that descent module in 2004.",
+  "issues": [
+   "mismatch vs DB: variant — not a pure mock-up; contains the genuine flown Soyuz TMA-4 descent module (record should note TMA-4 composite)"
+  ],
+  "confidence": "high"
+ }
+}

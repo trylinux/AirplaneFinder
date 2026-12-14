@@ -1,0 +1,30 @@
+{
+  "museum_id": 4200,
+  "aircraft_patches": [
+    {
+      "id": 28563,
+      "expect": [
+        "S.VII",
+        null
+      ],
+      "set": {
+        "tail_number": "S.1505"
+      },
+      "why": "Serial S.1505 per the museum placard."
+    },
+    {
+      "id": 28508,
+      "expect": [
+        "Ca.100",
+        null
+      ],
+      "set": {
+        "tail_number": "MM65156"
+      },
+      "why": "Serial MM65156 per the museum placard."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,74 @@
+{
+  "museum_id": 704,
+  "aircraft_patches": [
+    {
+      "id": 20216,
+      "expect": [
+        "D.Va",
+        "N482UT"
+      ],
+      "set": {
+        "tail_number": "N4882UT",
+        "aliases": [
+          "Albatros DVa",
+          "DVa",
+          "D Va",
+          "Blitz",
+          "5638/17",
+          "0034",
+          "Albatros D.Va",
+          "N482UT"
+        ]
+      },
+      "why": "Registration N4882UT per the museum's own page."
+    },
+    {
+      "id": 20238,
+      "expect": [
+        "S-4",
+        "N38863"
+      ],
+      "set": {
+        "tail_number": "N38663",
+        "aliases": [
+          "Thomas Morse S4C",
+          "S-4C",
+          "S4C",
+          "Tommy",
+          "38663",
+          "S4",
+          "Scout",
+          "Thomas-Morse S-4C Scout",
+          "N38863"
+        ]
+      },
+      "why": "Registration N38663 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20292,
+      "expect": [
+        "1002",
+        "N108ZZ"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.militaryaviationmuseum.org/aircraft/messerschmitt-bf-108-taifun/)."
+    },
+    {
+      "aircraft_id": 20308,
+      "expect": [
+        "SBD",
+        "36175"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.militaryaviationmuseum.org/aircraft/douglas-sbd-5-dauntless/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

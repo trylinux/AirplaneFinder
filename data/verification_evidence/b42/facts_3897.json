@@ -1,0 +1,16 @@
+{
+ "30887": {
+  "url": "https://runway34.ch/20jahre/",
+  "serial": "J-2314",
+  "variant_site": "Dassault Mirage IIIS",
+  "status": "on_display",
+  "f": "A former Swiss Air Force Mirage IIIS that had been parked at Geneva Airport and had to be removed; Runway 34 dismantled it, stripped and reassembled it, and mounted it on a concrete pylon where it shelters the outdoor smokers' bar beside the Zurich runway. It was formally inaugurated in summer 2013.",
+  "issues": [
+   "mismatch vs DB: variant (DB has no variant; venue states Mirage IIIS)",
+   "mismatch vs DB: serial (DB null; J-2314 read from photo on first-party page runway34.ch/20jahre, corroborated by airhistory.net search listings for J-2314 Mirage IIIS and its 'Opfikon - Runway 34' location page)",
+   "venue site has no complete aircraft list; aircraft confirmed on runway34.ch/willkommen and /20jahre (first-party, Runway 34 own site)",
+   "DB alias 'Shahak' (Israeli variant) is inappropriate for a Swiss IIIS"
+  ],
+  "confidence": "medium"
+ }
+}

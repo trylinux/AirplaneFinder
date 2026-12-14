@@ -1,0 +1,15 @@
+{
+ "25849": {
+  "url": "https://schistoricaviation.org/b-25c-mitchell",
+  "serial": "41-13285",
+  "variant_site": "North American B-25C Mitchell",
+  "status": "under_restoration",
+  "f": "Built at Inglewood and delivered to Columbia Army Air Base in 1942, this B-25C trained gunnery and low-level bombing crews; while flying from Greenville AAB as GF-2 (earlier nicknamed \"Skunkie\") it ditched in Lake Greenwood on 6 June 1944. Raised in 1983, it was cosmetically restored for the 1992 Doolittle Raiders reunion and later painted to resemble Doolittle's aircraft; the foundation is now inventorying and restoring it for eventual museum display.",
+  "issues": [
+   "mismatch vs DB: serial - museum publishes 41-13285, DB tail_number null and DB description wrongly says serial unpublished",
+   "DB location detail 'Hangar Y-1' not confirmed by museum pages (restoration page names no current location)",
+   "status from first-party /b-25c-restoration page (WebFetch; curl reset); /b-25c-mitchell read via curl"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "source_date": "2026-12-10",
+ "note": "Batch 32 presence confidence; rules in scripts/build_presence_backfill.py.",
+ "rows": [
+  {
+   "id": 7653,
+   "aircraft_id": 58,
+   "museum_id": 269,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.batterie-merville.com/le-musee/c-47-the-snafu-special/",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 7438,
+   "aircraft_id": 7434,
+   "museum_id": 223,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7439,
+   "aircraft_id": 7435,
+   "museum_id": 222,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7440,
+   "aircraft_id": 7436,
+   "museum_id": 221,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7451,
+   "aircraft_id": 7447,
+   "museum_id": 218,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.cityofbrenham.org/city_government/departments/parks_and_recreation/henderson_park.php",
+   "why": "b34: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 7452,
+   "aircraft_id": 7448,
+   "museum_id": 217,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://pbvvm.com/about/",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 7455,
+   "aircraft_id": 7451,
+   "museum_id": 215,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7459,
+   "aircraft_id": 7455,
+   "museum_id": 212,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7460,
+   "aircraft_id": 7456,
+   "museum_id": 211,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7461,
+   "aircraft_id": 7457,
+   "museum_id": 210,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://alpost521.com/",
+   "why": "b34: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 7505,
+   "aircraft_id": 7501,
+   "museum_id": 234,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7570,
+   "aircraft_id": 7566,
+   "museum_id": 232,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://woolaroc.org/family-fun/hidden-gems-at-woolaroc-5-unexpected-things-to-discover-on-your-visit/",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 7622,
+   "aircraft_id": 7618,
+   "museum_id": 246,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7627,
+   "aircraft_id": 7623,
+   "museum_id": 251,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://www.pcvm.org/s-projects-basic",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 7646,
+   "aircraft_id": 7642,
+   "museum_id": 265,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7647,
+   "aircraft_id": 7643,
+   "museum_id": 266,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7657,
+   "aircraft_id": 7645,
+   "museum_id": 276,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://ameliaearharthangarmuseum.org/muriel/",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 7670,
+   "aircraft_id": 7658,
+   "museum_id": 277,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.b29doc.com/docs-story/",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 7758,
+   "aircraft_id": 7746,
+   "museum_id": 288,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7796,
+   "aircraft_id": 7784,
+   "museum_id": 281,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.kansashistory.gov/kansapedia/longren-s-biplane/10107",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 7920,
+   "aircraft_id": 7908,
+   "museum_id": 283,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "http://www.pioneer-krier.com/vewebsite5/exhibit1/e10005a.htm",
+   "why": "b34: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 7936,
+   "aircraft_id": 7924,
+   "museum_id": 290,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://wakeeney.org/what-to-see-explore/veteran-memorials/",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 7937,
+   "aircraft_id": 7925,
+   "museum_id": 291,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7938,
+   "aircraft_id": 7926,
+   "museum_id": 292,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 7940,
+   "aircraft_id": 7928,
+   "museum_id": 294,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://www.emporiaks.gov/Facilities/Facility/Details/All-Veterans-Memorial-3",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 7948,
+   "aircraft_id": 7936,
+   "museum_id": 301,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8001,
+   "aircraft_id": 7989,
+   "museum_id": 300,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8002,
+   "aircraft_id": 7990,
+   "museum_id": 302,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8027,
+   "aircraft_id": 8015,
+   "museum_id": 318,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://costillacounty.colorado.gov/parks-and-recreation/veterans-park",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 8028,
+   "aircraft_id": 8016,
+   "museum_id": 320,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8033,
+   "aircraft_id": 8021,
+   "museum_id": 324,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8035,
+   "aircraft_id": 8023,
+   "museum_id": 325,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8140,
+   "aircraft_id": 8128,
+   "museum_id": 323,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://www.sprhc.org/spanish-peaks-veterans-community-living-center",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 8160,
+   "aircraft_id": 8148,
+   "museum_id": 319,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8253,
+   "aircraft_id": 8241,
+   "museum_id": 328,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.nvvmf.org/huey-68-15532-history",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 8335,
+   "aircraft_id": 8323,
+   "museum_id": 367,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8403,
+   "aircraft_id": 8391,
+   "museum_id": 375,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://www.florissantmo.com/Facilities/Facility/Details/Florissant-Valley-Park-2",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 8404,
+   "aircraft_id": 8392,
+   "museum_id": 363,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8423,
+   "aircraft_id": 8411,
+   "museum_id": 364,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8424,
+   "aircraft_id": 8412,
+   "museum_id": 356,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://www.slsc.org/planetarium-grounds/",
+   "why": "b34: Museum's own page names this airframe."
+  },
+  {
+   "id": 8428,
+   "aircraft_id": 8416,
+   "museum_id": 383,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": null,
+   "verified_url": "https://theroasterie.com/pages/about-betty",
+   "why": "b34: Matched on a stored copy of the museum's page (undated)."
+  },
+  {
+   "id": 8435,
+   "aircraft_id": 8423,
+   "museum_id": 376,
+   "expect": "unverified",
+   "presence_confidence": "reported",
+   "verified_at": "2026-12-10",
+   "verified_url": null,
+   "why": "b34: Museum site unreadable or has no list; rests on secondary sources."
+  },
+  {
+   "id": 8472,
+   "aircraft_id": 8460,
+   "museum_id": 391,
+   "expect": "unverified",
+   "presence_confidence": "listed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://n8640e.wixsite.com/grimesflyinglab",
+   "why": "b34: Museum's page lists the type; airframe not identified."
+  },
+  {
+   "id": 8537,
+   "aircraft_id": 8525,
+   "museum_id": 388,
+   "expect": "unverified",
+   "presence_confidence": "confirmed",
+   "verified_at": "2026-12-10",
+   "verified_url": "https://greatscience.com/explore/exhibits/nasa-glenn-visitor-center",
+   "why": "b34: Museum's own page names this airframe."
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "28047": {
+  "url": "https://www.muzeum-kunovice.cz/aero-ae-45/",
+  "serial": "OK-FHA (c/n 51163)",
+  "variant_site": "Aero Ae-45",
+  "status": "on_display",
+  "f": "Parts were made at Aero Vysočany in 1951 but the aircraft was only completed at Kunovice and registered as OK-FHA in 1956, flying as an air taxi with the Ostrava regional aero club before moving to the Slovácký aeroklub, where it last flew in 1978. It was also fitted for glider towing, joined the museum in 1980 and was repainted blue in 2008.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; museum gives OK-FHA, c/n 51163)"
+  ],
+  "confidence": "high"
+ },
+ "28048": {
+  "url": "https://www.muzeum-kunovice.cz/aero-l-29-a-delfin-akrobat-ok-sza/",
+  "serial": "OK-SZA (c/n 390517; military 0517; factory OK-05)",
+  "variant_site": "Aero L-29A Delfín Akrobat",
+  "status": "on_display",
+  "f": "One of only two single-seat aerobatic L-29A conversions, this one rebuilt from a prototype and first flown on 19 November 1967. It served the Czechoslovak army as 0517, then flew as civil OK-SZA with the East Bohemian aero club, and is displayed in its 1969 Paris air show scheme. It became the museum's first official exhibit, shown from 1974; the museum calls it the only surviving example.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-SZA, c/n 390517)"
+  ],
+  "confidence": "high"
+ },
+ "28049": {
+  "url": "https://www.muzeum-kunovice.cz/aero-l-29-r-oko/",
+  "serial": "2613 (military evidence number per museum narrative)",
+  "variant_site": "Aero L-29R \"Oko\"",
+  "status": "on_display",
+  "f": "A photo-reconnaissance/light-attack L-29R built at Vodochody in 1967, flown by the 45th artillery reconnaissance regiment at Plzeň-Líně and then for two decades by the 3rd tactical reconnaissance squadron at Pardubice. Retired at Hradec Králové in 1990, it was towed by road to Kunovice behind an Avia A30 truck in 1991.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; museum narrative gives ev. no. 2613)",
+   "museum page data block lists hull 3157 / c/n 013157, identical to the Il-14T page — almost certainly a copy-paste error on the site; use 2613 and leave c/n blank"
+  ],
+  "confidence": "medium"
+ },
+ "28050": {
+  "url": "https://www.muzeum-kunovice.cz/aero-l-39-za-albatros/",
+  "serial": "2347 (c/n 232347)",
+  "variant_site": "Aero L-39ZA Albatros",
+  "status": "on_display",
+  "f": "First flown in August 1982, this L-39ZA served with the 30th fighter-bomber regiment at Hradec Králové and then spent years with the 8th fighter regiment at Brno, later passing into the Czech Air Force. It came to Kunovice on long-term loan from the VHU Kbely museum in September 2018, and the museum built a covered display for it.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 2347, c/n 232347)",
+   "on long-term loan from VHU Praha (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "28051": {
+  "url": "https://www.muzeum-kunovice.cz/avia-av-il-14-fg/",
+  "serial": "1103 (c/n 601103)",
+  "variant_site": "Avia Av/Il-14FG",
+  "status": "on_display",
+  "f": "Only the third Il-14 built under licence by Avia, first flown in May 1957 as a passenger transport, it was converted at Aero Vodochody in 1967–68 into a photogrammetric aircraft with a glazed nose and an onboard darkroom. It served the army photo-survey group at Hradec Králové until 1986 and flew into Kunovice on 21 November 1986.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "28052": {
+  "url": "https://www.muzeum-kunovice.cz/avia-av-il-14-t/",
+  "serial": "3157 (c/n 013157 per museum)",
+  "variant_site": "Avia Av/Il-14T",
+  "status": "on_display",
+  "f": "This Il-14T served the 1st transport-airborne regiment at Mošnov and Hradec Králové, fitted with underfuselage racks for dropping paratroop equipment. It landed at Kunovice on 27 December 1985 on one of the last Il-14 flights in Czechoslovakia, and museum volunteers later installed a salon interior from the general staff's own Il-14T; it long served as the club room.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; hull 3157, c/n given as 013157)"
+  ],
+  "confidence": "high"
+ },
+ "28053": {
+  "url": "https://www.muzeum-kunovice.cz/jakovlev-jak-40/",
+  "serial": "OK-BYK / 0260 (c/n 9940260)",
+  "variant_site": "Jakovlev Jak-40",
+  "status": "on_display",
+  "f": "Completed in Saratov in December 1979, it flew Czechoslovak state officials as OK-BYK for the Federal Interior Ministry, then from 1999 with the Czech Air Force at Kbely as 0260 until the type was retired in 2020. Owned by the Technical Museum in Brno, it made its final flight to Kunovice on 15 October 2020 and is on loan there.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 0260 / OK-BYK, c/n 9940260)",
+   "on loan from Technické muzeum v Brně (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "28054": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-13-j-blanik-jawa/",
+  "serial": "OK-9821 (c/n 170106)",
+  "variant_site": "Let L-13J Blaník \"Jawa\"",
+  "status": "on_display",
+  "f": "The first prototype of the Jawa-engined self-launching Blaník, built in 1959 and converted in 1968. After the project was dropped it flew with the Slovácký aeroklub Kunovice, where many local pilots trained on it, then went to the Chotěboř club in 1982, which flew it under power until 1992. The museum brought it back from Chotěboř in April 2019 as a static exhibit.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-9821, c/n 170106)"
+  ],
+  "confidence": "high"
+ },
+ "28055": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-200-d-morava/",
+  "serial": "OK-RFS (c/n 171116)",
+  "variant_site": "Let L-200D Morava",
+  "status": "on_display",
+  "f": "Built at Kunovice in 1962 and delivered to ČSA, this Morava moved to Slov-Air Bratislava in 1969, where it carried passengers and served as an air ambulance able to take two stretchers. Retired in 1976, it was trucked to Kunovice in 1977 and first shown publicly at the 1981 air day.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-RFS, c/n 171116)"
+  ],
+  "confidence": "high"
+ },
+ "28056": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-410-a-turbolet-ok-adp/",
+  "serial": "OK-ADP (c/n 7101001)",
+  "variant_site": "Let L-410A Turbolet",
+  "status": "on_display",
+  "f": "First flown in November 1971, it flew for Slov-Air (1972–76) and ČSA (1976–82) before the Slovácký aeroklub Kunovice used it for passenger, ambulance, sightseeing and parachute flights. It was handed to the museum in 1993 at the end of its service life, stripped of engines, propellers and instruments.",
+  "issues": [
+   "DB construction_number empty; museum gives c/n 7101001"
+  ],
+  "confidence": "high"
+ },
+ "28057": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-410-m-turbolet/",
+  "serial": "OK-022 (c/n 750401)",
+  "variant_site": "Let L-410M Turbolet (prototype of M version)",
+  "status": "on_display",
+  "f": "One of the L-410M prototypes, it spent its whole career with the VZLÚ research institute at Prague-Letňany testing the first Czechoslovak autopilot. It was flown to Kunovice in 1982 and stripped of most test equipment.",
+  "issues": [
+   "DB construction_number empty; museum gives c/n 750401",
+   "museum describes it as a prototype of the M version"
+  ],
+  "confidence": "high"
+ },
+ "28058": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-410-uvp-mana/",
+  "serial": "0731 (c/n 810731)",
+  "variant_site": "Let L-410UVP \"Máňa\"",
+  "status": "on_display",
+  "f": "The 332nd L-410 built, first flown in December 1981 and delivered to the 3rd transport regiment at Kbely, later used in salon configuration to fly arms-control inspectors. From 2002 it trained military transport pilots at Pardubice, retired in 2020, and owner LOM Praha loaned it to the museum, where it went on display in June 2024.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 0731, c/n 810731)",
+   "on loan from LOM Praha (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "28059": {
+  "url": "https://www.muzeum-kunovice.cz/prvni-prototyp-l-410-let-xl-410-turbolet-001-matylda/",
+  "serial": "OK-060 (c/n 001; later OK-YKE)",
+  "variant_site": "Let XL-410 Turbolet 001 \"Matylda\" (first prototype)",
+  "status": "on_display",
+  "f": "The very first L-410, flown on 16 April 1969 by Vladimír Vlk and František Svinka, which soon received the civil registration OK-YKE for demonstrations abroad. Laid up incomplete in 1978, it spent years in a factory kindergarten playground before being dismantled and moved into the museum in 1991.",
+  "issues": [
+   "mismatch vs DB: aircraft_name — DB 28059 has 'Zuzka' but airframe 001 is 'Matylda' (names swapped with 28060)",
+   "mismatch vs DB: serial — museum's data block gives OK-060; OK-YKE was the later registration. DB tail OK-YKE is defensible but c/n 001 missing"
+  ],
+  "confidence": "high"
+ },
+ "28060": {
+  "url": "https://www.muzeum-kunovice.cz/let-xl-410-turbolet-zuzka/",
+  "serial": "OK-ZKA (c/n 004)",
+  "variant_site": "Let XL-410 Turbolet 004 \"Zuzka\" (prototype)",
+  "status": "on_display",
+  "f": "First flown on 13 April 1970, this prototype was painted in yellow-red-white demonstrator colours and toured West Germany and Sweden within days in an attempt to break into Western markets. It then served Let as a factory test and chase aircraft, logging about 1,118 hours, and joined the museum in 1979 as one of its first exhibits.",
+  "issues": [
+   "mismatch vs DB: aircraft_name — DB 28060 has 'Matylda' but airframe 004 is 'Zuzka' (names swapped with 28059)",
+   "mismatch vs DB: serial (DB has none; OK-ZKA, c/n 004)"
+  ],
+  "confidence": "high"
+ },
+ "28061": {
+  "url": "https://www.muzeum-kunovice.cz/let-l-610-m-x05/",
+  "serial": "OK-134 (c/n X05; military 0005; shown as OK-VZC 1992)",
+  "variant_site": "Let XL-610M X05 (fifth prototype)",
+  "status": "on_display",
+  "f": "The fifth L-610M prototype and third to fly, first flown on 8 March 1990 as OK-134. It was shown at Moscow in 1992 as OK-VZC, underwent Czech Air Force trials as 0005 from 1994 to 1998, and after the army declined the type it returned to the factory; on loan from the manufacturer, it has been displayed since 2006.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail 'X05' is the construction number; registration was OK-134 (military 0005)",
+   "on loan from Aircraft Industries (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "28062": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no L-610 fuselage appears in the museum's exposition or depository lists; record is sourced only from OpenStreetMap",
+   "possible duplicate: may be a part/mock-up rather than a distinct catalogue airframe"
+  ],
+  "confidence": "low"
+ },
+ "28063": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no L-610 fuselage appears in the museum's exposition or depository lists; record is sourced only from OpenStreetMap",
+   "possible duplicate: may be a part/mock-up rather than a distinct catalogue airframe"
+  ],
+  "confidence": "low"
+ },
+ "28064": {
+  "url": "https://www.muzeum-kunovice.cz/let-z-37-cmelak/",
+  "serial": "DM-SNK / DDR-SNK (c/n 06-15)",
+  "variant_site": "Let Z-37 Čmelák",
+  "status": "on_display",
+  "f": "Built and first flown at Kunovice in September 1968 and delivered to East Germany's Interflug/Agroflug as DM-SNK (later DDR-SNK), it retired in 1984 with a record 7,280 flying hours. Flown to Kunovice that year, it was removed in 2011 because of its condition and fully restored to its late-1960s appearance in 2021–22.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; DDR-SNK, c/n 06-15)",
+   "manufacturer: museum credits Let Kunovice (DB has Zlín)"
+  ],
+  "confidence": "high"
+ },
+ "28065": {
+  "url": "https://www.muzeum-kunovice.cz/zlin-z-37tm-turbo-military/",
+  "serial": "OK-078 (c/n 006)",
+  "variant_site": "Zlin Z-37TM Turbo Military",
+  "status": "on_display",
+  "f": "The prototype military version of the turboprop Z-37T, converted in 1985 from production airframe 006 with a strengthened structure for drop tanks, bombs and rocket pods and tested for those roles. Museum members found it in poor shape in Hungary in 2016 as civil Z-137T OK-PJD, bought it within a week and restored it to its original military-trials form in 2017.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-078, c/n 006; later OK-PJD)"
+  ],
+  "confidence": "high"
+ },
+ "28066": {
+  "url": "https://www.muzeum-kunovice.cz/zlin-z-126-trener/",
+  "serial": "OK-IFG (c/n 746)",
+  "variant_site": "Zlin Z-126 / C-105 Trenér II",
+  "status": "on_display",
+  "f": "First flown on 26 July 1954, OK-IFG was used from 1955 at Olomouc for formation-aerobatics training, including by a women's team. Withdrawn in the mid-1980s, it was returned to flight by the Slovácký aeroklub Kunovice in 1989 and donated to the museum after its life expired.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-IFG, c/n 746)",
+   "museum also holds a second Z-126 (OK-IFD) in the depository — see missing list"
+  ],
+  "confidence": "high"
+ },
+ "28067": {
+  "url": "https://www.muzeum-kunovice.cz/mikojan-gurjevic-mig-15-bis-sb/",
+  "serial": "3005 (c/n 713005)",
+  "variant_site": "Mikojan-Gurevič MiG-15bis SB",
+  "status": "on_display",
+  "f": "Built by Aero Vodochody in 1957 as a MiG-15bis fighter, it served the 26th fighter regiment until 1967, was converted to the SB fighter-bomber standard in 1968 and flew with the 30th fighter-bomber regiment at Hradec Králové until 1983. It reached the museum by road in summer 1984.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 3005, c/n 713005)"
+  ],
+  "confidence": "high"
+ },
+ "28068": {
+  "url": "https://www.muzeum-kunovice.cz/mikojan-gurjevic-mig-19-pm/",
+  "serial": "1040 (c/n 651040)",
+  "variant_site": "Mikojan-Gurevič MiG-19PM",
+  "status": "on_display",
+  "f": "Built in September 1960 and accepted by the Czechoslovak air force in 1961, it rotated through regiments at Plzeň, České Budějovice and Pardubice and was at Kbely awaiting overhaul during the August 1968 invasion. Retired in 1972, it served as a training aid at the Brno military academy until 1990, then came to Kunovice by road.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 1040, c/n 651040)"
+  ],
+  "confidence": "high"
+ },
+ "28069": {
+  "url": "https://www.muzeum-kunovice.cz/mikojan-gurjevic-mig-21-f-13/",
+  "serial": "0514 (c/n 660514)",
+  "variant_site": "Mikojan-Gurevič MiG-21F-13",
+  "status": "on_display",
+  "f": "Delivered from Aero Vodochody in October 1966 to the 4th fighter regiment at Pardubice, it moved to the 5th regiment at Plzeň-Líně in 1970, wearing that unit's badge for a time. On its retirement day, 5 October 1983, it was flown into Kunovice with an aerobatic display on arrival.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 0514, c/n 660514)"
+  ],
+  "confidence": "high"
+ },
+ "28070": {
+  "url": "https://www.muzeum-kunovice.cz/mikojan-gurevic-mig-21-mf-sedivka/",
+  "serial": "5612 (c/n 96005612)",
+  "variant_site": "Mikojan-Gurevič MiG-21MF (MF-75) \"Šedivka\"",
+  "status": "on_display",
+  "f": "Built at Gorky in 1975 and among the last MiG-21MFs delivered to Czechoslovakia, it joined the 1st fighter regiment at České Budějovice on air-defence alert duty, took part in the 1985 D1 motorway landing exercise, and flew from Mošnov until retirement in 1992. Its final flight was in November 1993.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 5612, c/n 96005612)"
+  ],
+  "confidence": "high"
+ },
+ "28071": {
+  "url": "https://www.muzeum-kunovice.cz/mikojan-gurevic-mig-23-mf/",
+  "serial": "7184 (c/n 0390217184)",
+  "variant_site": "Mikojan-Gurevič MiG-23MF",
+  "status": "on_display",
+  "f": "Delivered in December 1979 to the 1st fighter regiment, it later served at Žatec with the 11th regiment, survived a hard landing in 1986, and made its last flight in June 1994 after about 927 hours. Sold to LOM Praha in 1996 and displayed at its Malešice site, it was loaned to Kunovice in September 2021.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 7184, c/n 0390217184)",
+   "on loan from LOM Praha (not noted in DB)"
+  ],
+  "confidence": "high"
+ },
+ "28072": {
+  "url": "https://www.muzeum-kunovice.cz/mil-mi-4-a/",
+  "serial": "1874",
+  "variant_site": "Mil Mi-4A",
+  "status": "on_display",
+  "f": "In service from 1959, this Mi-4A moved through many Czechoslovak army units before its last flight at Brno in June 1977 after 2,530 hours. It then served as an instructional airframe at the Brno military academy and was trucked to Kunovice in 1991.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 1874)"
+  ],
+  "confidence": "high"
+ },
+ "28073": {
+  "url": "https://www.muzeum-kunovice.cz/suchoj-su-7-bm/",
+  "serial": "5530",
+  "variant_site": "Suchoj Su-7BM \"jaderný bombardér\"",
+  "status": "on_display",
+  "f": "Entering service in June 1965 with the 28th fighter-bomber regiment at Čáslav and later serving at Náměšť nad Oslavou, it was withdrawn in 1988 and flown to Kunovice from Přerov on 23 March 1989.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 5530)"
+  ],
+  "confidence": "high"
+ },
+ "28074": {
+  "url": "https://www.muzeum-kunovice.cz/suchoj-su-7-u/",
+  "serial": "0510",
+  "variant_site": "Suchoj Su-7U",
+  "status": "on_display",
+  "f": "Built in October 1966, this two-seat trainer served at Čáslav and then Náměšť nad Oslavou, where it logged a record 2,002 hours — the most of the seven Su-7Us in Czechoslovak service. Withdrawn in 1986 and stored at Přerov, it was moved to the museum by road in June 1990.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; 0510)"
+  ],
+  "confidence": "high"
+ },
+ "28075": {
+  "url": "https://www.muzeum-kunovice.cz/tupolev-tu-154m-nagansky-expres/",
+  "serial": "OK-BYZ / 1016 (c/n 96A1016)",
+  "variant_site": "Tupolev Tu-154M \"Naganský expres\"",
+  "status": "on_display",
+  "f": "Built in salon configuration at Samara in 1996, it flew Czech state officials as OK-BYZ and from 1999 as Air Force 1016 at Kbely until retirement in 2007. The museum bought it for a nominal sum, moved it by road from Kbely in September 2016 after a crowdfunding campaign, reassembled it and opened it to visitors in August 2018.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; OK-BYZ, c/n 96A1016)"
+  ],
+  "confidence": "high"
+ },
+ "28076": {
+  "url": "https://www.muzeum-kunovice.cz/sojka-iii-tvm/",
+  "serial": "X03 (c/n X 03)",
+  "variant_site": "VTÚL a PVO Sojka III / TVM",
+  "status": "on_display",
+  "f": "A Czech army reconnaissance drone flown by the unmanned reconnaissance unit at Pardubice and later Prostějov in exercises and demonstrations. Airframe X 03 was handed to the museum by the military aviation research institute at Kbely on 9 May 2019.",
+  "issues": [
+   "mismatch vs DB: serial (DB has none; X03)"
+  ],
+  "confidence": "high"
+ },
+ "28077": {
+  "url": "https://www.muzeum-kunovice.cz/letov-kt-04-vlecny-terc/",
+  "serial": "10-05 (c/n 9811005)",
+  "variant_site": "Letov KT-04 \"vlečný terč\"",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial (DB has none; ev. no. 10-05, c/n 9811005)"
+  ],
+  "confidence": "high"
+ },
+ "28078": {
+  "url": "https://www.muzeum-kunovice.cz/cessna-402-b-utiliner/",
+  "serial": "OK-GEO (c/n 402B-0921)",
+  "variant_site": "Cessna 402B Utiliner",
+  "status": "on_display",
+  "f": "Certified in the US in 1975, it flew night freight between Frankfurt and the English Midlands for Nightexpress, then was bought by Geodis Brno in 2002 and converted in Germany for aerial survey. It mapped much of Europe until its last survey flight in 2015 and was acquired by the museum from Primis in 2024.",
+  "issues": [
+   "mismatch vs DB: serial (DB says no registration published; museum gives OK-GEO, c/n 402B-0921)"
+  ],
+  "confidence": "high"
+ },
+ "28079": {
+  "url": "https://www.muzeum-kunovice.cz/neviditelny-letoun-stealth/",
+  "serial": null,
+  "variant_site": "ZX-1 Neviditelný letoun \"STEALTH\"",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "replica not noted: the museum page is an April Fools' joke (all data 'top secret', 'discovered' and moved in on 1 April 2018, credited to the website author) — the 'invisible aircraft' is a gag exhibit, not a real demonstrator airframe; DB description treats it as a genuine stealth demonstrator",
+   "recommend flagging as novelty/non-airframe or removing"
+  ],
+  "confidence": "medium"
+ },
+ "38501": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Mi-24 appears on the exposition, depository or news pages (site search and news pages 1–4 checked); DB claim of a VHU loan/assembly in Nov 2026 could not be confirmed on the museum's own site"
+  ],
+  "confidence": "low"
+ },
+ "38502": {
+  "url": "https://www.muzeum-kunovice.cz/novy-exponat-prezidentsky-vrtulnik/",
+  "serial": "0835",
+  "variant_site": "Mil Mi-8PS-11",
+  "status": "in_storage",
+  "f": "A late-1980s Soviet-built VIP Mi-8PS-11 that flew top state and military officials with the government squadron at Kbely, wearing national-colour livery and with larger square cabin windows. Retired by the army and loaned long-term by VHU Praha, it was moved to Kunovice by road and is stored by Aircraft Industries until it joins the exhibition next season.",
+  "issues": [
+   "mismatch vs DB: status — museum news (11 Aug 2026) says it is temporarily stored at Aircraft Industries and will be displayed next season; DB says on_display",
+   "c/n 10835 not given by museum (unverified)",
+   "no dedicated exposition page yet"
+  ],
+  "confidence": "high"
+ }
+}

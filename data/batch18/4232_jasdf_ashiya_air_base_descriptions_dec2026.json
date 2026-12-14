@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for JASDF Ashiya Air Base (museum id 4232), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 4232,
+  "source_slug": "museum-4232",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 28907,
+      "expect": [
+        "T-1",
+        "25-5845"
+      ],
+      "url": "https://www.mod.go.jp/asdf/ashiya/webkengaku/indexdai1kai.html",
+      "description": "A T-1 vertical fin is the first exhibit visitors meet on entering the base's aviation reference hall (航空参考館)."
+    },
+    {
+      "id": 28908,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "url": "https://www.mod.go.jp/asdf/ashiya/webkengaku/indexdai1kai.html",
+      "description": "A large model of the Ki-43 Hayabusa built by a former Army boy-aviator from Yamaguchi as a wartime memorial; it was first shown at the Chiran Peace Museum, then moved to Ashiya, restored and partly modified. It stands in the aviation reference hall."
+    }
+  ]
+}

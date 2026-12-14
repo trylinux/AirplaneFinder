@@ -1,0 +1,65 @@
+{
+  "museum_id": 1293,
+  "aircraft_patches": [
+    {
+      "id": 13253,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "FAU 201",
+        "aliases": [
+          "T33A",
+          "T33",
+          "CT-133",
+          "Shooting Star",
+          "Shooting-Star",
+          "ShootingStar",
+          "Silver Star",
+          "SilverStar",
+          "T-Bird",
+          "201"
+        ]
+      },
+      "why": "Álabes 2018 cover caption: 'Lockheed T-33 \"T-Bird\" FAU 201 en la puerta de nuestra Escuela'."
+    },
+    {
+      "id": 13251,
+      "expect": [
+        "Wessex",
+        "FAU 080"
+      ],
+      "set": {
+        "aliases": [
+          "Wessex HC2",
+          "WA616",
+          "080",
+          "Wessex",
+          "XV721"
+        ]
+      },
+      "why": "Álabes 2016: Wessex FAU 080 is ex-RAF XV721."
+    },
+    {
+      "id": 13252,
+      "expect": [
+        "Wessex",
+        "FAU 078"
+      ],
+      "set": {
+        "tail_number": "FAU 079",
+        "aliases": [
+          "Wessex HC2",
+          "Wessex",
+          "079",
+          "XT676"
+        ]
+      },
+      "why": "Álabes 2012, 2016 and 2018 name the school's two Wessex as FAU 080 and FAU 079 (ex-XT676), the latter a teaching airframe behind the hangar; FAU 078 (ex-XT668) is never placed at the school, and WA536 was its c/n."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

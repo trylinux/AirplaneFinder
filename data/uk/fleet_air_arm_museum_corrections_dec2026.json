@@ -1,0 +1,64 @@
+{
+  "museum_id": 1807,
+  "aircraft_patches": [
+    {
+      "id": 14916,
+      "expect": [
+        "AD",
+        "WT983"
+      ],
+      "set": {
+        "tail_number": "WT121",
+        "aliases": [
+          "Skyraider AEW1",
+          "WT121",
+          "AD-4W",
+          "AD4W",
+          "Skyraider",
+          "Sky Raider",
+          "WT983",
+          "124121",
+          "CU415"
+        ]
+      },
+      "why": "Museum lists the Skyraider as WT121/CU415 (ex-USN 124121); Warbird Registry agrees."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14877,
+      "expect": [
+        "MXY-7",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.royalnavymuseums.org.uk/events/cobham-hall-experience)."
+    },
+    {
+      "aircraft_id": 14881,
+      "expect": [
+        "Barracuda",
+        "DP872"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.royalnavymuseums.org.uk/visit-us/fleet-air-arm-museum/barracuda-live-big-rebui)."
+    },
+    {
+      "aircraft_id": 14903,
+      "expect": [
+        "HP.115",
+        "XP841"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.royalnavymuseums.org.uk/events/cobham-hall-experience)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

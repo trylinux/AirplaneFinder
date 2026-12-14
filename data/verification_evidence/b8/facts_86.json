@@ -1,0 +1,467 @@
+{
+ "759": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/oh-23c/",
+  "serial": "56-2259 (tail O-02259, c/n 861)",
+  "variant_site": "Hiller OH-23C Raven (ex UH-12C)",
+  "status": "on_display",
+  "f": "Built in 1956 as a UH-12C and redesignated OH-23C in 1962, this Raven previously stood at the California Army National Guard's Camp San Luis Obispo. It moved to the museum in December 2024 and is listed as awaiting restoration.",
+  "issues": [
+   "serial: museum gives Army s/n 56-2259 and c/n 861; DB tail O-02259 matches tail marking",
+   "status: listed as static display but text says pending restoration"
+  ],
+  "confidence": "high"
+ },
+ "760": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/oh-13g/",
+  "serial": "52-7861 (N33507)",
+  "variant_site": "Bell H-13G / OH-13G Sioux",
+  "status": "under_restoration",
+  "f": "A 1952 H-13G Sioux, redesignated OH-13G in 1962, carrying civil registration N33507. It belongs to the Gooney Bird Group and is shown at the museum while being restored.",
+  "issues": [
+   "status mismatch: museum says currently under restoration (DB on_display)",
+   "serial: museum gives s/n 52-7861; DB has only N33507",
+   "owner is Gooney Bird Group (loan), not museum",
+   "site note about former 65-26997 markings appears copy-pasted from the UH-1D page"
+  ],
+  "confidence": "high"
+ },
+ "761": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/uh-1d/",
+  "serial": "65-10054",
+  "variant_site": "Bell UH-1D Iroquois",
+  "status": "under_restoration",
+  "f": "This 1965 UH-1D arrived wearing the paint it carried as a prop in the film 'We Were Soldiers', and had earlier been marked with the wrong serial 65-26997. In 2019 it was returned to its Vietnam-era unit colours and is currently listed as under restoration.",
+  "issues": [
+   "status mismatch: museum says currently under restoration (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "762": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/uh-34d/",
+  "serial": "BuNo 148762 (as displayed; composite incl. 143937 and 150219)",
+  "variant_site": "Sikorsky HUS-1 / UH-34D Seahorse",
+  "status": "on_display",
+  "f": "A composite helicopter built up from several H-34 airframes, acquired in 2016 and finished in January 2018. It is displayed as BuNo 148762, YK-17 of HMM-364 'Purple Foxes', honouring that squadron's first H-34 lost in Vietnam; the airframe as received was BuNo 150219 (HMM-163).",
+  "issues": [
+   "serial: displayed identity 148762 matches DB, but museum states it is a composite; as-received BuNo 150219, as-built component BuNo 143937",
+   "DB model_name 'Seabat' -- USMC UH-34D is Seahorse (Seabat is the Navy ASW name)"
+  ],
+  "confidence": "high"
+ },
+ "763": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/uh-19d/",
+  "serial": "55-4943 (composite)",
+  "variant_site": "Sikorsky H-19D (UH-19D) Chickasaw",
+  "status": "on_display",
+  "f": "This H-19D, acquired in autumn 2016 from Fox Field in Lancaster, CA, is a rebuild combining the cabin of 55-4943 with the tail boom of 53-4441 and the engine section of 54-1421. It previously served with the US Army and US Forest Service and was earlier displayed by the Museum of Flight.",
+  "issues": [
+   "composite airframe (55-4943 + 53-4441 + 54-1421) not noted in DB",
+   "year: museum says 1955, DB year_built 1956"
+  ],
+  "confidence": "high"
+ },
+ "764": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/us-2d/",
+  "serial": null,
+  "variant_site": "Grumman US-2D (S2F) Tracker \"Stoof\"",
+  "status": "on_display",
+  "f": "A Tracker converted to the US-2D utility/transport configuration. The museum page gives no serial.",
+  "issues": [
+   "serial not given by museum; secondary source (airhistory.net) shows an S-2A(AT) Tracker at Estrella (listed as 136404, reportedly really 136567, ex-CDF N411DF, donated 2009) -- unclear whether it is this airframe; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "765": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/ta-4j/",
+  "serial": "BuNo 158512",
+  "variant_site": "Douglas TA-4J Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "766": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-37b/",
+  "serial": "58-2322 (site writes 58-002322; tail EN 322)",
+  "variant_site": "Cessna T-37B Tweet",
+  "status": "on_display",
+  "f": "This T-37B was first restored in late USAF markings and later repainted in a Vietnam-era scheme.",
+  "issues": [
+   "serial: museum s/n 58-002322 (= 58-2322); DB holds only buzz/tail code 'EN 322'",
+   "year: site says 1965 though a 58- serial implies FY1958"
+  ],
+  "confidence": "high"
+ },
+ "767": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-34b-2/",
+  "serial": "BuNo 140805 (c/n BG-139, N34NL)",
+  "variant_site": "Beech T-34B Mentor (D45)",
+  "status": "on_display",
+  "f": "Formerly flown by the NAS Lemoore flying club under civil registration N34NL, this Mentor was badly damaged in a fuel-exhaustion forced landing near Hearst Castle. The museum's restoration crew rebuilt it for static display; it is on loan from the National Naval Aviation Museum.",
+  "issues": [
+   "serial: museum gives BuNo 140805 and c/n BG-139; DB has only N34NL"
+  ],
+  "confidence": "high"
+ },
+ "768": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-34b-d45/",
+  "serial": "BuNo 140901 (N45TB); site also lists c/n BG-139",
+  "variant_site": "Beech T-34B Mentor (D45)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial: museum lists 'BG-139 140901' -- BG-139 is also given for N34NL/140805 (id 767); BG-139 fits 140805, so the c/n on this page is likely a site copy error",
+   "privately owned (Gooney Bird Corp), on display"
+  ],
+  "confidence": "medium"
+ },
+ "769": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-33a/",
+  "serial": "53-5850 (Lockheed c/n 580-9291)",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Delivered to the museum on 17 May 2003 in three pieces on flatbed trailers, then reassembled for static display.",
+  "issues": [
+   "c/n 580-9291 available (DB construction_number null)"
+  ],
+  "confidence": "high"
+ },
+ "770": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-28b/",
+  "serial": "BuNo 138303 (MSN 200-374, N9671N)",
+  "variant_site": "North American T-28B Trojan",
+  "status": "on_display",
+  "f": "Originally BuNo 138303 serving with VT-27 at NAS Corpus Christi, it went to storage at Davis-Monthan and was struck off in October 1985, later becoming civil N9671N. It is privately owned by the Gooney Bird Group, remains airworthy and is displayed on loan.",
+  "issues": [
+   "serial: DB '8303' is a tail fragment; full BuNo 138303, c/n 200-374, reg N9671N",
+   "privately owned/operational, on loan"
+  ],
+  "confidence": "high"
+ },
+ "771": {
+  "url": null,
+  "serial": "52-4608 (FU-608)",
+  "variant_site": "North American JF-86F Sabre",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "possible duplicate: same airframe as id 38491 (JF-86F 52-4608, tail FU-608); museum has one page for it (jf-86fr), matched to 38491 -- merge/delete one",
+   "variant: museum calls it JF-86F (F-86F(R) rocket test aircraft), DB 'F'"
+  ],
+  "confidence": "high"
+ },
+ "772": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-86f/",
+  "serial": "52-4758 (FU-758)",
+  "variant_site": "North American F-86F Sabre (ex RF-86F Haymaker)",
+  "status": "on_display",
+  "f": "Trucked in from NAWS China Lake in November 1997 and restored to display by March 1999. It began life as one of 18 Sabres converted by Mitsubishi into RF-86F reconnaissance aircraft for the 'Haymaker' program over Korea.",
+  "issues": [
+   "serial: museum BU-S/N 524758 (= 52-4758); DB has only FU-758",
+   "RF-86F conversion history not reflected in DB variant",
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "773": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/p2v-5f/",
+  "serial": "BuNo 131424 (c/n 426-5305, NR807NA)",
+  "variant_site": "Lockheed P2V-5F Neptune",
+  "status": "on_display",
+  "f": "BuNo 131424 flew with VP-4, VP-22, VP-10 and VP-26 from bases including Okinawa, Hawaii, Newfoundland and Iceland, later serving at Oceana and Point Mugu. It ended its career as a Neptune Aviation fire bomber registered NR807NA and made a final flight to Paso Robles for display.",
+  "issues": [
+   "serial: BuNo 131424, c/n 426-5305 available; DB has only NR807NA"
+  ],
+  "confidence": "high"
+ },
+ "774": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/ov-10a/",
+  "serial": "67-14615 (N93LM)",
+  "variant_site": "North American OV-10A Bronco",
+  "status": "on_display",
+  "f": "Built in 1967, this Bronco served with the USAF in the 'Pave Nail' laser-designation program. Released in 1992 to the Bureau of Land Management as N93LM, it later worked as a California fire spotter and is now painted to honour OV-10 crews of Desert Storm.",
+  "issues": [
+   "serial: USAF 67-14615 available; DB has only N93LM"
+  ],
+  "confidence": "high"
+ },
+ "775": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/mb-326/",
+  "serial": null,
+  "variant_site": "Aermacchi MB-326 Impala",
+  "status": "on_display",
+  "f": "Described as one of only three MB-326 Impalas known in the US, it came to the museum as an end-of-life airframe from the National Test Pilot School at Mojave.",
+  "issues": [
+   "serial not given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "776": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/a-32a/",
+  "serial": "32284 (N4767R)",
+  "variant_site": "Saab A 32A Lansen",
+  "status": "on_display",
+  "f": "Lansen c/n 32284 was one of two sold by Sweden to Military Aircraft Restoration Corp. to fund a Spitfire PR.XIX purchase, and was ferried to the US. The museum acquired it dismantled from Mojave in September 2009 for restoration to static display.",
+  "issues": [
+   "c/n 32284 available (DB construction_number null)"
+  ],
+  "confidence": "high"
+ },
+ "777": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/l-5e/",
+  "serial": "44-17944",
+  "variant_site": "Stinson L-5E Sentinel",
+  "status": "on_display",
+  "f": "Accepted in May 1945, 44-17944 served with the 163rd Liaison Squadron at Fort Riley and later the Civil Air Patrol before going civil (records cite N45CV). It is privately owned by George Marrett, airworthy, and displayed on loan.",
+  "issues": [
+   "serial: DB '17944' is a fragment of 44-17944",
+   "privately owned/operational on loan; may be absent when flying"
+  ],
+  "confidence": "high"
+ },
+ "778": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/l-2/",
+  "serial": "066 (N48818)",
+  "variant_site": "Taylorcraft L-2 Grasshopper (1941)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "privately owned/operational; c/n 066 available",
+   "site gives no sub-variant (L-2/L-2A etc.)"
+  ],
+  "confidence": "medium"
+ },
+ "779": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/rf-35/",
+  "serial": "AR-106 (c/n 35-1106, N106XD)",
+  "variant_site": "Saab RF-35 Draken",
+  "status": "under_restoration",
+  "f": "Ex-Royal Danish Air Force Draken AR-106 that last served with the National Test Pilot School at Mojave under N106XD. It was donated and moved from Chino to Paso Robles, where it awaits restoration.",
+  "issues": [
+   "status mismatch: museum says awaiting restoration (DB on_display)",
+   "c/n 35-1106 and reg N106XD available"
+  ],
+  "confidence": "high"
+ },
+ "780": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/u-6a/",
+  "serial": "53-2817",
+  "variant_site": "de Havilland Canada U-6A (L-20A) Beaver",
+  "status": "on_display",
+  "f": "The Army accepted 53-2817 in March 1954; it later stood at Camp San Luis Obispo with the California National Guard before moving to the museum in December 2024, where it awaits restoration.",
+  "issues": [
+   "status: static display but text says pending restoration"
+  ],
+  "confidence": "high"
+ },
+ "781": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/0-1a/",
+  "serial": "51-7312 (tail O-17312, msn 22046)",
+  "variant_site": "Cessna O-1A (L-19A) Bird Dog",
+  "status": "on_display",
+  "f": "Built in 1951 as an L-19A, this Bird Dog was displayed at Camp San Luis Obispo before transferring to the museum at the end of 2024.",
+  "issues": [
+   "msn 22046 available"
+  ],
+  "confidence": "high"
+ },
+ "782": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/j-2/",
+  "serial": "934 (NC17277)",
+  "variant_site": "Taylor J-2 Cub (1936)",
+  "status": "on_display",
+  "f": "Claimed by the museum as the oldest J-2 Cub on the FAA registry, this restored aircraft was donated by former Thunderbirds solo pilot Steve Dwelle in December 2018 and arrived in January 2019.",
+  "issues": [
+   "c/n 934 available"
+  ],
+  "confidence": "high"
+ },
+ "783": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/cm-170/",
+  "serial": "451FM (no s/n given)",
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": "A Magister that flew regularly from San Luis Obispo until retired, then donated by Blythe Montanaro in memory of her husband.",
+  "issues": [
+   "serial not given; 451FM looks like a tail/marking, not a verified registration"
+  ],
+  "confidence": "medium"
+ },
+ "784": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-9-f-8p/",
+  "serial": "BuNo 144388",
+  "variant_site": "Grumman F9F-8P Cougar",
+  "status": "on_display",
+  "f": "This photo-reconnaissance Cougar was extensively restored by the museum crew in 2016.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "785": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-8-u-2/",
+  "serial": "BuNo 146931",
+  "variant_site": "Vought F8U-2 / F-8C upgraded to F-8K Crusader",
+  "status": "on_display",
+  "f": "Built in 1960 as an F8U-2, BuNo 146931 served with VF-124, VU-7, VC-7, VF-111 and VMF-321 and was rebuilt as an F-8K before being struck off in 1974. After years of abuse in a city park, it came via the USS Hornet museum in December 2002 and was restored in VMF-321 markings.",
+  "issues": [
+   "serial: DB '6931' is a fragment of BuNo 146931",
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "786": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-5e/",
+  "serial": "74-1537",
+  "variant_site": "Northrop F-5E Tiger II",
+  "status": "on_display",
+  "f": "Ordered for South Vietnam in 1974 but taken over by the USAF, it became one of the first aggressor F-5Es with the 57th Fighter Weapons Wing at Nellis, later serving with the USMC until about 2004-05.",
+  "issues": [
+   "serial: DB '741537' = 74-1537",
+   "site year '1963' inconsistent with 1974 serial"
+  ],
+  "confidence": "high"
+ },
+ "787": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-4s/",
+  "serial": "BuNo 155890",
+  "variant_site": "McDonnell Douglas F-4J converted to F-4S Phantom II",
+  "status": "on_display",
+  "f": "BuNo 155890 flew as an F-4J with VF-143 and VF-21, then with Marine squadrons VMFA-212 (largely from Japan) and VMFA-251 before retiring in 1987 after upgrade to F-4S. It is displayed in VMFA-333 'Shamrocks' colours.",
+  "issues": [
+   "serial: DB '5890' is a fragment of BuNo 155890",
+   "museum also shows a separate F-4S(J) cockpit section BuNo 155861 -- see missing list"
+  ],
+  "confidence": "high"
+ },
+ "788": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-16b/",
+  "serial": "78-0089",
+  "variant_site": "General Dynamics F-16B Fighting Falcon",
+  "status": "on_display",
+  "f": "78-0089 served with training squadrons including the 16th and 310th TFTS and the 416th TS, then became a GF-16 ground trainer at Sheppard AFB. It reached the museum by truck in September 2011.",
+  "issues": [
+   "serial: DB '089' is a fragment of 78-0089",
+   "site lists owner as 'US Navy' loan -- likely a site error for a USAF airframe"
+  ],
+  "confidence": "high"
+ },
+ "789": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/tf-104g/",
+  "serial": "61-3064 (NASA N824NA)",
+  "variant_site": "Lockheed TF-104G Starfighter",
+  "status": "on_display",
+  "f": "Originally a Luftwaffe training two-seater at Luke AFB, it joined NASA Ames in 1975 for test, photo-chase and proficiency work before retiring in 1985 after 1,127 flights. Lent to Cal Poly in 1995, it came to the museum in March 2000; NASA still owns it.",
+  "issues": [
+   "serial: USAF s/n 61-3064 available; DB has only N824NA"
+  ],
+  "confidence": "high"
+ },
+ "790": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/c-47b/",
+  "serial": "43-48608 (tail 14424/25869)",
+  "variant_site": "Douglas C-47B Dakota",
+  "status": "on_display",
+  "f": "'Betsy's Biscuit Bomber' served in Europe with the 27th Air Transport Group, then with the Belgian, French and Israeli air forces before ending up in Canada. Museum volunteers flew it home, restored it to 1943 appearance in 2009, and it flew to Normandy for the 75th D-Day anniversary in 2019.",
+  "issues": [
+   "serial: USAAF s/n 43-48608 (DB has tail 14424 only)",
+   "airworthy, owned by Gooney Bird Group (status On Loan); may be away flying"
+  ],
+  "confidence": "high"
+ },
+ "791": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/t-8f/",
+  "serial": "N2123B",
+  "variant_site": "Luscombe T8F Observer (1949)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "privately owned/operational; museum status 'Operational' -- may not always be on site"
+  ],
+  "confidence": "medium"
+ },
+ "792": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/snj-5c/",
+  "serial": "90654 (N621BC)",
+  "variant_site": "North American SNJ-5C / AT-6D Texan",
+  "status": "on_display",
+  "f": "Rebuilt by the late Bud Cashen to a mix of SNJ-5C and AT-6D standards and placed on permanent loan for static display; it is owned by his estate.",
+  "issues": [
+   "s/n 90654 available",
+   "privately owned, on loan"
+  ],
+  "confidence": "high"
+ },
+ "793": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/f-14b/",
+  "serial": "BuNo 162911",
+  "variant_site": "Grumman F-14B Tomcat",
+  "status": "on_display",
+  "f": "A Gulf War veteran last flying with the 'Red Rippers' (VF-11) as #210, it was flown directly from Pensacola to Paso Robles on 11 December 2004.",
+  "issues": [
+   "serial: DB '2911' is a fragment of BuNo 162911",
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "794": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/a-7c/",
+  "serial": "BuNo 156739",
+  "variant_site": "Vought A-7C Corsair II",
+  "status": "on_display",
+  "f": "Trucked in from NAS China Lake in July 1998 and since restored to static display.",
+  "issues": [
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "795": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/a-6e/",
+  "serial": "BuNo 154171",
+  "variant_site": "Grumman A-6E Intruder",
+  "status": "on_display",
+  "f": "Built in April 1968, BuNo 154171 passed through many squadrons including VA-65, VA-115, VA-52, VA-165 and VA-196 and saw action over Vietnam, Libya and Desert Storm. It was flown into the museum from NAS Whidbey Island in November 1996.",
+  "issues": [
+   "serial: DB '4171' is a fragment of BuNo 154171",
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "796": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/a-4a/",
+  "serial": "BuNo 137826",
+  "variant_site": "Douglas A-4A Skyhawk",
+  "status": "on_display",
+  "f": "Used as a target at China Lake, this A-4A arrived in pieces in 1999 on long-term loan and was restored by museum volunteers.",
+  "issues": [
+   "serial: DB '7826' is a fragment of BuNo 137826",
+   "site year '1966' is wrong for an A-4A (1950s build)"
+  ],
+  "confidence": "high"
+ },
+ "797": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/era-3-whale/",
+  "serial": "BuNo 144841 (nose originally from 144840)",
+  "variant_site": "Douglas ERA-3B Skywarrior (cockpit section only)",
+  "status": "on_display",
+  "f": "Only the forward fuselage is held: the museum had expected a complete A-3, but received the cockpit, which has since been re-instrumented for visitors to look inside. The nose carries 144841's identity but was physically transplanted from 144840 after 144841 suffered a runway mishap with VAQ-34.",
+  "issues": [
+   "variant mismatch: museum says ERA-3B (DB A-3B)",
+   "cockpit/nose section only -- not noted in DB",
+   "on loan from National Naval Aviation Museum"
+  ],
+  "confidence": "high"
+ },
+ "38491": {
+  "url": "https://ewarbirds.org/exhibits/aircraft/jf-86fr/",
+  "serial": "52-4608 (FU-608)",
+  "variant_site": "North American JF-86F (F-86F(R)) Sabre",
+  "status": "under_restoration",
+  "f": "In 1959-60 this F-86F-30 was rebuilt with an auxiliary Rocketdyne AR2-3 rocket motor and hydrogen-peroxide tanks, becoming the fastest and highest-flying Sabre. The museum received it recently and it awaits restoration before display.",
+  "issues": [
+   "possible duplicate of id 771 (same airframe)",
+   "site spec says Static Display but text says awaiting restoration"
+  ],
+  "confidence": "high"
+ }
+}

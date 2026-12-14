@@ -1,0 +1,27 @@
+{
+ "30989": {
+  "url": "https://www.video.nchu.edu.tw/media/2351",
+  "serial": "0234",
+  "variant_site": "F-100A Super Sabre (type not named in text; identified from photos, USAF serial 53-1642 falls in the F-100A block)",
+  "status": "on_display",
+  "f": "A former ROCAF Super Sabre carrying tactical number 0234 on the nose and fin, with the ex-USAF number 31642 painted on the tail. It sits outdoors on a round concrete plinth behind the Mechanical Engineering building, weathered silver with a red-and-black painted nose and black-and-white fin stripes.",
+  "issues": [
+   "first-party: NCHU campus photo album (video.nchu.edu.tw, run by the university computer center) titled two aircraft behind the Mechanical Engineering building; no text record",
+   "serial read only from photos (2020-2022): 0234 confirmed; tail number 31642 (53-1642) not in DB, consider adding as construction/USAF serial"
+  ],
+  "confidence": "medium"
+ },
+ "30990": {
+  "url": "https://www.video.nchu.edu.tw/media/2351",
+  "serial": null,
+  "variant_site": "single-engine low-wing trainer with tip tanks, consistent with AIDC PL-1 Chieh Shou; site gives no designation",
+  "status": "on_display",
+  "f": "A small yellow-and-silver piston trainer with wingtip tanks and a bubble canopy, lettered 中興一號 (Chung Hsing No. 1) on the fuselage beside the ROCAF roundel. It is mounted on a circular plinth beside the F-100 behind the Mechanical Engineering building.",
+  "issues": [
+   "first-party: NCHU campus photo album (video.nchu.edu.tw); no text record",
+   "mismatch vs DB: serial — tactical number 5804 not visible in any of the university photos; only the name 中興一號 is painted on; 5804 unverified",
+   "type identified only from photos (no PL-1 designation on site)"
+  ],
+  "confidence": "medium"
+ }
+}

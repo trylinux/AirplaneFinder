@@ -1,0 +1,64 @@
+{
+  "museum_id": 2707,
+  "aircraft_patches": [
+    {
+      "id": 21021,
+      "expect": [
+        "Hudson",
+        null
+      ],
+      "set": {
+        "tail_number": "BW769",
+        "variant": "IIIA",
+        "aliases": [
+          "Hudson",
+          "A-28",
+          "A-29",
+          "Lockheed 14",
+          "A28",
+          "A29",
+          "T9422"
+        ]
+      },
+      "why": "The museum: Hudson IIIA BW769, painted as T9422."
+    },
+    {
+      "id": 21022,
+      "expect": [
+        "PBY",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-CRP",
+        "manufacturer": "Canadian Vickers"
+      },
+      "why": "The museum: Canso CF-CRP, built by Canadian Vickers."
+    },
+    {
+      "id": 21023,
+      "expect": [
+        "18",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-VPK",
+        "construction_number": "CA110"
+      },
+      "why": "The museum: Beech 18 CF-VPK, c/n CA110."
+    },
+    {
+      "id": 21024,
+      "expect": [
+        "CF-101",
+        null
+      ],
+      "set": {
+        "tail_number": "101065"
+      },
+      "why": "The museum: CF-101B 101 065."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

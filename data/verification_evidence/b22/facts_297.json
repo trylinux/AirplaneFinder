@@ -1,0 +1,67 @@
+{
+ "7933": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "154wg.ang.af.mil and 15wing.af.mil have no static-aircraft list; no first-party page found naming the F-102 or 54-1373",
+   "154wg.ang.af.mil blocks curl (403); WebFetch returned stored copy only"
+  ],
+  "confidence": "low"
+ },
+ "7931": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no first-party page names 76-0018",
+   "15wing article 'Hickam F-15 makes voyage to Pacific Aviation Museum' (Article/377137) could not be read (robots unreachable, retried) - check whether a Hickam static F-15 was moved off base; possible elsewhere"
+  ],
+  "confidence": "low"
+ },
+ "7932": {
+  "url": "https://www.15wing.af.mil/News/Article-Display/Article/625378/historic-aircraft-on-omalley-blvd-to-undergo-restoration/",
+  "serial": null,
+  "variant_site": "F-4 Phantom II (variant not stated)",
+  "status": "on_display",
+  "f": "The Phantom stands among the static aircraft lining O'Malley Boulevard at Hickam, where 15th Maintenance Squadron structural technicians began a staged, on-site restoration in late 2014.",
+  "issues": [
+   "stored copy",
+   "page gives no serial or variant; identity 63-7540 / F-4C not confirmed first-party",
+   "page is c.2014; current status not confirmed",
+   "article says four statics on O'Malley Blvd, DB has five records"
+  ],
+  "confidence": "medium"
+ },
+ "7934": {
+  "url": "https://www.15wing.af.mil/News/Article-Display/Article/376589/static-f-86-display-dedicated-to-korean-war-ace/",
+  "serial": null,
+  "variant_site": "F-86E Sabre",
+  "status": "on_display",
+  "f": "Repainted and rededicated around December 2011 as 'Mr. Bones V' in honor of Korean War ace Lt Gen Winton W. 'Bones' Marshall, the Sabre is displayed on O'Malley Boulevard.",
+  "issues": [
+   "stored copy",
+   "page gives no serial; 50-0625 (and alternate 50-0653 / Canadair identity in DB description) unconfirmed",
+   "page is c.2011; current status not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "7935": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no first-party page found naming the RB-26C / 44-35596"
+  ],
+  "confidence": "low"
+ }
+}

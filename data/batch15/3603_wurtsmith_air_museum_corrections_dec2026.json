@@ -1,0 +1,31 @@
+{
+  "museum_id": 3603,
+  "aircraft_patches": [
+    {
+      "id": 26482,
+      "expect": [
+        "KR-2",
+        null
+      ],
+      "set": {
+        "tail_number": "N20JD"
+      },
+      "why": "N20JD per the museum's own page."
+    },
+    {
+      "id": 26483,
+      "expect": [
+        "Osprey",
+        null
+      ],
+      "set": {
+        "tail_number": "N16LN",
+        "construction_number": "545A"
+      },
+      "why": "N16LN, builder s/n 545A, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

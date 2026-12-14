@@ -1,0 +1,16 @@
+{
+ "22295": {
+  "url": "https://www.flyingdoctor.org.au/support-us/visit-us/",
+  "serial": null,
+  "variant_site": "Beechcraft King Air B200",
+  "status": "on_display",
+  "f": "A life-size cutaway mock-up of an RFDS Beechcraft King Air B200, kitted out with the medical gear that turns the aircraft into an airborne intensive care unit. Visitors can sit in the pilot's seat for photos.",
+  "issues": [
+   "first-party: RFDS national site (operator) Visit Us page; no individual exhibit page and no complete aircraft list",
+   "replica not noted: site calls it a full-size cutaway representation (mock-up, not a real airframe) but DB is_replica=false",
+   "venue ambiguity: on the RFDS page the B200 text sits in the panel headed Stockman's Hall of Fame (Longreach, rfds_lng email), so the cutaway's exact building is not stated cleanly",
+   "no serial/registration published"
+  ],
+  "confidence": "medium"
+ }
+}

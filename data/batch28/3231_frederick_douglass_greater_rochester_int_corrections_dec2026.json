@@ -1,0 +1,19 @@
+{
+  "museum_id": 3231,
+  "aircraft_patches": [
+    {
+      "id": 24412,
+      "expect": [
+        "Chummy",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The airport's exhibits page: a replica Taylor Chummy built in 1998 by the Rochester EAA chapter."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

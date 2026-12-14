@@ -1,0 +1,23 @@
+{
+ "18923": {
+  "url": "https://lesurplus.fr/avions",
+  "serial": "18",
+  "variant_site": "Fouga CM.175 Zéphyr",
+  "status": "on_display",
+  "f": "Aeronavale carrier-trainer Zephyr carrying the number 18 and 'Marine' titles. It sits on a pylon in front of the surplus shop, beneath the flagpoles and next to a jeep, and has been there since the shop moved to Portes-lès-Valence in 2003.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "18924": {
+  "url": "https://lesurplus.fr/avions",
+  "serial": "BR07 (c/n 307)",
+  "variant_site": "Dassault Mirage 5BR (Mirage V BR 07)",
+  "status": "on_display",
+  "f": "Belgian Air Force reconnaissance Mirage BR07, construction number 307, which served from September 1971 to January 1994 before being stored at Weelde and passed to SAGEM. It now stands outside the shop in green and sand camouflage with a cover over its canopy, having joined the Fouga some time after 2003.",
+  "issues": [
+   "DB construction_number is null; museum gives c/n 307 (add)",
+   "DB description outdated: says the shop's Avions page names only the Fouga, but the page now lists both aircraft"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,273 @@
+{
+  "museum_id": 2258,
+  "aircraft_patches": [
+    {
+      "id": 18199,
+      "expect": [
+        "765",
+        null
+      ],
+      "set": {
+        "tail_number": "504"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18209,
+      "expect": [
+        "Super Mystère",
+        null
+      ],
+      "set": {
+        "tail_number": "48"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18213,
+      "expect": [
+        "MD 312",
+        null
+      ],
+      "set": {
+        "tail_number": "227"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18221,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "tail_number": "51-10809"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18224,
+      "expect": [
+        "Vampire",
+        null
+      ],
+      "set": {
+        "tail_number": "XE950"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18226,
+      "expect": [
+        "SO.4050",
+        null
+      ],
+      "set": {
+        "tail_number": "640"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18229,
+      "expect": [
+        "3400",
+        null
+      ],
+      "set": {
+        "tail_number": "130"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18233,
+      "expect": [
+        "MH.1521",
+        null
+      ],
+      "set": {
+        "tail_number": "139"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18234,
+      "expect": [
+        "MS.733",
+        null
+      ],
+      "set": {
+        "tail_number": "106"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18237,
+      "expect": [
+        "TB-30",
+        null
+      ],
+      "set": {
+        "tail_number": "105"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18238,
+      "expect": [
+        "HR100",
+        null
+      ],
+      "set": {
+        "tail_number": "525"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18239,
+      "expect": [
+        "310",
+        null
+      ],
+      "set": {
+        "tail_number": "310Q-00693"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18240,
+      "expect": [
+        "PA-23",
+        null
+      ],
+      "set": {
+        "tail_number": "23-713"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18241,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "tail_number": "13167"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18243,
+      "expect": [
+        "RF-3",
+        null
+      ],
+      "set": {
+        "tail_number": "23"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18252,
+      "expect": [
+        "C.800",
+        null
+      ],
+      "set": {
+        "tail_number": "284"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18257,
+      "expect": [
+        "C.286",
+        null
+      ],
+      "set": {
+        "tail_number": "6770"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18264,
+      "expect": [
+        "SA 316",
+        null
+      ],
+      "set": {
+        "tail_number": "1655"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18266,
+      "expect": [
+        "AS355",
+        null
+      ],
+      "set": {
+        "tail_number": "5001"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 18268,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "42-93654"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 18204,
+      "from_museum_id": 2258,
+      "to_museum_id": 2257,
+      "expect": [
+        "Mirage III",
+        "86"
+      ],
+      "display_status": "on_display",
+      "why": "Ailes Anciennes lists it on display at Aeroscopia (https://aatlse.org/fr/appareils/mirage-iiic-alu/)."
+    },
+    {
+      "aircraft_id": 18215,
+      "from_museum_id": 2258,
+      "to_museum_id": 2257,
+      "expect": [
+        "Jaguar",
+        "A4"
+      ],
+      "display_status": "on_display",
+      "why": "Ailes Anciennes lists it on display at Aeroscopia (https://aatlse.org/fr/appareils/jaguar-a/)."
+    },
+    {
+      "aircraft_id": 18235,
+      "from_museum_id": 2258,
+      "to_museum_id": 2257,
+      "expect": [
+        "MS.880",
+        "410"
+      ],
+      "display_status": "on_display",
+      "why": "Ailes Anciennes lists it on display at Aeroscopia (https://aatlse.org/fr/appareils/ms880-rallye/)."
+    },
+    {
+      "aircraft_id": 18245,
+      "from_museum_id": 2258,
+      "to_museum_id": 2257,
+      "expect": [
+        "CB-10",
+        "F-PIHT"
+      ],
+      "display_status": "on_display",
+      "why": "Ailes Anciennes lists it on display at Aeroscopia (https://aatlse.org/fr/appareils/cb-10-turbulent/)."
+    }
+  ],
+  "deletes": []
+}

@@ -1,0 +1,35 @@
+{
+  "_note": "Descriptions for Verkehrsmuseum Dresden (museum id 2134), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 2134,
+  "source_slug": "museum-2134",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 18051,
+      "expect": [
+        "Aero 45",
+        "DM-SGE"
+      ],
+      "url": "https://www.verkehrsmuseum-dresden.de/de/blog/interflug-das-fliegen-in-der-ddr",
+      "description": "This Czechoslovak Super Aero 45 light twin sits in the museum's aviation gallery. In its working life it was used as a feeder aircraft, including service with the East German Deutsche Lufthansa."
+    },
+    {
+      "id": 18052,
+      "expect": [
+        "Eindecker",
+        null
+      ],
+      "url": "https://www.verkehrsmuseum-dresden.de/de/blog/der-lichthof-mehr-als-ein-leerer-raum",
+      "description": "The Grade monoplane was the first aircraft hung under the glass roof of the museum's Lichthof atrium when it was completed in 1962. Hans Grade remains one of the pioneers given a large dedicated exhibit in the current aviation gallery."
+    },
+    {
+      "id": 18053,
+      "expect": [
+        "XI",
+        null
+      ],
+      "url": "https://www.verkehrsmuseum-dresden.de/de/blog/der-lichthof-mehr-als-ein-leerer-raum",
+      "description": "The museum's Blériot was hung in the Lichthof atrium in 1986 and is suspended beneath the glass roof, where it is the only aviation exhibit in that hall (joined by a second aircraft in 2022)."
+    }
+  ]
+}

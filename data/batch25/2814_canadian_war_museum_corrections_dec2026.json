@@ -1,0 +1,19 @@
+{
+  "museum_id": 2814,
+  "aircraft_patches": [
+    {
+      "id": 20694,
+      "expect": [
+        "17",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's Billy Bishop article calls its Nieuport 17 a replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

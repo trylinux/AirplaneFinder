@@ -1,0 +1,41 @@
+{
+  "museum_id": 2264,
+  "aircraft_patches": [
+    {
+      "id": 18488,
+      "expect": [
+        "HU-16",
+        null
+      ],
+      "set": {
+        "variant": "A"
+      },
+      "why": "The museum calls its Albatross an HU-16A."
+    },
+    {
+      "id": 18485,
+      "expect": [
+        "Type A",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls the Donnet-Lévêque a full-size reproduction."
+    },
+    {
+      "id": 18484,
+      "expect": [
+        "Hydravion",
+        null
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "The museum shows only an original float from the 1910 Fabre Canard."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

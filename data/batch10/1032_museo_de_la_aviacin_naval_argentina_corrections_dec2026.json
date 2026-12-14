@@ -1,0 +1,71 @@
+{
+  "museum_id": 1032,
+  "aircraft_patches": [
+    {
+      "id": 11499,
+      "expect": [
+        "SNJ-5",
+        "2-A-304"
+      ],
+      "set": {
+        "construction_number": null,
+        "aliases": [
+          "Texan",
+          "0462",
+          "SNJ5C",
+          "SNJ5",
+          "90662"
+        ]
+      },
+      "why": "90662 is the USN BuNo, not a c/n."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 11481,
+      "expect": [
+        "UH-1",
+        "3-H-305"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Kept in Hangar 1, rarely shown, per the museum's own page."
+    },
+    {
+      "aircraft_id": 11488,
+      "expect": [
+        "C-47",
+        "CTA-15"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Kept in Hangar 1, not open to the public, per the museum's own page."
+    },
+    {
+      "aircraft_id": 11497,
+      "expect": [
+        "8",
+        "3-E-1"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Airworthy, in Hangar 1 awaiting overhaul, per the museum's own page."
+    },
+    {
+      "aircraft_id": 11500,
+      "expect": [
+        "T-28",
+        "3-A-204"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Awaiting restoration, per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

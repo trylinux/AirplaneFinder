@@ -1,0 +1,40 @@
+{
+  "museum_id": 1879,
+  "aircraft_patches": [
+    {
+      "id": 16403,
+      "expect": [
+        "Monoplane",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Replica of Ferguson's 1911 Mk 2, per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 16400,
+      "expect": [
+        "SA.6",
+        "G-AKLW"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "In the museum's off-site transport store (store tours only), per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.ulsterfolkandtransportmuseum.org/"
+    },
+    "set": {
+      "website": "https://www.ulstertransportmuseum.org"
+    },
+    "why": "The old address no longer resolves; this is the museum's current site."
+  }
+}

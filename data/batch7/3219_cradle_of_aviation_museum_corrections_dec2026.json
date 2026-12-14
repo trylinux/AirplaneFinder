@@ -1,0 +1,30 @@
+{
+  "museum_id": 3219,
+  "aircraft_patches": [
+    {
+      "id": 24334,
+      "expect": [
+        "707",
+        null
+      ],
+      "set": {
+        "tail_number": "4X-ATA"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 24343,
+      "expect": [
+        "Command Module",
+        null
+      ],
+      "set": {
+        "tail_number": "CM-002"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

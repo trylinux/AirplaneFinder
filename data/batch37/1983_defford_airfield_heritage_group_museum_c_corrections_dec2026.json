@@ -1,0 +1,16 @@
+{
+  "museum_id": 1983,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://deffordairfieldheritagegroup.co.uk/"
+    },
+    "set": {
+      "website": "https://www.nationaltrust.org.uk/visit/worcestershire-herefordshire/croome/raf-defford-museum"
+    },
+    "why": "deffordairfieldheritagegroup.co.uk no longer resolves; the National Trust, which runs the museum with the Group in formal partnership, has its current page."
+  }
+}

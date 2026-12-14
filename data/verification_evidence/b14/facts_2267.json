@@ -1,0 +1,164 @@
+{
+ "19003": {
+  "url": "https://www.mapica.fr/collections/caudron-luciole/",
+  "serial": null,
+  "variant_site": "Caudron-Renault C.275 Luciole (collection page heads its text with the C.270 type family; history page names it C-275)",
+  "status": "on_display",
+  "f": "MAPICA's first restoration project, a rare Caudron-Renault Luciole biplane whose return to condition earned the association an FAI Phoenix honour diploma. It is singled out as a highlight of the guided hangar visit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19004": {
+  "url": "https://www.mapica.fr/collections/morane-ms-317/",
+  "serial": null,
+  "variant_site": "Morane-Saulnier MS.317",
+  "status": "on_display",
+  "f": "A parasol-wing Morane-Saulnier 317 trainer, the glider-tug conversion of the MS.315 with a Continental radial, restored by the association. Its restoration was recognised in 1999 with the Aéro-Club de France Grand Prix (Coupe Zénith).",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19005": {
+  "url": "https://www.mapica.fr/collections/mauboussin-corsaire/",
+  "serial": null,
+  "variant_site": "Mauboussin Corsaire M.129 (restoration page headed 'Mauboussin Corsaire M129')",
+  "status": "under_restoration",
+  "f": "A Mauboussin Corsaire two-seat light aircraft currently in the association's workshop for restoration. The museum identifies it as the M.129 variant.",
+  "issues": [
+   "mismatch vs DB: variant (site says Corsaire M129; DB model 120)",
+   "mismatch vs DB: status (site says 'en cours de restauration'; DB on_display)",
+   "DB description claims (built 1937, Royan-pocket liaison) not found on the museum site; site text on FFI use is type-generic"
+  ],
+  "confidence": "high"
+ },
+ "19006": {
+  "url": "https://www.mapica.fr/collections/sipa-903/",
+  "serial": null,
+  "variant_site": "SIPA 903",
+  "status": "under_restoration",
+  "f": "MAPICA's SIPA 903, a 1950s French two-seat club trainer, is undergoing a full rebuild of structure and engine; the restoration tracker put it at about 65% complete.",
+  "issues": [
+   "mismatch vs DB: status (site says under restoration; DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "19007": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record",
+   "possible duplicate/variant confusion with the SIPA 903 (19006): the site mentions the 901 only as type history on the 903 page"
+  ],
+  "confidence": "medium"
+ },
+ "19008": {
+  "url": "https://www.mapica.fr/collections/nord-1101/",
+  "serial": null,
+  "variant_site": "Nord 1101 (Me 208 derivative)",
+  "status": "on_display",
+  "f": "A Nord 1101, the French post-war continuation of the Messerschmitt Me 208 design. The museum presented it with an open cockpit for visitors at its August 2026 open days, calling it a historic aircraft of the collection.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "19009": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19010": {
+  "url": "https://www.mapica.fr/collections/piper-j3/",
+  "serial": null,
+  "variant_site": "Piper J-3 Cub",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "page is type-generic; it notes MAPICA worked with Wag-Aero on a J-3 replica (Wag-Aero CUBy / Sport Trainer) - check the airframe is not a Wag-Aero replica (replica not noted)"
+  ],
+  "confidence": "medium"
+ },
+ "19011": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19012": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19013": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19014": {
+  "url": "https://www.mapica.fr/collections/scottish-aviation-bulldog-t-mk-1/",
+  "serial": null,
+  "variant_site": "Scottish Aviation Bulldog T.Mk 1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (site gives T.Mk 1; DB variant empty)"
+  ],
+  "confidence": "high"
+ },
+ "19015": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19016": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the site's 'Collection Avions' menu/collection category (9 aircraft) and from the restoration pages; could be sold, loaned, stored or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "19017": {
+  "url": "https://www.mapica.fr/?p=1040",
+  "serial": null,
+  "variant_site": "North American NA-64-P2 Yale",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "listed in the site's collection menu as 'NAA-64-P2 Yale' but the linked page returns 404 (unpublished); variant P2 not in DB; homepage image titled 'Transfert du Yale' suggests a recent arrival - status unverified"
+  ],
+  "confidence": "medium"
+ }
+}

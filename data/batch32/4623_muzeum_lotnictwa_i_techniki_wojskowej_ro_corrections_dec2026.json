@@ -1,0 +1,30 @@
+{
+  "museum_id": 4623,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29901,
+      "expect": [
+        "MiG-21",
+        "09"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The Rogowo branch page carries the notice 'MUZEUM W REMONCIE!' (museum closed for renovation)."
+    },
+    {
+      "aircraft_id": 29900,
+      "expect": [
+        "I-22",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The Rogowo branch page carries the notice 'MUZEUM W REMONCIE!' (museum closed for renovation)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

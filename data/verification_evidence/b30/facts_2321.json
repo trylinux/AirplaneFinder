@@ -1,0 +1,31 @@
+{
+ "19020": {
+  "url": "https://www.memorial-caen.fr/wp-content/uploads/2026/02/Plan-du-Musee-Memorial-de-Caen-PDF.pdf",
+  "serial": null,
+  "variant_site": "MiG-21 (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "first-party: museum floor plan PDF on memorial-caen.fr (item 16, Cold War area); no airframe page",
+   "variant R and bort number 45 not confirmed by museum (plan says only 'MIG 21')",
+   "site homepage fails TLS with curl; read via WebFetch"
+  ],
+  "confidence": "medium"
+ },
+ "19019": {
+  "url": "https://www.memorial-caen.fr/wp-content/uploads/2026/02/Plan-du-Musee-Memorial-de-Caen-PDF.pdf",
+  "serial": null,
+  "variant_site": "Hawker Typhoon (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "first-party: museum floor plan PDF on memorial-caen.fr (Second World War area, near main hall); no airframe page",
+   "replica not noted: DB description calls it a full-size replica but is_replica=false; museum plan does not state replica status",
+   "serial JP656 / code BR-S not confirmed by museum",
+   "site homepage fails TLS with curl; read via WebFetch"
+  ],
+  "confidence": "medium"
+ }
+}

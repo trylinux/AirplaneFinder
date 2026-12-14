@@ -1,0 +1,27 @@
+{
+  "museum_id": 309,
+  "aircraft_patches": [
+    {
+      "id": 8011,
+      "expect": [
+        "SNB",
+        "N49265"
+      ],
+      "set": {
+        "aliases": [
+          "SNB5",
+          "Expeditor",
+          "Kansan",
+          "Navigator",
+          "Twin Beech",
+          "TwinBeech",
+          "USN 39265"
+        ]
+      },
+      "why": "The wing's own site gives US Navy Bureau Number 39265 for SNB-5 N49265."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

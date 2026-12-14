@@ -1,0 +1,99 @@
+{
+ "20865": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/sopwith-1-12-strutter/",
+  "serial": "C-FSOP (marked 9739)",
+  "variant_site": "Sopwith 1-1/2 Strutter (replica)",
+  "status": "on_display",
+  "f": "Two-seat flying reproduction finished in 2004 and first flown in spring 2005, built from Replicraft plans with a steel-tube fuselage and a Continental W670 radial. It carries the RNAS markings of Strutter 9739 flown by Flight Sub-Lt. R.F. Redpath, and its reversible rear seat makes it useful for film work.",
+  "issues": [
+   "replica: museum describes it as a WWI replica (DB is_replica=true, consistent)",
+   "status: flying fleet aircraft; site does not state static display, DB on_display kept"
+  ],
+  "confidence": "high"
+ },
+ "20862": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/niueport-28/",
+  "serial": "C-FEWL (marked 6159)",
+  "variant_site": "Nieuport 28 (replica; no C.1 suffix on site)",
+  "status": "on_display",
+  "f": "Flying reproduction with a welded steel fuselage and wooden wings, powered by a Continental R670 radial. The museum took it on as an unfinished project, completed it in 1995 (first flight 14 September 1995) and painted it as Eddie Rickenbacker's 94th Aero Squadron machine 6159.",
+  "issues": [
+   "replica: museum calls it an N28 replica (DB is_replica=true, consistent)",
+   "variant: site says only 'Nieuport 28'; DB C.1 suffix is type-correct but not museum-stated"
+  ],
+  "confidence": "high"
+ },
+ "20861": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/fokker-d-vii/",
+  "serial": "C-GWWI (Kraut scheme; DB marking 5324/18 not stated on site)",
+  "variant_site": "Fokker D.VII (replica)",
+  "status": "on_display",
+  "f": "The first aircraft built entirely in-house by the museum, completed in 1977 to the Rousseau plans used for the Blue Max film replicas but with an inverted Ranger engine. It has worn Goering, Berthold and (briefly, for The Aviator) Hell's Angels schemes, and after a 2007 crash at Geneseo, NY it was rebuilt through 2018 in lozenge fabric with Lt. d. R. Richard Kraut's Jasta 63 markings.",
+  "issues": [
+   "replica: museum calls it a replica (DB is_replica=true, consistent)",
+   "serial: site gives no WWI serial for the Kraut scheme; DB alias/description '5324/18' unverified from museum site",
+   "status: index says one fleet aircraft is 'under repair' without naming it; D.VII 2007-2018 rebuild reported complete, DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "20859": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/fokker-dr-i/",
+  "serial": "C-GFJK (marked 477/17)",
+  "variant_site": "Fokker Dr.I (replica)",
+  "status": "on_display",
+  "f": "Flying triplane reproduction completed in 1982 (first flight 30 May 1982) from combined Sands/Redfern plans, with a 165 hp Warner Super Scarab radial. Long painted as Richthofen's red triplane under the wrong serial 103/17, it was recovered in 2005 and repainted as Dr.I 477/17, modelled on the well-known Lechelle photographs.",
+  "issues": [
+   "replica: museum calls it one of its 'two replica Fokkers' (DB is_replica=true, consistent)"
+  ],
+  "confidence": "high"
+ },
+ "20860": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: Dr.I page lists only one triplane (C-GFJK); 2026 'Meet the Fokkers' post says the museum has two replica Fokkers = one Dr.I + one D.VII",
+   "possible duplicate / bad seed record of 20859 (same type, same replica text); C-GDRI and marking 204/17 not found on museum site; one web search did not settle the registration",
+   "replica: DB is_replica=true"
+  ],
+  "confidence": "medium"
+ },
+ "20866": {
+  "url": "https://greatwarflyingmuseum.org/our-projects/sopwith-camel/",
+  "serial": "none; to be marked B6313",
+  "variant_site": "Sopwith F.1 Camel (replica under construction)",
+  "status": "under_restoration",
+  "f": "A Camel reproduction still being built by the museum; a wooden mock-up fuselage was first made as a proof of concept. When finished it will carry the markings of F.1 B6313, flown by Canadian ace Major William G. Barker, VC.",
+  "issues": [
+   "status: museum says 'under construction' (new build, not restoration); under_restoration is nearest enum",
+   "DB completeness='complete' conflicts with under-construction status",
+   "replica: museum-built reproduction (DB is_replica=true, consistent)"
+  ],
+  "confidence": "high"
+ },
+ "20863": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/royal-aircraft-factory-se5a/",
+  "serial": "C-GRJC (marked C1904)",
+  "variant_site": "Royal Aircraft Factory S.E.5a (full-scale reproduction)",
+  "status": "on_display",
+  "f": "Full-scale reproduction and the third aircraft built in-house, completed in 1991 to original RAF external drawings but with a welded steel fuselage. First fitted with a Ford V6 truck engine and reduction drive, it was re-engined with a Ranger in 1996 and has only ever worn Billy Bishop's C1904 markings, seen in The Aviator.",
+  "issues": [
+   "replica: museum says it operates two 'reproductions' of the SE5a (DB is_replica=true, consistent)"
+  ],
+  "confidence": "high"
+ },
+ "20864": {
+  "url": "https://greatwarflyingmuseum.org/the-aircraft/royal-aircraft-factory-se5a/",
+  "serial": "C-FQGM (marked B4863)",
+  "variant_site": "S.E.5a scale reproduction (Currie-Watt based prototype)",
+  "status": "on_display",
+  "f": "Scale SE5a completed in 1970, one of two prototypes for a Currie-Watt-derived scale plan set; its sister ship C-FQGL flies with the Canadian Museum of Flight. Re-engined from a Continental C85 to a Lycoming O-235 in 1999, it formerly wore Bishop's 60 Sqn A8936 scheme and now represents McCudden's 56 Sqn B4863.",
+  "issues": [
+   "replica: museum calls it a replica/reproduction (DB is_replica=true, consistent)",
+   "variant: site says 'scale' prototype without stating 7/8; DB 'seven-eighths scale' not confirmed by museum"
+  ],
+  "confidence": "high"
+ }
+}

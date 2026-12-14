@@ -1,0 +1,19 @@
+{
+  "museum_id": 1916,
+  "aircraft_patches": [
+    {
+      "id": 15999,
+      "expect": [
+        "Hawk",
+        "XX184"
+      ],
+      "set": {
+        "variant": "T.1A"
+      },
+      "why": "The LVV case study on its Hawk digital-twin demonstrator calls XX184 a Hawk T1A."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

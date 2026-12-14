@@ -58,3 +58,28 @@ The apply runner previews by default. `--apply` enables writes; current values
 are checked on each rerun, replacing the old workspace-specific applied-ID log.
 Plans are data: unexpected fields are rejected, and failures return a nonzero
 exit status. Rebuild/review stale plans before applying them.
+
+## Names that belong to another type (Dec 2026)
+
+The family key strips the mission prefix, so types that share a number merged:
+UH-1 and AH-1 both became `H-1`, and `plan_names.py` gave every member the
+union of the family's names *and every variant rule's value*. Every Huey
+carried Cobra, SuperCobra and King Cobra; every Cobra carried Huey and
+Iroquois. A catalogue scan found about 14,000 such aliases on 3,500 aircraft.
+
+- `data/_research/alias_exclusions.tsv` lists, per model string, the names that
+  do not belong on it, with an optional variant regex that keeps them where
+  they do (Twin Huey on a UH-1N, Kurnass on an F-4E). The bar is the one
+  `type_alias_map.py` uses: a name stays when it names this airframe, its
+  variant, or a licence / foreign-service / same-airframe sibling name; it goes
+  when it names a separate derived type, a variant the record is not, or an
+  unrelated aircraft that collided in the family key.
+- `plan_names.py` now takes only the record's own variant rule and never adds
+  an excluded name.
+- `plan_alias_cleanup.py` writes an `apply_corrections.py` file that strips
+  them. Generate it from the live site immediately before applying: PATCH
+  replaces the alias set, so a stale plan would drop aliases added since.
+- `data/_research/alias_review_dec2026.tsv` is the remaining long tail: aliases
+  whose name is mostly another model's `model_name`. Most are legitimate
+  (Xavante on an MB-326, Mescalero on a 172, Tzukit on a CM.170); the ones that
+  are not go into the exclusions table.

@@ -1,0 +1,30 @@
+{
+  "museum_id": 5106,
+  "aircraft_patches": [
+    {
+      "id": 32426,
+      "expect": [
+        "R-5",
+        null
+      ],
+      "set": {
+        "variant": "R-5V"
+      },
+      "why": "The museum calls its rocket an R-5V, the geophysical vertical-launch version (8A62 stays as an alias)."
+    },
+    {
+      "id": 32429,
+      "expect": [
+        "Vostok",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a life-size mockup of Gagarin's Vostok descent module."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

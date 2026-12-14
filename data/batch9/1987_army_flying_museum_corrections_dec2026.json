@@ -1,0 +1,30 @@
+{
+  "museum_id": 1987,
+  "aircraft_patches": [
+    {
+      "id": 14242,
+      "expect": [
+        "AOP",
+        "WZ721"
+      ],
+      "set": {
+        "aircraft_name": "Dragon"
+      },
+      "why": "Named 'Dragon' per the museum's own page."
+    },
+    {
+      "id": 14261,
+      "expect": [
+        "Islander",
+        "ZG993"
+      ],
+      "set": {
+        "aircraft_name": "Pinky"
+      },
+      "why": "Nicknamed 'Pinky' per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

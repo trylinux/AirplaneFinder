@@ -1,0 +1,103 @@
+{
+  "museum_id": 34,
+  "aircraft_patches": [
+    {
+      "id": 6270,
+      "expect": [
+        "P-51",
+        "44-11631"
+      ],
+      "set": {
+        "tail_number": "44-73979",
+        "aircraft_name": "Etta Jean II",
+        "aliases": [
+          "P51",
+          "P51D",
+          "Mustang",
+          "44-11631",
+          "Etta Jeanne II"
+        ]
+      },
+      "why": "IWM record 70000208: actual serial 44-73979; 44-11631 is the painted marking; IWM spells the name Etta Jean II."
+    },
+    {
+      "id": 14772,
+      "expect": [
+        "P-36",
+        "38-210"
+      ],
+      "set": {
+        "variant": "C"
+      },
+      "why": "The Fighter Collection lists 38-210 as a P-36C."
+    },
+    {
+      "id": 6178,
+      "expect": [
+        "One-Eleven",
+        "G-AVMU"
+      ],
+      "set": {
+        "variant": "510ED"
+      },
+      "why": "Duxford Aviation Society gives G-AVMU as a One-Eleven 510ED."
+    },
+    {
+      "id": 6223,
+      "expect": [
+        "Hurricane",
+        "BE505"
+      ],
+      "set": {
+        "variant": "IIB",
+        "aliases": [
+          "G-HHII",
+          "Canadian Car and Foundry Hurricane",
+          "Hurricane",
+          "Hurricat",
+          "Sea Hurricane",
+          "SeaHurricane",
+          "TR.2B",
+          "Hurricane two-seat"
+        ]
+      },
+      "why": "Aircraft Restoration Company: BE505 is a Hurricane IIB converted to two seats; 'TR.2B' is not a standard mark. Matches other IIB records."
+    },
+    {
+      "id": 6199,
+      "expect": [
+        "DHC-2",
+        "G-DHCZ"
+      ],
+      "set": {
+        "tail_number": "XP772",
+        "aliases": [
+          "XP772",
+          "DHC2",
+          "Beaver",
+          "L-20",
+          "Turbo Beaver",
+          "TurboBeaver",
+          "U-6",
+          "G-DHCZ"
+        ]
+      },
+      "why": "Aircraft Restoration Company identifies the Beaver as ex-AAC XP772; G-DHCZ is its civil registration."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 6235,
+      "expect": [
+        "CR.42",
+        "Fv2542"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The Fighter Collection lists CR.42 Fv2542 as under restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

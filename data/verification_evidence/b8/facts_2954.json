@@ -1,0 +1,672 @@
+{
+ "22698": {
+  "url": "https://www.omaka.org.nz/mission-quest/airco-de-havvilland-d-h-2",
+  "serial": null,
+  "variant_site": "Airco de Havilland D.H.2",
+  "status": "on_display",
+  "f": "The pusher-layout DH.2 is used as a stop on the museum's children's trail, which points out its rear-mounted propeller.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "museum trail page confirms a DH.2 is displayed; DB 'Marked 7855/4' is a German-style serial format, odd for a British DH.2 - check"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22699": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Airco DH.5",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB itself notes Wikipedia calls this airframe a DH.4 - possible duplicate/misidentification with 22707 (DH.4M)",
+   "not mentioned by museum at all"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22700": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Albatros B.II",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "serial '23.02' format unusual; unverified"
+  ],
+  "confidence": "low",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22701": {
+  "url": "https://www.omaka.org.nz/mission-quest/breguet-r-e-8",
+  "serial": null,
+  "variant_site": "Breguet (type/variant not given)",
+  "status": "on_display",
+  "f": "A Breguet two-seater shares a trail stop with the R.E.8, used to illustrate national roundels and insignia.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "museum confirms a Breguet on display but gives no variant",
+   "DB 'Marked 2812/13' collides with Nieuport 27 22726 'B2812' and uses German serial style - likely seed error"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22702": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Bristol F.2B Fighter",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "a Bristol Fighter was shown on the ground at the museum's Wings & Wheels open day (news page); 'D-8040' looks like RAF serial D8040 mis-hyphenated"
+  ],
+  "confidence": "low",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22703": {
+  "url": "https://www.omaka.org.nz/mission-quest/caproni-ca-22",
+  "serial": null,
+  "variant_site": "Caproni Ca.22",
+  "status": "on_display",
+  "f": "An early Italian Caproni monoplane presented as a pre-war time capsule; its build year is painted on the tail.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "museum names it as a highlight and calls it a time capsule (supports original status)"
+  ],
+  "confidence": "medium",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22704": {
+  "url": "https://www.omaka.org.nz/news/wings-wheels-open-day-overview",
+  "serial": null,
+  "variant_site": "Curtiss P-40E Kittyhawk (restoration project)",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "museum's Dangerous Skies text lists only one P-40 (John Smith 'Gloria Lyons' NZ3220) on display; NZ3043 not mentioned",
+   "museum news mentions a John Smith P-40E Kittyhawk under restoration in hangars near the museum - possibly this airframe (unconfirmed)",
+   "variant mismatch: NZ3043 falls in the RNZAF P-40E (Kittyhawk Ia) serial block NZ3001-3044, not Mk.IV (P-40N) - per serial-range sources (airhistory.net), not museum",
+   "status mismatch: DB on_display; likely not displayed"
+  ],
+  "confidence": "low",
+  "replica": "original"
+ },
+ "22705": {
+  "url": "https://www.omaka.org.nz/exhibition-stories/noel-alexander-pirie",
+  "serial": "NZ3220",
+  "variant_site": "Curtiss P-40 Kittyhawk 'Gloria' (third Gloria)",
+  "status": "on_display",
+  "f": "The third RNZAF Kittyhawk to carry the 'Gloria' name, flown in the Pacific by pilots including Noel Pirie at Torokina. Once part of John Smith's Mapua collection, it joined Dangerous Skies in the post-2019 additions.",
+  "issues": [
+   "serial NZ3220 confirmed by museum story page; P-40N per scramble.nl - consistent with Mk.IV"
+  ],
+  "confidence": "high",
+  "replica": "original"
+ },
+ "22706": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Curtiss MF Flying Boat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum names it in KotS text but gives no serial",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "museum names the Curtiss MF as a highlight of KotS (presence confirmed, serial not)"
+  ],
+  "confidence": "medium",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22707": {
+  "url": null,
+  "serial": null,
+  "variant_site": "DH.4M",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "possible duplicate/confusion with 22699 (DB note: Wikipedia lists the DH.5 airframe as a DH.4)"
+  ],
+  "confidence": "low",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22708": {
+  "url": "https://www.omaka.org.nz/mission-quest/mosquito",
+  "serial": null,
+  "variant_site": "de Havilland Mosquito FB.VI",
+  "status": "on_display",
+  "f": "Delivered to the RNZAF in 1947 and coded YC-B with 75 Squadron, it was bought by John Smith in 1956 and kept at Mapua for decades. After moving to Omaka in 2021 it was conserved, had its engines run, and taxied again in September 2026; it is painted as a 487 (NZ) Sqn machine.",
+  "issues": [
+   "NZ2336 not stated by museum or Classic Fighters page; FB.VI and YC-B confirmed by Classic Fighters (NZAMT airshow) page",
+   "current paint represents a 487 Sqn aircraft, so displayed codes may differ from YC-B",
+   "occasionally taken outside for events/taxi runs"
+  ],
+  "confidence": "medium",
+  "replica": "original"
+ },
+ "22709": {
+  "url": "https://www.omaka.org.nz/mission-quest/etrich-taube",
+  "serial": null,
+  "variant_site": "Etrich Taube",
+  "status": "on_display",
+  "f": "The bird-winged Taube on display has a copper fuel tank mounted next to the pilot's head.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "presence confirmed by museum trail page; replica status not stated",
+   "D-ETRI registration unverified"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22710": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Fokker D.VII",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "two registrations (ZK-FOD and N4200S) on one record - check"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22711": {
+  "url": "https://www.omaka.org.nz/mission-quest/the-fall-of-the-red-baron",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate",
+   "unregistered example may be the Red Baron crash-scene triplane (museum trail page 'The Fall of the Red Baron'); unconfirmed"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22712": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22713": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22714": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22715": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22716": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22717": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22718": {
+  "url": "https://www.omaka.org.nz/experiences/ww1-knights-of-the-sky",
+  "serial": null,
+  "variant_site": "Fokker Triplane (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "type confirmed generically ('Fokker Triplanes'), individual airframe not itemised",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB holds 8 Fokker Dr.I records (22711-22718); museum only says 'colourful Fokker Triplanes' plus a Red Baron crash diorama. Eight triplanes at Omaka is implausible - likely over-seeded/duplicates or ZK-registered flyers based elsewhere (e.g. Vintage Aviator, Masterton)",
+   "possible duplicate"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22719": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Fokker D.VIII",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB itself says identity unconfirmed"
+  ],
+  "confidence": "low",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22720": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Fokker E.III",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "a Fokker E.III was shown on the ground at the museum's Wings & Wheels open day (news page)"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22721": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Halberstadt D.IV",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "Halberstadt D.IV is an obscure type; verify identity"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22722": {
+  "url": "https://www.omaka.org.nz/mission-quest/stuka",
+  "serial": null,
+  "variant_site": "Stuka (dive bomber; variant not given)",
+  "status": "on_display",
+  "f": "A Ju 87 dive bomber forms one of the Dangerous Skies trail stops, which highlights its 'Trumpets of Jericho' sirens.",
+  "issues": [
+   "museum trail page confirms a Stuka exhibit but not replica status, marks or that it is outside the building (DB says outside) - location unverified"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22723": {
+  "url": "https://www.omaka.org.nz/mission-quest/lockheed-hudson",
+  "serial": null,
+  "variant_site": "Lockheed Hudson",
+  "status": "on_display",
+  "f": "An RNZAF-flown Hudson shown wrecked in a Pacific jungle crash diorama; it was one of the originals added in the 2019 Dangerous Skies refresh.",
+  "issues": [
+   "museum says original; NZ2049 and A-29A variant not stated by museum"
+  ],
+  "confidence": "medium",
+  "replica": "original (museum)"
+ },
+ "22724": {
+  "url": "https://www.omaka.org.nz/mission-quest/morane-saulnier",
+  "serial": null,
+  "variant_site": "Morane-Saulnier (type not given)",
+  "status": "on_display",
+  "f": "A Morane-Saulnier appears in the 'Women at War' trail stop, set alongside a Red Cross ambulance.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "museum confirms a Morane-Saulnier but not the BB type or serial 316"
+  ],
+  "confidence": "medium",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22725": {
+  "url": "https://www.omaka.org.nz/mission-quest/nieuport-24",
+  "serial": null,
+  "variant_site": "Nieuport 24",
+  "status": "on_display",
+  "f": "The Nieuport 24 is presented in the context of French ace Charles Nungesser, the 'Knight of Death'.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "presence confirmed by museum; replica status not stated"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22726": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Nieuport 27",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "'B2812' collides with Breguet 22701 'Marked 2812/13' - one is likely a seed error"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22727": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Pfalz D.III",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22728": {
+  "url": "https://www.omaka.org.nz/mission-quest/breguet-r-e-8",
+  "serial": null,
+  "variant_site": "R.E.8",
+  "status": "on_display",
+  "f": "Displayed as the R.E.8 'Sylvia', representing a machine that logged a record 440 hours with British forces.",
+  "issues": [
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "presence confirmed by museum; wording ('the real R.E.8 shown here') implies the exhibit represents an original airframe - consistent with replica; A4397 unverified"
+  ],
+  "confidence": "medium",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22729": {
+  "url": null,
+  "serial": null,
+  "variant_site": "S.E.5a",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "possibly linked to the 'Grid Caldwell' trail stop (Caldwell flew S.E.5a) - unconfirmed"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22730": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Siemens-Schuckert D.IV",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "registration N2160F vs DB 'Marked D1031/18' - unverified"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22731": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Sopwith Camel",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22732": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Sopwith Pup",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "a Sopwith Pup flew at the museum's Wings & Wheels open day (news page) - airworthy, may not be a static exhibit",
+   "possible duplicate with 22733 'Sopwith Scout' (Scout was the official name of the Pup)"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22733": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Sopwith Scout",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: replica; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "possible duplicate with 22732: 'Sopwith Scout' is the Pup's official name; A6192 is a Pup-serial-style number"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed by museum)"
+ },
+ "22734": {
+  "url": null,
+  "serial": null,
+  "variant_site": "Thomas-Morse S-4",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site has no per-airframe list; only generic Knights of the Sky text) - status set per method rule, likely actually on display if seed is correct",
+   "museum publishes no per-airframe pages or serials for WWI exhibits; serial unverified",
+   "Site says the Great War Collection is owned/provided by WingNut Films Productions (Jackson/Walsh); DB text attributes the loan to the '14-18 Aviation Heritage Trust' - not stated by museum",
+   "replica status per DB: original; museum says KotS mixes original, flyable and static replica aircraft but does not say which",
+   "DB itself says not itemised by aviationmuseum.eu"
+  ],
+  "confidence": "low",
+  "replica": "original (DB; unconfirmed by museum)"
+ },
+ "22735": {
+  "url": "https://www.omaka.org.nz/experiences/ww2-dangerous-skies",
+  "serial": null,
+  "variant_site": "Messerschmitt Bf 108",
+  "status": "on_display",
+  "f": "This Bf 108 was once owned and flown by Luftwaffe ace Franz Stigler, and was one of the original aircraft added in the 2019 Dangerous Skies refresh.",
+  "issues": [],
+  "confidence": "high",
+  "replica": "original (museum)"
+ },
+ "22736": {
+  "url": "https://www.classicfighters.co.nz/aircraft/spitfire-mk-xiv",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire Mk.XIV (Griffon 65)",
+  "status": "on_display",
+  "f": "An airworthy Griffon-engined Mk.XIV in SEAC colours that served in India, including the 1947-48 war, before being rebuilt after a 1996 Wanaka take-off crash. It belongs to Murray Miers' Omaka-based Chariots of Fire collection and returned to flight in 2015.",
+  "issues": [
+   "museum confirms a flying Mk.XIV in residence; serial (NH799) not stated by museum or Classic Fighters page, though the history matches",
+   "airworthy - may be absent for airshows"
+  ],
+  "confidence": "medium",
+  "replica": "original (museum: still flies)"
+ },
+ "22737": {
+  "url": "https://www.classicfighters.co.nz/aircraft/fw190-focke-wulf",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 190A-8/N (Flug Werk)",
+  "status": "on_display",
+  "f": "A Flug Werk new-build Fw 190A-8/N, first flown in Germany in 2004 and at Omaka since 2011 under the name 'Storm of Steel'. Owned by the Chariots of Fire Fighter Collection and flown only by Frank Parker in NZ.",
+  "issues": [
+   "variant: DB 'A' -> A-8/N per Classic Fighters (NZAMT airshow) page",
+   "replica/new-build confirmed by Classic Fighters; museum site itself does not say replica",
+   "airworthy - may be absent for airshows"
+  ],
+  "confidence": "medium",
+  "replica": "replica (Flug Werk new-build, per Classic Fighters)"
+ },
+ "22738": {
+  "url": "https://www.omaka.org.nz/mission-quest/battle-of-britain",
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum has a Battle of Britain diorama but never names a Hurricane; airframe and replica status unverified"
+  ],
+  "confidence": "low",
+  "replica": "replica (DB; unconfirmed)"
+ },
+ "22739": {
+  "url": "https://www.omaka.org.nz/experiences/yak-3-full-noise",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-3UA 'Full Noise' (Classic Fighters calls it Yak-3M)",
+  "status": "on_display",
+  "f": "One of ten Allison-powered new-production Yak-3s, damaged at Reno in 1999 and rebuilt at Omaka with a second seat. It raced twice at Reno as 'Full Noise' and sits in the Eastern Front display when not flying joyrides.",
+  "issues": [
+   "variant naming differs: museum Yak-3UA vs Classic Fighters Yak-3M",
+   "airworthy joyride aircraft (Warbirds Ltd) - not always on display"
+  ],
+  "confidence": "high",
+  "replica": "new-build (1990s production, not wartime original)"
+ },
+ "22740": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "museum news mentions John Smith's Tiger Moth taxiing at an open day - may or may not be ZK-BQB/NZ1467; no evidence it is a static exhibit"
+  ],
+  "confidence": "low",
+  "replica": "original"
+ },
+ "22741": {
+  "url": "https://www.classicfighters.co.nz/aircraft/a4-skyhawk",
+  "serial": "NZ6216",
+  "variant_site": "McDonnell Douglas A-4K Skyhawk",
+  "status": "on_display",
+  "f": "A tri-service Skyhawk that flew with the US Navy off Ranger and Hancock in Vietnam, then the Royal Australian Navy, and RNZAF 75 Squadron from 1984. Held on long-term loan from the Air Force Museum of New Zealand, it came to Omaka in 2011 and is rarely brought outside.",
+  "issues": [
+   "variant: DB A-4G vs A-4K per Classic Fighters (NZAMT) page (ex-RAN A-4G upgraded to A-4K standard)",
+   "not mentioned on omaka.org.nz itself; confirmed via Classic Fighters page",
+   "loan from Air Force Museum of NZ not noted in DB"
+  ],
+  "confidence": "medium",
+  "replica": "original"
+ }
+}

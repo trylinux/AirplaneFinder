@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Flughafen Berlin-Tempelhof (museum id 2129), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 2129,
+  "source_slug": "museum-2129",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 16976,
+      "expect": [
+        "C-54",
+        "45-0557"
+      ],
+      "url": "https://www.thf-berlin.de/ihr-besuch/dauerausstellungen/flugzeugklassiker-am-thf",
+      "description": "A 1945-built Skymaster of the Berlin Airlift 'Rosinenbomber' type, owned by the Deutsches Technikmuseum and kept on permanent loan in the Tempelhof hangars, where it can be seen on guided tours."
+    },
+    {
+      "id": 16977,
+      "expect": [
+        "Fw 200",
+        null
+      ],
+      "url": "https://www.thf-berlin.de/ihr-besuch/dauerausstellungen/flugzeugklassiker-am-thf",
+      "description": "The only surviving Condor, rebuilt over roughly two decades in Bremen by volunteers and partners for the Deutsches Technikmuseum and moved into Tempelhof's Hangar 7 in June 2021; the museum describes it as a 2000s reconstruction. It is kept tow-ready and shown on guided tours."
+    }
+  ]
+}

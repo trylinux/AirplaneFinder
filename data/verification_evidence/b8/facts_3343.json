@@ -1,0 +1,492 @@
+{
+ "25135": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/f-105-thunderchief/",
+  "serial": "63-8336",
+  "variant_site": "Republic F-105G Thunderchief",
+  "status": "on_display",
+  "f": "Built as an F-105F and later converted to the G-model Wild Weasel standard for hunting North Vietnamese SAM radars. It came to the museum from the Flying Heritage Collection and is on long-term loan from the National Museum of the USAF, displayed in the Vietnam War gallery.",
+  "issues": [
+   "On long-term loan from NMUSAF (not owned)"
+  ],
+  "confidence": "high"
+ },
+ "25136": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/curtiss-p-40b-tomahawk/",
+  "serial": "41-13297",
+  "variant_site": "Curtiss P-40B Tomahawk",
+  "status": "on_display",
+  "f": "Served with the 19th Pursuit Squadron at Wheeler Field and was in a repair hangar during the Pearl Harbor attack, then crashed on Oahu in January 1942 killing its pilot. Recovered in 1985-89 and restored to fly, it now sits in the museum's Pacific War exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "25137": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/messerschmitt-me-109/",
+  "serial": null,
+  "variant_site": "Messerschmitt Me 109 (G-10 per Battle for Berlin exhibit list)",
+  "status": "on_display",
+  "f": "Displayed in the museum's Battle for Berlin gallery, where the exhibit listing identifies it as a G-10.",
+  "issues": [
+   "Aircraft page gives no Werknummer; G-10 confirmed only by exhibit list, consistent with DB"
+  ],
+  "confidence": "high"
+ },
+ "25138": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/supermarine-spitfire-mk-ix/",
+  "serial": "BR601",
+  "variant_site": "Supermarine Spitfire Mk IX",
+  "status": "elsewhere",
+  "f": "BR601 was the sixth Mk IX conversion and flew 116 combat missions with 64, 453, 129, 316 and 165 Squadrons, including sorties by aces Tony Gaze and Colin Gray. Postwar it went to the South African Air Force as 5631 and was later restored to fly in New Zealand.",
+  "issues": [
+   "Serial mismatch: DB tail_number blank, museum identifies RAF serial BR601",
+   "Status mismatch: museum says operated from Worcester airport, not open to public (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25139": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/focke-wulf-fw-190-f-8/",
+  "serial": "931862 (also printed as 93182)",
+  "variant_site": "Focke-Wulf Fw 190F-8",
+  "status": "elsewhere",
+  "f": "\"White 1\" served with JG 5 in Norway and was shot down during the Battle of Førdefjord on 9 February 1945, lying on a hillside for decades. It was restored over about 25 years, finally at GossHawk Unlimited in Arizona.",
+  "issues": [
+   "Serial: museum page itself is inconsistent, giving both Wk Nr 93182 and 931 862 (931862 matches FAA per DB note)",
+   "Status: page only says it would move to Stow 'sometime in 2023'; no current display location stated (DB on_display)"
+  ],
+  "confidence": "low"
+ },
+ "25140": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/north-american-36/",
+  "serial": "42-83738",
+  "variant_site": "North American A-36A",
+  "status": "elsewhere",
+  "f": "This A-36A served as a trainer through the war, passed through several owners and the Wings of Yesterday museum, and joined Collings in the late 1980s. It wears the markings of the 86th Fighter Group's \"Baby Carmen\".",
+  "issues": [
+   "Status mismatch: based at Worcester airport, not open to public (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25141": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/vought-f4u-5nl-corsair/",
+  "serial": "124692",
+  "variant_site": "Vought F4U-5NL Corsair",
+  "status": "elsewhere",
+  "f": "BuNo 124692 flew night missions over Korea with VC-3 from USS Essex in 1951-52 and later served on Leyte, Tarawa and Boxer before being stricken in 1956. Collings restored it to its VC-3 markings and flies it.",
+  "issues": [
+   "Status mismatch: museum states the Corsair is not at the American Heritage Museum (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25142": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/north-american-6f-texan/",
+  "serial": null,
+  "variant_site": "North American AT-6F Texan",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Page is type-generic; no serial given"
+  ],
+  "confidence": "medium"
+ },
+ "25143": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/lockheed-t-33-shooting-star-static/",
+  "serial": null,
+  "variant_site": "Lockheed T-33 Shooting Star",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "Status mismatch: static at Stow, MA and stated not accessible currently (DB on_display)",
+   "No serial on museum page; DB 51-6953 unverified"
+  ],
+  "confidence": "medium"
+ },
+ "25144": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/grumman-tbm-avenger/",
+  "serial": null,
+  "variant_site": "Grumman TBM Avenger",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Page is type-generic; no BuNo or sub-variant given (DB 91733 / -3E unverified)"
+  ],
+  "confidence": "medium"
+ },
+ "25145": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/grumman-fm-2-wildcat/",
+  "serial": "86680",
+  "variant_site": "Grumman FM-2 Wildcat",
+  "status": "on_display",
+  "f": "BuNo 86680 was built at General Motors' Eastern Aircraft plants in New Jersey and never saw combat, but has a long Navy and civilian history. It is displayed inside the museum beside the Pacific Theater exhibit.",
+  "issues": [
+   "Serial mismatch: DB tail_number blank, museum gives BuNo 86680"
+  ],
+  "confidence": "high"
+ },
+ "25146": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/grumman-f6f-3n-hellcat/",
+  "serial": "41476",
+  "variant_site": "Grumman F6F-3N Hellcat",
+  "status": "on_display",
+  "f": "BuNo 41476 was accepted in January 1944 and served with night-fighter squadron VF(N)-76 detachments in the Pacific, later passing through several stateside units. After use as a Norfolk training airframe it flew again, then was displayed at Quantico and the Evergreen museum before restoration; it now stands beside the Pacific Theater exhibit.",
+  "issues": [
+   "Serial mismatch: DB tail_number blank, museum gives BuNo 41476 (page also has a one-off typo 41467)"
+  ],
+  "confidence": "high"
+ },
+ "25147": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/cessna-uc-78-bobcat/",
+  "serial": "3696",
+  "variant_site": "Cessna UC-78 Bobcat (text calls it a JRC-1)",
+  "status": "elsewhere",
+  "f": "Collings' example, c/n 3696, once flew with Revere Airlines after the war.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Variant: page title says UC-78 but text describes s/n 3696 as a Cessna JRC-1"
+  ],
+  "confidence": "medium"
+ },
+ "25148": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/fiesler-fi-156-storch/",
+  "serial": null,
+  "variant_site": "Fieseler Fi 156C Storch",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Museum presents it simply as an Fi 156C; no serial and no mention of the MS.500 identity in DB notes"
+  ],
+  "confidence": "medium"
+ },
+ "25149": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/1933-waco-uic/",
+  "serial": "3768",
+  "variant_site": "Waco UIC (1933)",
+  "status": "elsewhere",
+  "f": "Completed in 1933, it was flown by K-T Flying Service in Honolulu from 1938, and co-owner Bob Tyce was killed beside it at John Rodgers Field during the 7 December 1941 attack. It was dismantled the next day when civil flying was grounded and is now kept airworthy at Stow.",
+  "issues": [
+   "Serial mismatch: museum gives #3768, DB construction_number 3767",
+   "Status: kept at Stow home base, viewable at event weekends (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25150": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/waco-upf-7/",
+  "serial": "NC29324",
+  "variant_site": "Waco UPF-7",
+  "status": "elsewhere",
+  "f": "Built at Troy, Ohio in 1940 and still carrying its original civil registration, it was donated by Pierre Swick of Waitsfield, Vermont and fully restored.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25151": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/boeing-pt-17-stearman/",
+  "serial": null,
+  "variant_site": "Boeing PT-17 Stearman",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Page is type-generic; DB N450UR / ex-N2S-5 BuNo 61178 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25152": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/boeing-pt-17-stearman-41-8246-wasp-survivor/",
+  "serial": "41-8246",
+  "variant_site": "Boeing PT-17 Stearman (c/n 75-1805)",
+  "status": "under_restoration",
+  "f": "This Stearman, c/n 75-1805, has documented use as a trainer for the Women Airforce Service Pilots at Avenger Field, Texas. It is being restored to fly and will anchor a planned WASP exhibit.",
+  "issues": [
+   "DB construction_number blank; museum gives c/n 75-1805"
+  ],
+  "confidence": "high"
+ },
+ "25153": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/douglas-sbd-5-dauntless/",
+  "serial": "36177",
+  "variant_site": "Douglas SBD-5 Dauntless",
+  "status": "on_display",
+  "f": "BuNo 36177 was used for carrier qualification on Lake Michigan and ditched short of USS Wolverine in January 1944, staying underwater for more than five decades. After recovery it was shown at the Pearl Harbor Aviation Museum and came to AHM in 2022 via the National Naval Aviation Museum.",
+  "issues": [
+   "Serial mismatch: DB tail_number blank, museum gives BuNo 36177",
+   "Page carries a stale note about a summer-2025 move to a seasonal hangar"
+  ],
+  "confidence": "high"
+ },
+ "25154": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/stinson-l-5-sentinel/",
+  "serial": null,
+  "variant_site": "Stinson OY-1 Sentinel",
+  "status": "elsewhere",
+  "f": "A USMC air-ambulance Sentinel that served at Okinawa in 1945, restored to factory finish by Duncan Cameron and Tab-Air. It is on loan from a donor and shown in the annex hangar.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "On loan from a private donor, not yet owned"
+  ],
+  "confidence": "medium"
+ },
+ "25155": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/piper-l4-grasshopper-rosie-the-rocketer/",
+  "serial": "43-30426",
+  "variant_site": "Piper L-4H Grasshopper (msn 11717)",
+  "status": "on_display",
+  "f": "\"Rosie the Rocketer\" was Maj. Charles Carpenter's bazooka-armed L-4H with Patton's Third Army, credited with knocking out German armor. It hangs in the War in Europe gallery behind the Panther tank and is kept airworthy.",
+  "issues": [
+   "Variant mismatch: DB variant blank, museum says L-4H",
+   "Serial mismatch: DB tail blank, museum gives 43-30426 / msn 11717"
+  ],
+  "confidence": "high"
+ },
+ "25156": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/lockheed-p-38-lightning/",
+  "serial": "44-53186",
+  "variant_site": "Lockheed P-38L-5-LO Lightning",
+  "status": "elsewhere",
+  "f": "Built as a P-38L-5-LO and diverted toward photo-recon conversion, 44-53186 became a postwar survey aircraft (NL62350, later N505MH) and was displayed at the Evergreen museum before Collings acquired it in 2016.",
+  "issues": [
+   "Variant mismatch: DB variant blank, museum says P-38L-5-LO",
+   "Serial mismatch: DB tail blank, museum gives 44-53186 (ex N505MH)",
+   "Status mismatch: operating out of Worcester airport, not open to public (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25157": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/nieuport-28/",
+  "serial": null,
+  "variant_site": "Nieuport 28 (1918)",
+  "status": "on_display",
+  "f": "An original late-1918 French-built Nieuport 28 imported for the US Army Air Service, later a Hollywood film aircraft in the Mantz-Tallman collection. Restored in Sweden by Mikael Carlson in Douglas Campbell's markings, it has been displayed at the museum since 2022.",
+  "issues": [
+   "No serial given by museum"
+  ],
+  "confidence": "high"
+ },
+ "25158": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/curtissfboat/",
+  "serial": null,
+  "variant_site": "Curtiss Model F Flying Boat (1914)",
+  "status": "elsewhere",
+  "f": "Rebuilt by Century Aviation around original tail surfaces, controls and the data plate of a Model F that crashed in Connecticut in 1915. It first flew again at Moses Lake, Washington in September 2018.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25159": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/1909-curtiss-pusher/",
+  "serial": null,
+  "variant_site": "Curtiss Pusher (1909)",
+  "status": "elsewhere",
+  "f": "Restored to airworthiness by Century Aviation from 84 original airframe parts found in a Massachusetts attic plus an OX-5 engine found in Pennsylvania.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25160": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/1911-wright-vin-fiz-replica/",
+  "serial": null,
+  "variant_site": "Wright Vin Fiz (replica)",
+  "status": "elsewhere",
+  "f": "A replica built with the same methods used for original Wright flyers.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "25161": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/1909-bleriot-type-xi/",
+  "serial": null,
+  "variant_site": "Blériot Type XI (replica)",
+  "status": "elsewhere",
+  "f": "A later-built example that flew on the West Coast and was restored in the early 1980s with an 80 hp Continental in place of the Anzani engine.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB on_display)",
+   "Museum index labels it a replica, while page text describes it as a later-produced machine"
+  ],
+  "confidence": "medium"
+ },
+ "25162": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/junkers-ju-87d-5-stuka/",
+  "serial": "131587",
+  "variant_site": "Junkers Ju 87D-5 Stuka",
+  "status": "under_restoration",
+  "f": "Werknummer 131587 flew as Q9+CH with 1./SG 5 in Finland and was abandoned on a frozen lake in April 1944 after running low on fuel. Recovered largely intact, it is being restored at facilities in Europe.",
+  "issues": [
+   "DB construction_number blank; museum gives Werknummer 131587"
+  ],
+  "confidence": "high"
+ },
+ "25163": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/republic-p-47-thunderbolt/",
+  "serial": "45-49167",
+  "variant_site": "Republic P-47D-40-RA Thunderbolt",
+  "status": "under_restoration",
+  "f": "Built at Evansville in 1945 and first assigned to the WASP pilot school at Avenger Field, it later served the Peruvian Air Force and was displayed at the NMUSAF. It is under restoration to fly at American Aero Services in Florida.",
+  "issues": [
+   "Variant mismatch: DB variant blank, museum says P-47D-40-RA",
+   "Serial mismatch: DB tail blank, museum gives 45-49167"
+  ],
+  "confidence": "high"
+ },
+ "25165": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/fairchild-pt-19a-tuskegee-airmen/",
+  "serial": "43-31512",
+  "variant_site": "Fairchild PT-19A (Aeronca-built)",
+  "status": "under_restoration",
+  "f": "An Aeronca-built PT-19A delivered in February 1944 and assigned to the primary school at Tuskegee AAF; it is described as the last known survivor used to train Tuskegee Airmen. Restoration to fly moved to Mikael Carlson in Sweden in 2025.",
+  "issues": [
+   "Serial mismatch: DB tail blank, museum gives 43-31512 (serial 9504AE)"
+  ],
+  "confidence": "high"
+ },
+ "25166": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25167": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25168": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25169": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25170": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25171": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25172": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25173": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25174": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25177": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25178": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: absent from AHM aircraft collection pages and exhibit lists (may be a Collings Foundation airframe elsewhere, sold, or stored)"
+  ],
+  "confidence": "medium"
+ },
+ "25175": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "Not listed by museum: the museum's only PBY is BuNo 2459, which secondary source airhistory.net ties to N459CF (ex-MLD 16-218), not DB's N983CF",
+   "Possible identity confusion with the museum's PBY; see missing list"
+  ],
+  "confidence": "medium"
+ },
+ "25176": {
+  "url": "https://www.americanheritagemuseum.org/aircrafts/grumman-g-21-goose/",
+  "serial": "N985R",
+  "variant_site": "Grumman JRF-5 / G-21A Goose",
+  "status": "elsewhere",
+  "f": "JRF-5 BuNo 84791 served the Coast Guard at Biloxi, was civilianised in 1954 as N4763C with Ellis Air Lines and spent some 60 years flying in Alaska. Re-registered N985R after a 2002-03 rebuild, it was ferried to New England in 2014.",
+  "issues": [
+   "Status: located at the museum's Hangar Annex in Stow, MA (separate site from the Hudson building), open only on select special-event weekends (DB in_storage)",
+   "Page exists but is not linked from the aircraft index",
+   "DB construction_number B-86 not on page; museum gives BuNo 84791"
+  ],
+  "confidence": "medium"
+ }
+}

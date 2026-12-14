@@ -1,0 +1,16 @@
+{
+  "museum_id": 3339,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.6thcavalrymuseum.com/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "6thcavalrymuseum.com now serves unrelated gambling spam; the domain has lapsed."
+  }
+}

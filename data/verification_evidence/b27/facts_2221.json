@@ -1,0 +1,42 @@
+{
+ "16973": {
+  "url": "https://www.fliegermuseum-badwoerishofen.com/fliegermuseum/presse/",
+  "serial": null,
+  "variant_site": "Me 109 (no sub-variant given)",
+  "status": "not_on_site",
+  "f": "A Bf 109 built up by club member Karl Neumeier and brought into the hall around 2007, which drew many visitors and press coverage. The club now states that the aircraft is no longer kept at the museum.",
+  "issues": [
+   "mismatch vs DB: status (museum press page states the Me 109 is no longer at the museum; DB says on_display)",
+   "variant G-10 and marking '7' not confirmed by museum",
+   "replica status not stated by museum (DB says replica fuselage)",
+   "source note: first-party: museum website; also /fliegermuseum/museumschronik/"
+  ],
+  "confidence": "high"
+ },
+ "16974": {
+  "url": "https://www.fliegermuseum-badwoerishofen.com/fliegermuseum/museumschronik/",
+  "serial": null,
+  "variant_site": "MiG 21 (no sub-variant given)",
+  "status": "on_display",
+  "f": "Ex-East German MiG-21 bought in 1994 from Rothenburg in Upper Lusatia, the airframe that started the club's collection; it moved into the 1934 glider hangar in 1998 and now sits on an auxiliary undercarriage sourced from the same region. Visitors are allowed to sit in its cockpit on museum days.",
+  "issues": [
+   "serial 23+38 not confirmed by museum site",
+   "variant MF not confirmed by museum site",
+   "DB 'fuselage only' questionable: museum chronicle says the wings were stored separately on arrival in 1994; current wing fit not stated",
+   "source note: first-party: museum website"
+  ],
+  "confidence": "medium"
+ },
+ "16975": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of an SG 38 or 'Oskar' on museum site; only a content-less 2011 archive entry 'Oberschleißheim SG38' (excursion)"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 3093,
+  "aircraft_patches": [
+    {
+      "id": 23487,
+      "expect": [
+        "Karhu 48",
+        "OH-VKK"
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "The museum exhibits the Karhu 48 prototype as a bare fuselage frame."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

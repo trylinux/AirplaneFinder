@@ -2,6 +2,8 @@ import csv,glob,json,re,collections,unicodedata,sys
 sys.path.insert(0,'/home/claude/pipeline')
 from fam2 import base, norm_mfr, load
 from overrides import MOVE, REPLACE
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+from alias_exclusions import excluded
 
 # ---------- curated table ----------
 TAB={}
@@ -79,7 +81,11 @@ def main():
         new_mn=cur_mn; move_to_aircraft_name=None
         approved=set()
         if t:
-            approved={t["canon"]}|set(t["aka"])|set(t["rules"].values())
+            # A variant rule names the primary name of ONE model in the family
+            # (AH-1=Cobra). Unioning every rule's value into every member is
+            # what put "Cobra" on 668 UH-1s; only this record's own rule counts.
+            own_rule=t["rules"].get((x.get("model") or "").strip())
+            approved={t["canon"]}|set(t["aka"])|({own_rule} if own_rule else set())
             approved={s for s in approved if s}
             want=t["rules"].get((x.get("model") or "").strip()) or t["canon"]
             if not cur_mn and want:
@@ -107,6 +113,8 @@ def main():
         add=set()
         for n in names: add|=variants(n)
         add|=dashless(x.get("model"), x.get("variant"))
+        # never add a name that alias_exclusions.tsv says belongs to another type
+        add={n for n in add if not excluded(x.get("model"), x.get("variant"), n)}
         have={s.lower() for s in cur_al}
         newal=cur_al+[s for s in sorted(add) if s.lower() not in have and not _dupe(s,have)]
         body={}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2719,
+  "aircraft_patches": [
+    {
+      "id": 21536,
+      "expect": [
+        "DSA-1",
+        "CF-RKN"
+      ],
+      "set": {
+        "construction_number": "PH-1"
+      },
+      "why": "The museum's collections portal (journey log book, accession 2006.3.2) gives the Miniplane's manufacturer serial as PH-1."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

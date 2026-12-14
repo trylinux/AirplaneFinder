@@ -1,0 +1,38 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-07",
+  "note": "Resolution of the 26 'possible relink' rows in the top-up review. Five airframes move to the museum whose own pages show them (location wins); one registration is corrected from the CASA register. Guarded on museum link, model and tail. Run with --apply --delete (the old links are removed after the new ones are posted).",
+  "relinks": [
+    {"aircraft_id": 14168, "from_museum_id": 2031, "to_museum_id": 1942, "expect": ["Buccaneer", "XX899"], "display_status": "under_restoration",
+     "why": "Newark Air Museum's own restoration page lists 'Blackburn Buccaneer S.2B (cockpit) XX899' as a major project ('Reassemble & repaint'), and its aircraft list includes it."},
+    {"aircraft_id": 14664, "from_museum_id": 2068, "to_museum_id": 1942, "expect": ["Phantom", "XV490"], "display_status": "on_display",
+     "why": "Newark Air Museum's own aircraft list includes 'McDonnell Douglas Phantom FGR.2 (cockpit) XV490'."},
+    {"aircraft_id": 23191, "from_museum_id": 3042, "to_museum_id": 3041, "expect": ["Bo 105", "LN-OSZ"], "display_status": "on_display",
+     "why": "Norsk Luftfartsmuseum's own page: LN-OSZ came down from Norsk Luftambulanse's plinth at Drøbak on 1 June 2015, moved to Bodø, and stands in the civil exhibition."},
+    {"aircraft_id": 23463, "from_museum_id": 3078, "to_museum_id": 3067, "expect": ["Muu 13", "OY-XES"], "display_status": "on_display",
+     "why": "Danmarks Flymuseum's own page: OY-XES moved from Stevns Museum to Danmarks Flymuseum on 9 April 2019 after a museum merger."},
+    {"aircraft_id": 23580, "from_museum_id": 3124, "to_museum_id": 3092, "expect": ["CM.170", "FM-33"], "display_status": "on_display",
+     "why": "Suomen Ilmavoimamuseo's own exhibition page lists 'Fouga CM 170 Magister (FM-33)' among its sit-in cockpit sections."}
+  ],
+  "aircraft_patches": [
+    {"id": 14168, "museum_id": 2031, "expect": ["Buccaneer", "XX899"],
+     "set": {"description": "Cockpit section, in 12 Squadron markings. Newark Air Museum lists it among its major restoration projects, to be reassembled and repainted."},
+     "why": "Description followed the airframe's old location."},
+    {"id": 14664, "museum_id": 2068, "expect": ["Phantom", "XV490"],
+     "set": {"description": "Cockpit section, in 92 Squadron markings. Newark Air Museum lists it in its aircraft collection."},
+     "why": "Description followed the airframe's old location."},
+    {"id": 23191, "museum_id": 3042, "expect": ["Bo 105", "LN-OSZ"],
+     "set": {"description": "Norsk Luftambulanse flew LN-OSZ as an air ambulance from 1984 to 2005, rotating between bases to cover the other helicopters' servicing. It then stood on a plinth outside the company's Drøbak office until 1 June 2015, when it moved to the Norwegian Aviation Museum at Bodø. It is shown in Norsk Luftambulanse colours in the civil exhibition."},
+     "why": "The old text ('held for restoration') described the wrong site."},
+    {"id": 23463, "museum_id": 3078, "expect": ["Muu 13", "OY-XES"],
+     "set": {"model": "Mü 13", "construction_number": "107", "model_name": "Bergfalke",
+             "description": "A two-seat Scheibe Mü 13E Bergfalke training glider, built at Dachau in 1952 as construction number 107. It went to Stevns Museum on retirement in 2002 and was transferred to Danmarks Flymuseum on 9 April 2019, arriving in very good condition with its full documentation."},
+     "why": "Model was misspelt 'Muu 13'; c/n and history from Danmarks Flymuseum's own page."},
+    {"id": 23580, "museum_id": 3124, "expect": ["CM.170", "FM-33"],
+     "set": {"description": "Front fuselage section of Magister FM-33, shown at the Finnish Air Force Museum as a sit-in cockpit for visitors. The museum notes that its sit-in cockpit sections are not catalogued museum objects; its complete Magister on display is FM-45."},
+     "why": "The old text placed it at Savo Vocational College."},
+    {"id": 21951, "museum_id": 2854, "expect": ["CJ-1", "VH-CJS"],
+     "set": {"tail_number": "VH-CBS"},
+     "why": "The HARS Starlet is VH-CBS, the rebuilt original prototype (Wikipedia, photos at HARS). VH-CJS is currently a Nanchang CJ-6 on the CASA register."}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "museum_id": 29,
+  "aircraft_patches": [
+    {
+      "id": 8664,
+      "expect": [
+        "O-1",
+        null
+      ],
+      "set": {
+        "tail_number": "24712",
+        "aliases": [
+          "L-19",
+          "Bird Dog",
+          "O1",
+          "O1E",
+          "L19",
+          "BirdDog",
+          "O-1F",
+          "L-19E"
+        ]
+      },
+      "why": "24712, built as an L-19E and shown as an O-1F, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,28 @@
+{
+ "19022": {
+  "url": "https://musee.memorial-pegasus.com/en/planeur-horsa/",
+  "serial": "PF800",
+  "variant_site": "Airspeed Horsa (full-size replica)",
+  "status": "on_display",
+  "f": "A life-size reproduction of a Horsa assault glider, built for the 60th anniversary of D-Day, that stands in the memorial's park. The Prince of Wales opened it to the public in June 2004.",
+  "issues": [
+   "mismatch vs DB: replica not noted (is_replica=false but museum calls it a full-size replica/copy)",
+   "serial PF800 not stated on museum pages; settled via secondary source AirHistory.net search listings (PF800, Airspeed AS-58 Horsa (replica))",
+   "first-party: museum's own site musee.memorial-pegasus.com (Horsa Glider page and The museum history page)"
+  ],
+  "confidence": "medium"
+ },
+ "19021": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site mentions only the Horsa replica; no original Horsa fuselage/wreckage is mentioned on any page checked (Horsa Glider, The museum, 6th Airborne Division, Pegasus Bridge, News)",
+   "possible duplicate: may be a second seed record for the same Horsa exhibit as 19022, or a bad seed record"
+  ],
+  "confidence": "low"
+ }
+}

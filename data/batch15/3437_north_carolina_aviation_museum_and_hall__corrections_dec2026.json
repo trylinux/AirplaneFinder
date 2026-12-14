@@ -1,0 +1,32 @@
+{
+  "museum_id": 3437,
+  "aircraft_patches": [
+    {
+      "id": 25749,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "tail_number": "NC1776",
+        "construction_number": "6600",
+        "variant": "F-65"
+      },
+      "why": "NC1776, s/n 6600, J3F-65, per the museum's Flitfire page."
+    },
+    {
+      "id": 25757,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum shows it as a 3/4-scale P-51 replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

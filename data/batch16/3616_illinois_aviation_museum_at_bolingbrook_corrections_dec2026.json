@@ -1,0 +1,63 @@
+{
+  "museum_id": 3616,
+  "aircraft_patches": [
+    {
+      "id": 26603,
+      "expect": [
+        "E.III",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum labels it a replica."
+    },
+    {
+      "id": 26604,
+      "expect": [
+        "11",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum labels it a replica."
+    },
+    {
+      "id": 26605,
+      "expect": [
+        "12",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum labels it a replica."
+    },
+    {
+      "id": 26606,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum labels it a replica."
+    },
+    {
+      "id": 26598,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "'Stubby' has no wings or tail (ejection-seat trainer), per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

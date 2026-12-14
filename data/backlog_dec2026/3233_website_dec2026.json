@@ -1,0 +1,17 @@
+{
+  "museum_id": 3233,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.dartairport.com"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "The domain returns an empty parked page."
+  }
+}

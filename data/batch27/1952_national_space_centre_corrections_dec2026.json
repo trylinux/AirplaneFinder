@@ -1,0 +1,34 @@
+{
+  "museum_id": 1952,
+  "aircraft_patches": [
+    {
+      "id": 16258,
+      "expect": [
+        "Blue Streak",
+        null
+      ],
+      "set": {
+        "tail_number": "F16",
+        "aliases": [
+          "Europa",
+          "L2000-73"
+        ]
+      },
+      "why": "The museum's collection page: Blue Streak #F16, the last one built (object L2000-73), on loan from National Museums Liverpool."
+    },
+    {
+      "id": 16260,
+      "expect": [
+        "Soyuz",
+        null
+      ],
+      "set": {
+        "variant": "7K-OK"
+      },
+      "why": "The museum's collection page calls its Soyuz a 7K-OK (object 2000-54)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

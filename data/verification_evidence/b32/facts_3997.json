@@ -1,0 +1,31 @@
+{
+ "29648": {
+  "url": "https://www.fligermusee.lu/en/home/",
+  "serial": null,
+  "variant_site": "Klemm (1934 monoplane; no variant given by museum)",
+  "status": "on_display",
+  "f": "Luxembourg's restored 1934 Klemm light monoplane, finished with bright red wings, is the centrepiece of the Mondorf collection and hangs in the glazed upper level of the pavilion; the museum also screens a film about its history.",
+  "issues": [
+   "first-party site (fligermusee.lu home + news 2024-03-07, 2026-10-27) names the Klemm but gives no registration or variant; LX-MAF and 'L25d VIIR' only from secondary aviationmuseum.eu list",
+   "mismatch vs DB: variant \u2014 DB 'R-15' vs secondary 'L25d VII R'; verify",
+   "museum site gives build year 1934 (home) but 1935 in a 2024 news piece",
+   "museum temporarily closed to the public since 2026-09-30 for renovation (reopening planned 2027); exhibit not currently viewable"
+  ],
+  "confidence": "medium"
+ },
+ "29649": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no Cessna 140 or LX-DIS anywhere on fligermusee.lu; absent from secondary aviationmuseum.eu collection list (LX-BSM, LX-MAF, LX-CPG, 54AC, balloon)",
+   "DB description's link to 'oldest preserved wooden aircraft flown in Luxembourg since 1946' is unlikely: Cessna 140 has an all-metal fuselage",
+   "web search shows LX-DIS in a 2013 accident record (aviation-safety.net, unread: 403) \u2014 possible bad seed record",
+   "museum temporarily closed since 2026-09-30 for renovation"
+  ],
+  "confidence": "low"
+ }
+}

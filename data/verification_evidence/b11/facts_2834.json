@@ -1,0 +1,276 @@
+{
+ "21450": {
+  "url": "https://www.vintagewings.ca/hurricane-mk-xii",
+  "serial": "RCAF 5447 (CCF c/n 46002), CF-TPM",
+  "variant_site": "Canadian Car & Foundry Hawker Hurricane Mk XII",
+  "status": "on_display",
+  "f": "A Canadian Car and Foundry-built Mk XII bought from Saskatchewan restorer Harry Whereatt in 2007 and rebuilt by Vintech Aero over roughly 15 years. It wears the 242 (Canadian) Squadron markings of Hurricane I P2961, honouring Willie McKnight DFC and Bar.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21451": {
+  "url": "https://www.vintagewings.ca/mustang",
+  "serial": "USAAF 44-73463 / RCAF 9575 (NAA c/n 122-39922), CF-VPM",
+  "variant_site": "North American P-51D Mustang (RCAF Mustang IV)",
+  "status": "on_display",
+  "f": "A 1944 P-51D, ex-USAAF 44-73463 and RCAF 9575, flown in 442 Squadron markings and dedicated to Ottawa brothers Larry and Rocky Robillard. It took Best P-51 at Oshkosh 2001.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21452": {
+  "url": "https://www.vintagewings.ca/spitfire",
+  "serial": "TE294, C-GYQQ",
+  "variant_site": "Supermarine Spitfire Mk IX",
+  "status": "on_display",
+  "f": "TE294 is a 1945 Castle Bromwich Mk IX recovered as wreckage from South Africa, begun as a Comox Air Force Museum millennium project and completed in Gatineau by Vintech Aero. It flies as 442 Squadron MK304 honouring Arnold Roseland and won awards at Oshkosh 2018.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum identifies it by RAF serial TE294; DB tail is ex-SAAF 5519 (same airframe per C-GYQQ). Prefer TE294 as tail, keep 5519 as alias",
+   "variant: museum says Mk IX (DB HF.IX \u2014 museum gives no HF/LF sub-mark)"
+  ],
+  "confidence": "high"
+ },
+ "21453": {
+  "url": "https://www.vintagewings.ca/supermarine-spitfire-mk-xvi",
+  "serial": "SL721, OO-XVI",
+  "variant_site": "Supermarine Spitfire Mk XVI",
+  "status": "elsewhere",
+  "f": "SL721 was in the collection from 2002 to 2018 in the markings of 421 Squadron pilot William Harper. It was sold in 2018 to an owner in Belgium and flown from Brasschaat as the first Spitfire registered there in decades.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum's former-aircraft (Boneyard) page says sold to Belgium in 2018"
+  ],
+  "confidence": "high"
+ },
+ "21454": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Spitfire XIV (U14-6) on current fleet or Boneyard (former aircraft) pages; likely bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "21455": {
+  "url": "https://www.vintagewings.ca/lysander",
+  "serial": null,
+  "variant_site": "National Steel Car-built Westland Lysander III",
+  "status": "on_display",
+  "f": "A Canadian-built (National Steel Car, Malton) Lysander III owned by Lysander Funds Ltd and operated with the collection. It is dedicated to Andy Carswell AFC and painted as the first Lysander off the Malton line.",
+  "issues": [
+   "serial 2365 / C-FVZZ not given on museum page; matched by type only",
+   "variant: museum says III (DB IIIA)"
+  ],
+  "confidence": "medium"
+ },
+ "21456": {
+  "url": "https://www.vintagewings.ca/p40-kittyhawk",
+  "serial": "A29-414",
+  "variant_site": "Curtiss P-40N Kittyhawk",
+  "status": "elsewhere",
+  "f": "An ex-RAAF/RNZAF Kittyhawk recovered from Tadji, Papua New Guinea, and rebuilt by Pioneer Aviation in New Zealand; it flew in 260 Squadron markings honouring Stocky Edwards. Sold to a US buyer in 2021.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold 2021",
+   "variant: museum says P-40N (DB Kittyhawk IV \u2014 equivalent)"
+  ],
+  "confidence": "high"
+ },
+ "21457": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F4U-4 / BuNo 97359 / N240CF on current fleet or Boneyard pages; museum's only identified Corsair is FG-1D 92106 \u2014 likely bad seed record or confusion with 21458"
+  ],
+  "confidence": "medium"
+ },
+ "21458": {
+  "url": "https://www.vintagewings.ca/corsair",
+  "serial": "BuNo 92106 (Goodyear c/n 3367), C-GVWC",
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "on_display",
+  "f": "A Goodyear-built FG-1D, BuNo 92106, painted as Royal Navy KD658 of 1841 Squadron aboard HMS Formidable. It is dedicated to Robert Hampton Gray VC, the last Canadian awarded the Victoria Cross.",
+  "issues": [
+   "mismatch vs DB: registration \u2014 museum gives C-GVWC; DB description/alias say N106FG (likely a prior US reg)",
+   "Boneyard (former aircraft) page also shows a 'Goodyear FG-1D Corsair' tile with a broken link \u2014 possible departure; current fleet page still lists it, so kept on_display"
+  ],
+  "confidence": "medium"
+ },
+ "21459": {
+  "url": "https://www.vintagewings.ca/fairey-swordfish-iii",
+  "serial": null,
+  "variant_site": "Fairey Swordfish III (Royal Canadian Navy markings)",
+  "status": "elsewhere",
+  "f": "The collection's Swordfish, dedicated to Swordfish observer Cdr Terry Goddard RCN, was sold in 2019 to White Waltham Airfield Ltd in the UK to fly there.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold to UK 2019",
+   "mismatch vs DB: variant \u2014 museum says Mk III; DB says IV",
+   "serial HS554 / G-RNMZ not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21460": {
+  "url": "https://www.vintagewings.ca/hawker-hurricane-mk-iv",
+  "serial": null,
+  "variant_site": "Hawker Hurricane Mk IV",
+  "status": "elsewhere",
+  "f": "Flown by the collection in 6 Squadron desert markings honouring Bunny McLarty, this Mk IV was sold in 2018, re-registered OO-HUR at Antwerp, and later repainted as BZ150 for a move to the Czech Republic.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold 2018 (OO-HUR matches DB)",
+   "serial KZ321 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21461": {
+  "url": "https://www.vintagewings.ca/north-american-f-86-sabre",
+  "serial": null,
+  "variant_site": "Canadair Sabre V",
+  "status": "elsewhere",
+  "f": "The Golden Hawks-painted Hawk One Sabre honoured Fern Villeneuve and flew airshows from 2009 to 2018. It was sold in 2018 to Jetfighter-3 LLC in Florida as N386BB.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold 2018 (now N386BB); DB C-GSBR is outdated",
+   "serial 23314 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21462": {
+  "url": "https://www.vintagewings.ca/fleet-finch",
+  "serial": "RCAF 4462",
+  "variant_site": "Fleet Finch (Model 16)",
+  "status": "on_display",
+  "f": "Finch RCAF 4462 is the very aircraft Hart Finley DFC learned to fly on at No. 4 EFTS Windsor Mills, and it is dedicated to him. It flies as part of the Yellow Wings training-aircraft programme.",
+  "issues": [
+   "variant: museum does not give the Model 16 sub-type (DB 'Fleet II')",
+   "registration C-FPFF not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21463": {
+  "url": "https://www.vintagewings.ca/cornell",
+  "serial": "RCAF 10712",
+  "variant_site": "Fleet-built Fairchild Cornell (PT-26 family)",
+  "status": "on_display",
+  "f": "Cornell 10712 was bought as war surplus at Windsor Mills in 1955 and acquired by the collection in 2010, then rebuilt spinner-to-rudder largely by volunteers. It honours BCATP instructor Archie Pennie.",
+  "issues": [
+   "registration CF-YQR not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21464": {
+  "url": "https://www.vintagewings.ca/fox-moth",
+  "serial": "c/n 4033 (ex G-ACAJ)",
+  "variant_site": "de Havilland DH-83 Fox Moth",
+  "status": "on_display",
+  "f": "Built at Stag Lane as c/n 4033 and first registered G-ACAJ for the Prince of Wales's Royal Flight in 1932. It is now owned and operated by Blake Reid and flown with the collection.",
+  "issues": [
+   "serial: DB tail empty \u2014 add c/n 4033 / G-ACAJ",
+   "registration CF-YPM not stated by museum",
+   "ownership: museum says owned by Blake Reid (offered for sale years ago, still on current fleet page)"
+  ],
+  "confidence": "high"
+ },
+ "21465": {
+  "url": "https://www.vintagewings.ca/harvard",
+  "serial": "RCAF 20451 (CCF4-242), CF-ROA",
+  "variant_site": "Canadian Car & Foundry Harvard 4",
+  "status": "on_display",
+  "f": "A 1952 Canadian Car & Foundry Harvard 4 painted as RCAF 2866 of No. 2 SFTS Uplands, the High Flight Harvard honouring poet John Gillespie Magee.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21466": {
+  "url": "https://www.vintagewings.ca/de-havilland-dh-82-tiger-moth",
+  "serial": "RCAF 8869, CF-DHQ",
+  "variant_site": "de Havilland Canada DH-82C Tiger Moth",
+  "status": "elsewhere",
+  "f": "RCAF 8869 was one of two Tiger Moths the collection has operated; it now appears only on the museum's former-aircraft (Boneyard) page.",
+  "issues": [
+   "mismatch vs DB: status \u2014 Tiger Moth is on the Boneyard (former aircraft) page and not in the current fleet list; destination not stated"
+  ],
+  "confidence": "medium"
+ },
+ "21468": {
+  "url": "https://www.vintagewings.ca/chipmunk-18025",
+  "serial": "RCAF 18025, CF-RRI",
+  "variant_site": "de Havilland Canada DHC-1 Chipmunk",
+  "status": "on_display",
+  "f": "RCAF 18025, formerly flown by the Gatineau Gliding Club as CF-RRI, is dedicated to Wing Commander Russ Bannock DSO DFC, who flew the first Chipmunk.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "21469": {
+  "url": "https://www.vintagewings.ca/de-havilland-dhc-2-beaver",
+  "serial": null,
+  "variant_site": "de Havilland Canada DHC-2 Beaver",
+  "status": "elsewhere",
+  "f": "The collection's original Beaver, ex-Kenyan military and dedicated to test pilots George Neal and Russ Bannock, was sold in 2013 to Flying Turtle Aviation of Edmonton.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold 2013",
+   "the current /beaver page is a DIFFERENT Beaver (Potter collection, amphibian) \u2014 not this record; see missing file",
+   "serial 111 / N542RP not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21470": {
+  "url": "https://www.vintagewings.ca/beech-d-17s-staggerwing",
+  "serial": null,
+  "variant_site": "Beech D17S Staggerwing",
+  "status": "elsewhere",
+  "f": "Founder Michael Potter's first historic aircraft, this D17S was sold to an Alberta owner in 2011.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says sold 2011",
+   "variant: museum calls it D17S (DB UC-43 Traveler \u2014 military equivalent)",
+   "serial 43-10826 / CF-GKY not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21471": {
+  "url": "https://www.vintagewings.ca/boeing-pt-27-stearman",
+  "serial": "FJ875",
+  "variant_site": "Boeing PT-27 Stearman",
+  "status": "elsewhere",
+  "f": "PT-27 FJ875 is one of the few survivors of the 300 used to train RAF students in Alberta in 1942, and was dedicated to Harry Hannah. It was damaged in 2013 and is listed with former aircraft, under restoration in Quebec.",
+  "issues": [
+   "mismatch vs DB: status \u2014 on Boneyard (former aircraft) page; damaged 2013, restoration in Quebec",
+   "serial: museum uses RCAF FJ875; DB tail 42-15736 (USAAF) not confirmed by museum \u2014 add FJ875 as alias"
+  ],
+  "confidence": "high"
+ },
+ "21472": {
+  "url": "https://www.vintagewings.ca/waco-taperwing-ato",
+  "serial": null,
+  "variant_site": "WACO Taperwing A.T.O.",
+  "status": "elsewhere",
+  "f": "Ex-NC-8531, first owned by racer Johnny Livingston and refitted with standard wings in 1931; it flew with the collection as a Taperwing until released in 2012.",
+  "issues": [
+   "mismatch vs DB: status \u2014 museum Boneyard page says released 2012",
+   "variant: museum presents it as Taperwing ATO (DB ASO; airframe carried ASO wings from 1931)",
+   "registration CF-BPM not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "21473": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Aeronca Champ on current fleet or Boneyard pages; likely bad seed record or private aircraft"
+  ],
+  "confidence": "medium"
+ },
+ "21474": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Decathlon on current fleet or Boneyard pages; likely bad seed record or private aircraft"
+  ],
+  "confidence": "medium"
+ }
+}

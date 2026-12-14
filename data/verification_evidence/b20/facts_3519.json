@@ -1,0 +1,95 @@
+{
+ "26152": {
+  "url": "https://www.aviationheritagepark.com/aircraft/f-111-aardvark/",
+  "serial": "178 (tail number; consistent with 74-0178)",
+  "variant_site": "General Dynamics F-111F",
+  "status": "on_display",
+  "f": "Tail 178 flew as right wingman to mission commander Arnold Franklin on the 1986 El Dorado Canyon raid on Libya and later, in Desert Storm, delivered a laser-guided bunker-buster that struck its target on the war's final night. As one of the last four F-111s built, it took part in the 1996 Fort Worth retirement ceremony and the final four-ship flight to Davis-Monthan. It is on loan from the National Museum of the USAF.",
+  "issues": [
+   "museum gives only short tail '178'; full serial 74-0178 and c/n E2-96 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "26151": {
+  "url": "https://www.aviationheritagepark.com/aircraft/phantom-550/",
+  "serial": "66-7550",
+  "variant_site": "McDonnell Douglas F-4D Phantom II",
+  "status": "on_display",
+  "f": "On 16 April 1972 Dan Cherry and WSO Jeff Feinstein downed a MiG-21 over North Vietnam in this Phantom; the MiG pilot survived and attended the park's 2009 opening. Built in 1967 and retired in 1989 after more than 6,000 hours, it reached the park in December 2005 and went on display in its original colours in October 2008, on loan from the National Museum of the USAF.",
+  "issues": [
+   "c/n 2085 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "26153": {
+  "url": "https://www.aviationheritagepark.com/aircraft/grumman-panther-f9f/",
+  "serial": "BuNo 125992",
+  "variant_site": "Grumman F9F-5 Panther",
+  "status": "on_display",
+  "f": "BuNo 125992 was accepted by the Navy in April 1952 and logged 2,343 hours, serving with VMF-224 (including in Japan) and VMA-323 before ending its career with the Naval Reserve at NAS Minneapolis; it was stricken in 1959 and later displayed at Winona, Minnesota. On loan from the National Naval Aviation Museum, it has been restored in Blue Angels colours.",
+  "issues": [
+   "displayed in Blue Angels markings (not its service scheme)"
+  ],
+  "confidence": "high"
+ },
+ "26157": {
+  "url": "https://www.aviationheritagepark.com/aircraft/piper-cub/",
+  "serial": null,
+  "variant_site": "Piper J-3C Cub",
+  "status": "on_display",
+  "f": "This 1940 Cub started out as a Civilian Pilot Training Program aircraft in Virginia and flew itself to Bowling Green from a grass strip near Indianapolis on 13 November 2016. Owned by the park, it now hangs above the museum floor in honour of Willa Brown and carries a propeller from the Cub in which H. G. Kirby soloed at Bowling Green in 1940.",
+  "issues": [
+   "museum does not publish N-number or c/n; N30707 / c/n 5053 unverified by museum (1940 build year consistent)",
+   "displayed indoors (suspended in museum), not outdoors in park"
+  ],
+  "confidence": "medium"
+ },
+ "26158": {
+  "url": "https://www.aviationheritagepark.com/aircraft/sikorsky-sh-3h-sea-king/",
+  "serial": "BuNo 156501",
+  "variant_site": "Sikorsky SH-3H Sea King (displayed as VH-3D 'Marine One')",
+  "status": "on_display",
+  "f": "BuNo 156501 flew carrier-based anti-submarine missions from the 1980s until 1996, then served as an instructional airframe at NAS Jacksonville. Loaned to the park in 2019 by the National Naval Aviation Museum, it is displayed in authorised VH-3D Marine One presidential markings.",
+  "issues": [
+   "mismatch vs DB: serial - DB tail_number null, museum gives BuNo 156501",
+   "replica not noted: genuine SH-3H displayed as a VH-3D Marine One representation; DB should note markings",
+   "DB description says no serial published and implies recent arrival; museum page dates loan to 2019"
+  ],
+  "confidence": "high"
+ },
+ "26154": {
+  "url": "https://www.aviationheritagepark.com/aircraft/lockheed-shooting-star/",
+  "serial": null,
+  "variant_site": "Lockheed T-33A-5 Shooting Star",
+  "status": "on_display",
+  "f": "This T-Bird entered USAF service in 1953, flew with a combat crew training wing at Nellis and then the 1st Fighter Wing at Selfridge, and spent years on static display at the Yankee Air Museum. Loaned to Warren County in 2011 for restoration, it is now finished in silver and honours Gen. Russell Dougherty; it remains on loan from the National Museum of the USAF.",
+  "issues": [
+   "museum does not publish a serial; 51-8786 unverified by museum (1953 delivery consistent with FY51 T-33A)"
+  ],
+  "confidence": "medium"
+ },
+ "26155": {
+  "url": "https://www.aviationheritagepark.com/aircraft/nasa-t-38-talon/",
+  "serial": "66-8381 (NASA 901)",
+  "variant_site": "Northrop T-38A(N) Talon",
+  "status": "on_display",
+  "f": "S/N 66-8381 went straight from Northrop to NASA and carried NASA tail number 901, the second Talon to wear it after 63-8181 was lost in 1966. Every Mercury, Gemini and Apollo astronaut is said to have flown it; it is owned by the park, displayed on the museum's main floor, and honours local astronaut Terry Wilcutt.",
+  "issues": [
+   "mismatch vs DB: serial - DB tail_number N5951 not supported; museum gives USAF S/N 66-8381, and Warbird Registry (secondary) gives civil registration N901NA",
+   "displayed indoors on museum main floor"
+  ],
+  "confidence": "high"
+ },
+ "26156": {
+  "url": "https://www.aviationheritagepark.com/aircraft/uh-1-huey/",
+  "serial": "#160 (consistent with 63-13160)",
+  "variant_site": "Bell UH-1P Iroquois",
+  "status": "on_display",
+  "f": "Huey #160 is a combat veteran of the 20th Special Operations Squadron 'Green Hornets', which flew covert infiltration, extraction and resupply missions into Laos and Cambodia. With National Museum of the USAF permission it was restored in US Army livery to honour Col. Raymond Nutter and Huey veterans, and remains on loan from that museum.",
+  "issues": [
+   "museum gives only short '#160'; full serial 63-13160 and c/n 7020 not stated by museum",
+   "displayed in US Army livery despite USAF history"
+  ],
+  "confidence": "high"
+ }
+}

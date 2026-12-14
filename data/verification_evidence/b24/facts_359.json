@@ -1,0 +1,56 @@
+{
+ "8308": {
+  "url": "https://airlinehistory.org/aircraft/martin-404/",
+  "serial": "N145S (msn 14142)",
+  "variant_site": "Martin 404",
+  "status": "in_storage",
+  "f": "Delivered new to Eastern Air Lines in 1952, this 404 later flew for Southern Airways and Air Florida before sitting repossessed at Fort Lauderdale; the museum bought it from the bank in 1993 along with a large stock of Martin spares. Painted as 'Skyliner Kansas City', it flew the airshow circuit for several years before being grounded in Hangar 9.",
+  "issues": [
+   "museum page (last modified Jan 2023) calls it on static display, but the home page (May 2026 update) says the museum is closed and locked out of its hangar; DB in_storage kept",
+   "construction_number missing in DB: museum gives msn 14142"
+  ],
+  "confidence": "medium"
+ },
+ "8307": {
+  "url": "https://airlinehistory.org/aircraft/douglas-dc-3/",
+  "serial": "NC1945 (msn 3294)",
+  "variant_site": "Douglas DC-3-G202A",
+  "status": "under_restoration",
+  "f": "Built at Santa Monica in February 1941 and delivered to TWA, it flew as TWA ship 386 until 1952 and then with North Central Airlines; it is one of the rare 24-seat, eight-window DC-3s. The museum recovered the dismantled airframe from Roswell in 1993 and has rebuilt much of the structure and skin, with both Cyclone engines remanufactured.",
+  "issues": [
+   "variant naming: museum calls it DC-3-G202A (engine designation) vs DB '362' (TWA DC-3-362 model); not a conflict but DB variant unconfirmed by museum",
+   "DB description says 'under engine overhaul' but museum says both engines already remanufactured and restoration nearing completion (page dated 2023)",
+   "museum page header shows N1945, text NC1945",
+   "construction_number missing in DB: museum gives msn 3294",
+   "museum closed / hangar access denied per May 2026 home-page update"
+  ],
+  "confidence": "medium"
+ },
+ "8309": {
+  "url": "https://airlinehistory.org/aircraft/lockheed-l-1011-tristar/",
+  "serial": "N31019 (s/n 193B-1066; arrived as N700TS)",
+  "variant_site": "Lockheed L-1011 TriStar (no sub-variant given by museum)",
+  "status": "in_storage",
+  "f": "The museum's first jet, this ex-TWA TriStar returned to its original TWA registration N31019 after arriving under a foreign-era identity as N700TS. It was ferried from Roswell to Kansas City Downtown under an FAA permit and parked outside south of the hangar, where it was being converted into an educational space.",
+  "issues": [
+   "status: secondary source (blog.tristar500.net, May 2026 posts) reports the aircraft was scrapped by Signature Aviation around May 2026; museum page (2023) still lists it - likely no longer extant, recommend removal/verification",
+   "DB description arrival 'April 2009' conflicts with museum page arrival date 30 Jan 2010 (a GA News story dated 27 Mar 2009 also suggests 2009)",
+   "variant: DB '1'; tristar500.net describes it as an L-1011-50; museum gives no sub-variant",
+   "serial matches DB (193B-1066, N31019)"
+  ],
+  "confidence": "low"
+ },
+ "8310": {
+  "url": "https://airlinehistory.org/aircraft/ryan-pt-22/",
+  "serial": null,
+  "variant_site": "Ryan PT-22",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "museum has two PT-22 pages ('Ryan PT-22' and 'Ryan PT-22 Aluminum Falcon'), both 'Coming Soon' with no serial; match to the plain PT-22 page is arbitrary - DB record could correspond to either",
+   "second PT-22 (Aluminum Falcon) has no DB record - added to missing",
+   "no serial/registration published; status unverifiable, museum closed per May 2026 update"
+  ],
+  "confidence": "low"
+ }
+}

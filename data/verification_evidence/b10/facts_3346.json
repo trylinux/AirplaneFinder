@@ -1,0 +1,369 @@
+{
+ "25190": {
+  "url": "https://collection.owlshead.org/listing/1917-curtiss-jn-4d-jenny/",
+  "serial": null,
+  "variant_site": "Curtiss JN-4D Jenny (1917)",
+  "status": "on_display",
+  "f": "An original wartime JN-4D, produced in 1917 by the St. Louis Airplane Co. under the Curtiss programme; its last military service was with the Army Signal Corps in Georgia. Donated by Thomas J. Watson Jr.",
+  "issues": [
+   "original airframe per museum (not a replica)",
+   "museum page gives no registration; N2086 from FAA only"
+  ],
+  "confidence": "high"
+ },
+ "25191": {
+  "url": "https://collection.owlshead.org/listing/1918-standard-j-1/",
+  "serial": null,
+  "variant_site": "Standard J-1 (1918)",
+  "status": "on_display",
+  "f": "A 1918 Standard J-1 trainer finished to represent the machine flown by Maine aviator Harry M. Jones, who ran a flying service at Old Orchard Beach from 1919 to 1933. Donated by Woodson K. Woods.",
+  "issues": [
+   "museum page gives no registration; N22581 from FAA only"
+  ],
+  "confidence": "high"
+ },
+ "25192": {
+  "url": "https://collection.owlshead.org/listing/1930-pitcairn-pa-7s-sport-mailwing/",
+  "serial": null,
+  "variant_site": "Pitcairn PA-7S Sport Mailwing (1930)",
+  "status": "on_display",
+  "f": "Built in 1930, this PA-7S was bought by Pennsylvania's Horizon Coal Company and used to drop promotional bags of coal around New England. Stephen Pitcairn, the founder's son, acquired it in 1979 and returned it to flight in 1983 after restoration; his estate donated it.",
+  "issues": [
+   "name mismatch: museum calls it Sport Mailwing; DB model_name 'Super Mailwing'",
+   "museum page gives no registration"
+  ],
+  "confidence": "high"
+ },
+ "25193": {
+  "url": "https://collection.owlshead.org/listing/1930-curtiss-wright-travel-air-d-4000-speedwing/",
+  "serial": null,
+  "variant_site": "Curtiss-Wright Travel Air D-4000 Speed Wing (1930)",
+  "status": "on_display",
+  "f": "Completed on Valentine's Day 1930 after Curtiss-Wright took over Travel Air, this Speed Wing belonged to Hollywood stunt pilot Ray Murrell, who flew it in the films Central Airport (1933) and Air Devils (1938) and at airshows. Donated by Sandy Brown.",
+  "issues": [
+   "museum page gives no registration",
+   "DB alias 'E-4000' looks spurious"
+  ],
+  "confidence": "high"
+ },
+ "25194": {
+  "url": "https://collection.owlshead.org/listing/1933-waco-ubf-2-biplane-restoration/",
+  "serial": null,
+  "variant_site": "Waco UBF-2 (1932)",
+  "status": "on_display",
+  "f": "One of only about eleven UBF-2s built, this three-seat open-cockpit Waco once flew on floats spotting swordfish off Martha's Vineyard. Donated by Thomas J. Watson Jr.",
+  "issues": [
+   "variant mismatch: museum says UBF-2; DB variant empty (UBF-2 only in aliases)",
+   "museum gives year 1932 (URL slug says 1933)",
+   "page slug tagged 'restoration' (restored airframe); no indication it is currently under restoration",
+   "museum page gives no registration"
+  ],
+  "confidence": "high"
+ },
+ "25195": {
+  "url": "https://collection.owlshead.org/listing/1941-stearman-a75n-1-biplane-original/",
+  "serial": null,
+  "variant_site": "Boeing-Stearman A75N-1 (1941)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page gives no serial/registration; match to N55361 (c/n 75-1795, 41-8236) made by year 1941 and A75N-1 model (PT-17 = A75N1) - not confirmed by serial",
+   "museum text is type-generic; donor Charles Stickney"
+  ],
+  "confidence": "medium"
+ },
+ "25196": {
+  "url": "https://collection.owlshead.org/listing/1940s-stearman-a75n-1-biplane/",
+  "serial": null,
+  "variant_site": "Boeing-Stearman B75N-1 (1942)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant mismatch: museum and FAA give B75N-1 (Navy N2S-3 family), DB model 'PT-17'",
+   "museum page gives no serial; match by B75N-1 model and 1942 year to N75980 (c/n 75-6746)",
+   "museum text is type-generic; donor Thomas Volpe"
+  ],
+  "confidence": "medium"
+ },
+ "25197": {
+  "url": "https://collection.owlshead.org/listing/1923-fokker-c-iva/",
+  "serial": null,
+  "variant_site": "Fokker C.IVa (1923)",
+  "status": "on_display",
+  "f": "A C.IV reconnaissance two-seater later rebuilt as a four-seat cabin transport, it was fitted with a big fuel tank for a 1930 Tacoma-Tokyo prize attempt that ended in a landing-gear failure near Vancouver. Ken Cianchette restored it from the 1970s, donated it in 1992 and flew it in 1999 for the first time in 69 years.",
+  "issues": [
+   "identity mismatch: museum (and FAA 'C-4') say Fokker C.IVa; DB model 'C.V' is wrong",
+   "original restored airframe, flown 1999"
+  ],
+  "confidence": "high"
+ },
+ "25198": {
+  "url": "https://collection.owlshead.org/listing/1917-fokker-dr-1-replica/",
+  "serial": null,
+  "variant_site": "Fokker Dr.1 replica (built 1974)",
+  "status": "on_display",
+  "f": "A replica triplane built in 1974 by founding trustee Ken Cianchette to original dimensions but powered by a 165 hp radial instead of the 110 hp rotary, making it easier to fly and maintain.",
+  "issues": [
+   "replica (DB notes it)",
+   "museum page gives no registration"
+  ],
+  "confidence": "high"
+ },
+ "25199": {
+  "url": "https://collection.owlshead.org/listing/1917-nieuport-28c-1-replica/",
+  "serial": null,
+  "variant_site": "Nieuport 28C-1 replica (built 1976)",
+  "status": "on_display",
+  "f": "Karl Swanson completed this Lycoming-powered replica in 1976; it wears the markings of the 95th Aero Squadron. Bought by the museum.",
+  "issues": [
+   "replica (DB notes it)",
+   "variant: museum says 28C-1; DB variant empty"
+  ],
+  "confidence": "high"
+ },
+ "25200": {
+  "url": "https://collection.owlshead.org/listing/1917-spad-xiiic-i-replica/",
+  "serial": null,
+  "variant_site": "SPAD XIII C.1 replica (built 1975)",
+  "status": "on_display",
+  "f": "A visually accurate SPAD XIII built by Karl Swanson in 1975 using a modern Lycoming engine instead of the Hispano-Suiza V-8. Donated by Swanson.",
+  "issues": [
+   "replica (DB notes it)"
+  ],
+  "confidence": "high"
+ },
+ "25201": {
+  "url": "https://collection.owlshead.org/listing/1916-sopwith-pup/",
+  "serial": null,
+  "variant_site": "Sopwith Pup replica (built 2016)",
+  "status": "on_display",
+  "f": "A flying reproduction completed by Brian T. Coughlin in 2016, notable for running an authentic 1918 American-built nine-cylinder Le Rhone rotary.",
+  "issues": [
+   "replica (DB notes it); museum URL has no 'replica' tag but text says replica",
+   "DB construction_number '1916' looks like a year, not a c/n"
+  ],
+  "confidence": "high"
+ },
+ "25202": {
+  "url": "https://collection.owlshead.org/listing/1912-curtiss-model-d-pusher-replica/",
+  "serial": null,
+  "variant_site": "Curtiss Model D pusher replica (built 1959-67)",
+  "status": "on_display",
+  "f": "Carl Mueller built this Model D pusher replica between 1959 and 1967; it looks like a 1912 machine but uses a later Continental engine. Donated by Thomas J. Watson Jr.",
+  "issues": [
+   "replica (DB notes it)"
+  ],
+  "confidence": "high"
+ },
+ "25203": {
+  "url": "https://collection.owlshead.org/listing/1913-etrich-taube-replica/",
+  "serial": null,
+  "variant_site": "Etrich Taube replica (built 1989)",
+  "status": "on_display",
+  "f": "Built in the 1980s over some 6,000 hours by a team led by museum founder James Rockefeller in Camden, Maine, and donated by him.",
+  "issues": [
+   "replica (DB notes it)"
+  ],
+  "confidence": "high"
+ },
+ "25204": {
+  "url": "https://collection.owlshead.org/listing/1909-bleriot-xi-monoplane-representation/",
+  "serial": null,
+  "variant_site": "Bleriot XI replica (built 1956)",
+  "status": "on_display",
+  "f": "Harry Provolt built this replica in California in 1956 for the film The Lafayette Escadrille.",
+  "issues": [
+   "replica (DB notes it)",
+   "museum gives no c/n; '3' from Aerial Visuals only"
+  ],
+  "confidence": "high"
+ },
+ "25205": {
+  "url": "https://collection.owlshead.org/listing/1913-deperdussin-gb-racer-representation/",
+  "serial": null,
+  "variant_site": "Deperdussin Monocoque (Gordon Bennett racer) replica (built 1977)",
+  "status": "on_display",
+  "f": "A replica of the record-setting Deperdussin Monocoque racer, built in France by Jean Salis in the 1970s and donated by Thomas J. Watson Jr.",
+  "issues": [
+   "variant mismatch: museum says Monocoque/Gordon Bennett racer; DB 'Deperdussin B'",
+   "replica (DB notes it)"
+  ],
+  "confidence": "high"
+ },
+ "25206": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "replica per DB; may be stored/loaned or a bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "25207": {
+  "url": "https://collection.owlshead.org/listing/1916-royal-aircraft-factory-f-e-8-representation/",
+  "serial": null,
+  "variant_site": "Royal Aircraft Factory F.E.8 replica (built 1980)",
+  "status": "on_display",
+  "f": "Jack Gardiner and Robert Sebring built this F.E.8 from factory plans over 32 months; in 1980 Gardiner flew it from California to Owls Head with only a compass, a 57-flying-hour trip spread over 32 days.",
+  "issues": [
+   "replica (DB notes it); DB credits only Gardiner - museum names Gardiner & Sebring"
+  ],
+  "confidence": "high"
+ },
+ "25208": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "FAA registration N104GC to museum suggests it exists (possibly flying/stored, uncatalogued online)"
+  ],
+  "confidence": "medium"
+ },
+ "25209": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "FAA registration N767F to museum suggests it exists (possibly uncatalogued online)"
+  ],
+  "confidence": "medium"
+ },
+ "25210": {
+  "url": "https://collection.owlshead.org/listing/1903-wright-flyer-representation/",
+  "serial": null,
+  "variant_site": "Wright 1903 Flyer replica (built 1997)",
+  "status": "on_display",
+  "f": "Built in 1997 by museum staff and volunteers from plans of the Smithsonian original, displayed with a figure of Orville in the pilot's cradle.",
+  "issues": [
+   "replica (DB notes it)"
+  ],
+  "confidence": "high"
+ },
+ "25211": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25212": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25214": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25215": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25216": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25220": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (absent from collection.owlshead.org aircraft catalog, 24 aircraft)",
+   "Wikipedia-only seed record; possibly departed collection or bad seed"
+  ],
+  "confidence": "medium"
+ },
+ "25213": {
+  "url": "https://collection.owlshead.org/listing/1946-piper-j3c-65/",
+  "serial": null,
+  "variant_site": "Piper J3C-65 Cub (1946)",
+  "status": "on_display",
+  "f": "Bob Weymouth's 1946 Cub, used in his 'Flying Farmer' comedy airshow act; he died when it crashed at a Berlin, NH airshow in 1986, and his family donated the aircraft in 1992.",
+  "issues": [
+   "variant: museum says J3C-65; DB variant empty",
+   "original airframe; registration not given by museum"
+  ],
+  "confidence": "high"
+ },
+ "25217": {
+  "url": "https://collection.owlshead.org/listing/1900-ca-clark-bi-wing-ornithopter-original/",
+  "serial": null,
+  "variant_site": "Clark bi-wing ornithopter (c.1900)",
+  "status": "on_display",
+  "f": "An original flapping-wing machine built by James W. Clark, tested from 1900 and abandoned in 1904, then kept in a carriage house for decades; its 5 hp Waterman engine was fitted later as a representative powerplant.",
+  "issues": [
+   "DB description says 'Maine-built' - museum says built in Bridgewater, PA",
+   "original artifact"
+  ],
+  "confidence": "high"
+ },
+ "25218": {
+  "url": "https://collection.owlshead.org/listing/1930-domenjoz-glider-original/",
+  "serial": null,
+  "variant_site": "Domenjoz sailing glider (1930)",
+  "status": "on_display",
+  "f": "John Domenjoz's sail-rigged glider, based on a Bleriot airframe with mast and jib, was tested at Old Orchard Beach in 1929-30, reaching a few hundred feet only under auto tow; it was abandoned there until donated in 1974 and restored.",
+  "issues": [
+   "original artifact"
+  ],
+  "confidence": "high"
+ },
+ "25219": {
+  "url": "https://collection.owlshead.org/listing/1932-milliken-m-1-special-original/",
+  "serial": null,
+  "variant_site": "Milliken M-1 Special (1933)",
+  "status": "on_display",
+  "f": "Maine's first homebuilt airplane, made by teenager Bill Milliken from canoe wood, fabric and a motorcycle engine; it flipped on its third flight at Old Orchard Beach in September 1933. Donated by Milliken.",
+  "issues": [
+   "variant: museum says M-1; original artifact"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "museum_id": 4643,
+  "aircraft_patches": [
+    {
+      "id": 30703,
+      "expect": [
+        "C-101",
+        null
+      ],
+      "set": {
+        "tail_number": "E.25-23"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 30728,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "set": {
+        "tail_number": "T.10-03"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

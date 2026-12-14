@@ -1,0 +1,55 @@
+{
+  "museum_id": 766,
+  "aircraft_patches": [
+    {
+      "id": 10472,
+      "expect": [
+        "F-14",
+        "Tomcat"
+      ],
+      "set": {
+        "tail_number": null
+      },
+      "why": "'Tomcat' is not an identifier."
+    },
+    {
+      "id": 10470,
+      "expect": [
+        "GK-1",
+        null
+      ],
+      "set": {
+        "tail_number": "7033"
+      },
+      "why": "BuNo 7033 per the museum's own page."
+    },
+    {
+      "id": 10482,
+      "expect": [
+        "Quickie",
+        "N5588L"
+      ],
+      "set": {
+        "aliases": [
+          "Quickie"
+        ]
+      },
+      "why": "The single-seat Quickie is not the two-seat Q2."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 10472,
+      "expect": [
+        "F-14",
+        "Tomcat"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Listed as an exhibit per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

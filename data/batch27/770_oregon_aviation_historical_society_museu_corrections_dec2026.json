@@ -1,0 +1,19 @@
+{
+  "museum_id": 770,
+  "aircraft_patches": [
+    {
+      "id": 10446,
+      "expect": [
+        "Special",
+        "N1337N"
+      ],
+      "set": {
+        "aircraft_name": null
+      },
+      "why": "The museum's Wimpy page: 'Wimpy' is the 1937 Les Long design built by Swede Ralston, a different airframe from this Story Special 2 (N1337N)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

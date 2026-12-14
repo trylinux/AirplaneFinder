@@ -1,0 +1,42 @@
+{
+  "museum_id": 4531,
+  "aircraft_patches": [
+    {
+      "id": 31070,
+      "expect": [
+        "206",
+        null
+      ],
+      "set": {
+        "variant": "U206F",
+        "tail_number": "B-11101"
+      },
+      "why": "The department's display page: Cessna U206F B-11101, donated by Taiwan Airlines in Dec 1988."
+    },
+    {
+      "id": 31068,
+      "expect": [
+        "F-100",
+        null
+      ],
+      "set": {
+        "tail_number": "0214"
+      },
+      "why": "The department's display page: ROCAF F-100A 0214, transferred in Mar 1988."
+    },
+    {
+      "id": 31067,
+      "expect": [
+        "PL-1",
+        null
+      ],
+      "set": {
+        "tail_number": "5845"
+      },
+      "why": "The department's display page: PL-1 Chieh Shou 5845, donated by the Air Force in 1989."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

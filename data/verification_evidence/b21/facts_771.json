@@ -1,0 +1,76 @@
+{
+ "10400": {
+  "url": "https://www.classicaircraft.org/FOUGA-CM170Magister.html",
+  "serial": null,
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": "The museum owns this Magister and keeps it in flying condition, listing it among its airworthy aircraft on display at Hillsboro.",
+  "issues": [
+   "serial not given by museum",
+   "site content appears dated (latest dated item June 2012); current status not confirmable"
+  ],
+  "confidence": "medium"
+ },
+ "10399": {
+  "url": "https://www.classicaircraft.org/NorthrupF-5Fighters.html",
+  "serial": null,
+  "variant_site": "Northrop F-5E Tiger II",
+  "status": "on_display",
+  "f": "One of a pair of ex-Taiwanese Tiger IIs (a single-seat F-5E and a two-seat F-5F) that reached the museum from Taiwan in June 2012 for reassembly, with museum pilots who had served in Taiwan expecting to fly them.",
+  "issues": [
+   "serial not given by museum",
+   "museum also has an F-5F two-seater not in DB (see missing)",
+   "site content appears dated (latest dated item June 2012); current status not confirmable"
+  ],
+  "confidence": "medium"
+ },
+ "10397": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Aircraft list; FAA-registration-only seed record (could be privately owned/based at Hillsboro rather than an exhibit)"
+  ],
+  "confidence": "medium"
+ },
+ "10401": {
+  "url": "https://www.classicaircraft.org/HawkerHunter-FMk51.html",
+  "serial": "E-418 (c/n 41H/680277; ex G-HUNT, N50972, N611JR)",
+  "variant_site": "Hawker Hunter F Mk.51",
+  "status": "on_display",
+  "f": "Delivered to the Royal Danish Air Force as E-418 in 1956, this Hunter was restored to fly in Britain as G-HUNT in 1980, the first Hunter on the UK civil register. It later flew in the US as N50972 and N611JR, spent 1992-2006 at the Oshkosh museum, and was bought by the Hillsboro museum in 2009.",
+  "issues": [
+   "mismatch vs DB: serial missing (museum gives E-418, c/n 41H/680277, regs G-HUNT/N50972/N611JR)",
+   "museum page history block says 'Status: Stored, last info 2009' but the index lists it under flight-worthy aircraft on display",
+   "site content appears dated (latest dated item June 2012); current status not confirmable"
+  ],
+  "confidence": "medium"
+ },
+ "10398": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the museum's Aircraft list; homebuilt FAA-registration-only seed record, likely not a museum exhibit"
+  ],
+  "confidence": "medium"
+ },
+ "10396": {
+  "url": "https://www.classicaircraft.org/Lockheed-TF104G.html",
+  "serial": "5926 (N104TF; ex Luftwaffe 27+96, Turkish AF 9-926/8-926)",
+  "variant_site": "Lockheed TF-104G Starfighter",
+  "status": "on_display",
+  "f": "This two-seat TF-104G served the Luftwaffe as 27+96 before going to Turkey in 1986, where it flew with the 9th and 8th Wings until 1994 and was then stored at Diyarbakir. Premier Jets brought it to the US in November 2001, registered it N104TF and gave it a major overhaul.",
+  "issues": [
+   "mismatch vs DB: description conflates another airframe - the Feng Chia University (Taiwan) donation belongs to the museum's F-104G 4420 (ex Danish R-699), handed over 18 Oct 2006, not this TF-104G",
+   "KF+226 code not stated by museum (museum gives 27+96); unverified",
+   "mismatch vs DB: status - DB under_restoration, museum lists it under flight-worthy aircraft on display",
+   "site content appears dated (latest dated item June 2012); current status not confirmable"
+  ],
+  "confidence": "medium"
+ }
+}

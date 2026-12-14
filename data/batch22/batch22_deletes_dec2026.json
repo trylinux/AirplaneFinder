@@ -1,0 +1,46 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 22 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 26878,
+      "expect": [
+        "7",
+        "N4715E"
+      ],
+      "museum_id": 3734,
+      "why": "Wings of the North: the Aeronca 7EC N4715E was the museum's 2026 sweepstakes prize, not a collection aircraft; the board is selling it."
+    },
+    {
+      "id": 7165,
+      "expect": [
+        "PT-19",
+        "N38992"
+      ],
+      "museum_id": 177,
+      "why": "National WASP WWII Museum: the PT-19A N38992 was on loan; the museum's complete aircraft page (Oct 2026) says the PT-19 is the one WASP trainer type it does not have."
+    },
+    {
+      "id": 8407,
+      "expect": [
+        "NB-8",
+        "NC543Y"
+      ],
+      "museum_id": 366,
+      "why": "Nicholas-Beazley: the museum shows one NB-8 (N583Y, 8408); N543Y is a separate NB-8G deregistered in 2013 and last owned privately -- a bad seed."
+    },
+    {
+      "id": 24289,
+      "expect": [
+        "AGM-28",
+        "59-2847"
+      ],
+      "museum_id": 3230,
+      "why": "Buffalo Naval Park: the AGM-28 Hound Dog 59-2847 is not on the museum's complete yard list and the site has no mention of it; the record rests on one secondary source."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,30 @@
+{
+  "museum_id": 2901,
+  "aircraft_patches": [
+    {
+      "id": 21802,
+      "expect": [
+        "Widgeon",
+        "G-AUKA"
+      ],
+      "set": {
+        "completeness": "wreckage"
+      },
+      "why": "The museum shows the Kookaburra's recovered remains as found."
+    },
+    {
+      "id": 21797,
+      "expect": [
+        "DH.114",
+        "VH-CLW"
+      ],
+      "set": {
+        "variant": "2D"
+      },
+      "why": "Heron 2D per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

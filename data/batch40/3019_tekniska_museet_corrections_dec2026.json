@@ -1,0 +1,19 @@
+{
+  "museum_id": 3019,
+  "aircraft_patches": [
+    {
+      "id": 23095,
+      "expect": [
+        "Blériot XI",
+        "3"
+      ],
+      "set": {
+        "variant": "XI 2-bis"
+      },
+      "why": "Tekniska museet's own catalogue record (TEKS0014137, linked from its Samlingar page) describes Nyrop nr 3 as a Bleriot XI 2-bis."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

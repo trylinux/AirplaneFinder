@@ -1,0 +1,46 @@
+{
+  "museum_id": 166,
+  "aircraft_patches": [
+    {
+      "id": 7276,
+      "expect": [
+        "PT-17",
+        "N450HS"
+      ],
+      "set": {
+        "aliases": [
+          "PT17",
+          "Kaydet",
+          "PT-27",
+          "42-15687"
+        ]
+      },
+      "why": "PT-27 (RCAF Lend-Lease), USAAF 42-15687, per the museum."
+    },
+    {
+      "id": 7267,
+      "expect": [
+        "A-26",
+        "43-7140"
+      ],
+      "set": {
+        "aircraft_name": "Texas Special"
+      },
+      "why": "Named 'Texas Special' per the museum."
+    },
+    {
+      "id": 7265,
+      "expect": [
+        "18",
+        "N13JC"
+      ],
+      "set": {
+        "aircraft_name": "Jackie"
+      },
+      "why": "Renamed 'Jackie' per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

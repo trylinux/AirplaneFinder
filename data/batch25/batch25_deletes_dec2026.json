@@ -1,0 +1,19 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 25 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 28167,
+      "expect": [
+        "L-39",
+        null
+      ],
+      "museum_id": 3915,
+      "why": "HarckocsiPark, Budaörs: the park's 32-item vehicle list has no L-39; the record was seeded only from an OpenStreetMap tag."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,137 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 15963,
+      "museum_id": 1890,
+      "expect": [
+        "DC-10",
+        "G-DMCA"
+      ],
+      "set": {
+        "aliases": [
+          "DC10",
+          "DC10-30"
+        ]
+      },
+      "why": "A civil ex-Monarch DC-10 nose: the KC-10 and N3016Z aliases belong to other airframes."
+    },
+    {
+      "id": 24138,
+      "museum_id": 3216,
+      "expect": [
+        "A-6",
+        "157001"
+      ],
+      "set": {
+        "aliases": [
+          "Intruder",
+          "A6",
+          "A6E",
+          "Electric Intruder",
+          "ElectricIntruder"
+        ]
+      },
+      "why": "Prowler is the EA-6B, not this A-6E."
+    },
+    {
+      "id": 24137,
+      "museum_id": 3216,
+      "expect": [
+        "AD",
+        "122811"
+      ],
+      "set": {
+        "aliases": [
+          "Skyraider",
+          "AD3",
+          "A1E",
+          "Sky Raider"
+        ]
+      },
+      "why": "The record's own description says A-1E is impossible for this AD-3."
+    },
+    {
+      "id": 24139,
+      "museum_id": 3216,
+      "expect": [
+        "AV-8",
+        "159247"
+      ],
+      "set": {
+        "aliases": [
+          "Harrier",
+          "AV8",
+          "AV8C",
+          "HarrierII",
+          "Matador"
+        ]
+      },
+      "why": "Harrier II is the AV-8B, not this AV-8C."
+    },
+    {
+      "id": 24140,
+      "museum_id": 3216,
+      "expect": [
+        "F/A-18",
+        "161982"
+      ],
+      "set": {
+        "aliases": [
+          "Hornet",
+          "SuperHornet"
+        ]
+      },
+      "why": "Super Hornet is the F/A-18E/F, not this F/A-18A."
+    },
+    {
+      "id": 25179,
+      "museum_id": 3344,
+      "expect": [
+        "UH-1",
+        "66-00609"
+      ],
+      "set": {
+        "aliases": [
+          "Huey 609",
+          "UH1",
+          "UH1M",
+          "Huey",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not this UH-1M."
+    },
+    {
+      "id": 15598,
+      "museum_id": 1875,
+      "expect": [
+        "Hawk",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: Pilcher Hawk replica BAPC.49."
+    },
+    {
+      "id": 25809,
+      "museum_id": 3445,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica P-40 honouring Robert Hoyle Upchurch."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

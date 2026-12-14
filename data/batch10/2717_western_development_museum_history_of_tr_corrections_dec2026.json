@@ -1,0 +1,42 @@
+{
+  "museum_id": 2717,
+  "aircraft_patches": [
+    {
+      "id": 21504,
+      "expect": [
+        "J-3",
+        "CF-LBE"
+      ],
+      "set": {
+        "aliases": [
+          "J3",
+          "J-3",
+          "J3C-65",
+          "Cub",
+          "Flitfire",
+          "Grasshopper",
+          "L-4",
+          "Piper Cub",
+          "PiperCub",
+          "replica"
+        ]
+      },
+      "why": "Replica built by the museum's volunteers on original Wollam floats per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21506,
+      "expect": [
+        "Vedette",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Replica completed and dedicated in 2017 per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

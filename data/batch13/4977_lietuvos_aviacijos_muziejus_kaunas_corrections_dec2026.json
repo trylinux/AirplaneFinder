@@ -1,0 +1,47 @@
+{
+  "museum_id": 4977,
+  "aircraft_patches": [
+    {
+      "id": 32228,
+      "expect": [
+        "CH-300",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lituanica replica",
+          "VK-6",
+          "VK6",
+          "Bellanca Pacemaker",
+          "CH300",
+          "BellancaPacemaker",
+          "Pacemaker",
+          "replica"
+        ]
+      },
+      "why": "Flyable replica built by Vladas Kensgaila in 1982, per the museum."
+    },
+    {
+      "id": 32233,
+      "expect": [
+        "An-26",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "An26",
+          "An-26B",
+          "Curl",
+          "An26B",
+          "Curl-A",
+          "Y-7H",
+          "03"
+        ]
+      },
+      "why": "Lithuanian Air Force 03 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

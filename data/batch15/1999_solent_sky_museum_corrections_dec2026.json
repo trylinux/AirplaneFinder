@@ -1,0 +1,28 @@
+{
+  "museum_id": 1999,
+  "aircraft_patches": [
+    {
+      "id": 16075,
+      "expect": [
+        "Harrier",
+        "XV760"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum lists it as a Harrier GR.3 cockpit section."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.solentskymuseum.org"
+    },
+    "set": {
+      "website": "https://www.solentsky.org"
+    },
+    "why": "The old address now redirects to unrelated sites; solentsky.org is the museum's own site."
+  }
+}

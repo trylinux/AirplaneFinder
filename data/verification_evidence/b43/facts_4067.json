@@ -1,0 +1,16 @@
+{
+ "30486": {
+  "url": "https://www.vhu.sk/svidnik/",
+  "serial": null,
+  "variant_site": "Lisunov Li-2 (Soviet transport aircraft; no variant given)",
+  "status": "elsewhere",
+  "f": "This Soviet-built Li-2 transport stands in the outdoor heavy-equipment area of the military history museum in Svidník, not at Vyšný Komárnik. It was the first exhibit moved during the 2024 rebuild of that area, relocated near the museum building in February 2024 and set on a new concrete plinth that June.",
+  "issues": [
+   "mismatch vs DB: status/location - first-party VHU pages (vhu.sk, operator of the museum) place the Li-2 in the Svidník open-air exposition next to the museum building; the Dukla / Vyšný Komárnik page (https://www.vhu.sk/dukla/) lists only memorials, bunkers and four howitzers, no aircraft",
+   "possible duplicate: likely the same airframe as any Li-2 record under the Svidník museum (VHM Svidník) in the DB",
+   "DB description wrongly places it in the Dukla Pass exposition",
+   "serial not published by museum"
+  ],
+  "confidence": "high"
+ }
+}

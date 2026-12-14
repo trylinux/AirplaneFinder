@@ -1,0 +1,16 @@
+{
+  "museum_id": 1338,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": null
+    },
+    "set": {
+      "website": "https://ssau.ru/info/struct/op/aerodrom"
+    },
+    "why": "The collection's own page on the Samara University site; DB website was blank."
+  }
+}

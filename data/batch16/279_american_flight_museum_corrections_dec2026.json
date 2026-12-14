@@ -1,0 +1,35 @@
+{
+  "museum_id": 279,
+  "aircraft_patches": [
+    {
+      "id": 7646,
+      "expect": [
+        "C-47",
+        "N2805J"
+      ],
+      "set": {
+        "aliases": [
+          "C47",
+          "C47B",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "43-16369"
+        ]
+      },
+      "why": "USAAF 43-16369 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

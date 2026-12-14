@@ -1,0 +1,19 @@
+{
+  "museum_id": 121,
+  "aircraft_patches": [
+    {
+      "id": 6494,
+      "expect": [
+        "N2S",
+        "N1387V"
+      ],
+      "set": {
+        "construction_number": "75-8291"
+      },
+      "why": "The wing's own N2S-5 history page gives c/n 75-8291 (USN BuNo 43197) for N1387V."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

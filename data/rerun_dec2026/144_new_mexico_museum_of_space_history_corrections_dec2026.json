@@ -1,0 +1,16 @@
+{
+  "museum_id": 144,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://nmspacemuseum.org/"
+    },
+    "set": {
+      "website": "https://www.nmspacemuseum.dca.nm.gov/"
+    },
+    "why": "nmspacemuseum.org now redirects to the museum's site on the NM Department of Cultural Affairs domain."
+  }
+}

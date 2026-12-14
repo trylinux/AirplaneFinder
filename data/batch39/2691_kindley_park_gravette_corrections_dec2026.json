@@ -1,0 +1,16 @@
+{
+  "museum_id": 2691,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.gravettear.com/parks-recreation"
+    },
+    "set": {
+      "website": "https://www.gravettear.gov/kindley-park"
+    },
+    "why": "Old gravettear.com page 404s; city moved to gravettear.gov, whose Kindley Park page describes the T-33."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "museum_id": 30,
+  "aircraft_patches": [
+    {
+      "id": 5899,
+      "expect": [
+        "D-1",
+        "NC13456"
+      ],
+      "set": {
+        "tail_number": "NC13546",
+        "aliases": [
+          "D1",
+          "D1W",
+          "NC13456",
+          "N13546"
+        ]
+      },
+      "why": "Museum page text gives NC13546 throughout (c/n 304); NC13456 was a transposition."
+    },
+    {
+      "id": 5912,
+      "expect": [
+        "J2F",
+        "N1196N"
+      ],
+      "set": {
+        "aliases": [
+          "Columbia-built",
+          "Duck",
+          "BuNo 36976",
+          "36976"
+        ]
+      },
+      "why": "BuNo 36976 per the museum's own page."
+    },
+    {
+      "id": 5888,
+      "expect": [
+        "Henderson Highwing",
+        null
+      ],
+      "set": {
+        "tail_number": "8902"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 5919,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "51-8627"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 5937,
+      "expect": [
+        "Flivver",
+        null
+      ],
+      "set": {
+        "tail_number": "268"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 5920,
+      "expect": [
+        "R.C.H.I.",
+        "N9360"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/1959-hegy-rchi)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

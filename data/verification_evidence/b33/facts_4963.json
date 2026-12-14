@@ -1,0 +1,27 @@
+{
+ "32083": {
+  "url": "https://meremuuseum.ee/lennusadam/muuseum/lennusadama-lugu/",
+  "serial": null,
+  "variant_site": "Short 184 (koopia / replica)",
+  "status": "on_display",
+  "f": "A full-scale reproduction of the First World War Short 184 torpedo-carrying floatplane, exhibited in the Seaplane Harbour's historic concrete-domed hangar among the museum's life-size exhibits. No original airframe is involved, so it carries no serial.",
+  "issues": [
+   "museum's own 'Lennusadama lugu' page names it as a copy (koopia) of the Short 184 seaplane; DB is_replica=true is consistent",
+   "site has no dedicated exhibit page or complete aircraft list; presence confirmed only from museum overview text"
+  ],
+  "confidence": "medium"
+ },
+ "32084": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site searches of meremuuseum.ee/lennusadam and meremuuseum.ee for 'Lake' and 'Buccaneer' returned no aircraft match; museum site never mentions this amphibian",
+   "possible bad seed record (DB description itself says unconfirmed) - verify before import"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "18023": {
+  "url": "https://www.technikpark-mv.de/museeum/fahrzeuge-und-maschinen/antonow-an2.html",
+  "serial": null,
+  "variant_site": "Antonow AN2 (variant not stated)",
+  "status": "elsewhere",
+  "f": "A former civil An-2 that arrived at Grimmen by truck in a faded red, white and blue civil scheme and was then restored and repainted overall dark green for outdoor display beside the Il-14. It has since moved on to the NVA Museum at Prora on Rügen.",
+  "issues": [
+   "mismatch vs DB: status - airhistory.net (stored copy) photographs LY-ADM, c/n 1G211-08, at NVA Museum Prora in Sep 2021 and Jul 2023, noting it was ex-Grimmen and being repainted in NVA-style markings",
+   "museum site gives no registration; restored aircraft is overall green with no civil registration visible in site photos (DB description 'Lithuanian civil markings' outdated)",
+   "construction_number 1G211-08 per airhistory.net (stored copy) - DB null",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "medium"
+ },
+ "18024": {
+  "url": "https://www.technikpark-mv.de/museeum/fahrzeuge-und-maschinen/iljuschin-il-14.html",
+  "serial": null,
+  "variant_site": "Iljuschin IL-14 (Dresden-built, 28-seat; variant not stated)",
+  "status": "elsewhere",
+  "f": "One of the roughly 80 Il-14s built in Dresden, restored by the Technikpark and mounted on plinths in an Interflug colour scheme as a monument to the type. The DM-SAD markings are representative: the airframe was originally built for LOT.",
+  "issues": [
+   "mismatch vs DB: status - airhistory.net (stored copy) shows DM-SAD at Oldtimer Museum Rugen, Prora in Jul 2023 and Oct 2024",
+   "markings not genuine: per airhistory.net the airframe (c/n 14803010) was built for LOT and painted as DM-SAD by Grimmen; the real DM-SAD went to Egypt in 1964 - DB should note representative markings",
+   "construction_number 14803010 per airhistory.net (stored copy) - DB null",
+   "museum site gives no registration; Interflug livery visible in site photo",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "medium"
+ },
+ "18028": {
+  "url": "https://www.technikpark-mv.de/museeum/fahrzeuge-und-maschinen/mi-2.html",
+  "serial": null,
+  "variant_site": "MIL Mi-2 (variant not stated)",
+  "status": "elsewhere",
+  "f": "A Mi-2 that stood neglected near the Technikpark entrance before being repainted in a matte green military finish. Its restoration was under way in the museum's own photos.",
+  "issues": [
+   "serial unconfirmed: museum site shows no registration; HA-BCI not verified",
+   "possible move: airhistory.net (stored copy) lists an ex-Grimmen Mi-2 '9481' (c/n 562247032) at NVA Museum Prora since Jul 2021 - likely this airframe but link to HA-BCI not proven",
+   "DB description 'Hungarian civil markings' contradicted: museum repainted it military green",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "low"
+ },
+ "18027": {
+  "url": null,
+  "serial": "93+75 (as 9375, per airhistory.net)",
+  "variant_site": "not listed by museum; Mi-8TB per airhistory.net",
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "not listed by museum: Mi-8 absent from the site's (incomplete) aviation list",
+   "mismatch vs DB: variant - airhistory.net (stored copy) records 9375 / c/n 10592 as Mi-8TB, not Mi-8T",
+   "mismatch vs DB: status - airhistory.net (stored copy): ex-Grimmen, ex-Borkheide, at NVA Museum Prora since Jul 2021",
+   "description 'in Bundeswehr markings' unverified",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "low"
+ },
+ "18026": {
+  "url": "https://www.technikpark-mv.de/museeum/fahrzeuge-und-maschinen.html",
+  "serial": "479",
+  "variant_site": "MIG 21 (variant not stated on museum site; MiG-21SPS-K per airhistory.net)",
+  "status": "on_display",
+  "f": "A former East German MiG-21SPS-K displayed on a pylon in the Technikpark yard; it previously carried the Luftwaffe serial 22+09 after reunification.",
+  "issues": [
+   "serial and variant from airhistory.net (stored copy), Sep 2021: 479, c/n 94A7009, ex 22+09; museum site names only 'MIG 21' and shows it in the background of an An-2 photo",
+   "airhistory.net (2021) calls it the only aviation exhibit left at Grimmen",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "medium"
+ },
+ "18025": {
+  "url": "https://www.technikpark-mv.de/museeum/fahrzeuge-und-maschinen/let-z-37.html",
+  "serial": "HA-MFI (partial 'MFI' read from photo)",
+  "variant_site": "Let Z-37 Čmelák (variant not stated)",
+  "status": "in_storage",
+  "f": "A yellow Czech-built Z-37 crop-sprayer delivered to Grimmen dismantled and shrink-wrapped on a trailer, nicknamed 'Hummelchen' by the club; it was still packed and awaiting display when the site was last updated.",
+  "issues": [
+   "mismatch vs DB: status - museum says it was still packed and 'soon' to be shown; no later evidence of display (site content stale)",
+   "serial read only from photo ('MFI' on fuselage) - consistent with HA-MFI",
+   "possibly elsewhere: airhistory.net (stored copy, 2021) says the MiG-21 was the only aviation exhibit left at Grimmen",
+   "museum's own site says the museum hall is closed until further notice; its vehicle list is explicitly incomplete and appears to date from c.2017-2019"
+  ],
+  "confidence": "low"
+ }
+}

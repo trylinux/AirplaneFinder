@@ -1,0 +1,14 @@
+{
+ "10849": {
+  "url": "https://aerocascavelexecutivo.com.br/museu/",
+  "serial": "PP-SMP",
+  "variant_site": "Boeing 737 (gallery image filename: 737-200)",
+  "status": "on_display",
+  "f": "This 737 flew with VASP from 1973 until the airline was grounded in 2005, after which PP-SMP sat derelict at Salvador for years. In 2018 it was moved to Cascavel's private executive airport, restored over many hours of work, and put on show; since 2023 visitors can tour it by appointment.",
+  "issues": [
+   "first-party: airport operator's own page (domain in DB)",
+   "site gives registration PP-SMP but not construction number 20779 or the -2A1 sub-variant; -200 appears only in image filenames, so CN/sub-variant not verified from site"
+  ],
+  "confidence": "high"
+ }
+}

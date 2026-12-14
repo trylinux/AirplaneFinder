@@ -1,0 +1,16 @@
+{
+ "7315": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); first-party site is the operator's (147th Attack Wing, Texas ANG) and publishes no static-display/aircraft list",
+   "plain curl returned 403; WebFetch of homepage and history fact sheet were stored copy (retrieved_at unknown)",
+   "stored copy: 147th Attack Wing history fact sheet confirms unit flew F-102A 1960-1974 (type context only), but makes no mention of 56-1252, a static display, or Bush flying this airframe",
+   "serial 56-1252 and TF-102A vs F-102A variant not verified (DB aliases include TF-102A; 56-1252 not confirmed against any source)"
+  ],
+  "confidence": "low"
+ }
+}

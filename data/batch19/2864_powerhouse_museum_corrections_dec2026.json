@@ -1,0 +1,63 @@
+{
+  "museum_id": 2864,
+  "aircraft_patches": [
+    {
+      "id": 22062,
+      "expect": [
+        "Skybaby",
+        "N211SB"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a 1981 reproduction built by EAA Chapter 211."
+    },
+    {
+      "id": 22056,
+      "expect": [
+        "PB2B",
+        "VH-ASA"
+      ],
+      "set": {
+        "construction_number": "61154"
+      },
+      "why": "c/n 61154 per the museum."
+    },
+    {
+      "id": 22058,
+      "expect": [
+        "C.30",
+        "VH-USR"
+      ],
+      "set": {
+        "construction_number": "R3/Ca/485"
+      },
+      "why": "c/n R3/Ca/485 per the museum."
+    },
+    {
+      "id": 22059,
+      "expect": [
+        "DH.60",
+        "VH-UAU"
+      ],
+      "set": {
+        "construction_number": "614"
+      },
+      "why": "c/n 614 per the museum."
+    },
+    {
+      "id": 22061,
+      "expect": [
+        "206",
+        "VH-DIK"
+      ],
+      "set": {
+        "construction_number": "3653"
+      },
+      "why": "c/n 3653 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

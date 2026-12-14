@@ -1,0 +1,50 @@
+{
+ "22823": {
+  "url": "https://arlandaflygsamlingar.se/se-ebb-douglas-skyraider-ad-4-w/",
+  "serial": "SE-EBB (c/n 7962; ex RN WT949)",
+  "variant_site": "Douglas Skyraider AD-4W",
+  "status": "in_storage",
+  "f": "Built in 1952 for the US Navy, then passed to the Royal Navy as WT949 for airborne early warning work, including time aboard HMS Eagle. Converted in Scotland in 1962 as the first Swedish target tug of its kind and flown by Svensk Flygtjänst for over twelve years before retiring to Arlanda in 1974 with about 5,174 flight hours.",
+  "issues": [
+   "mismatch vs DB: serial - DB construction_number 127947 is the US Navy BuNo; museum gives manufacturer c/n 7962 (museum's US Navy number '12797' appears to be a typo of 127947)",
+   "Museum closed; collection moved to SMTM store at Rosersberg. Status inferred from site-wide closure/move notice; aircraft list dated Jan 2015."
+  ],
+  "confidence": "medium"
+ },
+ "22826": {
+  "url": "https://arlandaflygsamlingar.se/se-kal-nord-nc-701-martinet/",
+  "serial": "SE-KAL (c/n 159; ex French AF FD 159)",
+  "variant_site": "Nord NC 701 Martinet",
+  "status": "in_storage",
+  "f": "Built in France in 1946 and flown by the French Air Force before the Swedish national mapping agency bought it in 1963 for aerial survey work, mostly from Norrtälje. Its last flight was to Arlanda in December 1970; engines, tailplane and fins were later removed for restoration, and it is listed as an active museum project.",
+  "issues": [
+   "DB status in_storage consistent with closure; museum also lists it as a restoration project (could be under_restoration)",
+   "Museum closed; collection moved to SMTM store at Rosersberg. Status inferred from site-wide closure/move notice; aircraft list dated Jan 2015."
+  ],
+  "confidence": "medium"
+ },
+ "22825": {
+  "url": "https://arlandaflygsamlingar.se/se-bhf-klemm-kl-35-d/",
+  "serial": "Fv 5049 / SE-BHF (c/n 1978)",
+  "variant_site": "Klemm Kl 35 D (Flygvapnet Sk 15A)",
+  "status": "in_storage",
+  "f": "Delivered to the Swedish Air Force in 1941 as Sk 15A 5049, later serving with F 10 before civil sale in 1947 as SE-BHF. It was wrecked in a 1948 forced landing but preserved, and reached the collection in 2006 via an exchange with restorer Håkan Wijkander for SE-BGA.",
+  "issues": [
+   "DB construction_number null; museum gives c/n 1978",
+   "Museum closed; collection moved to SMTM store at Rosersberg. Status inferred from site-wide closure/move notice; aircraft list dated Jan 2015."
+  ],
+  "confidence": "medium"
+ },
+ "22824": {
+  "url": "https://arlandaflygsamlingar.se/se-bya-junkers-w-34-h/",
+  "serial": "Fv 6 / SE-BYA (c/n 2835)",
+  "variant_site": "Junkers W 34 h (Flygvapnet Tp 2)",
+  "status": "in_storage",
+  "f": "The last aircraft completed by AB Flygindustri at Limhamn, it entered Swedish Air Force service in 1935 as air ambulance no. 6 at Boden, later moving to F 4. Re-engined with a Pratt & Whitney R-1340 after sale to Svensk Flygtjänst in 1953, it then flew freight and passengers for Lapplandsflyg until donated in 1961.",
+  "issues": [
+   "museum gives F 4 code F4-71; DB description 'Former F 4 red W' not supported by museum page",
+   "Museum closed; collection moved to SMTM store at Rosersberg. Status inferred from site-wide closure/move notice; aircraft list dated Jan 2015."
+  ],
+  "confidence": "medium"
+ }
+}

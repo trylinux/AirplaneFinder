@@ -1,0 +1,148 @@
+{
+  "museum_id": 3893,
+  "aircraft_patches": [
+    {
+      "id": 30896,
+      "expect": [
+        "F.VII",
+        null
+      ],
+      "set": {
+        "tail_number": "CH-157",
+        "model_name": null,
+        "aliases": [
+          "F7",
+          "Fokker F7a",
+          "HB-LBO"
+        ]
+      },
+      "why": "Single-engine F.VIIa CH-157 / HB-LBO per the museum's collection page; the trimotor names belong to the F.VIIa-3m."
+    },
+    {
+      "id": 30907,
+      "expect": [
+        "28",
+        null
+      ],
+      "set": {
+        "tail_number": "CH-688"
+      },
+      "why": "CH-688 per the museum's own page."
+    },
+    {
+      "id": 30902,
+      "expect": [
+        "AS 202",
+        null
+      ],
+      "set": {
+        "tail_number": "HB-FFA"
+      },
+      "why": "HB-FFA (fuselage with cockpit) per the museum's own page."
+    },
+    {
+      "id": 30900,
+      "expect": [
+        "Fi 156",
+        null
+      ],
+      "set": {
+        "tail_number": "A-100",
+        "variant": "C-3"
+      },
+      "why": "Fi 156 C-3 A-100 per the museum's own page."
+    },
+    {
+      "id": 30909,
+      "expect": [
+        "SE 3160",
+        null
+      ],
+      "set": {
+        "tail_number": "HB-XDF",
+        "aliases": [
+          "SE3160",
+          "Alouette 3",
+          "Alouette",
+          "Alouette III",
+          "AlouetteIII",
+          "SA 316",
+          "SA 319",
+          "SA 316B"
+        ]
+      },
+      "why": "Alouette III SA 316B HB-XDF per the museum's own page."
+    },
+    {
+      "id": 30910,
+      "expect": [
+        "A109",
+        null
+      ],
+      "set": {
+        "tail_number": "HB-XWG",
+        "construction_number": "10007"
+      },
+      "why": "HB-XWG c/n 10007 per the museum's own page."
+    },
+    {
+      "id": 30911,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "tail_number": "HB-XAE"
+      },
+      "why": "HB-XAE per the museum's own page."
+    },
+    {
+      "id": 30897,
+      "expect": [
+        "Model 9",
+        null
+      ],
+      "set": {
+        "tail_number": "CH-167"
+      },
+      "why": "CH-167 per the museum's own page."
+    },
+    {
+      "id": 30889,
+      "expect": [
+        "CV-990",
+        "HB-ICC"
+      ],
+      "set": {
+        "variant": "30A"
+      },
+      "why": "CV-990-30A per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 30898,
+      "expect": [
+        "N-20",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's online collection flags it as not currently on display."
+    },
+    {
+      "aircraft_id": 30907,
+      "expect": [
+        "28",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's online collection flags it as not currently on display."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

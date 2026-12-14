@@ -1,0 +1,44 @@
+{
+  "_note": "Descriptions for Nicholas-Beazley Aviation Museum (museum id 366), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 366,
+  "source_slug": "museum-366",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 8406,
+      "expect": [
+        "NB-3",
+        "NC885H"
+      ],
+      "url": "https://www.nicholasbeazley.org/exhibits",
+      "description": "A Walter Barling design marketed as the 'new day airplane', this type set records for altitude, distance, speed and fuel economy. It is one of the headline exhibits in the Marshall hangar."
+    },
+    {
+      "id": 8408,
+      "expect": [
+        "NB-8",
+        "NC583Y"
+      ],
+      "url": "https://www.nicholasbeazley.org/exhibits",
+      "description": "A 1931 NB-8 with wooden wing ribs and wings that fold rearward so it could be towed behind a car. Board member Cameron Blazer III restored it, and the museum took it to EAA AirVenture Oshkosh in 2023, the type's first appearance there."
+    },
+    {
+      "id": 8409,
+      "expect": [
+        "HM-14",
+        null
+      ],
+      "url": "https://www.nicholasbeazley.org/exhibits",
+      "description": "A single-seat Flying Flea built in 1937 by Jacob Van Dyke to Henri Mignet's design, using parts supplied by Nicholas-Beazley."
+    },
+    {
+      "id": 8410,
+      "expect": [
+        "TG-6",
+        null
+      ],
+      "url": "https://www.nicholasbeazley.org/exhibits",
+      "description": "Flown engineless as a training glider during the war, this TG-6 was given an engine afterwards and sold to a civilian owner."
+    }
+  ]
+}

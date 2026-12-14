@@ -1,0 +1,203 @@
+{
+ "23498": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/aimo-suomalan-kevythelikopteri/",
+  "serial": null,
+  "variant_site": "Aimo Suomala light helicopter (homebuilt)",
+  "status": "on_display",
+  "f": "A single-seat helicopter built entirely by Karhula resident Aimo Suomala in the early 1970s, powered by a Kohler snowmobile two-stroke. It was never registered; club members refurbished it for display in 2007 after years of standing idle.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23499": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/gnat/",
+  "serial": "GN-107",
+  "variant_site": "Folland Gnat Mk.1",
+  "status": "on_display",
+  "f": "Former Finnish Air Force Gnat GN-107, one of 13 the service flew from 1958 to 1972. The club received it from the Central Finland Aviation Museum in autumn 1993.",
+  "issues": [
+   "DB description 'Unrestored' is not supported by the museum page (condition not stated)"
+  ],
+  "confidence": "high"
+ },
+ "23500": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/fouga/",
+  "serial": "FM-43",
+  "variant_site": "Fouga CM 170 Magister",
+  "status": "on_display",
+  "f": "Finnish Air Force Magister FM-43 first flew on 6 Sep 1962 and made its last flight on 10 Nov 1986. The Air Force handed it to the club in August 1992, and it can still run its engines and taxi.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23501": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/gauntlet/",
+  "serial": "GT-400 / OH-XGT",
+  "variant_site": "Gloster Gauntlet II",
+  "status": "on_display",
+  "f": "Finnish Air Force Gauntlet GT-400, now civil-registered OH-XGT, was restored to flying condition in 1982 by the Lentotekniikan Kilta (aviation engineering guild), which owned it as a visiting exhibit in 2017. It was then the world's only surviving example.",
+  "issues": [
+   "mismatch vs DB: serial — DB has GL-400; museum shows GT-400 (Finnish Gauntlet prefix is GT), civil reg OH-XGT",
+   "aircraft is guild-owned and was a visiting exhibit (2017 info); museum still lists it in current collection, but the DB note about the Räyskälä refit is not confirmed by the site"
+  ],
+  "confidence": "medium"
+ },
+ "23502": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/mg116/",
+  "serial": "MG-116",
+  "variant_site": "MiG-21BIS",
+  "status": "on_display",
+  "f": "MiG-21bis MG-116 (c/n 75083895) was handed over by the Finnish Air Force for safekeeping in spring 1999. It wears the markings of Fighter Squadron 31 (HävLLv 31) from Kuopio.",
+  "issues": [
+   "DB construction_number empty; museum gives c/n 75083895"
+  ],
+  "confidence": "high"
+ },
+ "23503": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/mg78/",
+  "serial": "MG-78",
+  "variant_site": "MiG-21F-13",
+  "status": "on_display",
+  "f": "MiG-21F-13 MG-78 (c/n 741205) came from the Finnish Air Force in July 1996. It carries Kuopio-based Fighter Squadron 31 (HävLLv 31) markings.",
+  "issues": [
+   "DB construction_number empty; museum gives 741205"
+  ],
+  "confidence": "high"
+ },
+ "23504": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/harakka2/",
+  "serial": "H-57",
+  "variant_site": "Harakka II",
+  "status": "on_display",
+  "f": "Harakka II primary glider H-57 came from the Inkeroinen aviation club. It has been restored to flyable condition, though its airworthiness certificate is not current.",
+  "issues": [
+   "mismatch vs DB: variant — DB model PIK-7 with model_name Harakka II; museum identifies H-57 as a plain Harakka II (PIK-7 = Harakka III, which is H-34/id 23505). Model should be Harakka II",
+   "DB description 'In airworthy condition' overstates: museum says technically airworthy but certificate not valid"
+  ],
+  "confidence": "high"
+ },
+ "23505": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/harakka3/",
+  "serial": "H-34",
+  "variant_site": "Harakka III / PIK-7",
+  "status": "on_display",
+  "f": "H-34 is the only Harakka III (PIK-7) ever built, completed in 1948 with a beam fuselage and wheel, and flown at Kymi until 1960. The club saved it from the attic of a condemned house in Hamina and restored it to fly again for the 2002 season.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "23506": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/draken/",
+  "serial": "DK-259",
+  "variant_site": "Saab 35FS Draken",
+  "status": "on_display",
+  "f": "Draken DK-259 (Swedish serial 35499) first flew in February 1967 with the Swedish Air Force and was ferried to Finland in November 1985. It served with HävLLv 21 at Pirkkala until its last flight in January 1997, totalling 2,715 hours, and came to the museum in May 1997.",
+  "issues": [
+   "DB construction_number empty; museum gives Swedish serial 35499"
+  ],
+  "confidence": "high"
+ },
+ "23507": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/stieglitz/",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 44J Stieglitz",
+  "status": "not_on_site",
+  "f": "One of the Finnish Air Force Stieglitz trainers sold at auction after 1960. It was restored in 1998 for private owner H.O. Tandeffelt and was a flyable museum aircraft on show at Kymi in 2017.",
+  "issues": [
+   "mismatch vs DB: status — museum lists it under 'Ennen museossa / Ei enää museossa' (no longer in the museum; page data from 2017)",
+   "museum gives no serial; DB alias SZ-5 unconfirmed"
+  ],
+  "confidence": "high"
+ },
+ "23508": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/harakka1/",
+  "serial": "H-12",
+  "variant_site": "Harakka I",
+  "status": "on_display",
+  "f": "Harakka I H-12 was bought as a kit in 1945 for the newly founded Kymi gliding club, first flew on 23 Feb 1947 and served until 1958. It was put away in 1959, making it the club's oldest preserved aircraft, and is technically airworthy without a valid certificate.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number empty; museum gives H-12"
+  ],
+  "confidence": "high"
+ },
+ "23509": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no separate Muna-Harakka airframe in the complete list; 'Muna-Harakka' is only mentioned on the H-57 page as a detachable egg-shaped cockpit option for the Harakka II",
+   "possible duplicate of 23504 (Harakka II H-57) / likely bad seed record"
+  ],
+  "confidence": "high"
+ },
+ "23510": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/moottoriharakka/",
+  "serial": "OH-U276",
+  "variant_site": "Alanne Moottoriharakka",
+  "status": "on_display",
+  "f": "A one-off ultralight built by Pentti and Eero Alanne, who put a new fuselage and a Citroën 2CV engine on Harakka II wings and tail surfaces. It flew about 50 hours in the early 1990s before going on display, and by 2017 it was no longer airworthy.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number empty; museum gives OH-U276",
+   "manufacturer should be Alanne (homebuilt), not Harakka"
+  ],
+  "confidence": "high"
+ },
+ "23511": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/bocian/",
+  "serial": "OH-339 (ex OH-KBO)",
+  "variant_site": "SZD-9 bis 1D Bocian",
+  "status": "not_on_site",
+  "f": "Bocian OH-339 (ex OH-KBO) joined the Joensuu aviation club in 1966 and stopped flying in 1979. It was on show at Kymi in 2017, restored to fly as a vintage glider and privately owned by a club member.",
+  "issues": [
+   "mismatch vs DB: status — museum lists it as no longer in the museum (2017 data)",
+   "mismatch vs DB: serial — DB tail_number empty; museum gives OH-339 (ex OH-KBO); variant per museum is bis 1D"
+  ],
+  "confidence": "high"
+ },
+ "23512": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/pik-5c/",
+  "serial": "OH-151",
+  "variant_site": "PIK-5c Cumulus",
+  "status": "on_display",
+  "f": "PIK-5c OH-151 started out as PIK-5b OH-PAP, built by the Inkeroinen aviation club, but only a few metal parts of that glider remain. After a rebuild it flew again on 21 Oct 2000 and was fully airworthy in 2017.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number empty; museum gives OH-151 (ex OH-PAP)"
+  ],
+  "confidence": "high"
+ },
+ "23513": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/k8b/",
+  "serial": "OH-348 (ex OH-RTU)",
+  "variant_site": "Schleicher K-8b",
+  "status": "not_on_site",
+  "f": "This Finnish-built K-8b, originally OH-RTU, was acquired by the club in 1968 and kept as a flying museum glider. In 2017 it was on show in the museum while still in regular flying use.",
+  "issues": [
+   "mismatch vs DB: status — museum lists it as no longer in the museum (2017 data)",
+   "mismatch vs DB: serial — DB tail_number empty; museum gives OH-348 (ex OH-RTU)"
+  ],
+  "confidence": "high"
+ },
+ "23514": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/ka-6cr/",
+  "serial": "OH-242",
+  "variant_site": "Schleicher Ka-6CR Rhönsegler",
+  "status": "on_display",
+  "f": "Ka-6CR OH-242 was the club's first true performance sailplane, bought in 1961. It was still flying in 2017.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number empty; museum gives OH-242",
+   "museum page data is 2017-era; glider may be in flying use rather than static display"
+  ],
+  "confidence": "high"
+ },
+ "23515": {
+  "url": "https://karhulanilmailukerho.fi/lentomuseo/utu/",
+  "serial": "OH-LKF (ex OH-347)",
+  "variant_site": "Fibera KK-1e Utu",
+  "status": "on_display",
+  "f": "The club operated two Utus; this one, OH-LKF (earlier OH-347), served it from autumn 1968 to spring 1971, logging 330 hours and 231 flights at Kymi. The type was Finland's first glass-fibre glider.",
+  "issues": [
+   "mismatch vs DB: serial — DB tail_number empty ('Registration not published' is wrong); museum gives OH-LKF (ex OH-347)",
+   "DB variant 'e Utu' malformed; should be variant e, model_name Utu"
+  ],
+  "confidence": "high"
+ }
+}

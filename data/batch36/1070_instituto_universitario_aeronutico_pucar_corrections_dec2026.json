@@ -1,0 +1,16 @@
+{
+  "museum_id": 1070,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.argentina.gob.ar/museo-universitario-de-tecnologia-aeroespacial"
+    },
+    "set": {
+      "website": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-tecnologia-aeroespacial"
+    },
+    "why": "The listed argentina.gob.ar address now redirects to the Fuerza Aérea Argentina's page for the museum."
+  }
+}

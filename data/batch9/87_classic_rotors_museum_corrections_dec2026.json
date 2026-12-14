@@ -1,0 +1,27 @@
+{
+  "museum_id": 87,
+  "aircraft_patches": [
+    {
+      "id": 736,
+      "expect": [
+        "UH-1",
+        "158256"
+      ],
+      "set": {
+        "aliases": [
+          "UH-1N",
+          "Huey",
+          "UH1",
+          "UH1N",
+          "Iroquois",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Cobra-family aliases belong to the AH-1, not the UH-1N."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

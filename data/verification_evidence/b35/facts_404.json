@@ -1,0 +1,16 @@
+{
+ "8628": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site navyreserve.navy.mil (operator, US Navy Reserve) returns 403 to plain curl; WebFetch of the homepage returned only a stored copy with no mention of the Columbus reserve center or any aircraft",
+   "2 site-restricted WebSearches (navyreserve.navy.mil, navy.mil) found no page for this airframe or a Columbus aircraft display",
+   "DB serial 72-0247 / c/n D-369 and Navy-markings repaint not confirmed by any first-party source; DB status kept"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "26048": {
+  "url": "https://www.usskidd.com/support-our-mission/membership/",
+  "serial": "160724",
+  "variant_site": "A-7E Corsair II",
+  "status": "on_display",
+  "f": "A Navy A-7E Corsair II kept at the USS Kidd memorial site in Baton Rouge, which the museum counts among the aircraft it must preserve against weathering. Its Bureau Number 160724 is borne out by a 2002 photo record showing it on display at the Louisiana War Memorial in VA-147 markings.",
+  "issues": [
+   "museum site gives designation only (A-7E Corsair II, first-party membership and For Teachers pages); no serial or individual page published",
+   "serial 160724 settled from secondary source airhistory.net photo 641224 (c/n E557, VA-147 markings, photo dated 2002) - stored copy",
+   "site has no complete aircraft list; presence inferred from current membership page wording"
+  ],
+  "confidence": "medium"
+ },
+ "26049": {
+  "url": "https://www.usskidd.com/support-our-mission/membership/",
+  "serial": null,
+  "variant_site": "P-40E Warhawk",
+  "status": "on_display",
+  "f": "A P-40 Warhawk shown at the USS Kidd Veterans Museum as a tribute to the Flying Tigers of WWII; the museum identifies it as a P-40E and includes it among the outdoor pieces it works to preserve.",
+  "issues": [
+   "mismatch vs DB: variant (museum calls it P-40E; DB has P-40N)",
+   "replica not noted: DB description says full-scale reproduction but is_replica=false; museum's own pages do not state replica or original either way",
+   "museum does not publish a serial or the '191' marking; no individual page",
+   "site has no complete aircraft list; presence inferred from membership page and P-40 postcard (Flying Tigers dedication) in museum store"
+  ],
+  "confidence": "medium"
+ }
+}

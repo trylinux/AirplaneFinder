@@ -1,0 +1,29 @@
+{
+  "museum_id": 2987,
+  "aircraft_patches": [
+    {
+      "id": 22880,
+      "expect": [
+        "Hkp 3",
+        "03426"
+      ],
+      "set": {
+        "aliases": [
+          "AB 204B",
+          "AB 204",
+          "AB204",
+          "Bell 204",
+          "Bell204",
+          "HKP 3",
+          "Hkp3",
+          "U 93",
+          "U 86"
+        ]
+      },
+      "why": "No. 426, codes U 93 and U 86, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

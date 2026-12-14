@@ -1,0 +1,19 @@
+{
+  "museum_id": 701,
+  "aircraft_patches": [
+    {
+      "id": 10202,
+      "expect": [
+        "SH-3",
+        "149695"
+      ],
+      "set": {
+        "variant": "H"
+      },
+      "why": "SH-3H per the official NAS Jacksonville heritage park page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

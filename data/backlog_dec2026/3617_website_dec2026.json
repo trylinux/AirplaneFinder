@@ -1,0 +1,17 @@
+{
+  "museum_id": 3617,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.hifmuseum.org"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "hifmuseum.org no longer resolves, and the suggested heritage-in-flight.org is unreachable too."
+  }
+}

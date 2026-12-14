@@ -1,0 +1,139 @@
+{
+ "30097": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/zbiory/dzieje-oreza-polskiego/lotnictwo/samolot-szturmowo-bombowy-su-22-m4k/",
+  "serial": null,
+  "variant_site": "Su-22M4K",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant naming: museum titles it Su-22 M4K, DB has Su-22M4 (single-seat attack variant consistent)",
+   "serial 7308 not confirmed: museum page gives no side number",
+   "page is type-generic; only one Su-22 listed, so UM3K 706 vs M4 7308 assignment rests on variant"
+  ],
+  "confidence": "medium"
+ },
+ "30098": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)",
+   "museum's only Su-22 page is the single-seat M4K, not the UM3K two-seater"
+  ],
+  "confidence": "low"
+ },
+ "30099": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/zbiory/dzieje-oreza-polskiego/lotnictwo/samolot-bombowy-iljuszyn-i-28/",
+  "serial": "64",
+  "variant_site": "Ił-28",
+  "status": "on_display",
+  "f": "This Ił-28 served with Polish military unit 2571 at Słupsk until 1978, carrying tactical number 64 there, before joining the museum.",
+  "issues": [
+   "construction number 2113 and the painted '52' marking are not mentioned on the museum page"
+  ],
+  "confidence": "high"
+ },
+ "30100": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)",
+   "museum's TS-11 page names only 1807; 1411 unconfirmed (possible bad seed or additional airframe)"
+  ],
+  "confidence": "low"
+ },
+ "30101": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)",
+   "museum's TS-11 page names only 1807; 1806 unconfirmed (adjacent number to 1807 - possible duplicate/typo)"
+  ],
+  "confidence": "low"
+ },
+ "30102": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/zbiory/dzieje-oreza-polskiego/lotnictwo/samolot-szkolno-bojowy-pzl-ts-11-iskra/",
+  "serial": "1807",
+  "variant_site": "PZL TS-11 Iskra",
+  "status": "on_display",
+  "f": "The museum presents this Iskra, tactical number 1807, as a showcase of Polish jet-trainer design.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "30103": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/zbiory/dzieje-oreza-polskiego/lotnictwo/lekki-smigowiec-wielozadaniowy-sm-2-wersja-sanitarna/",
+  "serial": null,
+  "variant_site": "SM-2 (medical/ambulance version)",
+  "status": "on_display",
+  "f": "An ambulance-configured SM-2 that came to the museum in 1978 from the 56th Helicopter Regiment at Inowrocław (military unit 1641).",
+  "issues": [
+   "tail 417 / c/n S203010 not confirmed: museum page gives no numbers"
+  ],
+  "confidence": "medium"
+ },
+ "30104": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "30105": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)"
+  ],
+  "confidence": "low"
+ },
+ "30106": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list; aviation collection section marked 'Strona w przygotowaniu' and shows only 5 aircraft)",
+   "a TS-8 Bies appeared at the museum-co-organised II Zlot Zimnowojenny event, but nothing ties it to the museum collection"
+  ],
+  "confidence": "low"
+ },
+ "30107": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/zbiory/dzieje-oreza-polskiego/lotnictwo/samolot-wielozadaniowy-css-13/",
+  "serial": null,
+  "variant_site": "CSS-13 (licence Po-2)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic (Po-2 / night-bomber history); no serial or display location given",
+   "DB model 'S-13' vs museum 'CSS-13' - naming only"
+  ],
+  "confidence": "medium"
+ },
+ "30108": {
+  "url": "http://muzeum.kolobrzeg.pl/pl/muzeum/dzieje-oreza-polskiego/wojsko-polskie-1943-1945/",
+  "serial": null,
+  "variant_site": "Focke-Wulf Fw 190 F-8/R1 (wreck remains)",
+  "status": "on_display",
+  "f": "Wreckage of an Fw 190 F-8/R1 from III./SG 1, brought down on 4 March 1945 near the entrance to Kołobrzeg harbour, shown in the military-technology hall.",
+  "issues": [
+   "mismatch vs DB: variant - museum gives F-8/R1, DB variant empty"
+  ],
+  "confidence": "high"
+ }
+}

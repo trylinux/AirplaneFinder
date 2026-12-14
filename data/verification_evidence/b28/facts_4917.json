@@ -1,0 +1,39 @@
+{
+ "31595": {
+  "url": null,
+  "serial": null,
+  "variant_site": "IAR 93 (type-generic page; site names variants IAR 93 and IAR 93B only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); first-party site www.acv.ro (Avioane Craiova S.A., the operator) only has a type-generic IAR 93 page (https://www.acv.ro/iar-93/) and no display/collection list; site search for 'IAR 93' returns no airframe pages",
+   "variant: DB 'A' for a pre-series airframe not confirmable on museum site"
+  ],
+  "confidence": "low"
+ },
+ "31596": {
+  "url": null,
+  "serial": null,
+  "variant_site": "IAR 93B (type-generic page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); first-party site www.acv.ro (Avioane Craiova S.A., the operator) only has a type-generic IAR 93 page (https://www.acv.ro/iar-93/) and no display/collection list; site search for 'IAR 93' returns no airframe pages",
+   "DB description itself says this airframe is held by the Craiova Flight Test Centre, not the Avioane Craiova works display: possible location/status error (elsewhere?)"
+  ],
+  "confidence": "low"
+ },
+ "31597": {
+  "url": null,
+  "serial": null,
+  "variant_site": "IAR 93B two-seat (type-generic page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list); first-party site www.acv.ro (Avioane Craiova S.A., the operator) only has a type-generic IAR 93 page (https://www.acv.ro/iar-93/) and no display/collection list; site search for 'IAR 93' returns no airframe pages",
+   "DB description itself says this airframe is held by the ARPIA veterans' association at Craiova, not the Avioane Craiova works display: possible location/status error (elsewhere?)",
+   "variant: two-seater (DC) not distinguished in DB variant field"
+  ],
+  "confidence": "low"
+ }
+}

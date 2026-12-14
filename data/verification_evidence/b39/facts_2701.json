@@ -1,0 +1,16 @@
+{
+ "20486": {
+  "url": "https://www.base31.ca/district/directory/exhibition-hall",
+  "serial": "KB882",
+  "variant_site": "Avro Lancaster Mk X (Mk 10AR per owner NAFMC; Base31 just says Lancaster Bomber)",
+  "status": "on_display",
+  "f": "Canadian-built Lancaster that flew 11 wartime sorties with 428 Squadron, later rebuilt to the stretched-nose Mk 10AR area-reconnaissance configuration for 408 Squadron, then spent decades outdoors at Edmundston, New Brunswick. After the National Air Force Museum of Canada finished its external restoration in 2024, it went on temporary loan to Base31, where it sits inside the Exhibition Hall in the wartime Hangar 1.",
+  "issues": [
+   "mismatch vs DB: status - DB under_restoration; Base31 presents it as an exhibit in the Exhibition Hall and owner NAFMC (airforcemuseum.ca/aircraft/lancaster/, owner/lender, first-party) says external restoration finished in 2024 and it is 'On Loan to Base31'; neither mentions ongoing restoration at Picton",
+   "DB description claims a 2029 return to Trenton; not stated on either first-party site (NAFMC only says temporary loan pending a building expansion)",
+   "Exhibition Hall closed for the season, reopening spring 2027 (seasonal, not a status change)",
+   "variant Mk 10AR confirmed by NAFMC page; Base31 site gives no variant"
+  ],
+  "confidence": "high"
+ }
+}

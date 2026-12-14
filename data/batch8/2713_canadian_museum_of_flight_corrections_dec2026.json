@@ -1,0 +1,191 @@
+{
+  "museum_id": 2713,
+  "aircraft_patches": [
+    {
+      "id": 20649,
+      "expect": [
+        "B-8",
+        "CX-OXO"
+      ],
+      "set": {
+        "tail_number": "CF-OXO",
+        "construction_number": "DF1"
+      },
+      "why": "Registration CF-OXO (c/n DF1) per the museum's own page; CX-OXO was a typo."
+    },
+    {
+      "id": 20655,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-DRU",
+        "construction_number": "174C"
+      },
+      "why": "CF-DRU, c/n 174C per the museum's own page."
+    },
+    {
+      "id": 20658,
+      "expect": [
+        "DC-3",
+        "CF-PWH"
+      ],
+      "set": {
+        "variant": "227B",
+        "aliases": [
+          "DC3",
+          "DC-3",
+          "C-47",
+          "Spirit of the Skeena",
+          "C47",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Skytrain",
+          "Skytrooper",
+          "DC-3-227B",
+          "C-49H"
+        ]
+      },
+      "why": "DC-3-227B per the museum's own page."
+    },
+    {
+      "id": 20663,
+      "expect": [
+        "CF-104",
+        "104645"
+      ],
+      "set": {
+        "manufacturer": "Lockheed"
+      },
+      "why": "Two-seat CF-104D built by Lockheed at Palmdale per the museum's own page."
+    },
+    {
+      "id": 20666,
+      "expect": [
+        "Dragonfly",
+        "CF-IDB"
+      ],
+      "set": {
+        "tail_number": "CF-VFA",
+        "construction_number": "506",
+        "aliases": [
+          "Dragonfly",
+          "Bumble Bee",
+          "BB-1",
+          "BB1",
+          "CF-IDB",
+          "N34922"
+        ]
+      },
+      "why": "Carried CF-VFA (c/n 506); CF-IDB was allocated but never used, per the museum's own page."
+    },
+    {
+      "id": 20674,
+      "expect": [
+        "Lysander",
+        "2349"
+      ],
+      "set": {
+        "variant": "Mk III"
+      },
+      "why": "Lysander Mk III (National Steel Car) per the museum's own page."
+    },
+    {
+      "id": 20677,
+      "expect": [
+        "PT-26",
+        "CF-FLY"
+      ],
+      "set": {
+        "construction_number": "FC-141",
+        "aliases": [
+          "Cornell",
+          "PT-26",
+          "PT26",
+          "M-62",
+          "FC-141",
+          "M62",
+          "FC141",
+          "PT-19",
+          "PT-23",
+          "10640"
+        ]
+      },
+      "why": "c/n FC-141, RCAF 10640 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20655,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2022/05/13/cub-j3c-65/)."
+    },
+    {
+      "aircraft_id": 20657,
+      "expect": [
+        "DH.82",
+        "5875"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2024/07/10/dh-82c-tiger-moth/)."
+    },
+    {
+      "aircraft_id": 20662,
+      "expect": [
+        "MJ-7",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2024/07/10/p-51-mustang-replica/)."
+    },
+    {
+      "aircraft_id": 20673,
+      "expect": [
+        "INF",
+        "CF-CJR"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2024/07/10/waco-inf/)."
+    },
+    {
+      "aircraft_id": 20677,
+      "expect": [
+        "PT-26",
+        "CF-FLY"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2022/05/15/fairchild-cornell/)."
+    },
+    {
+      "aircraft_id": 20679,
+      "expect": [
+        "Primary",
+        "CF-ZAX"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://canadianmuseumofflight.ca/2022/05/15/dagling-primary-glider/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

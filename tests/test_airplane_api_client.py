@@ -139,3 +139,58 @@ class TestEnvVarAliases:
         c = Client(api_key="amt_explicit", base_url="https://explicit.example")
         assert c.api_key == "amt_explicit"
         assert c.base_url == "https://explicit.example"
+
+
+class TestRateLimitRetry:
+    """The live API answers 429 above 120 requests/minute; long apply runs
+    (hundreds of guarded patches) must back off and carry on, not crash."""
+
+    class Resp:
+        def __init__(self, status, headers=None, body=b'{"ok": true}'):
+            self.status_code = status
+            self.ok = 200 <= status < 300
+            self.headers = headers or {}
+            self.content = body
+
+        def json(self):
+            import json
+            return json.loads(self.content)
+
+    def _client(self, Client, monkeypatch, responses):
+        c = Client("https://airplane.museum")
+        calls, waits = [], []
+
+        def fake_request(method, url, **kw):
+            calls.append((method, url))
+            return responses.pop(0)
+
+        monkeypatch.setattr(c._session, "request", fake_request)
+        c._sleep = waits.append
+        return c, calls, waits
+
+    def test_retries_after_429_and_honours_retry_after(self, Client, monkeypatch):
+        c, calls, waits = self._client(Client, monkeypatch, [
+            self.Resp(429, {"Retry-After": "7"}), self.Resp(200)])
+        assert c.get("/api/v1/aircraft/1") == {"ok": True}
+        assert len(calls) == 2 and waits == [7.0]
+
+    def test_backoff_without_retry_after(self, Client, monkeypatch):
+        c, calls, waits = self._client(Client, monkeypatch, [
+            self.Resp(429), self.Resp(429), self.Resp(200)])
+        c.patch("/api/v1/aircraft/1", json={"x": 1})
+        assert waits == [5.0, 10.0]
+
+    def test_gives_up_after_max_retries(self, Client, monkeypatch):
+        c, calls, waits = self._client(Client, monkeypatch, [
+            self.Resp(429, body=b'{"error": "slow down"}') for _ in range(7)])
+        mod = __import__("airplane_api")
+        with pytest.raises(mod.ApiError) as ei:
+            c.get("/api/v1/aircraft/1")
+        assert ei.value.status == 429 and len(calls) == 7
+
+    def test_other_errors_not_retried(self, Client, monkeypatch):
+        c, calls, waits = self._client(Client, monkeypatch, [self.Resp(404, body=b'{}')])
+        mod = __import__("airplane_api")
+        with pytest.raises(mod.ApiError):
+            c.get("/api/v1/aircraft/1")
+        assert len(calls) == 1 and waits == []

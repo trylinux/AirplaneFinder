@@ -1,0 +1,55 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 27 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 16978,
+      "expect": [
+        "262",
+        "N106TA"
+      ],
+      "museum_id": 2129,
+      "why": "Flughafen Berlin-Tempelhof: the site says it holds exactly three historic aircraft (Il-14P, C-54, Fw 200); there is no Nord 262."
+    },
+    {
+      "id": 16973,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "museum_id": 2221,
+      "why": "Fliegermuseum Bad Wörishofen: the museum's press page says the Me 109 no longer stands at the museum."
+    },
+    {
+      "id": 14990,
+      "expect": [
+        "Gnat",
+        "XP513"
+      ],
+      "museum_id": 1852,
+      "why": "Gnat Display Team: its fleet page lists three Gnat T.1s (XR538, G-MOUR, XR537) and one F.1; XP513 is not one of them."
+    },
+    {
+      "id": 14991,
+      "expect": [
+        "Gnat",
+        "XS104"
+      ],
+      "museum_id": 1852,
+      "why": "Gnat Display Team: XS104 is not in the team's listed fleet."
+    },
+    {
+      "id": 14992,
+      "expect": [
+        "Jaguar",
+        "XX841"
+      ],
+      "museum_id": 1852,
+      "why": "Gnat Display Team: the team flies only Gnats; there is no Jaguar in its fleet."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

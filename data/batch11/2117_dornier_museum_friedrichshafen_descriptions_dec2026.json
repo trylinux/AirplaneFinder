@@ -1,0 +1,62 @@
+{
+  "_note": "Descriptions for Dornier Museum Friedrichshafen (museum id 2117), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 2117,
+  "source_slug": "museum-2117",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 16740,
+      "expect": [
+        "UH-1",
+        "70+45"
+      ],
+      "url": "https://www.dorniermuseum.de/museum/dauerausstellungen/hangar/",
+      "description": "An original UH-1D shown in the hangar; Dornier licence-built the type for German service."
+    },
+    {
+      "id": 16741,
+      "expect": [
+        "Br.1150",
+        "61+04"
+      ],
+      "url": "https://www.dorniermuseum.de/fuehrungen-wissen/digitale-sammlung/?tx_museumdigital_listmuseum%5Baction%5D=list&tx_museumdigital_listmuseum%5Bcontroller%5D=Museum&tx_museumdigital_listmuseum%5Bgesusa%5D=2189&cHash=3b0d11cb944c8b880a86a8e87f0c8175",
+      "description": "Former German Navy maritime patrol Atlantic 61+04, parked in the museum's outdoor area."
+    },
+    {
+      "id": 16743,
+      "expect": [
+        "Merkur",
+        null
+      ],
+      "url": "https://www.dorniermuseum.de/museum/dauerausstellungen/hangar/",
+      "description": "Full-size reproduction of the Merkur in Lufthansa colours, recalling the type's 1925 Lufthansa service and Mittelholzer's Africa flight. Not an original airframe."
+    },
+    {
+      "id": 16746,
+      "expect": [
+        "Do 24",
+        "D-CIDO"
+      ],
+      "url": "https://www.dorniermuseum.de/museum/klassikwelt-messe-angebot/",
+      "description": "Iren Dornier's turboprop-converted Do 24 amphibian (registration D-CIDO, original 1944 hull rebuilt 1983), presented as a recent addition to the exhibition and shown at the 2026 Do-Days."
+    },
+    {
+      "id": 16754,
+      "expect": [
+        "Do 28",
+        "D-IFNT"
+      ],
+      "url": "https://www.dorniermuseum.de/museum/dauerausstellungen/hangar/",
+      "description": "The TNT technology demonstrator in the hangar, testbed for the new wing later used on the Do 228."
+    },
+    {
+      "id": 16756,
+      "expect": [
+        "Do 31",
+        "D-9530"
+      ],
+      "url": "https://www.dorniermuseum.de/assets/dokumente/pdf/Pionierbogen_Tour-durch-das-Dornier-Museum.pdf",
+      "description": "The Do 31 VTOL jet transport stands in front of the museum building and is counted among its original aircraft."
+    }
+  ]
+}

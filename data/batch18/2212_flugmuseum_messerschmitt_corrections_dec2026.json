@@ -1,0 +1,150 @@
+{
+  "museum_id": 2212,
+  "aircraft_patches": [
+    {
+      "id": 16979,
+      "expect": [
+        "M 17",
+        "D-ERTA"
+      ],
+      "set": {
+        "is_replica": true,
+        "construction_number": "1994/1"
+      },
+      "why": "The museum describes it as an exact replica built 2000-04. c/n 1994/1 per the museum."
+    },
+    {
+      "id": 16985,
+      "expect": [
+        "Me 163",
+        "D-1636"
+      ],
+      "set": {
+        "is_replica": true,
+        "construction_number": "001"
+      },
+      "why": "The museum describes it as a replica built as a glider (Me 163 BS). c/n 001 per the museum."
+    },
+    {
+      "id": 16986,
+      "expect": [
+        "Me 262",
+        "D-IMTT"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum describes it as a new-build replica (2005) with no original parts."
+    },
+    {
+      "id": 16980,
+      "expect": [
+        "Bf 108",
+        "D-ESBH"
+      ],
+      "set": {
+        "construction_number": "3701-14"
+      },
+      "why": "c/n 3701-14 per the museum."
+    },
+    {
+      "id": 16981,
+      "expect": [
+        "Bf 108",
+        "D-EBFW"
+      ],
+      "set": {
+        "construction_number": "1561"
+      },
+      "why": "c/n 1561 per the museum."
+    },
+    {
+      "id": 16982,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "construction_number": "54",
+        "aliases": [
+          "Bf109",
+          "Me109",
+          "Bf109G2",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Me 109",
+          "Mezek",
+          "HA 1109-K1L"
+        ]
+      },
+      "why": "c/n 54 per the museum. Reconstruction from Hispano HA 1109-K1L c/n 54, per the museum."
+    },
+    {
+      "id": 16983,
+      "expect": [
+        "Bf 109",
+        "D-FWME"
+      ],
+      "set": {
+        "construction_number": "139",
+        "aliases": [
+          "Bf109",
+          "Me109",
+          "Bf109G4",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Me 109",
+          "Mezek",
+          "HA 1112",
+          "C.4K-75"
+        ]
+      },
+      "why": "c/n 139 per the museum. Converted HA 1112 Buchon, ex C.4K-75, per the museum."
+    },
+    {
+      "id": 16984,
+      "expect": [
+        "Bf 109",
+        "D-FDME"
+      ],
+      "set": {
+        "construction_number": "213",
+        "aliases": [
+          "Bf109",
+          "Me109",
+          "Bf109G10",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Me 109",
+          "Mezek",
+          "HA 1112",
+          "C.4K-141"
+        ]
+      },
+      "why": "c/n 213 per the museum. Converted HA 1112 Buchon, ex C.4K-141, per the museum."
+    },
+    {
+      "id": 16987,
+      "expect": [
+        "HA-200",
+        "D-IWMS"
+      ],
+      "set": {
+        "construction_number": "20-73"
+      },
+      "why": "c/n 20-73 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2358,
+  "aircraft_patches": [
+    {
+      "id": 19186,
+      "expect": [
+        "Noratlas",
+        "105"
+      ],
+      "set": {
+        "tail_number": "F-AZVM"
+      },
+      "why": "The operator's own history page for Noratlas no. 105 gives registration F-AZVM; DB tail_number is empty."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

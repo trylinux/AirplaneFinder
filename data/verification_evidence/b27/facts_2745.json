@@ -1,0 +1,39 @@
+{
+ "20403": {
+  "url": "http://airforceparkpei.ca/gallery.php",
+  "serial": "10739",
+  "variant_site": "Canadair CP-107 Argus",
+  "status": "on_display",
+  "f": "Argus 739, the 30th built by Canadair, served with 404 Sqn at Greenwood and later 415 Sqn at Summerside, including a 1966 deployment to Italy for NATO torpedo trials. It retired in 1980 after about 15,087 flying hours and was set on pedestals at the CFB Summerside gate in early 1981, with repaints in 1990, 2008 and a full refinish begun in 2010.",
+  "issues": [
+   "site read over plain HTTP (HTTPS fails TLS verification); first-party site of the operator, Aviation Heritage Society of PEI",
+   "site does not state Argus mark (DB variant 2 not confirmed)"
+  ],
+  "confidence": "high"
+ },
+ "20405": {
+  "url": "http://airforceparkpei.ca/gallery.php",
+  "serial": "12131",
+  "variant_site": "de Havilland Canada CP-121 Tracker (ex-RCN CS2F, serial 1531)",
+  "status": "on_display",
+  "f": "The 30th Tracker built by de Havilland Canada, delivered to the RCN as 1531 and renumbered 12131 under the CP-121 designation after unification. It flew with 880 MR Squadron at Summerside, including use as an AESOP trainer, and joined the gate display after retiring in 1990.",
+  "issues": [
+   "site read over plain HTTP (HTTPS fails TLS verification); first-party operator site",
+   "instructional number 707B in DB not mentioned by site"
+  ],
+  "confidence": "high"
+ },
+ "20404": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: site describes exactly three display aircraft (Argus, Tracker, Voodoo); no Buffalo",
+   "site appears stale (latest news ~2016); Buffalo may be a later addition not reflected - needs secondary confirmation",
+   "one WebSearch found nothing"
+  ],
+  "confidence": "low"
+ }
+}

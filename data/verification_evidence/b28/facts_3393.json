@@ -1,0 +1,36 @@
+{
+ "25574": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (postalmuseum.si.edu returned 403 to curl; WebFetch not approved in this run)",
+   "check: DB description says replica but is_replica=false; resolve when site is reachable"
+  ],
+  "confidence": "low"
+ },
+ "25575": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (postalmuseum.si.edu returned 403 to curl; WebFetch not approved in this run)"
+  ],
+  "confidence": "low"
+ },
+ "25576": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (postalmuseum.si.edu returned 403 to curl; WebFetch not approved in this run)"
+  ],
+  "confidence": "low"
+ }
+}

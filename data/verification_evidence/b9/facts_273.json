@@ -1,0 +1,420 @@
+{
+ "7747": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/boeing-b-47-stratojet/",
+  "serial": null,
+  "variant_site": "Boeing B-47 Stratojet",
+  "status": "on_display",
+  "f": "After its bomber days this Stratojet flew with Strategic Air Command sampling the atmosphere for radioactivity, consistent with a WB-47E weather/sampling conversion.",
+  "issues": [
+   "museum gives no serial or sub-variant; 51-2387 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7748": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/boeing-b-52-stratofortress/",
+  "serial": null,
+  "variant_site": "Boeing B-52 Stratofortress (restoration page: B-52D)",
+  "status": "on_display",
+  "f": "This B-52D's final combat sortie was over North Vietnam in 1973 and it still wears its Southeast Asia camouflage; it was retired under the SALT arms-limitation process. A 2018 Sedgwick County grant funded an ongoing volunteer restoration of the bomber.",
+  "issues": [
+   "museum gives no serial; 55-0094 not confirmed by museum",
+   "restoration shop page notes an ongoing B-52D restoration project (aircraft still displayed on ramp)"
+  ],
+  "confidence": "medium"
+ },
+ "7749": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/kc-135e/",
+  "serial": null,
+  "variant_site": "Boeing KC-135E Stratotanker",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; serial 56-3658 and name 'Iron Eagle' not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7750": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/boeing-727/",
+  "serial": null,
+  "variant_site": "Boeing 727 (cargo-configured)",
+  "status": "on_display",
+  "f": "Built in 1967 for World Airways and leased to several carriers, it flew passengers for Air Mali from 1974 before FedEx acquired it in 1988 as a freighter nicknamed 'Ms. Mali'; it was also briefly CIA-owned. It remains in cargo configuration and needs restoration.",
+  "issues": [
+   "museum gives no registration/serial; N199FE / c/n 19509 not confirmed by museum (World Airways origin is consistent with -173C)"
+  ],
+  "confidence": "medium"
+ },
+ "7751": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/boeing-737/",
+  "serial": null,
+  "variant_site": "Boeing 737-200",
+  "status": "on_display",
+  "f": "A 1977-built 737-200 that logged close to 70,000 flight hours, first with Southwest Airlines and later with Wichita-based Ryan International.",
+  "issues": [
+   "museum gives no registration; N29SW not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7752": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/f-84f-thunderstreak/",
+  "serial": null,
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "One of the Thunderstreaks assembled by General Motors at Kansas City, Kansas, with Cessna and Beechcraft supplying parts.",
+  "issues": [
+   "museum gives no serial; 52-9089 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7753": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/lockheed-t-33/",
+  "serial": null,
+  "variant_site": "Lockheed T-33",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: no sub-variant (DB T-33B / ex-TV-2) or BuNo 126583 confirmation"
+  ],
+  "confidence": "medium"
+ },
+ "7754": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/cessna-t-37-tweety-bird/",
+  "serial": null,
+  "variant_site": "Cessna T-37",
+  "status": "on_display",
+  "f": "A 1958 Cessna-built trainer that museum volunteers recovered from the Davis-Monthan boneyard and restored in Wichita; it has been on permanent loan from the National Museum of the US Air Force since 2003.",
+  "issues": [
+   "museum gives no serial or sub-variant; 58-1977 / T-37B not confirmed by museum (build year 1958 consistent)"
+  ],
+  "confidence": "high"
+ },
+ "7755": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/beechcraft-seminole/",
+  "serial": null,
+  "variant_site": "Beechcraft Seminole",
+  "status": "on_display",
+  "f": "Built in Wichita in 1962, this Seminole served the US Army Reserve's 89th ARCOM.",
+  "issues": [
+   "museum gives no serial or sub-variant; 62-3838 / U-8F not confirmed by museum (1962 build consistent)"
+  ],
+  "confidence": "high"
+ },
+ "7756": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/beechcraft-starship-2000/",
+  "serial": null,
+  "variant_site": "Beechcraft Starship 2000",
+  "status": "on_display",
+  "f": "One of the few Starships to survive intact after Beechcraft recalled and scrapped most of the fleet.",
+  "issues": [
+   "museum gives no registration/serial; N8283S / NC-41 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7757": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/cessna-500-citation/",
+  "serial": "serial number 2 (per museum)",
+  "variant_site": "Cessna 500 Citation",
+  "status": "on_display",
+  "f": "One of the earliest Citations built, carrying serial number 2.",
+  "issues": [
+   "mismatch vs DB: construction_number is null and DB description calls identity unresolved between 1 and 2; museum states serial number 2 (500-0002) - fill construction_number and drop the ambiguity note",
+   "registration N501CC not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7758": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/cessna-jpats/",
+  "serial": null,
+  "variant_site": "Cessna JPATS (CitationJet-based trainer prototype)",
+  "status": "on_display",
+  "f": "A CitationJet-derived twin-jet trainer prototype with a modified tail, built by Cessna for the JPATS competition that Beechcraft won.",
+  "issues": [
+   "museum gives no registration; N526JP / c/n 705 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7759": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/learjet-23/",
+  "serial": null,
+  "variant_site": "Learjet 23",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic; 'sixth Learjet built' / N505PF / c/n 6 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7760": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/allied-a-2-balantine/",
+  "serial": null,
+  "variant_site": "Allied A-2 'Balantine'",
+  "status": "on_display",
+  "f": "A 1948 Wichita-built prototype by the Allied Aircraft Company with a polished-aluminum skin and V-tail; production ended when a fire destroyed the company's jigs and tooling.",
+  "issues": [
+   "museum spells the name 'Balantine' vs DB 'Balentine' - check which is correct"
+  ],
+  "confidence": "high"
+ },
+ "7761": {
+  "url": "https://kansasaviationmuseum.org/stearman-4-d",
+  "serial": null,
+  "variant_site": "1931 Stearman Model 4D",
+  "status": "on_display",
+  "f": "Texaco flew this 4D as Texaco 11 and then Texaco 14 until early 1936; it later worked as a crop duster and on TVA mosquito control in Alabama. The museum finished restoring it in early 2014.",
+  "issues": [
+   "page is an orphaned standalone page (reachable via site search, not via current exhibit menus)",
+   "museum gives no registration; N569Y / c/n 4027 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7762": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7763": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7764": {
+  "url": "https://kansasaviationmuseum.org/beechcraft-staggerwing",
+  "serial": null,
+  "variant_site": "Beechcraft D17S Staggerwing",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic (D17S specs only); NC44564 / c/n 6925 / UC-43 history not confirmed by museum",
+   "orphaned standalone page (via site search)",
+   "vintage-aircraft-room exhibit photo captions mention 'Beechcraft Model 17 NC72565' - likely archival photo, but differs from DB NC44564; worth a check"
+  ],
+  "confidence": "medium"
+ },
+ "7765": {
+  "url": "https://kansasaviationmuseum.org/watkins-skylark",
+  "serial": "production no. 5 (per museum)",
+  "variant_site": "1930 Watkins Skylark",
+  "status": "on_display",
+  "f": "Watkins built one prototype and five production Skylarks before going bankrupt in 1931; this is the fifth and the only one known to survive. Museum volunteers restored it in early 2016.",
+  "issues": [
+   "possible serial mismatch: museum calls it production number 5, DB c/n 102 (registration N302V / painted NC102V) - verify against FAA/registry",
+   "orphaned standalone page (via site search)"
+  ],
+  "confidence": "medium"
+ },
+ "7766": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7767": {
+  "url": "https://kansasaviationmuseum.org/laird-swallow",
+  "serial": null,
+  "variant_site": "Laird Swallow 1920-23 replica",
+  "status": "on_display",
+  "f": "A re-creation of the 1920 Laird Swallow, the first commercially produced US aircraft; none of the 43 originals are known to survive.",
+  "issues": [
+   "replica correctly noted in DB description",
+   "orphaned standalone page (via site search)"
+  ],
+  "confidence": "high"
+ },
+ "7768": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record",
+   "a search-engine hit shows a legacy URL slug 'beech-jet-mentor' under Outdoor Exhibits, suggesting it was listed on an older site version; current page content does not show it"
+  ],
+  "confidence": "low"
+ },
+ "7769": {
+  "url": "https://kansasaviationmuseum.org/mooney-mite",
+  "serial": null,
+  "variant_site": "1951 Mooney Mite",
+  "status": "on_display",
+  "f": "A 1951 Wichita-built Mite kept by volunteers in flyable condition and stored indoors; the Engine Room exhibit also features it.",
+  "issues": [
+   "museum gives no registration or sub-variant; N492M / M-18C not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7770": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/cessna-206/",
+  "serial": null,
+  "variant_site": "Cessna 206",
+  "status": "on_display",
+  "f": "Gary Adamson used this 206 for his air-mortuary business, hence the replica casket aboard; his operation later grew into Air Midwest.",
+  "issues": [
+   "museum gives no registration; N5228U not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7771": {
+  "url": "https://kansasaviationmuseum.org/education/restoration-shop",
+  "serial": null,
+  "variant_site": "Beechcraft Bonanza",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "restoration shop lists only 'Beechcraft Bonanza'; B35 / N5124C not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7772": {
+  "url": "https://kansasaviationmuseum.org/education/restoration-shop",
+  "serial": null,
+  "variant_site": "Cessna 310",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "restoration shop lists only 'Cessna 310'; 310F / PP-OTI not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7773": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/beechcraft-model-18/",
+  "serial": null,
+  "variant_site": "Beechcraft Model 18 (as Army Air Forces C-45)",
+  "status": "on_display",
+  "f": "This Model 18 served the Army Air Forces as a C-45 and was flown by WASP pilots in WWII; its nose art shows Fifinella, the WASP mascot drawn by Disney.",
+  "issues": [
+   "mismatch vs DB: status - DB under_restoration, but museum lists it in the outdoor aircraft collection and the restoration shop names only the Cessna 310 and Bonanza",
+   "DB model 'Beechcraft 18' could carry military designation C-45 (sub-variant not given by museum)"
+  ],
+  "confidence": "medium"
+ },
+ "7774": {
+  "url": "https://kansasaviationmuseum.org/collection/aircraft/cessna-336-skymaster/",
+  "serial": null,
+  "variant_site": "Cessna 336 Skymaster",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant - museum titles it 'Cessna 336 Skymaster' while DB has O-2B (a 337 derivative, c/n 337-0492); museum page is type-generic and likely mislabeled, but needs a check",
+   "serial 67-21469 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7775": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record",
+   "a search-engine hit shows a legacy URL slug '1934-stearman-trainer' under Indoor Exhibits, suggesting a Stearman trainer was listed on an older site version"
+  ],
+  "confidence": "low"
+ },
+ "7776": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7777": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7778": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7779": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7780": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7781": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7782": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "7783": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no page, exhibit text or restoration-shop mention on kansasaviationmuseum.org (collection index, 12 exhibit pages, 5 standalone aircraft pages, site search); could be stored, loaned out, or a bad seed record"
+  ],
+  "confidence": "low"
+ }
+}

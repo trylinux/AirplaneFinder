@@ -1,0 +1,119 @@
+{
+  "museum_id": 93,
+  "aircraft_patches": [
+    {
+      "id": 903,
+      "expect": [
+        "AV-8",
+        null
+      ],
+      "set": {
+        "model_name": "Harrier",
+        "aliases": [
+          "AV-8",
+          "Harrier",
+          "AV8",
+          "AV8C",
+          "AV-8S",
+          "Harrier II Plus",
+          "HarrierII",
+          "Matador",
+          "Matador II",
+          "MatadorII"
+        ]
+      },
+      "why": "AV-8C is a first-generation Harrier; Harrier II is the AV-8B."
+    },
+    {
+      "id": 915,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "set": {
+        "model_name": "Tiger II"
+      },
+      "why": "The F-5E is the Tiger II; Freedom Fighter is the F-5A."
+    },
+    {
+      "id": 916,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "model_name": "Thunderstreak"
+      },
+      "why": "The F-84F is the Thunderstreak; Thunderjet is the straight-wing F-84."
+    },
+    {
+      "id": 899,
+      "expect": [
+        "A-26",
+        null
+      ],
+      "set": {
+        "tail_number": "41-39303"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 908,
+      "expect": [
+        "EA-6",
+        null
+      ],
+      "set": {
+        "tail_number": "158811"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 912,
+      "expect": [
+        "F-15",
+        null
+      ],
+      "set": {
+        "tail_number": "77-102"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 919,
+      "expect": [
+        "F/A-18",
+        null
+      ],
+      "set": {
+        "tail_number": "163152"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 921,
+      "expect": [
+        "HU-16",
+        null
+      ],
+      "set": {
+        "tail_number": "7245"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 924,
+      "expect": [
+        "S-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N17J"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

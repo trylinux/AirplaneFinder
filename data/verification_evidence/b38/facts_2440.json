@@ -1,0 +1,19 @@
+{
+ "19534": {
+  "url": "https://www.izkor.gov.il/monument/en_96e7fc37669b7e9b93416f2bce89e583",
+  "serial": null,
+  "variant_site": "A-4 Skyhawk (Ayit), variant not stated",
+  "status": "on_display",
+  "f": "A retired Israeli Air Force A-4 Skyhawk, given to the city by the air force, stands on steel posts about 2.5 m up in a stone-ringed circular plaza in Gan Eilon on Tzahal Street, behind the Ort Horowitz school in Karmiel. It is painted in combat camouflage with IAF markings and serves as the memorial to Liav Avraham Pilgud, a local IAF helicopter mechanic killed in a 1996 helicopter accident near Mitzpe Shalem.",
+  "issues": [
+   "mismatch vs DB: dedication - izkor.gov.il (first-party, Israel Ministry of Defense memorial register) lists the Karmiel Skyhawk monument as commemorating Liav Pilgud, not Gil Blau; DB aircraft_name 'Gil Blau memorial Skyhawk' appears misattributed",
+   "Gil Blau's own izkor page (https://www.izkor.gov.il/%D7%92%D7%99%D7%9C%20%D7%91%D7%9C%D7%90%D7%95/en_30e8626e98154ff016a58b8d05dbde28) lists no memorial sites; he was a Technology and Maintenance Corps corporal killed in a 2006 road accident in Karmiel, with no aviation link",
+   "mismatch vs DB: location - izkor places the aircraft in Gan Eilon, Tzahal St (behind Ort Horowitz school), not 'centre of Karmiel'",
+   "serial unverified: izkor states no tail number; DB tail 211 not confirmed",
+   "variant unverified: site says only A-4/Ayit, DB variant H not confirmed",
+   "match assumed on location + type (only Skyhawk monument in Karmiel found on izkor)",
+   "museum website is the national memorial register, curl blocked by Incapsula (403); read via WebFetch"
+  ],
+  "confidence": "medium"
+ }
+}

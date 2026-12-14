@@ -1,0 +1,29 @@
+{
+ "24354": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "museum site https://www.eads.ang.af.mil/ (first-party, operated by NY Air National Guard/USAF) returned 403 to curl; WebFetch could not run (approval not available)",
+   "possible duplicate of 24353 (both F-4 Phantoms at EADS Rome; DB aliases 66-0456 vs painted 66-7456 suggest one display airframe may be double-seeded)",
+   "serial unresolved in DB (65-0456 vs 66-0456)"
+  ],
+  "confidence": "low"
+ },
+ "24353": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "museum site https://www.eads.ang.af.mil/ (first-party, operated by NY Air National Guard/USAF) returned 403 to curl; WebFetch could not run (approval not available)",
+   "possible duplicate of 24354"
+  ],
+  "confidence": "low"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "31254": {
+  "url": "https://mgk.hr/muzej-domovinskog-rata/odjeli-i-zbirke/zbirka-oruzja-i-vojnih-vozila-iz-domovinskog-rata/",
+  "serial": null,
+  "variant_site": "MiG-21 (no variant given; captioned 'Borbeni lovački avion Mig 21, SSSR, 2. pol. 20. st.')",
+  "status": "on_display",
+  "f": "Displayed in the outdoor equipment park at Turanj on a curved pylon in a climbing pose, painted in green and tan camouflage with Croatian Air Force checkerboard insignia on the fin and fuselage. It is fitted with underwing rocket pods and stores and stands among the museum's artillery pieces and home-built armoured vehicles.",
+  "issues": [
+   "match by designation only: museum shows a single MiG-21 highlight with photo; assigned to this record because the pictured airframe is complete (31255 is described as a demolished hull)",
+   "no serial visible in museum photo or text",
+   "mismatch vs DB: operator/description - DB text leans to Yugoslav (JNA) operator, but museum photo shows Croatian Air Force markings",
+   "variant not stated by museum",
+   "first-party: mgk.hr (Muzeji grada Karlovca, the city museum body operating the site); online catalogue online-zbirke.mgk.hr unreachable (TLS failure, WebFetch failed) and not used",
+   "unverified: site has no complete aircraft list (collection pages show highlights only)"
+  ],
+  "confidence": "medium"
+ },
+ "31255": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site shows only one MiG-21 (a complete, pylon-mounted airframe matched to 31254); no second or demolished MiG-21 is mentioned",
+   "possible duplicate: second MiG-21 record rests on an OpenStreetMap note only; could be the same airframe double-seeded or an unlisted hulk",
+   "online catalogue online-zbirke.mgk.hr unreachable (TLS failure, WebFetch failed)"
+  ],
+  "confidence": "low"
+ }
+}

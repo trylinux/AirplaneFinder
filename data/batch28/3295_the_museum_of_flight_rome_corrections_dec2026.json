@@ -1,0 +1,19 @@
+{
+  "museum_id": 3295,
+  "aircraft_patches": [
+    {
+      "id": 25005,
+      "expect": [
+        "C-45",
+        null
+      ],
+      "set": {
+        "variant": "H"
+      },
+      "why": "The museum's collection page calls its Expeditor a C-45H."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,16 @@
+{
+  "museum_id": 3080,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://hjallerup-museum.dk"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "hjallerup-museum.dk now serves unrelated online-casino pages (Cloudflare 520 to curl); the domain has lapsed."
+  }
+}

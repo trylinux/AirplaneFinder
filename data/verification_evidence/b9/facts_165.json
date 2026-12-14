@@ -1,0 +1,367 @@
+{
+ "6960": {
+  "url": "https://fortworthaviationmuseum.com/a-12-avenger-ii/",
+  "serial": null,
+  "variant_site": "McDonnell Douglas/General Dynamics A-12 Avenger II (full-scale mockup)",
+  "status": "on_display",
+  "f": "Full-size mockup built at the General Dynamics Fort Worth plant during the secret A-12 program and kept out of public view until 1996. It moved to the museum from the Carswell joint reserve base in 2013 on loan from the City of Fort Worth; its plastic landing gear cannot bear the airframe's weight.",
+  "issues": [
+   "status: museum's restoration note says the mockup is currently cocooned/protected pending future work; DB on_display kept",
+   "nickname 'Flying Dorito' is the type nickname, not an airframe name"
+  ],
+  "confidence": "medium"
+ },
+ "6961": {
+  "url": "https://fortworthaviationmuseum.com/ov-10-bronco-mockup/",
+  "serial": "NAA-001 (c/n)",
+  "variant_site": "OV-10A factory mockup",
+  "status": "on_display",
+  "f": "Original full-scale OV-10A engineering mockup from North American's Columbus plant, recovered in pieces from a California collector in 2001. It mixes materials, carries two styles of engine cowling, and has a shortened 30 ft wing.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; site says refresh/paint is planned with funds pending, not started)",
+   "NAA-001 is a c/n, DB stores it in tail_number"
+  ],
+  "confidence": "medium"
+ },
+ "6962": {
+  "url": "https://fortworthaviationmuseum.com/o-2a-skymaster-kudy-jay/",
+  "serial": null,
+  "variant_site": "Cessna O-2A Skymaster",
+  "status": "on_display",
+  "f": "A composite assembled from several O-2 airframes and finished as the 23rd TASS night FAC aircraft 'Kudy Jay' as it appeared in 1970. The name combines the first names of the two pilots' wives, and the kill marks represent six months over the Ho Chi Minh Trail.",
+  "issues": [
+   "composite/representation airframe; no individual serial given by museum"
+  ],
+  "confidence": "high"
+ },
+ "6963": {
+  "url": "https://fortworthaviationmuseum.com/bt-13-valiant/",
+  "serial": "34373",
+  "variant_site": "Vultee SNV-1 (Navy BT-13), page titled BT-13 Valiant",
+  "status": "on_display",
+  "f": "The museum found this was actually a Navy SNV-1, accepted in May 1943 and used at Corpus Christi and NAS Dallas before being stricken in 1944. It later served a university ROTC program in Denton and the Southwest Aerospace Museum, and is on loan from the City of Fort Worth.",
+  "issues": [
+   "mismatch vs DB: variant (site says SNV-1, not BT-13; DB variant null)",
+   "mismatch vs DB: status (DB under_restoration; site lists tail recovering as planned work awaiting sponsorship, aircraft on display)"
+  ],
+  "confidence": "medium"
+ },
+ "6964": {
+  "url": "https://fortworthaviationmuseum.com/a-4c-skyhawk/",
+  "serial": "147715",
+  "variant_site": "Douglas A4D-2N / A-4C Skyhawk",
+  "status": "on_display",
+  "f": "Accepted in 1960 as an A4D-2N and redesignated A-4C in 1962, it flew with VA-93, VA-125, VA-112, VA-873 and VC-7 before becoming a ground trainer at Memphis. It wears Blue Angels colors though it never flew with the team, and came to Fort Worth in 2007 on NNAM loan.",
+  "issues": [
+   "c/n 12479 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6965": {
+  "url": "https://fortworthaviationmuseum.com/ta-4j-skyhawk/",
+  "serial": "158073",
+  "variant_site": "Douglas TA-4J Skyhawk",
+  "status": "under_restoration",
+  "f": "Built around 1972, it trained Navy pilots with VT-7 at Meridian and later VT-21 and Training Wing 2 at Kingsville, including carrier landings on USS Lexington. After display at JRB Fort Worth from 1995 to 2009 it is being repainted in VT-21 red and white training colors.",
+  "issues": [
+   "c/n 14110 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6966": {
+  "url": "https://fortworthaviationmuseum.com/a-7b-corsair-ii/",
+  "serial": "154479",
+  "variant_site": "Vought A-7B-3-CV Corsair II",
+  "status": "on_display",
+  "f": "Accepted in 1968, it flew three Vietnam deployments with VA-25 and carries 37 mm flak damage from two missions, then served with reserve squadrons VA-304 and VA-204 until 1986. It was displayed in Amarillo before becoming the museum's eleventh aircraft, on GSA loan.",
+  "issues": [
+   "c/n B-119 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6967": {
+  "url": "https://fortworthaviationmuseum.com/ah-1j-seacobra/",
+  "serial": "070280 (fabricated)",
+  "variant_site": "Bell AH-1J SeaCobra",
+  "status": "on_display",
+  "f": "One of the earliest twin-engine Marine Cobras, built by Bell in Fort Worth, it served as a maintenance trainer at Camp Pendleton and then spent years on show at the National Naval Aviation Museum. It wears a Desert Storm scheme and arrived in 2021 on NNAM loan.",
+  "issues": [
+   "museum states tail number 070280 was invented at the 1991 NNAM restoration; true BuNo unknown"
+  ],
+  "confidence": "high"
+ },
+ "6968": {
+  "url": "https://fortworthaviationmuseum.com/ah-1s-cobra/",
+  "serial": "82-24076",
+  "variant_site": "Bell AH-1S-BF Cobra (upgraded to AH-1F standard)",
+  "status": "on_display",
+  "f": "A single-engine Fort Worth-built Cobra that Elbit Systems used for about fifteen years as an engineering test subject. Released by the government, it was sold to the museum in January 2020 in near-flyable condition.",
+  "issues": [
+   "site notes AH-1S upgraded to AH-1F standard; DB variant S acceptable"
+  ],
+  "confidence": "high"
+ },
+ "6969": {
+  "url": "https://fortworthaviationmuseum.com/av-8a-harrier/",
+  "serial": "158387",
+  "variant_site": "Hawker Siddeley AV-8A Harrier (later AV-8C)",
+  "status": "on_display",
+  "f": "One of the first four development Harriers built in Britain for the Marines, briefly RAF XW647, it flew with VMA-513 and VMA-231 and was later converted to AV-8C. NASA flew it as N719NA; it reached Fort Worth from the Flying Leatherneck museum in 2021 on NNAM loan.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; site describes it in good shape needing only a wash)",
+   "site records later AV-8C conversion"
+  ],
+  "confidence": "high"
+ },
+ "6970": {
+  "url": "https://fortworthaviationmuseum.com/ch-53-sea-stallion/",
+  "serial": "153715",
+  "variant_site": "Sikorsky CH-53A Sea Stallion (one side converted to D)",
+  "status": "on_display",
+  "f": "Nicknamed 'Patches' for the many repairs made after a 1968-69 rocket attack in Vietnam, it flew with HMH-462 and HMH-463. As a Millington maintenance trainer one side was converted to CH-53D configuration; it came from NNAM in 2013.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; site says original paint, needs only washing)",
+   "Sikorsky s/n 65-105"
+  ],
+  "confidence": "high"
+ },
+ "6971": {
+  "url": "https://fortworthaviationmuseum.com/f-4c-phantom-ii/",
+  "serial": "64-0825",
+  "variant_site": "McDonnell F-4C-24-MC Phantom II",
+  "status": "on_display",
+  "f": "Accepted in 1965, it flew from Da Nang with the 366th TFW and later served with the 301st Fighter Squadron at Fort Worth as a maintenance trainer. Painted in Navy livery for JRB display, it is scheduled to be stripped and repainted in Vietnam-era colors.",
+  "issues": [
+   "c/n 1164 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6972": {
+  "url": "https://fortworthaviationmuseum.com/qf-4s-phantom-ii/",
+  "serial": "153821",
+  "variant_site": "McDonnell Douglas F-4J built, converted to F-4S/QF-4S",
+  "status": "on_display",
+  "f": "Built as an F-4J, it flew with VMFA-451 and others and was converted to a QF-4 drone at Cherry Point but never expended as a target. Restored in 2013 to represent the VMFA-333 MiG-killer of September 1972, it was the museum's first aircraft (2004), on NNAM loan.",
+  "issues": [
+   "aircraft name 'Shamrock 201' not found on museum page (site uses former name 'Scooby'); verify"
+  ],
+  "confidence": "high"
+ },
+ "6973": {
+  "url": "https://fortworthaviationmuseum.com/f-5e-tiger-ii/",
+  "serial": "74-1558",
+  "variant_site": "Northrop F-5E Tiger II",
+  "status": "on_display",
+  "f": "Flew with the 64th FWS and then Navy adversary squadron VFC-13, and appeared as a black MiG-28 in Top Gun. It carries a Swiss F-5 wing, joined the museum in 2006 on NNAM loan and received its current Air Force paint in 2020.",
+  "issues": [
+   "c/n U.1218 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6974": {
+  "url": "https://fortworthaviationmuseum.com/rf-8-crusader/",
+  "serial": "146898",
+  "variant_site": "Vought F8U-1P / RF-8G Crusader",
+  "status": "on_display",
+  "f": "Built at Grand Prairie in 1960, it flew photo-reconnaissance with VFP-63 detachments and Marine reserve VMJ-4 at NAS Dallas, retiring in 1984 as the highest-time RF-8. Damaged by Hurricane Katrina at the USS Alabama memorial, it arrived in December 2008 on NNAM loan and still awaits restoration.",
+  "issues": [
+   "DB model F-8 variant G; site designation RF-8G (reconnaissance) - consider RF-8 model"
+  ],
+  "confidence": "high"
+ },
+ "6975": {
+  "url": "https://fortworthaviationmuseum.com/f-14-tomcat/",
+  "serial": "159600",
+  "variant_site": "Grumman F-14A-85-GR converted to F-14D",
+  "status": "on_display",
+  "f": "Delivered in 1975 as an F-14A and converted to F-14D around 1990, it served with many squadrons and became the longest-serving Tomcat in the Navy. Named 'Christine' for a persistent leak, it arrived aboard a C-5A in 2007 on NNAM loan.",
+  "issues": [
+   "c/n 147 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6976": {
+  "url": "https://fortworthaviationmuseum.com/f-a-18/",
+  "serial": "162826",
+  "variant_site": "McDonnell Douglas F/A-18A Hornet (Lot 8)",
+  "status": "on_display",
+  "f": "Early service with VFA-195, it later flew with VX-5 and the Blue Angels through the 1990s until 2009, finishing as number 3. It arrived by truck in March 2013 on NNAM loan.",
+  "issues": [
+   "c/n 342/A285 per site not in DB",
+   "564 combat missions figure in DB is the squadron total, not this airframe"
+  ],
+  "confidence": "high"
+ },
+ "6977": {
+  "url": "https://fortworthaviationmuseum.com/tf-102-delta-dagger/",
+  "serial": "56-2337",
+  "variant_site": "Convair TF-102A Delta Dagger",
+  "status": "on_display",
+  "f": "Two-seat trainer delivered in 1958 whose cockpit section was built in Fort Worth; it served in Greenland and with several ADC units. George W. Bush flew it three times while with the Texas Air National Guard.",
+  "issues": [
+   "mismatch vs DB: variant (DB F-102A; site TF-102 two-seat trainer)",
+   "aircraft name 'Hewy' not found on museum page"
+  ],
+  "confidence": "high"
+ },
+ "6978": {
+  "url": "https://fortworthaviationmuseum.com/f-105d-thunderchief/",
+  "serial": "60-5385",
+  "variant_site": "Republic F-105D Thunderchief",
+  "status": "on_display",
+  "f": "Accepted in 1961, it served with the 36th TFW in Europe and later the Virginia ANG, where it was nicknamed 'Fireball Express'. After two decades in storage it was shown in Amarillo before coming to Fort Worth; it wears two different paint schemes.",
+  "issues": [
+   "c/n D235 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6979": {
+  "url": "https://fortworthaviationmuseum.com/f-111e-aardvark/",
+  "serial": "68-0009",
+  "variant_site": "General Dynamics F-111E Aardvark",
+  "status": "on_display",
+  "f": "Built in Fort Worth and nicknamed 'Balls 9' for its serial, it spent over 21 years with the 20th TFW at Upper Heyford. Found by the museum in a salvage yard, it returned to Fort Worth in 2008 on GSA loan.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6980": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F-100F page or mention on fortworthaviationmuseum.com (could be loaned, stored, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "6981": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F6U Pirate page or mention on fortworthaviationmuseum.com (could be loaned, stored, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "6982": {
+  "url": "https://fortworthaviationmuseum.com/yf-16-2-fighting-falcon/",
+  "serial": "72-1568",
+  "variant_site": "General Dynamics YF-16 (prototype #2)",
+  "status": "on_display",
+  "f": "The second YF-16 prototype, first flown in May 1974, carried weapons and radar for tactical testing and survived a gear-up landing at Carswell in 1975. After a 1979 nose-gear collapse it spent 40 years as an antenna test article at Rome Labs before returning to Fort Worth in 2020.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6983": {
+  "url": "https://fortworthaviationmuseum.com/hiller-h-23-raven/",
+  "serial": "54-4011",
+  "variant_site": "Hiller HTE-2 / OH-23B Raven",
+  "status": "on_display",
+  "f": "Accepted by the Navy in 1952 as HTE-2 129787, it moved to the Army as 54-4011 and served at Mineral Wells and Eagle Mountain near Fort Worth before Kansas units. It was donated to the museum in 2021.",
+  "issues": [
+   "c/n 416 matches"
+  ],
+  "confidence": "high"
+ },
+ "6984": {
+  "url": "https://fortworthaviationmuseum.com/o-1-birddog/",
+  "serial": "51-16963",
+  "variant_site": "Cessna O-1/L-19 Bird Dog (Model 305A)",
+  "status": "on_display",
+  "f": "After 4,706 military hours with a National Guard unit it flew for the US Forest Service in North Carolina as N9623Q. It is the only aircraft to have flown into the museum under its own power, in 2011.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6985": {
+  "url": "https://fortworthaviationmuseum.com/o-2a-skymaster-the-duck/",
+  "serial": "67-21430",
+  "variant_site": "Cessna O-2A Skymaster",
+  "status": "on_display",
+  "f": "Delivered in 1967, it flew FAC missions in Vietnam from 1968 and later with Air National Guard units in Michigan, New York and Wisconsin and the 602nd TACW at Austin. It became civil N37542 and joined the museum in 2001.",
+  "issues": [
+   "c/n 377M-0136 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6986": {
+  "url": "https://fortworthaviationmuseum.com/oh-58-kiowa/",
+  "serial": "70-15469",
+  "variant_site": "Bell OH-58A-BF Kiowa",
+  "status": "under_restoration",
+  "f": "Joined the Army in 1970, served until 1995, then was displayed at JRB Fort Worth before its 2021 loan to the museum. It has been restored to Vietnam-era appearance and is to serve as a trailer-mounted outreach aircraft.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; site says restoration nearly finished off-site at Propwash Airport, due back end of January)"
+  ],
+  "confidence": "medium"
+ },
+ "6987": {
+  "url": "https://fortworthaviationmuseum.com/ov-1-mohawk/",
+  "serial": "69-17021",
+  "variant_site": "Grumman OV-1D Mohawk (ex EV-1E)",
+  "status": "on_display",
+  "f": "Delivered in 1970, it was one of two converted to EV-1E and loaned to Israel after 1973, where it flew as 'Atalef' for about eight years. Back in US service it flew in Germany and the Gulf War, later flew civil with a Minneapolis museum, and was donated in 2021.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6988": {
+  "url": "https://fortworthaviationmuseum.com/ov-10a-bronco-air-force/",
+  "serial": "68-3825",
+  "variant_site": "Rockwell OV-10A Bronco (USAF)",
+  "status": "on_display",
+  "f": "Served with the 23rd TASS in Southeast Asia in 1973, then in West Germany and Korea, and later flew fire support for the BLM as N646. GSA transferred it to the Bronco association in 2005 and it reached Fort Worth in January 2006.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6989": {
+  "url": "https://fortworthaviationmuseum.com/ov-10a-bronco-marine/",
+  "serial": "155426",
+  "variant_site": "North American Rockwell OV-10A Bronco (USMC)",
+  "status": "on_display",
+  "f": "The 66th Bronco built, it spent 32 months in Vietnam with VMO-2 and later served with VMO-6 on Okinawa. After BLM service as N97LM it passed through California forestry to the museum in 2005.",
+  "issues": [
+   "c/n 305-66M37 per site not in DB"
+  ],
+  "confidence": "high"
+ },
+ "6990": {
+  "url": "https://fortworthaviationmuseum.com/t-28-trojan/",
+  "serial": "51-7582",
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": "Trained USAF pilots at Foster, Marana and Spence before going to the Mexican Air Force in 1958 as T28-928. It returned to the US in 1988 as N8156L and is on loan from a private owner.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6991": {
+  "url": "https://fortworthaviationmuseum.com/t-33a-shooting-star/",
+  "serial": "53-5215",
+  "variant_site": "Lockheed T-33A-1-LO Shooting Star",
+  "status": "on_display",
+  "f": "The museum's oldest jet, delivered in 1954, it served mostly in Alaska at Ladd and Elmendorf. Civil-registered N8361 after 1973, it passed through several Texas owners and museums before arriving in 2011.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6992": {
+  "url": "https://fortworthaviationmuseum.com/t-37-tweet/",
+  "serial": "57-2261",
+  "variant_site": "Cessna T-37B Tweet",
+  "status": "on_display",
+  "f": "Delivered in 1958 and converted to T-37B in 1961, it trained pilots at Bainbridge, Williams and Columbus until 1991. It was displayed at the Museum of Aviation at Robins AFB before Fort Worth.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "6993": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Navion on the museum site (DB already notes it is absent from the public list)"
+  ],
+  "confidence": "medium"
+ }
+}

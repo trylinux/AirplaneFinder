@@ -1,0 +1,107 @@
+{
+ "25232": {
+  "url": "https://vt.public.ng.mil/Museum/Displays/F4D-Fighter/",
+  "serial": null,
+  "variant_site": "F-4D (page titled 'F4D Fighter')",
+  "status": "on_display",
+  "f": "An F-4D Phantom II given to the museum by the Vermont Air National Guard, representing the type the Green Mountain Boys flew from 1981 to 1986.",
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "museum gives no serial; DB serial 65-0712 / c/n 1760 not confirmable from museum pages (secondary sources only)"
+  ],
+  "confidence": "medium"
+ },
+ "25237": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "unverified: not listed (site has no complete list)",
+   "F-94 not mentioned on the Vermont-Air-Guard, F4D-Fighter or Miscellaneous display pages read; museum display pages are thematic, not a full aircraft list"
+  ],
+  "confidence": "low"
+ },
+ "25235": {
+  "url": "https://vt.public.ng.mil/Museum/Displays/Helicopters/",
+  "serial": null,
+  "variant_site": "Bell H-13E",
+  "status": "on_display",
+  "f": "A Bell H-13E Sioux shown on the museum grounds, the type used in Korea mainly to carry wounded soldiers out.",
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "museum gives no serial; DB serial 51-14114 / c/n 0879 from secondary sources only (Aerial Visuals marks it unconfirmed)"
+  ],
+  "confidence": "medium"
+ },
+ "25234": {
+  "url": "https://vt.public.ng.mil/Museum/Displays/Helicopters/",
+  "serial": null,
+  "variant_site": "OH-6A (museum calls it 'Osage', which is not the OH-6 name)",
+  "status": "on_display",
+  "f": "An OH-6A light observation helicopter displayed on the grounds, a type used for scouting, target spotting and command and control.",
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "museum gives no serial; DB serial 66-14390 from secondary sources only",
+   "museum page mislabels the OH-6A as 'Osage' (Cayuse is correct); DB name kept"
+  ],
+  "confidence": "medium"
+ },
+ "25238": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "possible duplicate: same airframe as DB 25239 (identical type, variant, C1096 markings, same single lead-list source); museum's F4D-Fighter page refers to 'our biplane' (singular), so one airframe, not two. Recommend keeping one record and deleting the other",
+   "replica not noted: description says replica but is_replica=false",
+   "unverified: not listed (site has no complete list)",
+   "S.E.5a / C1096 not named on any museum page read; Miscellaneous page lists 'two WW1 model plane replicas' without type, size or markings, so they may be scale models rather than this airframe"
+  ],
+  "confidence": "low"
+ },
+ "25239": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "possible duplicate: same airframe as DB 25238 (identical type, variant, C1096 markings, same single lead-list source); museum's F4D-Fighter page refers to 'our biplane' (singular), so one airframe, not two. This record has the fuller description and model_name; suggest keeping it and deleting 25238",
+   "replica not noted: description says replica but is_replica=false",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "25236": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "unverified: not listed (site has no complete list)",
+   "T-33 not mentioned on the Vermont-Air-Guard, F4D-Fighter or Miscellaneous display pages read"
+  ],
+  "confidence": "low"
+ },
+ "25233": {
+  "url": "https://vt.public.ng.mil/Museum/Displays/Helicopters/",
+  "serial": null,
+  "variant_site": "UH-1V Huey",
+  "status": "on_display",
+  "f": "A UH-1V Huey utility helicopter shown on the museum grounds, a two-bladed type carrying one crew and up to eleven passengers.",
+  "issues": [
+   "stored copy: WebFetch returned 'retrieved_at: unknown (stored copy)' for every vt.public.ng.mil page; curl gets Akamai 403; confidence capped at medium",
+   "museum gives no serial; DB serial 65-9613 / c/n 4657 from secondary sources only",
+   "DB aliases include unrelated Cobra/Twin Huey names"
+  ],
+  "confidence": "medium"
+ }
+}

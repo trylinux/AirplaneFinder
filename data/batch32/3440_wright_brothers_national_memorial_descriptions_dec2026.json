@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Wright Brothers National Memorial (museum id 3440), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 3440,
+  "source_slug": "museum-3440",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 25790,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "url": "https://www.nps.gov/wrbr/learn/historyculture/historic-mission-66-visitor-center-and-museum.htm",
+      "description": "A full-size reproduction of the 1903 Flyer commissioned by Harry Combs and donated to the memorial for the 2003 first-flight centennial. While the Mission 66 visitor center was rehabilitated it went on loan to the North Carolina Museum of History in Raleigh, returning to the Flight Room when work finished in 2018."
+    },
+    {
+      "id": 25791,
+      "expect": [
+        "Glider",
+        null
+      ],
+      "url": "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm",
+      "description": "A reproduction of the 1902 glider, the craft whose wind-tunnel-derived wings and added vertical tail gave the Wrights a controllable design before powered flight."
+    }
+  ]
+}

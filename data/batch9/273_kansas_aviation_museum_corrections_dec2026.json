@@ -1,0 +1,19 @@
+{
+  "museum_id": 273,
+  "aircraft_patches": [
+    {
+      "id": 7757,
+      "expect": [
+        "500",
+        "N501CC"
+      ],
+      "set": {
+        "construction_number": "500-0002"
+      },
+      "why": "Serial number 2 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

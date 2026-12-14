@@ -1,0 +1,19 @@
+{
+  "museum_id": 306,
+  "aircraft_patches": [
+    {
+      "id": 8039,
+      "expect": [
+        "TBM",
+        "N6VC"
+      ],
+      "set": {
+        "variant": "3E"
+      },
+      "why": "TBM-3E per the museum's November 2026 aircraft list."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

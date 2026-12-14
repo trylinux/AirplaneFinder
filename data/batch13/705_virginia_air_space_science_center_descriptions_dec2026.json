@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Virginia Air & Space Science Center (museum id 705), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 705,
+  "source_slug": "museum-705",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 10294,
+      "expect": [
+        "AA-1",
+        "N501NA"
+      ],
+      "url": "https://vasc.org/exhibits/aircraft/",
+      "description": "The very first Grumman-American Yankee built (serial 0001, 1969), later used by NASA Langley for stall and spin testing between 1977 and 1987."
+    },
+    {
+      "id": 10306,
+      "expect": [
+        "CSM",
+        "CM-108"
+      ],
+      "url": "https://vasc.org/exhibits/spacecraft/",
+      "description": "The Apollo 12 command module flown by Conrad, Gordon and Bean on the second lunar landing mission in November 1969; it made 31 lunar orbits and splashed down in the Pacific on 24 November."
+    }
+  ]
+}

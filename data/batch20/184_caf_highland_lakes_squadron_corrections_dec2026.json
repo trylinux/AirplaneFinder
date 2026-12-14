@@ -1,0 +1,19 @@
+{
+  "museum_id": 184,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 6929,
+      "expect": [
+        "PT-19",
+        "N6072C"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The squadron's history page describes a restoration still nearing completion."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,390 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Museum 2273 'Conservatoire CANOPEE Châteaudun' duplicates museum 2291 'Conservatoire d'Aéronefs CANOPEE, Châteaudun'. Deletes 2273's duplicate aircraft records, moves its one unique airframe to 2291. Opt-in: --apply --delete. Afterwards museum 2273 is empty and can be removed by hand.",
+  "aircraft_patches": [
+    {
+      "id": 18649,
+      "museum_id": 2273,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "construction_number": "88-10673",
+        "tail_number": "41-33353",
+        "variant": "C",
+        "aliases": [
+          "T6",
+          "T-6",
+          "Texan",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Wirraway",
+          "AT-6C",
+          "Harvard Mk II"
+        ]
+      },
+      "why": "Harvard Mk.II (AT-6C) 41-33353, c/n 88-10673, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [
+    {
+      "aircraft_id": 18649,
+      "from_museum_id": 2273,
+      "to_museum_id": 2291,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "display_status": "under_restoration",
+      "why": "Only airframe of museum 2273 with no twin at 2291; arrived 17 Oct 2026 and is in the restoration hangar (CANOPEE news)."
+    }
+  ],
+  "deletes": [
+    {
+      "id": 18567,
+      "expect": [
+        "MD 450",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18518 (MD.450 231) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18568,
+      "expect": [
+        "Mirage 2000",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18553 (Mirage 2000 518) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18569,
+      "expect": [
+        "Mirage 2000",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18554 (Mirage 2000 80) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18570,
+      "expect": [
+        "Mirage 2000",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18562 (Mirage 2000 337) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18571,
+      "expect": [
+        "Mirage F1",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18525 (Mirage F1 10) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18572,
+      "expect": [
+        "Mirage F1",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18561 (Mirage F1 602) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18573,
+      "expect": [
+        "Mirage F1",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18550 (Mirage F1 225) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18574,
+      "expect": [
+        "Mirage III",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18530 (Mirage III 206) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18575,
+      "expect": [
+        "Mirage III",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18523 (Mirage III 7) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18576,
+      "expect": [
+        "Mirage III",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "CANOPEE lists no Mirage IIIR (only IIIRD n°360, already 18577/18524); duplicate-museum record with no airframe behind it."
+    },
+    {
+      "id": 18577,
+      "expect": [
+        "Mirage III",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18524 (Mirage III 360) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18578,
+      "expect": [
+        "Mirage IV",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18526 (Mirage IV 1) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18579,
+      "expect": [
+        "Mirage 5",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18552 (Mirage 5 15) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18580,
+      "expect": [
+        "MD 452",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18519 (MD.454 278) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18581,
+      "expect": [
+        "Super Mystère",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18520 (Super Mystère 79) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18582,
+      "expect": [
+        "F-100",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18522 (F-100 53-1580) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18583,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18521 (F-84 -) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18584,
+      "expect": [
+        "Jaguar",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18535 (Jaguar A87) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18585,
+      "expect": [
+        "Jaguar",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18536 (Jaguar E12) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18586,
+      "expect": [
+        "SO.4050",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18527 (Vautour 615) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18587,
+      "expect": [
+        "Alpha Jet",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18555 (Alpha Jet 66) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18588,
+      "expect": [
+        "EMB-312",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18547 (EMB-312 498) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18589,
+      "expect": [
+        "CM.170",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18528 (CM.170 538) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18590,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18549 (T-33 51-6524) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18591,
+      "expect": [
+        "CAP 10",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18551 (CAP 10 118) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18592,
+      "expect": [
+        "TB-30",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18546 (TB-30 54) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18593,
+      "expect": [
+        "MD 312",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18556 (MD.312 191) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18594,
+      "expect": [
+        "2501",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18529 (Noratlas 171) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18595,
+      "expect": [
+        "262",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18533 (N 262 89) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18596,
+      "expect": [
+        "C-160",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18565 (C-160 R203) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18597,
+      "expect": [
+        "C-160",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18564 (C-160 F221) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18598,
+      "expect": [
+        "DHC-6",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18534 (DHC-6 790) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18599,
+      "expect": [
+        "Mystère 20",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18532 (Mystère 20 182) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18600,
+      "expect": [
+        "MH.1521",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18560 (MH.1521 285) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18601,
+      "expect": [
+        "MS.760",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18541 (MS.760 26) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18602,
+      "expect": [
+        "AS350",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18559 (AS 355 5318) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18603,
+      "expect": [
+        "SA 319",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18540 (Alouette III 2029) at museum 2291, the same CANOPEE collection."
+    },
+    {
+      "id": 18604,
+      "expect": [
+        "WA-30",
+        null
+      ],
+      "museum_id": 2273,
+      "why": "Duplicate of 18558 (WA-30 206) at museum 2291, the same CANOPEE collection."
+    }
+  ]
+}

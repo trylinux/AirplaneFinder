@@ -1,0 +1,166 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "Adds dashless search aliases to aircraft imported on 2026-12-10.",
+  "aircraft_patches": [
+    {
+      "id": 39331,
+      "museum_id": 365,
+      "expect": [
+        "OQ-2",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "RP-5A",
+          "TDD-1",
+          "OQ2",
+          "OQ2A",
+          "RP5A",
+          "TDD1"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39291,
+      "museum_id": 3519,
+      "expect": [
+        "F-105",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F105F",
+          "Thud",
+          "F105"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39308,
+      "museum_id": 2992,
+      "expect": [
+        "An-2",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "CCCP-70501",
+          "An2"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39342,
+      "museum_id": 3755,
+      "expect": [
+        "B-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "B1B",
+          "B1"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39292,
+      "museum_id": 3736,
+      "expect": [
+        "TG-3",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "TG3A",
+          "SGS 2-12",
+          "TG3"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39329,
+      "museum_id": 4208,
+      "expect": [
+        "M-100",
+        "I-FCPV"
+      ],
+      "set": {
+        "aliases": [
+          "M100",
+          "M100S"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39295,
+      "museum_id": 4619,
+      "expect": [
+        "Lim-2",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Lim2R",
+          "MiG-15bis",
+          "Lim2",
+          "MiG15bis"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39334,
+      "museum_id": 659,
+      "expect": [
+        "CH-47",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "CH47"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39332,
+      "museum_id": 659,
+      "expect": [
+        "T-38",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "T38"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    },
+    {
+      "id": 39343,
+      "museum_id": 239,
+      "expect": [
+        "A-10",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Warthog",
+          "A10"
+        ]
+      },
+      "why": "Dashless search alias for a dashed designation (e.g. A-10 -> A10), missing from the 2026-12-10 import."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

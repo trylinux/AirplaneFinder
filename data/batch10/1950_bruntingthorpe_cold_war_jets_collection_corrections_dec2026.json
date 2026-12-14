@@ -1,0 +1,24 @@
+{
+  "museum_id": 1950,
+  "aircraft_patches": [
+    {
+      "id": 14497,
+      "expect": [
+        "Comet",
+        "XS235"
+      ],
+      "set": {
+        "aliases": [
+          "G-CPDA",
+          "Canopus",
+          "GCPDA",
+          "Comet"
+        ]
+      },
+      "why": "A Comet is not a Nimrod."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

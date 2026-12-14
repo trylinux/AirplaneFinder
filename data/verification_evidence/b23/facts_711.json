@@ -1,0 +1,61 @@
+{
+ "10263": {
+  "url": "https://shannonairmuseum.com/exhibits",
+  "serial": "NC16099",
+  "variant_site": "Vultee V-1AD Special",
+  "status": "on_display",
+  "f": "Built to order in 1936 for newspaper magnate William Randolph Hearst Sr., this is the sole known surviving V-1AD. It went to a Panamanian carrier in 1939 and then served U.S. government needs across Central and South America during World War II.",
+  "issues": [
+   "status not stated per-airframe on site; exhibits page lists it in the collection"
+  ],
+  "confidence": "high"
+ },
+ "10264": {
+  "url": "https://shannonairmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Not named on site (presented as the 'Shannon Air Express', a 1940 airliner first sold to Braniff)",
+  "status": "on_display",
+  "f": "This airliner rolled off the line in 1940 in bare-metal finish and went first to Braniff. The museum now presents it under the name 'Shannon Air Express'; it is linked to pilot Ron Alexander, who earlier restored a DC-3 he called Stars & Stripes.",
+  "issues": [
+   "mismatch vs DB: aircraft_name - museum calls it 'Shannon Air Express', DB has 'Stars And Stripes' (former name)",
+   "museum site publishes no type, registration or c/n; N28AA / c/n 2239 / DC-3-314A settled via secondary source airhistory.net (Shannon Air Museum collection page and airframe 2239 listing)",
+   "DB description omits the Braniff origin the museum states (NC25666 c/n 2239 is a DC-3-314A, Braniff's sub-model, consistent)"
+  ],
+  "confidence": "medium"
+ },
+ "10265": {
+  "url": "https://shannonairmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Pitcairn Mailwing PA-5",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type-generic (Pitcairn Aviation's PA-5 fleet on CAM 19); does not identify a specific airframe or ownership/loan",
+   "no registration published"
+  ],
+  "confidence": "medium"
+ },
+ "10266": {
+  "url": "https://shannonairmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Bellanca CH-400 Skyrocket",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type-generic; no registration or build year published"
+  ],
+  "confidence": "medium"
+ },
+ "10267": {
+  "url": "https://shannonairmuseum.com/exhibits",
+  "serial": null,
+  "variant_site": "Curtiss-Robertson Robin J-1D (body text says J-1)",
+  "status": "on_display",
+  "f": "This Robin is fitted with a 165 hp Wright J-6 radial and carries a pilot up front with two passengers on wicker seats behind.",
+  "issues": [
+   "site inconsistent on variant: heading J-1D, text J-1 (DB J-1D matches heading)",
+   "no registration published"
+  ],
+  "confidence": "medium"
+ }
+}

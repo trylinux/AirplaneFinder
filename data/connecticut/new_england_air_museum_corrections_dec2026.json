@@ -1,0 +1,19 @@
+{
+  "museum_id": 3340,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25059,
+      "expect": [
+        "LZ",
+        "52-5780"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://neam.org/pages/aircraft)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

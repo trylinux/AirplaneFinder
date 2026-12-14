@@ -1,0 +1,37 @@
+{
+  "museum_id": 3294,
+  "aircraft_patches": [
+    {
+      "id": 25001,
+      "expect": [
+        "F-14",
+        null
+      ],
+      "set": {
+        "tail_number": "164346",
+        "aircraft_name": "Sweet Little Miss"
+      },
+      "why": "The museum's F-14 page: BuNo 164346 'Sweet Little Miss'."
+    },
+    {
+      "id": 25000,
+      "expect": [
+        "BTD",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "BuNo 04959",
+          "N7035U",
+          "BTD1",
+          "Destroyer",
+          "BTD-1"
+        ]
+      },
+      "why": "The museum calls it a BTD-1 Destroyer (on loan from the National Naval Aviation Museum), not an XBTD-2."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,22 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 32691,
+      "museum_id": 5086,
+      "expect": [
+        "DS",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica of the 1916 Anatra-Anasal."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

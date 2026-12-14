@@ -1,0 +1,2528 @@
+{
+  "_note": "Descriptions for the National Museum of the US Air Force (museum id 20), Dec 2026, from the museum's fact sheets (two verification passes). Replaces stubs under 100 characters, and longer text where the fact sheet gives more. Apply after nmusaf_corrections_2_dec2026.json: some expected serials are post-correction.",
+  "museum_id": 20,
+  "source_slug": "museum-20",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 41,
+      "expect": [
+        "B-29",
+        "44-27297"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196252/boeing-b-29-superfortress/",
+      "description": "One of 15 Silverplate B-29s modified for the 509th Composite Group; dropped the Fat Man atomic bomb on Nagasaki on 9 August 1945. Flown to the museum on 26 September 1961."
+    },
+    {
+      "id": 43,
+      "expect": [
+        "B-36",
+        "52-2220"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197636/convair-b-36j-peacemaker/",
+      "description": "This B-36J made the final flight of any B-36 when it was ferried from Davis-Monthan AFB, Arizona, to the museum on 30 April 1959."
+    },
+    {
+      "id": 46,
+      "expect": [
+        "P-51",
+        "44-74936"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196263/north-american-p-51d-mustang/",
+      "description": "Obtained in 1957 from the West Virginia Air National Guard; it was the last Mustang serving with a USAF tactical unit. Painted as 'Shimmy IV', the P-51D of Col. Chester L. Sluder, commander of the 325th Fighter Group in Italy in 1944."
+    },
+    {
+      "id": 53,
+      "expect": [
+        "F-22",
+        "91-4003"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196040/lockheed-martin-f-22a-raptor/",
+      "description": "The third of nine Engineering, Manufacture and Development Raptors, it left the Marietta, Georgia line in May 1999, first flew in March 2000 and tested with the 412th Test Wing at Edwards AFB. It arrived at the museum in January 2007 and is painted to represent a 1st Fighter Wing jet from Langley AFB."
+    },
+    {
+      "id": 54,
+      "expect": [
+        "F-117",
+        "79-10781"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198056/lockheed-f-117a-nighthawk/",
+      "description": "The museum's Nighthawk is the second F-117A built, a test airframe modified for systems trials and painted as it looked during Air Force Systems Command testing between 1981 and 1991. It was retired directly to the museum in 1991 when its test work ended."
+    },
+    {
+      "id": 123,
+      "expect": [
+        "VC-137",
+        "62-6000"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195807/boeing-vc-137c-sam-26000/",
+      "description": "SAM 26000 served eight presidents from Kennedy to Clinton, carrying Kennedy to Berlin in 1963, hosting Johnson's swearing-in at Dallas on 22 November 1963, and flying Nixon to China and Moscow in 1972. It left the presidential fleet in 1990 and was retired to the museum in May 1998 after 36 years and over 13,000 flight hours; visitors can walk through it."
+    },
+    {
+      "id": 4092,
+      "expect": [
+        "504",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197405/",
+      "description": "A reproduction built in 1966 by the Royal Canadian Air Force's Aircraft Maintenance & Development Unit. It was restored in the museum's restoration hangar in 2018-2019 and hoisted into place in the Early Years Gallery in February 2023."
+    },
+    {
+      "id": 4093,
+      "expect": [
+        "Monoplane",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198096/bleriot-monoplane/",
+      "description": "A period-built replica made in 1911 from factory drawings by Ernest C. Hall of Warren, Ohio, who gave it to the museum in 1939. Currently off display under restoration; new tail fabric was applied by March 2026."
+    },
+    {
+      "id": 4094,
+      "expect": [
+        "P-12",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195996/boeing-p-12e/",
+      "description": "Delivered in 1931 and flown by the 6th Pursuit Squadron, 18th Pursuit Group at Wheeler Field, Hawaii, until 1939. After a 1940 landing accident it became a ground trainer at the Coffey School of Aeronautics in Chicago; rediscovered in a garage in the mid-1960s, it was donated in 1973 and restored over ten years to its 1931 condition."
+    },
+    {
+      "id": 4095,
+      "expect": [
+        "P-26",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198089/boeing-p-26a/",
+      "description": "A reproduction, painted as the commander's aircraft of the 19th Pursuit Squadron, 18th Pursuit Group, at Wheeler Field, Hawaii, in 1938."
+    },
+    {
+      "id": 4096,
+      "expect": [
+        "Ca.36",
+        "2378"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197396/",
+      "description": "An original WWI Italian heavy bomber obtained in 1987 from the Caproni museum at Taliedo, Italy, and restored by museum staff."
+    },
+    {
+      "id": 4097,
+      "expect": [
+        "PT-1",
+        "26-0233"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198083/consolidated-pt-1-trusty/",
+      "description": "Acquired from The Ohio State University in 1957."
+    },
+    {
+      "id": 4098,
+      "expect": [
+        "Model D",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195973/curtiss-1911-model-d/",
+      "description": "A replica of Signal Corps Airplane No. 2, the Model D accepted at Fort Sam Houston in April 1911 and later scrapped. Museum staff completed it in 1987 from dimensions scaled off period photographs, using original-style materials apart from a wood-and-plastic engine."
+    },
+    {
+      "id": 4099,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197406/",
+      "description": "Restored by the museum and placed on display in 2023 (after previously hanging), painted as Signal Corps No. 4037 as it looked at Love Field, Texas, in 1918."
+    },
+    {
+      "id": 4100,
+      "expect": [
+        "O-52",
+        "40-2763"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195666/curtiss-o-52-owl/",
+      "description": "Acquired in 1962 from the U.S. Federal Reformatory at Chillicothe, Ohio, and restored by the Pittsburgh Institute of Aeronautics."
+    },
+    {
+      "id": 4101,
+      "expect": [
+        "P-6",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195997/curtiss-p-6e-hawk/",
+      "description": "Described by the museum as the only original P-6E still in existence. Donated by Edward S. Perkins of Anniston, Alabama, restored by Purdue University's aviation technology department in 1963, and painted as Capt. Ross G. Hoyt's 17th Pursuit Squadron, 1st Pursuit Group aircraft at Selfridge Field in 1933."
+    },
+    {
+      "id": 4102,
+      "expect": [
+        "DH-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197397/de-havilland-dh-4/",
+      "description": "The museum's DH-4 is a reproduction DH-4B finished as a 12th Aero Squadron photographic aircraft of the early 1920s, the role used to survey the US-Mexico border and possible emergency landing fields."
+    },
+    {
+      "id": 4103,
+      "expect": [
+        "DH 82",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197392/de-havilland-dh-82a-tiger-moth/",
+      "description": "A show-winning restoration, including a WWII-category championship at Oshkosh, donated by Susan and Kurt Hofschneider of Colonia, New Jersey, and J.P. Jordan of Slippery Rock, Pennsylvania."
+    },
+    {
+      "id": 4104,
+      "expect": [
+        "O-38",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197394/douglas-o-38f/",
+      "description": "The first aircraft to land at Ladd Field near Fairbanks, Alaska, in October 1940. It came down after an engine failure on 16 June 1941 about 70 miles from Fairbanks, with both crewmen walking out unhurt, and sat in the wilderness until the museum lifted it out by helicopter in June 1968; only the wings needed major restoration."
+    },
+    {
+      "id": 4105,
+      "expect": [
+        "SE-5",
+        "AC 22-325"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197391/eberhart-se-5e/",
+      "description": "Acquired through the estate of Lt. Col. William C. Lambert, a 21.5-victory WWI S.E.5A ace, with Air Force Museum Foundation help in the purchase. Painted as an SE-5E of the 18th Headquarters Squadron at Bolling Field, Washington, D.C., in 1925."
+    },
+    {
+      "id": 4106,
+      "expect": [
+        "PT-19",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198088/fairchild-pt-19a-cornell/",
+      "description": "Donated to the museum by Howard Phillips of Seattle, Washington, in November 1984."
+    },
+    {
+      "id": 4107,
+      "expect": [
+        "Dr.I",
+        "N1387B"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197402/fokker-dr-i/",
+      "description": "A reproduction, since no original Dr.I survives; it went on display in April 1994. Painted as the triplane of Lt. Arthur Rahn of Jasta 19 in April 1918, a German-American ace credited with six victories."
+    },
+    {
+      "id": 4108,
+      "expect": [
+        "D.VII",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198094/fokker-d-vii/",
+      "description": "A reproduction, placed on exhibit in May 1996 and painted as the D.VII of Lt. Rudolph Stark, leader of Jasta 35b, in October 1918."
+    },
+    {
+      "id": 4109,
+      "expect": [
+        "CL IV",
+        "8103"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195989/",
+      "description": "Acquired in badly deteriorated condition in 1984 and restored in a joint project with Berlin's Museum fur Verkehr und Technik and the Smithsonian NASM. It wears the markings of the squadron leader of Schlachtstaffel 21, a unit that fought the US 94th and 95th Aero Squadrons at Chateau-Thierry in July 1918."
+    },
+    {
+      "id": 4110,
+      "expect": [
+        "Hurricane",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196916/hawker-hurricane-mkiia/",
+      "description": "A Canadian-built Hurricane painted to represent a machine of No. 71 Squadron RAF, the first American 'Eagle' squadron."
+    },
+    {
+      "id": 4111,
+      "expect": [
+        "K-2",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195969/kellett-k-2k-3-autogiro/",
+      "description": "A modified Kellett K-2, and the first autogiro tested by the Army Air Corps at Wright Field, in 1931."
+    },
+    {
+      "id": 4112,
+      "expect": [
+        "Kettering Bug",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198095/kettering-aerial-torpedo-bug/",
+      "description": "A reproduction built by museum staff, placed on display in 1964."
+    },
+    {
+      "id": 4113,
+      "expect": [
+        "LGM-30",
+        "63-180"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196028/boeing-lgm-30a-minuteman-ia/",
+      "description": "One of the 150 Minuteman IAs deployed at Malmstrom AFB, Montana, with the 341st Strategic Missile Wing between 1962 and 1969. It came to the museum in 1971."
+    },
+    {
+      "id": 4116,
+      "expect": [
+        "SM-65",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3756905/convair-lv-3b-sm-65d-atlas/",
+      "description": "An Atlas D restored and put on exhibit on 29 April 2024, configured to represent the Mercury-Atlas 9 launch vehicle for Gordon Cooper's May 1963 Faith 7 flight. The adapter, Mercury capsule and escape tower on top are reproductions."
+    },
+    {
+      "id": 4119,
+      "expect": [
+        "Scout",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/4111332/",
+      "description": "A NASA Scout D-1 solid-fuel launch vehicle that arrived at the museum in 2023 and stands in the Missile Gallery."
+    },
+    {
+      "id": 4120,
+      "expect": [
+        "L-3",
+        "42-36200"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196269/aeronca-l-3b-grasshopper/",
+      "description": "Built during the Second World War, this L-3B was sold as surplus afterward and fully restored by its civilian owner in Waynesville, Ohio, who flew it to the museum in 1984."
+    },
+    {
+      "id": 4121,
+      "expect": [
+        "AT-10",
+        "42-35143"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196296/beech-at-10-wichita/",
+      "description": "Described as the only complete AT-10 on static display; restored and placed on display in June 1997, painted to represent an aircraft from Freeman Army Airfield, Seymour, Indiana, one of the bases where WASP pilots flew the type."
+    },
+    {
+      "id": 4122,
+      "expect": [
+        "AT-11",
+        "41-27561"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196295/beech-at-11-kansan/",
+      "description": "Donated in 1969 by Abrams Aerial Survey Corp. of Lansing, Michigan. Finished to represent a bombardier trainer as it would have looked in autumn 1943."
+    },
+    {
+      "id": 4123,
+      "expect": [
+        "UC-43",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196273/beech-uc-43-traveler/",
+      "description": "Bought by the Army in WWII and later passed to the Navy as a GB-2; painted as a UC-43 of the 8th Air Force in England, 1943. Donated by Maj. Richard River (USAF, ret.) of Chillicothe, Ohio, and flown to the museum in May 1974."
+    },
+    {
+      "id": 4124,
+      "expect": [
+        "P-39",
+        "44-3887"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196306/bell-p-39q-airacobra/",
+      "description": "The Air Force Museum Foundation acquired this P-39Q from Hardwick Aircraft Co. of El Monte, California, in 1966. It is painted as the P-39D flown by Lt. Leslie Spoonts of the 57th Fighter Squadron on Adak Island during the Aleutians campaign."
+    },
+    {
+      "id": 4125,
+      "expect": [
+        "B-17",
+        "41-24485"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195966/boeing-b-17f-memphis-belle/",
+      "description": "The first USAAF heavy bomber to come home to the US after completing 25 missions over Europe, Memphis Belle spent decades on loan to the city of Memphis before moving to the museum in 2005. After a long restoration it went on public display in May 2018."
+    },
+    {
+      "id": 4126,
+      "expect": [
+        "Beaufighter",
+        "A19-43"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196290/bristol-beaufighter/",
+      "description": "The museum's Beaufighter was licence-built by Fairey Aviation at Stockport and delivered to the RAAF in 1942. It is finished as the USAAF Beaufighter of Capt. Harold Augspurger, CO of the 415th Night Fighter Squadron, who downed an He 111 carrying German staff officers in September 1944."
+    },
+    {
+      "id": 4127,
+      "expect": [
+        "UC-78",
+        "42-71626"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196259/cessna-uc-78b-bobcat/",
+      "description": "The museum's Bobcat is a UC-78B, serial 42-71626, one of the 1,806 B-models built for the USAAF; it came to the museum in 1982."
+    },
+    {
+      "id": 4128,
+      "expect": [
+        "B-24",
+        "42-72843"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196286/consolidated-b-24d-liberator/",
+      "description": "This B-24D flew combat from North Africa in 1943-1944 with the 512th Bomb Squadron and was flown to the museum in May 1959."
+    },
+    {
+      "id": 4129,
+      "expect": [
+        "OA-10",
+        "46595"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196254/consolidated-oa-10-catalina/",
+      "description": "Served the Brazilian Air Force in the Amazon Basin until 1981 and was flown to the museum in 1984; restored as an OA-10A of the 2nd Emergency Rescue Squadron in the WWII Pacific."
+    },
+    {
+      "id": 4130,
+      "expect": [
+        "PQ-14",
+        "44-68462"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196287/culver-pq-14b/",
+      "description": "PQ-14B 44-68462 was donated in 1983 by Robert E. Parcell of Fort Worth, Texas, and wears a typical WWII paint scheme. It was moved into storage on 25 June 2024."
+    },
+    {
+      "id": 4131,
+      "expect": [
+        "AT-9",
+        "41-12150"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196293/curtiss-at-9-jeepfledgling/",
+      "description": "The museum received this AT-9 incomplete and rebuilt it using parts salvaged from a second partial AT-9 plus components that restoration staff fabricated from scratch."
+    },
+    {
+      "id": 4132,
+      "expect": [
+        "C-46",
+        "44-78018"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196258/curtiss-c-46d-commando/",
+      "description": "C-46D 44-78018 left USAF service in Panama in 1968 and was flown to the museum in 1972. It is finished to represent a Commando flying the Hump route to China in 1944."
+    },
+    {
+      "id": 4133,
+      "expect": [
+        "P-36",
+        "38-0001"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196316/curtiss-p-36a-hawk/",
+      "description": "The first P-36A delivered to the Air Corps, donated by Edward S. Perkins of Anniston, Alabama, in April 1959. Painted as the P-36A Lt. Philip Rasmussen flew against the Japanese attack on Pearl Harbor on 7 December 1941."
+    },
+    {
+      "id": 4135,
+      "expect": [
+        "DH 98",
+        "RS709"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196281/de-havilland-dh-98-mosquito/",
+      "description": "Built in Britain in 1946 as a B. Mk. 35 and later converted to a target tug, RS709 was restored to Mk. XVI configuration and flown to the museum in February 1985. It is painted as NS519, a 653rd Bombardment Squadron weather reconnaissance Mosquito based in England in 1944-45."
+    },
+    {
+      "id": 4136,
+      "expect": [
+        "A-20",
+        "43-22200"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196256/douglas-a-20g-havoc/",
+      "description": "Donated to the museum in 1961 by Bankers Life and Casualty Co. of Chicago, this A-20G is painted as 'Little Joe,' a 389th Bomb Squadron, 312th Bomb Group (Fifth Air Force) Havoc credited with 150 missions."
+    },
+    {
+      "id": 4138,
+      "expect": [
+        "A-26",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/4264197/douglas-a-26b-invader/",
+      "description": "The museum's A-26B was being restored at Dayton as of a museum photo set from about August 2025, with its cockpit section displayed in the WWII Gallery in the meantime. A follow-on FY26 solicitation for A-26 project items suggests the work is continuing."
+    },
+    {
+      "id": 4139,
+      "expect": [
+        "B-18",
+        "37-0469"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195870/douglas-b-18-bolo/",
+      "description": "This B-18A was based at Wright Field from 1939 to 1942. The museum acquired and restored it in 1971, finishing it as a 1939 aircraft of the 38th Reconnaissance Squadron."
+    },
+    {
+      "id": 4140,
+      "expect": [
+        "C-47",
+        "43-49507"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196271/",
+      "description": "Flown to the museum in 1975 as the last C-47 in routine USAF service. It is marked as the C-47A of 2nd Lt. Gerald 'Bud' Berry, 91st Troop Carrier Squadron/439th TCG, which retrieved gliders after D-Day and made a glider snatch of wounded at Remagen in March 1945."
+    },
+    {
+      "id": 4141,
+      "expect": [
+        "UC-61",
+        "NC16817"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195812/fairchild-model-24-c8f-uc-61j/",
+      "description": "Flew wartime coastal patrols with the Civil Air Patrol at Coastal Base 2, Rehoboth, Delaware; its owner, CAP 1Lt. M.M. Wilder, earned the Air Medal there. Donated in 1991 by Lt. Col. (Ret.) George L. Weiss and repainted in its CAP markings."
+    },
+    {
+      "id": 4142,
+      "expect": [
+        "Fi 156",
+        "4389"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196289/fieseler-fi-156c-2-storch/",
+      "description": "Built in 1940 and exported to Sweden, where it stayed until 1948; Erich Hartmann is said to have been the last German to fly it before donors Perry Schreffler and Robert Van Ausdell acquired it in 1973 and delivered it to the museum in 1974. Returned to display in Rommel's North Africa markings after an 18-month restoration completed August 2025."
+    },
+    {
+      "id": 4143,
+      "expect": [
+        "Fa 330",
+        "100463"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196312/",
+      "description": "A German U-boat-towed rotor kite, one of the few survivors of roughly 200 built; it was brought to the US at the end of the war."
+    },
+    {
+      "id": 4144,
+      "expect": [
+        "Fw 190",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196261/focke-wulf-fw-190d-9/",
+      "description": "Served with JG 3 'Udet' and was captured at war's end and shipped to the US for evaluation. Displayed on loan from the Smithsonian's National Air and Space Museum."
+    },
+    {
+      "id": 4146,
+      "expect": [
+        "Ju 88",
+        "430650"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196268/junkers-ju-88d-1trop/",
+      "description": "Built in June 1943 for Romania and flown to Cyprus by a defecting Romanian pilot in July 1943; the RAF passed it to the USAAF, which tested it at Wright Field and later stored it in Arizona. Shipped to the museum in January 1960 and displayed in its July 1943 Romanian markings."
+    },
+    {
+      "id": 4147,
+      "expect": [
+        "N1K2",
+        "5312"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196250/",
+      "description": "One of only three restored survivors of the type, finished in the markings of the Yokosuka Kokutai, the Imperial Japanese Navy's test and evaluation unit."
+    },
+    {
+      "id": 4148,
+      "expect": [
+        "TG-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196297/laister-kauffmann-tg-4a/",
+      "description": "Donated in 1980 by Frederick A. Tietzel and placed on display in 2003, suspended from the ceiling of the WWII Gallery."
+    },
+    {
+      "id": 4149,
+      "expect": [
+        "P-38",
+        "44-53232"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/lockheed-p-38l-lightning/",
+      "description": "Donated in 1961 by the Kaufmann Foundation of Philadelphia. Painted as a 55th Fighter Squadron P-38J from England, with top-hat mission symbols recording nine bomber-escort sorties flown by 2nd Lt. Royal D. Frey (later a museum curator)."
+    },
+    {
+      "id": 4150,
+      "expect": [
+        "B-26",
+        "44-35733"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196114/",
+      "description": "Painted as a 34th Bomb Squadron B-26C of the Korean War night-intruder campaign. Flown to the museum in September 1957."
+    },
+    {
+      "id": 4151,
+      "expect": [
+        "C-124",
+        "52-1066"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196101/",
+      "description": "Ended service with the Georgia ANG's 165th Tactical Airlift Group; released mid-1974, flown to the museum August 1975. Visitors can walk through it."
+    },
+    {
+      "id": 4152,
+      "expect": [
+        "F-80",
+        "49-696"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196116/",
+      "description": "One of the few surviving Shooting Stars that flew Korean War combat; painted as it appeared in 1950 with the 8th Fighter-Bomber Group; restored and placed on display 1979. (Page mentions Lt Russell J. Brown's 8 Nov 1950 MiG kill - attribution to this airframe unclear, not used.)"
+    },
+    {
+      "id": 4153,
+      "expect": [
+        "F-94",
+        "49-2498"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196109/",
+      "description": "Transferred from the active USAF inventory to the museum in May 1957."
+    },
+    {
+      "id": 4154,
+      "expect": [
+        "QU-22",
+        "69-7699"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196052/",
+      "description": "One of 27 Bonanza-derived Pave Eagle II QU-22Bs built to relay Igloo White sensor signals over the Ho Chi Minh Trail; the museum's example went on display in 2002."
+    },
+    {
+      "id": 4155,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195972/bell-uh-1p-iroquois/",
+      "description": "Flew covert insertion missions into Laos and Cambodia with the 20th Special Operations Squadron ('Green Hornets') and was converted to a UH-1P gunship in June 1969. Displayed as the UH-1F Capt. Jim Fleming flew on 26 November 1968 in the rescue that earned him the Medal of Honor."
+    },
+    {
+      "id": 4156,
+      "expect": [
+        "A-37",
+        "62-5951"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196046/cessna-a-37-dragonfly/",
+      "description": "62-5951 began as a T-37 converted into one of the two YAT-37D counter-insurgency prototypes the USAF evaluated in the mid-1960s. It went to the museum, was recalled in 1966 for final A-37 development testing, and returned to the museum for good in July 1970 designated YA-37A."
+    },
+    {
+      "id": 4157,
+      "expect": [
+        "O-1",
+        "51-11917"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196068/cessna-o-1g-bird-dog/",
+      "description": "This O-1G Bird Dog was transferred to the museum in 1971."
+    },
+    {
+      "id": 4158,
+      "expect": [
+        "O-2",
+        "67-21331"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196063/cessna-o-2a-skymaster/",
+      "description": "In the late 1960s this O-2A flew with the 20th Tactical Air Support Squadron out of Da Nang, South Vietnam. It was transferred to the museum in December 1982."
+    },
+    {
+      "id": 4159,
+      "expect": [
+        "C-7",
+        "62-4193"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196056/de-havilland-c-7a-caribou/",
+      "description": "C-7A 62-4193 saw combat service in Southeast Asia and afterwards flew with the Air Force Reserve."
+    },
+    {
+      "id": 4160,
+      "expect": [
+        "A-1",
+        "52-132649"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195821/douglas-a-1e-skyraider/",
+      "description": "Maj. Bernard Fisher flew this Skyraider on 10 March 1966 when he landed under fire on a shell-swept South Vietnamese airstrip to pick up a downed fellow pilot, earning the Medal of Honor; it is thought to be the only surviving fixed-wing Medal of Honor aircraft. Later badly damaged in combat and repaired, it came to the museum in 1968."
+    },
+    {
+      "id": 4161,
+      "expect": [
+        "A-1",
+        "134600"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3215320/douglas-a-1h-skyraider-the-proud-american/",
+      "description": "The displayed airframe is ex-US Navy BuNo 134600, which served in Operation Farm Gate and with the South Vietnamese Air Force from 1965 to 1975. Museum restorers repainted it as 'The Proud American' (52-139738), the A-1H in which Capt Ronald Smith earned the Air Force Cross on a June 1972 Sandy rescue, and it went on display in 2022 with funding help from the Foundation and the A-1 Skyraider Association."
+    },
+    {
+      "id": 4162,
+      "expect": [
+        "B-26",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196070/douglas-b-26k-a-26-counter-invader/",
+      "description": "Originally built as an A-26C and rebuilt as a B-26K, it was among the first six Counter Invaders sent to Nakhon Phanom RTAFB, Thailand, in 1966. Flown to the museum in November 1980."
+    },
+    {
+      "id": 4163,
+      "expect": [
+        "RB-66",
+        "53-0475"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196047/douglas-rb-66b-destroyer/",
+      "description": "This RB-66B flew combat missions over Southeast Asia before being delivered to the museum in 1970."
+    },
+    {
+      "id": 4164,
+      "expect": [
+        "C-123",
+        "56-4362"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196059/",
+      "description": "'Patches', a Ranch Hand defoliation and later anti-mosquito sprayer that absorbed nearly 600 hits in Vietnam (seven crewmen earned the Purple Heart). Built as a C-123B in 1957, converted to UC-123K in 1968, and retired to the museum in 1980."
+    },
+    {
+      "id": 4165,
+      "expect": [
+        "F-111",
+        "67-0067"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196049/general-dynamics-f-111a-aardvark/",
+      "description": "Displayed in the markings it would have worn with the 474th Tactical Fighter Wing during Linebacker II in 1972-1973."
+    },
+    {
+      "id": 4166,
+      "expect": [
+        "U-10",
+        "66-14360"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196050/helio-u-10d-super-courier/",
+      "description": "U-10D 66-14360 is displayed in the markings of a 5th Air Commando Squadron Super Courier as flown in Southeast Asia in 1968; the sheet does not document this airframe's own service history."
+    },
+    {
+      "id": 4167,
+      "expect": [
+        "HH-43",
+        "60-0263"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196061/kaman-hh-43b-huskie/",
+      "description": "HH-43B 60-0263 set seven class world records for climb rate, altitude and distance in 1961-62. It later served with Detachment 3, 42nd Aerospace Rescue and Recovery Squadron at Kirtland AFB, and was retired and flown to the museum in April 1973."
+    },
+    {
+      "id": 4168,
+      "expect": [
+        "EC-121",
+        "53-555"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196058/lockheed-ec-121d-constellation/",
+      "description": "'Triple Nickel' made history on 24 October 1967 over the Gulf of Tonkin, when its weapons controller vectored a US fighter onto a MiG-21 - the first kill directed from an airborne radar aircraft. It arrived at the museum in 1971 and was raised onto pylons in the Southeast Asia War Gallery in 2011."
+    },
+    {
+      "id": 4169,
+      "expect": [
+        "A-7",
+        "70-0970"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196072/ltv-a-7d-corsair-ii/",
+      "description": "The museum's A-7D is the aircraft Maj. Colin Clarke flew on 18 November 1972 during a roughly nine-hour rescue-support mission over Southeast Asia, earning him the Air Force Cross. It was delivered to the museum on 31 January 1992."
+    },
+    {
+      "id": 4170,
+      "expect": [
+        "Bird of Prey",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196041/boeing-bird-of-prey/",
+      "description": "The single Bird of Prey stealth demonstrator, which flew 38 test flights between 1996 and 1999 in a then-secret Boeing program. Boeing donated it to the museum in 2002."
+    },
+    {
+      "id": 4171,
+      "expect": [
+        "MQ-9",
+        "02-4002"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196042/general-atomics-aeronautical-systems-ymq-9-reaper/",
+      "description": "02-4002 is one of two pre-production YMQ-9s and was used for early weapons trials before flying 14 border-patrol missions in late 2003. It then became the first Reaper to operate over Afghanistan, accumulating 254 combat sorties and 3,266 combat hours over four years before arriving at the museum in May 2009."
+    },
+    {
+      "id": 4172,
+      "expect": [
+        "C-82",
+        "48-581"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195679/fairchild-c-82-packet/",
+      "description": "This C-82A flew with the Alaskan Air Command in the 1950s and wears the high-visibility red Arctic markings of that era. It was flown to the museum in 1988, and visitors can walk through it."
+    },
+    {
+      "id": 4173,
+      "expect": [
+        "C-21",
+        "84-0064"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/579662/learjet-c-21a/",
+      "description": "Among the first three C-21As delivered to the Air Force in 1984, this Learjet deployed to Southwest Asia for Desert Shield/Storm, Iraqi Freedom and Enduring Freedom. It last served with the North Dakota ANG's 177th Airlift Squadron, 119th Wing, before being flown to the museum in August 2013."
+    },
+    {
+      "id": 4174,
+      "expect": [
+        "C-141",
+        "66-0177"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196748/lockheed-c-141c-starlifter-hanoi-taxi/",
+      "description": "On 12 February 1973 this Starlifter carried the first released American POWs out of Hanoi during Operation Homecoming. Built as a C-141A and later converted to B and then C standard, it flew for three more decades, was repainted in its 1973 scheme in 2002, and was flown to the museum in May 2006. Visitors can walk through it."
+    },
+    {
+      "id": 4175,
+      "expect": [
+        "CF-100",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198077/avro-cf-100-mk4a-canuck/",
+      "description": "Painted as a mid-1950s CF-100 Mk.4A of No. 428 Squadron RCAF. Placed on display in 2005."
+    },
+    {
+      "id": 4177,
+      "expect": [
+        "MQM-107",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195775/beechcraft-mqm-107-streaker/",
+      "description": "Donated in 1990 by Beech Aerospace Services (now Raytheon Aerospace). Relocated from the fourth building to the Cold War Gallery on 18 March 2026."
+    },
+    {
+      "id": 4179,
+      "expect": [
+        "KC-97",
+        "52-2630"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196737/boeing-kc-97l-stratofreighter/",
+      "description": "This KC-97L served with the Ohio Air National Guard's 160th Air Refueling Group, including in Operation Creek Party tanker support in Europe. In June 1973 the mayor of the West German town of Zeppelinheim, near Rhein-Main AB, christened it with the town's name, and it was flown to the museum in August 1976."
+    },
+    {
+      "id": 4180,
+      "expect": [
+        "RB-47",
+        "53-4299"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196900/boeing-rb-47h-stratojet/",
+      "description": "Delivered in October 1955 and flown by the 55th Strategic Reconnaissance Wing until 1966, including deployments to Incirlik and Yokota and missions along/over the USSR. Obtained from the City of Salina, Kansas, in 1998, restored by museum staff, and displayed from 2003 in its 1960 markings."
+    },
+    {
+      "id": 4181,
+      "expect": [
+        "WB-50",
+        "49-0310"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198073/boeing-wb-50d-superfortress/",
+      "description": "WB-50D 49-0310 was the final WB-50D retired from service, in 1965, and was delivered to the museum in 1968."
+    },
+    {
+      "id": 4182,
+      "expect": [
+        "LC-126",
+        "49-1949"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198074/cessna-lc-126/",
+      "description": "One of 15 militarized Cessna 195s bought in 1949 for Arctic rescue work, the museum's LC-126A sits on Edo floats and wears the markings of the 10th Rescue Squadron at Elmendorf AFB, Alaska, as of 1949."
+    },
+    {
+      "id": 4183,
+      "expect": [
+        "T-37",
+        "57-2289"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198031/cessna-t-37b-tweet/",
+      "description": "This T-37B was flown into the museum on 8 October 1991."
+    },
+    {
+      "id": 4184,
+      "expect": [
+        "T-41",
+        "65-5251"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198032/cessna-t-41a-mescalero/",
+      "description": "The museum's T-41A, 65-5251, was flown in to the museum in April 1993."
+    },
+    {
+      "id": 4185,
+      "expect": [
+        "U-3",
+        "58-2124"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198030/cessna-u-3a/",
+      "description": "This U-3A was among several USAF examples later handed over to the US Army, and it was flown to the museum in September 1984."
+    },
+    {
+      "id": 4186,
+      "expect": [
+        "B-58",
+        "59-2458"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196439/",
+      "description": "Record-setter of Operation Heat Rise: on 5 March 1962 it set three speed records on a Los Angeles-New York round trip, earning its crew the Bendix and Mackay Trophies. It was flown to the museum in December 1969."
+    },
+    {
+      "id": 4187,
+      "expect": [
+        "F-102",
+        "56-1416"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198057/convair-f-102a-delta-dagger/",
+      "description": "This F-102A served with the 57th Fighter-Interceptor Squadron in Iceland, where it intercepted Soviet reconnaissance aircraft over the Arctic several times. It was flown to the museum in 1971."
+    },
+    {
+      "id": 4188,
+      "expect": [
+        "F-106",
+        "58-0787"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196408/convair-f-106a-delta-dart/",
+      "description": "The 'Cornfield Bomber': on 2 February 1970 the pilot ejected from a flat spin near Malmstrom AFB, and the empty jet recovered by itself and belly-landed in a snowy field near Big Sandy, Montana, returning to service after minor repairs. It last served with the 49th Fighter Interceptor Squadron and came to the museum in August 1986."
+    },
+    {
+      "id": 4189,
+      "expect": [
+        "U-6",
+        "51-16501"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196901/de-havilland-u-6a-beaver/",
+      "description": "U-6A 51-16501 joined the museum collection in 1980 and wears generic late-1950s/1960s USAF L-20/U-6 markings rather than a documented unit scheme."
+    },
+    {
+      "id": 4190,
+      "expect": [
+        "C-133",
+        "56-2008"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198055/douglas-c-133a-cargo-master/",
+      "description": "On 16 December 1958 this aircraft set a propeller-aircraft world record by lifting 117,900 lb to 10,000 ft. Flown to the museum on 17 March 1971."
+    },
+    {
+      "id": 4191,
+      "expect": [
+        "A-10",
+        "78-0681"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195855/",
+      "description": "The Desert Storm A-10A flown by Capt. Paul Johnson on 21 January 1991 during an eight-hour mission supporting the rescue of a downed Navy pilot, for which he received the Air Force Cross. Delivered to the museum in January 1992."
+    },
+    {
+      "id": 4192,
+      "expect": [
+        "F-111",
+        "70-2390"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195859/general-dynamics-f-111f-aardvark/",
+      "description": "Led strikes on targets in Tripoli during Operation El Dorado Canyon in 1986 and again led attacks in Operation Desert Storm. Arrived at the museum in May 1996."
+    },
+    {
+      "id": 4193,
+      "expect": [
+        "HU-16",
+        "51-5282"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196902/grumman-hu-16b-albatross/",
+      "description": "One of the last USAF Albatrosses in service, this airframe set a twin-engine amphibian altitude record of 32,883 ft on 4 July 1973 with Lt. Col. Chuck Manning at the controls. About two weeks later it was retired and flown directly to the museum."
+    },
+    {
+      "id": 4194,
+      "expect": [
+        "J2F",
+        "33587"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196903/grumman-oa-12-duck/",
+      "description": "Actually a Columbia-built J2F-6 delivered to the Coast Guard in June 1945 and surplused in 1946; passed through civilian owners and appeared in films including 'Murphy's War'. Painted as one of the rescue OA-12s the USAF acquired in 1948."
+    },
+    {
+      "id": 4195,
+      "expect": [
+        "AC-130",
+        "54-1630"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196341/lockheed-ac-130a-spectre/",
+      "description": "AC-130A 54-1630 'Azrael', named for the angel of death, flew with the 919th Special Operations Wing. On 26 February 1991 it was sent against Iraqi convoys fleeing along the Al Jahra highway, facing SA-6, SA-8 and radar-directed flak, and it was retired to the museum in October 1995."
+    },
+    {
+      "id": 4196,
+      "expect": [
+        "F-94",
+        "50-980"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198078/lockheed-f-94c-starfire/",
+      "description": "The museum's F-94C (s/n 50-980) wears markings representing a 60th Fighter Interceptor Squadron Starfire based at Otis AFB, Massachusetts, in the late 1950s."
+    },
+    {
+      "id": 4197,
+      "expect": [
+        "F-104",
+        "56-914"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198067/lockheed-f-104c-starfighter/",
+      "description": "This F-104C carried the winning pilot at the 1962 William Tell fighter weapons meet and saw USAF service in locations from California and West Germany to Southeast Asia. It was flown to the museum in August 1975."
+    },
+    {
+      "id": 4198,
+      "expect": [
+        "T-33",
+        "53-5974"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198079/lockheed-t-33a-shooting-star/",
+      "description": "The museum's T-33A, 53-5974, was flown in to the museum in 1962."
+    },
+    {
+      "id": 4199,
+      "expect": [
+        "U-2",
+        "56-6722"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195974/lockheed-u-2a/",
+      "description": "The last U-2A built; it flew 285 high-altitude clear-air-turbulence research sorties in the 1960s and tested reconnaissance systems in the 1970s. Delivered to the museum in May 1980 and painted to look like a typical reconnaissance U-2."
+    },
+    {
+      "id": 4200,
+      "expect": [
+        "CV-22",
+        "99-0021"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/579628/bell-boeing-cv-22b-osprey/",
+      "description": "Built as Navy pre-production V-22 BuNo 165839 and converted to a CV-22B test asset in 2005, flying 200+ developmental test missions at Edwards AFB. Transferred to the USAF in 2007 for the 413th Flight Test Squadron at Hurlburt Field (400+ more test sorties) and arrived at the museum in December 2013."
+    },
+    {
+      "id": 4201,
+      "expect": [
+        "RQ-1",
+        "94-3009"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196333/general-atomics-aeronautical-systems-rq-1-predator/",
+      "description": "This pre-production RQ-1K was presented to the museum by General Atomics Aeronautical Systems in May 2001. It is painted to represent a Predator flown early in Operation Enduring Freedom over Afghanistan."
+    },
+    {
+      "id": 4202,
+      "expect": [
+        "MC-12",
+        "08-0293"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1035063/hawker-beechcraft-mc-12w-liberty/",
+      "description": "This MC-12W flew into the museum on 26 October 2016 at the end of the type's 2009-2016 USAF ISR service; no individual combat history is published."
+    },
+    {
+      "id": 4204,
+      "expect": [
+        "VZ-9",
+        "58-7055"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195801/avro-canada-vz-9av-avrocar/",
+      "description": "58-7055 is the first of the two Avrocar prototypes; it was used in NASA Ames wind-tunnel testing at Moffett Field, which exposed its instability and poor high-speed control. It came to the museum in 2007, while the second prototype went to the Army Transportation Museum at Fort Eustis."
+    },
+    {
+      "id": 4205,
+      "expect": [
+        "XV-3",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195785/bell-helicopter-textron-xv-3/",
+      "description": "The second and only surviving XV-3 tilt-rotor; after testing ended in 1965 it was displayed at Fort Rucker and then stored. Restored by current and retired Bell engineers at Arlington, Texas, from 2004, it came to the museum in 2007."
+    },
+    {
+      "id": 4206,
+      "expect": [
+        "P-59",
+        "44-22650"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195780/",
+      "description": "America's first jet fighter type; the museum's P-59B came from Kirtland AFB, New Mexico, in February 1956."
+    },
+    {
+      "id": 4207,
+      "expect": [
+        "X-1",
+        "48-1385"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195763/bell-x-1b/",
+      "description": "First powered flight October 1954; later passed to NACA for aerodynamic heating and reaction-control tests that fed into the X-15 programme. Last flight January 1958; transferred to the museum about a year later."
+    },
+    {
+      "id": 4208,
+      "expect": [
+        "X-5",
+        "50-1838"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195758/bell-x-5/",
+      "description": "The surviving one of the two X-5s built; its twin was lost in a spin in October 1953. This airframe came to the museum in March 1958."
+    },
+    {
+      "id": 4209,
+      "expect": [
+        "X-25",
+        "68-10770"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195781/bensen-x-25a-gyrocopter/",
+      "description": "One of three X-25-type gyrocopters ordered in early 1968 to test a self-rescue concept for aircrew downed over North Vietnam; this powered X-25A was delivered to the museum in 1969."
+    },
+    {
+      "id": 4210,
+      "expect": [
+        "X-32",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198058/",
+      "description": "Boeing's Joint Strike Fighter concept demonstrator, first flown in September 2000. Delivered to the museum in 2005, it was restored and put on display in May 2024."
+    },
+    {
+      "id": 4211,
+      "expect": [
+        "XC-142",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195770/chance-voughtltv-xc-142a/",
+      "description": "The sole surviving XC-142A tilt-wing V/STOL transport of the five built; it was flown to the museum in 1970."
+    },
+    {
+      "id": 4212,
+      "expect": [
+        "XF-92",
+        "46-0682"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195760/convair-xf-92a/",
+      "description": "The sole XF-92A delta-wing research aircraft, flown by USAF and NACA pilots from 1948 until a nose-gear collapse on landing in October 1953. Came to the museum in 1969 from the University of the South at Sewanee, Tennessee."
+    },
+    {
+      "id": 4213,
+      "expect": [
+        "X-3",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195754/douglas-x-3-stiletto/",
+      "description": "The only X-3 ever built; it first flew at Edwards AFB in October 1952 and was transferred to the museum in 1956."
+    },
+    {
+      "id": 4215,
+      "expect": [
+        "XV-6",
+        "64-18262"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195744/hawker-siddeley-xv-6a-kestrel/",
+      "description": "Came to the museum in 1970 from Edwards AFB, California, after US tri-service V/STOL evaluation."
+    },
+    {
+      "id": 4216,
+      "expect": [
+        "NT-33",
+        "51-4120"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195773/lockheed-nt-33a/",
+      "description": "Converted from a T-33 in the late 1950s into a variable-stability in-flight simulator run by Calspan (ex-Cornell Aeronautical Laboratory); supported some 40 years of research for types from the X-15 to the F-22 and trained hundreds of test pilots. Last research flight April 1997; displayed from August 1997, now in storage."
+    },
+    {
+      "id": 4217,
+      "expect": [
+        "P-80",
+        "44-85200"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195772/",
+      "description": "The only P-80R built, a stripped and modified P-80A in which Col. Albert Boyd set a 623.753 mph world speed record at Muroc on 19 June 1947. Shipped to the museum from Griffiss AFB, New York, in October 1954."
+    },
+    {
+      "id": 4218,
+      "expect": [
+        "YF-12",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195777/lockheed-yf-12a/",
+      "description": "The second YF-12A built and the only one surviving. Pulled out of storage in 1969 for a joint USAF/NASA supersonic-cruise research program, it was flown to the museum in 1979."
+    },
+    {
+      "id": 4219,
+      "expect": [
+        "X-44",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/2386085/",
+      "description": "A Skunk Works unmanned tailless flying-wing demonstrator that first flew in 2001 and was kept secret until 2018; it also supported a Navy carrier deck-handling demonstration. Put on display in October 2020."
+    },
+    {
+      "id": 4220,
+      "expect": [
+        "XQ-58",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3209939/kratos-xq-58a-valkyrie/",
+      "description": "The museum's Valkyrie is the airframe that performed the type's initial flight tests, launched by rocket booster from a trailer and recovered by parachute and airbags."
+    },
+    {
+      "id": 4222,
+      "expect": [
+        "YQM-94",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195743/boeing-yqm-94a-compass-cope-b/",
+      "description": "The second YQM-94A prototype, first flown in November 1974 after the first was lost in a crash; it once stayed aloft over 17 hours above 55,000 feet. Retired to the museum in September 1979 after the program was cancelled."
+    },
+    {
+      "id": 4223,
+      "expect": [
+        "RQ-3",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195774/lockheed-martin-rq-3-darkstar/",
+      "description": "The second of four DarkStars built; modified for better stability and flown in 1998, it reached the museum in December 1999 as the only surviving example to have flown."
+    },
+    {
+      "id": 4224,
+      "expect": [
+        "X-36",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195764/nasaboeing-x-36/",
+      "description": "The X-36 that actually flew (first flight May 1997), later used by AFRL for two RESTORE adaptive-control software flights in December 1998. Program personnel signed the cockpit and forward fuselage before Boeing donated it; it arrived in April 2003."
+    },
+    {
+      "id": 4226,
+      "expect": [
+        "XGAM-63",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195737/",
+      "description": "A prototype Rascal air-to-surface missile delivered to the museum by Bell Aircraft in 1958. It was moved into the new fourth building in October 2015 and has since gone into storage."
+    },
+    {
+      "id": 4227,
+      "expect": [
+        "AGM-131",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195735/",
+      "description": "A canceled follow-on to the AGM-69 SRAM; previously shown in the Research & Development Gallery, the museum's example was moved in March 2026 to the Cold War Gallery, where it sits beneath the B-1."
+    },
+    {
+      "id": 4228,
+      "expect": [
+        "X-40",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195752/boeing-x-40a/",
+      "description": "Unpowered roughly 90%-scale test vehicle for the Space Maneuver Vehicle/X-37 effort; first flew at Holloman AFB on 11 August 1998 after a helicopter drop, then made seven NASA drop flights for the X-37 programme from 2001. Arrived at the museum in 2008 and moved into the fourth building in October 2015."
+    },
+    {
+      "id": 4229,
+      "expect": [
+        "C-119",
+        "51-8037"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197556/fairchild-c-119j-flying-boxcar/",
+      "description": "The aircraft that made the first mid-air recovery of an object returning from orbit, snagging the Discoverer XIV film capsule in August 1960 with recovery gear trailed from its open rear cargo door."
+    },
+    {
+      "id": 4231,
+      "expect": [
+        "U-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195799/aero-commander-u-4b/",
+      "description": "Used by President Eisenhower from 1956 to 1960 for short hops, often to his Gettysburg farm, and the first presidential aircraft in the blue-and-white scheme. Later served as a staff transport, an Air Force Academy jump plane from 1969 and with the Nebraska Civil Air Patrol from 1977; acquired from a private owner and placed on display in July 1996."
+    },
+    {
+      "id": 4232,
+      "expect": [
+        "VC-6",
+        "66-7943"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195809/beech-vc-6a/",
+      "description": "Bought in 1966 to fly President Johnson and family, mostly between Bergstrom AFB and the LBJ Ranch, earning the informal name 'Lady Bird Special'. Later an 89th Military Airlift Wing executive transport; retired to the museum September 1985 and moved into the fourth building in April 2016."
+    },
+    {
+      "id": 4233,
+      "expect": [
+        "UH-13",
+        "57-2728"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195802/bell-uh-13j-sioux/",
+      "description": "One of two UH-13Js bought in March 1957 as the first presidential helicopters; its sister ship, not this one, carried Eisenhower on the first presidential helicopter flight from the White House lawn on 12 July 1957. After presidential service it flew senior officials from Bolling AFB and was retired to the museum in July 1967."
+    },
+    {
+      "id": 4234,
+      "expect": [
+        "VC-54",
+        "42-107451"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195813/douglas-vc-54c-sacred-cow/",
+      "description": "The only VC-54C built, mating a C-54A fuselage with C-54B wings, it flew Roosevelt to Yalta in February 1945 under a temporarily changed serial and later carried Truman, who signed the National Security Act of 1947 aboard. Retired in October 1961, it reached the museum in 1983 and was displayed after a ten-year, 34,000-hour restoration in its Yalta-trip appearance."
+    },
+    {
+      "id": 4235,
+      "expect": [
+        "VC-118",
+        "46-0505"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195804/",
+      "description": "President Truman's aircraft from 1947 to 1953, the 29th production DC-6 converted for presidential use and named after his hometown; it carried him to Wake Island to meet MacArthur in 1950. Displayed since 1965, it was returned to its eagle-motif presidential paint scheme in 1977-78."
+    },
+    {
+      "id": 4236,
+      "expect": [
+        "VC-121",
+        "53-7885"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195805/lockheed-vc-121e-columbine-iii/",
+      "description": "The only VC-121E, Eisenhower's personal aircraft from 1954 to January 1961, named for Colorado's state flower in Mamie Eisenhower's honour; it carried him and John Foster Dulles to the 1955 Geneva summit. Retired in April 1966 and sent to the museum."
+    },
+    {
+      "id": 4237,
+      "expect": [
+        "VC-140",
+        "61-2492"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195808/lockheed-vc-140b-jetstar/",
+      "description": "Flew Presidents Nixon, Ford, Carter and Reagan on numerous trips, though never as the primary presidential aircraft. Retired to the museum in July 1987 after 26 years of service."
+    },
+    {
+      "id": 4238,
+      "expect": [
+        "EC-135",
+        "60-374"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197557/boeing-ec-135e-aria/",
+      "description": "Part of the Apollo/Advanced Range Instrumentation Aircraft fleet, this EC-135E spent a 32-year career gathering telemetry for space launches, treaty verification and cruise and ballistic missile defense tests. An Air Force Flight Test Center crew delivered it to the museum on 3 November 2000."
+    },
+    {
+      "id": 4239,
+      "expect": [
+        "KC-135",
+        "60-0329"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3123510/boeing-kc-135r-stratotanker/",
+      "description": "This tanker's crew earned the Mackay Trophy for a 31 May 1967 sortie over Southeast Asia, when they refueled Navy tankers and fighters supporting the rescue of a downed Navy pilot and then topped off two more Navy F-4s on the way home. It is now exhibited outdoors in the Air Park."
+    },
+    {
+      "id": 4240,
+      "expect": [
+        "NC-131",
+        "53-7793"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195751/convair-nc-131h-total-in-flight-simulator-tifs/",
+      "description": "Cornell Aeronautical Laboratory (later Calspan) built this TIFS for the Air Force in the late 1960s; it first flew in 1970 with a B-1 handling simulation as its first job. Over its career it reproduced the flying qualities of types ranging from the Space Shuttle and B-2 to the YF-23 and C-17, trained test pilots, and arrived at the museum in 2008."
+    },
+    {
+      "id": 5075,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195970/mikoyan-gurevich-mig-21pf-fishbed-d/",
+      "description": "Painted in the markings of North Vietnam's 921st Fighter Regiment, the VPAF's premier MiG-21 unit."
+    },
+    {
+      "id": 5076,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196057/mikoyan-gurevich-mig-17f/",
+      "description": "Presented to the museum by the Egyptian Air Force in 1986 as a gesture of friendship, and painted to represent a North Vietnamese Air Force MiG-17."
+    },
+    {
+      "id": 5077,
+      "expect": [
+        "RF-101",
+        "56-0166"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196065/mcdonnell-rf-101c-voodoo/",
+      "description": "This RF-101C took part in the 1957 Operation Sun Run record flights, flew low-level photo runs over Cuba during the 1962 missile crisis, and later served in Southeast Asia with the 45th TRS. It was flown in from the Mississippi ANG's 153rd TRS at Key Field on 27 October 1978."
+    },
+    {
+      "id": 5078,
+      "expect": [
+        "F-4",
+        "64-0829"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196051/mcdonnell-douglas-f-4c-phantom-ii/",
+      "description": "Credited with two MiG-17s on 20 May 1967, flown by Col. Robin Olds with Lt. Stephen Croker as WSO. Displayed with a representative 1967 load of Sparrows, Sidewinders, Mk 117 bombs, fuel tanks and an ECM pod."
+    },
+    {
+      "id": 5079,
+      "expect": [
+        "MiG-15",
+        "2015357"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196115/",
+      "description": "Flown to Kimpo by a defecting North Korean pilot on 21 Sept 1953; flight-tested; US offer to return it ignored; to the museum November 1957."
+    },
+    {
+      "id": 5080,
+      "expect": [
+        "A6M",
+        "11593"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196313/",
+      "description": "A Nakajima-built A6M2 recovered near Kavieng, New Ireland (Papua New Guinea), probably flown there by the 6th and later 253rd Kokutai. On display since 2004, it is painted as a Zuiho section leader's aircraft from the Battle of the Bismarck Sea, March 1943."
+    },
+    {
+      "id": 5081,
+      "expect": [
+        "Me 262",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/",
+      "description": "Brought from Germany to the US in July 1945 for flight evaluation, it was restored in 1976-79 by the 96th Mobile Maintenance Squadron at Kelly AFB, Texas. It is finished as a fresh-from-the-factory aircraft without operational unit markings."
+    },
+    {
+      "id": 5082,
+      "expect": [
+        "Me 163",
+        "191095"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196267/messerschmitt-me-163b-komet/",
+      "description": "Komet W.Nr. 191095 shows signs of possible sabotage by forced labourers during its build, including a stone jammed under a fuel-tank strap, contaminated wing glue, and French graffiti inside the skin. It was previously owned and restored by Canada's national aviation museum and came to the NMUSAF in 1999."
+    },
+    {
+      "id": 5083,
+      "expect": [
+        "MC.200",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196288/macchi-mc200-saetta/",
+      "description": "Moved from the Regia Aeronautica's 372nd Squadron to the 165th in North Africa in November 1942 and left behind at Benghazi after El Alamein, still in 372nd markings, which it wears today. Captured by the British and toured the US on war-bond drives; later held by the New England Air Museum, then privately bought in 1989 and restored in Italy by an Aermacchi team before coming to the museum."
+    },
+    {
+      "id": 5084,
+      "expect": [
+        "Bf 109",
+        "610824"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196264/messerschmitt-bf-109g-10/",
+      "description": "Painted to represent a Bf 109 of Jagdgeschwader 300, a home-defence unit that fought Allied bomber formations over Germany."
+    },
+    {
+      "id": 5085,
+      "expect": [
+        "139",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197393/martin-b-10/",
+      "description": "The only surviving B-10, actually an export Martin 139W sold to Argentina in 1938 and later used as a ground trainer at a Buenos Aires technical school. Gifted by the Argentine Navy to the US on 21 August 1970 and restored by the 96th Maintenance Squadron at Kelly AFB from 1973 to 1976."
+    },
+    {
+      "id": 5086,
+      "expect": [
+        "MB-2",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197395/martin-mb-2-nbs-1/",
+      "description": "A reproduction built from original Martin drawings and completed in 2002, since no original MB-2 survives."
+    },
+    {
+      "id": 5087,
+      "expect": [
+        "F-4",
+        "69-7263"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196736/mcdonnell-douglas-f-4g-wild-weasel/",
+      "description": "Served with the 35th Tactical Fighter Wing at George AFB, California, and fired more than 40 anti-radiation missiles during Operation Desert Storm in 1991. Placed on display in September 1996."
+    },
+    {
+      "id": 5088,
+      "expect": [
+        "RF-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195876/mcdonnell-douglas-rf-4c-phantom-ii/",
+      "description": "Delivered on 9 September 1965, it served in Vietnam, Japan, Korea, Europe, Cuba and the Middle East, and flew 172 Desert Shield/Desert Storm missions, more than any other F-4. Flown to the museum in May 1994 with over 7,300 hours."
+    },
+    {
+      "id": 5089,
+      "expect": [
+        "CGM-13",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198065/martin-cgm-13b-mace/",
+      "description": "A Mace B that was deployed on Okinawa before being delivered to the museum in 1971."
+    },
+    {
+      "id": 5092,
+      "expect": [
+        "MiG-19",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198064/mikoyan-gurevich-mig-19s/",
+      "description": "Obtained from the 457th Technical Evaluation Squadron at Nellis AFB and placed on display in October 1994."
+    },
+    {
+      "id": 5093,
+      "expect": [
+        "F-101",
+        "58-325"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196899/mcdonnell-f-101b-voodoo/",
+      "description": "This F-101B served with the 18th Fighter Interceptor Squadron at Grand Forks AFB, North Dakota, and later with the Oregon ANG's 142nd Fighter Interceptor Group before being flown to the museum in February 1981."
+    },
+    {
+      "id": 5094,
+      "expect": [
+        "RB-57",
+        "53-3982"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196763/martin-rb-57d/",
+      "description": "One of 13 single-seat photo-reconnaissance RB-57Ds, this aircraft is finished in late-1950s markings of the 4025th Strategic Reconnaissance Squadron (Light), the Black Knights. It went on display in 2004."
+    },
+    {
+      "id": 5097,
+      "expect": [
+        "F-15",
+        "72-0119"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197972/",
+      "description": "An early preproduction F-15A that set eight time-to-climb world records between 16 January and 1 February 1975, flown in bare metal to save weight, reaching 98,425 ft in under 3.5 minutes. Delivered to the museum in December 1980 and placed on public display in the R&D hangar on 28 May 2024."
+    },
+    {
+      "id": 5098,
+      "expect": [
+        "KC-10",
+        "84-0191"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3742255/mcdonnell-douglas-kc-10a-extender/",
+      "description": "This KC-10A acted as a 'mother ship' for an F-111 strike element during Operation El Dorado Canyon against Libya in 1986. It flew in from its final base at Travis AFB, California, in April 2024."
+    },
+    {
+      "id": 5099,
+      "expect": [
+        "L-17",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196106/",
+      "description": "An L-17A marked as a Ryan-built L-17B used by the Air Force ROTC programme at Bradley University, Peoria, Illinois, in spring 1959. Flown to the museum on 7 April 1986."
+    },
+    {
+      "id": 5100,
+      "expect": [
+        "F-86",
+        "49-1067"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196118/",
+      "description": "Marked as the 4th Fighter Group F-86A of Lt Col Bruce Hinton, who on 17 Dec 1950 became the first F-86 pilot to shoot down a MiG. Flown to the museum in 1961."
+    },
+    {
+      "id": 5101,
+      "expect": [
+        "F-82",
+        "44-65162"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196117/",
+      "description": "An F-82B modified and marked as the F-82G of Lts Charles Moran and Fred Larkins, 68th Fighter (All Weather) Squadron, who shot down a North Korean La-7 near Kimpo on 27 June 1950."
+    },
+    {
+      "id": 5102,
+      "expect": [
+        "UC-64",
+        "44-70296"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196265/noorduyn-uc-64a-norseman/",
+      "description": "The museum acquired this Canadian-built UC-64A in March 1981. It is marked as a Norseman stationed in Alaska in the closing stages of the Second World War."
+    },
+    {
+      "id": 5103,
+      "expect": [
+        "B-25",
+        "43-3374"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196310/north-american-b-25b-mitchell/",
+      "description": "Actually an RB-25D taken out of storage at Tucson, this airframe was rebuilt by North American at Inglewood to resemble Lt. Col. Doolittle's lead B-25B on the Tokyo Raid and arrived at the museum in April 1958."
+    },
+    {
+      "id": 5104,
+      "expect": [
+        "A-36",
+        "42-83665"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196283/north-american-a-36a-mustang/",
+      "description": "Charles P. Doyle of Rosemount, Minnesota donated this A-36A, and Minnesota Air National Guard members restored it. It wears the markings of an aircraft flown by Capt. Lawrence Dye of the 522nd Fighter-Bomber Squadron in North Africa and Italy."
+    },
+    {
+      "id": 5105,
+      "expect": [
+        "NA-64",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196918/north-american-bt-14-na-64/",
+      "description": "Actually an NA-64 built for France; undelivered when France fell in 1940, it went to the RCAF as a Yale I radio/flight trainer. Restored in 1974, flown at air shows and for aerial photography, then donated in 1978 by Challenge Publications (president Edwin Schnepf). Displayed as a BT-14."
+    },
+    {
+      "id": 5106,
+      "expect": [
+        "28",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197403/nieuport-28/",
+      "description": "A museum-rebuilt reproduction incorporating wood and hardware from an original Nieuport 28, marked as a 95th Aero Squadron, Third Flight aircraft of July 1918. Placed on display in May 1994."
+    },
+    {
+      "id": 5107,
+      "expect": [
+        "O-47",
+        "39-112"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198091/north-american-o-47b/",
+      "description": "The museum acquired this O-47B in 1978 from Loren L. Florey Jr. of Eden Prairie, Minnesota. The Ohio Air National Guard's 179th Consolidated Aircraft Maintenance Squadron at Mansfield restored it in the markings of a 112th Observation Squadron O-47A."
+    },
+    {
+      "id": 5108,
+      "expect": [
+        "Tacit Blue",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195769/",
+      "description": "Northrop's early-1980s low-observable battlefield-surveillance demonstrator, which flew 135 times before the program ended in 1985. Declassified and put on display in 1996; a cockpit plaque honors its five test pilots."
+    },
+    {
+      "id": 5109,
+      "expect": [
+        "X-4",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195768/northrop-x-4-bantam/",
+      "description": "The second of two X-4s built and the one used in the joint USAF/NACA tailless research program. Transferred to the museum soon after the program ended in 1953 and restored by the Western Museum of Flight in Hawthorne, California."
+    },
+    {
+      "id": 5110,
+      "expect": [
+        "T-6",
+        "42-84216"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196107/",
+      "description": "Flown as an early 'Mosquito' forward air controller by the 6147th Tactical Air Control Group in the first two years of the Korean War; converted in 1952 for insect spraying; transferred to the Republic of Korea Air Force in 1954 and displayed outdoors there after retirement. Acquired by NMUSAF 1995, restored, on display 2001."
+    },
+    {
+      "id": 5111,
+      "expect": [
+        "B-45",
+        "48-0010"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196105/",
+      "description": "Painted in 47th Bomb Wing (Light) markings (the wing flew B-45s from RAF Sculthorpe 1952-58). Was on loan to Pratt & Whitney as an engine testbed, returned to the USAF and flown to the museum in 1971."
+    },
+    {
+      "id": 5112,
+      "expect": [
+        "A-17",
+        "36-0207"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198097/northrop-a-17a/",
+      "description": "The sole surviving A-17-series aircraft, it joined the Air Corps at Barksdale Field in June 1937, later went to Kelly and then Bolling Field (1940), and supported US military attaches in Honduras, Guatemala and Haiti before being struck off in January 1945. It wears 1938 markings of the 90th Attack Squadron, 3rd Attack Group."
+    },
+    {
+      "id": 5113,
+      "expect": [
+        "YF-23",
+        "87-0800"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195766/northrop-mcdonnell-douglas-yf-23a-black-widow-ii/",
+      "description": "One of the two YF-23A prototypes from the Advanced Tactical Fighter fly-off lost to the YF-22A in 1991; came to the museum in 2000."
+    },
+    {
+      "id": 5114,
+      "expect": [
+        "X-10",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195756/",
+      "description": "The sole surviving X-10 of 13 built as turbojet testbeds for the SM-64 Navaho cruise missile; after Navaho's 1957 cancellation the remaining X-10s supported the XB-70 program and served as SAM targets."
+    },
+    {
+      "id": 5115,
+      "expect": [
+        "F-107",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195750/north-american-f-107a/",
+      "description": "The second of the three F-107A prototypes, used for conventional and nuclear weapons-delivery testing. It was flown to the museum when the program ended in 1957 and is currently in storage."
+    },
+    {
+      "id": 5116,
+      "expect": [
+        "T-39",
+        "62-4478"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195806/north-american-t-39a-sabreliner/",
+      "description": "Based at Bergstrom AFB, Texas, from 1968 to 1973 with a six-seat VIP interior, shuttling former President Lyndon Johnson to and from his ranch. Afterwards an avionics test bed for the SPECKLED TROUT programme (nicknamed 'Speckled Minnow') and an executive transport until retiring to the museum in October 1984."
+    },
+    {
+      "id": 5117,
+      "expect": [
+        "RQ-4",
+        "98-2003"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196043/northrop-grumman-rq-4-global-hawk/",
+      "description": "Air Vehicle 3, the third Global Hawk prototype, was nicknamed Grumpy for its lingering prototype temperament. It flew combat sorties over Afghanistan and Iraq, including radar-cued targeting during a March 2003 sandstorm, made a non-stop autonomous flight from Australia to Edwards AFB in 2006, and went on display at the museum in 2008 after 251 flights."
+    },
+    {
+      "id": 5118,
+      "expect": [
+        "P-61",
+        "43-8353"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196248/northrop-p-61c-black-widow/",
+      "description": "Given to the museum in 1958 by the Tecumseh Council, Boy Scouts of America, of Springfield, Ohio, this P-61C is finished as a P-61B of the 550th Night Fighter Squadron as it looked in the Pacific in 1945."
+    },
+    {
+      "id": 5119,
+      "expect": [
+        "AT-38",
+        "63-8172"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196733/",
+      "description": "A T-38A converted to AT-38B lead-in fighter trainer standard with a weapons pylon and gunsight; it served in that role until retirement in 1991, came to the museum in 1999 and went on display in 2004."
+    },
+    {
+      "id": 5120,
+      "expect": [
+        "F-100",
+        "55-3754"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195798/",
+      "description": "Flown by the Thunderbirds from 1964 to 1968 and later by the South Dakota ANG's 114th Tactical Fighter Group until 1977. Thunderbird maintainers at Nellis restored it to team colors, and the team presented it to the museum on 22 July 1977."
+    },
+    {
+      "id": 5121,
+      "expect": [
+        "T-28",
+        "49-1494"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198100/north-american-t-28a-trojan/",
+      "description": "Transferred to the museum in September 1965, this Trojan wears the colors of a typical mid-1950s Air Training Command T-28A."
+    },
+    {
+      "id": 5122,
+      "expect": [
+        "F-89",
+        "52-1911"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198080/northrop-f-89j-scorpion/",
+      "description": "Reportedly the last F-89 still serving with an operational unit, this Scorpion came to the museum from the Maine Air National Guard in July 1969. It is painted as F-89J 53-2509 of the 449th Fighter Interceptor Squadron at Ladd AFB, Alaska, in red arctic markings."
+    },
+    {
+      "id": 5123,
+      "expect": [
+        "F-86",
+        "53-1352"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198071/north-american-f-86h-sabre/",
+      "description": "F-86H 53-1352 came to the museum from the New Jersey Air National Guard in November 1964. It is shown with sections of its skin removed so visitors can see the internal structure and equipment layout."
+    },
+    {
+      "id": 5124,
+      "expect": [
+        "RF-86",
+        "52-4492"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196410/north-american-rf-86f-haymaker-sabre/",
+      "description": "One of the camera-equipped Project Haymaker Sabres of the 15th Tactical Reconnaissance Squadron at Komaki AB, Japan, 52-4492 flew covert overflights of Soviet, Chinese and North Korean territory in the mid-1950s. It passed to the ROKAF in 1958 and flew into the 1980s, then came to the museum in 1998 and went on display in 2005 in its 15th TRS markings."
+    },
+    {
+      "id": 5125,
+      "expect": [
+        "F-86",
+        "50-0477"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198076/north-american-f-86d-sabre/",
+      "description": "Came to the museum in August 1957; marked as an F-86D of the 97th Fighter Interceptor Squadron based at Wright-Patterson AFB in the mid-1950s."
+    },
+    {
+      "id": 5126,
+      "expect": [
+        "F-82",
+        "44-65168"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196411/north-american-f-82b-twin-mustang/",
+      "description": "F-82B 44-65168 'Betty-Jo' flew nonstop from Hawaii to New York on 27-28 February 1947, covering 5,051 miles, still billed as the longest nonstop flight by a piston-engined fighter. It came to the museum in 1957."
+    },
+    {
+      "id": 5127,
+      "expect": [
+        "B-2",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195832/northrop-b-2-spirit/",
+      "description": "The second of two B-2 airframes built without engines or instruments for fatigue testing; its wing reached more than 161 percent of design load before cracking. During restoration it received the nose-gear door from 82-1070 'Spirit of Ohio', bearing the 'Fire and Ice' art from 1996 Alaska cold-weather tests."
+    },
+    {
+      "id": 5128,
+      "expect": [
+        "X-15",
+        "56-6671"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195761/north-american-x-15a-2/",
+      "description": "The second of three X-15s, rebuilt by North American as the X-15A-2 with a fuselage stretch of about 18 inches and provision for external propellant tanks. It set the type's top speed of Mach 6.7 in October 1967 and came to the museum in 1969."
+    },
+    {
+      "id": 5130,
+      "expect": [
+        "AGM-136",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195993/northrop-agm-136a-tacit-rainbow/",
+      "description": "An airworthiness-test round from the cancelled anti-radiation loitering-missile programme, presented to the museum in August 1991."
+    },
+    {
+      "id": 5131,
+      "expect": [
+        "AGM-28",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196741/north-american-agm-28b-hound-dog/",
+      "description": "The museum's Hound Dog is an AGM-28B that was transferred to the museum in 1975."
+    },
+    {
+      "id": 5133,
+      "expect": [
+        "OV-10",
+        "68-3787"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196062/north-american-rockwell-ov-10a-bronco/",
+      "description": "Came to the museum in October 1991 and is painted as it looked during Southeast Asia service."
+    },
+    {
+      "id": 5134,
+      "expect": [
+        "T-28",
+        "140048"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196029/north-american-t-28b-trojan/",
+      "description": "Ex-Navy T-28B BuNo 140048 was flown to the museum in March 1987. It wears the markings of a South Vietnamese Air Force T-28B at Bien Hoa in 1962, reflecting the Farm Gate program in which USAF crews trained and flew with the VNAF."
+    },
+    {
+      "id": 5135,
+      "expect": [
+        "F-100",
+        "56-3837"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196002/north-american-f-100f-super-sabre/",
+      "description": "This two-seat F-100F flew Misty fast-FAC missions with the 37th Tactical Fighter Wing from Phu Cat, Vietnam, where future Chiefs of Staff Merrill McPeak and Ronald Fogleman and test pilot Dick Rutan all took it into combat. Painted as it looked in March 1968, it went on display in 2003."
+    },
+    {
+      "id": 5136,
+      "expect": [
+        "YF-5",
+        "59-4989"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196074/northrop-yf-5a-freedom-fighter/",
+      "description": "One of three YF-5A prototypes, this airframe reached the museum in 1970 and is finished as a 'Skoshi Tiger' F-5 of the 4503rd Tactical Fighter Squadron, the unit that combat-evaluated the type in Vietnam."
+    },
+    {
+      "id": 5137,
+      "expect": [
+        "XB-70",
+        "62-0001"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/article/195767/north-american-xb-70-valkyrie/",
+      "description": "The museum's Valkyrie is AV-1, the first XB-70A, completed in May 1964 and first flown that September; it was the first to reach Mach 3 before being restricted to Mach 2.5 over structural worries. Passed to NASA in 1967, it made its last flight on 4 February 1969 when it was delivered to the museum."
+    },
+    {
+      "id": 5138,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195811/piper-j-3c-65-8/",
+      "description": "Donated in 1971 by the Greene County Composite Squadron of the Civil Air Patrol in Xenia, Ohio, and finished in classic Cub yellow."
+    },
+    {
+      "id": 5139,
+      "expect": [
+        "L-4",
+        "42-36790"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197424/piper-l-4a-grasshopper/",
+      "description": "Placed on display in April 1995, marked as an L-4 supporting the Allied landings in North Africa in November 1942."
+    },
+    {
+      "id": 5140,
+      "expect": [
+        "LUSAC 11",
+        "SC 42133"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197464/packard-lepere-lusac-11/",
+      "description": "The only LUSAC 11 still in existence, it was shipped to France just before the 1918 Armistice and is marked as it appeared at the Allied test field at Orly late that year. The museum obtained it from the Musee de l'Air in 1989 and put it on display in 1992 after extensive restoration."
+    },
+    {
+      "id": 5141,
+      "expect": [
+        "Tornado",
+        "ZA374"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198063/",
+      "description": "Flew as 'Miss Behavin'' with No. 17 Squadron RAF out of Dhahran, Saudi Arabia, in Gulf War desert camouflage. Donated by the RAF in October 2002, it is now finished in No. 617 Squadron markings."
+    },
+    {
+      "id": 5142,
+      "expect": [
+        "YRF-84",
+        "49-2430"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195746/republic-yrf-84f-ficon/",
+      "description": "This airframe was the swept-wing F-84F prototype, built from an F-84E fuselage and first flown in June 1950. It was converted for the FICON parasite-fighter trials, flying in that configuration from March 1953 to test carriage and retrieval under a B-36; the museum notes it is currently in storage."
+    },
+    {
+      "id": 5143,
+      "expect": [
+        "XF-84",
+        "51-17060"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195748/republic-xf-84h/",
+      "description": "The first of the two XF-84H prototypes, it made eight of the program's twelve test flights. The museum obtained it from Kern County, California, in 1999."
+    },
+    {
+      "id": 5144,
+      "expect": [
+        "X-13",
+        "54-1620"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195753/ryan-x-13-vertijet/",
+      "description": "This is the second X-13 built, the airframe that flew the first complete vertical takeoff, transition to wingborne flight and vertical landing back onto its trailer at Edwards AFB in April 1957. It later made demonstration flights around Washington, D.C., before the program ended in 1958, and it came to the museum in 1959."
+    },
+    {
+      "id": 5145,
+      "expect": [
+        "BQM-34",
+        "69-3374"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195776/",
+      "description": "A supersonic Firebee II target drone that retired from the 6514th Test Squadron at Hill AFB, Utah, in August 1978."
+    },
+    {
+      "id": 5146,
+      "expect": [
+        "XF-91",
+        "46-0680"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195745/republic-xf-91-thunderceptor/",
+      "description": "The first of the two XF-91 prototypes, which first flew in May 1949 and went through later testing and modification. It came to the museum from Edwards AFB in 1955 and is the sole surviving Thunderceptor."
+    },
+    {
+      "id": 5147,
+      "expect": [
+        "OQ-14",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195786/",
+      "description": "Hangs in the Korean War Gallery. No serial or acquisition details given. Catapult-launched, parachute-recovered radio-controlled anti-aircraft gunnery target with a 20 hp Righter engine; obsolete by 1954."
+    },
+    {
+      "id": 5149,
+      "expect": [
+        "OQ-19",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198070/",
+      "description": "A radio-controlled target drone donated in 1960 by C.E. Manning of Sidney, Ohio, and readied for display by the Naval Air Reserve detachment at Columbus."
+    },
+    {
+      "id": 5150,
+      "expect": [
+        "BQM-34",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198026/ryan-bqm-34-firebee/",
+      "description": "The first XQ-2C Firebee built and flown; it made 25 flights at Holloman AFB, New Mexico, between 1958 and 1960 and was obtained from Ryan in May 1960."
+    },
+    {
+      "id": 5151,
+      "expect": [
+        "AQM-34",
+        "67-21506"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198013/",
+      "description": "A high-altitude Model 147H reconnaissance drone that left active service in 1973."
+    },
+    {
+      "id": 5152,
+      "expect": [
+        "RF-84",
+        "52-7259"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198072/",
+      "description": "One of 25 RF-84Ks built with a nose hook and drooped tailplanes to ride in a GRB-36's bomb bay under the FICON parasite program; marked as it appeared with the 91st Strategic Reconnaissance Squadron in the mid-1950s."
+    },
+    {
+      "id": 5153,
+      "expect": [
+        "F-84",
+        "52-6526"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198069/republic-f-84f-thunderstreak/",
+      "description": "This F-84F served in England, Greece, Alaska and the continental US and joined the 1961 mass deployment of some 200 fighters across the Atlantic during the Berlin Crisis. Its last unit was the Ohio Air National Guard, which flew it to the museum in 1970."
+    },
+    {
+      "id": 5154,
+      "expect": [
+        "F-105",
+        "63-8320"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196044/republic-f-105g-thunderchief/",
+      "description": "Delivered as an F-105F in 1964, this aircraft flew nearly three years of combat with the 355th TFW from Thailand starting in 1967 and is credited with three MiG kills. Converted for Wild Weasel work with the 388th TFW in 1970 and to F-105G standard in 1972, it later served with the 35th TFW at George AFB before being flown to the museum in February 1980; it wears 1972-73 markings of the 561st TFS at Korat."
+    },
+    {
+      "id": 5155,
+      "expect": [
+        "F-105",
+        "60-0504"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196054/republic-f-105d-thunderchief/",
+      "description": "'Memphis Belle II', painted as it flew with the 357th TFS, 355th TFW, at Takhli RTAFB; the two red stars under the cockpit mark two claimed MiG kills. Arrived at the museum in April 1990."
+    },
+    {
+      "id": 5156,
+      "expect": [
+        "F-84",
+        "50-1143"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196111/",
+      "description": "Marked to represent the F-84G of Col Joseph Davis Jr, commander of the 58th Fighter-Bomber Wing in 1953. Came to the museum in 1963."
+    },
+    {
+      "id": 5158,
+      "expect": [
+        "JB-2",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196227/republicford-jb-2-loon-v-1-buzz-bomb/",
+      "description": "An American-built copy of the German V-1 flying bomb (Republic airframe, Ford pulsejet), obtained from Continental Motors Corp. of Muskegon, Michigan, in December 1956."
+    },
+    {
+      "id": 5159,
+      "expect": [
+        "PT-22",
+        "41-15721"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196308/ryan-pt-22-recruit/",
+      "description": "Donated in 1969 by the wife and son of CW2 Nickolas A. Romano Jr., a former 22-year USAF enlisted member who became an Army aviator and was killed in Vietnam in July 1968. Restored by Purdue University's Department of Aviation Technology."
+    },
+    {
+      "id": 5160,
+      "expect": [
+        "OQ-2",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196292/radioplane-oq-2a/",
+      "description": "Built by Frankfort Sailplane Co. of Joliet, Illinois, as the last target of its 1943 production run. Donated in 1970 by John C. Smith of Massillon, Ohio."
+    },
+    {
+      "id": 5161,
+      "expect": [
+        "P-47",
+        "42-23278"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196277/republic-p-47d-razorback-version/",
+      "description": "Razorback P-47D 42-23278 was donated by Republic Aviation in November 1964. It is painted to represent the Thunderbolt Col. Neel Kearby flew on his final mission; the genuine fin of his Fiery Ginger IV, recovered from the crash site, is exhibited separately."
+    },
+    {
+      "id": 5162,
+      "expect": [
+        "STA",
+        "NC18922"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196917/ryan-ypt-16/",
+      "description": "A civilian Ryan STA never owned by the Air Corps; its logbook records July 1939 demonstration flights for Air Corps officials at Wright Field. Acquired by the museum in 1986 and shown as the YPT-16."
+    },
+    {
+      "id": 5163,
+      "expect": [
+        "HH-3",
+        "67-14709"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196060/sikorsky-hh-3e-jolly-green-giant/",
+      "description": "Flying as Jolly Green 22 with the 37th ARRS at Da Nang, '709' came home from a 14 March 1968 rescue attempt over North Vietnam with 68 bullet holes, and its crews were credited with saving 27 airmen during 32 months in Southeast Asia. In 1979 it plucked 28 sailors off a grounded freighter in the Yellow Sea, earning the Mackay Trophy; it retired after Desert Storm and was restored by the museum in 2010."
+    },
+    {
+      "id": 5164,
+      "expect": [
+        "CH-3",
+        "63-9676"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196326/sikorsky-ch-3e/",
+      "description": "CH-3E 63-9676, nicknamed 'Black Mariah' for its overall flat-black finish, is a Southeast Asia veteran that was attached to the 20th Helicopter Squadron in 1965 and flew highly classified special missions."
+    },
+    {
+      "id": 5165,
+      "expect": [
+        "MH-53",
+        "68-10357"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196775/sikorsky-mh-53m-pave-low-iv/",
+      "description": "As an HH-53 it carried the command element on the November 1970 Son Tay POW rescue raid (Operation Kingpin), the last survivor of the five HH-53s involved. Later upgraded to MH-53M, it flew in Desert Storm and Iraqi Freedom and made its final flight, a combat sortie with the 20th Expeditionary SOS, in Iraq on 28 March 2008 after 38 years of service."
+    },
+    {
+      "id": 5166,
+      "expect": [
+        "UH-19",
+        "52-7587"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196103/",
+      "description": "Painted and marked as the H-19A 'Hopalong', one of two H-19s that made the first transatlantic helicopter flight in summer 1952, from Westover AFB, Massachusetts, to Scotland in five stages."
+    },
+    {
+      "id": 5167,
+      "expect": [
+        "YH-5",
+        "43-46620"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196102/",
+      "description": "Obtained from Eglin AFB, Florida, in March 1955."
+    },
+    {
+      "id": 5168,
+      "expect": [
+        "R-6",
+        "43-45379"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196253/sikorsky-r-6a-hoverfly-ii/",
+      "description": "The museum's R-6A, 43-45379, came into the collection in 1986."
+    },
+    {
+      "id": 5169,
+      "expect": [
+        "R-4",
+        "43-46506"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195868/sikorsky-r-4b-hoverfly/",
+      "description": "R-4B 43-46506 was given to the museum by the University of Illinois in 1967."
+    },
+    {
+      "id": 5170,
+      "expect": [
+        "Su-27",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3566120/sukhoi-su-27ub-flanker-c-trainer/",
+      "description": "This two-seat Su-27UB was built in 1989 and flew with the Soviet Navy and then Ukraine's air force. Ukraine sold it, demilitarized, to a US firm in 2008; the USAF bought it in 2011 and it reached the museum in 2023."
+    },
+    {
+      "id": 5171,
+      "expect": [
+        "Su-22",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197989/sukhoi-su-22m4/",
+      "description": "This Su-22M4 was obtained from the Federal Republic of Germany and reached the museum in 2003. It is currently held in storage."
+    },
+    {
+      "id": 5172,
+      "expect": [
+        "Long-EZ",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195765/scaled-composites-long-ez-borealis/",
+      "description": "Modified by AFRL and Innovative Scientific Solutions Inc. as a pulsed-detonation-engine testbed; in January 2008 it made the first manned flight powered by a PDE. Delivered to the museum later in 2008."
+    },
+    {
+      "id": 5173,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196284/supermarine-spitfire-mk-vc/",
+      "description": "A tropicalised Mk. Vc built by Vickers-Armstrongs in June 1943 and shipped to Australia that September for RAAF service. Acquired from the Imperial War Museum in March 2000."
+    },
+    {
+      "id": 5174,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196278/supermarine-spitfire-prxi/",
+      "description": "Put on display in 1993, this photo-reconnaissance Spitfire is painted as a Mk XI of the USAAF's 14th Photographic Squadron, which flew the type from Mount Farm, England, between late 1943 and spring 1945."
+    },
+    {
+      "id": 5175,
+      "expect": [
+        "Camel",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197401/sopwith-f-1-camel/",
+      "description": "This Camel is a reproduction that USAF personnel built from original WWI factory drawings, finishing it in 1974. It carries the markings of Lt. George A. Vaughn Jr. of the 17th Aero Squadron."
+    },
+    {
+      "id": 5176,
+      "expect": [
+        "PT-13",
+        "42-17800"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196291/stearman-pt-13d-kaydet/",
+      "description": "Donated by Boeing in 1959 and finished as it looked fresh off the production line. Museum press releases record a later full restoration that earned an Air Force Heritage Award."
+    },
+    {
+      "id": 5177,
+      "expect": [
+        "P-35",
+        "36-0404"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196315/seversky-p-35/",
+      "description": "Believed to be the sole surviving P-35; it served with the 94th Pursuit Squadron, 1st Pursuit Group, and was restored by the Minnesota ANG's 133rd Tactical Airlift Wing with help from Minneapolis Vocational Institute students. It wears the markings of the P-35A flown by 17th Pursuit Squadron commander Lt. Buzz Wagner in the Philippines in 1941."
+    },
+    {
+      "id": 5178,
+      "expect": [
+        "L-5",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196260/stinson-l-5-sentinel/",
+      "description": "The museum's L-5 was donated by Dr. Robert R. Kundel of Rice Lake, Wisconsin, restored by the Minnesota Air National Guard's 133rd Tactical Airlift Wing, and delivered in 1977. It is painted as a 25th Liaison Squadron L-5 in New Guinea in 1944."
+    },
+    {
+      "id": 5179,
+      "expect": [
+        "XIII",
+        "16594"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197399/spad-xiii-c1/",
+      "description": "Built in October 1918 by the Kellner et ses Fils piano works near Paris, this SPAD never saw combat; it was shipped to the US postwar with hundreds of other XIIIs and re-engined in San Diego with a 150-hp Wright-Hispano. The museum restored it to original configuration with a 220-hp Hispano-Suiza and painted it as Capt. Eddie Rickenbacker's 94th Aero Squadron mount."
+    },
+    {
+      "id": 5180,
+      "expect": [
+        "VII",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197407/spad-vii/",
+      "description": "The museum obtained this SPAD VII from Chicago's Museum of Science and Industry, and the 1st Fighter Wing at Selfridge AFB restored it between 1962 and 1966."
+    },
+    {
+      "id": 5181,
+      "expect": [
+        "J-1",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198093/standard-j-1/",
+      "description": "The museum's covered J-1 trainer was restored by museum staff over two years, with the work finished in 1981."
+    },
+    {
+      "id": 5182,
+      "expect": [
+        "SG 38",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196339/schneider-schulgleiter-sg-38/",
+      "description": "This SG 38 primary glider arrived at the museum in 2010 and is marked as a Luftwaffe pilot-training glider."
+    },
+    {
+      "id": 5183,
+      "expect": [
+        "L-2",
+        "43-26592"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195874/taylorcraft-l-2m-grasshopper/",
+      "description": "Built in 1944 at Taylorcraft's Alliance, Ohio plant, this L-2M trained USAAF liaison pilots at the McFarland Flying Service contract school in Pittsburg, Kansas, and is painted as sister ship 43-26588 from that school. Richard Valladao donated it, already restored, in September 2011 in memory of a 45th Infantry Division soldier killed in France in 1944."
+    },
+    {
+      "id": 5184,
+      "expect": [
+        "S4",
+        "SC38944"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197404/thomas-morse-s4c-scout/",
+      "description": "Donated in March 1965 by Capt. R.W. Duff of Miami, this 'Tommy' went through a roughly two-year restoration and returned to display in the Early Years Gallery on 28 October 2021."
+    },
+    {
+      "id": 5187,
+      "expect": [
+        "AQM-34",
+        "69-6108"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196055/teledyne-ryan-aqm-34q-combat-dawn-firebee/",
+      "description": "Nicknamed the 'Flying Submarine' for its many ocean recoveries, this Combat Dawn SIGINT drone is marked as it appeared in May 1973, with dolphins and parachutes tallying its water and mid-air retrievals. It went on display in 2006 but the museum now lists it as in storage."
+    },
+    {
+      "id": 5188,
+      "expect": [
+        "AQM-34",
+        "69-6082"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195747/teledyne-ryan-aqm-34l-firebee/",
+      "description": "The museum's AQM-34L flew over 30 low-level photo-reconnaissance sorties over North Vietnam. On 6 August 1972 an SA-2 hit it and it came down by parachute in the South China Sea, where the Navy recovered it, though saltwater exposure left it uneconomical to repair. It carries the nickname 'M.R. Ling', a play on the name of Lt. Col. Edwin Emerling."
+    },
+    {
+      "id": 5190,
+      "expect": [
+        "Model B",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195881/wright-modified-b-flyer/",
+      "description": "A Wright B rebuilt with an eight-cylinder Rausenberger engine, ailerons and wheel controls; it served as a trainer at Mineola, N.Y. in 1916 and was last flown by Lt. John Macready at the 1924 Dayton air races. The Air Force Museum Foundation bought it and gave it to the museum; it represents, but is not, Signal Corps Nos. 3 and 4."
+    },
+    {
+      "id": 5191,
+      "expect": [
+        "1909 Military Flyer",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196762/wright-1909-military-flyer/",
+      "description": "A faithful reproduction built by museum staff in 1955, fitted with an engine donated by Orville Wright and chains, sprockets and propellers given by the Wright heirs. The original Signal Corps Airplane No. 1 is at the Smithsonian's National Air and Space Museum."
+    },
+    {
+      "id": 5192,
+      "expect": [
+        "CG-4",
+        "45-27948"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196272/waco-cg-4a-hadrian/",
+      "description": "This CG-4A was built under licence by the Gibson Refrigerator Co. of Greenville, Michigan, and was accepted by the USAAF in July 1945, after the European war had ended."
+    },
+    {
+      "id": 5193,
+      "expect": [
+        "CH-21",
+        "51-15857"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198068/vertol-ch-21b-workhorse/",
+      "description": "The museum received CH-21B 51-15857 from Eglin AFB, Florida, in January 1965; it has since been moved into storage."
+    },
+    {
+      "id": 5194,
+      "expect": [
+        "BT-13",
+        "42-90629"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196294/vultee-bt-13b-valiant/",
+      "description": "The museum acquired this BT-13B in 1965 from Raymond Brandly of West Carrollton, Ohio."
+    },
+    {
+      "id": 5195,
+      "expect": [
+        "L-1",
+        "41-19039"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196311/vultee-l-1a-vigilant/",
+      "description": "Mrs. Lawrence Flahart of Anchorage, Alaska donated this L-1A in memory of her husband, who died before he could finish restoring it; Purdue University's aviation technology department completed the work. It went on display in 1979 painted as an ambulance conversion."
+    },
+    {
+      "id": 5196,
+      "expect": [
+        "ASM-135",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198034/vought-asm-135a-anti-satellite-missile/",
+      "description": "The displayed missile is a CASM-135A captive-carry test article that was never launched, from the F-15-launched anti-satellite programme that ran from 1982 captive tests until cancellation in 1988."
+    },
+    {
+      "id": 8565,
+      "expect": [
+        "T-6",
+        "06-3851"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196344/beechcraft-t-6a-texan-ii/",
+      "description": "The museum's Texan II, 06-3851, served with the 71st Flying Training Wing at Vance AFB, Oklahoma, and was delivered to the museum in 2010. It is currently in storage."
+    },
+    {
+      "id": 8568,
+      "expect": [
+        "YCGM-121",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198029/",
+      "description": "A Boeing anti-radiation loitering drone from the early-1980s BRAVE 200 program that never entered service; the museum received it in late 1989, around the time of the program's final test flight. As of March 2026 it is in storage."
+    },
+    {
+      "id": 8572,
+      "expect": [
+        "B-23",
+        "39-0037"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198011/douglas-b-23-dragon/",
+      "description": "B-23 39-0037 (c/n 2723) is a non-airworthy airframe that the museum has declared excess to its collection needs and offered for exchange under NMUSAF Solicitation 24-001, now closed."
+    },
+    {
+      "id": 8573,
+      "expect": [
+        "C-39",
+        "38-0515"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198012/douglas-c-39/",
+      "description": "Stationed at Wright-Patterson (then Wright/Patterson Field), Ohio, from 1939 to 1942; donated to the museum in July 1970 and currently in storage."
+    },
+    {
+      "id": 8575,
+      "expect": [
+        "XB-42",
+        "43-50224"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/4526563/douglas-xb-42a-mixmaster/",
+      "description": "This is the first XB-42, later fitted by Douglas with two underwing turbojets as the XB-42A, which first flew on 27 May 1947; the extra drag cut its range sharply and the project was dropped in favour of the XB-43. It came to the museum in 2010."
+    },
+    {
+      "id": 8577,
+      "expect": [
+        "F-16",
+        "81-0663"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196735/",
+      "description": "Among the first F-16s delivered to the Thunderbirds in 1982, it flew with the team until 1992, then trained pilots at Luke AFB under AETC. Repainted in Thunderbird colors at Nellis in 1996 and on display since October 1996."
+    },
+    {
+      "id": 8578,
+      "expect": [
+        "NF-16",
+        "75-0750"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195759/",
+      "description": "The one-off Advanced Fighter Technology Integration F-16, which flew over 700 sorties across 10 research programs from 1978 to 2000 and was the first aircraft with all-electric 'power by wire' controls. Retired to the museum in 2001; it is now in storage."
+    },
+    {
+      "id": 8580,
+      "expect": [
+        "X-29",
+        "82-0003"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195771/grumman-x-29a/",
+      "description": "The first of Grumman's two X-29As, flown in December 1984; in 1985 it became the first forward-swept-wing aircraft to exceed Mach 1. Retired to the museum in late 1994 when its test programme ended."
+    },
+    {
+      "id": 8581,
+      "expect": [
+        "352",
+        "T.2B-244"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195965/junkers-ju-52/",
+      "description": "A Spanish-built CASA 352L, the licence-built version of the Junkers Ju 52/3m, serial T.2B-244. Donated to the museum by the Spanish government in 1971; currently in storage."
+    },
+    {
+      "id": 8583,
+      "expect": [
+        "C-5",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1232198/lockheed-c-5a-galaxy/",
+      "description": "Flew the first Operation Nickel Grass airlift mission to Israel on 14 October 1973 and logged more than 22,000 flight hours. Its last unit was the 439th Airlift Wing at Westover AFB, Massachusetts; the museum lists it as not on public display."
+    },
+    {
+      "id": 8584,
+      "expect": [
+        "C-60",
+        "43-16445"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197555/lockheed-c-60a-lodestar/",
+      "description": "The museum's C-60A, 43-16445, was flown in to the museum in 1981 and has since been moved into storage. A 2025 museum exchange-program solicitation (NMUSAF 25-002) offered R-1820 engines removed from a C-60A, suggesting parts have been removed from this airframe."
+    },
+    {
+      "id": 8587,
+      "expect": [
+        "B-26",
+        "43-34581"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196275/martin-b-26g-marauder/",
+      "description": "B-26G 43-34581 saw combat with Free French forces in the last months of the war and was obtained in June 1965 from Air France's training school near Paris. It is painted to represent a 1945 Ninth Air Force B-26B of the 387th Bomb Group."
+    },
+    {
+      "id": 8589,
+      "expect": [
+        "X-24",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195755/martin-x-24a/",
+      "description": "Physically the never-flown, jet-powered Martin SV-5J pilot-training variant, modified to represent the X-24A lifting body. Martin donated it to the museum in 1971; the real X-24A was rebuilt as the X-24B in 1973."
+    },
+    {
+      "id": 8592,
+      "expect": [
+        "F-15",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3454925/mcdonnell-douglas-f-15c-historic-double-mig-killer/",
+      "description": "Flown by Capt. Jeff 'Claw' Hwang as mission commander on 26 March 1999 during Operation Allied Force, when he shot down two MiG-29s near the Bosnian/Serbian border with AIM-120s fired from about 16 miles out, the first F-15 double MiG-29 kill in a single engagement. Displayed outdoors in the Air Park."
+    },
+    {
+      "id": 8593,
+      "expect": [
+        "YF-4",
+        "62-12200"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197971/mcdonnell-douglas-yf-4e-phantom-ii/",
+      "description": "Served as prototype for the RF-4C and then the F-4E, later testing leading-edge slats, fly-by-wire controls and finally canards for the Precision Aircraft Control Technology programme. Delivered to the museum by McDonnell Douglas in 1979."
+    },
+    {
+      "id": 8594,
+      "expect": [
+        "XF-85",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195800/mcdonnell-xf-85-goblin/",
+      "description": "One of the two XF-85 parasite-fighter test aircraft, transferred to the museum in 1950."
+    },
+    {
+      "id": 8595,
+      "expect": [
+        "XH-20",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195779/mcdonnell-xh-20-little-henry/",
+      "description": "Ramjet tip-driven rotor test vehicle that first flew tethered to ground fuel tanks in May 1947 and on its own tanks in May 1948; the museum acquired it in 1953."
+    },
+    {
+      "id": 8597,
+      "expect": [
+        "La-17",
+        "112650"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196861/lavochkin-la-17m-target-drone/",
+      "description": "Recovered by the US Navy floating in the Black Sea in the late 1980s after crashing during a flight from a Soviet test/training range. Arrived at the museum in 1998 and is held in storage."
+    },
+    {
+      "id": 8599,
+      "expect": [
+        "172",
+        "N9344L"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/3708309/cessna-172-skyhawk/",
+      "description": "Flown by the Civil Air Patrol from 1986 to 2024, this Skyhawk was the only civil aircraft cleared to fly over New York City on 12 September 2001; its CAP crew made four orbits and shot photos of the World Trade Center site for FEMA and state officials. It arrived at the museum on 13 March 2024."
+    },
+    {
+      "id": 8602,
+      "expect": [
+        "MiG-25",
+        "020657"
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/",
+      "description": "Found by US forces in 2003 buried in sand near Al Taqaddum airbase, Iraq, where it had been hidden from coalition air attack; recovered without wings, which were never found. Arrived at the museum in 2006 and placed on temporary display in the Cold War Gallery in November 2025."
+    },
+    {
+      "id": 8609,
+      "expect": [
+        "AGM-86",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198014/boeing-agm-86b-alcm/",
+      "description": "A test round that flew five test flights between January 1980 and October 1982 before coming to the museum in February 1983."
+    },
+    {
+      "id": 8610,
+      "expect": [
+        "AGM-129",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198028/",
+      "description": "The 12th full-scale development ACM, used for many captive-carry test flights on B-52H and B-1B aircraft at Edwards AFB to prove out software and aircraft integration."
+    },
+    {
+      "id": 8614,
+      "expect": [
+        "Aerobee",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198112/aerojet-aerobee-rocket/",
+      "description": "The exhibit centres on the nose compartment that carried two monkeys and two mice on a 22 May 1952 flight from Holloman AFB to about 36 miles altitude, recovered by parachute. The mice shown are the preserved originals; the monkeys are represented by models."
+    },
+    {
+      "id": 8615,
+      "expect": [
+        "Apollo 15",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197685/apollo-15-command-module/",
+      "description": "Flown on Apollo 15 (26 July-7 August 1971), the only Apollo mission crewed entirely by Air Force officers: Scott, Irwin and Worden. Worden orbited in Endeavour while the others landed near the Apennine mountains, and it splashed down near Hawaii despite one failed main parachute. On loan from the Smithsonian's National Air and Space Museum."
+    },
+    {
+      "id": 8616,
+      "expect": [
+        "Gemini",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198109/gemini-spacecraft/",
+      "description": "A Gemini B built for the Air Force Manned Orbiting Laboratory, distinguished by a hatch cut through its heat shield to reach the laboratory module. On loan from the Smithsonian's National Air and Space Museum."
+    },
+    {
+      "id": 8617,
+      "expect": [
+        "Mercury",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198106/",
+      "description": "A flight-rated production Mercury capsule that never flew; it was used as a source of parts for the final Mercury mission in May 1963. Shown on loan from the Smithsonian's National Air and Space Museum."
+    },
+    {
+      "id": 8620,
+      "expect": [
+        "P80-1",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/589823/teal-ruby/",
+      "description": "Experimental USAF/DARPA infrared early-warning satellite meant for a 1980s Shuttle launch; never flown after the telescope was cancelled post-Challenger, it became a test-bed for how space hardware ages in storage. Displayed facing the forward end of the Space Shuttle exhibit."
+    },
+    {
+      "id": 8624,
+      "expect": [
+        "KH-7",
+        null
+      ],
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195925/gambit-1-kh-7-film-recovery-vehicle/",
+      "description": "A General Electric-built GAMBIT 1 film return capsule shown with its parts separated to reveal the internal mechanism. On loan from the National Reconnaissance Office's Center for the Study of National Reconnaissance."
+    }
+  ]
+}

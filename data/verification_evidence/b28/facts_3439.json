@@ -1,0 +1,39 @@
+{
+ "25788": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a Rearwin/Skyranger anywhere on the museum site (exhibits, roundhouse, aviation, donate, volunteer pages and site search checked); presence and N92910/c/n 1641 unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "25787": {
+  "url": "https://www.nctransportationmuseum.org/donate/",
+  "serial": null,
+  "variant_site": "Douglas DC-3 (Piedmont Airlines 'Potomac Pacemaker')",
+  "status": "on_display",
+  "f": "Displayed in the Back Shop in Piedmont Airlines markings as the 'Potomac Pacemaker', one of the airline's earliest commercial airliners. Volunteers carry out an ongoing cosmetic restoration while the aircraft stays open to visitors, with occasional cabin tours during the Wind & Wings event.",
+  "issues": [
+   "mismatch vs DB: status - museum (donate, exhibits, volunteer pages) says it is on display in the Back Shop while cosmetic restoration continues; DB has under_restoration",
+   "museum calls it a DC-3; C-53 designation, N56V, 41-20130 and c/n 04900 are not stated on the museum site (DB serial from Aerial Visuals, unverified here)",
+   "first-party: nctransportationmuseum.org (museum is a unit of NC Dept. of Natural and Cultural Resources)"
+  ],
+  "confidence": "medium"
+ },
+ "25789": {
+  "url": "https://www.nctransportationmuseum.org/bob-julian-roundhouse-turntable/",
+  "serial": null,
+  "variant_site": "Wright 1903 Flyer (full-size replica)",
+  "status": "on_display",
+  "f": "A full-size reproduction of the Wrights' 1903 Kitty Hawk Flyer, shown in the aviation gallery of the Bob Julian Roundhouse. It is not an original airframe.",
+  "issues": [
+   "replica not noted: DB is_replica=false although the museum (roundhouse, home and exhibits pages) and the DB description both call it a replica",
+   "stall numbers 17-20 / Elmer Lam gallery name not confirmed on museum site"
+  ],
+  "confidence": "high"
+ }
+}

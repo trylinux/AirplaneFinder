@@ -1,0 +1,50 @@
+{
+  "museum_id": 1828,
+  "aircraft_patches": [
+    {
+      "id": 14546,
+      "expect": [
+        "Hunter",
+        null
+      ],
+      "set": {
+        "tail_number": "XE612",
+        "variant": "F.6A"
+      },
+      "why": "Hunter F.6A XE612 cockpit per the museum's own page."
+    },
+    {
+      "id": 14537,
+      "expect": [
+        "Lightning",
+        "ZF592"
+      ],
+      "set": {
+        "aliases": [
+          "Lightning F53",
+          "BAC Lightning",
+          "53-686",
+          "BACLightning",
+          "Lightning",
+          "53-700"
+        ]
+      },
+      "why": "Also 53-700 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14560,
+      "expect": [
+        "Wessex",
+        "XM300"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Arrived May 2026 and being conserved before restoration, per the museum's news post."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 4207,
+  "aircraft_patches": [
+    {
+      "id": 28487,
+      "expect": [
+        "G.59",
+        "MM53530"
+      ],
+      "set": {
+        "construction_number": "115"
+      },
+      "why": "The museum's G.59 page gives production series VII, construction number (N.C.) 115, for MM53530."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

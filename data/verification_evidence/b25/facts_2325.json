@@ -1,0 +1,49 @@
+{
+ "18383": {
+  "url": "https://www.arts-et-metiers.net/musee/aeroplane-dit-avion-ndeg-3",
+  "serial": null,
+  "variant_site": "Ader Aéroplane, dit Avion n° 3 (1897)",
+  "status": "on_display",
+  "f": "Clément Ader's twin steam-engined, bat-winged machine, tested in October 1897, when it made an erratic 300 m hop before crashing. Ader gave it to the Conservatoire in 1903; after restoration at Le Bourget in the 1980s it was rehung in 1994 above the museum's grand staircase.",
+  "issues": [
+   "museum inventory no. 13560-0001 (no airframe serial)",
+   "location per museum: suspended over the escalier d'honneur, not the church nave"
+  ],
+  "confidence": "high"
+ },
+ "18381": {
+  "url": "https://www.arts-et-metiers.net/musee/aeroplane-bleriot-xi",
+  "serial": null,
+  "variant_site": "Blériot XI (1909), Anzani 3-cylinder",
+  "status": "on_display",
+  "f": "The actual machine Louis Blériot flew from Sangatte to the English cliffs on 25 July 1909 in about 32 minutes, powered by a three-cylinder Anzani fan engine. It entered the collection in 1909 and hangs in the former church of Saint-Martin-des-Champs, its fragile doped fabric shielded by UV covers.",
+  "issues": [
+   "museum inventory no. 14272-0001"
+  ],
+  "confidence": "high"
+ },
+ "18382": {
+  "url": "https://www.arts-et-metiers.net/musee/assistez-loperation-de-depoussierage-des-legendes-aeriennes-du-musee",
+  "serial": "40",
+  "variant_site": "Breguet aéroplane biplan R.U1 n°40 (1911, military type)",
+  "status": "on_display",
+  "f": "A 1911 Breguet military-type biplane with a wooden, partly metal-skinned fuselage and an 80 hp seven-cylinder Salmson radial. Henri Brégi used it, with lengthened upper wings, for the first major raid in Morocco, Casablanca to Fez; Breguet donated it to the Conservatoire in 1912. Shown in the former church.",
+  "issues": [
+   "mismatch vs DB: variant/identity — museum describes a fixed-wing biplane (1911), not the Breguet-Richet Gyroplane rotorcraft; DB model 'Gyroplane', description 'rotorcraft' and aliases 'Breguet Richet'/'Gyroplane' are wrong; R.U1 and no. 40 do match",
+   "source is a 2024 agenda/event page, not an object page; full catalogue (collections.arts-et-metiers.net) unreachable"
+  ],
+  "confidence": "medium"
+ },
+ "18384": {
+  "url": "https://www.arts-et-metiers.net/musee/assistez-loperation-de-depoussierage-des-legendes-aeriennes-du-musee",
+  "serial": null,
+  "variant_site": "Esnault-Pelterie aéroplane dit REP 1 (1906)",
+  "status": "on_display",
+  "f": "Robert Esnault-Pelterie's first aeroplane, an all-metal-framed monoplane powered by his own 30 hp seven-cylinder air-cooled fan engine and flown with two control levers. Hard to fly, it nonetheless introduced ideas that fed into later aviation. Displayed in the former church.",
+  "issues": [
+   "mismatch vs DB: variant — museum calls it REP 1 dated 1906; DB has 'Type A' of 1907",
+   "source is a 2024 agenda/event page, not an object page; full catalogue unreachable"
+  ],
+  "confidence": "medium"
+ }
+}

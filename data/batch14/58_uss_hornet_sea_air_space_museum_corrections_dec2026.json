@@ -1,0 +1,19 @@
+{
+  "museum_id": 58,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 1930,
+      "expect": [
+        "Gemini",
+        "MSC-302"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Volunteers are rebuilding it as an interactive exhibit, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

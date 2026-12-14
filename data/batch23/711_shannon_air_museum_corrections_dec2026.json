@@ -1,0 +1,36 @@
+{
+  "museum_id": 711,
+  "aircraft_patches": [
+    {
+      "id": 10264,
+      "expect": [
+        "DC-3",
+        "N28AA"
+      ],
+      "set": {
+        "aircraft_name": "Shannon Air Express",
+        "aliases": [
+          "DC3",
+          "C-47",
+          "C47",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Sky Train",
+          "Skytrain",
+          "Skytrooper",
+          "N139PB",
+          "N25666",
+          "NC25666",
+          "DC-3A",
+          "Stars and Stripes"
+        ]
+      },
+      "why": "The museum calls its DC-3 'Shannon Air Express'; 'Stars and Stripes' was its former owner's name for it."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

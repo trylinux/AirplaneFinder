@@ -1,0 +1,17 @@
+{
+  "museum_id": 1323,
+  "source_date": "2026-12-10",
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "http://lii.ru/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "lii.ru now serves a hosting 'domain not linked to any directory' page."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "museum_id": 3450,
+  "aircraft_patches": [
+    {
+      "id": 25849,
+      "expect": [
+        "B-25",
+        null
+      ],
+      "set": {
+        "tail_number": "41-13285"
+      },
+      "why": "The foundation's own B-25C page gives serial 41-13285; the DB has none."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

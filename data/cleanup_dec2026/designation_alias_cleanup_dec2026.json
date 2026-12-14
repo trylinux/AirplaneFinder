@@ -1,0 +1,2657 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Clean-up: mission-prefixed designations stored as variants (e.g. F-104 + TF-104G -> TF-104 / G), and seeding-note aliases ('second of two examples', 'c/n unknown').",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 26994,
+      "museum_id": 3749,
+      "expect": [
+        "F-84",
+        "52-6418"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 25852,
+      "museum_id": 3451,
+      "expect": [
+        "C-47",
+        "43-48932"
+      ],
+      "set": {
+        "model": "VC-47",
+        "variant": "D",
+        "aliases": [
+          "N2568",
+          "C-47B",
+          "C47",
+          "C47B",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "VC-47D"
+        ]
+      },
+      "why": "Model 'C-47' + variant 'VC-47D' produced full designation 'C-47VC-47D'; split as model VC-47, variant D (the catalogue's convention for mission-prefixed types); VC-47D kept as an alias."
+    },
+    {
+      "id": 25855,
+      "museum_id": 3451,
+      "expect": [
+        "C-7",
+        "57-3083"
+      ],
+      "set": {
+        "model": "YC-7",
+        "variant": "A",
+        "aliases": [
+          "CV-2A",
+          "YAC-1",
+          "C7",
+          "CV2A",
+          "YAC1",
+          "Caribou",
+          "YC-7A"
+        ]
+      },
+      "why": "Model 'C-7' + variant 'YC-7A' produced full designation 'C-7YC-7A'; split as model YC-7, variant A (the catalogue's convention for mission-prefixed types); YC-7A kept as an alias."
+    },
+    {
+      "id": 10865,
+      "museum_id": 900,
+      "expect": [
+        "H-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "H1H",
+          "H1",
+          "UH-1H",
+          "UH1H",
+          "Huey",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 10864,
+      "museum_id": 900,
+      "expect": [
+        "T-25",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "T25",
+          "N621",
+          "Universal"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 10867,
+      "museum_id": 900,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "T6",
+          "Texan",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Wirraway"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 13364,
+      "museum_id": 1430,
+      "expect": [
+        "S-75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "SA2",
+          "S75",
+          "Desna",
+          "Dvina",
+          "Dwina",
+          "Guideline",
+          "SA-2",
+          "SA-2 Guideline",
+          "Volkhov",
+          "Двина"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 13365,
+      "museum_id": 1430,
+      "expect": [
+        "S-75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "SA2",
+          "S75",
+          "Desna",
+          "Dvina",
+          "Dwina",
+          "Guideline",
+          "SA-2",
+          "SA-2 Guideline",
+          "Volkhov",
+          "Двина"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 13401,
+      "museum_id": 1441,
+      "expect": [
+        "MiG-25",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "KP3106",
+          "MiG25",
+          "Foxbat",
+          "Foxbat-A",
+          "Foxbat-B",
+          "Foxbat-D"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'MiG25 second Bareilly'."
+    },
+    {
+      "id": 13445,
+      "museum_id": 1454,
+      "expect": [
+        "MiG-27",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MiG27M",
+          "MiG27",
+          "Bahadur",
+          "Flogger",
+          "Flogger-D",
+          "Flogger-J"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Hasimara second MiG-27'."
+    },
+    {
+      "id": 13478,
+      "museum_id": 1465,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MiG21",
+          "Fishbed",
+          "Mongol",
+          "Type 77",
+          "Type 96"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'MiG21 Nal third'."
+    },
+    {
+      "id": 20044,
+      "museum_id": 2504,
+      "expect": [
+        "F-100",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-100",
+          "F100",
+          "Super Sabre",
+          "Hun",
+          "SuperSabre"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 20045,
+      "museum_id": 2504,
+      "expect": [
+        "F-100",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-100",
+          "F100",
+          "Super Sabre",
+          "Hun",
+          "SuperSabre"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 26142,
+      "museum_id": 3518,
+      "expect": [
+        "T-38",
+        "64-13292"
+      ],
+      "set": {
+        "model": "AT-38",
+        "variant": "B",
+        "aliases": [
+          "T38",
+          "Talon",
+          "White Rocket",
+          "WhiteRocket",
+          "AT-38B"
+        ]
+      },
+      "why": "Model 'T-38' + variant 'AT-38B' produced full designation 'T-38AT-38B'; split as model AT-38, variant B (the catalogue's convention for mission-prefixed types); AT-38B kept as an alias."
+    },
+    {
+      "id": 25988,
+      "museum_id": 47,
+      "expect": [
+        "B-29",
+        "44-87627"
+      ],
+      "set": {
+        "model": "TB-29",
+        "variant": null,
+        "aliases": [
+          "TB-29",
+          "B29",
+          "TB29",
+          "Bull",
+          "Super Fortress",
+          "SuperFortress",
+          "Tu-4",
+          "Washington"
+        ]
+      },
+      "why": "Model 'B-29' + variant 'TB-29' produced full designation 'B-29TB-29'; split as model TB-29, variant - (the catalogue's convention for mission-prefixed types); TB-29 kept as an alias."
+    },
+    {
+      "id": 17643,
+      "museum_id": 2229,
+      "expect": [
+        "F-104",
+        "27+26"
+      ],
+      "set": {
+        "model": "TF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "TF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "TF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'TF-104G' produced full designation 'F-104TF-104G'; split as model TF-104, variant G (the catalogue's convention for mission-prefixed types); TF-104G kept as an alias."
+    },
+    {
+      "id": 11782,
+      "museum_id": 1422,
+      "expect": [
+        "Su-24",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Su24",
+          "Fencer"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 11786,
+      "museum_id": 1422,
+      "expect": [
+        "Su-24",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Su24",
+          "Fencer"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 12399,
+      "museum_id": 1403,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "L29",
+          "Akrobat",
+          "Delfin",
+          "Delfín",
+          "Maya"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 12401,
+      "museum_id": 1403,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "L29",
+          "Akrobat",
+          "Delfin",
+          "Delfín",
+          "Maya"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 12402,
+      "museum_id": 1403,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MiG17",
+          "Chengdu F-5",
+          "Fresco",
+          "Lim-5",
+          "Lim-6",
+          "S-104",
+          "Shenyang J-5"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 12408,
+      "museum_id": 1403,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "MiG17",
+          "Chengdu F-5",
+          "Fresco",
+          "Lim-5",
+          "Lim-6",
+          "S-104",
+          "Shenyang J-5"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 25967,
+      "museum_id": 3491,
+      "expect": [
+        "F-86",
+        "52-1976"
+      ],
+      "set": {
+        "model": "YF-86",
+        "variant": "H",
+        "aliases": [
+          "Rudolf Anderson Memorial",
+          "F86",
+          "Avon Sabre",
+          "AvonSabre",
+          "Canadair Sabre",
+          "CanadairSabre",
+          "Sabre",
+          "Sabre Dog",
+          "Sabre Jet",
+          "SabreDog",
+          "SabreJet",
+          "YF-86H"
+        ]
+      },
+      "why": "Model 'F-86' + variant 'YF-86H' produced full designation 'F-86YF-86H'; split as model YF-86, variant H (the catalogue's convention for mission-prefixed types); YF-86H kept as an alias."
+    },
+    {
+      "id": 27148,
+      "museum_id": 3798,
+      "expect": [
+        "F-84",
+        "51-1735"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 25874,
+      "museum_id": 3459,
+      "expect": [
+        "H-46",
+        "150963"
+      ],
+      "set": {
+        "model": "HH-46",
+        "variant": "D",
+        "aliases": [
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D"
+        ]
+      },
+      "why": "Model 'H-46' + variant 'HH-46D' produced full designation 'H-46HH-46D'; split as model HH-46, variant D (the catalogue's convention for mission-prefixed types); HH-46D kept as an alias."
+    },
+    {
+      "id": 25804,
+      "museum_id": 3444,
+      "expect": [
+        "H-46",
+        "150941"
+      ],
+      "set": {
+        "model": "HH-46",
+        "variant": "D",
+        "aliases": [
+          "c/n 2014",
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D"
+        ]
+      },
+      "why": "Model 'H-46' + variant 'HH-46D' produced full designation 'H-46HH-46D'; split as model HH-46, variant D (the catalogue's convention for mission-prefixed types); HH-46D kept as an alias."
+    },
+    {
+      "id": 11857,
+      "museum_id": 1334,
+      "expect": [
+        "KSR-11",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "KSR11",
+          "Kelt"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 19895,
+      "museum_id": 2544,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH-1",
+          "UH1",
+          "Iroquois",
+          "Huey",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Erzincan example'."
+    },
+    {
+      "id": 27150,
+      "museum_id": 3800,
+      "expect": [
+        "F-84",
+        "51-1818"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 16936,
+      "museum_id": 2234,
+      "expect": [
+        "F-104",
+        "25+07"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 17331,
+      "museum_id": 2110,
+      "expect": [
+        "F-4",
+        "68-0587"
+      ],
+      "set": {
+        "model": "RF-4",
+        "variant": "C",
+        "aliases": [
+          "F-4",
+          "F4",
+          "RF-4C",
+          "RF4C",
+          "Phantom",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom II",
+          "PhantomII"
+        ]
+      },
+      "why": "Model 'F-4' + variant 'RF-4C' produced full designation 'F-4RF-4C'; split as model RF-4, variant C (the catalogue's convention for mission-prefixed types); RF-4C kept as an alias."
+    },
+    {
+      "id": 17361,
+      "museum_id": 2110,
+      "expect": [
+        "F-84",
+        "EA+241"
+      ],
+      "set": {
+        "model": "RF-84",
+        "variant": "F",
+        "aliases": [
+          "F-84",
+          "F84",
+          "RF-84F",
+          "RF84F",
+          "Thunderflash",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Model 'F-84' + variant 'RF-84F' produced full designation 'F-84RF-84F'; split as model RF-84, variant F (the catalogue's convention for mission-prefixed types); RF-84F kept as an alias."
+    },
+    {
+      "id": 11896,
+      "museum_id": 1356,
+      "expect": [
+        "Ka-26",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Ka26",
+          "Hoodlum",
+          "Hoodlum-A"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'third of three examples'."
+    },
+    {
+      "id": 17231,
+      "museum_id": 2211,
+      "expect": [
+        "F-104",
+        "24+49"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "22+03",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 17232,
+      "museum_id": 2211,
+      "expect": [
+        "F-104",
+        "27+08"
+      ],
+      "set": {
+        "model": "TF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "TF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "TF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'TF-104G' produced full designation 'F-104TF-104G'; split as model TF-104, variant G (the catalogue's convention for mission-prefixed types); TF-104G kept as an alias."
+    },
+    {
+      "id": 27152,
+      "museum_id": 3802,
+      "expect": [
+        "RF-84",
+        "51-1948"
+      ],
+      "set": {
+        "aliases": [
+          "RF84",
+          "RF84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 19941,
+      "museum_id": 2560,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-84",
+          "F84",
+          "Thunderjet",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Çekmeköy example'."
+    },
+    {
+      "id": 12569,
+      "museum_id": 1336,
+      "expect": [
+        "Yak-18",
+        "RA-44251"
+      ],
+      "set": {
+        "aliases": [
+          "Yak18",
+          "Yak18T",
+          "Max",
+          "Moose",
+          "Yak-18T"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of three examples'."
+    },
+    {
+      "id": 12570,
+      "museum_id": 1336,
+      "expect": [
+        "Yak-18",
+        "RA-44292"
+      ],
+      "set": {
+        "aliases": [
+          "Yak18",
+          "Yak18T",
+          "Max",
+          "Moose",
+          "Yak-18T"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of three examples'."
+    },
+    {
+      "id": 12571,
+      "museum_id": 1336,
+      "expect": [
+        "Yak-18",
+        "CCCP-44422"
+      ],
+      "set": {
+        "aliases": [
+          "Yak18",
+          "Yak18T",
+          "Max",
+          "Moose",
+          "Yak-18T"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'third of three examples'."
+    },
+    {
+      "id": 13657,
+      "museum_id": 1561,
+      "expect": [
+        "S-75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "SA2",
+          "V-750",
+          "S75",
+          "V750",
+          "Desna",
+          "Dvina",
+          "Dwina",
+          "Guideline",
+          "SA-2",
+          "SA-2 Guideline",
+          "Volkhov",
+          "Двина"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 13658,
+      "museum_id": 1561,
+      "expect": [
+        "S-75",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "SA2",
+          "V-750",
+          "S75",
+          "V750",
+          "Desna",
+          "Dvina",
+          "Dwina",
+          "Guideline",
+          "SA-2",
+          "SA-2 Guideline",
+          "Volkhov",
+          "Двина"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 9552,
+      "museum_id": 644,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH 1",
+          "Huey",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 9553,
+      "museum_id": 644,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH 1",
+          "Huey",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 9965,
+      "museum_id": 677,
+      "expect": [
+        "Impala",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Impala Mk I",
+          "Impala Mk 1",
+          "Impala Mk1",
+          "Atlas Impala",
+          "Aermacchi MB-326M",
+          "486",
+          "541",
+          "Impala"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 9966,
+      "museum_id": 677,
+      "expect": [
+        "Impala",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Impala Mk I",
+          "Impala Mk 1",
+          "Impala Mk1",
+          "Atlas Impala",
+          "Aermacchi MB-326M",
+          "486",
+          "541",
+          "Impala"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 19920,
+      "museum_id": 2658,
+      "expect": [
+        "U-17",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "U-17",
+          "U17",
+          "Skywagon",
+          "Cessna 185",
+          "Skywagon 185"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'İskenderun example'."
+    },
+    {
+      "id": 26036,
+      "museum_id": 3507,
+      "expect": [
+        "F-102",
+        "53-1787"
+      ],
+      "set": {
+        "model": "YF-102",
+        "variant": "A",
+        "aliases": [
+          "YF-102A",
+          "F102",
+          "YF102A",
+          "Delta Dagger",
+          "DeltaDagger",
+          "Deuce"
+        ]
+      },
+      "why": "Model 'F-102' + variant 'YF-102A' produced full designation 'F-102YF-102A'; split as model YF-102, variant A (the catalogue's convention for mission-prefixed types); YF-102A kept as an alias."
+    },
+    {
+      "id": 26033,
+      "museum_id": 3507,
+      "expect": [
+        "F-4",
+        "63-7657"
+      ],
+      "set": {
+        "variant": "C",
+        "aliases": [
+          "F4",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom",
+          "Phantom II",
+          "PhantomII",
+          "GF-4C"
+        ]
+      },
+      "why": "Variant 'GF-4C' carried the ground-instructional designation; variant 'C', GF-4C kept as an alias."
+    },
+    {
+      "id": 11000,
+      "museum_id": 1021,
+      "expect": [
+        "P-3",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P3",
+          "P3AM",
+          "P-3AM",
+          "Orion",
+          "Arcturus",
+          "Aurora",
+          "Electra"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second example'."
+    },
+    {
+      "id": 19943,
+      "museum_id": 2570,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-84F",
+          "F84",
+          "F84F",
+          "Thunderstreak",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Başakşehir example'."
+    },
+    {
+      "id": 19992,
+      "museum_id": 2573,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "C-130",
+          "C130",
+          "Hercules",
+          "Combat King",
+          "Combat Shadow",
+          "Combat Talon",
+          "Combat Talon II",
+          "CombatKing",
+          "CombatShadow",
+          "CombatTalon",
+          "Herc",
+          "Hercules C.3",
+          "Spectre",
+          "Spooky",
+          "Spooky II",
+          "SpookyII",
+          "Super Hercules",
+          "SuperHercules"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Boztepe example'."
+    },
+    {
+      "id": 19991,
+      "museum_id": 2573,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "T-33",
+          "T33",
+          "Shooting Star",
+          "CT-133",
+          "Shooting-Star",
+          "ShootingStar",
+          "Silver Star",
+          "SilverStar",
+          "T-Bird"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Kayseri example'."
+    },
+    {
+      "id": 12006,
+      "museum_id": 1328,
+      "expect": [
+        "MiG-23",
+        "15"
+      ],
+      "set": {
+        "aliases": [
+          "MiG23",
+          "MiG23M",
+          "Flogger",
+          "Flogger-B",
+          "Flogger-E",
+          "Flogger-H",
+          "Flogger-K"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 12007,
+      "museum_id": 1328,
+      "expect": [
+        "MiG-23",
+        "05"
+      ],
+      "set": {
+        "aliases": [
+          "MiG23",
+          "MiG23M",
+          "Flogger",
+          "Flogger-B",
+          "Flogger-E",
+          "Flogger-H",
+          "Flogger-K"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 20024,
+      "museum_id": 2580,
+      "expect": [
+        "7GCBC",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "7GCBC",
+          "Citabria",
+          "Scout",
+          "10104"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 20032,
+      "museum_id": 2582,
+      "expect": [
+        "F-104",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-104",
+          "F104",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 20033,
+      "museum_id": 2582,
+      "expect": [
+        "F-104",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-104",
+          "F104",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 20034,
+      "museum_id": 2582,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-4",
+          "F4",
+          "Phantom II",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom",
+          "PhantomII"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Kütahya example'."
+    },
+    {
+      "id": 14004,
+      "museum_id": 1757,
+      "expect": [
+        "A-4",
+        "881"
+      ],
+      "set": {
+        "model": "TA-4",
+        "variant": "KU",
+        "aliases": [
+          "TA4KU",
+          "160210",
+          "14578",
+          "A-4 Skyhawk",
+          "A4",
+          "Ahit",
+          "Sky Hawk",
+          "Skyhawk",
+          "Skyhawk II",
+          "SkyhawkII",
+          "Super Skyhawk",
+          "SuperSkyhawk",
+          "TA-4KU"
+        ]
+      },
+      "why": "Model 'A-4' + variant 'TA-4KU' produced full designation 'A-4TA-4KU'; split as model TA-4, variant KU (the catalogue's convention for mission-prefixed types); TA-4KU kept as an alias."
+    },
+    {
+      "id": 14005,
+      "museum_id": 1757,
+      "expect": [
+        "A-4",
+        "882"
+      ],
+      "set": {
+        "model": "TA-4",
+        "variant": "KU",
+        "aliases": [
+          "TA4KU",
+          "160211",
+          "14579",
+          "KAF882",
+          "A-4 Skyhawk",
+          "A4",
+          "Ahit",
+          "Sky Hawk",
+          "Skyhawk",
+          "Skyhawk II",
+          "SkyhawkII",
+          "Super Skyhawk",
+          "SuperSkyhawk",
+          "TA-4KU"
+        ]
+      },
+      "why": "Model 'A-4' + variant 'TA-4KU' produced full designation 'A-4TA-4KU'; split as model TA-4, variant KU (the catalogue's convention for mission-prefixed types); TA-4KU kept as an alias."
+    },
+    {
+      "id": 15219,
+      "museum_id": 1924,
+      "expect": [
+        "B-25",
+        "44-29366"
+      ],
+      "set": {
+        "model": "TB-25",
+        "variant": "N",
+        "aliases": [
+          "B25",
+          "N9115Z",
+          "34037",
+          "Mitchell",
+          "TB-25N"
+        ]
+      },
+      "why": "Model 'B-25' + variant 'TB-25N' produced full designation 'B-25TB-25N'; split as model TB-25, variant N (the catalogue's convention for mission-prefixed types); TB-25N kept as an alias."
+    },
+    {
+      "id": 17612,
+      "museum_id": 2247,
+      "expect": [
+        "F-104",
+        "23+92"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 20041,
+      "museum_id": 2587,
+      "expect": [
+        "U-17",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "U-17",
+          "U17",
+          "Skywagon",
+          "Cessna 185",
+          "Skywagon 185"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Malatya example'."
+    },
+    {
+      "id": 27200,
+      "museum_id": 3843,
+      "expect": [
+        "B-25",
+        "44-30493"
+      ],
+      "set": {
+        "model": "TB-25",
+        "variant": "N",
+        "aliases": [
+          "N9451Z",
+          "B25",
+          "Mitchell",
+          "TB-25N"
+        ]
+      },
+      "why": "Model 'B-25' + variant 'TB-25N' produced full designation 'B-25TB-25N'; split as model TB-25, variant N (the catalogue's convention for mission-prefixed types); TB-25N kept as an alias."
+    },
+    {
+      "id": 27201,
+      "museum_id": 3843,
+      "expect": [
+        "B-57",
+        "52-1505"
+      ],
+      "set": {
+        "model": "EB-57",
+        "variant": "B",
+        "aliases": [
+          "B57",
+          "Canberra",
+          "EB-57B"
+        ]
+      },
+      "why": "Model 'B-57' + variant 'EB-57B' produced full designation 'B-57EB-57B'; split as model EB-57, variant B (the catalogue's convention for mission-prefixed types); EB-57B kept as an alias."
+    },
+    {
+      "id": 25959,
+      "museum_id": 3487,
+      "expect": [
+        "H-46",
+        "152530"
+      ],
+      "set": {
+        "model": "HH-46",
+        "variant": "D",
+        "aliases": [
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D"
+        ]
+      },
+      "why": "Model 'H-46' + variant 'HH-46D' produced full designation 'H-46HH-46D'; split as model HH-46, variant D (the catalogue's convention for mission-prefixed types); HH-46D kept as an alias."
+    },
+    {
+      "id": 25960,
+      "museum_id": 3487,
+      "expect": [
+        "H-46",
+        "150964"
+      ],
+      "set": {
+        "model": "HH-46",
+        "variant": "D",
+        "aliases": [
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D"
+        ]
+      },
+      "why": "Model 'H-46' + variant 'HH-46D' produced full designation 'H-46HH-46D'; split as model HH-46, variant D (the catalogue's convention for mission-prefixed types); HH-46D kept as an alias."
+    },
+    {
+      "id": 27178,
+      "museum_id": 3823,
+      "expect": [
+        "F-84",
+        "51-1662"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 25867,
+      "museum_id": 3455,
+      "expect": [
+        "H-46",
+        "151912"
+      ],
+      "set": {
+        "model": "HH-46",
+        "variant": "D",
+        "aliases": [
+          "Pedro",
+          "H46",
+          "Sea Knight",
+          "SeaKnight",
+          "HH-46D"
+        ]
+      },
+      "why": "Model 'H-46' + variant 'HH-46D' produced full designation 'H-46HH-46D'; split as model HH-46, variant D (the catalogue's convention for mission-prefixed types); HH-46D kept as an alias."
+    },
+    {
+      "id": 27179,
+      "museum_id": 3824,
+      "expect": [
+        "UH-1",
+        "73-21687"
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH1H",
+          "Cobra",
+          "Huey",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 15288,
+      "museum_id": 1960,
+      "expect": [
+        "F-101",
+        "56-0312"
+      ],
+      "set": {
+        "model": "TF-101",
+        "variant": "B",
+        "aliases": [
+          "F101",
+          "17447",
+          "447",
+          "One-Oh-Wonder",
+          "Voodoo",
+          "TF-101B"
+        ]
+      },
+      "why": "Model 'F-101' + variant 'TF-101B' produced full designation 'F-101TF-101B'; split as model TF-101, variant B (the catalogue's convention for mission-prefixed types); TF-101B kept as an alias."
+    },
+    {
+      "id": 12076,
+      "museum_id": 1322,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mi8",
+          "Mi8T",
+          "Hip",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 17654,
+      "museum_id": 2232,
+      "expect": [
+        "F-104",
+        "24+68"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 17113,
+      "museum_id": 2107,
+      "expect": [
+        "F-4",
+        "35+62"
+      ],
+      "set": {
+        "model": "RF-4",
+        "variant": "E",
+        "aliases": [
+          "F-4",
+          "F4",
+          "RF-4E",
+          "RF4E",
+          "Phantom",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom II",
+          "PhantomII"
+        ]
+      },
+      "why": "Model 'F-4' + variant 'RF-4E' produced full designation 'F-4RF-4E'; split as model RF-4, variant E (the catalogue's convention for mission-prefixed types); RF-4E kept as an alias."
+    },
+    {
+      "id": 17136,
+      "museum_id": 2107,
+      "expect": [
+        "F-84",
+        "EB-344"
+      ],
+      "set": {
+        "model": "RF-84",
+        "variant": "F",
+        "aliases": [
+          "F-84",
+          "F84",
+          "RF-84F",
+          "RF84F",
+          "Thunderflash",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Model 'F-84' + variant 'RF-84F' produced full designation 'F-84RF-84F'; split as model RF-84, variant F (the catalogue's convention for mission-prefixed types); RF-84F kept as an alias."
+    },
+    {
+      "id": 17200,
+      "museum_id": 2107,
+      "expect": [
+        "F-84",
+        "EB+231"
+      ],
+      "set": {
+        "model": "RF-84",
+        "variant": "F",
+        "aliases": [
+          "F-84",
+          "F84",
+          "RF-84F",
+          "RF84F",
+          "Thunderflash",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Model 'F-84' + variant 'RF-84F' produced full designation 'F-84RF-84F'; split as model RF-84, variant F (the catalogue's convention for mission-prefixed types); RF-84F kept as an alias."
+    },
+    {
+      "id": 29409,
+      "museum_id": 4446,
+      "expect": [
+        "P-3",
+        "150526"
+      ],
+      "set": {
+        "model": "UP-3",
+        "variant": "A",
+        "aliases": [
+          "P3",
+          "UP-3A",
+          "Orion",
+          "BuNo 150526",
+          "UP3A",
+          "Arcturus",
+          "Aurora",
+          "Electra"
+        ]
+      },
+      "why": "Model 'P-3' + variant 'UP-3A' produced full designation 'P-3UP-3A'; split as model UP-3, variant A (the catalogue's convention for mission-prefixed types); UP-3A kept as an alias."
+    },
+    {
+      "id": 20056,
+      "museum_id": 2598,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-4",
+          "F4",
+          "Phantom II",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom",
+          "PhantomII"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Muş example'."
+    },
+    {
+      "id": 13267,
+      "museum_id": 1290,
+      "expect": [
+        "DHC-1",
+        "CX-AVA"
+      ],
+      "set": {
+        "aliases": [
+          "DHC1",
+          "Chipmunk"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 11174,
+      "museum_id": 859,
+      "expect": [
+        "T-6",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "T6",
+          "Texan",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Wirraway"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second example'."
+    },
+    {
+      "id": 11189,
+      "museum_id": 861,
+      "expect": [
+        "H-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH-1H",
+          "Huey",
+          "H1H",
+          "UH1H",
+          "H1",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second example'."
+    },
+    {
+      "id": 11190,
+      "museum_id": 861,
+      "expect": [
+        "H-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH-1H",
+          "Huey",
+          "H1H",
+          "UH1H",
+          "H1",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'third example'."
+    },
+    {
+      "id": 11921,
+      "museum_id": 1355,
+      "expect": [
+        "P-15",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P15",
+          "Termit",
+          "P-15M",
+          "Rubezh",
+          "Styx"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 19989,
+      "museum_id": 2596,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "C-47",
+          "C47",
+          "Skytrain",
+          "Dakota",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 19990,
+      "museum_id": 2596,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "C-47",
+          "C47",
+          "Skytrain",
+          "Dakota",
+          "Dak",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 19979,
+      "museum_id": 2599,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-84",
+          "F84",
+          "Thunderjet",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Narlıdere example'."
+    },
+    {
+      "id": 19980,
+      "museum_id": 2599,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "UH-1",
+          "UH1",
+          "Iroquois",
+          "Huey",
+          "Cobra",
+          "Huey Cobra",
+          "HueyCobra",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Narlıdere example'."
+    },
+    {
+      "id": 20058,
+      "museum_id": 2600,
+      "expect": [
+        "152",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Cessna 152",
+          "C152",
+          "Ce.152",
+          "Commuter"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Nevşehir example'."
+    },
+    {
+      "id": 25880,
+      "museum_id": 3460,
+      "expect": [
+        "H-34",
+        "147191"
+      ],
+      "set": {
+        "model": "UH-34",
+        "variant": "D",
+        "aliases": [
+          "H34",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "UH-34D"
+        ]
+      },
+      "why": "Model 'H-34' + variant 'UH-34D' produced full designation 'H-34UH-34D'; split as model UH-34, variant D (the catalogue's convention for mission-prefixed types); UH-34D kept as an alias."
+    },
+    {
+      "id": 25884,
+      "museum_id": 3460,
+      "expect": [
+        "V-22",
+        "165437"
+      ],
+      "set": {
+        "model": "MV-22",
+        "variant": "B",
+        "aliases": [
+          "V22",
+          "Osprey",
+          "MV-22B"
+        ]
+      },
+      "why": "Model 'V-22' + variant 'MV-22B' produced full designation 'V-22MV-22B'; split as model MV-22, variant B (the catalogue's convention for mission-prefixed types); MV-22B kept as an alias."
+    },
+    {
+      "id": 11940,
+      "museum_id": 1402,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mi8",
+          "Hip",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 11941,
+      "museum_id": 1402,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mi8",
+          "Hip",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    },
+    {
+      "id": 12218,
+      "museum_id": 1317,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mi8",
+          "Mi8T",
+          "Hip",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 24144,
+      "museum_id": 3180,
+      "expect": [
+        "F-102",
+        "56-2346"
+      ],
+      "set": {
+        "model": "TF-102",
+        "variant": "A",
+        "aliases": [
+          "Delta Dagger",
+          "Deuce",
+          "F-102",
+          "F102",
+          "DeltaDagger",
+          "TF-102A"
+        ]
+      },
+      "why": "Model 'F-102' + variant 'TF-102A' produced full designation 'F-102TF-102A'; split as model TF-102, variant A (the catalogue's convention for mission-prefixed types); TF-102A kept as an alias."
+    },
+    {
+      "id": 12257,
+      "museum_id": 1372,
+      "expect": [
+        "P-15",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P15",
+          "SS-N-2",
+          "Styx",
+          "P-15M",
+          "Rubezh",
+          "Termit"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two examples'."
+    },
+    {
+      "id": 12258,
+      "museum_id": 1372,
+      "expect": [
+        "P-15",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "P15",
+          "SS-N-2",
+          "Styx",
+          "P-15M",
+          "Rubezh",
+          "Termit"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 18130,
+      "museum_id": 2233,
+      "expect": [
+        "F-104",
+        "24+73"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 19945,
+      "museum_id": 2613,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F-4",
+          "F4",
+          "Phantom II",
+          "Kurnass",
+          "Kurnass 2000",
+          "Phantom",
+          "PhantomII"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Riva example'."
+    },
+    {
+      "id": 15806,
+      "museum_id": 33,
+      "expect": [
+        "C-130",
+        "64-0553"
+      ],
+      "set": {
+        "model": "WC-130",
+        "variant": "E",
+        "aliases": [
+          "WC130E",
+          "WC-130E",
+          "C-130E",
+          "C130E",
+          "C130",
+          "Combat King",
+          "Combat Shadow",
+          "Combat Talon",
+          "Combat Talon II",
+          "CombatKing",
+          "CombatShadow",
+          "CombatTalon",
+          "Herc",
+          "Hercules",
+          "Hercules C.3",
+          "Spectre",
+          "Spooky",
+          "Spooky II",
+          "SpookyII",
+          "Super Hercules",
+          "SuperHercules"
+        ]
+      },
+      "why": "Model 'C-130' + variant 'WC-130E' produced full designation 'C-130WC-130E'; split as model WC-130, variant E (the catalogue's convention for mission-prefixed types); WC-130E kept as an alias."
+    },
+    {
+      "id": 12265,
+      "museum_id": 1349,
+      "expect": [
+        "Tu-16",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Tu16",
+          "Badger",
+          "H-6",
+          "Xian H-6"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 14103,
+      "museum_id": 1782,
+      "expect": [
+        "S-61",
+        "120"
+      ],
+      "set": {
+        "model": "AS-61",
+        "variant": "A-4",
+        "aliases": [
+          "SH-3D",
+          "AS-61",
+          "AS61",
+          "Sea King",
+          "S61",
+          "SH3D",
+          "Jolly Green Giant",
+          "Pelican",
+          "S-61R",
+          "SeaKing",
+          "AS-61A-4"
+        ]
+      },
+      "why": "Model 'S-61' + variant 'AS-61A-4' produced full designation 'S-61AS-61A-4'; split as model AS-61, variant A-4 (the catalogue's convention for mission-prefixed types); AS-61A-4 kept as an alias."
+    },
+    {
+      "id": 14104,
+      "museum_id": 1782,
+      "expect": [
+        "S-61",
+        "121"
+      ],
+      "set": {
+        "model": "AS-61",
+        "variant": "A-4",
+        "aliases": [
+          "SH-3D",
+          "AS-61",
+          "AS61",
+          "Sea King",
+          "S61",
+          "SH3D",
+          "Jolly Green Giant",
+          "Pelican",
+          "S-61R",
+          "SeaKing",
+          "AS-61A-4"
+        ]
+      },
+      "why": "Model 'S-61' + variant 'AS-61A-4' produced full designation 'S-61AS-61A-4'; split as model AS-61, variant A-4 (the catalogue's convention for mission-prefixed types); AS-61A-4 kept as an alias."
+    },
+    {
+      "id": 14093,
+      "museum_id": 1782,
+      "expect": [
+        "T-6",
+        "206"
+      ],
+      "set": {
+        "model": "AT-6",
+        "variant": null,
+        "aliases": [
+          "AT-6D",
+          "AT6",
+          "AT-6B",
+          "T6",
+          "AT6D",
+          "AT6B",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Texan",
+          "Wirraway",
+          "AT-6"
+        ]
+      },
+      "why": "Model 'T-6' + variant 'AT-6' produced full designation 'T-6AT-6'; split as model AT-6, variant - (the catalogue's convention for mission-prefixed types); AT-6 kept as an alias."
+    },
+    {
+      "id": 14092,
+      "museum_id": 1782,
+      "expect": [
+        "T-6",
+        "210"
+      ],
+      "set": {
+        "model": "AT-6",
+        "variant": "B",
+        "aliases": [
+          "AT-6B",
+          "AT6B",
+          "L-210",
+          "41-17262",
+          "84-7640",
+          "N62702",
+          "T6",
+          "L210",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Texan",
+          "Wirraway"
+        ]
+      },
+      "why": "Model 'T-6' + variant 'AT-6B' produced full designation 'T-6AT-6B'; split as model AT-6, variant B (the catalogue's convention for mission-prefixed types); AT-6B kept as an alias."
+    },
+    {
+      "id": 17689,
+      "museum_id": 2203,
+      "expect": [
+        "F-104",
+        "28+13"
+      ],
+      "set": {
+        "model": "TF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "TF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "TF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'TF-104G' produced full designation 'F-104TF-104G'; split as model TF-104, variant G (the catalogue's convention for mission-prefixed types); TF-104G kept as an alias."
+    },
+    {
+      "id": 17688,
+      "museum_id": 2203,
+      "expect": [
+        "P-2",
+        "144685"
+      ],
+      "set": {
+        "model": "SP-2",
+        "variant": "H",
+        "aliases": [
+          "P2V",
+          "SP-2H",
+          "Neptune",
+          "P2",
+          "P2SP2HNeptune",
+          "SP2H"
+        ]
+      },
+      "why": "Model 'P-2' + variant 'SP-2H' produced full designation 'P-2SP-2H'; split as model SP-2, variant H (the catalogue's convention for mission-prefixed types); SP-2H kept as an alias."
+    },
+    {
+      "id": 27143,
+      "museum_id": 3794,
+      "expect": [
+        "F-84",
+        "51-9444"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'c/n unknown'."
+    },
+    {
+      "id": 25923,
+      "museum_id": 3483,
+      "expect": [
+        "B-66",
+        "54-0465"
+      ],
+      "set": {
+        "model": "RB-66",
+        "variant": "C",
+        "aliases": [
+          "EB-66C",
+          "B66",
+          "EB66C",
+          "Destroyer",
+          "RB-66C"
+        ]
+      },
+      "why": "Model 'B-66' + variant 'RB-66C' produced full designation 'B-66RB-66C'; split as model RB-66, variant C (the catalogue's convention for mission-prefixed types); RB-66C kept as an alias."
+    },
+    {
+      "id": 39138,
+      "museum_id": 657,
+      "expect": [
+        "D-21",
+        "69-0539"
+      ],
+      "set": {
+        "variant": "B",
+        "aliases": [
+          "D-21",
+          "D21",
+          "Tagboard",
+          "Senior Bowl",
+          "SeniorBowl",
+          "D21B",
+          "GTD-21B"
+        ]
+      },
+      "why": "Variant 'GTD-21B' carried the ground-instructional designation; variant 'B', GTD-21B kept as an alias."
+    },
+    {
+      "id": 10118,
+      "museum_id": 695,
+      "expect": [
+        "Impala",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Impala Mk I",
+          "Impala MkI",
+          "ImpalaMkI",
+          "MB-326M",
+          "MB326M",
+          "Impala"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'serial unknown'."
+    },
+    {
+      "id": 10117,
+      "museum_id": 695,
+      "expect": [
+        "Mirage III",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mirage III",
+          "MirageIII",
+          "Mirage 3",
+          "Mirage",
+          "Shahak"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'serial unknown'."
+    },
+    {
+      "id": 17993,
+      "museum_id": 2228,
+      "expect": [
+        "F-104",
+        "24+17"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "23+34",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 17994,
+      "museum_id": 2252,
+      "expect": [
+        "F-104",
+        "25+03"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "25+33",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 17995,
+      "museum_id": 2249,
+      "expect": [
+        "F-104",
+        "21+00"
+      ],
+      "set": {
+        "model": "RF-104",
+        "variant": "G",
+        "aliases": [
+          "F104",
+          "RF104G",
+          "Starfighter",
+          "Eiko",
+          "Star Fighter",
+          "RF-104G"
+        ]
+      },
+      "why": "Model 'F-104' + variant 'RF-104G' produced full designation 'F-104RF-104G'; split as model RF-104, variant G (the catalogue's convention for mission-prefixed types); RF-104G kept as an alias."
+    },
+    {
+      "id": 26116,
+      "museum_id": 3515,
+      "expect": [
+        "T-35",
+        "N68773"
+      ],
+      "set": {
+        "model": "YT-35",
+        "variant": null,
+        "aliases": [
+          "50-0740",
+          "T35",
+          "Buckaroo",
+          "YT-35"
+        ]
+      },
+      "why": "Model 'T-35' + variant 'YT-35' produced full designation 'T-35YT-35'; split as model YT-35, variant - (the catalogue's convention for mission-prefixed types); YT-35 kept as an alias."
+    },
+    {
+      "id": 17904,
+      "museum_id": 2109,
+      "expect": [
+        "F-84",
+        "EB+302"
+      ],
+      "set": {
+        "model": "RF-84",
+        "variant": "F",
+        "aliases": [
+          "F-84",
+          "F84",
+          "RF-84F",
+          "RF84F",
+          "Thunderflash",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderjet",
+          "Thunderstreak"
+        ]
+      },
+      "why": "Model 'F-84' + variant 'RF-84F' produced full designation 'F-84RF-84F'; split as model RF-84, variant F (the catalogue's convention for mission-prefixed types); RF-84F kept as an alias."
+    },
+    {
+      "id": 26065,
+      "museum_id": 3513,
+      "expect": [
+        "H-34",
+        "140136"
+      ],
+      "set": {
+        "model": "UH-34",
+        "variant": "G",
+        "aliases": [
+          "BuNo 140136",
+          "H34",
+          "Choctaw",
+          "Seabat",
+          "Seahorse",
+          "Wessex",
+          "UH-34G"
+        ]
+      },
+      "why": "Model 'H-34' + variant 'UH-34G' produced full designation 'H-34UH-34G'; split as model UH-34, variant G (the catalogue's convention for mission-prefixed types); UH-34G kept as an alias."
+    },
+    {
+      "id": 12512,
+      "museum_id": 1367,
+      "expect": [
+        "Mi-2",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Mi2",
+          "Hoplite",
+          "PZL Mi-2"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two examples'."
+    },
+    {
+      "id": 20059,
+      "museum_id": 2631,
+      "expect": [
+        "152",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Cessna 152",
+          "C152",
+          "Ce.152",
+          "Commuter"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'Tuzköy example'."
+    },
+    {
+      "id": 12607,
+      "museum_id": 1415,
+      "expect": [
+        "MiG-3",
+        "5"
+      ],
+      "set": {
+        "aliases": [
+          "MiG3"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of three'."
+    },
+    {
+      "id": 12632,
+      "museum_id": 1415,
+      "expect": [
+        "MiG-3",
+        "31"
+      ],
+      "set": {
+        "aliases": [
+          "MiG3"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of three'."
+    },
+    {
+      "id": 12633,
+      "museum_id": 1415,
+      "expect": [
+        "MiG-3",
+        "8"
+      ],
+      "set": {
+        "aliases": [
+          "MiG3"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'third of three'."
+    },
+    {
+      "id": 12010,
+      "museum_id": 1424,
+      "expect": [
+        "Ka-26",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Ka26",
+          "Hoodlum",
+          "Hoodlum-A"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'first of two'."
+    },
+    {
+      "id": 12011,
+      "museum_id": 1424,
+      "expect": [
+        "Ka-26",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Ka26",
+          "Hoodlum",
+          "Hoodlum-A"
+        ]
+      },
+      "why": "Removed seeding-note aliases: 'second of two'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

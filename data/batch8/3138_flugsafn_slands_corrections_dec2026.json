@@ -1,0 +1,34 @@
+{
+  "museum_id": 3138,
+  "aircraft_patches": [
+    {
+      "id": 23733,
+      "expect": [
+        "SA-365",
+        "TF-SIF"
+      ],
+      "set": {
+        "variant": "N",
+        "construction_number": "6136"
+      },
+      "why": "SA.365N, c/n 6136, per the museum's own page."
+    },
+    {
+      "id": 23748,
+      "expect": [
+        "L 25",
+        "TF-SUX"
+      ],
+      "set": {
+        "variant": "eVIIR",
+        "model_name": null,
+        "construction_number": "847",
+        "year_built": 1934
+      },
+      "why": "L 25 eVIIR, c/n 847, built 1934, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

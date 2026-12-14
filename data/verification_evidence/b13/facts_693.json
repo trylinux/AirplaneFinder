@@ -1,0 +1,222 @@
+{
+ "10102": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-SAN",
+  "variant_site": "Boeing 747 (Jumbo), 'Lebombo' (1971)",
+  "status": "on_display",
+  "f": "SAA's first 747, named Lebombo, which the society regards as its most significant acquisition. On 24 June 1995 it made a low pass over Ellis Park during the Rugby World Cup final carrying a good-luck message for the Springboks.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "10103": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-SPC",
+  "variant_site": "Boeing 747SP-44, 'Maluti' (1976)",
+  "status": "on_display",
+  "f": "Maluti carried a South African presidential flight in October 1980 and in December 1982 opened SAA service to Houston as the airline's first aircraft there.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "10104": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-SMD",
+  "variant_site": "Boeing 737, 'Pukeko' (1986)",
+  "status": "on_display",
+  "f": "Pukeko flew for several airlines, Air New Zealand and Air Namibia among them, before coming to the museum, and was the first 737 ever to land at Rand Airport.",
+  "issues": [
+   "serial per museum image filename only (SAA_Museum_B737_ZS-SMD); site gives no -219 sub-variant"
+  ],
+  "confidence": "high"
+ },
+ "10107": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-PAJ",
+  "variant_site": "Douglas C-54D-15-DC, 'Helios' (1945)",
+  "status": "on_display",
+  "f": "Helios began as a USAAF C-54D, later flew with the Royal Danish Air Force, and finally belonged to the Phoebus Apollo Aviation fleet.",
+  "issues": [
+   "serial per museum image filename only (ZS-PAJ)"
+  ],
+  "confidence": "high"
+ },
+ "10109": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-DVJ",
+  "variant_site": "Lockheed L1649A Starliner (1958)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial per museum image filename only (ZS-DVJ); site text is type-generic"
+  ],
+  "confidence": "high"
+ },
+ "10112": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-BCC",
+  "variant_site": "de Havilland Dove, 'Katberg' (1947)",
+  "status": "on_display",
+  "f": "ZS-BCC opened its SAA career on 8 March 1948 on a multi-stop route from Palmietfontein to Windhoek, and its final SAA flight was from Lourenco Marques back to Palmietfontein on 30 October 1951.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38264": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-SAI",
+  "variant_site": "Boeing 707, 'East London' (1969)",
+  "status": "on_display",
+  "f": "Named East London and flown there for its naming ceremony on 28 January 1970; its first SAA revenue service, SA220 on 21 January 1970, ran Johannesburg-Luanda-Madrid-Paris-London. It later served the SAAF as 1421 with 60 Squadron.",
+  "issues": [
+   "name 'East London' missing from DB",
+   "serial per museum image filename (ZS-SAI / SAAF 1421)",
+   "DB says forward fuselage section only; museum page does not mention this - unverified",
+   "DB variant -344C not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "38265": {
+  "url": null,
+  "serial": "ZS-BXF",
+  "variant_site": "Douglas DC-3 (same airframe as 'Klapperkop')",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "possible duplicate: same registration ZS-BXF as DB 38376 (C-47A Klapperkop), which carries the museum match",
+   "not listed by museum as a separate aircraft"
+  ],
+  "confidence": "high"
+ },
+ "38266": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-AUB",
+  "variant_site": "Douglas DC-4 1009, 'Outeniqua' (1946)",
+  "status": "on_display",
+  "f": "Outeniqua, fitted with eight fuel tanks, was SAA's engine-ferry aircraft, carrying spare engines and change crews to aircraft stranded by engine failures, usually DC-7Bs on the Australia route. Swissair wet-leased it in May 1997 to mark 50 years of its North Atlantic service.",
+  "issues": [
+   "DB variant blank; museum gives DC-4 1009"
+  ],
+  "confidence": "high"
+ },
+ "38267": {
+  "url": null,
+  "serial": "ZS-AFA",
+  "variant_site": "Junkers Ju 52/3m (same airframe as 'Jan van Riebeeck')",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: identity - ZS-AFA/c/n 164 is the CASA 352L (Ju 52/3m) 'Jan van Riebeeck', not a Vickers Viking",
+   "possible duplicate of DB 38379",
+   "not listed by museum as a separate aircraft"
+  ],
+  "confidence": "high"
+ },
+ "38268": {
+  "url": null,
+  "serial": "ZS-ASN",
+  "variant_site": "Lockheed Lodestar (same airframe as 'Andries Pretorius')",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: identity - ZS-ASN is the museum's Lockheed 18 Lodestar 'Andries Pretorius'; 'Piper L-18 Super Cub' looks like a misparse of Lockheed L-18",
+   "possible duplicate of DB 38378",
+   "not listed by museum as a separate aircraft"
+  ],
+  "confidence": "high"
+ },
+ "38269": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site's 'Our Aircraft' list of 14 has no Piper Aztec/Apache)",
+   "possible duplicate of DB 38381 (Piper PA-23)",
+   "ZS-CWL unverified"
+  ],
+  "confidence": "medium"
+ },
+ "38374": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-BMH",
+  "variant_site": "Douglas DC-4 1009, 'Lebombo' (1947)",
+  "status": "on_display",
+  "f": "In July 1994 this DC-4 flew more than 15,000 km to the EAA Oshkosh fly-in, with John Travolta among those aboard, setting a record for the longest one-way propliner trip with the same passenger group, and won best classic transport aircraft at the show.",
+  "issues": [
+   "serial per museum image filename (ZS-BMH)"
+  ],
+  "confidence": "high"
+ },
+ "38376": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-BXF",
+  "variant_site": "Douglas DC-3, 'Klapperkop' (1943)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial per museum image filename (ZS-BXF); site calls it DC-3, DB C-47A (consistent)",
+   "site text is type-generic",
+   "possible duplicate: DB 38265 has the same registration"
+  ],
+  "confidence": "high"
+ },
+ "38377": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-DKH",
+  "variant_site": "Vickers Viking VC.1A (1946)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial per museum image filename (ZS-DKH)",
+   "site text is type-generic"
+  ],
+  "confidence": "high"
+ },
+ "38378": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-ASN",
+  "variant_site": "Lockheed Lodestar, 'Andries Pretorius' (1940)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial per museum image filename (ZS-ASN-Lodestar)",
+   "site text is type-generic",
+   "possible duplicate: DB 38268 (misidentified as Piper L-18) has the same registration"
+  ],
+  "confidence": "high"
+ },
+ "38379": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": "ZS-AFA",
+  "variant_site": "Junkers Ju 52/3m, 'Jan van Riebeeck' (1954)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "museum lists it among aircraft 'on display at the museum' without location; DB in_storage at OR Tambo (secondary May 2024 survey) - status unresolved, kept DB",
+   "serial per museum image filename (ZS-AFA)",
+   "site text is type-generic",
+   "possible duplicate: DB 38267 (Vickers Viking C-352L) has the same registration"
+  ],
+  "confidence": "medium"
+ },
+ "38380": {
+  "url": "https://saamuseum.co.za/our-aircraft/",
+  "serial": null,
+  "variant_site": "Pietenpol Air Camper (1970)",
+  "status": "on_display",
+  "f": "A homebuilt Air Camper restored as a non-flying representation of Bernie Pietenpol's original all-wood design, complete with spoked wheels and a dummy Ford car engine.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "38381": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (complete 'Our Aircraft' list of 14 has no Piper PA-23)",
+   "possible duplicate of DB 38269"
+  ],
+  "confidence": "medium"
+ }
+}

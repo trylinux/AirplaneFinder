@@ -1,0 +1,15 @@
+{
+ "3216": {
+  "url": "https://tankland.com/v2/2025/01/13/uh-1m-1323-bell-helicopter-gun-shi-huey/",
+  "serial": null,
+  "variant_site": "Bell UH-1M gunship (Huey)",
+  "status": "on_display",
+  "f": "A 1965-built UH-1M gunship that went down in Vietnam in April 1969, was rebuilt by Bell at Amarillo, Texas, and then served with the California National Guard from April 1971. It came to the museum in 1993 and is shown armed with paired seven-tube 2.75-inch rocket pods, a 7.62 mm machine gun and a nose-mounted 40 mm grenade launcher.",
+  "issues": [
+   "mismatch vs DB: variant (museum identifies it as UH-1M; DB variant is empty)",
+   "museum title reads 'UH/1M 1323' - '1323' is likely a partial serial/identifier; full serial not published and not settled by one secondary search; serial left null",
+   "status from museum vehicle page and English tour book (exhibit #68, no 'not on exhibit' flag); both first-party (tankland.com)"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "museum_id": 2772,
+  "aircraft_patches": [
+    {
+      "id": 21519,
+      "expect": [
+        "D18S",
+        "CF-MPH"
+      ],
+      "set": {
+        "variant": null
+      },
+      "why": "The Heritage Centre calls its aircraft a vintage RCMP Beechcraft D18S, a civil type; 'Expeditor Mk 3N' is the RCAF military name."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://rcmpheritagecentre.com/"
+    },
+    "set": {
+      "website": "https://rcmphc.com/"
+    },
+    "why": "rcmpheritagecentre.com now redirects to rcmphc.com, the Heritage Centre's own site."
+  }
+}

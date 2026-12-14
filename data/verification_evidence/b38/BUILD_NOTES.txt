@@ -1,0 +1,46 @@
+2196 Transall Rotenburg: C-160D 50+66 18049 matched high.
+2316 Historial de la Grande Guerre Thiepval: Nieuport 17 replica 19262 matched medium (Guynemer replica in aces room).
+2195 Transall Damme: C-160D 50+37 18048 matched high. ALLOW 2195 transall-damme.de.
+2206 Starfighter-Denkmal Stuttgart: F-104G 23+24 17999 matched medium (owner site 2013; repaint 22+23 secondary).
+2270 Hangar Y Meudon: La France airship replica 18915 matched high (show runs to 30.12.27).
+2224 Flugpioniermuseum Weisskopf Leutershausen: No.21 replica 16989 matched medium. Decision variant 21B. DBI replica (own description 'Flying replica'). Builder FFGW not museum association - flag. ALLOW 2224 pionierederluefte.de.
+DBI_ADD: di(16989,{"is_replica":True},"Own description: a flying replica of Weisskopf No. 21.")
+2254 Ramstein F-4 display: 17752 68-0554 matched medium (stored copies). Flag: base pages say RF-4C not F-4E; Kurnass aliases wrong (alias-table).
+2205 Motorworld Stuttgart: F-104G 22+58 17683 unverified (site silent). Flag possible dup with Benningen 22+58.
+2204 Stetten a.k.M. (Heuberg) collection: F-104G 17655 matched medium (ZMSBw page; false code 21+76 photo; building closed for remodel, jet outdoors). Flag website generic bundeswehr.de; ZMSBw page exists. ALLOW 2204 bundeswehr.de.
+2256 TG LTG 61 Penzing: Noratlas GA+125 18039 matched high.
+2192 Movie Park Germany: F-104G 27+28 17684 unverified (park site silent; IFS survey-only seed).
+2337 Musee Roger Sommer Douzy: Sommer 1910 reconstruction 18723 matched high (museum open to groups by appointment only).
+2280 Ecole navale: Super Etendard M 18726 unverified (school site silent; old SEM page 404).
+2235 UniBw Munich: F-104G 20+59 18050 unverified (site silent; in_storage kept).
+2323 Overlord Museum: Auster 19220 unverified (site silent). Flag J/1N variant vs NJ169 military serial / Auster 5 aliases.
+2331 Musee de l'Officier Coetquidan: Noratlas 19232 unverified (sites silent).
+2197 Flugplatz Uetersen-Heist: Sabre 16990 unverified (airfield operator site has no aircraft list).
+2363 Caravelle Guyane: 18605 matched high (F-BOHA, msn 242, Caravelle III). Site says owner Aeroclub Vauclusien; DB desc says association preserves it — nuance only.
+2338 Betheny: Broussard 18483 matched medium (town page confirms courtyard Broussard; serial 305 secondary stored copy only).
+2174 Marinemuseum: F-104G 16687 matched medium (museum confirms Starfighter, serial secondary). Flag: alias 26+81 secondary only.
+2358 Noratlas de Provence: 19186 matched high. Patch tail F-AZVM (first-party). Airworthy, on_display kept.
+2318 Utah Beach: B-26G 19263 matched medium (museum confirms B26 in hangar; serial secondary).
+2339 France 40 Vehicules: T-6H 18899 unverified; site never mentions aircraft -> possible bad seed (decision).
+2223 Modlareuth: Alouette 16685 unverified (possible bad seed). MISSING: DOWA 81 escape aircraft, on loan from Deutsches Museum since 2023, on_display.
+2171 Fassberg: C-47A 17530 matched medium (serial unconfirmed).
+2423 Atlit: C-46 19528 unverified (TLS fail + robots unreachable) -> retry list.
+2365 Natura Lodge: 19183 matched medium; site says Cessna 170 '1960s' vs DB 172 -> flag only. Desc fixes (Petit Prince in tower, one bed).
+2333 Historial Vendee: Gazelle 18917 unverified, possible bad seed; aliases Gazelle AH.1 / SA 342 wrong for SA 341F -> flag.
+2374 Cyprus Motor Museum: Baby Lakes 19280 unverified, possible bad seed.
+2357 Avignon Mirage gate guard: 19023 matched medium (photo-read). Missing Caravelle = same airframe as MID 2363 F-BOHA -> NOMISS 2357; flag duplicate-museum overlap 2357/2363.
+2359 ECAUT chapel: Noratlas 18621 matched medium (school confirms; c/n 146 secondary stored copy). Variant 2501F-3 flag only.
+2216 Uffenheim: F-104G 17709 matched high (own archive site: c/n 8026, 23+47, Fokker-built, Luftwaffenmuseum loan). Desc JG74/24+70 tail claims unverified -> NODESC check.
+2440 Karmiel: A-4 19534 matched medium. Dedication wrong: izkor monument = Liav Pilgud (not Gil Blau) -> name patch + FORCEDESC. Tail 211 / variant H unverified.
+2492 FBQ Museum: Seneca 19631 unverified (site lists no aircraft).
+2617 Yesilyurt open-air: F-4E 19812 matched medium (municipality page; serial photo-read). Flag: Kurnass aliases on Turkish F-4 (alias-table family).
+2665 ADPoly Al Ain: MB-326 20086 matched low (2023 catalogue hangar list; DB says outdoor mound -> possible second airframe). MISSING (instructional, in_storage): Falcon 20, Do 228, King Air C90, Bell 206 - from 2023 catalogue PDF.
+2550 GUHEM: RF-4E 19808 matched medium (type only via camp page). Missing A320 is a full-scale mockup -> NOMISS 2550.
+2591 Mersin Deniz Muzesi: AB.212 19811 unverified (site unreachable) -> retry list.
+2334 Camping du Haut Village: H-34 18517 matched medium (campsite SIKO page; '177' unconfirmed; site history Grenoble museum vs DB 2023 ARDHAN). MISSING: Skylander SK-105 mock-up (replica), Grumman 1963 (type unknown), Maison Helico helicopter (type unknown).
+2491 KidZania Doha: 737-505 19630 unverified (aviation page names no aircraft).
+2464 Yifat: Thrush 19529 matched medium (site: yellow crop-sprayer mounted by play yard; type/reg unconfirmed).
+2635 UcakPark Cayirova: A340 TC-JDL 19813 unverified (site reset/robots) -> retry list. Flag: DB 'burned 5 Sep 2026' claim unsourced; alias '057' likely c/n.
+2571 Kayseri Bilim Merkezi: RF-4E 19809 unverified (site unreachable) -> retry list.
+2326 Meaux Grande Guerre: SPAD XIII S5295 19018 unverified; S5295 also listed at Le Bourget (secondary) -> possible loan or cross-museum duplicate -> flag.
+2443 MadaTech: Kfir 19527 matched medium (Science Park pages; serial/variant not given; secondary says C.1 not C1P -> flag).

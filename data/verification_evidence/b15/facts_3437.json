@@ -1,0 +1,160 @@
+{
+ "25748": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Boeing Stearman",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial/registration published by museum; museum gives no variant (DB PT-17 unconfirmed by museum). Likely privately owned/airworthy - ownership/loan status not stated on site"
+  ],
+  "confidence": "medium"
+ },
+ "25749": {
+  "url": "https://www.ncamhof.com/about-us/flitfire.html",
+  "serial": "NC1776 (c/n 6600)",
+  "variant_site": "Piper J-3 Flitfire (J3F-65)",
+  "status": "on_display",
+  "f": "The first of the 49 silver Flitfire Cubs, paid for by Piper itself in April 1941 to raise money for the RAF Benevolent Fund, carrying registration NC1776 and a donated 65 hp Franklin engine. It later served in the wartime Civilian Pilot Training Program, and Orville Wright flew it in 1943.",
+  "issues": [
+   "mismatch vs DB: serial - museum's Flitfire page gives registration NC1776 and serial number 6600; DB tail_number/construction_number blank (DB description doubts NC1776, but the museum itself confirms it)",
+   "mismatch vs DB: variant - museum calls it a J3F-65 (Franklin-powered); DB variant blank"
+  ],
+  "confidence": "high"
+ },
+ "25750": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Pilatus P-3",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no registration; DB N842JM / c/n 480-29 / ex A-842 not confirmable from site. Possibly privately owned (N-registered) - loan status not stated"
+  ],
+  "confidence": "medium"
+ },
+ "25751": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Scottish Aviation Bulldog T.1 (RAF)",
+  "status": "on_display",
+  "f": "A Scottish Aviation Bulldog that served as a trainer with the Royal Air Force.",
+  "issues": [
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25752": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Piper J-3 Cub",
+  "status": "on_display",
+  "f": "This Cub belonged to Charlie Kulp, the 'Flying Farmer', who flew a comedy aerobatic act in it at air shows across the country and every Sunday for more than 30 years at the Flying Circus Air Show in Virginia.",
+  "issues": [
+   "no serial/registration published by museum",
+   "museum says it 'belonged to' Charlie Kulp - may be a loan from his estate/family; ownership not stated"
+  ],
+  "confidence": "medium"
+ },
+ "25753": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Scottish Aviation Bulldog SK 61 (Swedish AF)",
+  "status": "on_display",
+  "f": "A Scottish-built Bulldog that served the Swedish Air Force as an SK 61 trainer.",
+  "issues": [
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25754": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "ERCO Ercoupe",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial/registration published by museum; museum gives no model number (DB 415 unconfirmed)"
+  ],
+  "confidence": "medium"
+ },
+ "25755": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Aeronca L-16",
+  "status": "on_display",
+  "f": "A former US military Aeronca L-16 liaison aircraft.",
+  "issues": [
+   "museum publishes no registration; DB N2709A / 7BCM-161 and L-16A variant not confirmable from site"
+  ],
+  "confidence": "medium"
+ },
+ "25756": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Mooney M-10",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum publishes no registration; DB N9526V / 700016 not confirmable from site"
+  ],
+  "confidence": "medium"
+ },
+ "25757": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "North American P-51 3/4-scale replica (George Preddy markings)",
+  "status": "on_display",
+  "f": "One of two three-quarter-scale P-51 replicas finished to represent aircraft flown by ace George Preddy.",
+  "issues": [
+   "replica correctly noted in DB description; consider flagging replica in structured fields",
+   "museum displays TWO 3/4-scale P-51 Preddy replicas; DB has only one record - second added to missing list",
+   "DB variant 'D' not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25758": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Stolp Starduster",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial/registration published by museum; museum gives no variant (Starduster vs Starduster Too)"
+  ],
+  "confidence": "medium"
+ },
+ "25759": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Aerosport Quail",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial/registration published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25760": {
+  "url": "https://www.ncamhof.com/about-us/aircraft.html",
+  "serial": null,
+  "variant_site": "Kitfox",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no serial/registration published by museum; museum gives no Kitfox model"
+  ],
+  "confidence": "medium"
+ },
+ "25761": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - aircraft page names no Cox Hawk; it may fall under the site's catch-all 'various other Light Sport and homebuilt aircraft'. DB identity (N7VC, c/n A001) rests on registry data only"
+  ],
+  "confidence": "low"
+ }
+}

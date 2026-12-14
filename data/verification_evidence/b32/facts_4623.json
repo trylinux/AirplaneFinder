@@ -1,0 +1,29 @@
+{
+ "29900": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of an Iryda found on first-party site muzeum.kolobrzeg.pl (Muzeum Oręża Polskiego, parent museum)",
+   "branch page states the Rogowo museum is under renovation ('MUZEUM W REMONCIE') - on_display status uncertain"
+  ],
+  "confidence": "low"
+ },
+ "29901": {
+  "url": "http://www.muzeum.kolobrzeg.pl/pl/wiadomosci/aktualnosci/legendarny-latajacy-olowek-juz-w-muzeum-oreza-polskiego/",
+  "serial": "94MŁ-09",
+  "variant_site": "MiG-21 PFM",
+  "status": "on_display",
+  "f": "This MiG-21PFM arrived at the new Rogowo branch on 4 December on long-term deposit from the Air Force Museum in Dęblin, trucked in by the military. It began service in the 1960s with the 40th and later the 2nd Fighter Aviation Regiment, and came together with an APA battery-start unit on a Ural-375D truck.",
+  "issues": [
+   "first-party: news article on muzeum.kolobrzeg.pl (Muzeum Oręża Polskiego, parent museum); article year not shown on page",
+   "serial given as 94MŁ-09, consistent with DB tail 09; DB construction_number empty - could be filled",
+   "loan from Dęblin confirmed, matches DB description",
+   "status not confirmed: branch page says museum under renovation ('MUZEUM W REMONCIE'); kept DB on_display"
+  ],
+  "confidence": "medium"
+ }
+}

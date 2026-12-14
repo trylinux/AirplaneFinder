@@ -1,0 +1,114 @@
+{
+  "museum_id": 1872,
+  "aircraft_patches": [
+    {
+      "id": 15345,
+      "expect": [
+        "Phantom",
+        "XT903"
+      ],
+      "set": {
+        "completeness": "cockpit",
+        "construction_number": "2592"
+      },
+      "why": "Cockpit section, c/n 2592, per the museum."
+    },
+    {
+      "id": 15346,
+      "expect": [
+        "Anson",
+        "TX226"
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "A frame under restoration (own description and the museum)."
+    },
+    {
+      "id": 15349,
+      "expect": [
+        "B.E.2",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "variant": "a",
+        "tail_number": "471",
+        "aliases": [
+          "BE2c",
+          "BE.2c",
+          "B.E.2c",
+          "B.E.2a",
+          "BE2a"
+        ]
+      },
+      "why": "Full-size B.E.2a replica marked 471, per the museum."
+    },
+    {
+      "id": 15350,
+      "expect": [
+        "Camel",
+        null
+      ],
+      "set": {
+        "is_replica": true,
+        "aliases": [
+          "Camel F1",
+          "F.1 Camel",
+          "B5577",
+          "Camel",
+          "B7320"
+        ]
+      },
+      "why": "Replica now representing B7320 (Capt John Todd, 70 Sqn), per the museum."
+    },
+    {
+      "id": 15351,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's 'Red Lichtie' Spitfire is a replica."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15345,
+      "expect": [
+        "Phantom",
+        "XT903"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The museum's restoration/STEM project."
+    },
+    {
+      "aircraft_id": 15346,
+      "expect": [
+        "Anson",
+        "TX226"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration in the restoration building, per the museum."
+    },
+    {
+      "aircraft_id": 15347,
+      "expect": [
+        "M.2H",
+        "G-ADMW"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Being restored in the Butler Building, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

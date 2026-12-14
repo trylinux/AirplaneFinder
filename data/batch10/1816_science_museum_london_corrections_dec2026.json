@@ -1,0 +1,67 @@
+{
+  "museum_id": 1816,
+  "aircraft_patches": [
+    {
+      "id": 15988,
+      "expect": [
+        "HS.125",
+        "G-ASSM"
+      ],
+      "set": {
+        "construction_number": "25010"
+      },
+      "why": "c/n 25010 per the museum's own page."
+    },
+    {
+      "id": 15981,
+      "expect": [
+        "H.P.39",
+        "G-AACN"
+      ],
+      "set": {
+        "aliases": [
+          "HP39",
+          "H.P.39",
+          "Gugnunc",
+          "K1908"
+        ]
+      },
+      "why": "Museum identifier K1908 per the museum's own page."
+    },
+    {
+      "id": 15969,
+      "expect": [
+        "10",
+        "G-LIOA"
+      ],
+      "set": {
+        "aliases": [
+          "Lockheed 10A",
+          "Model 10",
+          "Electra",
+          "L-10A",
+          "L10A",
+          "Electra 10",
+          "NC14959",
+          "NC243",
+          "N5171N"
+        ]
+      },
+      "why": "Former registrations per the museum's own page."
+    },
+    {
+      "id": 15991,
+      "expect": [
+        "Fi 103",
+        null
+      ],
+      "set": {
+        "tail_number": "442795"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

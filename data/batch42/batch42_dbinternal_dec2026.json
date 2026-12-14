@@ -1,0 +1,46 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 26050,
+      "museum_id": 3512,
+      "expect": [
+        "Model 44",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica; the museum calls its racers replicas."
+    },
+    {
+      "id": 26045,
+      "museum_id": 3509,
+      "expect": [
+        "Sport Spitfire",
+        "N459RP"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a scaled homebuilt reproduction of a Spitfire."
+    },
+    {
+      "id": 27294,
+      "museum_id": 3864,
+      "expect": [
+        "F-15",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale F-15A mockup (NMUSAF loan A2-FTA1)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

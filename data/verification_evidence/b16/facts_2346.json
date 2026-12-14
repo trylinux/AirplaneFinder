@@ -1,0 +1,167 @@
+{
+ "18606": {
+  "url": "http://celag.free.fr/museum/mi1/mi1_0.htm",
+  "serial": "403009",
+  "variant_site": "Mil Mi-1",
+  "status": "elsewhere",
+  "f": "Czechoslovak-origin Mi-1 owned by the Musée de l'Air et de l'Espace and placed with CELAG in December 1998 for restoration. It went back to Le Bourget on 2 October 2009, only partly restored.",
+  "issues": [
+   "mismatch vs DB: status (returned to Musée de l'Air et de l'Espace 2009-10-02; DB under_restoration at CELAG)",
+   "mismatch vs DB: serial (site 403009; DB 3009 is truncated)",
+   "possible duplicate: check for a Mi-1 403009 record under Musée de l'Air et de l'Espace"
+  ],
+  "confidence": "high"
+ },
+ "18607": {
+  "url": "http://celag.free.fr/museum/h21/h21_0.htm",
+  "serial": "FR41",
+  "variant_site": "Piasecki H-21C",
+  "status": "elsewhere",
+  "f": "Ex-ALAT H-21C FR41 that served with GH2 at Setif in Algeria from 1957 to 1962, was retired in March 1970 with 2,713 flight hours, and spent years as a range target before reaching CELAG in 1981. CELAG converted it into a video room and then gave it to The Helicopter Museum (UK) in 2016.",
+  "issues": [
+   "mismatch vs DB: status (ceded to The Helicopter Museum, Weston-super-Mare, in 2016)",
+   "possible duplicate: same airframe FR41 as the H-21C record at The Helicopter Museum; CELAG's own page settles the conflict, so this record should be retired or marked elsewhere",
+   "mismatch vs DB: serial blank; museum gives FR41",
+   "code ARB in aliases not found on CELAG site"
+  ],
+  "confidence": "high"
+ },
+ "18608": {
+  "url": "http://celag.free.fr/museum/h19/h19_0.htm",
+  "serial": "55-957",
+  "variant_site": "Sikorsky H-19D (table lists 'H-19D3')",
+  "status": "elsewhere",
+  "f": "US-built H-19 received in France in March 1956, flown by the Armee de l'Air and then the ALAT until retirement in 1971, after which it was a gate guard at Lons-le-Saulnier and Verdun before joining CELAG in 1981. After a stay at BA 128 Metz from 2007 to 2011 it returned, and since 2015 has been kept at Corbas by the EALC association for lack of space.",
+  "issues": [
+   "mismatch vs DB: serial (site 55-957; DB tail 4525 not supported)",
+   "mismatch vs DB: status (held by EALC at Corbas since 2015)",
+   "code RHC in DB looks derived from '3e RHC' (Verdun regiment where it was displayed), not an aircraft code"
+  ],
+  "confidence": "high"
+ },
+ "18609": {
+  "url": "http://celag.free.fr/museum/helicos2.htm#1071",
+  "serial": "1071",
+  "variant_site": "SNCASE SE-3130 Alouette II",
+  "status": "elsewhere",
+  "f": "SE-3130 c/n 1071, coded 57/JL, saw service in Algeria, Chad (N'Djamena) and Djibouti and was CELAG's only mechanically working helicopter, used for engine-run training. It is on loan to a technical lycee while remaining CELAG property.",
+  "issues": [
+   "mismatch vs DB: serial (site c/n 1071; DB tail '57' is part of code 57-JL)",
+   "mismatch vs DB: status (loaned to a technical high school; still CELAG-owned)"
+  ],
+  "confidence": "medium"
+ },
+ "18610": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Alouette II c/n 129 in CELAG's serial table (tabl_sn.htm) or type page",
+   "possible bad seed record from third-party inventory"
+  ],
+  "confidence": "medium"
+ },
+ "18611": {
+  "url": "http://celag.free.fr/museum/se3130/se313_0.htm",
+  "serial": "1488",
+  "variant_site": "SNCASE SE-3130 Alouette II (wheeled Marine Nationale configuration)",
+  "status": "under_restoration",
+  "f": "SE-3130 c/n 1488, previously used by the Indian Navy and the Armee de l'Air and taken on an Antarctic expedition, arrived in 1990. CELAG is rebuilding it in Marine Nationale colours with a home-made wheeled undercarriage copied from photographs.",
+  "issues": [
+   "mismatch vs DB: serial (site 1488; DB 488 appears truncated)",
+   "mismatch vs DB: status (site shows restoration in progress; DB on_display)",
+   "DB says ex-Aeronavale; CELAG says origin Armee de l'Air, painted in Navy colours",
+   "site pages last updated 2016-2019; current location not re-confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "18612": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Alouette II c/n 236 / code DY in CELAG's serial table",
+   "possible bad seed record from third-party inventory"
+  ],
+  "confidence": "medium"
+ },
+ "18613": {
+  "url": "http://celag.free.fr/museum/se3130/se313_24.htm",
+  "serial": "1730",
+  "variant_site": "SNCASE SE-3130 Alouette II",
+  "status": "under_restoration",
+  "f": "Ex-Gendarmerie SE-3130 c/n 1730 that finished its career as a DGA Mistral missile test airframe and arrived badly damaged in 1997. CELAG plans to combine it with c/n 1219 and spare parts into one complete aircraft carrying the 1730 identity.",
+  "issues": [
+   "serial table describes it as a parts reserve; composite with c/n 1219 not noted in DB",
+   "site pages last updated 2016-2019; current location not re-confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "18614": {
+  "url": "http://celag.free.fr/museum/sa319/sa319_0.htm",
+  "serial": "1412 (pre-series 01)",
+  "variant_site": "Sud Aviation SA-316 Alouette III, pre-series",
+  "status": "elsewhere",
+  "f": "SA-316 c/n 1412 in ALAT colours, believed to be pre-series machine 01, delivered to the ALAT trials unit at Satory in March 1961 and used for trials including in Algeria before a November 1962 accident. It reached CELAG in December 2001 and has been kept by EALC in Lyon since August 2007, still CELAG-owned.",
+  "issues": [
+   "mismatch vs DB: status (with EALC, Lyon since 2007-08)",
+   "variant: pre-series status not noted in DB",
+   "code BLO not found on site"
+  ],
+  "confidence": "high"
+ },
+ "18615": {
+  "url": "http://celag.free.fr/museum/sa319/sa319_0.htm",
+  "serial": "1968",
+  "variant_site": "Sud Aviation SA-319B Alouette III",
+  "status": "in_storage",
+  "f": "SA-319B c/n 1968 crashed at Tontouta in the Pacific in April 1989 and came to CELAG with c/n 2112. It has served as a parts donor for other restorations, notably SA-316 2084.",
+  "issues": [
+   "mismatch vs DB: variant (SA-319B; DB generic Alouette III)",
+   "mismatch vs DB: status (parts donor, not under restoration); may no longer exist as an airframe",
+   "site pages last updated 2016-2019; current location not re-confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "18616": {
+  "url": "http://celag.free.fr/museum/sa319/sa319_0.htm",
+  "serial": "2084",
+  "variant_site": "Sud Aviation SA-316 Alouette III",
+  "status": "elsewhere",
+  "f": "SA-316 c/n 2084 crashed at Chambery in April 1984 and came to CELAG in 1990, where work began to finish it in Securite Civile markings with strengthened controls for children to handle. It has been kept by Ailes Anciennes Bordeaux since August 2008 while remaining CELAG property.",
+  "issues": [
+   "mismatch vs DB: status (with Ailes Anciennes Bordeaux since 2008-08-20)",
+   "possible duplicate: check for a matching record at Ailes Anciennes Bordeaux"
+  ],
+  "confidence": "high"
+ },
+ "18617": {
+  "url": "http://celag.free.fr/museum/sa319/sa319_0.htm",
+  "serial": "2112",
+  "variant_site": "Sud Aviation SA-319B Alouette III",
+  "status": "on_display",
+  "f": "SA-319B c/n 2112 was damaged in the Pacific, arrived early 1992 and was restored in 1992-93 using parts from other Alouette IIIs, about 1,200 hours of work. It wears Gendarmerie markings with a fictitious GMS registration honouring CELAG founder Alexandre Gomis.",
+  "issues": [
+   "mismatch vs DB: variant (SA-319B; DB generic Alouette III)",
+   "mismatch vs DB: status (restored, not under restoration)",
+   "site pages last updated 2016-2019; current location not re-confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "18618": {
+  "url": "http://celag.free.fr/museum/so1221/so1221_0.htm",
+  "serial": "FC1",
+  "variant_site": "SNCASO SO-1221PS Djinn (pre-series)",
+  "status": "in_storage",
+  "f": "SO-1221PS FC1, the first of eleven pre-series Djinns delivered to the ALAT, with a cabin and panel different from production aircraft; it served the ALAT trials group from 1956 and was bought by CELAG members in 1997, lacking most major components. It has been stored near Chambery since 2014 for lack of space.",
+  "issues": [
+   "mismatch vs DB: status (stored off-site near Chambery since 2014)",
+   "variant: pre-series SO-1221PS not noted; owned by CELAG members rather than the association"
+  ],
+  "confidence": "high"
+ }
+}

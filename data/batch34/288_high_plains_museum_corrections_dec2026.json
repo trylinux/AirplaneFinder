@@ -1,0 +1,16 @@
+{
+  "museum_id": 288,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://highplainsmuseum.org/"
+    },
+    "set": {
+      "website": "https://goodlandks.gov/city-departments/high-plains-museum/"
+    },
+    "why": "highplainsmuseum.org now redirects to the City of Goodland's own page for the museum."
+  }
+}

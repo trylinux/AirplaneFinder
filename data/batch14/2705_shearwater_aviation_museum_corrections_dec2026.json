@@ -1,0 +1,19 @@
+{
+  "museum_id": 2705,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21423,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Arrived Aug 2025, awaiting restoration, per the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

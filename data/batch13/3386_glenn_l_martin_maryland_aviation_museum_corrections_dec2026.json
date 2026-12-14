@@ -1,0 +1,69 @@
+{
+  "museum_id": 3386,
+  "aircraft_patches": [
+    {
+      "id": 25474,
+      "expect": [
+        "T-34",
+        null
+      ],
+      "set": {
+        "tail_number": "160509"
+      },
+      "why": "BuNo 160509 per the museum's own page."
+    },
+    {
+      "id": 25475,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "set": {
+        "tail_number": "66-15297",
+        "aliases": [
+          "AH-1S",
+          "AH1",
+          "AH1S",
+          "Cobra",
+          "Huey",
+          "Huey Cobra",
+          "HueyCobra",
+          "Iroquois",
+          "King Cobra",
+          "KingCobra",
+          "Sea Cobra",
+          "SeaCobra",
+          "Super Cobra",
+          "SuperCobra",
+          "Twin Huey",
+          "TwinHuey",
+          "AH-1G"
+        ]
+      },
+      "why": "66-15297, built as an AH-1G, per the museum's own page."
+    },
+    {
+      "id": 25460,
+      "expect": [
+        "4-0-4",
+        "N259S"
+      ],
+      "set": {
+        "aliases": [
+          "N259S",
+          "4-0-4",
+          "404",
+          "Martin 404",
+          "Silver Falcon",
+          "SilverFalcon",
+          "Skyliner",
+          "N485A"
+        ]
+      },
+      "why": "First registered N485A per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

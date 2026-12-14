@@ -1,0 +1,67 @@
+{
+  "museum_id": 2121,
+  "aircraft_patches": [
+    {
+      "id": 17572,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "variant": "G-2",
+        "aliases": [
+          "Bf109",
+          "Me 109",
+          "Me109",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek",
+          "Gelbe 4",
+          "HA-1109"
+        ]
+      },
+      "why": "Complete HASA-built Bf 109 G-2 painted as 'Gelbe 4', on loan from MHM Gatow, per the museum's own page."
+    },
+    {
+      "id": 17561,
+      "expect": [
+        "Do 335",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Do335",
+          "Pfeil",
+          "Do 335B2",
+          "Ameisenbar",
+          "Ameisenbär",
+          "Arrow",
+          "RP+UQ",
+          "replica"
+        ]
+      },
+      "why": "Replica coded RP+UQ (M14) per the museum's own page."
+    },
+    {
+      "id": 17574,
+      "expect": [
+        "F 13",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F13",
+          "Junkers F13",
+          "replica"
+        ]
+      },
+      "why": "Partial full-scale replica per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

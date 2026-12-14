@@ -1,0 +1,134 @@
+{
+ "17224": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "HFB 320 Hansa Jet",
+  "status": "on_display",
+  "f": "One of the few surviving examples of the 47 Hansa Jets built; the museum highlights that Defence Minister Franz Josef Strauss flew aboard this particular aircraft several times.",
+  "issues": [
+   "unverified: site gives no serials/c/ns for any exhibit (D-COSA not confirmed)",
+   "variant 'Jet' / full_designation 'HFB 320Jet' malformed: 'Hansa Jet' is the name, variant should be null or the real sub-type"
+  ],
+  "confidence": "medium"
+ },
+ "17225": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "SZG 10 not shown on the museum's exhibit highlights page (D-GESZ unconfirmed)"
+  ],
+  "confidence": "low"
+ },
+ "17226": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "Lockheed F-104 Starfighter (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (22+30 not confirmed); site describes the F-104 only at type level"
+  ],
+  "confidence": "low"
+ },
+ "17227": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "Lockheed F-104 Starfighter (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (23+73 not confirmed); site describes the F-104 only at type level"
+  ],
+  "confidence": "low"
+ },
+ "17228": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "Lockheed F-104 Starfighter (variant not given)",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (25+05 not confirmed); site describes the F-104 only at type level"
+  ],
+  "confidence": "low"
+ },
+ "17229": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "Lockheed F-104 Starfighter (variant not given)",
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (25+21 not confirmed); site describes the F-104 only at type level"
+  ],
+  "confidence": "low"
+ },
+ "17230": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "F-104 Starfighter (skeletonised, skin removed)",
+  "status": "on_display",
+  "f": "Exhibited with its outer skin taken off so visitors can see how densely the systems are packed inside the airframe.",
+  "issues": [
+   "matched to the site's 'Skelettierte F-104' exhibit via DB description; 26+53 / c/n 7313 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "17231": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "F-104 Starfighter (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (24+49, displayed as 22+03, not confirmed)",
+   "partial: DB description says cockpit section only but completeness='complete' — should be 'partial'/'cockpit'",
+   "full_designation 'F-104RF-104G' malformed (should be RF-104G)"
+  ],
+  "confidence": "low"
+ },
+ "17232": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "F-104 Starfighter (TF-104G not mentioned)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "unverified: site gives no serials/c/ns for any exhibit (27+08 not confirmed)",
+   "full_designation 'F-104TF-104G' malformed (should be TF-104G)"
+  ],
+  "confidence": "low"
+ },
+ "17233": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "MBB Lampyridae pre-prototype (4:5 scale wind-tunnel model)",
+  "status": "on_display",
+  "f": "Secret MBB stealth-fighter concept developed 1981-87 under the codename Lampyridae; the museum's exhibit is described as the only surviving wind-tunnel model, built at 4:5 scale.",
+  "issues": [
+   "mismatch vs DB: DB calls it a full-size manned mock-up; museum says 4:5-scale wind-tunnel model — description/scale wrong, consider is_replica/model flag"
+  ],
+  "confidence": "medium"
+ },
+ "17234": {
+  "url": "https://f-104.de/de/exponate",
+  "serial": null,
+  "variant_site": "MiG-21 (variant not given)",
+  "status": "on_display",
+  "f": "Donated by the Hungarian Air Force, this MiG-21 was one of four aircraft flown by Hungary's 'Sky Hussars' aerobatic team.",
+  "issues": [
+   "unverified: site gives no serials/c/ns for any exhibit (1874 not confirmed); variant unknown — DB variant null; add Hungarian AF / Sky Hussars provenance and operator_country HU"
+  ],
+  "confidence": "medium"
+ }
+}

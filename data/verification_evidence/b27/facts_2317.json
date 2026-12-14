@@ -1,0 +1,42 @@
+{
+ "18269": {
+  "url": "https://airborne-museum.org/collection/largonia-avion-douglas-c-47-skytrain/",
+  "serial": "42-100825",
+  "variant_site": "Douglas C-47 Skytrain (variant not stated)",
+  "status": "on_display",
+  "f": "This airframe flew as 42-100825 with the 439th TCG, dropping 101st Airborne paratroopers near Sainte-Mère-Église on D-Day and later flying Dragoon, Market Garden, Bastogne resupply and probably Varsity missions. After postwar civil DC-3 service it was bought by France in 1962 and served as a crew trainer with Aéronavale Escadrille 56-S at Nîmes-Garons until 1981. It now wears the markings of 43-15159 'The Argonia', the 439th TCG commander's lead aircraft, and sits in the museum's C-47 pavilion.",
+  "issues": [
+   "mismatch vs DB: serial - DB tail '315159' is the painted identity (43-15159 'The Argonia'); museum gives the real wartime serial as 42-100825",
+   "variant not stated by museum (DB C-47B unverified; 42-100825 falls in a C-47/C-47A block per serial range, not C-47B - needs check)",
+   "code Z-D8 not mentioned on museum page",
+   "source: first-party museum site (airborne-museum.org)"
+  ],
+  "confidence": "high"
+ },
+ "18271": {
+  "url": "https://airborne-museum.org/collection/le-planeur-waco/",
+  "serial": null,
+  "variant_site": "Waco CG-4A",
+  "status": "on_display",
+  "f": "Located by the US Army as a badly damaged 1943 CG-4A wreck in the early 1960s, it was restored by the Salis workshops at La Ferté-Alais for the museum. Removed from its original building at the end of 2023 and repainted, it has been shown since May 2024 in a new dedicated glider pavilion, staged as just landed in a Norman field with troops unloading it.",
+  "issues": [
+   "serial 45-17241 not given by museum - unverified; museum calls it a 1943 CG-4A, which sits oddly with a 45- serial",
+   "DB description outdated: glider moved from the original parachute-shaped building to the new Waco pavilion (May 2024)",
+   "source: first-party museum site (airborne-museum.org)"
+  ],
+  "confidence": "medium"
+ },
+ "18270": {
+  "url": "https://airborne-museum.org/collection/le-piper-cub-grasshopper/",
+  "serial": null,
+  "variant_site": "Piper Cub / L-4 Grasshopper (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 624, code D-39 and L-4J variant not given by museum - unverified",
+   "museum page is type-generic; pavilions page places a Piper Cub in the Operation Neptune building",
+   "source: first-party museum site (airborne-museum.org)"
+  ],
+  "confidence": "medium"
+ }
+}

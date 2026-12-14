@@ -1,0 +1,30 @@
+{
+  "museum_id": 708,
+  "aircraft_patches": [
+    {
+      "id": 10245,
+      "expect": [
+        "S-4",
+        "A-3843"
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "S-4B per the museum's own page."
+    },
+    {
+      "id": 10256,
+      "expect": [
+        "UH-34",
+        "150570"
+      ],
+      "set": {
+        "aircraft_name": "Gracious Lady Bev"
+      },
+      "why": "'Gracious Lady Bev' per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

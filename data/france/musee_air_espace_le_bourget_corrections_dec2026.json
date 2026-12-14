@@ -1,0 +1,478 @@
+{
+  "museum_id": 36,
+  "aircraft_patches": [
+    {
+      "id": 5388,
+      "expect": [
+        "Fw 190",
+        null
+      ],
+      "set": {
+        "manufacturer": "SNCAC",
+        "model": "NC 900",
+        "variant": null,
+        "construction_number": "62",
+        "aliases": [
+          "Butcher Bird",
+          "ButcherBird",
+          "Dora",
+          "Shrike",
+          "Wurger",
+          "Würger",
+          "Fw 190",
+          "Fw 190 A-8",
+          "Fw190",
+          "NC900"
+        ]
+      },
+      "why": "Museum: French-built SNCAC NC 900 No. 62 (Fw 190 A-8 with an A-7 wing)."
+    },
+    {
+      "id": 5343,
+      "expect": [
+        "C.714",
+        null
+      ],
+      "set": {
+        "variant": "R",
+        "aliases": [
+          "C.714-R",
+          "C.714 R"
+        ]
+      },
+      "why": "Museum: the C.714-R record racer airframe, not the C.714 fighter."
+    },
+    {
+      "id": 5309,
+      "expect": [
+        "SA 341",
+        null
+      ],
+      "set": {
+        "construction_number": "1609"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5320,
+      "expect": [
+        "40P",
+        null
+      ],
+      "set": {
+        "construction_number": "19"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5321,
+      "expect": [
+        "41P",
+        null
+      ],
+      "set": {
+        "construction_number": "3"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5322,
+      "expect": [
+        "Model 47",
+        null
+      ],
+      "set": {
+        "tail_number": "F-MBCV",
+        "construction_number": "714"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5323,
+      "expect": [
+        "191",
+        null
+      ],
+      "set": {
+        "construction_number": "2"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5324,
+      "expect": [
+        "XI",
+        null
+      ],
+      "set": {
+        "construction_number": "686"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5332,
+      "expect": [
+        "G.111",
+        null
+      ],
+      "set": {
+        "tail_number": "F-WFKC",
+        "construction_number": "1"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5335,
+      "expect": [
+        "Bü 181",
+        null
+      ],
+      "set": {
+        "construction_number": "330844"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5336,
+      "expect": [
+        "CL-215",
+        null
+      ],
+      "set": {
+        "tail_number": "F-ZBAY",
+        "construction_number": "1023"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5342,
+      "expect": [
+        "C.635",
+        null
+      ],
+      "set": {
+        "construction_number": "428"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5344,
+      "expect": [
+        "C.277",
+        null
+      ],
+      "set": {
+        "tail_number": "F-AOFX",
+        "construction_number": "7516/14"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5347,
+      "expect": [
+        "C.8L",
+        null
+      ],
+      "set": {
+        "tail_number": "G-EBYY"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5349,
+      "expect": [
+        "MD 450",
+        null
+      ],
+      "set": {
+        "construction_number": "154"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5350,
+      "expect": [
+        "Mystère IV",
+        null
+      ],
+      "set": {
+        "construction_number": "105"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5362,
+      "expect": [
+        "Étendard IV",
+        null
+      ],
+      "set": {
+        "construction_number": "56"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5368,
+      "expect": [
+        "DH.89",
+        null
+      ],
+      "set": {
+        "tail_number": "F-BHCD",
+        "construction_number": "6706"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5371,
+      "expect": [
+        "D.520",
+        null
+      ],
+      "set": {
+        "construction_number": "862"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5373,
+      "expect": [
+        "Habicht",
+        null
+      ],
+      "set": {
+        "construction_number": "1"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5374,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "42-92449",
+        "construction_number": "12251"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5375,
+      "expect": [
+        "AD-4",
+        null
+      ],
+      "set": {
+        "tail_number": "126979"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5383,
+      "expect": [
+        "455",
+        null
+      ],
+      "set": {
+        "tail_number": "F-AOYL",
+        "construction_number": "01"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5387,
+      "expect": [
+        "Fa 330",
+        null
+      ],
+      "set": {
+        "construction_number": "100150"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5392,
+      "expect": [
+        "RG-01",
+        null
+      ],
+      "set": {
+        "tail_number": "F-WYDD"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5394,
+      "expect": [
+        "He 162",
+        null
+      ],
+      "set": {
+        "construction_number": "120015"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5400,
+      "expect": [
+        "F 13",
+        null
+      ],
+      "set": {
+        "construction_number": "609"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5409,
+      "expect": [
+        "MS.230",
+        null
+      ],
+      "set": {
+        "construction_number": "1048"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5413,
+      "expect": [
+        "1500",
+        null
+      ],
+      "set": {
+        "construction_number": "02"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5415,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "tail_number": "44-63871"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5420,
+      "expect": [
+        "MiG-23",
+        null
+      ],
+      "set": {
+        "construction_number": "0390324028"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5425,
+      "expect": [
+        "43",
+        null
+      ],
+      "set": {
+        "tail_number": "F-APXO",
+        "construction_number": "3588"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5434,
+      "expect": [
+        "J 35",
+        null
+      ],
+      "set": {
+        "tail_number": "35069"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5437,
+      "expect": [
+        "SG 38",
+        null
+      ],
+      "set": {
+        "construction_number": "173"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5438,
+      "expect": [
+        "SG 38",
+        null
+      ],
+      "set": {
+        "construction_number": "31"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5446,
+      "expect": [
+        "C.302",
+        null
+      ],
+      "set": {
+        "tail_number": "F-BDAD",
+        "construction_number": "2"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5454,
+      "expect": [
+        "SO.1110",
+        null
+      ],
+      "set": {
+        "tail_number": "F-WFRQ",
+        "construction_number": "001"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5461,
+      "expect": [
+        "SA 319",
+        null
+      ],
+      "set": {
+        "construction_number": "2009"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    },
+    {
+      "id": 5469,
+      "expect": [
+        "Lynx",
+        null
+      ],
+      "set": {
+        "construction_number": "810"
+      },
+      "why": "Identifier from the museum's collection page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 5465,
+      "expect": [
+        "C-160",
+        "F-RAMM"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Museum collection page lists F-RAMM as not currently on display."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

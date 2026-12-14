@@ -1,0 +1,139 @@
+{
+ "14281": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/lancaster-pa474-major-maintenance-update-6/",
+  "serial": "PA474",
+  "variant_site": "Avro Lancaster (B.I)",
+  "status": "elsewhere",
+  "f": "The Flight's Lancaster is away from Coningsby for a multi-month 'Major' servicing at the Aircraft Restoration Company hangar at Duxford, with some components farmed out to sub-contractors; it is expected back for the 2027 display season.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; official RAF BBMF update c. Sep 2026 places it at ARCo Duxford for Major maintenance)",
+   "museum website on record (rafbf.org page) returns 404; status taken from official raf.mod.uk BBMF pages"
+  ],
+  "confidence": "high"
+ },
+ "14283": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/spitfire-ab910-flies-again/",
+  "serial": "AB910",
+  "variant_site": "Supermarine Spitfire Mk Vb",
+  "status": "on_display",
+  "f": "After a Major servicing lasting more than two years with The Spitfire Company at Biggin Hill, this Mk Vb made its post-servicing test flight in late January 2026, its first flight since October 2023. It now wears the 'AE-H' scheme it carried on D-Day with 402 (City of Winnipeg) Squadron RCAF.",
+  "issues": [
+   "mismatch vs DB: description/alias says 64 Squadron 'SH-F' markings; official RAF pages say repainted as 'AE-H' of 402 Sqn RCAF (D-Day scheme) during 2023-26 Major",
+   "status: was at Biggin Hill awaiting ferry to Coningsby as of Jan/Feb 2026; return presumed (BBMF Spitfire present at Coningsby Apr 2026 per news index) but not explicitly confirmed for AB910",
+   "museum website on record returns 404; raf.mod.uk BBMF pages used"
+  ],
+  "confidence": "medium"
+ },
+ "14284": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/te311-paint-scheme-2024/",
+  "serial": "TE311",
+  "variant_site": "Supermarine Spitfire Mk XVI",
+  "status": "on_display",
+  "f": "This Mk XVI was repainted for the 2024 season as '3W-M' of 322 (Dutch) Squadron, copying the scheme of TD322, with a red-tailed parrot mascot named 'Polly Grey' on the nose. It was on calendar-based winter maintenance only in 2024-25 and expected to fly again in March 2025.",
+  "issues": [
+   "DB lacks markings; now in 322 (Dutch) Sqn '3W-M' scheme",
+   "museum website on record returns 404; raf.mod.uk BBMF pages used; no 2026-dated status page found for TE311"
+  ],
+  "confidence": "medium"
+ },
+ "14282": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/bbmf-winter-maintenance/",
+  "serial": "P7350",
+  "variant_site": "Supermarine Spitfire IIa",
+  "status": "on_display",
+  "f": "The BBMF's Mk IIa needed only calendar-based maintenance and anti-deterioration checks over the 2024-25 winter and was expected to fly again from March 2025; the previous winter it had a Minor servicing with a new oil tank fitted at Coningsby.",
+  "issues": [
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "'KL-B' markings in aliases not confirmed by official pages",
+   "no 2026-dated official status found"
+  ],
+  "confidence": "medium"
+ },
+ "14285": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/bbmf-spitfire-pr-mk-xix-pm631-flies-on/",
+  "serial": "PM631",
+  "variant_site": "Supermarine Spitfire PR Mk XIX",
+  "status": "on_display",
+  "f": "This Griffon-engined PR XIX returned to the air in October 2024 after a Major servicing and Frame 5 rebuild, completing its air test that month, and was expected to be available for the 2025 display season after a minor repair at Biggin Hill.",
+  "issues": [
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "541 Squadron markings in DB description not confirmed by official pages"
+  ],
+  "confidence": "medium"
+ },
+ "14286": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/bbmf-spitfire-pr-mk-xix-ps915-bulkhead-repaired/",
+  "serial": "PS915",
+  "variant_site": "Supermarine Spitfire PR Mk XIX",
+  "status": "under_restoration",
+  "f": "Grounded since July 2018 after cracks were found near its ancillary gearbox mounting, this PR XIX had its Frame 5 bulkhead rebuilt with new sections from Airframe Assemblies, and BBMF engineers then began rebuilding it to flying condition at Coningsby.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display/airworthy; latest official update found, Oct 2024, still describes an extended rebuild to flying condition; no later confirmation of return to flight)",
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "'The Last!' / 81 Sqn markings not confirmed by official pages"
+  ],
+  "confidence": "low"
+ },
+ "14287": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/bbmf-winter-maintenance/",
+  "serial": "LF363",
+  "variant_site": "Hawker Hurricane Mk II (LF363)",
+  "status": "on_display",
+  "f": "Described by the RAF as the last airworthy Hurricane still flown by the Flight since its 1957 formation, LF363 had a Minor servicing with a new propeller, radiator and engine in 2023-24 and only calendar-based checks in 2024-25.",
+  "issues": [
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "official pages call it 'Mk II' (DB Mk IIC; LF363 is generally recorded as a Mk IIc, left as-is)",
+   "303 (Polish) Sqn 'RF-J' markings not confirmed by official pages"
+  ],
+  "confidence": "medium"
+ },
+ "14288": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/bbmf-winter-maintenance/",
+  "serial": "PZ865",
+  "variant_site": "Hawker Hurricane Mk IIC",
+  "status": "on_display",
+  "f": "The Flight's second Hurricane had a Minor Star servicing over the 2024-25 winter, mostly calendar-driven work, and was expected back in the air in March 2025.",
+  "issues": [
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "'Last of the Many' name and 247 Sqn 'ZY-V' markings not confirmed by official pages"
+  ],
+  "confidence": "medium"
+ },
+ "14289": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/",
+  "serial": "ZA947",
+  "variant_site": "Douglas C-47 Dakota",
+  "status": "on_display",
+  "f": "The BBMF's C-47 spent an extended period on contracted Major maintenance, including a wing-joint crack repair at ARCo Duxford, and the official news feed recorded its return to the Flight in September 2025; it appeared at Coningsby alongside a BBMF Spitfire for the Spitfire90 tour in April 2026.",
+  "issues": [
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used",
+   "return confirmed only from official news index title ('BBMF Dakota ZA947 returns', 2 Sep 2025); article page itself was blocked (URL permission not granted)",
+   "SEAC markings and 42-24338 data-plate serial not confirmed by official pages"
+  ],
+  "confidence": "medium"
+ },
+ "14290": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/",
+  "serial": null,
+  "variant_site": "de Havilland Chipmunk (two in fleet per RAF BBMF page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - official BBMF page gives fleet by type only (two Chipmunks); serial WG486 not confirmed",
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used"
+  ],
+  "confidence": "low"
+ },
+ "14291": {
+  "url": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/",
+  "serial": null,
+  "variant_site": "de Havilland Chipmunk (two in fleet per RAF BBMF page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - official BBMF page gives fleet by type only (two Chipmunks); serial WK518 not confirmed",
+   "museum website on record (rafbf.org) returns 404; raf.mod.uk BBMF pages used"
+  ],
+  "confidence": "low"
+ }
+}

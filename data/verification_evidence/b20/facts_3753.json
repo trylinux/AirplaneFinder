@@ -1,0 +1,91 @@
+{
+ "27044": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-101B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27045": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-102A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27043": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-16A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27049": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-16A",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27042": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-4D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27046": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-89J",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ },
+ "27047": {
+  "url": "https://www.119wg.ang.af.mil/News/Photos/igphoto/2000637074/",
+  "serial": null,
+  "variant_site": "F-94 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)",
+   "WebFetch returned only a stored copy (retrieved_at unknown) of igphoto/2000637074: type-level caption (unit flew the F-94 1954-1960), no serial, no display/status statement; DB serial 51-13556 and F-94C variant not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "27048": {
+  "url": null,
+  "serial": null,
+  "variant_site": "P-51D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (119wg.ang.af.mil: curl 403; WebFetch re-run with user present failed client_error on homepage, Article/442540, Article/442683, igphoto/2000637137 and 2000637077, each retried once)"
+  ],
+  "confidence": "low"
+ }
+}

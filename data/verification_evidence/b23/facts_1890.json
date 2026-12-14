@@ -1,0 +1,63 @@
+{
+ "15962": {
+  "url": "https://www.runwayvisitorpark.co.uk/visit-us/explore-our-aircraft",
+  "serial": null,
+  "variant_site": "Avro 146-RJX",
+  "status": "on_display",
+  "f": "Kept in the park and looked after by the Runway Visitor Park's volunteer engineering team, this RJX is billed as the final aircraft wholly manufactured in Britain. Unlike Concorde, it is open for visitors to go aboard every day.",
+  "issues": [
+   "serial not published by museum (G-IRJX unconfirmed by first-party source)",
+   "variant: museum says only '146-RJX', RJX-100 not stated",
+   "DB description says interior tours sold separately; museum says the Avro is open to the public every day"
+  ],
+  "confidence": "medium"
+ },
+ "15960": {
+  "url": "https://www.runwayvisitorpark.co.uk/visit-us/explore-our-aircraft",
+  "serial": "G-BOAC",
+  "variant_site": "Concorde (variant not stated)",
+  "status": "on_display",
+  "f": "G-BOAC, nicknamed Alpha Charlie, was the second Concorde handed over to British Airways (1976) and is regarded as the fleet flagship. During its career it carried celebrities and royalty including Princess Diana and Queen Elizabeth II; today it sits in the park's Concorde Hangar and can only be entered on a guided tour.",
+  "issues": [
+   "DB description claims it made 'the type's final flight into Manchester' in Oct 2003 - not supported by museum (the overall final Concorde flight was by another airframe to Filton, per general knowledge); suggest rewording to its delivery flight to Manchester",
+   "variant 102 not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "15963": {
+  "url": "https://www.runwayvisitorpark.co.uk/visit-us/explore-our-aircraft",
+  "serial": null,
+  "variant_site": "McDonnell Douglas DC-10 (forward section; variant not stated)",
+  "status": "on_display",
+  "f": "The nose section of an ex-Monarch Airlines DC-10, including its flight deck, has been fitted out as a roughly 40-seat cabin with audio-visual equipment. It is used for school tours, as a classroom and as a conference breakout space.",
+  "issues": [
+   "serial/registration G-DMCA and c/n 48266 not published by museum (unconfirmed by first-party source)",
+   "variant -30 not stated by museum",
+   "DB aliases 'N3016Z', 'KC-10', 'KC-10 Extender', 'Extender' look wrong for an ex-Monarch civil DC-10 nose; review"
+  ],
+  "confidence": "medium"
+ },
+ "15964": {
+  "url": "https://www.runwayvisitorpark.co.uk/visit-us/explore-our-aircraft",
+  "serial": "XV231",
+  "variant_site": "Nimrod MR2",
+  "status": "on_display",
+  "f": "RAF Nimrod MR2 XV231 flew its last trip in April 2010, landing at Manchester to become a permanent exhibit. Its service spanned the 1970s to 2010 and included operations connected with the Falklands, Afghanistan and Iraq; tours are offered on selected days.",
+  "issues": [
+   "DB code '31' not stated by museum",
+   "DB description contains stale meta 'Last confirmed present May 2025' - remove"
+  ],
+  "confidence": "high"
+ },
+ "15961": {
+  "url": "https://www.runwayvisitorpark.co.uk/visit-us/explore-our-aircraft",
+  "serial": "G-AWZK",
+  "variant_site": "Hawker Siddeley Trident 3B",
+  "status": "on_display",
+  "f": "Trident 3B G-AWZK has been at the park since 2003 and is displayed fully restored in BEA markings, having logged some 23,000 flying hours.",
+  "issues": [
+   "mismatch vs DB: livery - museum says BEA colours, DB description says British Airways colours"
+  ],
+  "confidence": "high"
+ }
+}

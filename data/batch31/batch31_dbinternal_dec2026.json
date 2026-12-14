@@ -1,0 +1,58 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 21794,
+      "museum_id": 2918,
+      "expect": [
+        "Apollo CSM",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica."
+    },
+    {
+      "id": 21795,
+      "museum_id": 2918,
+      "expect": [
+        "Apollo LM",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica."
+    },
+    {
+      "id": 24732,
+      "museum_id": 3298,
+      "expect": [
+        "P-47",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale non-flying replica."
+    },
+    {
+      "id": 24733,
+      "museum_id": 3298,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale non-flying replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

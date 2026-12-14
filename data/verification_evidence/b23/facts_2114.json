@@ -1,0 +1,65 @@
+{
+ "17659": {
+  "url": "https://audioguide.mhmbw.de/dauerausstellung/164.htm",
+  "serial": null,
+  "variant_site": "Fernkampfrakete Aggregat 4 (V2)",
+  "status": "on_display",
+  "f": "An A4/V-2 long-range rocket is a stop on the museum's audio tour of the Libeskind-wing thematic route, paired with material on Wernher von Braun and the Mittelbau-Dora camp; current exhibition imagery shows it standing alongside a space capsule.",
+  "issues": [
+   "first-party evidence is an audio-guide stop title plus a captioned photo ('Raumfahrt und V2') on the permanent-exhibition pages; no object page",
+   "DB details (reproduction air rudders, separate Mittelwerk combustion chamber, 'impaled through the wedge') not confirmed on the museum site",
+   "no serial published"
+  ],
+  "confidence": "medium"
+ },
+ "17662": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no AS.30 found on dresden.mhmbw.de, gatow.mhmbw.de or the audio-guide index"
+  ],
+  "confidence": "low"
+ },
+ "17661": {
+  "url": "https://audioguide.mhmbw.de/dauerausstellung/177.htm",
+  "serial": null,
+  "variant_site": "Rakete \"Honest John\"",
+  "status": "on_display",
+  "f": "A US Honest John unguided battlefield rocket has its own stop on the Dresden audio tour, placed in the thematic route next to protection-and-destruction exhibits such as armour and Gruson's Fahrpanzer.",
+  "issues": [
+   "evidence is an audio-guide stop title only; 'hail of bombs and rockets' (Bombenhagel) installation exists on the site but Honest John's placement in it is not stated",
+   "no serial published",
+   "Dresden, not Gatow"
+  ],
+  "confidence": "medium"
+ },
+ "17663": {
+  "url": "https://audioguide.mhmbw.de/dauerausstellung/167.htm",
+  "serial": null,
+  "variant_site": "Propagandarakete 41",
+  "status": "on_display",
+  "f": "A small Second World War leaflet-carrying rocket, which the museum labels Propagandarakete 41, is an audio-tour stop in the thematic route near the V-2 and Soyuz 29 exhibits.",
+  "issues": [
+   "naming mismatch: museum calls it 'Propagandarakete 41', DB model is 'Propagandagranate 41' (add alias)",
+   "evidence is an audio-guide stop title only",
+   "manufacturer (Rheinmetall) and 73 mm calibre not confirmed on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "17660": {
+  "url": "https://audioguide.mhmbw.de/dauerausstellung/168.htm",
+  "serial": "Soyuz 29",
+  "variant_site": "Sojus 29 space capsule",
+  "status": "on_display",
+  "f": "The Soyuz 29 descent capsule is an audio-tour stop on the thematic route, and the museum's current permanent-exhibition photo shows a space capsule displayed together with the V-2.",
+  "issues": [
+   "return from loan to Deutsches Museum and suspension height in the wedge not confirmed on the museum site",
+   "DB manufacturer/model fields odd (model 'Soyuz 29' with variant '29') — check designation split"
+  ],
+  "confidence": "medium"
+ }
+}

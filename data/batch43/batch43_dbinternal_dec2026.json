@@ -1,0 +1,34 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 28046,
+      "museum_id": 4038,
+      "expect": [
+        "Vlach monoplane",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-size flying replica built in 2002."
+    },
+    {
+      "id": 30539,
+      "museum_id": 4468,
+      "expect": [
+        "SX-1",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a full-scale replica reconstruction."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

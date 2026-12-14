@@ -1,0 +1,19 @@
+{
+  "museum_id": 2176,
+  "aircraft_patches": [
+    {
+      "id": 18044,
+      "expect": [
+        "Alpha Jet",
+        "40+29"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "The museum presents Alpha Jet 40+29 as a front-cockpit section restored by its members; the complete Alpha Jet outside is 40+44."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

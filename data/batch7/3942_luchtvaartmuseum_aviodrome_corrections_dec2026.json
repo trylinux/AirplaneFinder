@@ -1,0 +1,19 @@
+{
+  "museum_id": 3942,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 29700,
+      "expect": [
+        "C-64",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.aviodrome.nl/ontdek/wat-is-er-te-doen/collectie/noorduyn-norseman)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

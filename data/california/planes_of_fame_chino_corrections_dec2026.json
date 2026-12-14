@@ -1,0 +1,882 @@
+{
+  "museum_id": 64,
+  "aircraft_patches": [
+    {
+      "id": 608,
+      "expect": [
+        "Fi 103",
+        null
+      ],
+      "set": {
+        "manufacturer": "Republic",
+        "model": "JB-2",
+        "model_name": "Loon",
+        "aliases": [
+          "V1",
+          "Buzz Bomb",
+          "JB-2",
+          "Loon",
+          "JB2",
+          "BuzzBomb",
+          "Doodlebug",
+          "FZG 76",
+          "Kirschkern",
+          "V-1",
+          "Vergeltungswaffe 1",
+          "Fi 103"
+        ]
+      },
+      "why": "US-built Republic/Ford JB-2 Loon, not a German Fi 103 per the museum's aircraft page."
+    },
+    {
+      "id": 621,
+      "expect": [
+        "P-59",
+        null
+      ],
+      "set": {
+        "model": "YP-59",
+        "tail_number": "42-108777",
+        "aliases": [
+          "P-59",
+          "Airacomet",
+          "P59",
+          "P59A",
+          "P-59A",
+          "YP59A"
+        ]
+      },
+      "why": "YP-59A 42-108777 per the museum's aircraft page."
+    },
+    {
+      "id": 586,
+      "expect": [
+        "A6M",
+        "61-120"
+      ],
+      "set": {
+        "tail_number": "N46770",
+        "construction_number": "5357",
+        "aliases": [
+          "A6M5",
+          "Zero",
+          "Zeke",
+          "Reisen",
+          "Hamp",
+          "Rei-sen",
+          "Rufe",
+          "Zero-sen",
+          "61-120"
+        ]
+      },
+      "why": "Nakajima c/n 5357, FAA N46770; 61-120 is the painted unit tail code per the museum's aircraft page."
+    },
+    {
+      "id": 564,
+      "expect": [
+        "L-5",
+        null
+      ],
+      "set": {
+        "tail_number": "45-34950"
+      },
+      "why": "Identifier per the museum's aircraft page (45-34950 (USAAF); FAA N6055C)."
+    },
+    {
+      "id": 577,
+      "expect": [
+        "P-2",
+        "62"
+      ],
+      "set": {
+        "construction_number": "62"
+      },
+      "why": "Identifier per the museum's aircraft page (62 (c/n); Swiss AF U-142; FAA N5241M)."
+    },
+    {
+      "id": 579,
+      "expect": [
+        "182",
+        "18253304"
+      ],
+      "set": {
+        "construction_number": "18253304"
+      },
+      "why": "Identifier per the museum's aircraft page (18253304 (c/n); FAA N8904X)."
+    },
+    {
+      "id": 583,
+      "expect": [
+        "CT-33",
+        "580-8495"
+      ],
+      "set": {
+        "construction_number": "580-8495"
+      },
+      "why": "Identifier per the museum's aircraft page (580-8495 (c/n); FAA NX377JP)."
+    },
+    {
+      "id": 593,
+      "expect": [
+        "24",
+        "3018"
+      ],
+      "set": {
+        "construction_number": "3018"
+      },
+      "why": "Identifier per the museum's aircraft page (3018 (c/n); FAA NC16682)."
+    },
+    {
+      "id": 599,
+      "expect": [
+        "PT-17",
+        "41-8746"
+      ],
+      "set": {
+        "construction_number": "75-2305"
+      },
+      "why": "Identifier per the museum's aircraft page (75-2305 (c/n); 41-8746 (military); FAA N555BF)."
+    },
+    {
+      "id": 620,
+      "expect": [
+        "O-47",
+        null
+      ],
+      "set": {
+        "tail_number": "38-284"
+      },
+      "why": "Identifier per the museum's aircraft page (38-284 (USAAC); c/n 25-554)."
+    },
+    {
+      "id": 622,
+      "expect": [
+        "OV-1",
+        null
+      ],
+      "set": {
+        "tail_number": "59-2604"
+      },
+      "why": "Identifier per the museum's aircraft page (59-2604 (US Army); FAA N4235Z)."
+    },
+    {
+      "id": 623,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "N47TF",
+        "construction_number": "12317"
+      },
+      "why": "Identifier per the museum's aircraft page (12317 (c/n); FAA N47TF)."
+    },
+    {
+      "id": 625,
+      "expect": [
+        "D-558",
+        null
+      ],
+      "set": {
+        "tail_number": "37973"
+      },
+      "why": "Identifier per the museum's aircraft page (37973 (USN BuNo); NACA 143)."
+    },
+    {
+      "id": 626,
+      "expect": [
+        "F9F",
+        null
+      ],
+      "set": {
+        "tail_number": "126277"
+      },
+      "why": "Identifier per the museum's aircraft page (126277 (USN BuNo))."
+    },
+    {
+      "id": 628,
+      "expect": [
+        "L-13",
+        null
+      ],
+      "set": {
+        "tail_number": "47-3940"
+      },
+      "why": "Identifier per the museum's aircraft page (47-3940 (USAF); c/n 274)."
+    },
+    {
+      "id": 629,
+      "expect": [
+        "Meteor",
+        null
+      ],
+      "set": {
+        "tail_number": "VT260"
+      },
+      "why": "Identifier per the museum's aircraft page (VT260 (RAF); FAA N8813M)."
+    },
+    {
+      "id": 633,
+      "expect": [
+        "RF-84",
+        null
+      ],
+      "set": {
+        "tail_number": "52-7265"
+      },
+      "why": "Identifier per the museum's aircraft page (52-7265 (USAF); c/n 221)."
+    },
+    {
+      "id": 635,
+      "expect": [
+        "Cosmic Wind",
+        null
+      ],
+      "set": {
+        "tail_number": "N36C"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA N36C)."
+    },
+    {
+      "id": 637,
+      "expect": [
+        "R-6",
+        null
+      ],
+      "set": {
+        "tail_number": "NX96Y"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA NX96Y)."
+    },
+    {
+      "id": 640,
+      "expect": [
+        "WH-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N35TS"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA N35TS)."
+    },
+    {
+      "id": 643,
+      "expect": [
+        "CV-240",
+        null
+      ],
+      "set": {
+        "tail_number": "N240HH",
+        "construction_number": "47"
+      },
+      "why": "Identifier per the museum's aircraft page (47 (c/n); FAA N240HH)."
+    },
+    {
+      "id": 655,
+      "expect": [
+        "8A",
+        null
+      ],
+      "set": {
+        "tail_number": "N2050B",
+        "construction_number": "6477"
+      },
+      "why": "Identifier per the museum's aircraft page (6477 (c/n); FAA N2050B)."
+    },
+    {
+      "id": 663,
+      "expect": [
+        "Vampire",
+        null
+      ],
+      "set": {
+        "tail_number": "N4024S",
+        "construction_number": "638"
+      },
+      "why": "Identifier per the museum's aircraft page (638 (c/n); FAA N4024S)."
+    },
+    {
+      "id": 664,
+      "expect": [
+        "Gnat",
+        null
+      ],
+      "set": {
+        "tail_number": "XP538"
+      },
+      "why": "Identifier per the museum's aircraft page (XP538 (RAF); FAA N19GT)."
+    },
+    {
+      "id": 666,
+      "expect": [
+        "S-2",
+        null
+      ],
+      "set": {
+        "tail_number": "N25CH",
+        "construction_number": "5106"
+      },
+      "why": "Identifier per the museum's aircraft page (5106 (c/n); FAA N25CH (ex N360PS))."
+    },
+    {
+      "id": 668,
+      "expect": [
+        "TG-4",
+        null
+      ],
+      "set": {
+        "tail_number": "N53612"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA N53612)."
+    },
+    {
+      "id": 675,
+      "expect": [
+        "415",
+        null
+      ],
+      "set": {
+        "tail_number": "N99664",
+        "construction_number": "2287"
+      },
+      "why": "Identifier per the museum's aircraft page (2287 (c/n); FAA N99664)."
+    },
+    {
+      "id": 680,
+      "expect": [
+        "AT-19",
+        null
+      ],
+      "set": {
+        "tail_number": "NC79496",
+        "construction_number": "77-131"
+      },
+      "why": "Identifier per the museum's aircraft page (77-131 (c/n); FAA NC79496)."
+    },
+    {
+      "id": 682,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "tail_number": "NX687"
+      },
+      "why": "Identifier per the museum's aircraft page (1A02005; FAA NX687)."
+    },
+    {
+      "id": 684,
+      "expect": [
+        "2",
+        null
+      ],
+      "set": {
+        "tail_number": "NC617F",
+        "construction_number": "193"
+      },
+      "why": "Identifier per the museum's aircraft page (193 (c/n); FAA NC617F)."
+    },
+    {
+      "id": 686,
+      "expect": [
+        "L-18",
+        null
+      ],
+      "set": {
+        "tail_number": "43-16462",
+        "construction_number": "18-2622"
+      },
+      "why": "Identifier per the museum's aircraft page (18-2622 (c/n); 43-16462 (USAAF); FAA N1000B)."
+    },
+    {
+      "id": 687,
+      "expect": [
+        "P-39",
+        null
+      ],
+      "set": {
+        "tail_number": "42-19027"
+      },
+      "why": "Identifier per the museum's aircraft page (42-19027 (USAAF))."
+    },
+    {
+      "id": 688,
+      "expect": [
+        "Alpha",
+        null
+      ],
+      "set": {
+        "tail_number": "NC999Y"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA NC999Y)."
+    },
+    {
+      "id": 689,
+      "expect": [
+        "C-60",
+        null
+      ],
+      "set": {
+        "tail_number": "42-32181",
+        "construction_number": "18-2201"
+      },
+      "why": "Identifier per the museum's aircraft page (18-2201 (c/n); 42-32181 (USAAF); RAF AM711; FAA N3779G)."
+    },
+    {
+      "id": 695,
+      "expect": [
+        "B-50",
+        null
+      ],
+      "set": {
+        "tail_number": "46-0010"
+      },
+      "why": "Identifier per the museum's aircraft page (46-0010 (USAF))."
+    },
+    {
+      "id": 696,
+      "expect": [
+        "F7F",
+        null
+      ],
+      "set": {
+        "tail_number": "N700F"
+      },
+      "why": "Identifier per the museum's aircraft page (FAA N700F)."
+    },
+    {
+      "id": 701,
+      "expect": [
+        "C-3605",
+        null
+      ],
+      "set": {
+        "tail_number": "NX360BP",
+        "construction_number": "534"
+      },
+      "why": "Identifier per the museum's aircraft page (534 (c/n); FAA NX360BP)."
+    },
+    {
+      "id": 707,
+      "expect": [
+        "A-7",
+        null
+      ],
+      "set": {
+        "tail_number": "152673"
+      },
+      "why": "Identifier per the museum's aircraft page (152673 (USN BuNo); c/n A-030)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 575,
+      "expect": [
+        "BT-15",
+        "79-1220"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-BT-155)."
+    },
+    {
+      "aircraft_id": 576,
+      "expect": [
+        "T-28",
+        "138310"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-T-28B)."
+    },
+    {
+      "aircraft_id": 592,
+      "expect": [
+        "P-51",
+        "44-73415"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-P-51D-Voodoo)."
+    },
+    {
+      "aircraft_id": 609,
+      "expect": [
+        "Model D",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Model-D)."
+    },
+    {
+      "aircraft_id": 610,
+      "expect": [
+        "S.6B",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-S-6B)."
+    },
+    {
+      "aircraft_id": 617,
+      "expect": [
+        "17",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-17)."
+    },
+    {
+      "aircraft_id": 619,
+      "expect": [
+        "HA-1112",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-HA-1112-M1L)."
+    },
+    {
+      "aircraft_id": 620,
+      "expect": [
+        "O-47",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-O-47A)."
+    },
+    {
+      "aircraft_id": 621,
+      "expect": [
+        "P-59",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-YP-59A)."
+    },
+    {
+      "aircraft_id": 622,
+      "expect": [
+        "OV-1",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-OV-1A)."
+    },
+    {
+      "aircraft_id": 623,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-DC-3)."
+    },
+    {
+      "aircraft_id": 624,
+      "expect": [
+        "D3A",
+        "N3131G"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-D3A2)."
+    },
+    {
+      "aircraft_id": 628,
+      "expect": [
+        "L-13",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-L-13A)."
+    },
+    {
+      "aircraft_id": 643,
+      "expect": [
+        "CV-240",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-CV-240-1)."
+    },
+    {
+      "aircraft_id": 645,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-T-33A)."
+    },
+    {
+      "aircraft_id": 647,
+      "expect": [
+        "M-18",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-M-18C)."
+    },
+    {
+      "aircraft_id": 648,
+      "expect": [
+        "F-84",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-F-84B)."
+    },
+    {
+      "aircraft_id": 650,
+      "expect": [
+        "MC-12",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-MC-12)."
+    },
+    {
+      "aircraft_id": 651,
+      "expect": [
+        "Baby Great Lakes",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Baby-Great-Lakes)."
+    },
+    {
+      "aircraft_id": 653,
+      "expect": [
+        "61",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Model-61)."
+    },
+    {
+      "aircraft_id": 655,
+      "expect": [
+        "8A",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-8A)."
+    },
+    {
+      "aircraft_id": 658,
+      "expect": [
+        "235",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-235)."
+    },
+    {
+      "aircraft_id": 659,
+      "expect": [
+        "BD-5",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-BD-5V)."
+    },
+    {
+      "aircraft_id": 660,
+      "expect": [
+        "1600R",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Mini-Max-1600R)."
+    },
+    {
+      "aircraft_id": 665,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-MiG-15-LIM-2)."
+    },
+    {
+      "aircraft_id": 667,
+      "expect": [
+        "Yak-18",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Yak-18A)."
+    },
+    {
+      "aircraft_id": 675,
+      "expect": [
+        "415",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-415-C)."
+    },
+    {
+      "aircraft_id": 680,
+      "expect": [
+        "AT-19",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-AT-19)."
+    },
+    {
+      "aircraft_id": 683,
+      "expect": [
+        "KR-1",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-KR-1)."
+    },
+    {
+      "aircraft_id": 684,
+      "expect": [
+        "2",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Model-2)."
+    },
+    {
+      "aircraft_id": 686,
+      "expect": [
+        "L-18",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-L-18)."
+    },
+    {
+      "aircraft_id": 687,
+      "expect": [
+        "P-39",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-P-39N)."
+    },
+    {
+      "aircraft_id": 688,
+      "expect": [
+        "Alpha",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Alpha)."
+    },
+    {
+      "aircraft_id": 697,
+      "expect": [
+        "A-37",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-A-37)."
+    },
+    {
+      "aircraft_id": 698,
+      "expect": [
+        "C-46",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-C-46)."
+    },
+    {
+      "aircraft_id": 702,
+      "expect": [
+        "Bf 108",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-Bf-108B-1)."
+    },
+    {
+      "aircraft_id": 703,
+      "expect": [
+        "F-89",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://planesoffame.org/aircraft/plane-F-89J)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

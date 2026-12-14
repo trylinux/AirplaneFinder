@@ -1,0 +1,63 @@
+{
+  "museum_id": 97,
+  "aircraft_patches": [
+    {
+      "id": 1937,
+      "expect": [
+        "Montgomery Glider",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Montgomery",
+          "replica"
+        ]
+      },
+      "why": "Reproduction built by Norman Ward, donated 1985, per the museum."
+    },
+    {
+      "id": 1944,
+      "expect": [
+        "BD-5",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "BD-5",
+          "BD5",
+          "Acrostar",
+          "Micro",
+          "Micro Jet",
+          "MicroJet"
+        ]
+      },
+      "why": "Piston BD-5 (55 hp Hirth) painted as the film BD-5J, per the museum."
+    },
+    {
+      "id": 1935,
+      "expect": [
+        "A-4",
+        "142227"
+      ],
+      "set": {
+        "construction_number": "11481"
+      },
+      "why": "c/n 11481 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 1946,
+      "expect": [
+        "YO-3",
+        "69-18007"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum says it is in storage."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

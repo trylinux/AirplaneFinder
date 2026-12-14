@@ -1,0 +1,137 @@
+{
+  "museum_id": 2110,
+  "aircraft_patches": [
+    {
+      "id": 17273,
+      "expect": [
+        "An-2",
+        "52+08"
+      ],
+      "set": {
+        "model": "An-26",
+        "aliases": [
+          "An-2",
+          "An2",
+          "Colt",
+          "Kukuruznik",
+          "PZL An-2",
+          "Y-5",
+          "An26"
+        ]
+      },
+      "why": "52+08 is an An-26 per the museum's aircraft table; the record's own description agrees."
+    },
+    {
+      "id": 17348,
+      "expect": [
+        "Mi-2",
+        "96+50"
+      ],
+      "set": {
+        "model": "Mi-24",
+        "variant": "P",
+        "model_name": "Hind",
+        "aliases": [
+          "Mi-2",
+          "Mi2",
+          "Hoplite",
+          "PZL Mi-2",
+          "Mi24P",
+          "Mi-24P"
+        ]
+      },
+      "why": "96+50 is a Mi-24P per the museum's aircraft table."
+    },
+    {
+      "id": 17366,
+      "expect": [
+        "Lim-2",
+        "301"
+      ],
+      "set": {
+        "manufacturer": "Mikoyan-Gurevich",
+        "model": "MiG-15",
+        "variant": "UTI",
+        "aliases": [
+          "Lim-2",
+          "Lim2",
+          "MiG-15bis",
+          "MiG15bis",
+          "Fagot",
+          "Mi G-15",
+          "Mi G-15bis",
+          "MiG-15",
+          "MiG15UTI",
+          "MiG-15UTI"
+        ]
+      },
+      "why": "301 is a MiG-15UTI per the museum's aircraft table."
+    },
+    {
+      "id": 17355,
+      "expect": [
+        "PA-18",
+        "D-EDEW"
+      ],
+      "set": {
+        "model": "J-3",
+        "variant": "C",
+        "model_name": "Cub",
+        "aliases": [
+          "PA-18",
+          "PA18",
+          "L-18",
+          "L18",
+          "Super Cub",
+          "L-21",
+          "Super Cub 95",
+          "SuperCub",
+          "J3C",
+          "J-3C"
+        ]
+      },
+      "why": "D-EDEW is a J-3C Cub per the museum's aircraft table."
+    },
+    {
+      "id": 17298,
+      "expect": [
+        "Gannet",
+        "XL450"
+      ],
+      "set": {
+        "variant": "AEW.3",
+        "aliases": [
+          "Gannet",
+          "Gannet AEW.3",
+          "AEW3"
+        ]
+      },
+      "why": "XL450 is a Gannet AEW.3 (museum table; July 2026 repaint post)."
+    },
+    {
+      "id": 17326,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "94+39"
+      },
+      "why": "Marking per the museum's aircraft table; DB field was blank."
+    },
+    {
+      "id": 17319,
+      "expect": [
+        "La.11",
+        null
+      ],
+      "set": {
+        "tail_number": "D-YLAS"
+      },
+      "why": "Marking per the museum's aircraft table; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

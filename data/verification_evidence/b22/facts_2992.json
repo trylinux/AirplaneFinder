@@ -1,0 +1,75 @@
+{
+ "22968": {
+  "url": "https://www.gotlandsforsvarsmuseum.se/utstallningar-2.html",
+  "serial": null,
+  "variant_site": "SF 37 Viggen",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum calls it SF 37; DB has AJSF 37 - may be an SF 37 later converted, not settled)",
+   "serial 37972 not confirmed: museum names the type only; hangar photo IMG_2749 shows yellow code '10' but no readable serial",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "medium"
+ },
+ "22970": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Hkp 1 / Vertol 44 not mentioned anywhere on museum site; 2025 Flyg & Marin guide names hangar aircraft as J 35 Draken, SF 37 Viggen, SK 60 and Hkp 3 only - possibly gone or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "22969": {
+  "url": "https://www.gotlandsforsvarsmuseum.se/utstallningar-2.html",
+  "serial": "0342x (photo, last digit unclear)",
+  "variant_site": "Hkp 3",
+  "status": "on_display",
+  "f": "Displayed in the aviation hangar in Flygvapnet olive-drab finish with yellow fuselage code 81 and an orange-striped tail boom, engine cowlings opened to show the turbine.",
+  "issues": [
+   "serial read only from photo IMG_2670 (0342?, consistent with DB 03421)",
+   "variant C not stated by museum (site says Hkp 3)"
+  ],
+  "confidence": "medium"
+ },
+ "22965": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "J 32 Lansen not mentioned anywhere on museum site (exhibitions page, Flyg & Marin guide 2025, brochure 2025) - possibly gone, never here, or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "22966": {
+  "url": "https://www.gotlandsforsvarsmuseum.se/utstallningar-2.html",
+  "serial": null,
+  "variant_site": "J 35 Draken",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 35429 / variant F-1 not confirmed: museum names J 35 Draken generically (hangar and a 'beredskapsplats' readiness-position display)",
+   "site does not say how many Drakens; one of the two DB Drakens could not be individually confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "22967": {
+  "url": "https://www.gotlandsforsvarsmuseum.se/utstallningar-2.html",
+  "serial": null,
+  "variant_site": "J 35 Draken",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 35545 / variant J not confirmed: museum names J 35 Draken generically",
+   "site does not say how many Drakens; one of the two DB Drakens could not be individually confirmed"
+  ],
+  "confidence": "low"
+ }
+}

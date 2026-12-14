@@ -1,0 +1,64 @@
+{
+ "16278": {
+  "url": "https://suffolkaviationheritage.org/canberra-cockpit/",
+  "serial": null,
+  "variant_site": "English Electric Canberra (cockpit/nose section; variant not stated)",
+  "status": "on_display",
+  "f": "Only a forward fuselage/cockpit section survives here, shown unrestored in bare, weathered metal on a blue stand in the aircraft hall. No serial or mark is given on the site.",
+  "issues": [
+   "serial not confirmed: WH798 not mentioned anywhere on museum site; identification rests only on an image file named 'canberra-cockpit' in the site's media library",
+   "variant not confirmed (PR.7 not stated by museum)",
+   "DB should note this is a nose/cockpit section, not a complete airframe",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "16281": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a Grasshopper/glider or XK821 anywhere on the museum site, including gallery and media library"
+  ],
+  "confidence": "low"
+ },
+ "16280": {
+  "url": "https://suffolkaviationheritage.org/gallery/",
+  "serial": "XG274",
+  "variant_site": "Hawker Hunter (mark not stated)",
+  "status": "on_display",
+  "f": "A partially restored Hunter in red-and-white training colours with fuselage code 71 and maintenance serial 8710M, displayed in the aircraft hall with an ejection seat and pilot pressure suit beside it; visitors are allowed to sit in the cockpit. The museum shows it being moved by road from its former location.",
+  "issues": [
+   "variant F.6 not confirmed by museum (mark not stated)",
+   "8710M code read from photo"
+  ],
+  "confidence": "high"
+ },
+ "16282": {
+  "url": "https://suffolkaviationheritage.org/",
+  "serial": "XN629",
+  "variant_site": "Hunting Jet Provost (mark not stated)",
+  "status": "under_restoration",
+  "f": "Billed as the museum's current restoration project, this Jet Provost in red-and-white 1 FTS training colours with code 49 is being worked on by volunteers, including a canopy rebuild; the fuselage is exhibited alongside a mannequin and ejection seat while work continues.",
+  "issues": [
+   "serial read only from partial fin marking in delivery photo ('..29') - not stated in text",
+   "variant T.3A not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "16279": {
+  "url": "https://suffolkaviationheritage.org/gallery/",
+  "serial": "XD506",
+  "variant_site": "de Havilland Vampire (mark not stated)",
+  "status": "on_display",
+  "f": "This Vampire was lifted from its previous site in poor condition, with badly deteriorated skin, and the museum's volunteers have since rebuilt the fuselage almost to completion before decals were applied. It now sits in the aircraft display area as one of the restored exhibits.",
+  "issues": [
+   "variant T.11 not confirmed by museum (mark not stated)",
+   "site calls it 'nearly fully restored' - status on_display accepted"
+  ],
+  "confidence": "high"
+ }
+}

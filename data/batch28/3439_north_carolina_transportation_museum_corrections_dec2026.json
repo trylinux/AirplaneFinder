@@ -1,0 +1,31 @@
+{
+  "museum_id": 3439,
+  "aircraft_patches": [
+    {
+      "id": 25789,
+      "expect": [
+        "Flyer",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls its 1903 Wright Flyer a full-size replica."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25787,
+      "expect": [
+        "C-53",
+        "N56V"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The museum says the Piedmont 'Potomac Pacemaker' DC-3 is on display in the Back Shop while volunteers carry on a cosmetic restoration."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

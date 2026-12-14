@@ -1,0 +1,30 @@
+{
+ "16270": {
+  "url": "https://www.rafchapelbigginhill.com/the-gate-guardian-story.html",
+  "serial": "P2921",
+  "variant_site": "Hawker Hurricane (full-size replica; variant not stated)",
+  "status": "on_display",
+  "f": "Purpose-built full-scale Hurricane replica installed in front of the chapel in summer 2010 after a \u00a347,000 appeal by the Friends of St George's Chapel, built by GB Replicas in Norfolk. It wears the P2921 GZ-L markings of Flt Lt Peter Brothers of 32 Squadron, with no underwing roundels and a Blue Peter flag by the cockpit referencing his call sign. Upkeep of both gate guardians passed to the Biggin Hill Memorial Museum Trust on 1 December 2026.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum (and DB description) say full-size replica",
+   "mismatch vs DB: serial \u2014 tail_number null; museum gives marked serial P2921 (code GZ-L), currently only in aliases",
+   "variant: museum gives no mark; DB 'Mk I' is consistent with the marked P2921 but not stated by museum",
+   "first-party: rafchapelbigginhill.com (chapel's own site); gate-guardians.html and ggs-nb.html confirm still in place Nov/Dec 2026"
+  ],
+  "confidence": "high"
+ },
+ "16269": {
+  "url": "https://www.rafchapelbigginhill.com/the-gate-guardian-story.html",
+  "serial": "K9998",
+  "variant_site": "Supermarine Spitfire (full-size replica; variant not stated)",
+  "status": "on_display",
+  "f": "Full-scale Spitfire replica made by GB Replicas and installed outside the chapel in summer 2010, replacing earlier film-set replicas that had stood there since the late 1980s. It carries K9998 QJ-K markings honouring Plt Off Geoffrey Wellum of 92 Squadron, author of 'First Light'. The aircraft received fitted cockpit covers in 2021 and its care moved to the Biggin Hill Memorial Museum Trust on 1 December 2026.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum (and DB description) say full-size replica",
+   "mismatch vs DB: serial \u2014 tail_number null; museum gives marked serial K9998 (code QJ-K), currently only in aliases",
+   "variant: museum gives no mark; DB 'Mk Ia' not stated by museum (K9998 historically a Mk I)",
+   "first-party: rafchapelbigginhill.com (chapel's own site); gate-guardians.html and ggs-nb.html confirm still in place Nov/Dec 2026"
+  ],
+  "confidence": "high"
+ }
+}

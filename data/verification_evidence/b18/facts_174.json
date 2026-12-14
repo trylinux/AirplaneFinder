@@ -1,0 +1,108 @@
+{
+ "7034": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no B-52 nose/cockpit appears in the museum's virtual-tour layout map (which shows every interior and outdoor exhibit) or any other page",
+   "secondary (aviationmuseum.eu) lists a B-52D nose 58-0232 here; 58-0232 falls in the B-52G serial block, so a 'D' label would be wrong for that serial"
+  ],
+  "confidence": "medium"
+ },
+ "7035": {
+  "url": "https://hangar25airmuseum.org/main/at_11.html",
+  "serial": null,
+  "variant_site": "Beech AT-11 Kansan",
+  "status": "on_display",
+  "f": "This AT-11 actually served at the Big Spring Army Air Forces Bombardier School during WWII and has returned to its old base; its wartime maintenance logs came with it from a previous owner. It is kept in airworthy condition.",
+  "issues": [
+   "museum page gives no serial; N88KD per secondary (aviationmuseum.eu), 41-9503 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7036": {
+  "url": "https://hangar25airmuseum.org/main/t_37.html",
+  "serial": "55-4305",
+  "variant_site": "Cessna T-37B Tweet",
+  "status": "on_display",
+  "f": "On loan from the National Museum of the USAF, this jet was trucked in from Arizona in March 1999 and reassembled at the hangar. It had previously been pole-mounted and still lacks its original landing gear, which the museum hopes to replace.",
+  "issues": [
+   "mismatch vs DB: variant (museum says T-37B; DB T-37A; secondary aviationmuseum.eu says A-37A)"
+  ],
+  "confidence": "high"
+ },
+ "7037": {
+  "url": "https://hangar25airmuseum.org/main/harrier.html",
+  "serial": null,
+  "variant_site": "McDonnell Douglas AV-8 Harrier",
+  "status": "on_display",
+  "f": "A first-generation Harrier in green/grey camouflage, displayed on a pad in the outdoor exhibit that opened in 2015.",
+  "issues": [
+   "museum gives no serial or sub-variant (just 'AV-8'); 159238/AV-8C per secondary (aviationmuseum.eu)",
+   "museum credits McDonnell Douglas, DB has Hawker Siddeley as manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "7038": {
+  "url": "https://hangar25airmuseum.org/main/t_33.html",
+  "serial": "N5848F",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Painted in an overall tan/yellow scheme with the civil registration N5848F on the fin, this T-Bird sits inside the hangar. It was flown in to the museum in April 2003 and is described as fully operational.",
+  "issues": [
+   "museum identifies it only by registration N5848F (visible in photo); 56-1573 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "7039": {
+  "url": "https://hangar25airmuseum.org/main/t_33out.html",
+  "serial": "57-0606",
+  "variant_site": "Lockheed T-33A Shooting Star",
+  "status": "on_display",
+  "f": "Marked with buzz number TR-606 and tail number 70606, this T-33 was among the museum's first aircraft, arriving in early 1999. It now stands in the outdoor exhibit opened in 2015.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7040": {
+  "url": "https://hangar25airmuseum.org/main/f_100.html",
+  "serial": "56-3982",
+  "variant_site": "North American F-100F Super Sabre",
+  "status": "on_display",
+  "f": "Volunteers spent about a week sanding this two-seater before it was professionally repainted in Vietnam-era camouflage with period markings. It is displayed outdoors, nose gear marked 982.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7041": {
+  "url": "https://hangar25airmuseum.org/main/t_28.html",
+  "serial": null,
+  "variant_site": "North American T-28A Trojan",
+  "status": "on_display",
+  "f": "This silver T-28A was flown into the museum in April 2003 and is kept fully operational, displayed inside the hangar.",
+  "issues": [
+   "museum page gives no serial; N6FY per secondary (aviationmuseum.eu), 49-1544 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7042": {
+  "url": "https://hangar25airmuseum.org/main/t_38.html",
+  "serial": "64-13198",
+  "variant_site": "Northrop T-38A Talon",
+  "status": "on_display",
+  "f": "After service at Laredo AFB and Williams AFB, this Talon went into storage at Davis-Monthan in 1992. The museum received it on loan from the National Museum of the USAF in March 2001, and volunteers assembled and painted it for display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "7043": {
+  "url": "https://hangar25airmuseum.org/main/virtual.html",
+  "serial": null,
+  "variant_site": "A-10 (exhibit hotspot only)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum's virtual-tour map has an 'a_10' photo hotspot inside the hangar, but the image is missing and there is no A-10 page; nose section per secondary (aviationmuseum.eu)"
+  ],
+  "confidence": "low"
+ }
+}

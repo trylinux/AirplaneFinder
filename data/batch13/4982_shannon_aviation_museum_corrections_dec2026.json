@@ -1,0 +1,100 @@
+{
+  "museum_id": 4982,
+  "aircraft_patches": [
+    {
+      "id": 32109,
+      "expect": [
+        "Jaguar",
+        null
+      ],
+      "set": {
+        "variant": "GR1"
+      },
+      "why": "Jaguar GR1 per the museum's own page."
+    },
+    {
+      "id": 32114,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Spitfire cockpit replica",
+          "Spitfire",
+          "replica"
+        ]
+      },
+      "why": "Replica cockpit and fuselage section built by Richard Jones, per the museum."
+    },
+    {
+      "id": 32106,
+      "expect": [
+        "Buccaneer",
+        null
+      ],
+      "set": {
+        "tail_number": "XX897"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 32107,
+      "expect": [
+        "One-Eleven",
+        null
+      ],
+      "set": {
+        "tail_number": "G-AVMZ"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 32108,
+      "expect": [
+        "Lightning",
+        null
+      ],
+      "set": {
+        "tail_number": "XM144"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 32111,
+      "expect": [
+        "PA-28",
+        null
+      ],
+      "set": {
+        "tail_number": "EI-COZ"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 32112,
+      "expect": [
+        "150",
+        null
+      ],
+      "set": {
+        "tail_number": "EI-CIN"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 32113,
+      "expect": [
+        "337",
+        null
+      ],
+      "set": {
+        "tail_number": "G-BTVV"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

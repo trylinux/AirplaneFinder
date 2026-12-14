@@ -1,0 +1,52 @@
+{
+  "museum_id": 110,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 5701,
+      "expect": [
+        "P-51",
+        "44-73436"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The P-51D is on the museum's collection list (olympicflightmuseum.com/collection)."
+    },
+    {
+      "aircraft_id": 5702,
+      "expect": [
+        "AH-1",
+        "77-22791"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The AH-1S is on the museum's collection list (olympicflightmuseum.com/collection)."
+    },
+    {
+      "aircraft_id": 5703,
+      "expect": [
+        "HH-1",
+        "157183"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The HH-1K is on the museum's collection list (olympicflightmuseum.com/collection)."
+    },
+    {
+      "aircraft_id": 5704,
+      "expect": [
+        "HH-43",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The HH-43 is on the museum's collection list (olympicflightmuseum.com/collection)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

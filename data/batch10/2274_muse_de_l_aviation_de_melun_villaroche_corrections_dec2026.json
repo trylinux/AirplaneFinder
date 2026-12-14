@@ -1,0 +1,82 @@
+{
+  "museum_id": 2274,
+  "aircraft_patches": [
+    {
+      "id": 19197,
+      "expect": [
+        "AD-4",
+        "F-AZFN"
+      ],
+      "set": {
+        "construction_number": "7609",
+        "aliases": [
+          "AD4",
+          "AD-4N",
+          "A-1 Skyraider",
+          "AD4N",
+          "Sky Raider",
+          "Skyraider",
+          "125716"
+        ]
+      },
+      "why": "c/n 7609, BuAer 125716, per the museum's own page."
+    },
+    {
+      "id": 19201,
+      "expect": [
+        "TBM",
+        "F-AZJA"
+      ],
+      "set": {
+        "aliases": [
+          "TBM",
+          "TBM-3E",
+          "Avenger",
+          "TBF",
+          "TBM3E",
+          "Tarpon",
+          "Turkey",
+          "85869"
+        ]
+      },
+      "why": "Serial 85869 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 19212,
+      "expect": [
+        "1002",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration per the museum's own page."
+    },
+    {
+      "aircraft_id": 19190,
+      "expect": [
+        "Blenheim",
+        "10040"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Blenheim wrecks being combined into one aircraft per the museum's own page."
+    },
+    {
+      "aircraft_id": 19191,
+      "expect": [
+        "Blenheim",
+        "10184"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Blenheim wrecks being combined into one aircraft per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,29 @@
+{
+ "12722": {
+  "url": "https://www.gctc.ru/main.php?id=2997",
+  "serial": null,
+  "variant_site": "UTI MiG-15 (MiG-15UTI)",
+  "status": "on_display",
+  "f": "This two-seat MiG-15UTI trainer is identified with the flight training of Gagarin and the rest of the first cosmonaut group. After a lengthy restoration it was unveiled as a monument on the Training Centre's own grounds at the Cosmonautics Day ceremony on 12 April 2015.",
+  "issues": [
+   "serial unverified: first-party pages (gctc.ru, the Centre's own site) give no bort number for the preserved aircraft; DB tail '19' not confirmed",
+   "location nuance: displayed as an outdoor monument on the Centre's grounds, not inside the museum building in the Star City residential zone",
+   "site has no complete aircraft list",
+   "DB note on the crash aircraft is consistent with gctc.ru main.php?id=362 (UTI MiG-15 bort 18, Gagarin and Seryogin)"
+  ],
+  "confidence": "medium"
+ },
+ "12723": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "gctc.ru museum page (main.php?id=5745) lists exhibits only by category (spacecraft mock-ups, trainers, suits) and names no Soyuz-2 descent module; site searches turned up the 1968 Soyuz-2/Soyuz-3 docking mission and the Soyuz-2 launch vehicle, but no preserved capsule",
+   "museum tours suspended since 16.06.2025 during renovation of the Cosmonauts' House (per main.php?id=5745); exhibit visibility currently uncertain"
+  ],
+  "confidence": "low"
+ }
+}

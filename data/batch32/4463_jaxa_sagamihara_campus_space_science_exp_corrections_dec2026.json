@@ -1,0 +1,30 @@
+{
+  "museum_id": 4463,
+  "aircraft_patches": [
+    {
+      "id": 29098,
+      "expect": [
+        "M-3S",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "ISAS's visitor page says the outdoor display holds full-scale models (原寸模型) of the M-3SII and M-V rockets."
+    },
+    {
+      "id": 29097,
+      "expect": [
+        "M-V",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "ISAS's English visitor page describes the outdoor M-V as a full-scale model."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

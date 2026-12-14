@@ -1,0 +1,16 @@
+{
+  "museum_id": 285,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "http://www.cafjayhawks.org/"
+    },
+    "set": {
+      "website": "https://commemorativeairforce.org/units/44"
+    },
+    "why": "cafjayhawks.org now redirects to a placeholder that only links to Facebook; CAF HQ's unit page lists the wing's three aircraft."
+  }
+}

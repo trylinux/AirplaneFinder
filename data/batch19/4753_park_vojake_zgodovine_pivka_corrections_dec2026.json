@@ -1,0 +1,41 @@
+{
+  "museum_id": 4753,
+  "aircraft_patches": [
+    {
+      "id": 31911,
+      "expect": [
+        "SA 341",
+        null
+      ],
+      "set": {
+        "tail_number": "TO-001"
+      },
+      "why": "'Velenje TO-001' per the museum."
+    },
+    {
+      "id": 31912,
+      "expect": [
+        "212",
+        null
+      ],
+      "set": {
+        "tail_number": "S5-HPB",
+        "aliases": [
+          "AB212",
+          "AB 212",
+          "Bell 212",
+          "Twin Huey",
+          "S5-HPB",
+          "Huey",
+          "Iroquois",
+          "TwinHuey",
+          "Bravo"
+        ]
+      },
+      "why": "S5-HPB 'Bravo' per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,36 @@
+{
+  "museum_id": 2712,
+  "aircraft_patches": [
+    {
+      "id": 21280,
+      "expect": [
+        "7",
+        "CF-OGF"
+      ],
+      "set": {
+        "manufacturer": "Champion"
+      },
+      "why": "The museum's aviation list credits the 7KC Olympia to Champion."
+    },
+    {
+      "id": 21320,
+      "expect": [
+        "BJ-2",
+        "C-GUAG"
+      ],
+      "set": {
+        "model": "JB-2",
+        "aliases": [
+          "BJ2",
+          "BJ-2",
+          "RAF 2000",
+          "Haseloh gyroplane"
+        ]
+      },
+      "why": "The museum's aviation list names it the Haseloh JB-2."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

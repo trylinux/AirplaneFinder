@@ -1,0 +1,51 @@
+{
+ "25860": {
+  "url": "https://www.pope.af.mil/News/Article-Display/Article/242372/popes-air-park-preserves-history/",
+  "serial": "50-0128",
+  "variant_site": "C-119C (NMUSAF loan list); Pope FAQ calls it a C-119 Packet",
+  "status": "on_display",
+  "f": "C-119C 50-0128, lent by the National Museum of the USAF and maintained by the 43rd AMXS, is one of four transports in the Pope air park near Reilly Road and Sidewinder Street. It represents the Flying Boxcars the 464th Troop Carrier Wing brought to Pope in 1954 and flew there until 1958.",
+  "issues": [
+   "mismatch vs DB: variant (DB C-119G; NMUSAF loan list on af.mil says C-119C, consistent with a 50- serial)",
+   "stored copy",
+   "Pope article mislabels the type as Boeing (site error, not a DB issue)"
+  ],
+  "confidence": "medium"
+ },
+ "25859": {
+  "url": "https://www.pope.af.mil/News/Article-Display/Article/242372/popes-air-park-preserves-history/",
+  "serial": "54-0669",
+  "variant_site": "C-123K Provider",
+  "status": "on_display",
+  "f": "C-123K 54-0669 is on loan from the National Museum of the USAF to Pope Army Airfield under the 43rd AMXS and stands in the air park. It stands for the Providers that succeeded the C-119 at Pope in 1958 before giving way to the C-130.",
+  "issues": [
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "25858": {
+  "url": "https://www.pope.af.mil/News/Article-Display/Article/242372/popes-air-park-preserves-history/",
+  "serial": "70-1269",
+  "variant_site": "C-130E Hercules",
+  "status": "on_display",
+  "f": "C-130E 70-1269 is on loan from the National Museum of the USAF, looked after by the 43rd AMXS, and stands in the Pope air park. It marks the Hercules era at Pope, which began in 1963; the base article does not say this airframe is the first-arriving 'The North Carolina'.",
+  "issues": [
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "25861": {
+  "url": "https://www.pope.af.mil/News/Article-Display/Article/242372/popes-air-park-preserves-history/",
+  "serial": "44-76462",
+  "variant_site": "TC-47B (NMUSAF loan list); Pope article: C-47 Skytrain 'Jungle Skipper'",
+  "status": "on_display",
+  "f": "The air park C-47, displayed as 'Jungle Skipper' near the gates, honors the Skytrains that trained airborne and parachute troops at Pope during World War II. The National Museum of the USAF lists the airframe lent to Pope as TC-47B 44-76462.",
+  "issues": [
+   "mismatch vs DB: serial (DB 39098 / c/n 16046 from Aerial Visuals as Navy R4D-6; NMUSAF loan list on af.mil gives TC-47B 44-76462)",
+   "mismatch vs DB: variant (DB R4D-6; af.mil says TC-47B)",
+   "stored copy",
+   "only one C-47 on site; identity of the airframe needs a decision"
+  ],
+  "confidence": "medium"
+ }
+}

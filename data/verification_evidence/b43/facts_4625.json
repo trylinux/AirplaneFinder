@@ -1,0 +1,16 @@
+{
+ "29886": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - parent Muzeum Zamojskie site (first-party, muzeum-zamojskie.pl) describes the Arsenal branch's permanent exhibitions but lists no aircraft; no mention of Iskra/TS-11 found via the site's own search",
+   "unverified: dedicated branch site muzeumarsenal.pl (first-party, run by Muzeum Zamojskie) unreachable - curl connection reset on every attempt; WebFetch not available (needed approval)",
+   "DB museum name outdated: Muzeum Barwy i Oręża 'Arsenał' closed in 2010 and reopened as Muzeum Fortyfikacji i Broni 'Arsenał', Oddział Muzeum Zamojskiego (per parent museum page)",
+   "DB website should likely be http://www.muzeumarsenal.pl rather than the parent museum homepage"
+  ],
+  "confidence": "low"
+ }
+}

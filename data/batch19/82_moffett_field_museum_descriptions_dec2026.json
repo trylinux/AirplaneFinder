@@ -1,0 +1,44 @@
+{
+  "_note": "Descriptions for Moffett Field Museum (museum id 82), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 82,
+  "source_slug": "museum-82",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 1909,
+      "expect": [
+        "AV-8",
+        null
+      ],
+      "url": "https://www.moffettfieldmuseum.org/projects.html",
+      "description": "Cockpit section of an AV-8A Harrier, fully refurbished by museum volunteers and set up so visitors can climb in."
+    },
+    {
+      "id": 1910,
+      "expect": [
+        "U-2",
+        "56-6681"
+      ],
+      "url": "https://www.moffettfieldmuseum.org/exhibits.html",
+      "description": "A U-2C flown by NASA, listed among the airpark highlights."
+    },
+    {
+      "id": 1911,
+      "expect": [
+        "TF-104",
+        "28+09"
+      ],
+      "url": "https://www.moffettfieldmuseum.org/exhibits.html",
+      "description": "A two-seat TF-104G Starfighter that served with NASA; its full restoration for display was reported as nearly finished."
+    },
+    {
+      "id": 1913,
+      "expect": [
+        "TP-3",
+        "151370"
+      ],
+      "url": "https://www.moffettfieldmuseum.org/exhibits.html",
+      "description": "A hands-on P-3 cockpit section that visitors can enter."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "museum_id": 1922,
+  "aircraft_patches": [
+    {
+      "id": 15001,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum's display-team page calls 'Lucy' a Mark IX replica."
+    },
+    {
+      "id": 15003,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "variant": "E",
+        "is_replica": true,
+        "aliases": [
+          "Bf109",
+          "Me 109",
+          "Me109",
+          "BAPC.525",
+          "Emil",
+          "Bf 109E"
+        ]
+      },
+      "why": "The museum calls it a full-scale Bf 109E replica (used in SAS Rogue Heroes); the S-199/Buchón/Gustav aliases belong to later G-model derivatives."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

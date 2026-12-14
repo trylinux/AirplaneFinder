@@ -1,0 +1,28 @@
+{
+  "museum_id": 4722,
+  "aircraft_patches": [
+    {
+      "id": 31089,
+      "expect": [
+        "500",
+        null
+      ],
+      "set": {
+        "tail_number": "N6252X"
+      },
+      "why": "The museum: Aero Commander N6252X, built 1962, donated by Bridger Aerospace in 2022."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://en.wikipedia.org/wiki/Museum_of_Flight_and_Aerial_Firefighting"
+    },
+    "set": {
+      "website": "https://www.museumofflight.us"
+    },
+    "why": "The record pointed at Wikipedia; museumofflight.us is the museum's own site ('Museum of Flight & Aerial Firefighting')."
+  }
+}

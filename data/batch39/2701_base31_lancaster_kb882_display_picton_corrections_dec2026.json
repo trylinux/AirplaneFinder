@@ -1,0 +1,19 @@
+{
+  "museum_id": 2701,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20486,
+      "expect": [
+        "Lancaster",
+        "KB882"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.base31.ca/district/directory/exhibition-hall)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

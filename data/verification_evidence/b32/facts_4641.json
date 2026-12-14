@@ -1,0 +1,30 @@
+{
+ "30282": {
+  "url": "https://ilot.lukasiewicz.gov.pl/nowosci-lotnicze-na-12-nocy-w-instytucie-lotnictwa/",
+  "serial": null,
+  "variant_site": "PZL I-22 Iryda",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party (Institute's own site): 2023 'Noc w Instytucie Lotnictwa' announcement names an I-22 Iryda among historic aircraft viewable across the Institute grounds; no airframe-specific page",
+   "serial unverified: site gives no serial (DB alias 1ANP01-05 / AN001-01 not confirmed)",
+   "site has no complete aircraft list",
+   "dedicated page noc_2016/i-22-iryda returned 404 to curl and WebFetch"
+  ],
+  "confidence": "low"
+ },
+ "30281": {
+  "url": "https://ilot.lukasiewicz.gov.pl/en/renovation-of-jak-23-is-done/",
+  "serial": null,
+  "variant_site": "Jak-23",
+  "status": "on_display",
+  "f": "Restored by a volunteer group of Institute and Engineering Design Center engineers led by Krzysztof Szafran; the aircraft belongs to the Polish Army Museum (Muzeum Wojska Polskiego) in Warsaw, which cooperated on the work. It was later listed among historic aircraft viewable on the Institute grounds (2023).",
+  "issues": [
+   "stored copy: renovation article read only via WebFetch stored copy (curl 404); PL version zakonczono-renowacje-samolotu-jak-23 unreachable",
+   "first-party (Institute's own site); presence on grounds also per 2023 event page https://ilot.lukasiewicz.gov.pl/nowosci-lotnicze-na-12-nocy-w-instytucie-lotnictwa/",
+   "serial unverified: site gives no registration (SP-GLK not confirmed)",
+   "site has no complete aircraft list"
+  ],
+  "confidence": "medium"
+ }
+}

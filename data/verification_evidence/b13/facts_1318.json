@@ -1,0 +1,223 @@
+{
+ "12226": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/voenno-transportnyy-samolet-li-2-sssr/",
+  "serial": null,
+  "variant_site": "Li-2",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: bort 17 and c/n 18438101 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "12227": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-shturmovik-il-2-sssr/",
+  "serial": "bort 151",
+  "variant_site": "Il-2 type 3 (mock-up)",
+  "status": "on_display",
+  "f": "Full-scale mock-up of an Il-2 type 3 built in 1995 by the Tushino machine-building plant with VDA, painted as bort 151 of the 66th Ground Attack Air Regiment, Kiev Special Military District, at Kurovitse airfield in 1941.",
+  "issues": [
+   "mismatch vs DB: serial (museum bort 151, DB tail 21)",
+   "replica not noted (is_replica=false; museum calls it a mock-up)"
+  ],
+  "confidence": "high"
+ },
+ "12228": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-khauker-kharrikeyn-mk-ii-velikobritaniya/",
+  "serial": "bort 11",
+  "variant_site": "Hurricane IIA (mock-up with original parts)",
+  "status": "on_display",
+  "f": "Reconstruction of a Northern Fleet Air Force Hurricane IIA (bort 11, 1942-44) built around genuine fuselage truss, centre-section, engine cowlings and undercarriage.",
+  "issues": [
+   "mismatch vs DB: variant (museum IIA, DB Mk IIB)",
+   "replica not noted (museum: mock-up incorporating original fragments)"
+  ],
+  "confidence": "high"
+ },
+ "12229": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-bell-r-63-kingkobra-ssha/",
+  "serial": "bort 08; c/n 44011",
+  "variant_site": "P-63A Kingcobra",
+  "status": "on_display",
+  "f": "Restored P-63A, bort 08, works no. 44011, which served with the 940th Fighter Air Regiment (190th Fighter Air Division) at Baikovo airfield on Shumshu in the Kurils in 1945; restored by the Aviation Restoration Group and handed to the museum on 25 May 2002.",
+  "issues": [
+   "mismatch vs DB: variant (museum P-63A, DB variant null)",
+   "DB construction_number null; museum gives c/n 44011 (settles the P-63 vs P-39 question in favour of P-63A)"
+  ],
+  "confidence": "high"
+ },
+ "12230": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-i-16-sssr/",
+  "serial": "bort 91",
+  "variant_site": "I-16 type 10 (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up of an I-16 type 10 in the markings of bort 91, a Kalinin Front air-defence fighter based at Budovo in 1941.",
+  "issues": [
+   "mismatch vs DB: serial (museum bort 91, DB tail 61)",
+   "mismatch vs DB: variant (museum type 10, DB null)",
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12231": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-la-5-sssr/",
+  "serial": "bort 15",
+  "variant_site": "La-5 (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up representing bort 15 of Hero of the Soviet Union G.D. Kostylev, 4th Guards Fighter Air Regiment of the Baltic Fleet Air Force.",
+  "issues": [
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12232": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-lagg-3-sssr/",
+  "serial": "bort 43",
+  "variant_site": "LaGG-3 (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up painted as bort 43 of the Black Sea Fleet's 9th Fighter Air Regiment, flown by Sr Lt Shchipov in 1943.",
+  "issues": [
+   "mismatch vs DB: serial (museum bort 43, DB tail 24)",
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12233": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-yak-3-sssr/",
+  "serial": "bort 07",
+  "variant_site": "Yak-3 (mock-up)",
+  "status": "on_display",
+  "f": "Mock-up built in March 1995 by the Strela production association in Orenburg (Plant No. 47), marked as bort 07 of the 270th Fighter Regiment, 203rd Fighter Air Division.",
+  "issues": [
+   "replica not noted (is_replica=false)",
+   "minor: museum bort written 07, DB tail 7"
+  ],
+  "confidence": "high"
+ },
+ "12234": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-messershmitt-bf-109f-2-germaniya/",
+  "serial": null,
+  "variant_site": "Bf 109F-2 (mock-up)",
+  "status": "on_display",
+  "f": "Mock-up by NPK Antares with the Tushino plant under VDA, finished as the Bf 109F-2 of W. Brandl, commander of II./JG 3 'Udet', based near Smolensk in summer 1941.",
+  "issues": [
+   "mismatch vs DB: variant (museum F-2, DB F)",
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12235": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-bombardirovshchik-il-4-sssr/",
+  "serial": "c/n 17404",
+  "variant_site": "Il-4",
+  "status": "on_display",
+  "f": "Il-4 c/n 17404, built at Plant 126 in early 1945 and flown by the 10th Bomber Air Regiment, 9th Air Army; it force-landed near Muraveyka in Primorye during the 1945 war with Japan after an engine failure, was recovered by the Poisk club and restored by the Aviation Restoration Group, arriving at the museum on 18 August 2004.",
+  "issues": [
+   "museum gives no bort number; DB tail 2 not confirmed by museum"
+  ],
+  "confidence": "high"
+ },
+ "12236": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-shturmovik-su-25-sssr/",
+  "serial": null,
+  "variant_site": "Su-25",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: bort 12 and c/n 25508103012 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "12237": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-mig-29-sssr/",
+  "serial": "bort 26; works no. 1616",
+  "variant_site": "MiG-29 (9-13, production reference airframe)",
+  "status": "on_display",
+  "f": "Production-standard reference MiG-29 of type 9-13, bort 26, which after 98 flights went to the Mikoyan plant in late 1986 for test work on handling with drop tanks and a modified control system; it made 488 flights in total and came to the museum in 1994.",
+  "issues": [
+   "mismatch vs DB: serial (museum 'works no. 1616', DB c/n 2960705560; 1616 may be a line/fuselage number - unresolved)",
+   "DB tail_number null though bort 26 confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "12238": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/boevoy-vertolet-mi-24d-sssr/",
+  "serial": null,
+  "variant_site": "Mi-24D",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic: bort 115 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "12239": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/vertolet-desantno-transportnyy-mi-8-mt-sssr/",
+  "serial": null,
+  "variant_site": "Mi-8MT",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: variant (museum Mi-8MT, DB null)",
+   "museum page is type-generic: bort 68 and c/n 9710819 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "12240": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-nakadzima-ki-43-khayabusa-yaponiya/",
+  "serial": null,
+  "variant_site": "Ki-43 Hayabusa (mock-up with original parts)",
+  "status": "on_display",
+  "f": "Reconstruction incorporating a wing, three-blade propeller and 14-cylinder radial recovered on Shumshu in 1990 by an expedition of the newspaper Vozdushny Transport; the parts were airlifted to Moscow in an An-12 and restored by the Aviation Restoration Group.",
+  "issues": [
+   "replica not noted (is_replica=false; composite with original parts)"
+  ],
+  "confidence": "high"
+ },
+ "12241": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-bombardirovshchik-su-2-sssr/",
+  "serial": "bort 27",
+  "variant_site": "Su-2 (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up as bort 27 of a separate ground-attack group of the 8th Air Army, Stalingrad Front, 1942.",
+  "issues": [
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12242": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-di-6-sssr/",
+  "serial": "bort 3",
+  "variant_site": "DI-6Sh (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up of a DI-6Sh as bort 3 of the 6th Air Regiment, Leningrad Front, at Mayeniemi airfield in 1941.",
+  "issues": [
+   "mismatch vs DB: variant (museum DI-6Sh, DB null)",
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12243": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-i-15bis-i-152-sssr/",
+  "serial": "bort 14",
+  "variant_site": "I-15bis (I-152) (mock-up)",
+  "status": "on_display",
+  "f": "1995 Tushino/Avion mock-up as bort 14 of the Baltic Fleet's 71st Fighter Air Regiment, based on Lavensari island in 1941.",
+  "issues": [
+   "replica not noted (is_replica=false)"
+  ],
+  "confidence": "high"
+ },
+ "12244": {
+  "url": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-legkiy-bombardirovshchik-po-2lnb-sssr/",
+  "serial": "bort 14",
+  "variant_site": "U-2LNB (Po-2LNB) (mock-up with original parts)",
+  "status": "on_display",
+  "f": "Mock-up made by Avion in August 2001 as bort 14 of the 46th Guards Taman Night Bomber Regiment, with fabric-covered surfaces, working control linkages, an electrically spun propeller and genuine U-2 engine parts, propeller, wheels and cockpit instruments.",
+  "issues": [
+   "mismatch vs DB: variant (museum U-2LNB, DB null)",
+   "replica not noted (is_replica=false; DB description also omits that it is a mock-up)"
+  ],
+  "confidence": "high"
+ }
+}

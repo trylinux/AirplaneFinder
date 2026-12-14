@@ -1,0 +1,2220 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-07",
+  "note": "Combined duplicate review, batches 1-7 plus a database-wide sweep. Every delete is guarded on museum link, model and tail. Survivor patches run only after their delete (requires_delete). Run dry first; --apply --delete to write.",
+  "deletes": [
+    {
+      "id": 26595,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3615,
+      "why": "[S] duplicate of 26594 (UH-1 -, museum 3615). Its own description says it is a duplicate of 26594 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26473,
+      "expect": [
+        "ADM-20",
+        null
+      ],
+      "museum_id": 3602,
+      "why": "[S] duplicate of 26471 (ADM-20 -, museum 3602). Its own description says it is a duplicate of 26471 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31095,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "museum_id": 3859,
+      "why": "[S] duplicate of 27255 (T-33A 51-4489, museum 3859). Its own description says it is a duplicate of 27255 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31094,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3857,
+      "why": "[S] duplicate of 27253 (UH-1H 69-15660, museum 3857). Its own description says it is a duplicate of 27253 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31090,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 4723,
+      "why": "[S] duplicate of 27247 (UH-1F 65-7953, museum 3855). Its own description says it is a duplicate of 27247 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26492,
+      "expect": [
+        "Barracuda",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26481 (Barracuda -, museum 3603). Its own description says it is a duplicate of 26481 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26486,
+      "expect": [
+        "CG-4",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26485 (CG-4A -, museum 3603). Its own description says it is a duplicate of 26485 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26493,
+      "expect": [
+        "KR-2",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26482 (KR-2 -, museum 3603). Its own description says it is a duplicate of 26482 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26490,
+      "expect": [
+        "Messenger",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26479 (Messenger -, museum 3603). Its own description says it is a duplicate of 26479 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26494,
+      "expect": [
+        "Osprey",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26483 (Osprey-2 -, museum 3603). Its own description says it is a duplicate of 26483 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26491,
+      "expect": [
+        "Special",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26480 (Special N3203, museum 3603). Its own description says it is a duplicate of 26480 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31093,
+      "expect": [
+        "C-130",
+        null
+      ],
+      "museum_id": 4725,
+      "why": "[S] duplicate of 27243 (C-130E 63-7861, museum 3853). Its own description says it is a duplicate of 27243 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31092,
+      "expect": [
+        "F-86",
+        null
+      ],
+      "museum_id": 4725,
+      "why": "[S] duplicate of 27245 (F-86E 23351, museum 3853). Its own description says it is a duplicate of 27245 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 31091,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "museum_id": 4724,
+      "why": "[S] duplicate of 27246 (T-33A 56-3661, museum 3854). Its own description says it is a duplicate of 27246 created by the September 2026 top-up/reconcile pass."
+    },
+    {
+      "id": 26489,
+      "expect": [
+        "SE.5",
+        null
+      ],
+      "museum_id": 3603,
+      "why": "[S] duplicate of 26478 (S.E.5A N1031G, museum 3603). Same three-quarter-scale S.E.5A replica as 26478; part of the same Wurtsmith double import as 26490-26494, which are self-declared duplicates."
+    },
+    {
+      "id": 37567,
+      "expect": [
+        "BN-2A",
+        "5X-UAS"
+      ],
+      "museum_id": 805,
+      "why": "[P] duplicate of 10670 (BN-2A Mk.III 5X-UAS, museum 805). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37563,
+      "expect": [
+        "SE.210",
+        "I-DABA"
+      ],
+      "museum_id": 805,
+      "why": "[P] duplicate of 10667 (SE-210VI-N I-DABA, museum 805). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37580,
+      "expect": [
+        "727",
+        "J2-KBA"
+      ],
+      "museum_id": 6136,
+      "why": "[P] duplicate of 9929 (727-191 J2-KBA, museum 6136). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37583,
+      "expect": [
+        "Harvard",
+        "7449"
+      ],
+      "museum_id": 6134,
+      "why": "[P] duplicate of 9934 (Harvard Mk III 7449, museum 6134). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37584,
+      "expect": [
+        "Vampire",
+        "235"
+      ],
+      "museum_id": 6134,
+      "why": "[P] duplicate of 9932 (Vampire FB.52 235, museum 6134). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37602,
+      "expect": [
+        "An-12",
+        "CCCP-12114"
+      ],
+      "museum_id": 6089,
+      "why": "[P] duplicate of 10687 (An-12BP CCCP-12114, museum 6089). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37846,
+      "expect": [
+        "Harvard",
+        "7732"
+      ],
+      "museum_id": 669,
+      "why": "[P] duplicate of 9940 (Harvard III 7732, museum 669). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37717,
+      "expect": [
+        "PA-28R",
+        "TS-APC"
+      ],
+      "museum_id": 841,
+      "why": "[P] duplicate of 10719 (PA-28R-200 TS-APC, museum 841). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37719,
+      "expect": [
+        "SE.3130",
+        "L51-003"
+      ],
+      "museum_id": 841,
+      "why": "[P] duplicate of 10721 (SE 3130 L51-003, museum 841). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38191,
+      "expect": [
+        "SE.3130",
+        "L51003"
+      ],
+      "museum_id": 6078,
+      "why": "[P] duplicate of 10800 (SE 3130 L51003, museum 6078). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37988,
+      "expect": [
+        "SE.3160",
+        "L61-204"
+      ],
+      "museum_id": 6076,
+      "why": "[P] duplicate of 10792 (SE 3160 L61-204, museum 6076). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37992,
+      "expect": [
+        "727",
+        "CN-CCG"
+      ],
+      "museum_id": 836,
+      "why": "[P] duplicate of 10794 (727-200 CN-CCG, museum 836). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37993,
+      "expect": [
+        "737",
+        "CN-RMI"
+      ],
+      "museum_id": 836,
+      "why": "[P] duplicate of 10795 (737-200 CN-RMI, museum 836). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37994,
+      "expect": [
+        "737",
+        "CN-RMK"
+      ],
+      "museum_id": 836,
+      "why": "[P] duplicate of 10796 (737-200 CN-RMK, museum 836). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38368,
+      "expect": [
+        "Harvard",
+        "7289"
+      ],
+      "museum_id": 690,
+      "why": "[P] duplicate of 38194 (Harvard Mk IIA 7289, museum 690). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38366,
+      "expect": [
+        "SA 330",
+        "123"
+      ],
+      "museum_id": 690,
+      "why": "[P] duplicate of 38201 (SA-330C 123, museum 690). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38388,
+      "expect": [
+        "SA 316",
+        "611"
+      ],
+      "museum_id": 692,
+      "why": "[P] duplicate of 38262 (SA-316B 611, museum 692). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38389,
+      "expect": [
+        "SA 321",
+        "314"
+      ],
+      "museum_id": 692,
+      "why": "[P] duplicate of 38261 (SA-321L 314, museum 692). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38375,
+      "expect": [
+        "DC-4",
+        "ZS-AUB"
+      ],
+      "museum_id": 693,
+      "why": "[P] duplicate of 38266 (DC-4 ZS-AUB, museum 693). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37621,
+      "expect": [
+        "F-5",
+        "7579"
+      ],
+      "museum_id": 646,
+      "why": "[P] duplicate of 9561 (F-5 7579, museum 646). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37618,
+      "expect": [
+        "Mi-24",
+        "7403"
+      ],
+      "museum_id": 646,
+      "why": "[P] duplicate of 9564 (Mi-24A 7403, museum 646). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 37616,
+      "expect": [
+        "MiG-21",
+        "4326"
+      ],
+      "museum_id": 646,
+      "why": "[P] duplicate of 9559 (MiG-21PF 4326, museum 646). Same museum, same serial: a second seed import of the same airframe."
+    },
+    {
+      "id": 38393,
+      "expect": [
+        "CL-13",
+        "361"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38208 (Sabre Mk 6 361, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38394,
+      "expect": [
+        "CL-13",
+        "367"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38209 (Sabre Mk 6 367, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38425,
+      "expect": [
+        "S-51",
+        "A-1"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38210 (S-51 A1, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38426,
+      "expect": [
+        "S-55",
+        "A-4"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38238 (S-55C A4, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38415,
+      "expect": [
+        "SA 330",
+        "190"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38219 (XTP-1 190, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38419,
+      "expect": [
+        "SE 3130",
+        "15"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38221 (Alouette II SE.3130 15, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38414,
+      "expect": [
+        "SA 330",
+        "175"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38218 (SA-330H 175, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38416,
+      "expect": [
+        "SA 330",
+        "129"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38217 (SA-330C 129, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38420,
+      "expect": [
+        "SE 3130",
+        "29"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38222 (Alouette III SE.3160 29, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38412,
+      "expect": [
+        "XH-1",
+        null
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38227 (XH-1 001, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38413,
+      "expect": [
+        "AH-2",
+        "XDM"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38215 (XH-2 683, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38431,
+      "expect": [
+        "C4M",
+        "987"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38202 (Kudu C4M 987, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38390,
+      "expect": [
+        "Cheetah",
+        "847"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38204 (Cheetah D2 847, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38396,
+      "expect": [
+        "Ventura",
+        "6487"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38213 (Ventura Mk V 6487, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38397,
+      "expect": [
+        "Ventura",
+        "6498"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38214 (Ventura Mk V 6498, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38417,
+      "expect": [
+        "SA 321",
+        "309"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38216 (SA-321L 309, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38436,
+      "expect": [
+        "AT-6",
+        "7573"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38224 (Harvard Mk III 7573, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38408,
+      "expect": [
+        "F-24",
+        "KK476"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38230 (Argus Mk 3 KK476, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38423,
+      "expect": [
+        "SE 3160",
+        "57"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38239 (Alouette III SE.3160 57, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38424,
+      "expect": [
+        "SE 3160",
+        "642"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38240 (SA-316B 642, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38438,
+      "expect": [
+        "AT-6",
+        "7072"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38241 (Harvard Mk IIA 7072, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38398,
+      "expect": [
+        "B-34",
+        "6066"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38249 (Ventura Mk I 6066, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38399,
+      "expect": [
+        "B-34",
+        "6120"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38250 (Ventura Mk II 6120, museum 691). SAAF Museum Swartkop double seed import (batch 3/4 review): same serial and construction number."
+    },
+    {
+      "id": 38229,
+      "expect": [
+        "Fi 156",
+        "475099"
+      ],
+      "museum_id": 691,
+      "why": "[P] duplicate of 38402 (Fi 156C-7 200, museum 691). Same Fi 156C-7, construction number 475099; SAAF serial 200 kept, 475099 is the c/n."
+    },
+    {
+      "id": 38454,
+      "expect": [
+        "310",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38061 (310F -, museum 6275). RMAF Museum: exact copy of 38061 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38458,
+      "expect": [
+        "47",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38066 (47G-2 -, museum 6275). RMAF Museum: exact copy of 38066 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38448,
+      "expect": [
+        "AT-16",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38055 (AT-16 -, museum 6275). RMAF Museum: exact copy of 38055 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38453,
+      "expect": [
+        "CSR-110",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38060 (CSR-110 -, museum 6275). RMAF Museum: exact copy of 38060 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38450,
+      "expect": [
+        "DH.104",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38057 (DH.104-8 -, museum 6275). RMAF Museum: exact copy of 38057 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38451,
+      "expect": [
+        "DH.114",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38058 (DH.114 -, museum 6275). RMAF Museum: exact copy of 38058 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38449,
+      "expect": [
+        "DH.82",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38056 (DH.82A -, museum 6275). RMAF Museum: exact copy of 38056 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38452,
+      "expect": [
+        "DHC-4",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38059 (DHC-4A -, museum 6275). RMAF Museum: exact copy of 38059 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38461,
+      "expect": [
+        "Executive",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38069 (Executive -, museum 6275). RMAF Museum: exact copy of 38069 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38445,
+      "expect": [
+        "F-5",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38045 (F-5E -, museum 6275). RMAF Museum: exact copy of 38045 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38457,
+      "expect": [
+        "KR-2",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38065 (KR-2 -, museum 6275). RMAF Museum: exact copy of 38065 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38446,
+      "expect": [
+        "MB-339",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38046 (MB-339AM -, museum 6275). RMAF Museum: exact copy of 38046 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38455,
+      "expect": [
+        "MD3-160",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38063 (MD3-160 -, museum 6275). RMAF Museum: exact copy of 38063 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38456,
+      "expect": [
+        "Musa RMX-4",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38064 (Musa RMX-4 -, museum 6275). RMAF Museum: exact copy of 38064 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38447,
+      "expect": [
+        "Pioneer",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38049 (Pioneer-2 -, museum 6275). RMAF Museum: exact copy of 38049 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38462,
+      "expect": [
+        "Scorpion",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38070 (Scorpion -, museum 6275). RMAF Museum: exact copy of 38070 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38459,
+      "expect": [
+        "SE.3160",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38067 (SE.3160 -, museum 6275). RMAF Museum: exact copy of 38067 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 38460,
+      "expect": [
+        "Wasp",
+        null
+      ],
+      "museum_id": 6275,
+      "why": "[P] duplicate of 38068 (Wasp HAS.1 -, museum 6275). RMAF Museum: exact copy of 38068 (same type, no serial, identical text), verified in batch 6."
+    },
+    {
+      "id": 26134,
+      "expect": [
+        "C-47",
+        "17096"
+      ],
+      "museum_id": 3517,
+      "why": "[P] duplicate of 26136 (R4D-5 17096, museum 3517). Pratt Museum R4D-5 BuNo 17096 c/n 11828 is stored twice (once as 'C-47R4D-5')."
+    },
+    {
+      "id": 26132,
+      "expect": [
+        "AH-6",
+        null
+      ],
+      "museum_id": 3517,
+      "why": "[P] duplicate of 26135 (AH-6C 80-TF160, museum 3517). Pratt Museum AH-6C 80-TF160 stored twice; 26132 is the blank-serial copy."
+    },
+    {
+      "id": 25994,
+      "expect": [
+        "SR-71",
+        null
+      ],
+      "museum_id": 47,
+      "why": "[P] duplicate of 113 (SR-71A 61-7967, museum 47). Barksdale SR-71A: c/n 2018 is 61-7967, already 113."
+    },
+    {
+      "id": 24689,
+      "expect": [
+        "T-2",
+        null
+      ],
+      "museum_id": 3236,
+      "why": "[P] duplicate of 24688 (T-2C 158596, museum 3236). Sampson T-2C BuNo 158596 stored twice; 24689 is the blank marker-only copy."
+    },
+    {
+      "id": 106,
+      "expect": [
+        "SR-71",
+        "61-7956"
+      ],
+      "museum_id": 40,
+      "why": "[V] duplicate of 26314 (SR-71B -, museum 40). Air Zoo: 61-7956 is the SR-71B (26314), not an SR-71A (batch 6, museum page)."
+    },
+    {
+      "id": 38345,
+      "expect": [
+        "Canberra",
+        "2504"
+      ],
+      "museum_id": 6165,
+      "why": "[P] duplicate of 10816 (Canberra B.2 R2504, museum 6165). Zimbabwe Military Museum Canberra R2504 stored twice."
+    },
+    {
+      "id": 38344,
+      "expect": [
+        "Harvard",
+        "7397"
+      ],
+      "museum_id": 6165,
+      "why": "[P] duplicate of 10819 (Harvard IIA SR48, museum 6165). Zimbabwe Military Museum Harvard: one airframe, recorded as SR48 by one source and 7397 by another."
+    },
+    {
+      "id": 38352,
+      "expect": [
+        "Vampire",
+        "4220"
+      ],
+      "museum_id": 6165,
+      "why": "[P] duplicate of 10815 (Vampire T.11 2406, museum 6165). Zimbabwe Military Museum Vampire T.11: one airframe, true identity 2406, wears 4220."
+    },
+    {
+      "id": 5622,
+      "expect": [
+        "P-51",
+        "1914"
+      ],
+      "museum_id": 103,
+      "why": "[P] duplicate of 38119 (P-51D 44-72123, museum 103). The only surviving P-51 in the Dominican Republic; 1914 is its FAD marking."
+    },
+    {
+      "id": 37779,
+      "expect": [
+        "Tu-16",
+        null
+      ],
+      "museum_id": 816,
+      "why": "[P] duplicate of 38361 (Tu-16 4012, museum 816). Egyptian AF Museum Tu-16 c/n 63400704 stored twice; the museum has one Badger."
+    },
+    {
+      "id": 556,
+      "expect": [
+        "Harrier",
+        null
+      ],
+      "museum_id": 65,
+      "why": "[V] duplicate of 520 (Harrier GR3 ZD668, museum 65). Yanks lists one Harrier GR3, ZD668 (batch 3/4, museum page)."
+    },
+    {
+      "id": 557,
+      "expect": [
+        "SGS 2-12",
+        null
+      ],
+      "museum_id": 65,
+      "why": "[V] duplicate of 492 (TG-3A -, museum 65). TG-3A is the military Schweizer SGS 2-12; Yanks lists one (batch 3/4)."
+    },
+    {
+      "id": 6326,
+      "expect": [
+        "500",
+        null
+      ],
+      "museum_id": 49,
+      "why": "[V] duplicate of 6325 (369D N11035, museum 49). Evergreen 500C 'N110035' is an invalid registration for 369D N11035 (batch 5)."
+    },
+    {
+      "id": 16657,
+      "expect": [
+        "Mi-24",
+        null
+      ],
+      "museum_id": 2113,
+      "why": "[V] duplicate of 16656 (Mi-2 556, museum 2113). Bückeburg holds no Mi-24 (batch 7, museum page); 16657 is the An-2/Mi-2 import bug's phantom copy of the Mi-2."
+    },
+    {
+      "id": 16667,
+      "expect": [
+        "Schlepp-Tragschrauber",
+        null
+      ],
+      "museum_id": 2113,
+      "why": "[V] duplicate of 16640 (Fa 330A-1 100406, museum 2113). Bückeburg's 'Schlepp-Tragschrauber' is the Fa 330 (batch 7, museum page)."
+    },
+    {
+      "id": 27956,
+      "expect": [
+        "S-100",
+        "30"
+      ],
+      "museum_id": 4032,
+      "why": "[V] duplicate of 28035 (Yak-17 30, museum 4032). Kbely 'S-100 30' is the Yak-17 '30', which the Czechoslovaks designated S-100 (batch 5, museum page)."
+    },
+    {
+      "id": 4413,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "museum_id": 33,
+      "why": "[V] duplicate of 15834 (Bf 109G-2/Trop RN228, museum 1806). RAF Museum's Bf 109G 'Black 6' is RN228 at Midlands; the London record is the same airframe (batch 6)."
+    },
+    {
+      "id": 68,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "museum_id": 35,
+      "why": "[V] duplicate of 16694 (Bf 109E-3 2804, museum 2106). The Deutsches Museum's only Bf 109 is the E-3 at Museumsinsel; Schleissheim has none (batches 5 and 7)."
+    },
+    {
+      "id": 17777,
+      "expect": [
+        "Ka 6",
+        null
+      ],
+      "museum_id": 35,
+      "why": "[V] duplicate of 16719 (Ka 6CR D-9099, museum 2106). Ka 6 D-9099 is one sailplane, shown at Museumsinsel per the museum (batch 7)."
+    },
+    {
+      "id": 16731,
+      "expect": [
+        "Ar 66",
+        "1258"
+      ],
+      "museum_id": 2106,
+      "why": "[V] duplicate of 17830 (Ar 66D -, museum 35). Ar 66 W.Nr 1258 is one airframe, on show at Schleissheim per the museum's exhibit index (batch 7)."
+    },
+    {
+      "id": 17146,
+      "expect": [
+        "L-39",
+        "28+48"
+      ],
+      "museum_id": 2107,
+      "why": "[V] duplicate of 17078 (L-39V 170, museum 2107). Gatow stores the NVA number and the later Bundeswehr code 28+48 of one airframe as two records (batches 3/4 and 5)."
+    },
+    {
+      "id": 17181,
+      "expect": [
+        "MiG-21",
+        "23+77"
+      ],
+      "museum_id": 2107,
+      "why": "[V] duplicate of 17120 (MiG-21UM 256, museum 2107). Gatow stores the NVA number and the later Bundeswehr code 23+77 of one airframe as two records (batches 3/4 and 5)."
+    },
+    {
+      "id": 17187,
+      "expect": [
+        "Mi-8",
+        "93+14"
+      ],
+      "museum_id": 2107,
+      "why": "[V] duplicate of 17128 (Mi-8T 927, museum 2107). Gatow stores the NVA number and the later Bundeswehr code 93+14 of one airframe as two records (batches 3/4 and 5)."
+    },
+    {
+      "id": 37946,
+      "expect": [
+        "737",
+        "5Y-KQH"
+      ],
+      "museum_id": 6100,
+      "why": "[X] duplicate of 10699 (737-700 5Y-KQH, museum 798). One site held under two museum records (798 and 6100); same serial, same place."
+    },
+    {
+      "id": 38073,
+      "expect": [
+        "MB-326",
+        "FG-479"
+      ],
+      "museum_id": 6220,
+      "why": "[X] duplicate of 14127 (MB-326K FG-479, museum 1790). One site held under two museum records (1790 and 6220); same serial, same place."
+    },
+    {
+      "id": 37624,
+      "expect": [
+        "MiG-21",
+        "4324"
+      ],
+      "museum_id": 6246,
+      "why": "[X] duplicate of 9573 (MiG-21MF 4324, museum 637). One site held under two museum records (637 and 6246); same serial, same place."
+    },
+    {
+      "id": 37625,
+      "expect": [
+        "MiG-21",
+        "5121"
+      ],
+      "museum_id": 6246,
+      "why": "[X] duplicate of 9574 (MiG-21MF 5121, museum 637). One site held under two museum records (637 and 6246); same serial, same place."
+    },
+    {
+      "id": 37895,
+      "expect": [
+        "L-29",
+        "G-959"
+      ],
+      "museum_id": 6199,
+      "why": "[X] duplicate of 10831 (L-29 G959, museum 855). One site held under two museum records (855 and 6199); same serial, same place."
+    },
+    {
+      "id": 37836,
+      "expect": [
+        "DC-3",
+        "VR-HDB"
+      ],
+      "museum_id": 6268,
+      "why": "[X] duplicate of 27782 (DC-3 VR-HDB, museum 4014). One site held under two museum records (4014 and 6268); same serial, same place."
+    },
+    {
+      "id": 37561,
+      "expect": [
+        "SA-330",
+        "TU-VAP"
+      ],
+      "museum_id": 6207,
+      "why": "[X] duplicate of 14142 (SA.330C TU-VAP, museum 1801). One site held under two museum records (1801 and 6207); same serial, same place."
+    },
+    {
+      "id": 37562,
+      "expect": [
+        "SA-365",
+        "TU-VAV"
+      ],
+      "museum_id": 6207,
+      "why": "[X] duplicate of 14143 (SA.365C2 TU-VAV, museum 1801). One site held under two museum records (1801 and 6207); same serial, same place."
+    },
+    {
+      "id": 37692,
+      "expect": [
+        "Alpha Jet",
+        "TU-VCB"
+      ],
+      "museum_id": 6206,
+      "why": "[X] duplicate of 14145 (Alpha Jet E TU-VCB, museum 1802). One site held under two museum records (1802 and 6206); same serial, same place."
+    },
+    {
+      "id": 37693,
+      "expect": [
+        "Alpha Jet",
+        "TU-VCC"
+      ],
+      "museum_id": 6206,
+      "why": "[X] duplicate of 14146 (Alpha Jet E TU-VCC, museum 1802). One site held under two museum records (1802 and 6206); same serial, same place."
+    },
+    {
+      "id": 37694,
+      "expect": [
+        "Alpha Jet",
+        "TU-VCG"
+      ],
+      "museum_id": 6206,
+      "why": "[X] duplicate of 14147 (Alpha Jet E TU-VCG, museum 1802). One site held under two museum records (1802 and 6206); same serial, same place."
+    },
+    {
+      "id": 37679,
+      "expect": [
+        "Mi-6",
+        "606"
+      ],
+      "museum_id": 6056,
+      "why": "[X] duplicate of 10723 (Mi-6 606, museum 807). One site held under two museum records (807 and 6056); same serial, same place."
+    },
+    {
+      "id": 37682,
+      "expect": [
+        "MiG-21",
+        "FC-90"
+      ],
+      "museum_id": 6056,
+      "why": "[X] duplicate of 10726 (MiG-21U FC-90, museum 807). One site held under two museum records (807 and 6056); same serial, same place."
+    },
+    {
+      "id": 38277,
+      "expect": [
+        "Vampire",
+        "241"
+      ],
+      "museum_id": 6141,
+      "why": "[X] duplicate of 10120 (Vampire FB.52 241, museum 696). One site held under two museum records (696 and 6141); same serial, same place."
+    },
+    {
+      "id": 37708,
+      "expect": [
+        "F-4",
+        "7808"
+      ],
+      "museum_id": 6040,
+      "why": "[X] duplicate of 10716 (F-4E 7808, museum 814). One site held under two museum records (814 and 6040); same serial, same place."
+    },
+    {
+      "id": 37707,
+      "expect": [
+        "Il-28",
+        "1772"
+      ],
+      "museum_id": 6040,
+      "why": "[X] duplicate of 10717 (Il-28 1772, museum 814). One site held under two museum records (814 and 6040); same serial, same place."
+    },
+    {
+      "id": 37859,
+      "expect": [
+        "MiG-21",
+        "8620"
+      ],
+      "museum_id": 6043,
+      "why": "[X] duplicate of 10771 (MiG-21MF 8620, museum 825). One site held under two museum records (825 and 6043); same serial, same place."
+    },
+    {
+      "id": 37887,
+      "expect": [
+        "Su-20",
+        null
+      ],
+      "museum_id": 6047,
+      "why": "[X] duplicate of 10774 (Su-20 7794, museum 826). One site held under two museum records (826 and 6047); same serial, same place."
+    },
+    {
+      "id": 38320,
+      "expect": [
+        "Ventura",
+        "6432"
+      ],
+      "museum_id": 6155,
+      "why": "[X] duplicate of 9946 (Ventura GR Mk V 6432, museum 674). One site held under two museum records (674 and 6155); same serial, same place."
+    },
+    {
+      "id": 37818,
+      "expect": [
+        "MB-326",
+        "G-706"
+      ],
+      "museum_id": 6202,
+      "why": "[X] duplicate of 10828 (MB-326 G706, museum 853). One site held under two museum records (853 and 6202); same serial, same place."
+    },
+    {
+      "id": 30258,
+      "expect": [
+        "MiG-29",
+        "4108"
+      ],
+      "museum_id": 4640,
+      "why": "[X] duplicate of 30255 (MiG-29A 4108, museum 4549). One site held under two museum records (4549 and 4640); same serial, same place."
+    },
+    {
+      "id": 26217,
+      "expect": [
+        "A-10",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26125 (A-10A 78-0687, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26218,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26126 (AH-1S 70-16090, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26216,
+      "expect": [
+        "AH-56",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26123 (AH-56A 66-8831, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26221,
+      "expect": [
+        "AH-6",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26135 (AH-6C 80-TF160, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26222,
+      "expect": [
+        "C-119",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26124 (C-119F 131679, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26224,
+      "expect": [
+        "CG-4",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26122 (CG-4A 45-14908, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26223,
+      "expect": [
+        "R4D",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26136 (R4D-5 17096, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26220,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26128 (UH-1A 58-2091, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26219,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26129 (UH-1B 62-2010, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 26225,
+      "expect": [
+        "CH-47",
+        null
+      ],
+      "museum_id": 3549,
+      "why": "[X] duplicate of 26137 (CH-47 -, museum 3517). One site held under two museum records (3517 and 3549); same serial, same place."
+    },
+    {
+      "id": 25674,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3430,
+      "why": "[G] duplicate of 25624 (AH-1F 68-17072, museum 3403). Dover copy of the Milltown Cobra: its text cites the Milltown fix 40.451453 -74.435506."
+    },
+    {
+      "id": 26815,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3719,
+      "why": "[G] duplicate of 26795 (AH-1F 67-15805, museum 3701). Mount Clemens copy of the Charlotte post's Cobra."
+    },
+    {
+      "id": 26814,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3719,
+      "why": "[G] duplicate of 26768 (UH-1H 67-17562, museum 3684). Mount Clemens copy of the Orland post's Huey."
+    },
+    {
+      "id": 26794,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3701,
+      "why": "[G] duplicate of 26768 (UH-1H 67-17562, museum 3684). Charlotte copy of the Orland post's Huey."
+    },
+    {
+      "id": 27174,
+      "expect": [
+        "F-4",
+        null
+      ],
+      "museum_id": 3820,
+      "why": "[G] duplicate of 27167 (F-4C 63-7417, museum 3813). Hillsboro copy of the Casselton Phantom: its text places it at Casselton."
+    },
+    {
+      "id": 25678,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3432,
+      "why": "[G] duplicate of 25671 (UH-1H 66-16109, museum 3427). Townsend copy of the Fairmont GUH-1H."
+    },
+    {
+      "id": 26244,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26189 (AH-1F 67-15642, museum 3529). D'Iberville copy of the Collegedale Cobra."
+    },
+    {
+      "id": 26245,
+      "expect": [
+        "TA-4",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26190 (TA-4J 159795, museum 3529). D'Iberville copy of the Collegedale TA-4J (on loan from NNAM to Collegedale)."
+    },
+    {
+      "id": 26246,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26198 (UH-1M 64-14179, museum 3535). D'Iberville hybrid copy of the Dunlap UH-1M / Jeffersontown UH-1H; both originals exist."
+    },
+    {
+      "id": 26247,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26199 (T-33A 53-6132, museum 3535). D'Iberville copy of the Dunlap T-33A."
+    },
+    {
+      "id": 26248,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26200 (A-4M 158430, museum 3535). D'Iberville copy of the Dunlap A-4M."
+    },
+    {
+      "id": 26249,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26234 (UH-1H 68-16450, museum 3554). D'Iberville copy of the Jeffersontown UH-1H."
+    },
+    {
+      "id": 26251,
+      "expect": [
+        "RF-4",
+        "67-0438"
+      ],
+      "museum_id": 3561,
+      "why": "[G] duplicate of 26280 (RF-4C -, museum 3574). RF-4C 67-0438 is at Meridian ('beside Key Field'); the D'Iberville record is a misfiled copy."
+    },
+    {
+      "id": 27161,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3810,
+      "why": "[G] duplicate of 27132 (UH-1H 65-9667, museum 3783). Ryan copy of the Sleepy Eye Huey."
+    },
+    {
+      "id": 27163,
+      "expect": [
+        "T-33",
+        "53-6100"
+      ],
+      "museum_id": 3810,
+      "why": "[G] duplicate of 27187 (T-33A 53-6100, museum 3832). Ryan copy of the Chamberlain (South Dakota Veterans Park) T-33A."
+    },
+    {
+      "id": 27164,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3810,
+      "why": "[G] duplicate of 27188 (AH-1S 67-15546, museum 3832). Ryan copy of the Chamberlain AH-1S."
+    },
+    {
+      "id": 27110,
+      "expect": [
+        "UH-1",
+        "63-8701"
+      ],
+      "museum_id": 3766,
+      "why": "[G] duplicate of 27125 (UH-1B 63-8701, museum 3778). Breckenridge copy of the Long Prairie UH-1B."
+    },
+    {
+      "id": 27109,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3766,
+      "why": "[G] duplicate of 27122 (AH-1F 70-15956, museum 3775). Breckenridge copy of the McLeod County (Hutchinson) Cobra."
+    },
+    {
+      "id": 25458,
+      "expect": [
+        "AH-1",
+        "68-15186"
+      ],
+      "museum_id": 3384,
+      "why": "[G] duplicate of 25617 (AH-1S -, museum 3400). AH-1S 68-15186 is at the NJ museum's Lawrenceville annex; its own text says so."
+    },
+    {
+      "id": 25621,
+      "expect": [
+        "A-7",
+        "69-6241"
+      ],
+      "museum_id": 3401,
+      "why": "[G] duplicate of 25669 (A-7D -, museum 3426). A-7D 69-6241 is NMUSAF-loaned to the Brooke-Hancock memorial at Weirton."
+    },
+    {
+      "id": 25622,
+      "expect": [
+        "AH-1",
+        "66-15307"
+      ],
+      "museum_id": 3401,
+      "why": "[G] duplicate of 25670 (AH-1F -, museum 3426). AH-1F 66-15307's fix (40.39) is Weirton, not Burlington Township."
+    },
+    {
+      "id": 26118,
+      "expect": [
+        "A-7",
+        null
+      ],
+      "museum_id": 3516,
+      "why": "[G] duplicate of 26048 (A-7E 160724, museum 3511). Halls copy of the USS Kidd A-7E (riverfront plaza, Baton Rouge)."
+    },
+    {
+      "id": 26119,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "museum_id": 3516,
+      "why": "[G] duplicate of 26049 (P-40N -, museum 3511). Halls copy of the USS Kidd P-40 replica '191'."
+    },
+    {
+      "id": 26698,
+      "expect": [
+        "A-4",
+        "158479"
+      ],
+      "museum_id": 3633,
+      "why": "[G] duplicate of 26801 (A-4J -, museum 3707). TA-4J 158479 is at Gladstone (Delta County), per the Living History Registry."
+    },
+    {
+      "id": 26718,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "museum_id": 3646,
+      "why": "[G] duplicate of 26801 (A-4J -, museum 3707). Oglesby copy of the Gladstone TA-4J."
+    },
+    {
+      "id": 26696,
+      "expect": [
+        "A-6",
+        "152603"
+      ],
+      "museum_id": 3633,
+      "why": "[G] duplicate of 26769 (A-6E -, museum 3685). A-6E 152603 is beside Richmond (IN) Municipal Airport, per its own text."
+    },
+    {
+      "id": 26716,
+      "expect": [
+        "A-6",
+        null
+      ],
+      "museum_id": 3646,
+      "why": "[G] duplicate of 26769 (A-6E -, museum 3685). Oglesby copy of the Richmond A-6E."
+    },
+    {
+      "id": 26697,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3633,
+      "why": "[G] duplicate of 26770 (UH-1 -, museum 3685). Dixon copy of the Richmond second helicopter node."
+    },
+    {
+      "id": 26717,
+      "expect": [
+        "UH-1",
+        null
+      ],
+      "museum_id": 3646,
+      "why": "[G] duplicate of 26770 (UH-1 -, museum 3685). Oglesby copy of the Richmond second helicopter node."
+    },
+    {
+      "id": 26713,
+      "expect": [
+        "F-105",
+        null
+      ],
+      "museum_id": 3646,
+      "why": "[G] duplicate of 26694 (F-105D 60-0455, museum 3633). F-105D 60-0455 is at Dixon (Wikipedia survivor list, Living History Registry); Oglesby copy."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 26478,
+      "expect": [
+        "S.E.5",
+        "N1031G"
+      ],
+      "museum_id": 3603,
+      "set": {
+        "description": "A three-quarter scale replica, clearly flagged as a replica by the museum."
+      },
+      "requires_delete": 26489,
+      "why": "Survivor of the duplicate review: takes description from 26489."
+    },
+    {
+      "id": 10670,
+      "expect": [
+        "BN-2A",
+        "5X-UAS"
+      ],
+      "museum_id": 805,
+      "set": {
+        "construction_number": "373"
+      },
+      "requires_delete": 37567,
+      "why": "Survivor of the duplicate review: takes construction_number from 37567."
+    },
+    {
+      "id": 10667,
+      "expect": [
+        "SE-210",
+        "I-DABA"
+      ],
+      "museum_id": 805,
+      "set": {
+        "construction_number": "071"
+      },
+      "requires_delete": 37563,
+      "why": "Survivor of the duplicate review: takes construction_number from 37563."
+    },
+    {
+      "id": 10687,
+      "expect": [
+        "An-12",
+        "CCCP-12114"
+      ],
+      "museum_id": 6089,
+      "set": {
+        "construction_number": "402411"
+      },
+      "requires_delete": 37602,
+      "why": "Survivor of the duplicate review: takes construction_number from 37602."
+    },
+    {
+      "id": 10719,
+      "expect": [
+        "PA-28R",
+        "TS-APC"
+      ],
+      "museum_id": 841,
+      "set": {
+        "construction_number": "28R-7335403"
+      },
+      "requires_delete": 37717,
+      "why": "Survivor of the duplicate review: takes construction_number from 37717."
+    },
+    {
+      "id": 10721,
+      "expect": [
+        "SE 3130",
+        "L51-003"
+      ],
+      "museum_id": 841,
+      "set": {
+        "construction_number": "1811"
+      },
+      "requires_delete": 37719,
+      "why": "Survivor of the duplicate review: takes construction_number from 37719."
+    },
+    {
+      "id": 10800,
+      "expect": [
+        "SE 3130",
+        "L51003"
+      ],
+      "museum_id": 6078,
+      "set": {
+        "construction_number": "1795"
+      },
+      "requires_delete": 38191,
+      "why": "Survivor of the duplicate review: takes construction_number from 38191."
+    },
+    {
+      "id": 10792,
+      "expect": [
+        "SE 3160",
+        "L61-204"
+      ],
+      "museum_id": 6076,
+      "set": {
+        "construction_number": "1263"
+      },
+      "requires_delete": 37988,
+      "why": "Survivor of the duplicate review: takes construction_number from 37988."
+    },
+    {
+      "id": 10794,
+      "expect": [
+        "727",
+        "CN-CCG"
+      ],
+      "museum_id": 836,
+      "set": {
+        "construction_number": "20471"
+      },
+      "requires_delete": 37992,
+      "why": "Survivor of the duplicate review: takes construction_number from 37992."
+    },
+    {
+      "id": 10795,
+      "expect": [
+        "737",
+        "CN-RMI"
+      ],
+      "museum_id": 836,
+      "set": {
+        "construction_number": "21214"
+      },
+      "requires_delete": 37993,
+      "why": "Survivor of the duplicate review: takes construction_number from 37993."
+    },
+    {
+      "id": 10796,
+      "expect": [
+        "737",
+        "CN-RMK"
+      ],
+      "museum_id": 836,
+      "set": {
+        "construction_number": "21216"
+      },
+      "requires_delete": 37994,
+      "why": "Survivor of the duplicate review: takes construction_number from 37994."
+    },
+    {
+      "id": 38194,
+      "expect": [
+        "Harvard",
+        "7289"
+      ],
+      "museum_id": 690,
+      "set": {
+        "description": "A former SAAF Harvard, confirmed on site by dated photographs in 2001 and on 22 November 2005, 1 December 2006 and 11 February 2007.It is not to be confused with Harvard 7480, which was on this site until at least 2007 and is now the airworthy ZU-DML at Swartkop."
+      },
+      "requires_delete": 38368,
+      "why": "Survivor of the duplicate review: takes description from 38368."
+    },
+    {
+      "id": 38262,
+      "expect": [
+        "SA-316",
+        "611"
+      ],
+      "museum_id": 692,
+      "set": {
+        "description": "Given a fresh dayglo repaint by the FSAAFM Cape Town branch for 22 Squadron's 80th birthday celebration held at the museum on 5 August 2022; normally kept in Hangar 4."
+      },
+      "requires_delete": 38388,
+      "why": "Survivor of the duplicate review: takes description from 38388."
+    },
+    {
+      "id": 38261,
+      "expect": [
+        "SA-321",
+        "314"
+      ],
+      "museum_id": 692,
+      "set": {
+        "description": "Confirmed at Ysterplaat by a dated September 2022 press listing, which records it as an SA-321G; the SAAF operated the SA 321L, so L is used here and G is treated as a press error."
+      },
+      "requires_delete": 38389,
+      "why": "Survivor of the duplicate review: takes description from 38389."
+    },
+    {
+      "id": 38266,
+      "expect": [
+        "DC-4",
+        "ZS-AUB"
+      ],
+      "museum_id": 693,
+      "set": {
+        "description": "Formerly an SAA DC-4-1009 with eight fuel tanks, used to ferry engines and engine-change crews to stranded SAA aircraft. It was acquired by the museum society in December 1995, and was wet-leased to Swissair in May 1997 for Swissair's 50th anniversary of North Atlantic crossings. It was recorded on outdoor display in May 2024 and photographed in the aircraft park in October 2024. Its serial is reported elsewhere as 6905."
+      },
+      "requires_delete": 38375,
+      "why": "Survivor of the duplicate review: takes description from 38375."
+    },
+    {
+      "id": 38238,
+      "expect": [
+        "S-55",
+        "A4"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "The SAAF's first S-55, A4 was sold to Autair on retirement and later reacquired by the museum, which restored it to fly wearing the identity A5. It crashed on 2 May 1995 and has since been kept at Swartkop as a static exhibit."
+      },
+      "requires_delete": 38426,
+      "why": "Survivor of the duplicate review: takes description from 38426."
+    },
+    {
+      "id": 38218,
+      "expect": [
+        "SA-330",
+        "175"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Construction number 1468. It is operated by the SAAF Museum Historic Flight and was flown in the flying display at Africa Aerospace and Defence, Waterkloof, on 22 September 2018. It is an airworthy museum-operated aircraft; its recent flying status is unverified."
+      },
+      "requires_delete": 38414,
+      "why": "Survivor of the duplicate review: takes description from 38414."
+    },
+    {
+      "id": 38217,
+      "expect": [
+        "SA-330",
+        "129"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Recorded at Swartkop by aviationmuseum.eu only. This is a single source, and the record has been unconfirmed since about 2019."
+      },
+      "requires_delete": 38416,
+      "why": "Survivor of the duplicate review: takes description from 38416."
+    },
+    {
+      "id": 38222,
+      "expect": [
+        "Alouette III",
+        "29"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Its type is disputed. Construction number 1478. aviationmuseum.eu records this as an Alouette II, while Aerial Visuals records the same serial and construction number as an SE 3160 Alouette III. The construction number sits in the Alouette II range, which is why it is recorded here as an Alouette II, but this needs confirmation from the airframe."
+      },
+      "requires_delete": 38420,
+      "why": "Survivor of the duplicate review: takes description from 38420."
+    },
+    {
+      "id": 38215,
+      "expect": [
+        "XH-2",
+        "683"
+      ],
+      "museum_id": 691,
+      "set": {
+        "aliases": [
+          "XH2",
+          "XH-2",
+          "ADM-001",
+          "ADM001",
+          "XDM"
+        ]
+      },
+      "requires_delete": 38413,
+      "why": "Survivor of the duplicate review: takes aliases from 38413."
+    },
+    {
+      "id": 38213,
+      "expect": [
+        "Ventura",
+        "6487"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "A PV-1 maritime patrol variant, construction number 237-6219. The SAAF Museum's first-ever donated aircraft (October 1973) was a PV-1 from the SA Medical Corps Training School, and five more Venturas were recovered from a Cape farm in the museum's early years; the Swartkop Ventura group descends from those recoveries."
+      },
+      "requires_delete": 38396,
+      "why": "Survivor of the duplicate review: takes description from 38396."
+    },
+    {
+      "id": 38216,
+      "expect": [
+        "SA-321",
+        "309"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "SAAF Super Frelons served in the heavy-lift, maritime and search-and-rescue roles with 15 Squadron. A second SAAF Super Frelon, 314, is at Ysterplaat."
+      },
+      "requires_delete": 38417,
+      "why": "Survivor of the duplicate review: takes description from 38417."
+    },
+    {
+      "id": 38224,
+      "expect": [
+        "Harvard",
+        "7573"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Construction number 88-15336. A static display Harvard, recorded by both Aerial Visuals and aviationmuseum.eu."
+      },
+      "requires_delete": 38436,
+      "why": "Survivor of the duplicate review: takes description from 38436."
+    },
+    {
+      "id": 38239,
+      "expect": [
+        "Alouette III",
+        "57"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Recorded at Swartkop by aviationmuseum.eu only, a single source."
+      },
+      "requires_delete": 38423,
+      "why": "Survivor of the duplicate review: takes description from 38423."
+    },
+    {
+      "id": 38240,
+      "expect": [
+        "SA-316",
+        "642"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Recorded at Swartkop by aviationmuseum.eu only, a single source."
+      },
+      "requires_delete": 38424,
+      "why": "Survivor of the duplicate review: takes description from 38424."
+    },
+    {
+      "id": 38241,
+      "expect": [
+        "Harvard",
+        "7072"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "Construction number 88-09868. It is recorded at Swartkop by Aerial Visuals only, so this is a single-source record."
+      },
+      "requires_delete": 38438,
+      "why": "Survivor of the duplicate review: takes description from 38438."
+    },
+    {
+      "id": 38249,
+      "expect": [
+        "Ventura",
+        "6066"
+      ],
+      "museum_id": 691,
+      "set": {
+        "description": "The earlier B-34 bomber version. It is recorded by aviationmuseum.eu only, a single source."
+      },
+      "requires_delete": 38398,
+      "why": "Survivor of the duplicate review: takes description from 38398."
+    },
+    {
+      "id": 26136,
+      "expect": [
+        "R4D",
+        "17096"
+      ],
+      "museum_id": 3517,
+      "set": {
+        "construction_number": "11828"
+      },
+      "requires_delete": 26134,
+      "why": "Survivor of the duplicate review: takes construction_number from 26134, 26223."
+    },
+    {
+      "id": 113,
+      "expect": [
+        "SR-71",
+        "61-7967"
+      ],
+      "museum_id": 47,
+      "set": {
+        "construction_number": "2018",
+        "description": "Construction number 2018. The serial falls within the 61-7950 to 61-7981 SR-71A run. It is mapped at 32.5113 -93.68154."
+      },
+      "requires_delete": 25994,
+      "why": "Survivor of the duplicate review: takes construction_number, description from 25994."
+    },
+    {
+      "id": 26314,
+      "expect": [
+        "SR-71",
+        null
+      ],
+      "museum_id": 40,
+      "set": {
+        "tail_number": "61-7956",
+        "description": "The sole surviving SR-71B trainer, flown by the USAF and then by NASA as NASA 831. It is on loan from the National Museum of the USAF and is listed in the Main Exhibit Hall of the Flight Innovation Center."
+      },
+      "requires_delete": 106,
+      "why": "Survivor of the duplicate review: takes description, tail_number from 106."
+    },
+    {
+      "id": 10819,
+      "expect": [
+        "Harvard",
+        "SR48"
+      ],
+      "museum_id": 6165,
+      "set": {
+        "aliases": [
+          "T-6",
+          "T6",
+          "AT-6C",
+          "AT6C",
+          "Texan",
+          "AT-6",
+          "Harvard",
+          "SNJ",
+          "7397"
+        ]
+      },
+      "requires_delete": 38344,
+      "why": "Survivor of the duplicate review: takes aliases from 38344."
+    },
+    {
+      "id": 38119,
+      "expect": [
+        "P-51",
+        "44-72123"
+      ],
+      "museum_id": 103,
+      "set": {
+        "description": "The only P-51 surviving in the Dominican Republic. In WWII it flew with the 343rd Fighter Squadron, 55th Fighter Group, Eighth Air Force, and is credited with nine confirmed aerial victories. It served the Swedish Air Force from 1946 to 1952 and was sold to the Dominican military as one of 32 Mustangs. It was flown operationally until 1984, which is among the last military Mustang operations anywhere.\n\nIt moved into the museum park in 2020 and was restored into its 1950s Dominican scheme."
+      },
+      "requires_delete": 5622,
+      "why": "Survivor of the duplicate review: takes description from 5622."
+    },
+    {
+      "id": 38361,
+      "expect": [
+        "Tu-16",
+        "4012"
+      ],
+      "museum_id": 816,
+      "set": {
+        "construction_number": "63400704",
+        "description": "Construction number 63400704. The largest airframe in the collection. Photographed by Graham Hutchinson in 2020 and Richard Vandervord in September 2024. Sources disagree on the sub-variant with airhistory.net giving Tu-16KS and aviationmuseum."
+      },
+      "requires_delete": 37779,
+      "why": "Survivor of the duplicate review: takes construction_number, description from 37779."
+    },
+    {
+      "id": 17830,
+      "expect": [
+        "Ar 66",
+        null
+      ],
+      "museum_id": 35,
+      "set": {
+        "aliases": [
+          "Ar 66",
+          "Ar66",
+          "1258"
+        ]
+      },
+      "requires_delete": 16731,
+      "why": "Survivor of the duplicate review: takes aliases from 16731."
+    },
+    {
+      "id": 17078,
+      "expect": [
+        "L-39",
+        "170"
+      ],
+      "museum_id": 2107,
+      "set": {
+        "aliases": [
+          "L-39",
+          "L39",
+          "Albatros",
+          "L39V",
+          "Albatross",
+          "28+48"
+        ]
+      },
+      "requires_delete": 17146,
+      "why": "Survivor of the duplicate review: takes aliases from 17146."
+    },
+    {
+      "id": 17120,
+      "expect": [
+        "MiG-21",
+        "256"
+      ],
+      "museum_id": 2107,
+      "set": {
+        "aliases": [
+          "MiG-21",
+          "MiG21",
+          "Mongol",
+          "MiG21UM",
+          "Analog",
+          "Chengdu J-7",
+          "F-7",
+          "Fishbed",
+          "Fishbed-C",
+          "Fishbed-D",
+          "Fishbed-J",
+          "Fishbed-N",
+          "J-7",
+          "Mongol-B",
+          "23+77"
+        ]
+      },
+      "requires_delete": 17181,
+      "why": "Survivor of the duplicate review: takes aliases from 17181."
+    },
+    {
+      "id": 17128,
+      "expect": [
+        "Mi-8",
+        "927"
+      ],
+      "museum_id": 2107,
+      "set": {
+        "aliases": [
+          "Mi-8",
+          "Mi8",
+          "Hip",
+          "Mi8T",
+          "Hip-C",
+          "Hip-H",
+          "Mi-17",
+          "Mi-171",
+          "93+14"
+        ]
+      },
+      "requires_delete": 17187,
+      "why": "Survivor of the duplicate review: takes aliases from 17187."
+    },
+    {
+      "id": 10699,
+      "expect": [
+        "737",
+        "5Y-KQH"
+      ],
+      "museum_id": 798,
+      "set": {
+        "construction_number": "32372"
+      },
+      "requires_delete": 37946,
+      "why": "Survivor of the duplicate review: takes construction_number from 37946."
+    },
+    {
+      "id": 27782,
+      "expect": [
+        "DC-3",
+        "VR-HDB"
+      ],
+      "museum_id": 4014,
+      "set": {
+        "construction_number": "4423"
+      },
+      "requires_delete": 37836,
+      "why": "Survivor of the duplicate review: takes construction_number from 37836."
+    },
+    {
+      "id": 10726,
+      "expect": [
+        "MiG-21",
+        "FC-90"
+      ],
+      "museum_id": 807,
+      "set": {
+        "construction_number": "665517"
+      },
+      "requires_delete": 37682,
+      "why": "Survivor of the duplicate review: takes construction_number from 37682."
+    },
+    {
+      "id": 10716,
+      "expect": [
+        "F-4",
+        "7808"
+      ],
+      "museum_id": 814,
+      "set": {
+        "construction_number": "3260"
+      },
+      "requires_delete": 37708,
+      "why": "Survivor of the duplicate review: takes construction_number from 37708."
+    },
+    {
+      "id": 26137,
+      "expect": [
+        "CH-47",
+        null
+      ],
+      "museum_id": 3517,
+      "set": {
+        "description": "An air park Chinook whose serial Aerial Visuals could not establish. An OpenStreetMap node marks the airframe in the current extract."
+      },
+      "requires_delete": 26225,
+      "why": "Survivor of the duplicate review: takes description from 26225."
+    },
+    {
+      "id": 26280,
+      "expect": [
+        "RF-4",
+        null
+      ],
+      "museum_id": 3574,
+      "set": {
+        "tail_number": "67-0438",
+        "construction_number": "2828",
+        "description": "A recent display at the veterans park beside Key Field. The block check passes for an RF-4C of fiscal year 1967 (FY67), 67-0428 to 67-0468."
+      },
+      "requires_delete": 26251,
+      "why": "Survivor of the duplicate review: takes construction_number, description, tail_number from 26251."
+    },
+    {
+      "id": 27187,
+      "expect": [
+        "T-33",
+        "53-6100"
+      ],
+      "museum_id": 3832,
+      "set": {
+        "construction_number": "580-9721",
+        "description": "A jet trainer at the South Dakota Veterans Park overlooking the Missouri. The NMUSAF loan register of July 2015 records T-33A 53-6100 on loan to Chamberlain. It was still mapped in OpenStreetMap in September 2026, though tagged there as an F-94 Starfire; a Starfire and a T-33 are easily confused, and the loan register decides it."
+      },
+      "requires_delete": 27163,
+      "why": "Survivor of the duplicate review: takes construction_number, description from 27163."
+    },
+    {
+      "id": 27188,
+      "expect": [
+        "AH-1",
+        "67-15546"
+      ],
+      "museum_id": 3832,
+      "set": {
+        "description": "A Cobra at the South Dakota Veterans Park."
+      },
+      "requires_delete": 27164,
+      "why": "Survivor of the duplicate review: takes description from 27164."
+    },
+    {
+      "id": 27125,
+      "expect": [
+        "UH-1",
+        "63-8701"
+      ],
+      "museum_id": 3778,
+      "set": {
+        "description": "A Huey in the Long Prairie veterans memorial park. Older directories list the same airframe at a former site in Pillager, Minnesota, but Aerial Visuals records the Pillager display as gone, so it is recorded here only."
+      },
+      "requires_delete": 27110,
+      "why": "Survivor of the duplicate review: takes description from 27110."
+    },
+    {
+      "id": 27122,
+      "expect": [
+        "AH-1",
+        "70-15956"
+      ],
+      "museum_id": 3775,
+      "set": {
+        "description": "A Cobra in the county veterans memorial park, which honours McLeod County veterans back to the Civil War."
+      },
+      "requires_delete": 27109,
+      "why": "Survivor of the duplicate review: takes description from 27109."
+    },
+    {
+      "id": 25617,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3400,
+      "set": {
+        "tail_number": "68-15186",
+        "description": "Displayed at the museum's artillery annex on the National Guard property at Lawrenceville, at 40.271031 -74.745886. Its presence has not been re-confirmed since about 2012."
+      },
+      "requires_delete": 25458,
+      "why": "Survivor of the duplicate review: takes description, tail_number from 25458."
+    },
+    {
+      "id": 25669,
+      "expect": [
+        "A-7",
+        null
+      ],
+      "museum_id": 3426,
+      "set": {
+        "tail_number": "69-6241",
+        "construction_number": "D-071",
+        "description": "The National Museum of the USAF loan register lists it to the Brooke-Hancock County Veterans Memorial at Weirton. Construction number D-071."
+      },
+      "requires_delete": 25621,
+      "why": "Survivor of the duplicate review: takes construction_number, description, tail_number from 25621."
+    },
+    {
+      "id": 25670,
+      "expect": [
+        "AH-1",
+        null
+      ],
+      "museum_id": 3426,
+      "set": {
+        "tail_number": "66-15307",
+        "construction_number": "20063",
+        "description": "The second airframe in the same memorial park, construction number 20063."
+      },
+      "requires_delete": 25622,
+      "why": "Survivor of the duplicate review: takes construction_number, description, tail_number from 25622."
+    },
+    {
+      "id": 26801,
+      "expect": [
+        "A-4",
+        null
+      ],
+      "museum_id": 3707,
+      "set": {
+        "tail_number": "158479",
+        "construction_number": "14284",
+        "description": "A TA-4J two-seat Skyhawk on a memorial park plinth. Its serial comes from an arc-second location fix."
+      },
+      "requires_delete": 26698,
+      "why": "Survivor of the duplicate review: takes construction_number, description, tail_number from 26698, 26718."
+    },
+    {
+      "id": 26769,
+      "expect": [
+        "A-6",
+        null
+      ],
+      "museum_id": 3685,
+      "set": {
+        "tail_number": "152603",
+        "construction_number": "I-151",
+        "description": "A memorial park display beside Richmond Municipal Airport. An OpenStreetMap node describing a jet is current at this fix in the September 2026 extract."
+      },
+      "requires_delete": 26696,
+      "why": "Survivor of the duplicate review: takes construction_number, description, tail_number from 26696, 26716."
+    }
+  ]
+}

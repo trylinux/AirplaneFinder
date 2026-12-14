@@ -1,0 +1,51 @@
+{
+ "29885": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum site (muzeum303.pl) exhibition pages are thematic category pages with photos only; no Mi-2 named"
+  ],
+  "confidence": "low"
+ },
+ "29883": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no MiG-21 named on muzeum303.pl; serial 1907 rests only on DB's MiG-21 census source"
+  ],
+  "confidence": "low"
+ },
+ "29884": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no MiG-21 named on muzeum303.pl; serial 7913 rests only on DB's MiG-21 census source"
+  ],
+  "confidence": "low"
+ },
+ "29882": {
+  "url": "https://www.muzeum303.pl/articles/172/ts_-11_iskra",
+  "serial": "W1760 (ex-foreign service marking); civil reg SP-YII",
+  "variant_site": "TS-11 Iskra",
+  "status": "on_display",
+  "f": "This ex-Indian Air Force Iskra, which wore the marking W1760, was rebuilt to airworthy condition under the Polish civil registration SP-YII. It flew again on 14 May 2023 after roughly three decades grounded, and the museum now uses it for promotional flights.",
+  "issues": [
+   "airworthy since May 2023 (museum-operated flyer); museum pages do not say where it is based or hangared, so on-site display at Napoleon is not confirmed",
+   "site TLS/connection refused plain curl; read via WebFetch",
+   "source note: first-party, muzeum303.pl; also /articles/176/my_juz_latamy"
+  ],
+  "confidence": "medium"
+ }
+}

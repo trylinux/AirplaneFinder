@@ -1,0 +1,179 @@
+{
+ "23099": {
+  "url": "https://www.flygmuseum.com/en/bucker-bestmann",
+  "serial": null,
+  "variant_site": "Bücker Bü 181B-1 Bestmann / Sk 25 (Swedish licence-built)",
+  "status": "on_display",
+  "f": "A Swedish licence-built Sk 25, made by Hägglund & Söner, on loan to Västerås from the Swedish Air Force Museum at Malmslätt, which owns it.",
+  "issues": [
+   "serial 25114 / c/n 114 not stated by museum; unverified",
+   "variant: museum says Bü 181B-1, DB variant null"
+  ],
+  "confidence": "medium"
+ },
+ "23100": {
+  "url": "https://www.flygmuseum.com/en/dh-112-venom",
+  "serial": "33015 (c/n 12364, later SE-DCA)",
+  "variant_site": "de Havilland DH 112 Venom NF.51 / J 33",
+  "status": "on_display",
+  "f": "Delivered in 1953 as Flygvapnet 33015 (c/n 12364), it went on the Swedish civil register as SE-DCA in 1958 and towed targets at Vidsel. It was wrecked in 1963, struck off in 1969 and then used for fire practice before coming to the museum.",
+  "issues": [
+   "DB variant null; museum gives NF.51 (NF 2/2a)",
+   "consider adding alias SE-DCA",
+   "history (wrecked 1963, fire-practice airframe) suggests a restored or partial airframe; condition not stated"
+  ],
+  "confidence": "high"
+ },
+ "23101": {
+  "url": "https://www.flygmuseum.com/en/saab-j29tunnan",
+  "serial": null,
+  "variant_site": "SAAB J 29 Tunnan (page mentions S 29C recce version)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page is type-generic, no serial; 29974 / S 29C confirmed at Västerås by airhistory.net (photo 2025, non-airworthy exhibit since 1985)"
+  ],
+  "confidence": "medium"
+ },
+ "23102": {
+  "url": "https://www.flygmuseum.com/en/saab-j32lansen",
+  "serial": null,
+  "variant_site": "SAAB J 32B Lansen",
+  "status": "on_display",
+  "f": "The museum presents its Lansen as the J 32B all-weather fighter variant, with the more powerful RM 6A engine and PS-42 radar.",
+  "issues": [
+   "variant: museum says J 32B, DB J 32E; airhistory.net says 32612 was delivered 1960 as J32B and converted to J32E 1972, so DB is likely right (museum uses as-built variant)",
+   "serial 32612 not on museum page; confirmed at Västerås by airhistory.net"
+  ],
+  "confidence": "medium"
+ },
+ "23103": {
+  "url": "https://www.flygmuseum.com/en/saabj35draken",
+  "serial": null,
+  "variant_site": "SAAB J 35 Draken (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic, no serial/variant; airhistory.net puts 35555 (code 10-22, ex-F10) at Västerås, but labels it J35F-1 in header and J35F-2 in comment, so variant F-2 is unresolved"
+  ],
+  "confidence": "medium"
+ },
+ "23104": {
+  "url": "https://www.flygmuseum.com/en/saab-37viggen",
+  "serial": null,
+  "variant_site": "SAAB 37 Viggen (museum lists one Viggen entry, titled AJ 37)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists only one Viggen type entry; 37-6 (6th prototype, later 37-61, cutaway exhibit) confirmed at Västerås by airhistory.net 2022-2025",
+   "airhistory.net calls it JA37-configured prototype; DB model 'Saab 37' acceptable",
+   "not a duplicate of 23105/23106 (distinct airframes)"
+  ],
+  "confidence": "medium"
+ },
+ "23105": {
+  "url": "https://www.flygmuseum.com/en/saab-37viggen",
+  "serial": null,
+  "variant_site": "SAAB AJ 37 Viggen",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum page type-generic, no serial; 37025 at Västerås per airhistory.net search results (not individually fetched)"
+  ],
+  "confidence": "medium"
+ },
+ "23106": {
+  "url": "https://www.flygmuseum.com/en/saab-37viggen",
+  "serial": null,
+  "variant_site": "SAAB 37 Viggen (page titled AJ 37)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists only one Viggen entry; 37080 (AJS 37, code 15-35, ex-F15, at museum since 2006) confirmed on display by airhistory.net 2025"
+  ],
+  "confidence": "medium"
+ },
+ "23107": {
+  "url": "https://www.flygmuseum.com/en/agusta-bell-204b",
+  "serial": null,
+  "variant_site": "Agusta-Bell 204B / Hkp 3B",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum says Hkp 3B, DB Hkp 3C; airhistory.net lists 03311 (c/n 3075) as Hkp3C at Västerås, so DB likely right",
+   "serial 03311 not on museum page; consider c/n 3075"
+  ],
+  "confidence": "medium"
+ },
+ "23108": {
+  "url": "https://www.flygmuseum.com/en/agusta-bell-jetranger",
+  "serial": null,
+  "variant_site": "Agusta-Bell 206 JetRanger / Hkp 6A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial 06262 / c/n 8070 not stated by museum; unverified"
+  ],
+  "confidence": "medium"
+ },
+ "23109": {
+  "url": "https://www.flygmuseum.com/en/dhc-1chipmunk",
+  "serial": "C1/0756 (museum writes s/n C1-0756-1205)",
+  "variant_site": "DHC-1 Chipmunk 22 (RAF T.10), built 1952 in England",
+  "status": "on_display",
+  "f": "An ex-RAF Chipmunk T.10 built in England in 1952, which came straight to Sweden after its RAF service ended in 1975. It is airworthy and is used for the museum's member flights.",
+  "issues": [
+   "DB tail_number null; museum gives c/n C1/0756 — add",
+   "airworthy, privately owned; may be away from the hangar"
+  ],
+  "confidence": "high"
+ },
+ "23110": {
+  "url": "https://www.flygmuseum.com/en/pa-23apache",
+  "serial": "SE-CBL (from photo caption)",
+  "variant_site": "Piper PA-23 Apache 150",
+  "status": "on_display",
+  "f": "An airworthy Apache that was ferried across the Atlantic to Sweden via Canada and Iceland in 1956 and was once owned by AB Volvo.",
+  "issues": [
+   "DB tail_number null; museum photo caption shows SE-CBL — add",
+   "DB alias 'Aztec' is a different PA-23 variant; consider removing",
+   "airworthy, privately owned; may be away"
+  ],
+  "confidence": "high"
+ },
+ "23111": {
+  "url": "https://www.flygmuseum.com/en/dh114heron",
+  "serial": null,
+  "variant_site": "de Havilland DH.114 Heron (re-engined with Lycoming IO-540s)",
+  "status": "on_display",
+  "f": "A Heron converted to Lycoming IO-540 engines, described as the last airworthy example, which last flew VIP charter flights between Los Angeles and Las Vegas in the US.",
+  "issues": [
+   "no registration given by museum"
+  ],
+  "confidence": "medium"
+ },
+ "23112": {
+  "url": "https://www.flygmuseum.com/en/yak-52",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-52 (Aerostar, Romania)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no registration given by museum",
+   "airworthy, used for member flights; may be away"
+  ],
+  "confidence": "medium"
+ },
+ "23113": {
+  "url": "https://www.flygmuseum.com/en/anfanger-1",
+  "serial": "SE-20",
+  "variant_site": "Schleicher Anfänger I glider",
+  "status": "on_display",
+  "f": "Built in Västerås in 1936 and marked SE-20, a type I with rounded wingtips. It was fully restored by M. Roth and students and belongs to the F1 Kamratförening.",
+  "issues": [
+   "DB tail_number null; museum gives SE-20 — add",
+   "DB model_name 'Anfanger' missing umlaut/numeral (Anfänger I)"
+  ],
+  "confidence": "high"
+ }
+}

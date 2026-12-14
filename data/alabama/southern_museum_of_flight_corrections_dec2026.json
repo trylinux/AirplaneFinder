@@ -1,0 +1,91 @@
+{
+  "museum_id": 657,
+  "aircraft_patches": [
+    {
+      "id": 9659,
+      "expect": [
+        "TA-4",
+        "158465"
+      ],
+      "set": {
+        "model": "A-4",
+        "variant": "F",
+        "tail_number": "155027",
+        "aliases": [
+          "TA4J",
+          "Skyhawk",
+          "TA4",
+          "Ahit",
+          "Sky Hawk",
+          "Skyhawk II",
+          "SkyhawkII",
+          "Super Skyhawk",
+          "SuperSkyhawk",
+          "TA-4J",
+          "158465",
+          "Blue Angels"
+        ]
+      },
+      "why": "The museum's Skyhawk is A-4F BuNo 155027 in Blue Angels colours per the museum's own page."
+    },
+    {
+      "id": 9663,
+      "expect": [
+        "M337",
+        "N849AF"
+      ],
+      "set": {
+        "model": "O-2",
+        "variant": "A",
+        "tail_number": "68-10849",
+        "aliases": [
+          "M337B",
+          "O-2A",
+          "Cessna 337",
+          "N849AF",
+          "O2A",
+          "Super Skymaster",
+          "SuperSkymaster"
+        ]
+      },
+      "why": "Presented as O-2A 68-10849; N849AF was its later civil registration per the museum's own page."
+    },
+    {
+      "id": 9694,
+      "expect": [
+        "BT-13",
+        null
+      ],
+      "set": {
+        "tail_number": "42-89762"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 9706,
+      "expect": [
+        "Duster",
+        null
+      ],
+      "set": {
+        "tail_number": "N2953"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 9649,
+      "expect": [
+        "TB-25",
+        "44-30635"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://southernmuseumofflight.org/newsletter/flight-lines-december-2026/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

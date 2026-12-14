@@ -1,0 +1,55 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 19 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 19229,
+      "expect": [
+        "Alpha Jet",
+        "E43"
+      ],
+      "museum_id": 2293,
+      "why": "Pôle Aéronautique d'Avord: not on the museum's complete 9-aircraft list; the only Alpha Jet on its site is a scale model (medium)."
+    },
+    {
+      "id": 21522,
+      "expect": [
+        "CF-5",
+        "116704"
+      ],
+      "museum_id": 2757,
+      "why": "The Military Museums Calgary list one CF-5, already recorded as 21521 (116707); this second CF-5A record is not on the museum's lists (likely duplicate seed)."
+    },
+    {
+      "id": 26588,
+      "expect": [
+        "A-7",
+        "152668"
+      ],
+      "museum_id": 3614,
+      "why": "Griffin MSI does not list it, and the record's own description places A-7A 152668 at the Prairie Aviation Museum, whose complete list holds only A-7A 152681 (bad seed record)."
+    },
+    {
+      "id": 26590,
+      "expect": [
+        "B-1",
+        null
+      ],
+      "museum_id": 3614,
+      "why": "Griffin MSI's gallery list has no Brown B-1 racer; generic seed record with no serial (medium)."
+    },
+    {
+      "id": 23330,
+      "expect": [
+        "Polyt",
+        "Z-931"
+      ],
+      "museum_id": 3069,
+      "why": "Aalborg Forsvars- og Garnisonsmuseum's 2025 object catalogue (complete) has no Polyt III (medium; could be stored elsewhere)."
+    }
+  ],
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": []
+}

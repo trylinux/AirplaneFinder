@@ -1,0 +1,19 @@
+{
+  "museum_id": 2888,
+  "aircraft_patches": [
+    {
+      "id": 22295,
+      "expect": [
+        "Model 200",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The RFDS Visit Us page calls the Longreach King Air a full-size cutaway representation of a B200, not an airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

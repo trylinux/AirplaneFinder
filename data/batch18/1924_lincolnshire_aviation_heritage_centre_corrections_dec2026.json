@@ -1,0 +1,31 @@
+{
+  "museum_id": 1924,
+  "aircraft_patches": [
+    {
+      "id": 15224,
+      "expect": [
+        "Proctor",
+        null
+      ],
+      "set": {
+        "tail_number": "NP294",
+        "variant": "Mk IV"
+      },
+      "why": "Proctor Mk IV NP294 per the museum."
+    },
+    {
+      "id": 15217,
+      "expect": [
+        "Hampden",
+        "AE436"
+      ],
+      "set": {
+        "variant": "TB.I"
+      },
+      "why": "TB.I torpedo conversion per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

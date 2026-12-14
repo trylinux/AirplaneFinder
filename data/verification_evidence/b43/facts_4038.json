@@ -1,0 +1,15 @@
+{
+ "28046": {
+  "url": "https://www.muzeummb.cz/letecke-muzeum-metodeje-vlacha/expozice/metodej-vlach",
+  "serial": null,
+  "variant_site": "Metoděj Vlach monoplane (1912) - full-scale (1:1) flying replica built 2002",
+  "status": "on_display",
+  "f": "A full-size flying reproduction of Metoděj Vlach's 1912 monoplane, built in 2002 by Václav Vondrášek as the flagship of the Letadlo Metoděje Vlacha foundation. The fabric-covered wooden airframe is powered by a 1.4 L Škoda Favorit car engine driving the propeller through a belt reduction, and it flies between about 40 and 80 km/h.",
+  "issues": [
+   "mismatch vs DB: replica not noted (is_replica=false but museum page and DB description both say it is a 2002 replica)",
+   "first-party: http://www.letecke-muzeum-metodeje-vlacha.cz/ redirects to muzeummb.cz, site of operator Muzeum Mladoboleslavska",
+   "listed under the museum's airworthy aircraft (Letuschopná letadla); no registration given on site"
+  ],
+  "confidence": "high"
+ }
+}

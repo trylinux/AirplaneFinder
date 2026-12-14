@@ -1,0 +1,653 @@
+{
+ "27842": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "1107 (tactical no.)",
+  "variant_site": "An-30",
+  "status": "on_display",
+  "f": "An An-30 survey aircraft wearing tactical number 1107, exhibited in the basic zone and singled out by the museum as one of its rarities.",
+  "issues": [
+   "DB description calls 1107 a construction number; the site gives it as 'č.' (tactical/side number), not a c/n"
+  ],
+  "confidence": "high"
+ },
+ "27843": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "5542 (tactical no.)",
+  "variant_site": "B-33/Il-10",
+  "status": "on_display",
+  "f": "Czechoslovak-built B-33 (Il-10) with tactical number 5542, shown in the basic zone in wreck condition.",
+  "issues": [
+   "status: site lists it as an exhibit in the basic zone, annotated 'vrak' (wreck); nothing on the site indicates active restoration, so DB under_restoration is an inference"
+  ],
+  "confidence": "medium"
+ },
+ "27844": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": null,
+  "variant_site": "Cessna 150",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "27845": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "648 (short form of CAF serial 104648)",
+  "variant_site": "CF-104D",
+  "status": "on_display",
+  "f": "Former Canadian two-seat CF-104D Starfighter marked 648, counted by the museum among its unique exhibits.",
+  "issues": [
+   "site shows only 648; expansion to 104648 is the Canadian serial convention, not stated by the museum"
+  ],
+  "confidence": "medium"
+ },
+ "27846": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "FX-93 (Belgian AF serial)",
+  "variant_site": "F-104G Starfighter",
+  "status": "on_display",
+  "f": "Ex-Belgian F-104G Starfighter FX-93, one of the exhibits the museum flags as unique.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27847": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "32+70 (Luftwaffe serial)",
+  "variant_site": "Fiat G.91R-3",
+  "status": "on_display",
+  "f": "Ex-Luftwaffe Fiat G.91R-3 serial 32+70, listed among the museum's unique pieces.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27848": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "OK-RVJ (civil registration); 0213 (number, likely production/serial no.)",
+  "variant_site": "HC-102",
+  "status": "on_display",
+  "f": "HC-102 Heli Baby registered OK-RVJ and also numbered 0213; visitors can get into it.",
+  "issues": [
+   "DB tail_number holds 0213 while the civil registration is OK-RVJ; consider tail_number=OK-RVJ and 0213 as construction_number (site does not label 0213)"
+  ],
+  "confidence": "medium"
+ },
+ "27849": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "6103 (tactical no.)",
+  "variant_site": "Il-14FG",
+  "status": "on_display",
+  "f": "Photogrammetric Il-14FG number 6103, the aircraft around which the Zruč site was founded; it was moved in pieces and now houses the museum's model exhibition.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27850": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0507 (tactical no.)",
+  "variant_site": "Il-14P",
+  "status": "on_display",
+  "f": "Il-14P passenger version carrying tactical number 0507 in the basic zone.",
+  "issues": [
+   "manufacturer Ilyushin vs Avia used for sibling Il-14 records; check builder"
+  ],
+  "confidence": "high"
+ },
+ "27851": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "3146 (tactical no.)",
+  "variant_site": "Il-14T",
+  "status": "on_display",
+  "f": "Il-14T transport number 3146; a separate fee buys a guided walk-through of this aircraft.",
+  "issues": [
+   "DB manufacturer Ilyushin while sister Il-14T 3145 (27876) is Avia; likely both Avia-built Avia 14T, verify",
+   "walk-through fee listing does not say which of the two Il-14Ts (3145/3146) is the walk-through aircraft"
+  ],
+  "confidence": "medium"
+ },
+ "27852": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "2810 (tactical no.)",
+  "variant_site": "L-29R",
+  "status": "on_display",
+  "f": "Reconnaissance L-29R Delfín number 2810, which the museum rates as the finest L-29 it holds.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27853": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "2611 (tactical no.)",
+  "variant_site": "L-29RS",
+  "status": "on_display",
+  "f": "L-29RS Delfín with tactical number 2611 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27854": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "4033 (tactical no.)",
+  "variant_site": "Mi-1",
+  "status": "on_display",
+  "f": "Mi-1 helicopter with tactical number 4033 displayed in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27855": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0715 (tactical no.)",
+  "variant_site": "Mi-2",
+  "status": "on_display",
+  "f": "Mi-2 helicopter numbered 0715 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27856": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0216 (tactical no.)",
+  "variant_site": "Mi-24D",
+  "status": "on_display",
+  "f": "Mi-24D gunship number 0216 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27857": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0221 (tactical no.)",
+  "variant_site": "Mi-24D",
+  "status": "on_display",
+  "f": "Mi-24D number 0221, the Hind that visitors are allowed to access, with a ladder to the cockpit and steps to the crew compartment.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27858": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "2543 (tactical no.)",
+  "variant_site": "Mi-4",
+  "status": "on_display",
+  "f": "Mi-4 helicopter numbered 2543 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27859": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "1032 (tactical no.)",
+  "variant_site": "Mi-8T",
+  "status": "on_display",
+  "f": "Mi-8T transport helicopter number 1032; an Mi-8 delivered at Christmas 1992 was the first exhibit brought to the Zruč meadow, plausibly this airframe.",
+  "issues": [
+   "'first exhibit 1992' Mi-8 is not identified by number on the site; link to 1032 is an inference"
+  ],
+  "confidence": "high"
+ },
+ "27860": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0543 (tactical no.)",
+  "variant_site": "MiG-15SB",
+  "status": "on_display",
+  "f": "MiG-15SB fighter-bomber variant number 0543 shown in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27861": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0918 (tactical no.)",
+  "variant_site": "MiG-19PM",
+  "status": "on_display",
+  "f": "MiG-19PM number 0918, described as the first PM-model delivered; its cockpit was refitted in 2020.",
+  "issues": [
+   "site does not say which MiG-19PM (0918 or 1104) got the refitted, freely accessible cockpit; assumed basic-zone 0918"
+  ],
+  "confidence": "high"
+ },
+ "27862": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0876 (tactical no.)",
+  "variant_site": "MiG-19S",
+  "status": "on_display",
+  "f": "MiG-19S (S-105) with tactical number 0876 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27863": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "1207 (tactical no.)",
+  "variant_site": "MiG-21MA",
+  "status": "on_display",
+  "f": "MiG-21MA 1207 survived a mid-air collision; it is fully equipped, has visitor steps to the cockpit and is rated a unique exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27864": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "5101 (tactical no.)",
+  "variant_site": "MiG-21UM",
+  "status": "on_display",
+  "f": "Two-seat MiG-21UM 5101 with renovated cockpits and visitor steps.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27865": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "0133 (tactical no.)",
+  "variant_site": "MiG-21US",
+  "status": "on_display",
+  "f": "MiG-21US trainer numbered 0133 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27866": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "9814 (tactical no.)",
+  "variant_site": "MiG-23BN",
+  "status": "on_display",
+  "f": "MiG-23BN 9814, which the owners consider their best fighter exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27867": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "33-TN (French unit code, not a serial)",
+  "variant_site": "Mirage IIIR",
+  "status": "on_display",
+  "f": "Ex-French Mirage IIIR wearing reconnaissance-wing code 33-TN, listed as a unique exhibit.",
+  "issues": [
+   "33-TN is a squadron code; museum gives no constructor's number/serial; tail_number should hold a real serial if established"
+  ],
+  "confidence": "medium"
+ },
+ "27868": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": null,
+  "variant_site": "Spitfire Mk II (film mock-up)",
+  "status": "on_display",
+  "f": "Full-size Spitfire Mk II mock-up originally built for a film, restored and placed on display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27869": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "6509 (tactical no.)",
+  "variant_site": "Su-7BKL (site: 'SU-7 BLK')",
+  "status": "on_display",
+  "f": "Su-7BKL fighter-bomber number 6509 in the basic zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27870": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "OK-DFI (civil registration)",
+  "variant_site": "Tu-134 nose section",
+  "status": "on_display",
+  "f": "Ex-ČSA Tu-134 OK-DFI held as a nose section; in early 2022 the museum was joining a severed nose to a fuselage portion of a second Tu-134A, so this may no longer be nose-only.",
+  "issues": [
+   "possible change: Jan 2022 news shows a cut nose being joined to a fuselage section ('TU-134A_druhe' gallery); DB 'nose section only' may be outdated",
+   "separate complete Polish LOT Tu-134 arrived Dec 2018 and has no DB record (see missing)"
+  ],
+  "confidence": "medium"
+ },
+ "27871": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "OK-NDF (civil registration)",
+  "variant_site": "Tu-104A",
+  "status": "on_display",
+  "f": "Ex-ČSA Tu-104A OK-NDF serves as the museum's roadside landmark, overhanging the car park so its wings shade cars; guided tours inside since June 2017 and it houses paper airliner models.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27872": {
+  "url": "http://airpark.wz.cz/?page_id=557&lang=cs",
+  "serial": "OK-AJQ (civil registration)",
+  "variant_site": "Z-37 Čmelák",
+  "status": "on_display",
+  "f": "Z-37 Čmelák OK-AJQ in the basic zone, provided with visitor steps.",
+  "issues": [
+   "site lists OK-AJQ twice: basic zone and depository (next to OK-AJE); one listing is an error or a second airframe/parts"
+  ],
+  "confidence": "medium"
+ },
+ "27873": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "09 (prototype/airframe no.)",
+  "variant_site": "Ae-270",
+  "status": "on_display",
+  "f": "Ae 270 Ibis airframe 09, moved from the depository into the open exhibit where it also serves as a rain shelter.",
+  "issues": [
+   "09 is an airframe/prototype number, not a registration; site also lists further Ae-270 fuselages 04, 011, 012 (no DB records)"
+  ],
+  "confidence": "high"
+ },
+ "27874": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "OK-KIF (civil registration)",
+  "variant_site": "An-2",
+  "status": "on_display",
+  "f": "An-2 biplane OK-KIF in the special (guided) zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27875": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "7110 (tactical no.)",
+  "variant_site": "An-24V",
+  "status": "on_display",
+  "f": "An-24V number 7110 with a paid guided walk-through.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27876": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "3145 (tactical no.); OK-LCC (civil registration)",
+  "variant_site": "Il-14T",
+  "status": "on_display",
+  "f": "Il-14T 3145, which also wore civil registration OK-LCC, in the special zone; a set of Il-14 wings marked OK-LCC is held in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27877": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "OK-PAE (civil registration)",
+  "variant_site": "Il-18V",
+  "status": "on_display",
+  "f": "Ex-ČSA Il-18V OK-PAE with guided interior tours and a model exhibition aboard.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27878": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "OK-3812 (glider registration)",
+  "variant_site": "L-13 Blaník",
+  "status": "on_display",
+  "f": "L-13 Blaník glider OK-3812 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27879": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "OK-HXN (civil registration)",
+  "variant_site": "L-200A",
+  "status": "on_display",
+  "f": "L-200A Morava OK-HXN in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27880": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "0101 (tactical no.)",
+  "variant_site": "L-29",
+  "status": "on_display",
+  "f": "L-29 Delfín number 0101 in the special zone.",
+  "issues": [
+   "DB description calls 0101 a construction number; site gives it as 'č.' (tactical number)"
+  ],
+  "confidence": "high"
+ },
+ "27881": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "0815 (tactical no.)",
+  "variant_site": "Mi-8S (Salon)",
+  "status": "on_display",
+  "f": "VIP 'salon' Mi-8S number 0815 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27882": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "5237 (tactical no.)",
+  "variant_site": "MiG-15",
+  "status": "on_display",
+  "f": "MiG-15 numbered 5237 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27883": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "2501 (tactical no.)",
+  "variant_site": "MiG-15UTI",
+  "status": "on_display",
+  "f": "MiG-15UTI trainer 2501 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27884": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "1104 (tactical no.)",
+  "variant_site": "MiG-19PM",
+  "status": "on_display",
+  "f": "MiG-19PM 1104 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27885": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "0312 (tactical no.)",
+  "variant_site": "MiG-21F",
+  "status": "on_display",
+  "f": "MiG-21F 0312 in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27886": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "10-SQ / 12-YW (French unit codes)",
+  "variant_site": "SMB-2",
+  "status": "on_display",
+  "f": "Ex-French Super Mystère B2 carrying two unit codes, 10SQ and 12YW, rated a unique exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27887": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "1014 (tactical no.)",
+  "variant_site": "Su-7U",
+  "status": "on_display",
+  "f": "Two-seat Su-7U 1014, one of the museum's listed rarities.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27888": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "OK-LLH (civil registration); C-105 (military type designation)",
+  "variant_site": "Z-126 Trenér (C-105)",
+  "status": "on_display",
+  "f": "Z-126 Trenér OK-LLH, recorded with its Czechoslovak military designation C-105.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27889": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": null,
+  "variant_site": "Fokker Dr-1 replica",
+  "status": "on_display",
+  "f": "Replica Fokker Dr.I triplane in the special zone.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27890": {
+  "url": "http://airpark.wz.cz/?page_id=585&lang=cs",
+  "serial": "42 (painted marking)",
+  "variant_site": "Curtiss P-40 replica, Flying Tigers",
+  "status": "on_display",
+  "f": "Replica P-40 in Flying Tigers colours numbered 42, added in January 2017.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27891": {
+  "url": "http://airpark.wz.cz/?page_id=86&lang=en",
+  "serial": "1003 (Czech Air Force tactical no., read from museum photo)",
+  "variant_site": "Tu-154M",
+  "status": "on_display",
+  "f": "Former Czech government Tu-154M 1003 that carried Presidents Havel and Klaus; reassembled at the park in 2016-2018 with its VIP lounge and cockpit intact and shown on paid guided tours.",
+  "issues": [
+   "serial missing in DB: museum news photo (Sept/Oct 2018 reassembly) shows '1003' on the fuselage; not stated in text"
+  ],
+  "confidence": "medium"
+ },
+ "27892": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": null,
+  "variant_site": "Aero L-39 (fuselage)",
+  "status": "in_storage",
+  "f": "L-39 fuselage held in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27893": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": null,
+  "variant_site": "Aero L-59 (fuselage)",
+  "status": "in_storage",
+  "f": "One of two L-59 fuselages in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27894": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": null,
+  "variant_site": "Aero L-59 (fuselage)",
+  "status": "in_storage",
+  "f": "Second of two L-59 fuselages in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27895": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "OK-RVD (civil registration)",
+  "variant_site": "HC-102",
+  "status": "in_storage",
+  "f": "HC-102 Heli Baby OK-RVD stored in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27896": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "OK-EKB (civil registration)",
+  "variant_site": "L-410 A",
+  "status": "in_storage",
+  "f": "L-410A OK-EKB in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27897": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "028 (tactical no.)",
+  "variant_site": "L-410 UVP",
+  "status": "in_storage",
+  "f": "L-410UVP number 028 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27898": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "OK-IYB (civil registration)",
+  "variant_site": "L-410 UVP",
+  "status": "in_storage",
+  "f": "L-410UVP OK-IYB in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27899": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "4043 (tactical no.)",
+  "variant_site": "Mi-1",
+  "status": "in_storage",
+  "f": "Second Mi-1, number 4043, kept in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27900": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "3943 (tactical no.)",
+  "variant_site": "MiG-15bis",
+  "status": "in_storage",
+  "f": "MiG-15bis 3943 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27901": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "3945 (tactical no.)",
+  "variant_site": "MiG-15bis",
+  "status": "in_storage",
+  "f": "MiG-15bis 3945 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27902": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "526 (Polish tactical no.)",
+  "variant_site": "MiG-17R (PL)",
+  "status": "in_storage",
+  "f": "Ex-Polish MiG-17R 526, shown being craned into position in July 2018.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27903": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "0309 (tactical no.)",
+  "variant_site": "MiG-21F",
+  "status": "in_storage",
+  "f": "MiG-21F 0309 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27904": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "0711 (tactical no.)",
+  "variant_site": "MiG-21F",
+  "status": "in_storage",
+  "f": "MiG-21F 0711 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27905": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "4401 (tactical no.)",
+  "variant_site": "MiG-21MF",
+  "status": "in_storage",
+  "f": "MiG-21MF 4401 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27906": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "4402 (tactical no.)",
+  "variant_site": "MiG-21MF (fuselage)",
+  "status": "in_storage",
+  "f": "Fuselage of MiG-21MF 4402 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27907": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "2657 (Polish tactical no.)",
+  "variant_site": "MiG-21R (PL)",
+  "status": "in_storage",
+  "f": "Ex-Polish reconnaissance MiG-21R 2657 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27908": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "6510 (Polish tactical no.)",
+  "variant_site": "MiG-21UM (PL)",
+  "status": "in_storage",
+  "f": "Ex-Polish MiG-21UM trainer 6510 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27909": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "6502 (tactical no.)",
+  "variant_site": "Su-7BKL",
+  "status": "in_storage",
+  "f": "Su-7BKL 6502 in the depository.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "27910": {
+  "url": "http://airpark.wz.cz/?page_id=594&lang=cs",
+  "serial": "OK-AJE (civil registration)",
+  "variant_site": "Z-37",
+  "status": "in_storage",
+  "f": "Z-37 Čmelák OK-AJE in the depository.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

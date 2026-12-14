@@ -1,0 +1,74 @@
+{
+  "museum_id": 3169,
+  "aircraft_patches": [
+    {
+      "id": 24064,
+      "expect": [
+        "TBM",
+        "N109K"
+      ],
+      "set": {
+        "variant": "3E",
+        "aliases": [
+          "BuNo 53638",
+          "Eastern",
+          "TBM3",
+          "Avenger",
+          "TBF",
+          "Tarpon",
+          "Turkey",
+          "TBM-3",
+          "TBM3E"
+        ]
+      },
+      "why": "The museum's 2025/2026 pages call N109K a TBM-3E."
+    },
+    {
+      "id": 24025,
+      "expect": [
+        "Sport",
+        "NC16470"
+      ],
+      "set": {
+        "construction_number": "2"
+      },
+      "why": "c/n from the museum's collection table."
+    },
+    {
+      "id": 24086,
+      "expect": [
+        "415",
+        "N3430H"
+      ],
+      "set": {
+        "construction_number": "5055"
+      },
+      "why": "c/n from the museum's collection table."
+    },
+    {
+      "id": 24105,
+      "expect": [
+        "J-2",
+        "N4322G"
+      ],
+      "set": {
+        "construction_number": "38"
+      },
+      "why": "c/n from the museum's collection table."
+    },
+    {
+      "id": 24132,
+      "expect": [
+        "KR-2",
+        "N303JV"
+      ],
+      "set": {
+        "construction_number": "5907"
+      },
+      "why": "c/n from the museum's collection table."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

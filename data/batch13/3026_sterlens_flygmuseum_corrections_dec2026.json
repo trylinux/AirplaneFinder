@@ -1,0 +1,30 @@
+{
+  "museum_id": 3026,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 23017,
+      "expect": [
+        "J 35",
+        "35235"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.osterlensflygmuseum.se/flygplan.php)."
+    },
+    {
+      "aircraft_id": 23019,
+      "expect": [
+        "J 35",
+        "35457"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://www.osterlensflygmuseum.se/flygplan.php)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

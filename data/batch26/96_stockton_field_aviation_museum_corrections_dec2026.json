@@ -1,0 +1,19 @@
+{
+  "museum_id": 96,
+  "aircraft_patches": [
+    {
+      "id": 3082,
+      "expect": [
+        "A-26",
+        "N126HK"
+      ],
+      "set": {
+        "aircraft_name": "Hell's Belle"
+      },
+      "why": "The museum's page: A-26C 'Hell's Belle', its newest aircraft."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,22 @@
+{
+  "museum_id": 2114,
+  "aircraft_patches": [
+    {
+      "id": 17663,
+      "expect": [
+        "Propagandagranate 41",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Propagandagranate 41",
+          "Propagandarakete 41"
+        ]
+      },
+      "why": "The museum's audio guide names it 'Propagandarakete 41'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,115 @@
+{
+  "museum_id": 1840,
+  "aircraft_patches": [
+    {
+      "id": 14292,
+      "expect": [
+        "T-33",
+        "19252"
+      ],
+      "set": {
+        "tail_number": "51-9252"
+      },
+      "why": "USAF serial 51-9252 per the museum (DB had the short form 19252)."
+    },
+    {
+      "id": 14294,
+      "expect": [
+        "F-84",
+        "FU-6"
+      ],
+      "set": {
+        "tail_number": "52-7133",
+        "aliases": [
+          "F-84F",
+          "F84F",
+          "Thunderstreak",
+          "F84",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "FU-6"
+        ]
+      },
+      "why": "USAF serial 52-7133 per the museum; Belgian FU-6 kept as an alias."
+    },
+    {
+      "id": 14300,
+      "expect": [
+        "Lightning",
+        "ZF581"
+      ],
+      "set": {
+        "aliases": [
+          "Lightning F53",
+          "BAC Lightning",
+          "BACLightning",
+          "Lightning",
+          "53-675"
+        ]
+      },
+      "why": "Saudi serial 53-675 per the museum."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 14295,
+      "expect": [
+        "Meteor",
+        "WH453"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://bcwm.org.uk/museum/aircraft/)."
+    },
+    {
+      "aircraft_id": 14297,
+      "expect": [
+        "Phantom",
+        "XV401"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://bcwm.org.uk/museum/aircraft/)."
+    },
+    {
+      "aircraft_id": 14298,
+      "expect": [
+        "Jaguar",
+        "XX741"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://bcwm.org.uk/museum/aircraft/)."
+    },
+    {
+      "aircraft_id": 14299,
+      "expect": [
+        "Harrier",
+        "ZD667"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://bcwm.org.uk/museum/aircraft/)."
+    },
+    {
+      "aircraft_id": 14300,
+      "expect": [
+        "Lightning",
+        "ZF581"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://bcwm.org.uk/museum/aircraft/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,63 @@
+{
+ "15594": {
+  "url": "https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location",
+  "serial": "G-ALPA",
+  "variant_site": "Slingsby T.12 Gull 1",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "location from NMF aircraft-location page (Science and Technology gallery, National Museum of Scotland); no individual object page readable"
+  ],
+  "confidence": "medium"
+ },
+ "15587": {
+  "url": "https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location",
+  "serial": "G-ACVA",
+  "variant_site": "Kay Type 33/1 gyroplane",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "location from NMF aircraft-location page (Science and Technology gallery); collection entry pages load dynamically and could not be read"
+  ],
+  "confidence": "medium"
+ },
+ "15603": {
+  "url": "https://www.nms.ac.uk/discover-catalogue/the-hawk-percy-pilchers-altitude-cut-short",
+  "serial": "IL.2001.222 (museum number; no registration)",
+  "variant_site": "Pilcher Hawk glider (1896)",
+  "status": "on_display",
+  "f": "Percy Pilcher built this bamboo, wire and fabric glider in 1896 with his sister Ella, and used it in 1897 to set a world distance record; it also introduced a sprung-wheeled undercarriage. He crashed it in 1899 and died of his injuries, after which the repaired airframe went on loan to the Royal Scottish Museum and now hangs in the Making It gallery.",
+  "issues": [
+   "museum describes the airframe as on loan (IL. number); collection entry 20004648"
+  ],
+  "confidence": "high"
+ },
+ "15598": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: NMS aircraft-location list shows only one Pilcher Hawk (the original, DB 15603)",
+   "replica not noted: description calls it a replica (BAPC.49) but is_replica=false",
+   "possible duplicate of 15603 / likely belongs to another museum",
+   "stored copy"
+  ],
+  "confidence": "medium"
+ },
+ "15557": {
+  "url": "https://www.nms.ac.uk/national-museum-of-flight/see-and-do/aircraft-location",
+  "serial": "G-AOEL",
+  "variant_site": "de Havilland Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "location from NMF aircraft-location page (Science and Technology gallery); variant DH.82A not stated by museum"
+  ],
+  "confidence": "medium"
+ }
+}

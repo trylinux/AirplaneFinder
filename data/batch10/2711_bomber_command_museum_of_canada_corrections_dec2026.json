@@ -1,0 +1,53 @@
+{
+  "museum_id": 2711,
+  "aircraft_patches": [
+    {
+      "id": 20543,
+      "expect": [
+        "T-50",
+        "CF-LED"
+      ],
+      "set": {
+        "aliases": [
+          "T50",
+          "T-50",
+          "Crane",
+          "UC-78",
+          "Bobcat",
+          "UC78",
+          "AT-17",
+          "Bamboo Bomber",
+          "BambooBomber",
+          "8177"
+        ]
+      },
+      "why": "Repainted in BCATP markings as RCAF 8177 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 20529,
+      "expect": [
+        "Anson",
+        "7481"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Being restored to runnable condition in the North Hangar per the museum's own page."
+    },
+    {
+      "aircraft_id": 20541,
+      "expect": [
+        "Harvard",
+        "20419"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration under way to run and taxi per the museum's own page."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

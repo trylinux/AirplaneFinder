@@ -1,0 +1,45 @@
+{
+  "museum_id": 4612,
+  "aircraft_patches": [
+    {
+      "id": 30152,
+      "expect": [
+        "PZL-130",
+        "005"
+      ],
+      "set": {
+        "variant": "TM",
+        "aliases": [
+          "PZL130",
+          "Orlik",
+          "PZL-130TC",
+          "Turbo Orlik",
+          "TurboOrlik",
+          "PZL-130TM",
+          "Orlik TM"
+        ]
+      },
+      "why": "005 is the PZL-130TM second turboprop prototype per the museum's own page."
+    },
+    {
+      "id": 30139,
+      "expect": [
+        "SM-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "SM1",
+          "SM-1",
+          "Mi-1",
+          "Hare",
+          "Mi1"
+        ]
+      },
+      "why": "SM-2 is a separate exhibit (30135); alias removed."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

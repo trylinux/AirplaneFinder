@@ -1,0 +1,17 @@
+{
+ "11154": {
+  "url": "https://museucatavento.org.br/acervo-catavento-aviao-douglas",
+  "serial": null,
+  "variant_site": "Douglas C-47B-45 (DC-3)",
+  "status": "on_display",
+  "f": "Built as a C-47B military transport with R-1830 engines and extra fuel tankage for the China-Burma-India cargo routes, this airframe was converted to airliner configuration by VASP after the war and flew the Rio-São Paulo route until 1972. The São Paulo technology museum foundation (FMT) acquired it in 1980, the Brazilian Air Force refurbished it using parts from other aircraft, and it was moved to Catavento's outdoor display area in 2010.",
+  "issues": [
+   "serial: museum pages and its 2021 DC-3 article PDF give no registration or c/n; PT-KUB / c/n 17021 / 45-1018 not confirmed first-party",
+   "mismatch vs DB: variant - DB variant null, museum identifies it as C-47B-45 (DC-3)",
+   "history mismatch vs DB description: museum says FMT acquired it in 1980 and it came to Catavento in 2010 (DB says FAB restoration 1979 and move after 2011 closure)",
+   "unverified: not listed (site has no complete list); latest first-party mentions are 2017-2021 posts stating it is in the outdoor/exhibit area",
+   "museum's 2021-04-18 #AcervoCatavento post adds VARIG DC-3 history that is type-generic, not this airframe"
+  ],
+  "confidence": "medium"
+ }
+}

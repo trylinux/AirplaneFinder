@@ -1,0 +1,43 @@
+{
+ "23236": {
+  "url": "https://www.kffkjeller.no/omoss/Om",
+  "serial": "755 (c/n 683A-1055, secondary source)",
+  "variant_site": "Canadair CF-104 Starfighter",
+  "status": "on_display",
+  "f": "An ex-Royal Norwegian Air Force CF-104 kept by the association for static exhibition only, housed in the Havarihangaren hangar KFF uses at Kjeller. It is shown during the annual Kjeller air days and used in school heritage programmes; there are no plans to make it airworthy.",
+  "issues": [
+   "serial not given on museum site (first-party, kffkjeller.no 'Om KFF' page); 755 / c/n 683A-1055 settled via airhistory.net airframe page (secondary, stored copy), which records it preserved at Kjeller since 2000",
+   "DB description says 334 Squadron markings; a 2022 Kjeller photo on airhistory.net (stored copy) is captioned 333 Skv - markings unconfirmed",
+   "site says 'held in Havarihangaren' (hangar, not a public gallery; KFF is a small company museum with limited access)",
+   "source note: KFF/"
+  ],
+  "confidence": "medium"
+ },
+ "23238": {
+  "url": "https://www.kffkjeller.no/omoss/Om",
+  "serial": "LN-KFM",
+  "variant_site": "de Havilland DH.60M Moth",
+  "status": "on_display",
+  "f": "Rebuilt from the wreck of a Moth that crashed in Australia in 1930 and was bought by KFF in 2006; after years of volunteer work and an engine overhaul in England it received a certificate of airworthiness in spring 2017, making it Norway's oldest airworthy aircraft. It wears the scheme of No. 125, the final DH.60 Moth delivered by the Kjeller aircraft factory, and was formally unveiled with a flight on 9 May 2017.",
+  "issues": [
+   "mismatch vs DB: variant - site identifies it as DH.60M (metal-fuselage Moth); DB variant is null",
+   "airworthy flying aircraft, not a fixed exhibit",
+   "source note: KFF/"
+  ],
+  "confidence": "high"
+ },
+ "23237": {
+  "url": "https://www.kffkjeller.no/omoss/Om",
+  "serial": "189 (civil LN-KFT; ex SE-ALP)",
+  "variant_site": "de Havilland DH.82 Tiger Moth (Kjeller-built)",
+  "status": "on_display",
+  "f": "One of 37 Tiger Moths built by the Army aircraft factory at Kjeller, completed in 1935 as serial 189 and used by the Army flying school, for a time armed with a machine gun. It escaped to Sweden in April 1940, flew there as SE-ALP until 1961, and was found in poor condition in a barn before KFF repatriated it in 1997; fully restored, it flew again as LN-KFT on 22 August 2006 and is one of the oldest airworthy Tiger Moths in the world.",
+  "issues": [
+   "civil registration LN-KFT and former Swedish SE-ALP not in DB aliases",
+   "site calls it DH82 (no 'A' suffix); DB variant 'A' unconfirmed by site - minor",
+   "airworthy flying aircraft, not a fixed exhibit",
+   "source note: KFF/"
+  ],
+  "confidence": "high"
+ }
+}

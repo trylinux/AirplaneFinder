@@ -1,0 +1,16 @@
+{
+  "museum_id": 1930,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.thorpecamp.org.uk/"
+    },
+    "set": {
+      "website": "https://www.thorpecamp.org/"
+    },
+    "why": "thorpecamp.org.uk is now a parked domain; thorpecamp.org is the museum's current site."
+  }
+}

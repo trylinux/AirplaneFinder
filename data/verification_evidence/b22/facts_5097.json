@@ -1,0 +1,74 @@
+{
+ "32535": {
+  "url": "https://www.warmuseum.kyiv.ua/visit",
+  "serial": null,
+  "variant_site": "Lisunov Li-2 (NATO Cab)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "visit page is type-generic: no bort/serial number published; interior open to visitors as paid add-on",
+   "DB model_name \"Cab\" is NATO reporting name, not a model name"
+  ],
+  "confidence": "medium"
+ },
+ "32536": {
+  "url": "https://www.warmuseum.kyiv.ua/visit",
+  "serial": null,
+  "variant_site": "Mil Mi-24 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "visit page is type-generic: no bort/serial; museum does not state variant, DB variant V unverified"
+  ],
+  "confidence": "medium"
+ },
+ "32539": {
+  "url": "https://www.warmuseum.kyiv.ua/visit",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-23 (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "visit page is type-generic: no bort/serial or variant published"
+  ],
+  "confidence": "medium"
+ },
+ "32537": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site only says the open-air display holds 60+ pieces of 1930s-1970s equipment without listing them"
+  ],
+  "confidence": "low"
+ },
+ "32538": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site only says the open-air display holds 60+ pieces of 1930s-1970s equipment without listing them",
+   "DB model_name \"Fishbed\" is NATO reporting name"
+  ],
+  "confidence": "low"
+ },
+ "32540": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site only says the open-air display holds 60+ pieces of 1930s-1970s equipment without listing them",
+   "DB model_name \"Frank\" is NATO reporting name"
+  ],
+  "confidence": "low"
+ }
+}

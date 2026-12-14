@@ -1,0 +1,16 @@
+{
+  "museum_id": 537,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://museopambata.org/"
+    },
+    "set": {
+      "website": null
+    },
+    "why": "museopambata.org (www and bare) now serves a Sedo domain-parking 'for sale' page; no first-party replacement site was found. Cleared so the site does not link to it."
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "24178": {
+  "url": "https://statemuseumpa.org/permanent-exhibits/",
+  "serial": null,
+  "variant_site": "Piper Cub (variant not stated)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: status - museum building closed for renovation since 2026-08-02/03 until early 2029 (statemuseumpa.org/faq/); aircraft cannot be on display; exact whereabouts (protected in place vs relocated to storage) not published, in_storage is inferred",
+   "only evidence of the airframe on first-party site is a photo caption 'Yellow piper cub airplane in a museum gallery' near the Transportation & Industry entry on permanent-exhibits page; that page now returns 404 live and was read via WebFetch stored copy",
+   "stored copy",
+   "variant C-65 and registration not stated by museum",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "medium"
+ },
+ "24179": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list) - no mention of Knepper KA-1 Crusader on statemuseumpa.org (site search, renovation/FAQ pages, stored copy of permanent-exhibits page) or PHMC online collection front page",
+   "mismatch vs DB: status - museum building closed for renovation since 2026-08-02/03 until early 2029 (statemuseumpa.org/faq/); on_display cannot be current; in_storage inferred, location not published",
+   "DB description (donor Ruth Knepper, 1989) not confirmed by any first-party page"
+  ],
+  "confidence": "low"
+ }
+}

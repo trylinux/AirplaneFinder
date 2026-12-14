@@ -1,0 +1,37 @@
+{
+ "29566": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl: proxy CONNECT 502; WebFetch not permitted - approval unanswered)",
+   "replica not noted (DB description says full-scale replica but is_replica=false)"
+  ],
+  "confidence": "low"
+ },
+ "29565": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl: proxy CONNECT 502; WebFetch not permitted - approval unanswered)",
+   "replica not noted (DB description says full-scale replica but is_replica=false)"
+  ],
+  "confidence": "low"
+ },
+ "29564": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (curl: proxy CONNECT 502; WebFetch not permitted - approval unanswered)"
+  ],
+  "confidence": "low"
+ }
+}

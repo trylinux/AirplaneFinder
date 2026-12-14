@@ -1,0 +1,58 @@
+{
+  "museum_id": 2706,
+  "aircraft_patches": [
+    {
+      "id": 20463,
+      "expect": [
+        "A",
+        null
+      ],
+      "set": {
+        "manufacturer": "MacDermid",
+        "model": "Scamp",
+        "variant": "1",
+        "aliases": [
+          "Scamp",
+          "Scamp 1"
+        ]
+      },
+      "why": "Scamp 1, a locally designed high-wing pusher ultralight (not the Aerosport Scamp biplane), per the museum's own page."
+    },
+    {
+      "id": 20451,
+      "expect": [
+        "CF-101",
+        null
+      ],
+      "set": {
+        "tail_number": "101043"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 20467,
+      "expect": [
+        "TBM",
+        null
+      ],
+      "set": {
+        "tail_number": "CF-ZYC"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 20473,
+      "expect": [
+        "Exec",
+        null
+      ],
+      "set": {
+        "tail_number": "C-GLYE"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,42 @@
+{
+  "museum_id": 26,
+  "aircraft_patches": [
+    {
+      "id": 6006,
+      "expect": [
+        "TH-57",
+        "162668"
+      ],
+      "set": {
+        "tail_number": "162688"
+      },
+      "why": "Museum exhibit page gives BuNo 162688; DB had 162668 (digits swapped)."
+    },
+    {
+      "id": 6068,
+      "expect": [
+        "YF-14",
+        null
+      ],
+      "set": {
+        "tail_number": "157984"
+      },
+      "why": "Museum gives BuNo 157984, the fifth Grumman prototype (repainted in VF-14 colours July 2026)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 38573,
+      "expect": [
+        "C-2",
+        "162159"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Museum news, 29 Jul 2026: the C-2A went straight to outdoor display on arrival."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

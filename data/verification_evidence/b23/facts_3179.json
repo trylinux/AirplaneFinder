@@ -1,0 +1,67 @@
+{
+ "24193": {
+  "url": "https://ahec.armywarcollege.edu/trail/ColdWar/index.cfm",
+  "serial": null,
+  "variant_site": "Bell AH-1 Cobra (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "stored copy",
+   "museum's Cold War trail page lists a single AH-1 Cobra with no variant or serial; DB serial 67-15663 and variant S not confirmed by museum",
+   "DB description itself calls 67-15663 an AH-1G-block airframe (G-to-S conversion plausible but unconfirmed)",
+   "possible duplicate: 24196 (AH-1F, no serial) - museum lists only one Cobra"
+  ],
+  "confidence": "medium"
+ },
+ "24196": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "possible duplicate of 24193: museum's Cold War trail page (stored copy) shows only one AH-1 Cobra, already matched to 24193",
+   "no serial; variant F unsupported by any museum source"
+  ],
+  "confidence": "low"
+ },
+ "24194": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Lance not mentioned on the museum's Cold War trail page (stored copy lists only M60 tank and AH-1 Cobra); trail index gives no exhibit inventory; seed relies on OpenStreetMap only"
+  ],
+  "confidence": "low"
+ },
+ "24192": {
+  "url": "https://www.army.mil/article/28972/preserving_important_pieces_of_history",
+  "serial": null,
+  "variant_site": "Huey (variant not stated)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: history.army.mil UH-1 'Huey' trail page and ahec Vietnam trail page both refused (client_error); only first-party evidence is a 2009 army.mil article noting a Huey on the trail",
+   "serial 66-1071 and variant H not confirmed by museum (OSM/Aerial Visuals only)",
+   "possible duplicate: 24195 (UH-1, no serial) - only one Huey evidenced"
+  ],
+  "confidence": "low"
+ },
+ "24195": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "likely duplicate of 24192 (UH-1H 66-1071): same trail, no serial, only one Huey evidenced by first-party sources",
+   "DB description claims a 'current trail exhibit index' confirms it; that index could not be read (Vietnam area pages refused)"
+  ],
+  "confidence": "low"
+ }
+}

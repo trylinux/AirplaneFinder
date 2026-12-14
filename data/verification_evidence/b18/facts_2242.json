@@ -1,0 +1,125 @@
+{
+ "16599": {
+  "url": "https://www.august-euler-museum.de/verein/projekte/",
+  "serial": "2805",
+  "variant_site": "Bell UH-1 'Huey'",
+  "status": "on_display",
+  "f": "A flightless Huey the support association bought from a private seller in Austria and trucked to Griesheim in August 2021, where it stands on the apron beside the DC-8 cockpit. It is presented in US Army colours to recall the 421st Medical Company air-ambulance Hueys that flew from Darmstadt (Griesheim) Army Airfield until 1992.",
+  "issues": [
+   "site names only 'Bell UH-1 Huey'; nose number 28 05 visible in museum/press photo; UH-1D and 2805 per airhistory.net (secondary)",
+   "serial 2805 is a display number in US Army scheme, not confirmed as the airframe's real identity"
+  ],
+  "confidence": "medium"
+ },
+ "16600": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/convair+cv+240+gebaut+ab+1947/",
+  "serial": null,
+  "variant_site": "Convair CV 240 (cockpit section)",
+  "status": "on_display",
+  "f": "A walk-in cockpit section of a CV 240 that came from the Frankfurt Airport historical collection and now sits between the two Nissen huts at Griesheim. Members have partly restored it, including a rebuilt and completed instrument panel, and volunteer work sessions on it continue.",
+  "issues": [
+   "serial N87982 not stated by museum - unverified",
+   "restoration ongoing (volunteer work sessions on the cockpit offered on request)"
+  ],
+  "confidence": "medium"
+ },
+ "16601": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/de+havilland+dragon+rapid+erstflug+1934/",
+  "serial": "D-IGUN",
+  "variant_site": "de Havilland DH-89 Dragon Rapide",
+  "status": "in_storage",
+  "f": "An original Dragon Rapide formerly displayed at Frankfurt Airport, shown on the museum's page in its earlier exhibition setting. The association plans to reassemble and restore it in a future museum hall, so it is not currently assembled for display.",
+  "issues": [
+   "mismatch vs DB: status - museum says it will be assembled and restored later in the museum hall (stored/dismantled), DB on_display",
+   "registration read as D-?GUN from museum photo of its former Frankfurt Airport display; consistent with D-IGUN, partly obscured",
+   "variant 'A' not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "16602": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/olympia+meise/",
+  "serial": "DM-2188",
+  "variant_site": "DFS Olympia Meise",
+  "status": "on_display",
+  "f": "A wooden Olympia Meise built in 1956 by the Gothaer Waggonfabrik in East Germany, a type designed at the DFS in Darmstadt in 1938 as the standard sailplane for the planned 1940 Olympics. Museum photos show it in cream with a blue nose, hung from a hangar ceiling and arriving on a road trailer.",
+  "issues": [
+   "mismatch vs DB: serial - museum photos (exhibit page and 2016 gallery) show DM-2188, DB has DM-2766; not settled by secondary sources",
+   "location not stated: may be in the Egelsbach (Diamond Aircraft foyer) display, which is visitable by appointment only"
+  ],
+  "confidence": "medium"
+ },
+ "16603": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/rumpfsegment+douglas+dc+8+1960/",
+  "serial": "5A-DGK",
+  "variant_site": "Douglas DC-8 (fuselage segment; page quotes DC-8-61 data)",
+  "status": "on_display",
+  "f": "A forward DC-8 fuselage section set up outdoors at Griesheim since 2006 and fitted out as the association's information centre and first exhibition room. It opens to visitors on the last Saturday of each month in the afternoon, and a former DC-8 flight engineer has visited it.",
+  "issues": [
+   "museum gives no registration; 5A-DGK and DC-8-21 per airhistory.net/planes.cz (secondary)",
+   "museum page quotes DC-8-61 specifications (generic type data, not this airframe's variant)"
+  ],
+  "confidence": "high"
+ },
+ "16604": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/gelber+hund/",
+  "serial": null,
+  "variant_site": "Euler 'Gelber Hund' Nr. 33 (1:1 static replica)",
+  "status": "on_display",
+  "f": "A full-size, non-flying reconstruction of Euler's 'Gelber Hund' No. 33, the pusher biplane Lt. von Hiddessen flew in June 1912 on Germany's first airmail flights between Darmstadt, Worms and Mainz. It was built by a members' model-building team led by Gerd Petri and Gary Gray.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum calls it a static 1:1 replica (description text says replica)",
+   "display location not stated (Griesheim or Egelsbach)"
+  ],
+  "confidence": "medium"
+ },
+ "16605": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/fokker+dr+1+jagdflugzeug+nachbau/",
+  "serial": null,
+  "variant_site": "Fokker Dr.I (1:1 replica)",
+  "status": "on_display",
+  "f": "A full-scale Dr.I reproduction built by Manfred Pflumm and restored by the association, finished to evoke Manfred von Richthofen's triplane. It formerly belonged to the Frankfurt Airport historical collection.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it Nachbau",
+   "display location not stated; likely part of the Egelsbach display (appointment only)"
+  ],
+  "confidence": "medium"
+ },
+ "16606": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/lilienthal+gleiter+ca.+1890+nachbau/",
+  "serial": null,
+  "variant_site": "Lilienthal Normalsegelapparat (replica)",
+  "status": "on_display",
+  "f": "A reproduction of Lilienthal's 'Normalsegelapparat' standard glider of 1894-96, a 6.7 m span hang glider of about 20 kg.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it Nachbau",
+   "museum identifies it as the Normalsegelapparat (1894-96), DB says c.1890 glider",
+   "display location not stated"
+  ],
+  "confidence": "medium"
+ },
+ "16607": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/ryan+spirit+of+st.+louis+nachbau/",
+  "serial": null,
+  "variant_site": "Ryan NYP 'Spirit of St. Louis' (replica)",
+  "status": "on_display",
+  "f": "A reproduction of Lindbergh's 1927 transatlantic Ryan built by Manfred Pflumm and restored by the association; it came from the Frankfurt Airport historical collection.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum labels it Nachbau",
+   "display location not stated; likely part of the Egelsbach display (appointment only)"
+  ],
+  "confidence": "medium"
+ },
+ "16608": {
+  "url": "https://www.august-euler-museum.de/museum/exponate/messerschmitt+me+208+nord+1101/",
+  "serial": "D-EACF",
+  "variant_site": "Messerschmitt Me 208 (Nord 1101 Noralpha)",
+  "status": "under_restoration",
+  "f": "A French-built Nord 1101 that the association moved into one of its Nissen huts at Griesheim to begin partial restoration and conservation; it still needs a suitable engine. The plan is to assemble it later for display, and a press report described it as a fuselage segment.",
+  "issues": [
+   "mismatch vs DB: status - museum says moved into Nissen hut for partial restoration, assembly later; DB on_display",
+   "registration D-EACF per airhistory.net (secondary, photographed at EDES Dec 2023); museum gives none",
+   "completeness: 2021 press article on museum site calls it a fuselage segment; DB completeness=complete"
+  ],
+  "confidence": "medium"
+ }
+}

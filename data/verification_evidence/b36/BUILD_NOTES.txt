@@ -1,0 +1,45 @@
+993 Aeroporto Executivo de Cascavel: 737-200 10849 PP-SMP matched high.
+1315 Guyaspace Experience Kourou: Ariane 5 mock-up 13338 unverified (visit site names models only generally).
+1070 IUA Pucara Cordoba: IA-58A 11453 unverified (FAA museum page names no airframe; may be campus gate guard). Decision W(1070 -> FAA page, redirect).
+862 Museu do Expedicionario Curitiba: P-47D 11156 unverified - TLS fail + robots unreachable. RETRY.
+1343 Nizhny Novgorod Kremlin: La-7 12108 unverified - TLS fail. Flag: description 'very likely a reproduction' (hedged; not flagged); model_name/alias 'Fin' bad seed. RETRY.
+1073 BAM Merlo gate guard: Meteor F.4 11337 unverified (FAA pages silent).
+1034 Museo Malvinas: Cessna 185A 11545 unverified - Cloudflare + robots block. RETRY.
+1339 Samara Space Museum: Soyuz R-7 12326 matched medium (museum page; outdoor monument). Building closed since 2024 for planetarium construction; temp exhibition at mall - rocket kept on_display (outdoor). Flag description hall detail out of date.
+867 Sitio do Carrocao Tatui: C-47 11274 PT-KYX matched medium (park pages; id via projetodc3 blog secondary). Flag: variant B vs secondary C-47A-30-DK (c/n 13821/25266 in A-DK range) - not changed.
+1362 Arctic & Antarctic Museum: Sh-2 12388 matched high. FORCEDESC (old text claims free access; entry is paid).
+1504 Barnes School Deolali: MiG-21 13549 matched medium (History page 2000 entry; C2116 photo-read only -> NODESC).
+1490 AFMC Pune: MiG-27ML 13536 unverified - TLS fail; stored copy. RETRY.
+1348 KAI Tu-144 exhibit: Tu-144S 11953 CCCP-77107 matched high. FORCEDESC (old text: built in Kazan / moved 2020 - wrong; museum: Voronezh 1975, at KAI since 1985, moved 2016-17, new museum opened 29 Aug 2026). c/n conflict 05-1 vs 05-2 on museum page - leave blank.
+1365 Artillery Museum St Petersburg: R-2 12389 unverified - site unreachable (proxy 502). RETRY.
+1513 Bishop Cotton School Shimla: Gnat F.1 13558 unverified (school site silent). Flag alias 'Ajeet' on Gnat F.1 (alias table candidate).
+1521 Chitkara University: HPT-32 13569 unverified (site silent).
+1363 Kronstadt Naval Glory Museum: Ka-27PS 11990 unverified (halls described by theme only).
+1564 Heritage Transport Museum Taoru: J-3C Cub 13633 matched medium (Aviation Gallery text; VT-CNM photo-read only - check desc).
+1484 AMU ZHCET: MiG-23BN 13528 unverified (TLS fail; stored copies silent).
+1531 Daly College Indore: MiG-21FL 13581 unverified (school site silent).
+860 Museu Catavento: DC-3 11154 matched medium (museum page; PT-KUB unconfirmed). Museum: C-47B-45; bought by FMT 1980, moved 2010 (DB: FAB 1979 / 2011). 14-bis + Demoiselle replicas + F-5 were 2023 temp exhibition, replicas left for Budapest 2025 -> NOMISS.
+1578 IAF Museum Akkulam: R-27ER1 13685 unverified (Kerala Tourism pages silent on exhibits).
+1607 Junagarh Fort Bikaner: DH.9 13773 unverified - website parked (Namecheap) -> W(1607, None).
+1622 La Martiniere Lucknow: Gnat F.1 13789 unverified (school site silent).
+1549 GNDU Amritsar: MiG-23BN 13604 unverified (university pages silent).
+1570 IIT Kanpur Aerospace: Kanpur II 13673 unverified (dept site silent; in_storage kept).
+865 Museu de Cabangu: T-23 11155 unverified (87 pages + collection sitemap silent).
+1638 Mayo College Ajmer: Ajeet 13806 E1059 unverified (school site silent). Flag possible serial clash with Gnat IE-1059 at Palam (own description).
+1598 Jamia Millia Islamia: MiG-23BN 13761 unverified (university site silent).
+1657 Nicco Park Kolkata: MiG-21 13858 matched medium (park attractions page; C982/FL secondary).
+1646 NIT Trichy: MiG-23BN 13826 matched medium (renovations page + 2024 tender: in front of Architecture Dept; SM202 unconfirmed).
+1627 Loyola School Trivandrum: MiG-27ML 13794 matched high (school newsletter: TS 575). Decisions: W(1627 -> loyolaschooltrivandrum.com; old site is a different school in Los Altos); tail TS575, drop TS-509 aliases. ALLOW 1627 loyolaschooltrivandrum.com.
+1673 RV University Bengaluru: Hunter F.56 13902 unverified (site silent).
+1640 Modern School Barakhamba Rd: Hunter F.56 13813 unverified (school site silent).
+1706 Sainik School Satara: MiG-23MF 13933 unverified (school site silent).
+1683 Rashtrapati Bhavan Museum: MiG-21M 13895 C1492 unverified (site silent; no secondary either) -> possible bad seed, HOLD/flag.
+1730 TN Police Museum Coimbatore: HPT-32 13961 matched medium (Aircraft page; X2578 photo-read - check desc has no serial).
+1693 Sainik School Balachadi: MiG-23MF 13907 unverified (135-URL sitemap silent).
+1686 RSC Guwahati: MiG-21 13900 matched medium (attractions list + photos). Flag: photo suggests later M/MF/bis not FL (photo-read). NODESC 13900.
+1493 APS Dhaula Kuan: Su-7BMK 13539 unverified - site unreachable (503/reset). RETRY. (mvms.ru proxy line likely from concurrent Kronstadt agent, not a redirect.)
+1716 Sherwood College Nainital: MiG-21FL 13947 unverified (school site silent).
+1708 Sanskriti University Mathura: MiG-21M 13936 unverified - inner pages bot-challenged (409). RETRY.
+1718 Shrikrishna Science Centre Patna: Tiger Moth 13949 unverified - site unreachable. RETRY.
+1617 Kerala State Science & Technology Museum: Gnat F.1 13784 unverified - site unreachable. RETRY. Flag E261 also at HQ MC Nagpur (own description).
+1682 Raman Science Centre Nagpur: HPT-32 13894 unverified. Decision W(1682 -> rscnagpur.gov.in; old dead, NCSM lists new).

@@ -1,0 +1,19 @@
+{
+  "museum_id": 2865,
+  "aircraft_patches": [
+    {
+      "id": 21694,
+      "expect": [
+        "S-70",
+        "N24-006"
+      ],
+      "set": {
+        "aircraft_name": "Tiger 75"
+      },
+      "why": "The museum's Seahawk installation page names the aircraft 'Tiger 75' (side number 875)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

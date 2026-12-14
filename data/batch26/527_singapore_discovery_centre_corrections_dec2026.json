@@ -1,0 +1,16 @@
+{
+  "museum_id": 527,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.sdc.com.sg"
+    },
+    "set": {
+      "website": "https://www.defencecollectivesg.com/singapore-discovery-centre/"
+    },
+    "why": "sdc.com.sg now redirects to the centre's page on the Defence Collective Singapore site, which runs it."
+  }
+}

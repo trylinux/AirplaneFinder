@@ -1,0 +1,19 @@
+{
+  "museum_id": 3741,
+  "aircraft_patches": [
+    {
+      "id": 26908,
+      "expect": [
+        "JN-4",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "MNHS's More Things to See page calls the rotunda aircraft a life-size replica of a Curtiss Model JN-4."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,17 @@
+{
+ "31266": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "first-party site www.tvz.hr (the college itself) is readable, but its site search for MiG-21, MiG 21, Fishbed, L-17, zrakoplov, avion and lovac returns no page about this airframe",
+   "serial 113 / painted 115 not confirmed by any first-party source; DB identity rests on OpenStreetMap only",
+   "student-council subdomain szbor.tvz.hr (TVZ On Air Vrbik episode, possibly relevant) failed TLS in curl and WebFetch could not read robots.txt; not used",
+   "WebSearch budget exhausted after 1 domain search; no secondary sources checked"
+  ],
+  "confidence": "low"
+ }
+}

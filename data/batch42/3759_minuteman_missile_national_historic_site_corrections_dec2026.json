@@ -1,0 +1,27 @@
+{
+  "museum_id": 3759,
+  "aircraft_patches": [
+    {
+      "id": 27100,
+      "expect": [
+        "LGM-30",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Minuteman II",
+          "LGM-30F",
+          "Delta-09",
+          "LGM30",
+          "LGM30F",
+          "Minuteman",
+          "MinutemanII"
+        ]
+      },
+      "why": "NPS describes the Delta-09 missile as a Minuteman II (LGM-30F); Minuteman III is a different variant (LGM-30G)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

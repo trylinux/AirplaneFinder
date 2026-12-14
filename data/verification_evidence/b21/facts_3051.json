@@ -1,0 +1,90 @@
+{
+ "23130": {
+  "url": "https://dakotanorway.no/flyets-historie-historie-rulles-opp/",
+  "serial": "LN-WND (USAAF 42-68823)",
+  "variant_site": "Douglas C-53D Skytrooper (DC-3 Dakota)",
+  "status": "on_display",
+  "f": "Wartime C-53 that served in Europe in 1944-45 under the nose-art name 'Little Egypt', later flew Finnair routes and was a Finnish Air Force VIP transport used by President Kekkonen. Bought by two Norwegian enthusiasts in 1985, it has operated pleasure flights from its hangar at Sandefjord-Torp every summer since 1986 and wore a No. 20 Transport Squadron 'Z' scheme from 2012.",
+  "issues": [
+   "mismatch vs DB: variant - museum identifies the airframe as a C-53D Skytrooper (DB variant null, model DC-3)",
+   "DB construction_number null; museum gives USAAF serial 42-68823 but no Douglas c/n",
+   "status: airworthy flying aircraft kept in a hangar at Torp, not a static exhibit; 2026 season ended Oct 2026"
+  ],
+  "confidence": "high"
+ },
+ "23135": {
+  "url": "https://dakotanorway.no/2013/02/16/prosjekt-starfighter/",
+  "serial": "889",
+  "variant_site": "F-104 Starfighter (variant not stated)",
+  "status": "on_display",
+  "f": "The foundation's Starfighter 889 served as a gate guard outside the Dakota terminal at Torp and was repainted and refurbished in the Torp hangar over the winter of 2012-13 before going back on outdoor display.",
+  "issues": [
+   "Not on the site's FLYET/fleet pages (treated as the collection list), which cover only LN-WND",
+   "evidence only from 2012-2013 news posts; current presence unconfirmed",
+   "museum does not state Canadair/CF-104 or c/n 683A-1189; matched on serial 889"
+  ],
+  "confidence": "low"
+ },
+ "23131": {
+  "url": "https://dakotanorway.no/2012/05/08/f-84g-overf%c3%b8res-til-gate-guard-squadron/",
+  "serial": "FN-T (code only)",
+  "variant_site": "F-84G Thunderjet",
+  "status": "on_display",
+  "f": "Thunderjet coded FN-T was towed to the line-up in front of the Dakota terminal at Torp in May 2012, parked at the northern end alongside the Starfighter and Thunderflash.",
+  "issues": [
+   "Not on the site's FLYET/fleet pages (treated as the collection list), which cover only LN-WND",
+   "evidence only from a May 2012 news post; current presence unconfirmed",
+   "museum gives only code FN-T; DB serial A-803 / 19803 / c/n 2436-256B not confirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "23133": {
+  "url": "https://dakotanorway.no/2012/05/08/f-84g-overf%c3%b8res-til-gate-guard-squadron/",
+  "serial": "AZ-X (code only)",
+  "variant_site": "RF-84F Thunderflash",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "Not on the site's FLYET/fleet pages (treated as the collection list), which cover only LN-WND",
+   "only a passing mention (Thunderflash AZ-X in the terminal line-up, May 2012); current presence unconfirmed",
+   "DB serial 28723 not confirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "23134": {
+  "url": "https://dakotanorway.no/2013/06/15/f-86k-til-dakota-norway/",
+  "serial": null,
+  "variant_site": "North American F-86K Sabre",
+  "status": "on_display",
+  "f": "Former gate guard at the Armed Forces aircraft collection at Gardermoen, dismantled and trucked to Torp by volunteers in June 2013 for refurbishment before joining the RNoAF fighter line-up outside the Dakota terminal; a later post shows it being moved after restoration.",
+  "issues": [
+   "Not on the site's FLYET/fleet pages (treated as the collection list), which cover only LN-WND",
+   "evidence only from 2013-2014 posts; current presence unconfirmed",
+   "museum gives no serial or code; DB 41290 / 54-1290 / ZK-Z unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "23132": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no F-86D or F-500 on fleet pages or anywhere in site search (Sabre/F-86 searches return only the F-86K)",
+   "possible duplicate/confusion with the F-86K (23134) - only one Sabre appears on the site"
+  ],
+  "confidence": "medium"
+ },
+ "23136": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no Viggen on fleet pages; site search for Viggen returns only an unrelated 2012 airshow report"
+  ],
+  "confidence": "medium"
+ }
+}

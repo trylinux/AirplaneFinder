@@ -1,0 +1,16 @@
+{
+ "16609": {
+  "url": "https://www.verkehrsmuseum-dresden.de/de/ausstellungen/luftfahrt",
+  "serial": "011",
+  "variant_site": "152 II (\"152 II\", Baunummer 011)",
+  "status": "on_display",
+  "f": "The sole surviving fuselage of the Dresden-built 152 jetliner, construction number 011, which escaped scrapping only because it was reused as a storage shed at the NVA airfield Rothenburg near Görlitz. The Verkehrsmuseum took it over in 1993 and had it extensively restored with help from Elbe Flugzeugwerke and former factory workers; it now sits at Dresden Airport, where visitors can see it on airport tours and at the airport's open days.",
+  "issues": [
+   "first-party: Verkehrsmuseum Dresden (owner) Luftfahrt exhibition page; no per-airframe page",
+   "access restricted: viewable only on airport guided tours / open days, not general public display",
+   "mismatch vs DB: completeness 'complete' but museum describes it as the last surviving fuselage (Rumpf) only",
+   "DB tail_number/construction_number empty; museum gives Baunummer 011 (consistent with alias 152/II-011)"
+  ],
+  "confidence": "high"
+ }
+}

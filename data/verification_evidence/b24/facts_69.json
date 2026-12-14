@@ -1,0 +1,57 @@
+{
+ "3801": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (ag1caf.org now serves unrelated French content-marketing pages; domain appears lapsed/repurposed)",
+   "unverified: not listed (site has no complete list)",
+   "Air Group One is not in the current CAF HQ unit directory (commemorativeairforce.org/units)",
+   "not a CAF fleet aircraft; CAF HQ aircraft list has no KC-97 entry"
+  ],
+  "confidence": "low"
+ },
+ "3800": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (ag1caf.org now serves unrelated French content-marketing pages; domain appears lapsed/repurposed)",
+   "unverified: not listed (site has no complete list)",
+   "Air Group One is not in the current CAF HQ unit directory (commemorativeairforce.org/units)",
+   "N36687 absent from CAF HQ fleet list (only CAF L-3 listed is L-3E N36681, Missouri Wing) - may be privately owned/loaned or a bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "3803": {
+  "url": "https://commemorativeairforce.org/aircraft/127",
+  "serial": "N59AF",
+  "variant_site": "Stinson L-5 Sentinel",
+  "status": "elsewhere",
+  "f": "Built in 1943 and first assigned to the 163rd Liaison Squadron at Cox Field, Paris, Texas, this L-5 trained pilots in Texas and Oklahoma until retired in 1948. After civil air patrol and glider-towing work it was found derelict at Van Nuys and rebuilt by Air Group One's Ray Goodrich in 1976; volunteers later began a second full restoration, including newly made wooden wing parts.",
+  "issues": [
+   "mismatch vs DB: status - CAF HQ lists 'Betsy' (N59AF) under the L-5 Sponsor Group, based at Propwash Airport, Justin TX, not El Cajon",
+   "CAF page narrative still calls it Air Group One's L-5 and says restoration is being finished (text appears stale)",
+   "military serial 214934 (DB) not stated by CAF; matched on name + registration N59AF (DB alias)",
+   "unverified: site unreachable (ag1caf.org now serves unrelated French content-marketing pages; domain appears lapsed/repurposed)"
+  ],
+  "confidence": "medium"
+ },
+ "3802": {
+  "url": "https://commemorativeairforce.org/aircraft/89",
+  "serial": "N7300C",
+  "variant_site": "North American SNJ-5 Texan",
+  "status": "elsewhere",
+  "f": "A 1943-built SNJ-5, the Navy/Marine Corps counterpart of the Army's AT-6 advanced trainer. 'Sassy' is flown by the CAF Gulf Coast Wing, which sells ride flights in it over the Houston area.",
+  "issues": [
+   "mismatch vs DB: status - CAF HQ lists 'Sassy' (N7300C) with the Gulf Coast Wing at Conroe/North Houston Regional Airport, TX, not El Cajon",
+   "BuNo 43763 (DB) not stated by CAF; matched on name + registration N7300C (DB alias)",
+   "unverified: site unreachable (ag1caf.org now serves unrelated French content-marketing pages; domain appears lapsed/repurposed)"
+  ],
+  "confidence": "high"
+ }
+}

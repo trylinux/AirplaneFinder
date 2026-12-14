@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for The Museum of Flight -- Rome (museum id 3295), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 3295,
+  "source_slug": "museum-3295",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 25004,
+      "expect": [
+        "T-28",
+        null
+      ],
+      "url": "https://mofts.org/collection/t-28b-trojan/",
+      "description": "The museum's founding aircraft, a T-28B acquired in March 2010. Placed in service in 1955, it is said to have flown in Operation Farm Gate, taken ground fire at Pleiku with repairs at Da Nang (patched holes still visible), and stayed with the Navy until the early 1980s."
+    },
+    {
+      "id": 25005,
+      "expect": [
+        "C-45",
+        null
+      ],
+      "url": "https://mofts.org/collection/c-45h-expeditor/",
+      "description": "A Beech C-45H that the museum flies, acquired in 2012; earlier service in Korea, Japan, Hawaii and at Fort Rucker is claimed but flagged by the museum itself as unconfirmed. Its FAA airworthiness certificate dates from March 1998."
+    }
+  ]
+}

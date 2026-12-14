@@ -1,0 +1,36 @@
+{
+ "9725": {
+  "url": "https://www.nps.gov/tuai/faqs.htm",
+  "serial": null,
+  "variant_site": "Boeing-Stearman PT-17",
+  "status": "on_display",
+  "f": "One of two trainers shown in the Hangar 1 museum, representing the primary trainer cadets flew at Moton Field. No serial or registration is given.",
+  "issues": [
+   "source note: first-party: NPS park site FAQ"
+  ],
+  "confidence": "high"
+ },
+ "9726": {
+  "url": "https://www.nps.gov/tuai/faqs.htm",
+  "serial": null,
+  "variant_site": "Piper J-3 Cub",
+  "status": "on_display",
+  "f": "The second trainer in Hangar 1, representing the type flown by Civilian Pilot Training Program students before military training and the type in which Eleanor Roosevelt flew with instructor Charles A. Anderson. No serial or registration is given.",
+  "issues": [
+   "source note: first-party: NPS park site FAQ"
+  ],
+  "confidence": "high"
+ },
+ "9727": {
+  "url": "https://www.nps.gov/tuai/faqs.htm",
+  "serial": null,
+  "variant_site": "North American P-51D Mustang (full-size replica)",
+  "status": "on_display",
+  "f": "Full-size replica in Hangar 2 painted as the red-tail Mustang 'Duchess Arlene' flown by 1st Lt. Robert W. Williams.",
+  "issues": [
+   "DB aircraft_name 'Mustang' lacks the marking name 'Duchess Arlene' (1st Lt. Robert W. Williams) given by the museum",
+   "source note: first-party: NPS park site FAQ); homepage https://www.nps.gov/tuai/ captions it P-51D"
+  ],
+  "confidence": "high"
+ }
+}

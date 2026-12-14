@@ -1,0 +1,30 @@
+{
+  "museum_id": 387,
+  "aircraft_patches": [
+    {
+      "id": 8456,
+      "expect": [
+        "Special",
+        null
+      ],
+      "set": {
+        "tail_number": "NX93Y"
+      },
+      "why": "Registration NX 93-Y per the museum."
+    },
+    {
+      "id": 8454,
+      "expect": [
+        "P-51",
+        "44-12116"
+      ],
+      "set": {
+        "year_built": 1944
+      },
+      "why": "The museum dates its P-51K-10-NT to 1944."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

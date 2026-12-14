@@ -1,0 +1,86 @@
+{
+  "museum_id": 1942,
+  "aircraft_patches": [
+    {
+      "id": 15474,
+      "expect": [
+        "Jindivik",
+        "A92-708"
+      ],
+      "set": {
+        "variant": "103B"
+      },
+      "why": "Museum aircraft list gives Jindivik Mk 103B."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 15454,
+      "expect": [
+        "Chinook",
+        "ZA717"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/boeing-chinook-hc-1-heli)."
+    },
+    {
+      "aircraft_id": 15467,
+      "expect": [
+        "Canberra",
+        "WV787"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/english-electric-canberr)."
+    },
+    {
+      "aircraft_id": 15501,
+      "expect": [
+        "M.20",
+        "G-APVV"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/discover-explore/restoration-status)."
+    },
+    {
+      "aircraft_id": 15502,
+      "expect": [
+        "MS.880 Rallye",
+        "G-BFTZ"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/socata-ms-880b-rallye-cl)."
+    },
+    {
+      "aircraft_id": 15525,
+      "expect": [
+        "Puma",
+        "XW208"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/puma-xw208)."
+    },
+    {
+      "aircraft_id": 15534,
+      "expect": [
+        "Lynx",
+        "QP-31"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/westland-lynx-hc-28-qp-3)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

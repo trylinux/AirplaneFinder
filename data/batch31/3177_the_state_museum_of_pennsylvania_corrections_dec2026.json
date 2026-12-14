@@ -1,0 +1,30 @@
+{
+  "museum_id": 3177,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24178,
+      "expect": [
+        "J-3",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's FAQ says the building closed on 2-3 August 2026 for renovation and is due to reopen in early 2029."
+    },
+    {
+      "aircraft_id": 24179,
+      "expect": [
+        "KA-1",
+        null
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's FAQ says the building closed on 2-3 August 2026 for renovation and is due to reopen in early 2029."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

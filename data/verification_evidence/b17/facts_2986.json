@@ -1,0 +1,133 @@
+{
+ "22840": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": "51256",
+  "variant_site": "Piper PA-18 Super Cub (Fpl 51)",
+  "status": "on_display",
+  "f": "Army Fpl 51 used for artillery fire direction; this machine (number 56) flew from Brandholmen in Nyköping and was sold and serviced by Nyge-Aero. It is deposited by Flygvapenmuseum and described as the only example kept in original condition.",
+  "issues": [
+   "serial: museum gives only individual number 56; full serial 51256 confirmed by secondary source airhistory.net (F11 Museum collection, 2022/2025 photos)"
+  ],
+  "confidence": "high"
+ },
+ "22841": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": null,
+  "variant_site": "Saab S 29C Tunnan",
+  "status": "on_display",
+  "f": "Deposited by Flygvapenmuseum and designated the reference example of the S 29C reconnaissance Tunnan.",
+  "issues": [
+   "serial not published by museum; 29902 seen at the museum per airhistory.net (June 2025)",
+   "airhistory.net also shows a second S 29C, 29969 (recent arrival after overhaul at Malmen, 2025), not mentioned on museum site and not in DB — check whether it is additional or replaced 29902",
+   "DB claim 'on loan since 2008' not on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "22842": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": null,
+  "variant_site": "Saab S 32C Lansen",
+  "status": "on_display",
+  "f": "Rebuilt to display condition by the museum's volunteer mechanics from the remains of three Lansens previously used for fire training and as targets, a job of roughly 4000 volunteer hours.",
+  "issues": [
+   "mismatch vs DB: status (DB in_storage; museum shows it in the Flyghallen)",
+   "composite rebuild from three airframes not noted in DB",
+   "DB description ('other is in storage at Flygvapenmuseum') not supported by museum site",
+   "serial not published by museum; 32940 per airhistory.net (2022/2025)"
+  ],
+  "confidence": "medium"
+ },
+ "22843": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": null,
+  "variant_site": "Saab J 35 Draken (front section / climb-in cockpit)",
+  "status": "on_display",
+  "f": "Forward fuselage of a fighter J 35 set up in the hangar so visitors can borrow a helmet and sit in the cockpit.",
+  "issues": [
+   "mismatch vs DB: completeness — cockpit/front section only, DB says complete",
+   "serial not published by museum; 35597 J35F-2 cockpit-only per airhistory.net (June 2025)",
+   "DB loan/F 10 history not on museum site"
+  ],
+  "confidence": "medium"
+ },
+ "22844": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": null,
+  "variant_site": "Saab S 35E Draken",
+  "status": "on_display",
+  "f": "The museum's reconnaissance Draken, shown in the hangar with the S 29 and S 32 as the three F 11 Cold War recce types.",
+  "issues": [
+   "serial not published by museum (single S 35E listed); 35916 in the hangar per airhistory.net (2022/2025)"
+  ],
+  "confidence": "medium"
+ },
+ "22845": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site names one S 35 Draken, the hangar example)",
+   "secondary airhistory.net (Apr 2024, Feb/Jun 2025) shows 35959 as the single outdoor exhibit at Skavsta — likely still present; recommend keeping on_display rather than applying not_on_site"
+  ],
+  "confidence": "low"
+ },
+ "22846": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum (site lists only one Viggen front section, the SF 37)",
+   "secondary airhistory.net (June 2025): AJSH37 37903 front fuselage arrived at Skavsta in 2025, to be modified as a simulator — museum site not yet updated; DB 'simulator' note on 22847 may belong here"
+  ],
+  "confidence": "low"
+ },
+ "22847": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": "37961",
+  "variant_site": "Saab SF 37 (AJSF 37) Viggen, forward fuselage",
+  "status": "on_display",
+  "f": "Forward fuselage of a reconnaissance Viggen displayed in the hangar with its full camera fit, night-reconnaissance pod and external tank.",
+  "issues": [
+   "mismatch vs DB: serial — museum publishes none; secondary airhistory.net (2022, 2025) identifies the SF37 front section as 37961 (belly-landed after bird strike 1990 with F 17), not 37958",
+   "DB description (converted to simulator; wings/fin to 37072) unsupported and may describe another airframe"
+  ],
+  "confidence": "medium"
+ },
+ "22848": {
+  "url": "https://www.f11museum.se/utstallning.html#flygplan",
+  "serial": "61061",
+  "variant_site": "Scottish Aviation (Beagle) B 125 Bulldog, Fpl 61 / Sk 61",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text is type/local-history only; code '61' visible in museum photo; full serial 61061 Sk61C per airhistory.net"
+  ],
+  "confidence": "high"
+ },
+ "22849": {
+  "url": "https://www.f11museum.se/english.html",
+  "serial": "SE-TAT",
+  "variant_site": "Scheibe Bergfalke (II/55)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "DB missing registration: SE-TAT (Bergfalke II/55, c/n 335) per secondary airhistory.net photo at F11 Museum, Aug 2022; museum names only 'the glider Bergfalke'"
+  ],
+  "confidence": "medium"
+ },
+ "22850": {
+  "url": "https://www.f11museum.se/english.html",
+  "serial": null,
+  "variant_site": "small homebuilt aircraft (type not named)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists only 'a small homebuilt plane' without type or registration — Holmberg Racer identity unverified"
+  ],
+  "confidence": "low"
+ }
+}

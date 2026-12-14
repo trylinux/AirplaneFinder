@@ -1,0 +1,164 @@
+{
+ "6577": {
+  "url": "https://www.westernskywarbirds.org/museum-projects.html",
+  "serial": null,
+  "variant_site": "Aero L-29 Delfin",
+  "status": "on_display",
+  "f": "A Czechoslovak-built jet trainer that the museum lists among its newer acquisitions open for viewing. FAA records show it registered to the museum as an L-29C built in 1972 (s/n 294897).",
+  "issues": [
+   "museum gives no registration; N129U confirmed only via FAA registry mirror (tallyaero.com), registrant Western Sky Aviation Warbird Museum Inc",
+   "variant: registry says L-29C, DB variant null"
+  ],
+  "confidence": "medium"
+ },
+ "6578": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": null,
+  "variant_site": "BAC Jet Provost (fleet page); 'British Provost T5A' (projects page)",
+  "status": "on_display",
+  "f": "A 1965 Jet Provost registered to the museum; the fleet page describes the museum's Jet Provost as a 1965 airframe kept in flying condition, which fits this one by year.",
+  "issues": [
+   "museum gives no registration; N4421B confirmed via FAA registry mirror (tallyaero.com): BAC Jet Provost P84 T3A, s/n PACW11803, 1965, registrant the museum",
+   "fleet page lists only one Jet Provost while DB has two (6578, 6579) plus a third T3A N374XM was photographed at the museum in 2024",
+   "projects page names a 'Provost T5A' new acquisition; cannot tell which airframe that is - possible variant mismatch",
+   "status: site says flying condition; DB on_display"
+  ],
+  "confidence": "medium"
+ },
+ "6579": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": null,
+  "variant_site": "BAC Jet Provost",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum gives no registration; N4427Q confirmed via FAA registry mirror (tallyaero.com): Hunting Percival P84 Jet Provost T3 (not T3A), s/n PACW 6328, 1965, registrant the museum",
+   "variant: registry says T3, DB says T.3A",
+   "alias XM371 not corroborated by any source checked",
+   "fleet page mentions only one Jet Provost - second airframe not explicitly listed"
+  ],
+  "confidence": "low"
+ },
+ "6580": {
+  "url": null,
+  "serial": "68-7921 (N87921) per AirHistory.net",
+  "variant_site": null,
+  "status": "elsewhere",
+  "f": null,
+  "issues": [
+   "not listed by museum (fleet or projects page)",
+   "privately owned flyer: AirHistory.net captions N87921 (A-37B c/n 43068, 68-7921, SVNAF paint) as Supertweet Inc's aircraft flying over St. George in 2021; seen at Oshkosh 2024 - St. George-based private warbird, not a museum exhibit",
+   "unverified: not listed (site has no complete list); recommend removing from museum collection or flagging as privately owned/visiting"
+  ],
+  "confidence": "low"
+ },
+ "6581": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": "64-13418 (secondary: AirHistory.net)",
+  "variant_site": "Cessna T-37 Tweet",
+  "status": "on_display",
+  "f": "A T-37B in USAF markings carrying the name 'Dick's Little Bird' and a Tweety nose emblem. It was retired to storage in 1995, spent time at Hill Aerospace Museum, and had reached St. George by 2020.",
+  "issues": [
+   "museum gives no serial; 64-13418 (c/n 40833) confirmed by AirHistory.net photos at the museum, Apr 2024",
+   "f details from AirHistory.net caption, not museum site"
+  ],
+  "confidence": "high"
+ },
+ "6582": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum fleet page lists only one T-37 (matched to 6581 / 64-13418); no source found for 60-0122 at this museum",
+   "possible duplicate of 6581 or bad seed record; DB description itself flags serial as weakly corroborated",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "6583": {
+  "url": "https://www.westernskywarbirds.org/museum-projects.html",
+  "serial": "N55CW (secondary: AirHistory.net, c/n 10673)",
+  "variant_site": "Douglas C-54 Skymaster",
+  "status": "on_display",
+  "f": "The museum's largest aircraft, a 1945 Skymaster that flew in the Berlin Airlift and later worked in Canada as a spray and firefighting tanker with Buffalo Airways. Acquired in 2022, it has had its tanks stripped and its cabin insulated and air-conditioned so it can host tours and serve as a classroom.",
+  "issues": [
+   "museum gives no registration; N55CW C-54Q c/n 10673 per AirHistory.net (photos at museum Apr 2024; flown in Apr 2022)",
+   "status: museum describes it as a restoration/classroom project; static display"
+  ],
+  "confidence": "high"
+ },
+ "6584": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not listed by museum",
+   "FAA registry mirror (tallyaero.com) shows N9169N GN-1 Aircamper, s/n 3004, 2002, registrant Western Sky Aviation Warbird Museum Inc - so museum-owned, but display status unverified",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "6585": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": "63-8440 (secondary: AirHistory.net)",
+  "variant_site": "Northrop F-5B",
+  "status": "on_display",
+  "f": "A two-seat F-5B kept as a static, non-flying exhibit; the museum lists it among the jets its volunteers are working to bring back to an as-in-service appearance.",
+  "issues": [
+   "museum gives no serial; 63-8440 (c/n N.8003) per AirHistory.net, which types it GF-5B (ground instructional) - consider noting"
+  ],
+  "confidence": "high"
+ },
+ "6586": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": "62-3634 (secondary: AirHistory.net)",
+  "variant_site": "Northrop T-38 Talon",
+  "status": "on_display",
+  "f": "A static, non-flying T-38A in USAF markings with an EL tail code, also on the museum's list of airframes under refurbishment.",
+  "issues": [
+   "museum gives no serial; 62-3634 (c/n N5339) per AirHistory.net photo at museum Apr 2024"
+  ],
+  "confidence": "high"
+ },
+ "6587": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": null,
+  "variant_site": "MiG-17 (Polish-built, 1959)",
+  "status": "on_display",
+  "f": "A Polish-built MiG-17 from 1959 that the museum describes as a donation; it arrived at the new airport by tow as a non-flyable airframe and is among the hangar refurbishment projects.",
+  "issues": [
+   "museum gives no serial; N509 Lim-5 s/n 1C01509, 1959 confirmed via FAA registry mirror (tallyaero.com), registrant the museum",
+   "operator_country null in DB"
+  ],
+  "confidence": "high"
+ },
+ "6588": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": null,
+  "variant_site": "MiG-15 UTI",
+  "status": "on_display",
+  "f": "A two-seat MiG-15UTI trainer in red and silver that replaced the museum's earlier silver UTI; the museum lists a MiG UTI among its refurbishment projects.",
+  "issues": [
+   "museum gives no serial; N15UT SB-Lim-2 s/n 522546, 1955 confirmed via FAA registry mirror (tallyaero.com), registrant the museum",
+   "2011 news: museum had a flyable MiG-15 plus a second non-flyable MiG-15 - earlier silver UTI may have departed"
+  ],
+  "confidence": "high"
+ },
+ "6589": {
+  "url": "https://www.westernskywarbirds.org/warbird-fleet.html",
+  "serial": null,
+  "variant_site": "MiG-15bis (Chinese variant)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "fleet page has a Chinese MiG-15bis section but it is type-history only and states no ownership/status",
+   "2011 news mentions a second, non-flyable MiG-15 owned by the museum - plausibly this J-2, unconfirmed",
+   "no serial anywhere"
+  ],
+  "confidence": "low"
+ }
+}

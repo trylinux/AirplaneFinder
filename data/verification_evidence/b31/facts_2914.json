@@ -1,0 +1,29 @@
+{
+ "21758": {
+  "url": "https://www.beverley.wa.gov.au/documents/2256/aeronautical-museum-significance-assessment",
+  "serial": "A79-638",
+  "variant_site": "de Havilland DH.115 Vampire T.35 (c/n 4160)",
+  "status": "elsewhere",
+  "f": "Australian-built two-seat Vampire trainer delivered to the RAAF in March 1959, serving with 81 Wing at Williamtown and then Central Flying School at East Sale until 1968. The Shire bought the stripped airframe from RAAF Pearce in 1970 and mounted it on a frame outside the Vincent Street aeronautical museum; when that museum was cleared for the Cornerstone development (2017) the Shire planned to move this jet to the Beverley airfield.",
+  "issues": [
+   "mismatch vs DB: status - DB says on display outside the Vincent Street museum, but the Shire's current Museums page says the old aeronautical museum has been demolished and mentions only the Hunt Road Vampire; Shire newsletters (Beverley Blarney Jan 2017 e387, Sep 2017 e395, beverley.wa.gov.au/documents/2305 and /2345) state the Vincent Street jet was to be relocated to the Beverley Airfield",
+   "current location not confirmed: Shire airstrip page (beverley.wa.gov.au/community/facilities/beverley-airstrip.aspx) does not mention it; relocation known only as a plan",
+   "serial and c/n confirmed by Shire-commissioned 2016 Significance Assessment (first-party, Shire of Beverley owner/operator); matches DB",
+   "DB description (present tense 'mounted outside the former aeronautical museum') is stale"
+  ],
+  "confidence": "low"
+ },
+ "21759": {
+  "url": "https://www.beverley.wa.gov.au/community/community-recreation/museums.aspx",
+  "serial": "A79-651",
+  "variant_site": "de Havilland DH.115 Vampire T.35 (c/n 4173)",
+  "status": "on_display",
+  "f": "Vampire T.35 trainer delivered in September 1959 that briefly served with No. 34 Squadron in Canberra before flying at Pearce with No. 1 AFTS until 1969. After disposal it went to Geraldton without being displayed, was trucked to Beverley in pieces, stored for years and rebuilt by local Forbes Wood, who fabricated missing parts; it was mounted on Hunt Road in 1989 and now forms part of the Shire's Hunt Road aviation display alongside the Amana memorial. Its booms carry painted A79-638 markings rather than its own serial.",
+  "issues": [
+   "current Shire Museums page confirms a Vampire Jet display on Hunt Road (7 days a week) but gives no serial; identity A79-651 / c/n 4173 taken from the Shire's 2016 Significance Assessment (first-party, Shire of Beverley), https://www.beverley.wa.gov.au/documents/2256/aeronautical-museum-significance-assessment",
+   "airframe is painted with A79-638 lettering on both booms per the 2016 assessment - can cause confusion with DB 21758 (not a duplicate: separate airframes, c/n 4160 vs 4173)",
+   "DB description omits that the Shire of Beverley acquired it from Geraldton and Forbes Wood reassembled it (installed 1989)"
+  ],
+  "confidence": "medium"
+ }
+}

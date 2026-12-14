@@ -1,0 +1,106 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 10445,
+      "museum_id": 769,
+      "expect": [
+        "A6M2",
+        "N4217"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls the Coffey A6M2 a replica."
+    },
+    {
+      "id": 10443,
+      "museum_id": 769,
+      "expect": [
+        "Nieuport 17",
+        "N25PH"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls the Henry Nieuport 17 a replica."
+    },
+    {
+      "id": 8545,
+      "museum_id": 392,
+      "expect": [
+        "4",
+        "N920W"
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a replica of the 1920 Cootie."
+    },
+    {
+      "id": 25803,
+      "museum_id": 3444,
+      "expect": [
+        "F4B",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: replica F4B-3 (N8891, c/n 1506)."
+    },
+    {
+      "id": 25799,
+      "museum_id": 3444,
+      "expect": [
+        "RF-4",
+        "157342"
+      ],
+      "set": {
+        "construction_number": "3689"
+      },
+      "why": "Own description gives c/n 3689."
+    },
+    {
+      "id": 7669,
+      "museum_id": 280,
+      "expect": [
+        "KB-2",
+        "N171TC"
+      ],
+      "set": {
+        "construction_number": "TC-6"
+      },
+      "why": "Own description gives construction number TC-6."
+    },
+    {
+      "id": 25891,
+      "museum_id": 3461,
+      "expect": [
+        "Spitfire",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls the Spitfire a replica."
+    },
+    {
+      "id": 25239,
+      "museum_id": 3353,
+      "expect": [
+        "S.E.5",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls the S.E.5a a replica."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,57 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Duplicate cleanup after batch 12 checks. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 22195,
+      "museum_id": 2880,
+      "expect": [
+        "A-20",
+        "42-86786"
+      ],
+      "why": "Same airframe as 38105 (A-20G 42-86786 'Hell'N Pelican II'). It left RAAF Amberley in June 2025 on ADV Reliant and is now at the PNG National Museum and Art Gallery, per the Australian High Commission (png.embassy.gov.au/pmsb/1398.html). Location wins: keep the Port Moresby record."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 38105,
+      "museum_id": 6272,
+      "expect": [
+        "A-20",
+        "42-86786"
+      ],
+      "set": {
+        "aliases": [
+          "A20",
+          "A-20G",
+          "Havoc",
+          "Boston",
+          "Hell'n Pelican II",
+          "HellN Pelican II",
+          "42-86786",
+          "A20G",
+          "DB-7",
+          "286786/F",
+          "286786"
+        ]
+      },
+      "requires_delete": 22195,
+      "why": "Survivor takes the '286786/F' display marking it wore at Amberley."
+    },
+    {
+      "id": 12614,
+      "museum_id": 1415,
+      "expect": [
+        "Su-17",
+        "43"
+      ],
+      "set": {
+        "description": "Built in 1987, it was previously stored at the 4215th aircraft storage base. It wears bort number 43. It is at the UGMK Museum Complex, Verkhnyaya Pyshma."
+      },
+      "why": "Description said the tail was left blank because of a clash; the record does carry bort 43, which is shared legitimately with 11928 (different c/n)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

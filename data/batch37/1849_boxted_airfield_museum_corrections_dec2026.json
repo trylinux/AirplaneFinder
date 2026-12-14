@@ -1,0 +1,19 @@
+{
+  "museum_id": 1849,
+  "aircraft_patches": [
+    {
+      "id": 14426,
+      "expect": [
+        "B-26",
+        "41-35253"
+      ],
+      "set": {
+        "aircraft_name": "Mr Shorty"
+      },
+      "why": "The museum's B-26 page lists this section as B-26C-25-MO 41-35253 RJ-S 'Mr Shorty'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

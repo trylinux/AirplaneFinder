@@ -1,0 +1,16 @@
+{
+  "museum_id": 3077,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.stevnsfort.dk"
+    },
+    "set": {
+      "website": "https://www.oesm.dk/koldkrigsmuseum-stevnsfort/"
+    },
+    "why": "stevnsfort.dk is Stevnsfortet, a Region Sjaelland youth institution; the Cold War museum is run by Ostsjaellands Museer at oesm.dk."
+  }
+}

@@ -1,0 +1,268 @@
+{
+ "14430": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB model_name 'Max' and alias 'Yak-18T' look wrong for a Yak-18A; check"
+  ],
+  "confidence": "low"
+ },
+ "14431": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14432": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14433": {
+  "url": "https://www.realaero.com/real-aeroplane-company/",
+  "serial": null,
+  "variant_site": "Ryan PT-22",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists the type in its current inventory only; G-RLWG / 41-15687 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "14434": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14435": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14436": {
+  "url": "https://www.realaero.com/2026/12/02/a-yak-called-betsy/",
+  "serial": "G-TYAK (c/n 899907)",
+  "variant_site": "Yakovlev Yak-52 (Aerostar-built)",
+  "status": "in_storage",
+  "f": "Romanian Aerostar-built Yak-52 completed in 1989 and nicknamed 'Betsy', owned by Simon Ducker and long a regular on the UK airshow and fly-in scene from its Breighton base. It has not flown for several years and is now stored.",
+  "issues": [
+   "mismatch vs DB: status (museum post, Dec 2026, says inactive for years and in storage; DB on_display)",
+   "museum gives c/n 899907 - matches DB tail_number field, which holds the c/n rather than a military serial; DB lacks nickname 'Betsy'",
+   "privately owned airframe based at Breighton, not a museum-owned exhibit"
+  ],
+  "confidence": "high"
+ },
+ "14437": {
+  "url": "https://www.realaero.com/2026/10/02/gee-taff/",
+  "serial": "G-TAFF",
+  "variant_site": "Bucker Bu 131 Jungmann (CASA 1.131E per DB)",
+  "status": "on_display",
+  "f": "Taff Smith's own Jungmann, in which he flew solo from Australia to the UK in 1989; the feat is still recorded on its fuselage. It remains airworthy and was flown over Breighton in late summer 2026.",
+  "issues": [
+   "museum names it only as a Bucker Bu 131 Jungmann; CASA 1.131E variant and serial E.3B-148 not confirmed by museum",
+   "airworthy flying aircraft; 'on_display' means based/flying at Breighton"
+  ],
+  "confidence": "high"
+ },
+ "14438": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmanns are in the current inventory but names only G-TAFF; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14439": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "under_restoration",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmanns are in the current inventory but names only G-TAFF; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14440": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmanns are in the current inventory but names only G-TAFF; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14441": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmanns are in the current inventory but names only G-TAFF; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14442": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmanns are in the current inventory but names only G-TAFF; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14443": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14444": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14445": {
+  "url": "https://www.realaero.com/real-aeroplane-company/",
+  "serial": null,
+  "variant_site": "Fairchild Argus",
+  "status": "on_display",
+  "f": "Wartime Argus once owned by Battle of Britain ace Robert Stanford Tuck, added to the Real Aeroplane Company's flying fleet and still part of the Breighton inventory.",
+  "issues": [
+   "museum mentions the type only (no registration/serial); matched as the sole Argus in DB - G-BCBL/HB751 not confirmed by museum",
+   "Argus III variant not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "14446": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14447": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "14448": {
+  "url": "https://www.realaero.com/2026/11/16/walney-airshow-2005/",
+  "serial": "T9738 / G-AKAT",
+  "variant_site": "Miles Magister",
+  "status": "on_display",
+  "f": "One of the earliest Breighton restorations, rescued after years of open storage at Newark Air Museum and returned to flying condition. It is still based at Breighton and flown regularly, and starred at the 2005 Walney Air Show.",
+  "issues": [
+   "serial T9738 and G-AKAT both confirmed by museum; Mark I variant not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "14449": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "DB has no civil registration for this Auster AOP.5"
+  ],
+  "confidence": "low"
+ },
+ "14450": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmeisters are in the current inventory but names no registrations; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14451": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum says Bucker Jungmeisters are in the current inventory but names no registrations; this airframe not individually confirmed"
+  ],
+  "confidence": "low"
+ },
+ "14452": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

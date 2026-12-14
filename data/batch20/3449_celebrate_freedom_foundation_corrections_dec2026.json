@@ -1,0 +1,19 @@
+{
+  "museum_id": 3449,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 25844,
+      "expect": [
+        "AH-1",
+        "67-15520"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "The foundation says 'Annie' is being refitted for future STEM visits."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

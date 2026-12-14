@@ -1,0 +1,39 @@
+{
+  "museum_id": 2900,
+  "aircraft_patches": [
+    {
+      "id": 21821,
+      "expect": [
+        "DH.104",
+        null
+      ],
+      "set": {
+        "tail_number": "CR-TAG",
+        "aircraft_name": "Manatuto"
+      },
+      "why": "CR-TAG 'Manatuto' per the museum's own page."
+    },
+    {
+      "id": 21822,
+      "expect": [
+        "F-111",
+        "A8-113"
+      ],
+      "set": {
+        "aliases": [
+          "F111",
+          "F111C",
+          "Pig",
+          "Aardvark",
+          "Raven",
+          "Switchblade",
+          "67-113"
+        ]
+      },
+      "why": "Ex F-111A 67-113 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

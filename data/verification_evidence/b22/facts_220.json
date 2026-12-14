@@ -1,0 +1,63 @@
+{
+ "7437": {
+  "url": "https://www.dfwwing.com/douglasr4d",
+  "serial": "BuNo 50783",
+  "variant_site": "Douglas R4D-6S",
+  "status": "on_display",
+  "f": "Built in 1944 as a Navy R4D-6S fitted with under-fuselage depth-charge racks, this airframe flew with the Atlantic Special Service Squadron and later with VR-3, VX-1 and Naval Reserve training units before a spell as a Forest Service smokejumper aircraft. In 1985 it became the first CAF warbird to cross the North Atlantic to Europe, and it has since returned to Normandy with the D-Day Squadron.",
+  "issues": [
+   "site gives BuNo 50783 but no N-number; N151ZE (c/n 26408) confirmed only via secondary source airport-data.com (FAA mirror, also registered as 50783)",
+   "DB construction_number null; secondary source gives c/n 26408",
+   "CAF HQ unit page lists it as 'C-47 Skytrain'; unit's legacy page captions say R4D-5S but body text says R4D-6S"
+  ],
+  "confidence": "high"
+ },
+ "7438": {
+  "url": "https://www.dfwwing.com/vulteebt15",
+  "serial": null,
+  "variant_site": "Vultee BT-15",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site gives no registration; N69605 / c/n 1258 / 41-10137 confirmed via secondary source airport-data.com (FAA mirror, owner American Airpower Heritage Flying Museum)",
+   "site rides page lists it as currently unavailable for rides"
+  ],
+  "confidence": "medium"
+ },
+ "7440": {
+  "url": "https://www.dfwwing.com/stinsonl5",
+  "serial": null,
+  "variant_site": "Stinson L-5",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial - DB description cites former registration 'N5789' as deregistered; secondary sources (warbirdregistry.org, airport-data.com FAA mirror) give N57789, c/n 76-272, registration Valid, CAF-owned; N5789 appears to be a typo",
+   "site gives no registration"
+  ],
+  "confidence": "medium"
+ },
+ "7439": {
+  "url": "https://www.dfwwing.com/stearman",
+  "serial": null,
+  "variant_site": "Boeing (Stearman) PT-17",
+  "status": "on_display",
+  "f": "The wing's Stearman has been undergoing a lengthy rebuild intended to return it to the colors it wore when training WASP pilots.",
+  "issues": [
+   "possible status mismatch: site says the aircraft is undergoing extensive renovation with return to flight expected Fall 2023 (stale text; older page copy said Fall 2021); rides page says currently unavailable for rides - may be under_restoration",
+   "site gives no registration; N27933 / c/n 75-630 confirmed via secondary source airport-data.com (FAA mirror)"
+  ],
+  "confidence": "medium"
+ },
+ "7441": {
+  "url": "https://www.dfwwing.com/cessnat41",
+  "serial": null,
+  "variant_site": "Cessna T-41 (variant not stated)",
+  "status": "on_display",
+  "f": "This T-41 was given to the CAF by longtime DFW Wing members Charlie and Shirley Wood; Mr. Wood entered the CAF Hall of Fame in 2023.",
+  "issues": [
+   "registration not published by site or CAF HQ page (commemorativeairforce.org/aircraft/179); not settled by secondary sources",
+   "site spells the name 'Mescalaro'"
+  ],
+  "confidence": "medium"
+ }
+}

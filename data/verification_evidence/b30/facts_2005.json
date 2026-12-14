@@ -1,0 +1,27 @@
+{
+ "15383": {
+  "url": "https://www.nam.ac.uk/venue-hire/atrium",
+  "serial": "ZG921",
+  "variant_site": "Lynx helicopter (variant not stated by museum; AH9A per AirHistory.net)",
+  "status": "on_display",
+  "f": "An Army Air Corps Lynx hangs suspended in the museum's multi-storey Atrium at the lower ground floor, where it presides over the family hub area.",
+  "issues": [
+   "museum site names only a 'suspended Lynx helicopter' in the Atrium (first-party: nam.ac.uk venue-hire/atrium and whats-on/festive-family-hub); no serial or variant given",
+   "serial ZG921 and variant AH9A settled via secondary source AirHistory.net (photo 759428, located National Army Museum Chelsea, Dec 2024) - stored copy",
+   "AirHistory.net gives c/n 360 (DB construction_number is null)"
+  ],
+  "confidence": "medium"
+ },
+ "15384": {
+  "url": "https://www.nam.ac.uk/explore/phoenix-flight-installing-surveillance-drone",
+  "serial": null,
+  "variant_site": "Phoenix UAV (early prototype, c1986)",
+  "status": "on_display",
+  "f": "An early Phoenix prototype that never deployed operationally; it was kept in ten pieces in storage before being reassembled and hung from a ceiling beam in the Conflict in Europe gallery, posed as if in flight.",
+  "issues": [
+   "first-party (nam.ac.uk Conflict in Europe gallery page and explore article) confirm prototype on display, but do not give an airframe identifier; 'BO23' in DB description/aliases not verified",
+   "manufacturer (BAE Systems) not stated by museum"
+  ],
+  "confidence": "high"
+ }
+}

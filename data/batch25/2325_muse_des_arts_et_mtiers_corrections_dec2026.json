@@ -1,0 +1,35 @@
+{
+  "museum_id": 2325,
+  "aircraft_patches": [
+    {
+      "id": 18382,
+      "expect": [
+        "Gyroplane",
+        "40"
+      ],
+      "set": {
+        "model": "R.U1",
+        "variant": null,
+        "aliases": [
+          "Breguet RU1",
+          "Breguet R.U1"
+        ]
+      },
+      "why": "The museum: a 1911 Breguet biplane labelled 'R.U1 n°40' (80 hp Salmson), flown by Brégi from Casablanca to Fez and donated in 1912; it is not the Breguet-Richet Gyroplane rotorcraft."
+    },
+    {
+      "id": 18384,
+      "expect": [
+        "Type A",
+        null
+      ],
+      "set": {
+        "model": "REP 1"
+      },
+      "why": "The museum calls it the REP 1 of 1906, Esnault-Pelterie's first aeroplane, not the later Type A."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

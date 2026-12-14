@@ -1,0 +1,795 @@
+{
+ "32570": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/istoricheskaya-kollektsiya/314-anatra-anasal",
+  "serial": null,
+  "variant_site": "Anatra Anasal (full-scale mock-up)",
+  "status": "on_display",
+  "f": "A full-size reproduction of the Anatra Anasal reconnaissance biplane, built at the Odesa aircraft repair plant; it stands in the historic-aircraft area near the entrance.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32571": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/130-bagatotsloviy-ltak-an-2",
+  "serial": null,
+  "variant_site": "Wright Flyer (replica)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "status mismatch: DB in_storage, but the museum An-2 page says the An-2 stands next to the Wrights' aircraft (implies displayed; page text may be dated)",
+   "no dedicated museum page for the Flyer"
+  ],
+  "confidence": "low"
+ },
+ "32572": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/firma-aero/191-l-29-delfn",
+  "serial": "57 (bort, red)",
+  "variant_site": "L-29 Delfin",
+  "status": "on_display",
+  "f": "Silver L-29 Delfin trainer in Soviet-style markings with red bort number 57 and a red nose.",
+  "issues": [
+   "serial: museum photos show bort 57 (red); DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "32573": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/firma-aero/188-l-39c-albatros",
+  "serial": "33 (bort, yellow)",
+  "variant_site": "L-39C Albatros",
+  "status": "on_display",
+  "f": "L-39C Albatros trainer in Ukrainian green camouflage with yellow bort number 33, yellow nose and tip tanks.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32574": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum L-39C page shows only bort 33; bort 18 not shown"
+  ],
+  "confidence": "medium"
+ },
+ "32575": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/132-virb-181",
+  "serial": "CCCP-190101 (registration)",
+  "variant_site": "Izdeliye 181 (research aircraft)",
+  "status": "on_display",
+  "f": "White and blue Antonov \"Izdeliye 181\" test aircraft with twin channel wings, registration CCCP-190101 painted on the fuselage.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32576": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/130-bagatotsloviy-ltak-an-2",
+  "serial": "UR-5481x (registration, partly legible in photo)",
+  "variant_site": "An-2 (agricultural version)",
+  "status": "on_display",
+  "f": "Cream-and-blue An-2 biplane in the agricultural configuration, displayed near the museum entrance; the Ukrainian registration is only partly legible in the museum photo.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "32577": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum has a single An-24B page, which shows UR-46801 only"
+  ],
+  "confidence": "medium"
+ },
+ "32578": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/140-an-24b",
+  "serial": "UR-46801 (registration)",
+  "variant_site": "An-24B",
+  "status": "on_display",
+  "f": "An-24B airliner in a blue-and-yellow Ukrainian livery registered UR-46801; it doubles as a teaching airframe for the university's aviation students.",
+  "issues": [
+   "serial: museum photo shows UR-46801, DB has CCCP-46801 and says Aeroflot markings; aircraft is in Ukrainian blue/yellow livery",
+   "possible swap with 32579 (DB gives the UR- prefix to that one)"
+  ],
+  "confidence": "medium"
+ },
+ "32579": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum An-24B page shows UR-46801 only"
+  ],
+  "confidence": "medium"
+ },
+ "32580": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/143-an-26",
+  "serial": "22 (bort, blue)",
+  "variant_site": "An-26",
+  "status": "on_display",
+  "f": "Military An-26 transport in green camouflage with blue bort number 22 and a pale-blue nose; it came to the museum from the transport squadron of the Ukrainian Interior Ministry.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32581": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/143-an-26",
+  "serial": "UR-26215 (registration)",
+  "variant_site": "An-26",
+  "status": "on_display",
+  "f": "Civil An-26 in white Uhuru Airlines colours registered UR-26215.",
+  "issues": [
+   "serial: museum An-26 page photo shows a second An-26, UR-26215 (Uhuru Airlines); DB has no registration — match by elimination, verify"
+  ],
+  "confidence": "low"
+ },
+ "32582": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32583": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/317-an-30",
+  "serial": "UR-30005 (registration)",
+  "variant_site": "An-30",
+  "status": "on_display",
+  "f": "An-30 aerial-survey aircraft with the glazed navigator nose, in white and blue with Ukrainian flag, registered UR-30005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32584": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/135-an-71",
+  "serial": "CCCP-780361 (registration)",
+  "variant_site": "An-71 (prototype)",
+  "status": "on_display",
+  "f": "One of the An-71 airborne early-warning prototypes, in Aeroflot colours with the radome on top of the swept-forward fin, registration CCCP-780361.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32585": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-berieva/299-b-6-kl",
+  "serial": "43 (bort, yellow)",
+  "variant_site": "Be-6",
+  "status": "on_display",
+  "f": "Green Be-6 flying boat with twin fins, red stars and yellow bort number 43.",
+  "issues": [
+   "variant: site titles it Be-6 (KL)"
+  ],
+  "confidence": "high"
+ },
+ "32586": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-berieva/296-b-12",
+  "serial": "35 (bort, yellow)",
+  "variant_site": "Be-12",
+  "status": "on_display",
+  "f": "Grey Be-12 Chayka amphibian with gull wing and yellow bort number 35 in Ukrainian naval markings.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32587": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-ilyushina/166-l-14g",
+  "serial": "CCCP-52036 (registration)",
+  "variant_site": "Il-14G",
+  "status": "on_display",
+  "f": "Il-14G in Polar Aviation colours (red tail with penguin emblem), registration CCCP-52036.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32588": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-ilyushina/169-l-18a",
+  "serial": "CCCP-75634 (registration)",
+  "variant_site": "Il-18A",
+  "status": "on_display",
+  "f": "Early Il-18A in Aeroflot colours, CCCP-75634; until 1958 it served Soviet defence minister Marshal Grechko, and its cabin now houses the museum of the Kyiv Higher Military Aviation Engineering School (KVVAIU).",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32589": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-ilyushina/174-l-62",
+  "serial": "CCCP-86696 (registration)",
+  "variant_site": "Il-62",
+  "status": "on_display",
+  "f": "Il-62 long-haul airliner in Aeroflot livery registered CCCP-86696; visitors can enter the cabin and sit in the cockpit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32590": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-ilyushina/171-l-76",
+  "serial": null,
+  "variant_site": "Il-76",
+  "status": "on_display",
+  "f": "Il-76 freighter in the colours of Ukrainian Cargo Airways; no registration is legible in the museum photo.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "32591": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-ilyushina/176-l-86",
+  "serial": "CCCP-86000 (registration)",
+  "variant_site": "Il-86 (first prototype)",
+  "status": "on_display",
+  "f": "The first Il-86 prototype, CCCP-86000, in Aeroflot-style stripes with \"348\" on the nose; the museum highlights it as the first Soviet wide-body.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32592": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/182-mg-15ut",
+  "serial": "31 (bort, red)",
+  "variant_site": "MiG-15UTI",
+  "status": "on_display",
+  "f": "Silver MiG-15UTI two-seat trainer with red bort number 31; the museum calls it its oldest exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32593": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/185-mg-17",
+  "serial": "77 (bort, red)",
+  "variant_site": "MiG-17",
+  "status": "on_display",
+  "f": "Natural-metal MiG-17 with large red bort number 77.",
+  "issues": [
+   "variant: site page titled only MiG-17 (DB MiG-17F not confirmed by site)"
+  ],
+  "confidence": "medium"
+ },
+ "32594": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/179-mg-19pm",
+  "serial": "15 (bort, red)",
+  "variant_site": "MiG-19PM",
+  "status": "on_display",
+  "f": "Silver MiG-19PM interceptor with red bort number 15 and underwing missile rails.",
+  "issues": [
+   "serial: museum photos show bort 15 (red); DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "32595": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/194-mg-21pv",
+  "serial": "21 (bort)",
+  "variant_site": "MiG-21 (page titled MiG-21PV; text describes PF family)",
+  "status": "on_display",
+  "f": "MiG-21 in green and tan camouflage with Ukrainian tail markings and outlined bort number 21.",
+  "issues": [
+   "variant: site page title reads MiG-21PV (likely typo); DB MiG-21PFM not confirmed by site"
+  ],
+  "confidence": "medium"
+ },
+ "32596": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/197-m21m",
+  "serial": "45 (bort, red outline)",
+  "variant_site": "M-21M (target drone)",
+  "status": "on_display",
+  "f": "Silver M-21M target drone converted from a MiG-21, bort number 45 outlined in red; it was handed over by the Lviv aircraft repair plant.",
+  "issues": [
+   "bort colour: photo shows red-outlined 45; DB says white"
+  ],
+  "confidence": "high"
+ },
+ "32597": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/203-mg-23bm",
+  "serial": "05 (bort, red)",
+  "variant_site": "MiG-23BM",
+  "status": "on_display",
+  "f": "Camouflaged MiG-23BM fighter-bomber with the characteristic sloping nose and red bort number 05.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32598": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/200-mg-23ml",
+  "serial": "54 (bort, red)",
+  "variant_site": "MiG-23ML",
+  "status": "on_display",
+  "f": "Camouflaged MiG-23ML fighter with a green radome and red bort number 54.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32599": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/321-mg-23ub",
+  "serial": "84 (bort)",
+  "variant_site": "MiG-23UB",
+  "status": "on_display",
+  "f": "Two-seat MiG-23UB trainer in faded sand-pink camouflage with bort number 84.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32600": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/206-mg-25rb",
+  "serial": "09 (bort, blue)",
+  "variant_site": "MiG-25RB",
+  "status": "on_display",
+  "f": "Grey MiG-25RB reconnaissance-bomber with blue bort number 09 and Soviet stars.",
+  "issues": [
+   "serial mismatch: museum photo shows bort 09 (blue); DB has 06 (blue) — check (repaint or DB error)"
+  ],
+  "confidence": "medium"
+ },
+ "32601": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32602": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/209-mg-27k",
+  "serial": "57 (bort)",
+  "variant_site": "MiG-27K",
+  "status": "on_display",
+  "f": "MiG-27K strike aircraft in brown camouflage with Ukrainian fin flash and bort number 57.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32603": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum MiG-29 page shows only the 9-12, bort 06"
+  ],
+  "confidence": "medium"
+ },
+ "32604": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-mig/212-mg-29",
+  "serial": "06 (bort, white)",
+  "variant_site": "MiG-29 (izdeliye 9-12)",
+  "status": "on_display",
+  "f": "Early-series MiG-29 (izdeliye 9-12) in grey camouflage with bort number 06, which came from the Vasylkiv air-defence wing.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32605": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/164-su-7bm",
+  "serial": "06 (bort, red)",
+  "variant_site": "Su-7BM",
+  "status": "on_display",
+  "f": "Su-7BM fighter-bomber in green-and-sand striped camouflage with red bort number 06.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32606": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/152-su-15tm",
+  "serial": "16 (bort, red)",
+  "variant_site": "Su-15TM",
+  "status": "on_display",
+  "f": "Natural-metal Su-15TM interceptor with a green radome and red bort number 16.",
+  "issues": [
+   "bort colour: photo shows red 16; DB says blue"
+  ],
+  "confidence": "high"
+ },
+ "32607": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/155-su-17um",
+  "serial": "80 (bort, blue)",
+  "variant_site": "Su-17UM",
+  "status": "on_display",
+  "f": "Light-grey Su-17UM two-seat trainer with blue bort number 80 and a red intake cover.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32608": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/146-su-20",
+  "serial": null,
+  "variant_site": "Su-20",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "site page has no airframe-specific photo or text; bort not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "32609": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/158-su-24",
+  "serial": "56 (bort, red)",
+  "variant_site": "Su-24",
+  "status": "on_display",
+  "f": "Light-grey Su-24 swing-wing bomber with red bort number 56 and Ukrainian fin markings.",
+  "issues": [
+   "serial: museum photos show bort 56 (red); DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "32610": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum Su-25 page shows only bort 105"
+  ],
+  "confidence": "medium"
+ },
+ "32611": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-suhogo/161-su-25",
+  "serial": "105 (bort, red)",
+  "variant_site": "Su-25",
+  "status": "on_display",
+  "f": "Su-25 attack aircraft in brown, sand and blue camouflage with red bort number 105 and a Ukrainian trident on the fin.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32612": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32613": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/242-tu-104",
+  "serial": "CCCP-Л5415 (registration); museum gives factory number 0101",
+  "variant_site": "Tu-104 (first production)",
+  "status": "on_display",
+  "f": "Tu-104 CCCP-Л5415, which the museum presents as the first production example, built at Kharkiv in 1956; it flew with the government squadron and an airline unit before going to the Kyiv civil aviation training airfield in 1959.",
+  "issues": [
+   "serial: museum says factory number 0101 (first aircraft of first series); DB construction_number 6350102 — check"
+  ],
+  "confidence": "high"
+ },
+ "32614": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/248-tu-134a",
+  "serial": "CCCP-65743 (registration)",
+  "variant_site": "Tu-134A",
+  "status": "on_display",
+  "f": "Tu-134A airliner in Aeroflot colours registered CCCP-65743.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32615": {
+  "url": "https://aviamuseum.com.ua/ua/about/325-pro-muzey.html",
+  "serial": null,
+  "variant_site": "Tu-134 (pre-series, per About page)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: museum About page lists a pre-series Tu-134 (not Tu-134A); CCCP-656xx registrations fit early non-A Tu-134s, so DB variant A is probably wrong",
+   "not to be confused with the Tu-134A-3 \"Ukraina\" (separate museum page, listed in missing file)",
+   "no dedicated museum page; registration not confirmed by museum"
+  ],
+  "confidence": "low"
+ },
+ "32616": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/218-tu-134ubl",
+  "serial": null,
+  "variant_site": "Tu-134UBL",
+  "status": "on_display",
+  "f": "Tu-134UBL bomber-crew trainer in grey and blue Ukrainian Air Force colours with the long pointed nose; inside, the cabin is fitted out as an exhibition with mannequins.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "32617": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/251-tu-154",
+  "serial": null,
+  "variant_site": "Tu-154",
+  "status": "on_display",
+  "f": "Tu-154 trijet in pale blue and white; visitors can tour the cabin and flight deck.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "32618": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/236-tu-22m-0",
+  "serial": "156 (bort)",
+  "variant_site": "Tu-22M0",
+  "status": "on_display",
+  "f": "Tu-22M0 from the first pre-production batch of ten, bort number 156; the museum notes only two survive, here and at Monino.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32619": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/239-tu-22m-2",
+  "serial": "20 (bort, red)",
+  "variant_site": "Tu-22M2",
+  "status": "on_display",
+  "f": "White-painted Tu-22M2 with red bort number 20 on the nose-gear door, shown with Kh-22 missiles beside it.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32620": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/215-tu-22m-3",
+  "serial": "57 (bort, red, on nose-gear door and fin)",
+  "variant_site": "Tu-22M3",
+  "status": "on_display",
+  "f": "Grey-blue Tu-22M3 in Ukrainian markings, bort number 57 on the nose-gear door, displayed with a Kh-22 missile.",
+  "issues": [
+   "serial mismatch: museum photos show bort 57; DB has 96 (blue) — check"
+  ],
+  "confidence": "medium"
+ },
+ "32621": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-tupoleva/233-tu-142m3",
+  "serial": "85 (bort)",
+  "variant_site": "Tu-142M3",
+  "status": "on_display",
+  "f": "Natural-metal Tu-142M3 long-range maritime patrol aircraft with contra-rotating propellers and bort number 85.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32622": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/istoricheskaya-kollektsiya/311-yak",
+  "serial": "09 (bort, white)",
+  "variant_site": "\"Yak\" fighter (composite replica)",
+  "status": "on_display",
+  "f": "A generic WWII Yak fighter replica, not a copy of one specific variant, bort 09, with musical-note art recalling the film \"Only Old Men Are Going to Battle\", in which it appeared; restored at Kyiv aircraft repair plant 410.",
+  "issues": [
+   "replica not noted / variant: museum says it is a composite \"Yak\" not an exact Yak-3 (could be Yak-1/3/7/9)"
+  ],
+  "confidence": "high"
+ },
+ "32623": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-yakovleva/287-yak-18pm",
+  "serial": "22 (bort, yellow)",
+  "variant_site": "Yak-18PM",
+  "status": "on_display",
+  "f": "Red-and-white Yak-18PM single-seat aerobatic aircraft with yellow bort number 22.",
+  "issues": [
+   "serial: museum photo shows bort 22 (yellow); DB tail_number empty"
+  ],
+  "confidence": "high"
+ },
+ "32624": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-yakovleva/290-yak-28u",
+  "serial": "03 (bort, white)",
+  "variant_site": "Yak-28U",
+  "status": "on_display",
+  "f": "Yak-28U trainer with two tandem cockpits, in camouflage with white bort number 03; the museum says it is the sole Yak-28 in Ukraine.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32625": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-yakovleva/284-yak-38",
+  "serial": "46 (bort, yellow)",
+  "variant_site": "Yak-38",
+  "status": "on_display",
+  "f": "Blue and grey Yak-38 naval VTOL fighter with yellow bort number 46.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32626": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum Yak-40 page shows only UR-XYZ"
+  ],
+  "confidence": "medium"
+ },
+ "32627": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-yakovleva/293-yak-40",
+  "serial": "UR-XYZ (registration)",
+  "variant_site": "Yak-40",
+  "status": "on_display",
+  "f": "Yak-40 regional jet in white with blue and yellow cheatline, registered UR-XYZ.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32628": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32629": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-antonova/137-an-24t",
+  "serial": "..49256 (registration, prefix hidden; Ukrainian trident on fin)",
+  "variant_site": "An-24T",
+  "status": "on_display",
+  "f": "An-24T freighter in white with blue cheatline and a Ukrainian trident on the fin; registration ending 49256.",
+  "issues": [
+   "serial: museum photo shows registration ending 49256 (likely UR-49256); DB empty",
+   "museum does have a dedicated An-24T page, so this is not a mis-identified An-24B"
+  ],
+  "confidence": "medium"
+ },
+ "32630": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "DB status under_restoration cannot be confirmed from the museum site"
+  ],
+  "confidence": "medium"
+ },
+ "32631": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32632": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-kamova/308-ka-25pl",
+  "serial": "36 (bort, red)",
+  "variant_site": "Ka-25PL",
+  "status": "on_display",
+  "f": "Teal Ka-25PL anti-submarine helicopter with coaxial rotors, Ukrainian naval ensign and red bort number 36.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32633": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-kamova/305-ka-27pl",
+  "serial": "03 (bort, red)",
+  "variant_site": "Ka-27PL",
+  "status": "on_display",
+  "f": "Grey Ka-27PL shipborne anti-submarine helicopter with red bort number 03 and the Ukrainian naval flag.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32634": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-kamova/302-ka-26",
+  "serial": null,
+  "variant_site": "Ka-26",
+  "status": "on_display",
+  "f": "Civil Ka-26 light helicopter in white with red trim; registration not legible in museum photos.",
+  "issues": [],
+  "confidence": "medium"
+ },
+ "32635": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/281-m-1m",
+  "serial": "35 (bort, yellow)",
+  "variant_site": "Mi-1M",
+  "status": "on_display",
+  "f": "Mi-1M helicopter in green camouflage with Soviet red star and yellow bort number 35 on the nose.",
+  "issues": [
+   "serial mismatch: museum photos show military bort 35 (yellow); DB has civil registration CCCP-02299"
+  ],
+  "confidence": "medium"
+ },
+ "32636": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/260-m-2",
+  "serial": "UR-23943 (registration)",
+  "variant_site": "Mi-2",
+  "status": "on_display",
+  "f": "Mi-2 light helicopter in white and blue, registered UR-23943.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32637": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/257-m-4",
+  "serial": "CCCP-48983 (registration)",
+  "variant_site": "Mi-4",
+  "status": "on_display",
+  "f": "Civil Mi-4 in white and red Aeroflot-style colours, registered CCCP-48983.",
+  "issues": [
+   "variant: site page titled Mi-4 (A not stated)"
+  ],
+  "confidence": "high"
+ },
+ "32638": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/263-m-6a",
+  "serial": "22 (bort, red)",
+  "variant_site": "Mi-6A",
+  "status": "on_display",
+  "f": "Large grey-green Mi-6A transport helicopter with stub wings and red bort number 22.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32639": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/266-m-8mt",
+  "serial": "04 (bort, yellow)",
+  "variant_site": "Mi-8 (page titled Mi-8MT; text says military Mi-8T)",
+  "status": "on_display",
+  "f": "Military Mi-8 in Ukrainian camouflage with yellow bort number 04; visitors can go inside and sit in the crew seats.",
+  "issues": [
+   "variant: page title says Mi-8MT while its text calls the military example a Mi-8T; DB Mi-8T"
+  ],
+  "confidence": "medium"
+ },
+ "32640": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/269-m-14pl",
+  "serial": "53 (bort, red)",
+  "variant_site": "Mi-14 (page titled Mi-14PL; text names PL and minesweeper Mi-14T)",
+  "status": "on_display",
+  "f": "Light-blue Mi-14 amphibious helicopter with Ukrainian roundel and red bort number 53.",
+  "issues": [
+   "variant: museum page titled Mi-14PL shows bort 53, which DB records as the BT; site calls the minesweeper \"Mi-14T\" — check which bort is which"
+  ],
+  "confidence": "low"
+ },
+ "32641": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)",
+   "museum Mi-14 page shows only bort 53, though its text says both PL and minesweeper versions are held"
+  ],
+  "confidence": "low"
+ },
+ "32642": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/254-m-24a",
+  "serial": "32 (bort, yellow)",
+  "variant_site": "Mi-24A",
+  "status": "on_display",
+  "f": "Early Mi-24A with the original greenhouse cockpit, in camouflage with yellow bort number 32.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32643": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/272-m-24d",
+  "serial": "07 (bort, yellow)",
+  "variant_site": "Mi-24D",
+  "status": "on_display",
+  "f": "Camouflaged Mi-24D gunship with stepped tandem cockpits, Ukrainian roundel and yellow bort number 07.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "32644": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32645": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32646": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: no exposition page or photo on aviamuseum.com.ua for this airframe (could be stored, loaned, or a bad seed record)"
+  ],
+  "confidence": "medium"
+ },
+ "32647": {
+  "url": "https://aviamuseum.com.ua/ua/exposition/exposition/kb-milya/275-m-26",
+  "serial": "64 (bort, black)",
+  "variant_site": "Mi-26",
+  "status": "on_display",
+  "f": "White Mi-26 heavy-lift helicopter in United Nations markings with bort number 64; the cockpit and cargo hold are open to visitors.",
+  "issues": [],
+  "confidence": "high"
+ }
+}

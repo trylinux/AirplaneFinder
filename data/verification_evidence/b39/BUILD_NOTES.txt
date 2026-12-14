@@ -1,0 +1,47 @@
+2670 KidZania Dubai: Fokker 100 section 20090 unverified (site mentions Emirates check-in/aviation academy only).
+2685 Fort Chaffee: AH-1 20141 unverified (operator site: unnamed helicopter outside; serial secondary only).
+2671 Skydive Dubai: An-2 20091 unverified (site silent; only 2018 spotter log) -> possible stale seed.
+2680 Little Rock AFB gate: C-130A 20156 matched medium (base article, stored copy -> NODESC candidate). c/n, block, NMUSAF loan unverified.
+2686 VFW 5225 West Memphis: F-4N 20159 unverified (Facebook only). Flag: alias 151463 vs BuNo 152263.
+2690 Legion Post 41 Helena: T-33A 20103 unverified (Facebook only).
+2682 189th AW Base Ops: RF-84F 20102 unverified (403 + stored copies). Note: RF-101 moved to LRAFB Heritage Park 2012; RF-84F location may be stale -> flag.
+2688 Wynne Cross County: AH-1F 20140 unverified (city/county pages silent).
+2681 Jacksonville-LRAFB JEC: C-130E 20142 unverified low (2012 base article stored copy; serial secondary). Flag: DB 'City of Sparks'/192nd AS history not in c-130.net unit list.
+2692 VFW 1341 Bull Shoals: AH-1F 20158 unverified (Facebook only). Flag: painted 66-15434 vs DB 66-15343 (Baugher: 15343 shot down 1972).
+2689 Holiday Island VMP: UH-1H 20157 unverified (district site silent; VFW Post 77 maintains park).
+2691 Kindley Park Gravette: T-33A 20145 matched medium (city page; serial secondary). Website -> gravettear.gov/kindley-park. Flag: DB desc unveiling 2023 vs KUAF 2017 restoration; 2026 article unverified -> NODESC check.
+2701 Base31 Picton: Lancaster KB882 20486 matched high; status under_restoration -> on_display (Base31 Exhibition Hall + NAFMC: restoration done 2024, on loan). FORCEDESC (drop unsupported 'return to Trenton 2029').
+2693 VFW 9095 Little Rock: UH-1M 20160 matched medium (photo-only; serial/variant unconfirmed).
+2769 HHAS Springbrook: Harvard 20906 unverified (site silent; pole Harvard may be airport/city gate guard). MISSING: Tiger Moth (restored per 2025 newsletter -> status?) and Airspeed Oxford (under_restoration, Innisfail).
+2833 Canadian Museum of History: Bell 47 20690 unverified; JS-only collection app; possible bad seed.
+2891 Kingsford Smith Memorial BNE: Southern Cross 22017 matched high (airport page; VH-USU/variant not stated).
+2778 Fort la Reine: CT-134 20850 unverified; serial 134328 (AerialVisuals) vs 134238 (Skaarup) unresolved; Skaarup says CT-134A -> flag.
+2865 ANMM: Seahawk 21694 matched high (N24-006, side 875, 'Tiger 75'). Add aircraft_name Tiger 75.
+2888 RFDS Longreach: King Air B200 22295 matched medium; RFDS calls it a full-size cutaway representation -> R_ replica. MISSING: 1977 RFDS Queen Air hanging in Stockman's Hall of Fame atrium (no DB record anywhere; belongs under Stockman's Hall museum, note in CSV).
+2846 Bell NHS Baddeck: Silver Dart 20446 unverified (Parks Canada pages silent on replica; CTV stored copy says replica stored on county property -> flag status).
+DBI_ADD: di(20446,{"is_replica":True},"Own description: a flying full-scale replica of the 1909 Silver Dart.")
+2867 RFDS Broken Hill: Nomad 22294 matched low (two Nomads at base; which on show unclear). MISSING from /about/: Fox Moth, Dragon, Drover (Powerhouse loan), Beagle, King Air B200, Nomad VH-RCC/'VH-MSF'.
+2919 The Lily: DC-3 22356 matched medium (owner site history matches; reg/c-n not stated; site says C-47).
+2915 Cunderdin Museum: Tiger Moth 21812 unverified. Shire page: museum closed until further notice for maintenance (temporary -> status kept, flag). Flag: airhistory calls VH-WLQ a replica.
+2845 New Brunswick Museum: Avenger 21017 unverified; own collection search finds no aircraft -> possible bad seed.
+2926 Edwards Wines: Tiger Moth 'Matilda' 21842 matched medium (owner site; serial secondary stored copy). Flag: c/n DHA1375 prefix unconfirmed, c/n matches no known airframe (possible composite).
+2934 Lake Boga: Catalina A24-30 22018 matched medium. Flag: museum says 'PBY5' flying boat vs DB PBY-5A; DB composite claim (ADF-Serials) not in museum history.
+2783 PWNHC Yellowknife: Fox Moth CF-BNI 21518 matched medium; museum: composite rebuilt by 1984 from 3 crashed aircraft, finished to represent CF-BNI -> FORCEDESC. Flag: replica/composite field decision.
+2910 Vimy Adelaide: G-EAOU 21539 matched medium (stored copy -> NODESC). Note 1957 fire, mock-up-standard rebuild.
+2950 TAHS: Desoutter VH-UEE 22335 matched high (Launceston terminal column since 2021).
+2907 RAAF Edinburgh: AP-3C A9-658 22202 matched medium (Defence news 2020, stored copy -> NODESC). Flag: No.11 Sqn claim unconfirmed.
+2913 RAAF Pearce: MB-326H A7-027 22203 unverified (airforce.gov.au unreadable) -> retry list.
+2949 Scottsdale RSL: UH-1H A2-295 22298 matched medium (museum confirms Huey centrepiece; serial ADF-Serials). c/n 13295 secondary -> flag.
+2720 PWNHC (second museum record!): Fox Moth 21176 matched medium = SAME airframe as 2783/21518 (accession 984.059.001). DUPLICATE museum + aircraft -> decision. NODESC 21176.
+2937 Ansett Museum Hamilton: Fokker Universal 21598 matched medium. Museum: 'similar to the one used', '1929 rebuilt Fokker'; original VH-UTO burned 1939 (secondary) -> hedged replica/rebuild FLAG (not set).
+2967 Te Papa: Tiger Moth ZK-AJO 22764 -> st in_storage (own pages: removed to Upper Hutt storage 2017).
+2971 Geraldine Vintage: Simmonds Spartan 22589 matched medium (homepage lists it; ZK-ABZ secondary).
+2939 RAAF Museum Mildura: Sabre 22208 unverified (operator 2025 annual report: restored 2025, stored Hangar 52, museum moving there 2026). MISSING: Vampire parts, under_restoration at Dareton Men's Shed.
+3007 Mannaminne: Draken 23009 matched medium (technology page; serial/variant unconfirmed; photo filename says ex-Norrtalje -> photo-derived, not used).
+2960 RNZN Museum: Wasp 22765 unverified (museum holds a Wasp per staff page; identity NZ3902/NZ3909 open; may be in storage).
+2970 Founders Park Nelson: Bristol Freighter 22588 matched medium (museum page; ZK-CLU secondary; council 2024 restoration story stored copy).
+2993 Grenna Andree: Ornen 22971 unverified (exhibition confirmed; balloon fabric survival not confirmed).
+2917 Museum of Geraldton: Bristol F.2B 22032 unverified (403/WebFetch partial; unidentified hanging aeroplane photo).
+DBI_ADD: di(22032,{"is_replica":True},"Own description: a flying replica of a Bristol Tourer built for 'A Thousand Skies'.")
+3001 Kreativum: JA37 22997 matched medium (Kreapark page; serial/variant/forward-fuselage unconfirmed).
+2999 Karlsborg: Tp 79 Munin 22995 matched medium (veterans' club page ~2014; serial secondary stored copy). Flag: museum naming (parachute ranger camp, not fortress).

@@ -1,0 +1,92 @@
+{
+ "235": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-f-104g-826/",
+  "serial": "NASA 826 / N826NA",
+  "variant_site": "Lockheed F-104G Starfighter",
+  "status": "on_display",
+  "f": "The last of eleven Starfighters NASA flew at Edwards, tail 826 carried a centerline flight test fixture that served as a mount for experiments, including rain and bonding tests of Space Shuttle thermal tiles. It made NASA's final F-104 mission in January 1994 and now sits as a static display at Armstrong.",
+  "issues": [
+   "retired static display airframe, not active research fleet",
+   "NASA pages inconsistent on variant: page title and F-104 reference say F-104G, page body says 'F-104N #826'; DB 'G' kept (F-104N were NASA 811-813)",
+   "USAF/manufacturer serial not given on NASA pages"
+  ],
+  "confidence": "high"
+ },
+ "237": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-f-8-digital-fly-by-wire/",
+  "serial": "NASA 802 (Navy BuNo 145546)",
+  "variant_site": "Vought/LTV F-8C Crusader (Digital Fly-By-Wire testbed)",
+  "status": "on_display",
+  "f": "An ex-Navy F-8C converted into NASA's Digital Fly-By-Wire testbed, which first flew in 1972 with a computer-driven electronic flight control system replacing mechanical linkages. Its work underpinned the fly-by-wire systems later used on the Space Shuttle and modern military and civil aircraft, and it also tested a sidestick controller. It is displayed at Armstrong.",
+  "issues": [
+   "retired static display airframe, not active research fleet",
+   "DB tail_number holds NASA number only; Navy BuNo 145546 per NASA fact sheet FS-2002-09-024 could be added",
+   "DB aircraft_name 'DFBW' is a program name, not an airframe name"
+  ],
+  "confidence": "high"
+ },
+ "233": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-b-52b-008/",
+  "serial": "52-0008 (NASA 008)",
+  "variant_site": "Boeing NB-52B Stratofortress (built as RB-52B)",
+  "status": "elsewhere",
+  "f": "The tenth B-52 built, 52-0008 served nearly 50 years as NASA's air-launch mothership, carrying the X-15 on 106 of its flights and later lifting bodies, drones and other test vehicles until retirement in December 2004. It has been transferred to the Air Force Flight Test Museum and is displayed at Edwards AFB's north entrance rather than on the Armstrong campus.",
+  "issues": [
+   "mismatch vs DB: status - NASA says transferred to the Air Force Flight Test Museum and displayed at the Edwards AFB North entrance; not an Armstrong exhibit (DB: on_display at Armstrong)",
+   "possible duplicate: check whether the Air Force Flight Test Museum record also carries 52-0008",
+   "serial format: DB '52-008' vs NASA '52-0008'"
+  ],
+  "confidence": "high"
+ },
+ "118": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-sr-71a-844/",
+  "serial": "61-7980 (NASA 844)",
+  "variant_site": "Lockheed SR-71A Blackbird",
+  "status": "in_storage",
+  "f": "One of two Blackbirds lent to NASA by the Air Force in the 1990s, 61-7980 arrived at Dryden in February 1990, sat in storage until 1992, then flew high-speed research missions until the final SR-71 flight on 9 October 1999.",
+  "issues": [
+   "status conflict: NASA's undated 'Where Are They Now' page still says on display at Armstrong; DB in_storage based on 2026 reports of removal from the outdoor display. NASA site has no update; DB status kept",
+   "retired airframe, not active research fleet",
+   "manufacturer: built by Lockheed (pre-merger); DB 'Lockheed Martin'"
+  ],
+  "confidence": "low"
+ },
+ "236": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-f-8-supercritical-wing/",
+  "serial": "NASA 810 (Navy BuNo 141353)",
+  "variant_site": "Vought TF-8A Crusader (Supercritical Wing testbed)",
+  "status": "on_display",
+  "f": "A Navy TF-8A Crusader, chosen for its easily removed wing, that NASA refitted with Richard Whitcomb's supercritical airfoil for flight research beginning around 1971. The flatter-topped wing delayed transonic shock-induced drag, a concept now standard on subsonic jetliners. It is displayed at Armstrong.",
+  "issues": [
+   "retired static display airframe, not active research fleet",
+   "DB tail_number holds NASA number only; Navy BuNo 141353 per NASA fact sheet FS-2002-09-044 could be added",
+   "alias 'Crusader II'/'CrusaderII' refers to the F8U-3, a different aircraft"
+  ],
+  "confidence": "high"
+ },
+ "234": {
+  "url": "https://www.nasa.gov/image-article/where-are-they-now-x-1e/",
+  "serial": "46-063",
+  "variant_site": "Bell X-1E (rebuilt from X-1-2)",
+  "status": "on_display",
+  "f": "Originally the second X-1 (46-063), this airframe was rebuilt by the NACA with a very thin wing, an upward-opening canopy with ejection seat and a turbopump fuel system, emerging as the X-1E to gather Mach 2-range thin-wing data. It stands on a pedestal in front of Armstrong's main building.",
+  "issues": [
+   "retired static display airframe, not active research fleet",
+   "DB aircraft_name 'Little Joe' not supported by NASA pages"
+  ],
+  "confidence": "high"
+ },
+ "3125": {
+  "url": "https://www.nasa.gov/aeronautics/aircraft/x-29-demonstrator/",
+  "serial": null,
+  "variant_site": "Grumman X-29A (aircraft No. 2)",
+  "status": "on_display",
+  "f": "The second of two forward-swept-wing X-29s, first flown in May 1989, it explored high angle-of-attack flight up to about 67 degrees and was later fitted with nose nitrogen jets for vortex-control tests. Unlike No. 1 it carried a spin chute at the base of the rudder. NASA places it on display at Armstrong.",
+  "issues": [
+   "retired static display airframe, not active research fleet",
+   "serial not given on NASA pages; DB 82-0049 matches aircraft No. 2 (No. 1, 82-0003, is at NMUSAF) from general references, not first-party",
+   "DB variant null; NASA calls it X-29A"
+  ],
+  "confidence": "medium"
+ }
+}

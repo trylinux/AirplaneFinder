@@ -1,0 +1,139 @@
+{
+ "11620": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "IA-63 Pampa",
+  "status": "on_display",
+  "f": "An IA-63 Pampa jet trainer is exhibited indoors in the museum building, the only aircraft shown inside.",
+  "issues": [
+   "serial not published by museum"
+  ],
+  "confidence": "high"
+ },
+ "11621": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "MS-760 París",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists a single MS-760 París outdoors without a serial; matched to E-235 (preserved outdoor example) rather than E-220 (instructional airframe) by inference",
+   "possible duplicate: two MS-760 DB records (11621 E-235, 11628 E-220) vs one on museum list"
+  ],
+  "confidence": "medium"
+ },
+ "11622": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "A-4P Skyhawk",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial C-212 not stated by museum; designation A-4P matches"
+  ],
+  "confidence": "medium"
+ },
+ "11623": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "C-47 Skytrain",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "serial TC-37 not stated by museum; museum gives only C-47, DB variant C-47D not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "11624": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "IA-58 Pucará Charlie",
+  "status": "on_display",
+  "f": "The single-seat Pucará 'Charlie' development aircraft is part of the outdoor display.",
+  "issues": [
+   "serial AX-06 not stated by museum; 'Pucará Charlie' identifies the unique IA-58C prototype"
+  ],
+  "confidence": "high"
+ },
+ "11625": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": "C-717",
+  "variant_site": "Mirage IIICJ",
+  "status": "on_display",
+  "f": "Mirage IIICJ C-717 stands in the museum's outdoor aircraft display.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "11626": {
+  "url": "https://www.argentina.gob.ar/fuerzaaerea/patrimonio-cultural/museos/cordoba-rio-iv",
+  "serial": null,
+  "variant_site": "AC-500 (Aero Commander 500)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum lists 'AC-500' without serial; matched to 500U T-139 by type",
+   "possible duplicate with 11627 (Aero Commander 680 LV-FYF): museum lists only one Aero Commander, as a 500"
+  ],
+  "confidence": "medium"
+ },
+ "11627": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: exhibit list names one Aero Commander, as 'AC-500', which fits 11626 (500U T-139) not a 680",
+   "DB description claims presence rests on museum's exhibit list - contradicted, list says AC-500",
+   "possible duplicate of 11626 / bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "11628": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: only one MS-760 on exhibit list, assigned to 11621 E-235",
+   "possible duplicate of 11621; may be a base instructional airframe outside the museum"
+  ],
+  "confidence": "low"
+ },
+ "11629": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: only Mirage on exhibit list is C-717",
+   "likely an Área Material gate guard rather than a museum exhibit (DB says ARMACUAR entrance)"
+  ],
+  "confidence": "medium"
+ },
+ "11630": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: exhibit list has no Mirage IIIEA",
+   "likely displayed in Área Material gardens outside the museum's list"
+  ],
+  "confidence": "medium"
+ },
+ "11631": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum; DB in_storage, last reported 2014 - stored base airframe, not a museum exhibit"
+  ],
+  "confidence": "medium"
+ }
+}

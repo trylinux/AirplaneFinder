@@ -1,0 +1,28 @@
+{
+ "23997": {
+  "url": "https://www.palmerairport.com/general-aviation/",
+  "serial": null,
+  "variant_site": "MiG-15 (variant not given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "first-party: palmerairport.com (Arnold Palmer Regional Airport, the airport operator hosting the museum) names a Soviet MiG-15 at the KLBE Air Museum; no variant or serial given, so DB Lim-2/MiG-15UTI, N302LA and c/n 1A3302 cannot be confirmed from first-party pages",
+   "museum has no complete published aircraft list",
+   "ox5.org museum page was behind a bot check for curl; WebFetch of it named only the Stinson"
+  ],
+  "confidence": "medium"
+ },
+ "23998": {
+  "url": "https://www.palmerairport.com/general-aviation/",
+  "serial": null,
+  "variant_site": "Stinson (type only); secondary (aviationpros.com) gives Stinson V-77 Reliant 'Old Blue'",
+  "status": "on_display",
+  "f": "Nicknamed 'Old Blue', this Reliant was found wrecked and frozen upside down in Alaska and was rebuilt in Montana. Local owners, including Don Rossi and Babe Krinock, bought it. It has been housed at the museum since its last airshow in 1998, painted in All American Aviation's red and gray to recall the 1939 Latrobe airmail pickup flight.",
+  "issues": [
+   "first-party: palmerairport.com (airport operator) calls it 'a replica of that plane'. Secondary sources (ox5.org, aviationpros.com) describe a genuine Stinson V-77 painted as the 1939 airmail aircraft, so it is a real airframe in representative markings, not the original. Consider noting this in the description; is_replica=false appears correct",
+   "registration/serial not published by any source checked; DB null is consistent",
+   "variant V-77 confirmed only by secondary source aviationpros.com"
+  ],
+  "confidence": "medium"
+ }
+}

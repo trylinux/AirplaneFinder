@@ -1,0 +1,35 @@
+{
+  "_note": "Descriptions for Boron Aerospace Museum (museum id 60), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 60,
+  "source_slug": "museum-60",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 2731,
+      "expect": [
+        "T-40",
+        "N115ET"
+      ],
+      "url": "https://boronaerospacemuseum.org/turner-t-40a-b/",
+      "description": "The prototype two-seat Turner, built by widening Gene Turner's original single-seat T-40 and first flown at Mojave in March 1969; it later served as a test bed for wing, tail, canopy and canard variations and is shown indoors in grey and orange."
+    },
+    {
+      "id": 2732,
+      "expect": [
+        "F-4",
+        "66-7716"
+      ],
+      "url": "https://boronaerospacemuseum.org/mcdonnell-douglas-f-4-phantom-ii/",
+      "description": "Outdoor-displayed USAF Phantom wearing Edwards AFB 'ED' tail code with serial 67716 on the fin, in white/grey scheme with orange-red trim typical of test-force markings."
+    },
+    {
+      "id": 2733,
+      "expect": [
+        "35",
+        "N167TP"
+      ],
+      "url": "https://boronaerospacemuseum.org/saab-j-35-draken/",
+      "description": "Two-seat Draken trainer displayed outdoors in olive-drab paint, carrying the former Danish serial AT-153 on the fin and US civil registration N167TP on the fuselage."
+    }
+  ]
+}

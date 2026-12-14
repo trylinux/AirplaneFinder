@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Ulster Transport Museum (museum id 1879), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 1879,
+  "source_slug": "museum-1879",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 16400,
+      "expect": [
+        "SA.6",
+        "G-AKLW"
+      ],
+      "url": "https://www.ulstertransportmuseum.org/whats-on/european-heritage-open-day-transport-and-industry-store-tour",
+      "description": "A rare Belfast-built Shorts Sealand amphibian held in National Museums NI's Transport store at Heron Road in Belfast Harbour Estate, away from the Cultra museum site; it is shown to the public only on occasional behind-the-scenes store tours."
+    },
+    {
+      "id": 16403,
+      "expect": [
+        "Monoplane",
+        null
+      ],
+      "url": "https://www.ulstertransportmuseum.org/stories/harry-ferguson-aviation",
+      "description": "Replica of Harry Ferguson's rebuilt Mark 2 monoplane of 1911, shown in the Museum of Innovation. It incorporates the original engine and seat, the only parts recovered after the Mark 2's final crash in March 1913."
+    }
+  ]
+}

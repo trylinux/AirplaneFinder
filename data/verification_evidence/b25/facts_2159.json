@@ -1,0 +1,56 @@
+{
+ "17732": {
+  "url": "https://www.landesmuseum-mv.de/en/exhibit/model-of-the-fokker-dr-I/",
+  "serial": null,
+  "variant_site": "Fokker Dr.I (page title: 'Model of the Fokker DR I')",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "landesmuseum-mv.de (listed website) fails TLS for curl and WebFetch could not fetch it; checked phanTECHNIKUM site tlm-mv.de (via phantechnikum.de) instead",
+   "landesmuseum-mv.de exhibit page exists per search-index title only ('Model of the Fokker DR I'); page content not readable",
+   "replica not noted: DB is_replica=false but DB description calls it a full-scale replica and museum title calls it a model; scale unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "17733": {
+  "url": "https://www.landesmuseum-mv.de/en/exhibit/model-of-a-heinkel-he-178-turbo-jet-aeroplane/",
+  "serial": null,
+  "variant_site": "Heinkel He 178 (page title: 'Model of a Heinkel He 178 (turbo jet aeroplane)')",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "landesmuseum-mv.de (listed website) fails TLS for curl and WebFetch could not fetch it; checked phanTECHNIKUM site tlm-mv.de (via phantechnikum.de) instead",
+   "landesmuseum-mv.de exhibit page exists per search-index title only; page content not readable. tlm-mv.de permanent-exhibition text cites the 1939 He 178 first flight in the AIR section but does not explicitly name an exhibit",
+   "replica not noted: DB is_replica=false but DB description calls it a full-scale mock-up and museum title calls it a model; scale unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "17731": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "landesmuseum-mv.de (listed website) fails TLS for curl and WebFetch could not fetch it; checked phanTECHNIKUM site tlm-mv.de (via phantechnikum.de) instead",
+   "no mention of a MiG-21 on any tlm-mv.de page checked (permanent exhibition DE/EN, museum/collection, rental/Lufthalle, all news incl. objects of the month) or in a site-restricted search; DB presence based on 2022 sighting only"
+  ],
+  "confidence": "low"
+ },
+ "17734": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "landesmuseum-mv.de (listed website) fails TLS for curl and WebFetch could not fetch it; checked phanTECHNIKUM site tlm-mv.de (via phantechnikum.de) instead",
+   "no mention of an SG 38 Schulgleiter on any tlm-mv.de page checked or in a site-restricted search; only gliders the museum names are 'Jung Mecklenburg' (1933) and a Lilienthal glider - check this record is not a misidentification of one of those"
+  ],
+  "confidence": "low"
+ }
+}

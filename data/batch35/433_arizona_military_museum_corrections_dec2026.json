@@ -1,0 +1,19 @@
+{
+  "museum_id": 433,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 8655,
+      "expect": [
+        "UH-1",
+        "64-14156"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "The museum's own pages say the Adjutant General of the Arizona National Guard has temporarily closed it to the public, with no open hours or private tours for now. Closed-museum rule."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

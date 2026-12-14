@@ -1,0 +1,39 @@
+{
+  "museum_id": 4474,
+  "aircraft_patches": [
+    {
+      "id": 30534,
+      "expect": [
+        "Buhwalho",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum labels it a mock-up."
+    },
+    {
+      "id": 30525,
+      "expect": [
+        "C-54",
+        null
+      ],
+      "set": {
+        "variant": "E"
+      },
+      "why": "C-54E per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.aerospacemuseum.co.kr/"
+    },
+    "set": {
+      "website": "https://kaimuseum.co.kr/ko/"
+    },
+    "why": "The old domain is parked; kaimuseum.co.kr is the museum's site (linked by KAI)."
+  }
+}

@@ -1,0 +1,81 @@
+{
+ "8146": {
+  "url": "https://www.vafm.org/sopwith-camel",
+  "serial": null,
+  "variant_site": "Sopwith Camel (1917), flying replica",
+  "status": "on_display",
+  "f": "Flying replica finished in the markings of Capt. Elliott White Springs, an American ace whose memorabilia the foundation holds. Photos from September 2023 show it fully assembled, engine-run and on the ramp after an earlier rebuild/assembly phase.",
+  "issues": [
+   "mismatch vs DB: status (DB under_restoration; site Planes & Projects lists it and 2023 photos show it complete; highlight text lists Springs' Camel among aircraft on display)",
+   "replica not noted (DB is_replica=false)",
+   "serial not given on site"
+  ],
+  "confidence": "medium"
+ },
+ "8142": {
+  "url": "https://www.vafm.org/fokker-dvii",
+  "serial": null,
+  "variant_site": "Fokker D.VII (1918), flying replica",
+  "status": "on_display",
+  "f": "Flyable replica painted as Ernst Udet's red D.VII with white-striped upper wing and lozenge-pattern lower wings. It is one of the foundation's pilot-linked flying replicas.",
+  "issues": [
+   "replica not noted (DB is_replica=false)",
+   "serial not shown on museum site; N18852 (c/n 20, 1979 Fokker D-VII replica, owner LaFayette Foundation, Fort Lupton) confirmed via FlightAware FAA registry page, not museum site",
+   "fokker-dvii page itself has no text"
+  ],
+  "confidence": "medium"
+ },
+ "8143": {
+  "url": "https://www.vafm.org/fokker-dr1",
+  "serial": null,
+  "variant_site": "Fokker Dr.I Triplane, replica (Richthofen scheme)",
+  "status": "on_display",
+  "f": "Triplane replica representing Manfred von Richthofen's machine, part of the museum's set of flying replicas tied to pilots in its memorabilia collection.",
+  "issues": [
+   "replica not noted (DB is_replica=false)",
+   "not in Planes & Projects list; site has an unlinked, empty 'Fokker DRI' page and the undated highlight text lists Richthofen's Dr.I as on display",
+   "serial not on museum site; N152RB (c/n 20936, Experimental) per FlightAware is registered to Andrew J Parks individually, not the LaFayette Foundation"
+  ],
+  "confidence": "medium"
+ },
+ "8144": {
+  "url": null,
+  "serial": "N1917J",
+  "variant_site": "S.E.5a (full-scale replica) \u2014 not identifiable on site",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "mismatch vs DB: serial \u2014 the museum's 'Full scale SE5a' page shows N1084W (FAA c/n C1084, 2019, LaFayette Foundation) in Lambert 'Babe Cincinnati' C-1084 markings, not N1917J",
+   "N1917J (SE5A replica, c/n F-904, Continental C85, LaFayette Foundation) exists per FlightAware but is not identifiable on museum site; possibly Lt. David Lewis' SE5a named in highlight text",
+   "unverified: not listed (site has no complete list)",
+   "replica not noted (DB is_replica=false)"
+  ],
+  "confidence": "low"
+ },
+ "8145": {
+  "url": "https://www.vafm.org/scale-se5",
+  "serial": "N52RT",
+  "variant_site": "S.E.5a, 7/8-scale replica (1917)",
+  "status": "on_display",
+  "f": "Seven-eighths-scale flying replica in Capt. William Lambert's 'Babe Cincinnati USA' C.1084 markings; the N52RT registration is painted on the tailplane.",
+  "issues": [
+   "replica not noted (DB is_replica=false)",
+   "serial read from tail in Planes & Projects photo",
+   "Lambert markings also worn by full-scale SE5a N1084W \u2014 do not merge"
+  ],
+  "confidence": "high"
+ },
+ "8147": {
+  "url": "https://www.vafm.org/spad13",
+  "serial": null,
+  "variant_site": "SPAD XIII (1918), flying replica under construction",
+  "status": "under_restoration",
+  "f": "New-build flying replica being constructed to represent the SPAD XIII of Capt. James Norman Hall, the Lafayette Escadrille and 103rd/94th Aero pilot; the build is sponsored by Hall's daughter Nancy Hall Rutgers and her husband.",
+  "issues": [
+   "replica not noted (DB is_replica=false)",
+   "new construction rather than restoration; status under_restoration kept",
+   "no registration found"
+  ],
+  "confidence": "medium"
+ }
+}

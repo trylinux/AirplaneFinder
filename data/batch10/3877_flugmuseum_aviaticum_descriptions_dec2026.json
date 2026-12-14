@@ -1,0 +1,35 @@
+{
+  "_note": "Descriptions for Flugmuseum Aviaticum (museum id 3877), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 3877,
+  "source_slug": "museum-3877",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 27351,
+      "expect": [
+        "Etrich Taube",
+        "OE-CET"
+      ],
+      "url": "https://aviaticum.at/museum/fluggeschichte/",
+      "description": "Shown as an example of the military Taube Type F, the pattern that served as the first military aircraft of the Austro-Hungarian monarchy after first flying at Wiener Neustadt in 1909. The museum describes this machine as theoretically airworthy and still holding a valid registration."
+    },
+    {
+      "id": 27352,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "url": "https://aviaticum.at/museum/fluggeschichte/sammlung-steiner/",
+      "description": "A G-6 painted as 'White 13', rebuilt over roughly four decades by engineer Kurt Steiner from restored original components combined with many parts newly made to original drawings, and unveiled on 10 November 2006. The rebuild includes original radio equipment."
+    },
+    {
+      "id": 27354,
+      "expect": [
+        "Autoplan",
+        null
+      ],
+      "url": "https://aviaticum.at/museum/fluggeschichte/",
+      "description": "Represents Alfred von Pischof's 1910 two-seat design that used an Austro-Daimler car engine, complete with its clutch, at a time when dedicated aero engines were unreliable. Its two-seat layout was unusual for the period."
+    }
+  ]
+}

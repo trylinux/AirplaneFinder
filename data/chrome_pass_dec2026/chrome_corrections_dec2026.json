@@ -1,0 +1,134 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12-10",
+  "note": "Chrome pass corrections from live first-party pages.",
+  "aircraft_patches": [
+    {
+      "id": 25633,
+      "museum_id": 3409,
+      "expect": [
+        "C-140",
+        "1002"
+      ],
+      "set": {
+        "aliases": [
+          "C140",
+          "C140B",
+          "Jet Star",
+          "JetStar",
+          "89001"
+        ]
+      },
+      "why": "Joint Base Andrews' own article (2023) identifies the JetStar as VC-140B #89001."
+    },
+    {
+      "id": 26180,
+      "museum_id": 3525,
+      "expect": [
+        "F-4",
+        "63-7644"
+      ],
+      "set": {
+        "description": "Displayed at Gate 2 of Arnold AFB and dedicated to lost F-4 crews. Its serial was block-checked against the F-4C FY63 range 63-7407 to 63-7713. The National Museum of the USAF's April 2016 loan list shows it in the custody of AEDC/TSDC."
+      },
+      "why": "Arnold AFB's own article (5 Sep 2023) places the F-4C at Gate 2; the description had the gates swapped."
+    },
+    {
+      "id": 26185,
+      "museum_id": 3525,
+      "expect": [
+        "F-105",
+        "62-4328"
+      ],
+      "set": {
+        "description": "Displayed at the Main Gate. Its serial was block-checked against the F-105D FY62 range 62-4234 to 62-4446. The National Museum of the USAF's April 2016 loan list confirms it is in AEDC custody."
+      },
+      "why": "Arnold AFB's own article (19 Sep 2023) places the F-105 at the Main Gate; the description had the gates swapped."
+    },
+    {
+      "id": 26182,
+      "museum_id": 3525,
+      "expect": [
+        "F-16",
+        "79-0407"
+      ],
+      "set": {
+        "description": "A Block 10B airframe displayed at Gate 2. The National Museum of the USAF's April 2016 loan list confirms it is in AEDC custody. Its serial passes the block check for an FY79 F-16A."
+      },
+      "why": "Arnold AFB's own article (2 Oct 2023) places the F-16 at Gate 2; the description had the gates swapped."
+    },
+    {
+      "id": 26184,
+      "museum_id": 3525,
+      "expect": [
+        "F-15",
+        "77-0068"
+      ],
+      "set": {
+        "description": "Displayed at the Main Gate, it was previously displayed at a third location on the base. The National Museum of the USAF's April 2016 loan list confirms it is in AEDC custody."
+      },
+      "why": "Arnold AFB's own article (7 Nov 2023) places the F-15C at the Main Gate; the description had the gates swapped."
+    },
+    {
+      "id": 26181,
+      "museum_id": 3525,
+      "expect": [
+        "F/A-18",
+        "162838"
+      ],
+      "set": {
+        "description": "Displayed at Gate 2. Its Bureau Number (BuNo) falls within the F/A-18A range 161353-163175, and its construction number is 358/A299."
+      },
+      "why": "Arnold AFB's own article (3 Jan 2024) places the F/A-18A at Gate 2; the description had the gates swapped."
+    },
+    {
+      "id": 26183,
+      "museum_id": 3525,
+      "expect": [
+        "F-14",
+        "163893"
+      ],
+      "set": {
+        "description": "Displayed at the Main Gate. Its BuNo is in the F-14D new-build block 163893-163904 and is the first of that block. Its construction number is 603/D-8."
+      },
+      "why": "Arnold AFB's own article (13 Oct 2023) places the F-14D at the Main Gate; the description had the gates swapped."
+    },
+    {
+      "id": 26990,
+      "museum_id": 3748,
+      "expect": [
+        "F-84",
+        "52-6461"
+      ],
+      "set": {
+        "aliases": [
+          "F84",
+          "F84F",
+          "Thunder Flash",
+          "Thunder Jet",
+          "Thunder Streak",
+          "Thunderflash",
+          "Thunderjet",
+          "Thunderstreak",
+          "52-9089"
+        ]
+      },
+      "why": "The 185th ARW's own article (Nov 2023) gives the displayed tail number 52-9089; the serial stays 52-6461 (secondary sources place the real 52-9089 in Kansas)."
+    },
+    {
+      "id": 27057,
+      "museum_id": 3755,
+      "expect": [
+        "B-25",
+        "44-28834"
+      ],
+      "set": {
+        "variant": "J"
+      },
+      "why": "Grand Forks AFB's Heritage Park page (2023) calls it a B-25J Mitchell."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

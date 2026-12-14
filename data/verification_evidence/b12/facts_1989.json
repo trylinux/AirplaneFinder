@@ -1,0 +1,234 @@
+{
+ "15675": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "G-BXVZ",
+  "variant_site": "PZL-Mielec TS-11 Iskra",
+  "status": "on_display",
+  "f": "One of only three Iskras in the UK, this aircraft was shown at the 1978 Farnborough air show and later stored with plans to fly it until its intended pilot died in 2000. The museum bought it in 2003, and it still wears its 1978 colour scheme.",
+  "issues": [
+   "mismatch vs DB: serial - museum gives civil registration G-BXVZ; DB tail 1625 (presumably Polish AF serial) not confirmed by museum; add G-BXVZ as alias"
+  ],
+  "confidence": "medium"
+ },
+ "15676": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "G-BYOY / 117415",
+  "variant_site": "Canadair CT-133 Silver Star Mk 3",
+  "status": "on_display",
+  "f": "This Canadair-built Silver Star first flew in 1954 and passed through several owners before being permanently grounded in the 2000s with a compromised fuselage and lapsed certificate. It carries the civil registration G-BYOY and is painted with the USAF-style serial 117415.",
+  "issues": [
+   "mismatch vs DB: serial - museum identifies it as G-BYOY / 117415; DB tail 21231 is not on museum page (airhistory.net lists G-BYOY as c/n T33-231, consistent with RCAF 21231); add G-BYOY alias",
+   "DB 'ex TR-415' claim unverified"
+  ],
+  "confidence": "medium"
+ },
+ "15677": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "RT486 / G-AJGJ",
+  "variant_site": "Taylorcraft Auster V",
+  "status": "on_display",
+  "f": "Built in a 1944 production batch, this Auster went into civilian ownership by 1947 as G-AJGJ and was grounded in 2018 before the museum acquired it and put it on display.",
+  "issues": [
+   "add civil registration G-AJGJ as alias; museum credits Taylorcraft as manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "15678": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "WD646",
+  "variant_site": "Gloster Meteor (painted as NF.11 WD615, 85 Sqn)",
+  "status": "on_display",
+  "f": "Built around 1951, this Meteor arrived at the museum in November 1997 and is painted to represent 85 Squadron night fighter NF.11 WD615.",
+  "issues": [
+   "museum gives no variant (DB TT.20 consistent with an NF.11 conversion); museum names maker as Gloster vs DB Armstrong Whitworth"
+  ],
+  "confidence": "high"
+ },
+ "15679": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: not listed on museum's 'all our aircraft we are currently displaying' list",
+   "mismatch vs DB: status (DB under_restoration)"
+  ],
+  "confidence": "medium"
+ },
+ "15680": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "WP772",
+  "variant_site": "de Havilland Chipmunk",
+  "status": "on_display",
+  "f": "This Chipmunk came to the museum in March 1999, roughly a decade after it was damaged in an accident around 1989-90.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15681": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/english-electric-canberra-wt205/",
+  "serial": "WT205",
+  "variant_site": "English Electric Canberra (cockpit)",
+  "status": "on_display",
+  "f": "Completed for RAF collection in October 1955, WT205 was struck off charge in August 1972 and scrapped later that year. Its cockpit section reached the museum in October 2000 on loan from the RAF.",
+  "issues": [
+   "museum gives no variant (DB B.15 unconfirmed)"
+  ],
+  "confidence": "high"
+ },
+ "15682": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: not listed on museum's 'all our aircraft we are currently displaying' list",
+   "mismatch vs DB: status (DB on_display)"
+  ],
+  "confidence": "medium"
+ },
+ "15683": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XA312",
+  "variant_site": "Slingsby T31 Cadet TX3 (site typo 'EX3')",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "15684": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: not listed on museum's 'all our aircraft we are currently displaying' list; no mention of XA847/P.1 anywhere on site",
+   "mismatch vs DB: status (DB on_display, 'confirmed Apr 2026' unsupported by museum site) - possible bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "15685": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/avro-vulcan-xa893/",
+  "serial": "XA893",
+  "variant_site": "Avro Vulcan B.1 (cockpit)",
+  "status": "on_display",
+  "f": "XA893 first flew in January 1956 and was broken up at Boscombe Down in 1962, with the nose becoming maintenance airframe 8591M at Abingdon. After years at Cosford as a walk-through exhibit and later in deep storage, the cockpit was acquired by the museum in March 2026.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15686": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XG226",
+  "variant_site": "Hawker Hunter F.6A (cockpit)",
+  "status": "elsewhere",
+  "f": "This Hunter first flew in September 1956 and last flew in 1980; the museum acquired its cockpit in January 2003. Since February 2026 it has been on loan to the Hornby Hobbies WonderWorks attraction.",
+  "issues": [
+   "mismatch vs DB: status - museum says on loan to The WonderWorks by Hornby Hobbies as of 10 Feb 2026 (DB on_display)"
+  ],
+  "confidence": "high"
+ },
+ "15687": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/handley-page-victor-k-2-xl190-cockpit/",
+  "serial": "XL190",
+  "variant_site": "Handley Page H.P.80 Victor K.2 (cockpit)",
+  "status": "on_display",
+  "f": "Delivered to the RAF in 1962 and converted to a tanker in the mid-1970s, XL190 flew 20 refuelling sorties in the 1991 Gulf War and made its final flight in October 1993. Its cockpit arrived at the museum in February 1999.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15688": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XR658",
+  "variant_site": "Jet Provost T4",
+  "status": "on_display",
+  "f": "XR658 first flew in March 1963 and joined the RAF the following month as a training aircraft; in October 1971 its canopy broke away in flight and hit the tail. The museum acquired it in October 2016.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15689": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XR770",
+  "variant_site": "English Electric Lightning F.6",
+  "status": "on_display",
+  "f": "XR770 first flew in December 1965 and served with 74, 56, 29, 2 and 11 Squadrons before being struck off charge in 1988. It came to Manston from Waddington in March 2015 and wears the colours of a 5 Squadron commanding officer.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15690": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XS482",
+  "variant_site": "Westland Wessex HU.5",
+  "status": "on_display",
+  "f": "This ex-Fleet Air Arm Wessex first flew in December 1963 and served with 700 and 848 Naval Air Squadrons. Acquired in 1999, it is painted as a 22 Squadron Wessex HC.2, the search-and-rescue unit based at Manston from 1976 to 1988.",
+  "issues": [
+   "note: painted as HC.2 of 22 Sqn"
+  ],
+  "confidence": "high"
+ },
+ "15691": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XV229",
+  "variant_site": "Hawker Siddeley Nimrod MR.2P (cockpit)",
+  "status": "on_display",
+  "f": "XV229 first flew in MR.2P form in April 1982, and in May 2010 it made the final flight of any Nimrod. The forward fuselage moved from the fire school to the museum in December 2020.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "15692": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XV352",
+  "variant_site": "Blackburn Buccaneer S.2B (cockpit)",
+  "status": "on_display",
+  "f": "Delivered to the RAF in April 1968, XV352 survived a 1976 accident and flew 10 Gulf War missions before being cut up in 1994; the cockpit has since been privately owned.",
+  "issues": [
+   "museum implies cockpit is privately owned (likely on loan)"
+  ],
+  "confidence": "high"
+ },
+ "15693": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XV864",
+  "variant_site": "Hawker Siddeley/Blackburn Buccaneer S.2B",
+  "status": "on_display",
+  "f": "First flown in June 1968 and delivered to the Royal Navy that September, XV864 made its last flight into Manston in April 1994 and was then used for fire training. A private owner bought it in 2020 and loaned it to the museum in 2021; it is displayed with wings folded.",
+  "issues": [
+   "on loan from private owner"
+  ],
+  "confidence": "high"
+ },
+ "15694": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "XZ106",
+  "variant_site": "SEPECAT Jaguar GR.3",
+  "status": "on_display",
+  "f": "XZ106 first flew in February 1976 and joined II(AC) Squadron at Laarbruch. Painted desert pink in 1990, it flew 35 missions in Operation Granby and was delivered to the museum in November 2008.",
+  "issues": [
+   "mismatch vs DB: variant - museum says GR.3, DB GR.3A (minor; GR.3A is the upgraded GR.3)"
+  ],
+  "confidence": "high"
+ },
+ "15695": {
+  "url": "https://www.rafmanston.co.uk/visit-us/our-aircraft-and-cockpit-displays/",
+  "serial": "ZA325",
+  "variant_site": "Panavia Tornado GR.1 (dual-control trainer, cockpit)",
+  "status": "on_display",
+  "f": "Built in 1980 as a dual-control trainer GR.1, ZA325 first flew in September 1980 and served with the Tri-national Tornado Training Establishment at Cottesmore. After storage and ground instruction at Cosford it was broken up at St Athan in 2005; the nose was used for fire training at Manston and joined the museum in 2010.",
+  "issues": [
+   "DB variant could be GR.1(T)"
+  ],
+  "confidence": "high"
+ },
+ "15696": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: not listed on museum's 'all our aircraft we are currently displaying' list (DB says stored off-view since 2021; a display-only list may omit stored items, so could still be held)"
+  ],
+  "confidence": "low"
+ }
+}

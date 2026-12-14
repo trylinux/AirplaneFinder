@@ -1,0 +1,42 @@
+{
+  "museum_id": 3505,
+  "aircraft_patches": [
+    {
+      "id": 26020,
+      "expect": [
+        "A-7",
+        "154485"
+      ],
+      "set": {
+        "variant": "B"
+      },
+      "why": "A-7B per the museum (BuNo 154485 is in the A-7B block)."
+    },
+    {
+      "id": 26024,
+      "expect": [
+        "P-40",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The museum calls it a three-quarter-scale model."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26019,
+      "expect": [
+        "DC-3",
+        "N496"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Listed under 'To be restored' by the museum."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

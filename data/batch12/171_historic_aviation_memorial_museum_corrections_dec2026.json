@@ -1,0 +1,38 @@
+{
+  "museum_id": 171,
+  "aircraft_patches": [
+    {
+      "id": 7052,
+      "expect": [
+        "AD-5",
+        "132443"
+      ],
+      "set": {
+        "aliases": [
+          "A-1E",
+          "AD5",
+          "A1E",
+          "Sky Raider",
+          "Skyraider",
+          "NA-1E"
+        ]
+      },
+      "why": "The museum gives its final designation as NA-1E."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 7056,
+      "expect": [
+        "F9F",
+        "141058"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "The museum's June 2025 newsletter reports the restoration finished and the aircraft mounted at the entrance."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,59 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "Batch 16 opt-in deletes. Review, then --apply --delete.",
+  "deletes": [
+    {
+      "id": 18607,
+      "expect": [
+        "H-21",
+        null
+      ],
+      "museum_id": 2346,
+      "why": "CELAG's own page says it gave H-21C FR41 to The Helicopter Museum in 2016, which already lists it (15068)."
+    },
+    {
+      "id": 21753,
+      "expect": [
+        "DH.115",
+        "A79-835"
+      ],
+      "museum_id": 2931,
+      "why": "Benalla's records describe one composite Vampire displayed as A79-819 (21752); the museum shows one Vampire."
+    },
+    {
+      "id": 38121,
+      "expect": [
+        "SA 365",
+        null
+      ],
+      "museum_id": 103,
+      "why": "FARD shows 12 aircraft; this serial-less SA 365C repeats the presidential Dauphin 3022 (5614)."
+    }
+  ],
+  "aircraft_patches": [
+    {
+      "id": 21752,
+      "museum_id": 2931,
+      "expect": [
+        "DH.115",
+        "A79-819"
+      ],
+      "set": {
+        "aliases": [
+          "DH115",
+          "Vampire",
+          "Sea Vampire",
+          "SeaVampire",
+          "Vampire Trainer",
+          "VampireTrainer",
+          "A79-835"
+        ]
+      },
+      "requires_delete": 21753,
+      "why": "Composite airframe: carries parts identity A79-835 from the deleted record."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,185 @@
+{
+  "museum_id": 3913,
+  "aircraft_patches": [
+    {
+      "id": 28144,
+      "expect": [
+        "Li-2",
+        "HA-LIQ"
+      ],
+      "set": {
+        "construction_number": "23441206",
+        "aliases": [
+          "Li2",
+          "HA-LIQ",
+          "DC-3 licensz",
+          "Li2T",
+          "Cab",
+          "206"
+        ]
+      },
+      "why": "c/n 23441206 per the museum's own page. Ex-Hungarian AF 206 per the museum."
+    },
+    {
+      "id": 28145,
+      "expect": [
+        "Il-14",
+        "HA-MAL"
+      ],
+      "set": {
+        "construction_number": "147001821",
+        "aliases": [
+          "Il14",
+          "IL-14T",
+          "HA-MAL",
+          "Crate",
+          "Il14T",
+          "04"
+        ]
+      },
+      "why": "c/n 147001821 per the museum's own page. Ex-Soviet AF '04' per the museum."
+    },
+    {
+      "id": 28146,
+      "expect": [
+        "Il-18",
+        "HA-MOA"
+      ],
+      "set": {
+        "construction_number": "180001903"
+      },
+      "why": "c/n 180001903 per the museum's own page."
+    },
+    {
+      "id": 28147,
+      "expect": [
+        "Il-18",
+        "HA-MOG"
+      ],
+      "set": {
+        "construction_number": "147007103"
+      },
+      "why": "c/n 147007103 per the museum's own page."
+    },
+    {
+      "id": 28148,
+      "expect": [
+        "Tu-134",
+        "HA-LBE"
+      ],
+      "set": {
+        "construction_number": "8350802"
+      },
+      "why": "c/n 8350802 per the museum's own page."
+    },
+    {
+      "id": 28149,
+      "expect": [
+        "Tu-154",
+        "HA-LCG"
+      ],
+      "set": {
+        "construction_number": "75A127"
+      },
+      "why": "c/n 75A127 per the museum's own page."
+    },
+    {
+      "id": 28150,
+      "expect": [
+        "Yak-40",
+        "HA-LRA"
+      ],
+      "set": {
+        "construction_number": "9440837",
+        "variant": "E",
+        "aliases": [
+          "Jak-40",
+          "Yak40",
+          "HA-LRA",
+          "Codling",
+          "Jak40",
+          "OK-EED"
+        ]
+      },
+      "why": "c/n 9440837 per the museum's own page. Yak-40E, ex OK-EED, per the museum."
+    },
+    {
+      "id": 28151,
+      "expect": [
+        "Yak-40",
+        "HA-YLR"
+      ],
+      "set": {
+        "construction_number": "9541044",
+        "aliases": [
+          "Jak-40",
+          "Yak40",
+          "HA-YLR",
+          "Yak40E",
+          "Jak40",
+          "Codling"
+        ]
+      },
+      "why": "c/n 9541044 per the museum's own page. OK-EED was HA-LRA's earlier registration, not this one's."
+    },
+    {
+      "id": 28152,
+      "expect": [
+        "An-2",
+        "HA-YHF"
+      ],
+      "set": {
+        "construction_number": "1G181-42",
+        "aliases": [
+          "An2",
+          "HA-YHF",
+          "Colt",
+          "An2R",
+          "Kukuruznik",
+          "PZL An-2",
+          "Y-5",
+          "HA-MDK"
+        ]
+      },
+      "why": "c/n 1G181-42 per the museum's own page. Real identity c/n 1G181-42 ex HA-MDK; HA-YHF are tribute marks, per the museum."
+    },
+    {
+      "id": 28153,
+      "expect": [
+        "An-2",
+        "HA-MHI"
+      ],
+      "set": {
+        "construction_number": "701647"
+      },
+      "why": "c/n 701647 per the museum's own page."
+    },
+    {
+      "id": 28154,
+      "expect": [
+        "Mi-2",
+        "HA-BCB"
+      ],
+      "set": {
+        "construction_number": "516302099"
+      },
+      "why": "c/n 516302099 per the museum's own page."
+    },
+    {
+      "id": 28155,
+      "expect": [
+        "L-410",
+        null
+      ],
+      "set": {
+        "construction_number": "902518",
+        "tail_number": "HA-LAF",
+        "variant": "UVP-E8A"
+      },
+      "why": "c/n 902518 per the museum's own page. HA-LAF, L-410UVP-E8A, per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,22 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 16989,
+      "museum_id": 2224,
+      "expect": [
+        "No. 21",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description: a flying replica of Weisskopf No. 21."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

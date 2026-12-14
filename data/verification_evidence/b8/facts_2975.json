@@ -1,0 +1,452 @@
+{
+ "22767": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); could be stored dismantled off-display, loaned, or a stale seed record"
+  ],
+  "confidence": "medium"
+ },
+ "22768": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "SE-GMM",
+  "variant_site": "Cessna/Reims 337G Super Skymaster",
+  "status": "on_display",
+  "f": "Former Swedish Coast Guard (Kustbevakningen) surveillance aircraft.",
+  "issues": [
+   "variant: site says 337G, DB variant null -> set G (F337G)",
+   "construction_number mismatch: site c/n 'F377-01676' vs DB 'F337-0077' (site value looks typo-prone; verify against Swedish civil register before changing)",
+   "status: site does not say flyable; DB 'kept in flyable condition' claim not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "22769": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "53271",
+  "variant_site": "Dornier Do 27 A-4 (Fpl 53)",
+  "status": "on_display",
+  "f": "Flown by Swedish Army aviation (Arméflyget) as an Fpl 53 liaison aircraft.",
+  "issues": [
+   "construction_number missing in DB: site gives c/n 2099",
+   "variant: site Do 27 A-4; DB variant null",
+   "loan from Flygvapenmuseum and flyable condition not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "22770": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "F5 59 / 647",
+  "variant_site": "Focke-Wulf 44J Stieglitz (Sk 12)",
+  "status": "on_display",
+  "f": "A 1930s German-designed primary trainer that came to Aeroseum from the Svedinos museum.",
+  "issues": [
+   "serial/cn conflict: site lists 'F5 59' (unit code) with c/n 647, DB has tail 647 and c/n 29; 647 is likely the Fv number mislabelled as c/n on site - keep DB tail 647, note code F5-59",
+   "variant: site 44J, DB variant null"
+  ],
+  "confidence": "medium"
+ },
+ "22771": {
+  "url": "https://aeroseum.se/hercules-841-bevaras-pa-aeroseum-843-har-nu-skrotats/",
+  "serial": "843",
+  "variant_site": "Lockheed C-130H (Tp 84)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "status mismatch: Aeroseum news 8 May 2026 says 843 has been scrapped (parts used for the Air Force's flying Hercules, remaining metal to be recycled) - DB in_storage is wrong; retire or mark gone",
+   "the preserved Hercules at Aeroseum is 841, which has no DB record (see missing list)",
+   "site image filename references 'serienummer-4596' for 843 vs DB c/n 4628 - unverified, not a page statement"
+  ],
+  "confidence": "high"
+ },
+ "22772": {
+  "url": "https://aeroseum.se/objects/saab-j29f-tunnan/",
+  "serial": "29624",
+  "variant_site": "Saab J29F Tunnan",
+  "status": "on_display",
+  "f": "For a period this Tunnan was known by the nickname 'Gul Petter'.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22773": {
+  "url": "https://aeroseum.se/objects/saab-j32e-lansen/",
+  "serial": "32512",
+  "variant_site": "Saab J32E Lansen",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "22774": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked)",
+   "only Drakens listed are 35528 (J35F) and 35598 (J35J); the 2024 visitor guide mentions additional climb-in/shelter Drakens without numbers, so this may be one of them unlisted"
+  ],
+  "confidence": "low"
+ },
+ "22775": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); forward fuselage may be the unnumbered climb-in Draken mentioned in the 2024 visitor guide"
+  ],
+  "confidence": "low"
+ },
+ "22776": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "35528",
+  "variant_site": "Saab J35F Draken",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "variant: site says J35F only; DB F-2 subvariant not confirmed by museum",
+   "'F 9 - 00' fictitious markings not mentioned by museum"
+  ],
+  "confidence": "high"
+ },
+ "22777": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); the only J35J listed is 35598 (gate guard) - possible duplicate/bad seed record"
+  ],
+  "confidence": "low"
+ },
+ "22778": {
+  "url": "https://aeroseum.se/objects/saab-j35j-draken/",
+  "serial": "35598",
+  "variant_site": "Saab J35J Draken",
+  "status": "on_display",
+  "f": "Stands as a monument beside the access road leading to the Säve depot and the museum.",
+  "issues": [
+   "loan from Flygvapenmuseum not stated by museum"
+  ],
+  "confidence": "high"
+ },
+ "22779": {
+  "url": "https://aeroseum.se/objects/saab-ja37-viggen/",
+  "serial": "37094",
+  "variant_site": "Saab AJ37 Viggen",
+  "status": "on_display",
+  "f": null,
+  "issues": [],
+  "confidence": "high"
+ },
+ "22780": {
+  "url": "https://aeroseum.se/objects/saab-ja37-viggen/",
+  "serial": "37397",
+  "variant_site": "Saab JA37 Viggen",
+  "status": "on_display",
+  "f": "Forward fuselage section that has been converted into a wheelchair-accessible simulator for visitors.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22781": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); forward fuselage not separately catalogued (2024 guide mentions an unnumbered 'KlätterViggen')"
+  ],
+  "confidence": "low"
+ },
+ "22782": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked)"
+  ],
+  "confidence": "low"
+ },
+ "22783": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked)"
+  ],
+  "confidence": "low"
+ },
+ "22784": {
+  "url": "https://aeroseum.se/objects/saab-ja37-viggen/",
+  "serial": "37911",
+  "variant_site": "Saab AJSH37 Viggen",
+  "status": "on_display",
+  "f": "A maritime-reconnaissance Viggen designated as especially worth preserving; it was withdrawn from service in November 2005.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22785": {
+  "url": "https://aeroseum.se/invigning-av-jas-39-gripen/",
+  "serial": "39-2",
+  "variant_site": "Saab JAS 39 Gripen (prototype 39-2)",
+  "status": "on_display",
+  "f": "The oldest surviving Gripen, a test aircraft painted black for visibility during trials such as spin testing; it was allocated to Aeroseum by Flygvapenmuseum and unveiled there in October 2023.",
+  "issues": [
+   "not in current Föremål list (only a JAS 39E light-box projection is listed, and the en/objects/saab-jas-39-2-gripen-2/ slug now shows that light box) - presence confirmed by Oct 2023 news and 2024 visitor guide; re-check it is still on site"
+  ],
+  "confidence": "medium"
+ },
+ "22786": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked)",
+   "museum lists a civil Saab 91A Safir SE-AUR (c/n 91.103) instead - not the same airframe as Sk 50B 50036; possible bad seed record"
+  ],
+  "confidence": "medium"
+ },
+ "22787": {
+  "url": "https://aeroseum.se/objects/agusta-bell-204/",
+  "serial": "03310",
+  "variant_site": "Agusta-Bell 204 (Hkp 3C)",
+  "status": "on_display",
+  "f": "Served with the Army's first aviation battalion at Boden.",
+  "issues": [
+   "construction_number missing in DB: site gives c/n 3071",
+   "site lists serial as 3310 (leading zero dropped)"
+  ],
+  "confidence": "high"
+ },
+ "22788": {
+  "url": "https://aeroseum.se/objects/agusta-bell-204/",
+  "serial": "03425",
+  "variant_site": "Agusta-Bell 204 (Hkp 3B)",
+  "status": "on_display",
+  "f": "Previously operated by the F 16 air wing.",
+  "issues": [
+   "construction_number missing in DB: site gives c/n 3001",
+   "site lists serial as 3425"
+  ],
+  "confidence": "high"
+ },
+ "22789": {
+  "url": "https://aeroseum.se/objects/agusta-bell-206b-hkp-6b/",
+  "serial": "06051",
+  "variant_site": "Agusta-Bell 206B (Hkp 6B)",
+  "status": "on_display",
+  "f": "A Navy helicopter that took part in the 1980 Ymer Arctic expedition aboard the icebreaker Ymer, still carrying polar bear nose markings; it is a designated national exhibit.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "22790": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); only Hkp 6B 6051 listed"
+  ],
+  "confidence": "medium"
+ },
+ "22791": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); only Hkp 6B 6051 listed"
+  ],
+  "confidence": "medium"
+ },
+ "22792": {
+  "url": "https://aeroseum.se/objects/boeing-kawasaki-vertol-107-ii-hkp-4c/",
+  "serial": "04069",
+  "variant_site": "Boeing/Kawasaki-Vertol 107-II (Hkp 4C)",
+  "status": "on_display",
+  "f": "Former Navy aviation Hkp 4C.",
+  "issues": [
+   "site lists serial as 4069; c/n 4082 matches"
+  ],
+  "confidence": "high"
+ },
+ "22793": {
+  "url": "https://aeroseum.se/en/helicopter-4-yankee-seven-zero-kawasaki-vertol-107/",
+  "serial": "04070 / SE-JLY",
+  "variant_site": "Kawasaki-Vertol KV-107-II (Hkp 4)",
+  "status": "on_display",
+  "f": "Known as 'Y70' (Yngve 70), this Kawasaki-built 107 is kept airworthy by Aeroseum with the volunteer group Vertolens vänner; it flew again on 7 December 2024 after a hydraulic servo leak grounded it in 2022, and is classed as a cultural-heritage aircraft.",
+  "issues": [
+   "not in the Föremål list itself; confirmed by dedicated Aeroseum page (c/n 4083, SE-JLY match DB)",
+   "may be outdoors in summer / away at flying events"
+  ],
+  "confidence": "high"
+ },
+ "22794": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "not individually listed; Aeroseum states it holds three Hkp 4s (supports 04069, 04070, 04072) but gives no serial for the third - serial 04072 / c/n 4093 unverified on museum site"
+  ],
+  "confidence": "low"
+ },
+ "22795": {
+  "url": "https://aeroseum.se/objects/eurocopter-as332-super-puma-hkp-10b/",
+  "serial": "10406 (code H96)",
+  "variant_site": "Eurocopter AS332 Super Puma (Hkp 10B)",
+  "status": "on_display",
+  "f": "Nicknamed 'Ida'; exhibit themes cover rescue work and MEDEVAC duty in Afghanistan.",
+  "issues": [
+   "construction_number conflict: site c/n 2099 vs DB 2284 (site 2099 duplicates the Do 27 c/n - likely site copy error; keep DB unless verified)",
+   "serial: site shows code 'H96' only; 10406 consistent with Hkp 10 code 96 but not stated",
+   "loan from Flygvapenmuseum not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "22796": {
+  "url": "https://aeroseum.se/objects/mbb-bo105-hkp-9/",
+  "serial": "09218",
+  "variant_site": "MBB Bo 105 (Hkp 9A)",
+  "status": "on_display",
+  "f": "An Army aviation anti-tank helicopter, displayed fully equipped with missile rails and IR sight.",
+  "issues": [
+   "construction_number missing in DB: site gives c/n S-1768"
+  ],
+  "confidence": "high"
+ },
+ "22797": {
+  "url": "https://aeroseum.se/objects/mmb-bo105-hkp-9/",
+  "serial": "09221",
+  "variant_site": "MBB Bo 105 (Hkp 9)",
+  "status": "on_display",
+  "f": "Carries the nickname 'FC 90'.",
+  "issues": [
+   "construction_number missing in DB: site gives c/n S-0721",
+   "site does not state anti-tank role for this one"
+  ],
+  "confidence": "high"
+ },
+ "22798": {
+  "url": "https://aeroseum.se/vanlig-donator-av-rotorblad-till-hkp1vertol-44/",
+  "serial": null,
+  "variant_site": "Vertol 44 (Hkp 1)",
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); Aeroseum news post about donated HKP1/Vertol 44 rotor blades suggests an airframe is held (possibly under restoration/storage) - serial 01007 unverified"
+  ],
+  "confidence": "low"
+ },
+ "22799": {
+  "url": "https://aeroseum.se/objects/sud-aviation-alouette-ii-hkp-2/",
+  "serial": "02034",
+  "variant_site": "Sud Aviation Alouette II (Hkp 2)",
+  "status": "on_display",
+  "f": "A Navy aviation Alouette II that flew boxer Ingemar Johansson to Ullevi after he won his world title.",
+  "issues": [
+   "site lists serial as 2034"
+  ],
+  "confidence": "high"
+ },
+ "22800": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked); only Hkp 2 2034 listed"
+  ],
+  "confidence": "medium"
+ },
+ "22801": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum in current Utställningar & Föremål aircraft/helicopter list (Swedish and English versions checked)",
+   "DB internal inconsistency: description says stored at Aeroseum but display_status on_display"
+  ],
+  "confidence": "medium"
+ },
+ "22802": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "LN-DBE",
+  "variant_site": "Beechcraft Model 50H Twin Bonanza",
+  "status": "on_display",
+  "f": "Restored so that visitors can climb aboard.",
+  "issues": [
+   "tail_number missing in DB: LN-DBE",
+   "variant: site 50H, DB null"
+  ],
+  "confidence": "high"
+ },
+ "22803": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "SE-XCB",
+  "variant_site": "Saab MFI-15 Safari",
+  "status": "on_display",
+  "f": "The prototype, first flown in 1969.",
+  "issues": [
+   "tail_number missing in DB: SE-XCB",
+   "DB model_name/aliases fine; prototype status not noted"
+  ],
+  "confidence": "high"
+ },
+ "22804": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "SE-AGF",
+  "variant_site": "de Havilland DH.60III Moth Major",
+  "status": "on_display",
+  "f": "Flown by Gösta Fraenkel.",
+  "issues": [
+   "tail_number missing in DB: SE-AGF",
+   "variant: site DH60III"
+  ],
+  "confidence": "high"
+ },
+ "22805": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": "SE-ANX",
+  "variant_site": "BHT-1 Beauty",
+  "status": "on_display",
+  "f": "A Swedish homebuilt from 1944.",
+  "issues": [
+   "tail_number missing in DB: SE-ANX; c/n 1"
+  ],
+  "confidence": "high"
+ },
+ "22806": {
+  "url": "https://aeroseum.se/utstallningar-och-foremal/",
+  "serial": null,
+  "variant_site": "Götaverken GV38",
+  "status": "on_display",
+  "f": "A bare frame of unknown identity owned by Göteborgs Veteranflygsällskap (GVFS).",
+  "issues": [
+   "manufacturer: site says Götaverken (GV 38, licence SG 38) vs DB 'Schneider' - consider Götaverken",
+   "identity unknown per site (SE-AH?)",
+   "frame only - status possibly storage/restoration rather than full display"
+  ],
+  "confidence": "medium"
+ }
+}

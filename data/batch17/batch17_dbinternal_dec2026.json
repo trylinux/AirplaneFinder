@@ -1,0 +1,130 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 12951,
+      "museum_id": 1215,
+      "expect": [
+        "G.3",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a reproduction (EMAVI)."
+    },
+    {
+      "id": 25942,
+      "museum_id": 3486,
+      "expect": [
+        "P-51",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "Own description calls it a full-size replica (McEntire)."
+    },
+    {
+      "id": 28770,
+      "museum_id": 4343,
+      "expect": [
+        "F-15",
+        "52-8846"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: partial airframe (Daikeien)."
+    },
+    {
+      "id": 18455,
+      "museum_id": 2277,
+      "expect": [
+        "F-8",
+        "31"
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "Own description: partial airframe (Landivisiau, fin only)."
+    },
+    {
+      "id": 18462,
+      "museum_id": 2277,
+      "expect": [
+        "Super Étendard",
+        "50"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: partial airframe (Landivisiau)."
+    },
+    {
+      "id": 18463,
+      "museum_id": 2277,
+      "expect": [
+        "Super Étendard",
+        "59"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: partial airframe (Landivisiau)."
+    },
+    {
+      "id": 18908,
+      "museum_id": 2332,
+      "expect": [
+        "HM-14",
+        null
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "Own description: partial airframe (Le Grenier)."
+    },
+    {
+      "id": 18912,
+      "museum_id": 2332,
+      "expect": [
+        "CP.30",
+        null
+      ],
+      "set": {
+        "completeness": "fuselage"
+      },
+      "why": "Own description: partial airframe (Le Grenier)."
+    },
+    {
+      "id": 17231,
+      "museum_id": 2211,
+      "expect": [
+        "F-104",
+        "24+49"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: partial airframe (Gerhard Neumann)."
+    },
+    {
+      "id": 11153,
+      "museum_id": 874,
+      "expect": [
+        "AF-1",
+        "N-1014"
+      ],
+      "set": {
+        "completeness": "cockpit"
+      },
+      "why": "Own description: partial airframe (Museu da Aviação Naval)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

@@ -1,0 +1,129 @@
+{
+ "7193": {
+  "url": "https://www.texasairandspacemuseum.org/new-dc-3.html",
+  "serial": "N34 (built as TC-47B 44-77027, Navy R4D-6 BuNo 99856)",
+  "variant_site": "Douglas DC-3C (DC-3C-R-1830-94 flight-inspection configuration)",
+  "status": "on_display",
+  "f": "Completed at the Douglas Oklahoma City plant in May 1945 as an Army TC-47B but transferred straight to the Navy as an R4D-6, it flew transport duties until 1956 before joining the CAA/FAA as a flight-inspection aircraft. After later years as an FAA training, air-show and anniversary ambassador, five FAA aviators flew it to Amarillo on 13 February 2014; it has been on the National Register of Historic Places since 1997.",
+  "issues": [
+   "minor: museum gives delivery date 13 Feb 2014 (DB says relocated 2014 - consistent); DB omits military identities 44-77027 / BuNo 99856"
+  ],
+  "confidence": "high"
+ },
+ "7194": {
+  "url": "https://www.texasairandspacemuseum.org/p-51d-mustang.html",
+  "serial": "RAAF A68-198 (later N286JB; painted as 44-15622 'Short Fuse Sallee')",
+  "variant_site": "P-51D Mustang (history shows Australian-built CAC Mustang, ex-RAAF A68-198)",
+  "status": "elsewhere",
+  "f": "A former RAAF Mustang (A68-198) that went through a long string of US and French civil owners and race identities before being rebuilt in 1994 in the markings of Lt Col Richard Turner's 'Short Fuse Sallee'. It was a privately owned loan aircraft displayed at the museum from 2010 to 2015, when the owner sold it.",
+  "issues": [
+   "mismatch vs DB: status - museum says loan ended and aircraft was sold in 2015 (page also has an older line saying it is in Alice, TX); not at museum",
+   "mismatch vs DB: serial - museum gives RAAF A68-198 / N286JB, DB has none",
+   "mismatch vs DB: variant - A68-198 is an Australian CAC-built Mustang, not a North American-built P-51D; manufacturer likely wrong",
+   "consider removing/archiving record from this museum"
+  ],
+  "confidence": "high"
+ },
+ "7195": {
+  "url": "https://www.texasairandspacemuseum.org/c-7a-caribou.html",
+  "serial": "63-9719",
+  "variant_site": "de Havilland Canada C-7A Caribou",
+  "status": "on_display",
+  "f": "Described as the last Caribou still on active Department of Defense strength, it was donated by the Army's Missile Command at Redstone Arsenal and flown into Amarillo under its own power on 20 May 1991. Visitors can go aboard and sit in the cockpit, where the radios are still set to the frequencies used on that final landing.",
+  "issues": [
+   "serial confirmed by museum (DB description calling it low-confidence can be upgraded)"
+  ],
+  "confidence": "high"
+ },
+ "7196": {
+  "url": "https://www.texasairandspacemuseum.org/bell-oh-13s.html",
+  "serial": "63-9085 / N9263Z",
+  "variant_site": "Bell OH-13S Sioux",
+  "status": "on_display",
+  "f": "An OH-13S Sioux of the type made famous by M*A*S*H, lent to the museum by Amarillo College and arriving at English Field in April 2014.",
+  "issues": [
+   "DB omits that it is on loan from Amarillo College"
+  ],
+  "confidence": "high"
+ },
+ "7197": {
+  "url": "https://www.texasairandspacemuseum.org/nasa-shuttle-training-aircraft.html",
+  "serial": "N946NA (NASA 946)",
+  "variant_site": "Grumman Gulfstream II Shuttle Training Aircraft",
+  "status": "on_display",
+  "f": "NASA 946 was one of the first two Gulfstream IIs modified in 1976 as Shuttle Training Aircraft and logged over 12,000 hours training orbiter crews, including Amarillo-born Columbia commander Rick Husband. Its final crew flew it into Rick Husband Amarillo International on 21 September 2011 and left it, with its manuals and logs, at the museum.",
+  "issues": [
+   "DB year_built null; museum gives 1976"
+  ],
+  "confidence": "high"
+ },
+ "7198": {
+  "url": "https://www.texasairandspacemuseum.org/yak-11-mr-awesome.html",
+  "serial": null,
+  "variant_site": "Yakovlev Yak-11 (Let C-11) 'Mr. Awesome'",
+  "status": "on_display",
+  "f": "An unlimited-class racer built from a Yak-11, which arrived at the museum on 14 July 2014.",
+  "issues": [
+   "registration not given on museum page (page lists other Egyptian-batch Yak-11s, none identified as this one)"
+  ],
+  "confidence": "medium"
+ },
+ "7199": {
+  "url": "https://www.texasairandspacemuseum.org/bobby-speed.html",
+  "serial": "N1924F",
+  "variant_site": "Speed 'Bearcat' (Beer Cat) - homebuilt single-seat mini-Staggerwing biplane racer (FAA: Speed Johnson experimental amateur-built)",
+  "status": "on_display",
+  "f": "A one-seat, four-cylinder, fixed-gear biplane racer patterned on the Beech Staggerwing, designed and built in the 1960s by Vega crop-duster Bobby Speed, who raced it in the biplane class at Reno from 1969. Speed chose its registration to match his birth month and year; it was trucked to the museum in July 2011 with his helmet still on the panel.",
+  "issues": [
+   "mismatch vs DB: identity - DB says Grumman F8F Bearcat; museum aircraft is Bobby Speed's homebuilt biplane racer 'Bearcat/Beer Cat', not a Grumman",
+   "mismatch vs DB: serial - museum gives N1924F, DB has none",
+   "manufacturer/model/role/aliases need correction"
+  ],
+  "confidence": "high"
+ },
+ "7200": {
+  "url": "https://www.texasairandspacemuseum.org/1946-ercoupe.html",
+  "serial": null,
+  "variant_site": "1946 Ercoupe (model not stated)",
+  "status": "on_display",
+  "f": "Cecil Ingram, then 89, flew his 1946 Ercoupe into Rick Husband International on 3 September 2014 for his final flight and taxied it up to the museum; the story was carried nationally by the Associated Press.",
+  "issues": [
+   "registration and exact model (415-C/D) not stated by museum"
+  ],
+  "confidence": "medium"
+ },
+ "7201": {
+  "url": "https://www.texasairandspacemuseum.org/t-34b.html",
+  "serial": "N20783 (c/n BG-73)",
+  "variant_site": "Beechcraft T-34B Mentor",
+  "status": "elsewhere",
+  "f": "Retired from NAS Whidbey Island in 2006 and trucked to the museum in November 2012, this T-34B is a restoration project that comes with its complete logbooks. It is temporarily displayed at Perry Lefors Airport in Pampa, Texas.",
+  "issues": [
+   "mismatch vs DB: status - museum says temporarily on display at Perry Lefors Airport, Pampa TX (DB in_storage)",
+   "mismatch vs DB: serial - museum gives N20783 / BG-73, DB has none"
+  ],
+  "confidence": "high"
+ },
+ "7202": {
+  "url": "https://www.texasairandspacemuseum.org/t-33a-shooting-star.html",
+  "serial": null,
+  "variant_site": "Lockheed T-33A Shooting Star (offsite)",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "museum lists it as offsite with no location or serial; page is type-generic (photo captioned 'in transit to museum')"
+  ],
+  "confidence": "low"
+ },
+ "39170": {
+  "url": null,
+  "serial": "N697BJ",
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed by museum: absent from the Exhibits full-size aircraft list and no page found via site search; DB description already says it is parked away from the display - likely acquired 2016 but website never updated"
+  ],
+  "confidence": "medium"
+ }
+}

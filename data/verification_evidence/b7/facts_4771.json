@@ -1,0 +1,565 @@
+{
+ "31336": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": "MJ755",
+  "variant_site": "Supermarine Spitfire Mk.IXc",
+  "status": "on_display",
+  "f": "This Spitfire made its last flight in Greek service in September 1953 and was transferred to the museum from the Athens War Museum in spring 1995.",
+  "issues": [
+   "serial matches; current airworthy/Historic Flight status not stated by HAF pages"
+  ],
+  "confidence": "medium"
+ },
+ "31337": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Bristol Blenheim Mk.IVF",
+  "status": "under_restoration",
+  "f": "Downed in the sea near Rethymno, Crete in April 1941, the wreck was raised in July 1996 and brought to the museum.",
+  "issues": [
+   "serial L9044 not given by HAF; restoration status not stated"
+  ],
+  "confidence": "medium"
+ },
+ "31338": {
+  "url": "https://www.haf.gr/en/history/museum/junkers-recovery/",
+  "serial": null,
+  "variant_site": "Junkers Ju 52/3m",
+  "status": "under_restoration",
+  "f": "Shot down off Leros on 13 November 1943 during the battle for the island, it was lifted from the sea there, dismantled on Leros, and moved to the museum for restoration.",
+  "issues": [
+   "mismatch vs DB: HAF page gives recovery date 3 Oct 2006; DB description says 3 Oct 2003",
+   "no serial/Werknummer on HAF page"
+  ],
+  "confidence": "medium"
+ },
+ "31339": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified",
+   "HAF 'recovered aircraft' page (history/museum/junkers/) could not be fetched"
+  ],
+  "confidence": "low"
+ },
+ "31340": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Curtiss SB2C-5 Helldiver",
+  "status": "on_display",
+  "f": "A former US Navy Pacific-theatre bomber later flown by Greece, it came to the museum from the Athens War Museum in spring 1995 and has been under restoration since November 1997.",
+  "issues": [
+   "serial 83321 not given by HAF",
+   "HAF exhibits page says restoration began Nov 1997; current completion not confirmed vs DB on_display"
+  ],
+  "confidence": "medium"
+ },
+ "31341": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "de Havilland DH.82 Tiger Moth",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF text is type-generic; serial T6776 not confirmed"
+  ],
+  "confidence": "low"
+ },
+ "31342": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": "49-3424",
+  "variant_site": "North American T-6G Texan/Harvard",
+  "status": "on_display",
+  "f": "Also known by the short serial 424, this T-6G was restored by a specialist team between March and October 1993, the first aircraft in Greece restored that way for public display.",
+  "issues": [
+   "serial matches; airworthy status not stated by HAF pages"
+  ],
+  "confidence": "high"
+ },
+ "31343": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Canadair CL-13 Mk.2 (F-86E(M))",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF says 3 CL-13 Mk.2 held but gives no serials; cannot tie 19146 to a specific site item",
+   "one HAF Sabre came from the Netherlands - may be this or 19169"
+  ],
+  "confidence": "low"
+ },
+ "31344": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Canadair CL-13 Mk.2 (F-86E(M))",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF gives no serials; cannot tie 19169 to a specific site item",
+   "possible duplicate/overcount: DB holds 4 CL-13s (3 Mk.2 + 1 Mk.6) vs HAF 'three'"
+  ],
+  "confidence": "low"
+ },
+ "31345": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Canadair CL-13 Mk.2 (F-86E)",
+  "status": "on_display",
+  "f": "Readied for static display in 1994, this Sabre wears the blue, white and orange scheme of the RHAF 'Hellenic Flame' aerobatic team of 1957-1964.",
+  "issues": [
+   "mismatch vs DB: HAF names the scheme 'Hellenic Flame', DB says 'Aces' team colours",
+   "serial 19199 not given by HAF (match by scheme)"
+  ],
+  "confidence": "medium"
+ },
+ "31346": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Canadair CL-13 Mk.2 (F-86E(M))",
+  "status": "on_display",
+  "f": "This Sabre is painted to represent the F-86 flown by Korean War ace Capt. Joseph McConnell.",
+  "issues": [
+   "mismatch vs DB variant: HAF calls the McConnell-scheme Sabre a CL-13 Mk.2, DB says Mk.6 (match via DB aliases FU-910/12910 = McConnell's 51-12910)",
+   "serial 19168 not given by HAF"
+  ],
+  "confidence": "low"
+ },
+ "31347": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "North American F-86D",
+  "status": "on_display",
+  "f": "Prepared for static display in 1994, it is finished in natural silver.",
+  "issues": [
+   "serial 52-10067 not given by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31348": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Republic F-84F",
+  "status": "on_display",
+  "f": "Displayed in the main hangar as the successor to the F-84G in the Greek aerobatic team role.",
+  "issues": [
+   "serial 26361 / false 26959 not confirmed by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31349": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Republic F-84G",
+  "status": "on_display",
+  "f": "Shown in the main hangar in the colours of the first Greek aerobatic team.",
+  "issues": [
+   "serial 110822 / code 998 not given by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31350": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31351": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Convair TF-102A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF lists two TF-102As (one with rare Case XX wing) without serials; cannot say which is 54035"
+  ],
+  "confidence": "low"
+ },
+ "31352": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Convair TF-102A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF lists two TF-102As (one with rare Case XX wing) without serials; cannot say which is 62355"
+  ],
+  "confidence": "low"
+ },
+ "31353": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Lockheed T-33A",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "possible status mismatch: HAF says T-33As withdrawn in 1999 were sheltered at the museum (storage implied); DB on_display",
+   "serial not given"
+  ],
+  "confidence": "low"
+ },
+ "31354": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Lockheed T-33A",
+  "status": "in_storage",
+  "f": null,
+  "issues": [
+   "possible status mismatch: HAF says T-33As withdrawn in 1999 were sheltered at the museum (storage implied); DB on_display",
+   "serial not given"
+  ],
+  "confidence": "low"
+ },
+ "31355": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Lockheed F-104G 'Tiger'",
+  "status": "on_display",
+  "f": "One of two specially painted F-104Gs in the main hangar, this one carries the 'Tiger' scheme.",
+  "issues": [
+   "serial 32720 not given by HAF (match by name)"
+  ],
+  "confidence": "medium"
+ },
+ "31356": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Lockheed F-104G 'Olympos'",
+  "status": "on_display",
+  "f": "One of two specially painted F-104Gs in the main hangar, this one carries the 'Olympos' scheme.",
+  "issues": [
+   "serial 7151 not given by HAF (match by name)"
+  ],
+  "confidence": "medium"
+ },
+ "31357": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Lockheed F-104G",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF says 3 F-104Gs held; this would be the unnamed third; serial not given"
+  ],
+  "confidence": "low"
+ },
+ "31358": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified",
+   "HAF counts 3 F-104G + 1 TF-104G; DB has 3 F-104G + 1 RF-104G + 2 TF-104G - RF-104G not mentioned"
+  ],
+  "confidence": "low"
+ },
+ "31359": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Lockheed TF-104G",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF mentions one TF-104G only; cannot say if it is 5908 or 62-12274"
+  ],
+  "confidence": "low"
+ },
+ "31360": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified",
+   "HAF mentions only one TF-104G; second DB TF-104G (under restoration) not confirmed - possible overcount"
+  ],
+  "confidence": "low"
+ },
+ "31361": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Northrop F-5A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "one F-5A listed by HAF; serial 10541 not given"
+  ],
+  "confidence": "medium"
+ },
+ "31362": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Northrop RF-5A",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "one RF-5A listed by HAF; serial 697170 not given"
+  ],
+  "confidence": "medium"
+ },
+ "31363": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31364": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31365": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31366": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31367": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31368": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Douglas C-47B Dakota",
+  "status": "on_display",
+  "f": "Fitted with a VIP interior, it made its final flight on 1 March 1991, landing on the museum's own runway.",
+  "issues": [
+   "serial KJ960 not given by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31369": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31370": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31371": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Grumman HU-16B Albatross",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF lists two HU-16Bs (SAR/ASW) without serials"
+  ],
+  "confidence": "medium"
+ },
+ "31372": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Grumman HU-16B Albatross",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "HAF lists two HU-16Bs (SAR/ASW) without serials"
+  ],
+  "confidence": "medium"
+ },
+ "31373": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "Grumman G-159 Gulfstream I",
+  "status": "on_display",
+  "f": "Retired from VIP transport duty, it arrived at the museum in October 1995.",
+  "issues": [
+   "serial 120 not given by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31374": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31375": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31376": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31377": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31378": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31379": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31380": {
+  "url": "https://www.haf.gr/en/history/museum/exhibits/",
+  "serial": null,
+  "variant_site": "WSK Lim-2Rbis (MiG-15bis)",
+  "status": "on_display",
+  "f": "This Polish-built MiG-15 derivative was acquired through an exchange negotiated with the Royal Netherlands Air Force Museum.",
+  "issues": [
+   "mismatch vs DB description: HAF gives provenance as an exchange with the Netherlands, not a defection to Greece",
+   "serial 925 not given by HAF"
+  ],
+  "confidence": "medium"
+ },
+ "31381": {
+  "url": "https://www.haf.gr/en/history/museum/collection/",
+  "serial": null,
+  "variant_site": "Sikorsky H-19B",
+  "status": "on_display",
+  "f": "Readied for static display in 1994 and finished in silver.",
+  "issues": [
+   "possible mismatch vs DB: HAF (older text) says silver finish; DB says SAR markings",
+   "serial 51-3952 not given"
+  ],
+  "confidence": "medium"
+ },
+ "31382": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31383": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31384": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ },
+ "31385": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "not_on_site",
+  "f": null,
+  "issues": [
+   "not listed on the reachable HAF English exhibits/collection pages; Greek exhibit-location pages (inside/north/south of Leros hangar, outside exhibition areas) were unreachable, so presence is unverified"
+  ],
+  "confidence": "low"
+ }
+}

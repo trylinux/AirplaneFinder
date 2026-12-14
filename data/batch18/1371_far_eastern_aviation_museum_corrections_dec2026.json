@@ -1,0 +1,19 @@
+{
+  "museum_id": 1371,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 11882,
+      "expect": [
+        "MiG-23",
+        "35"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Restoration ongoing per the museum's 2023-2025 annual reports."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

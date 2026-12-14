@@ -1,0 +1,101 @@
+{
+  "museum_id": 2064,
+  "aircraft_patches": [
+    {
+      "id": 14410,
+      "expect": [
+        "Wasp",
+        "XS463"
+      ],
+      "set": {
+        "tail_number": "XT431",
+        "aliases": [
+          "Wasp HAS1",
+          "P.531",
+          "Scout",
+          "Wasp",
+          "XS463"
+        ]
+      },
+      "why": "Airframe is XT431 per the museum's own page; XS463 was its tail-boom donor."
+    },
+    {
+      "id": 14402,
+      "expect": [
+        "Provost",
+        "WW450"
+      ],
+      "set": {
+        "aliases": [
+          "Provost T1",
+          "P.56",
+          "Provost",
+          "7688M",
+          "G-BZRE"
+        ]
+      },
+      "why": "Maintenance serial 7688M and G-BZRE per the museum's own page."
+    },
+    {
+      "id": 14404,
+      "expect": [
+        "Hunter",
+        "XG160"
+      ],
+      "set": {
+        "aliases": [
+          "Hunter F6A",
+          "Hunter F6",
+          "8831M",
+          "Hunter",
+          "G-BWAF"
+        ]
+      },
+      "why": "G-BWAF per the museum's own page."
+    },
+    {
+      "id": 14401,
+      "expect": [
+        "Hunter",
+        "WT722"
+      ],
+      "set": {
+        "aliases": [
+          "Hunter T8C",
+          "Hunter T7",
+          "P.1067",
+          "Hunter",
+          "G-BWGN"
+        ]
+      },
+      "why": "G-BWGN per the museum's own page."
+    },
+    {
+      "id": 14425,
+      "expect": [
+        "AA-5",
+        "G-BFZR"
+      ],
+      "set": {
+        "model": "AA-5B",
+        "variant": null,
+        "model_name": "Tiger",
+        "aliases": [
+          "AA-5B",
+          "AA5B",
+          "Tiger",
+          "EI-BJS",
+          "AA5",
+          "AA-5A",
+          "Cheetah",
+          "Traveler",
+          "GO-CSE"
+        ]
+      },
+      "why": "AA-5B Tiger (displayed as 'GO-CSE') per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

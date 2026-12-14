@@ -1,0 +1,26 @@
+{
+  "museum_id": 1887,
+  "source_date": "2026-12",
+  "aircraft_patches": [
+    {
+      "id": 15151,
+      "expect": [
+        "Hoverfly",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "R-4",
+          "R4",
+          "VS-316",
+          "KK995",
+          "VS316"
+        ]
+      },
+      "why": "KL110 is the RAF Museum's Hoverfly (per this record's own description), not this airframe."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

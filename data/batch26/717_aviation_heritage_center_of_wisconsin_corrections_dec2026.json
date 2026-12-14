@@ -1,0 +1,19 @@
+{
+  "museum_id": 717,
+  "aircraft_patches": [
+    {
+      "id": 10321,
+      "expect": [
+        "DC-3",
+        "N33632"
+      ],
+      "set": {
+        "aircraft_name": "City of Clintonville"
+      },
+      "why": "The museum's DC-3 page calls it the 1941 DC-3 'City of Clintonville'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

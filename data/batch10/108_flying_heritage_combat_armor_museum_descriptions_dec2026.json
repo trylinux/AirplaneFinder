@@ -1,0 +1,26 @@
+{
+  "_note": "Descriptions for Flying Heritage & Combat Armor Museum (museum id 108), Dec 2026, from the museum's own pages. Replaces shorter text only. Apply after the corrections file.",
+  "museum_id": 108,
+  "source_slug": "museum-108",
+  "source_date": "2026-12",
+  "records": [
+    {
+      "id": 5654,
+      "expect": [
+        "Model 318",
+        "N318SL"
+      ],
+      "url": "https://flyingheritage.org/the-collection/hangar-map/",
+      "description": "Hangs from the roof of Hangar C, the original carrier aircraft from the Ansari X Prize-winning programme."
+    },
+    {
+      "id": 5655,
+      "expect": [
+        "Model 316",
+        null
+      ],
+      "url": "https://flyingheritage.org/the-collection/hangar-map/",
+      "description": "A replica hung in Hangar C alongside the original White Knight."
+    }
+  ]
+}

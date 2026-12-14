@@ -1,0 +1,66 @@
+{
+  "museum_id": 2977,
+  "aircraft_patches": [
+    {
+      "id": 22823,
+      "expect": [
+        "AD-4",
+        "SE-EBB"
+      ],
+      "set": {
+        "construction_number": "7962",
+        "aliases": [
+          "AD-4W",
+          "AD4W",
+          "Skyraider",
+          "A-1",
+          "A1",
+          "AD4",
+          "Sky Raider",
+          "127947",
+          "WT949"
+        ]
+      },
+      "why": "The museum: Skyraider SE-EBB, maker's c/n 7962, ex-Royal Navy WT949; 127947 is its US Navy BuNo, not the c/n."
+    },
+    {
+      "id": 22825,
+      "expect": [
+        "Sk 15",
+        "5049"
+      ],
+      "set": {
+        "construction_number": "1978",
+        "aliases": [
+          "Kl 35",
+          "Kl35",
+          "Sk15",
+          "SE-BHF",
+          "Kl 35 D"
+        ]
+      },
+      "why": "The museum: Klemm Kl 35 D (Sk 15A 5049) SE-BHF, c/n 1978."
+    },
+    {
+      "id": 22824,
+      "expect": [
+        "Tp 2",
+        "6"
+      ],
+      "set": {
+        "aliases": [
+          "W 34",
+          "W34",
+          "Trp 2",
+          "Tp2",
+          "F4-71",
+          "SE-BYA"
+        ]
+      },
+      "why": "The museum gives the Tp 2's F 4 code as F4-71 (civil SE-BYA)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

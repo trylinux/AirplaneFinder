@@ -1,0 +1,20 @@
+{
+ "16329": {
+  "url": "https://www.birminghammuseums.org.uk/thinktank/highlights/spitfire-gallery",
+  "serial": null,
+  "variant_site": "Hawker Hurricane Mk IV",
+  "status": "on_display",
+  "f": "This Mark IV Hurricane sits in Thinktank's level-1 Spitfire Gallery, positioned behind the museum's Spitfire.",
+  "issues": ["first-party (birminghammuseums.org.uk, Birmingham Museums Trust) gallery page gives the mark (Mk IV, in image alt text) but no serial; DB serial KX829 / painted P3395 JX-B not confirmed by museum", "unverified: serial", "site has no complete aircraft list (gallery highlights only); direct curl blocked by challenge page (403), read via WebFetch"],
+  "confidence": "medium"
+ },
+ "16328": {
+  "url": "https://www.birminghammuseums.org.uk/thinktank/highlights/spitfire-gallery",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire (mark not stated)",
+  "status": "on_display",
+  "f": "Thinktank's Spitfire is one of the more than 10,000 built at Birmingham's Castle Bromwich factory, and it now hangs in the museum's Spitfire Gallery on level 1.",
+  "issues": ["first-party (birminghammuseums.org.uk, Birmingham Museums Trust) gallery page gives no mark or serial; DB variant Mk IX and serial ML427 not confirmed by museum", "unverified: serial, variant", "site has no complete aircraft list (gallery highlights only); Thinktank home page was a stored copy but the gallery page used for this record was not flagged as one; direct curl blocked (403), read via WebFetch"],
+  "confidence": "medium"
+ }
+}

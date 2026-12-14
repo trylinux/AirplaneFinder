@@ -1,0 +1,63 @@
+{
+  "museum_id": 2929,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 21692,
+      "expect": [
+        "Lo 150",
+        "VH-GUC"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://victoriancollections.net.au/items/50ea91f32162ef1170e0a288)."
+    },
+    {
+      "aircraft_id": 21670,
+      "expect": [
+        "ES.52",
+        "VH-GFF"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://victoriancollections.net.au/items/4febab472162ef02a4a0de81)."
+    },
+    {
+      "aircraft_id": 21658,
+      "expect": [
+        "Ka-4",
+        "VH-IKK"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page ()."
+    },
+    {
+      "aircraft_id": 21655,
+      "expect": [
+        "Coogee",
+        "VH-GFP"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://victoriancollections.net.au/items/500221882162ef0a38511cdd)."
+    },
+    {
+      "aircraft_id": 21640,
+      "expect": [
+        "Kestrel",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://victoriancollections.net.au/items/4fd2b5df2162ef0ee4f1c179)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

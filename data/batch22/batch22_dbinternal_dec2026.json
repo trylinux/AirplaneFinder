@@ -1,0 +1,39 @@
+{
+  "museum_id": null,
+  "source_date": "2026-12",
+  "note": "DB-internal fixes taken from records' own descriptions.",
+  "deletes": [],
+  "aircraft_patches": [
+    {
+      "id": 28763,
+      "museum_id": 4450,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "set": {
+        "completeness": "section"
+      },
+      "why": "Own description: forward half of the airframe only."
+    },
+    {
+      "id": 6995,
+      "museum_id": 181,
+      "expect": [
+        "UH-1",
+        "67-17859"
+      ],
+      "set": {
+        "aliases": [
+          "UH1",
+          "UH1H",
+          "Huey",
+          "Iroquois"
+        ]
+      },
+      "why": "Aliases Cobra/HueyCobra/SeaCobra/SuperCobra/KingCobra/Twin Huey belong to the AH-1 and UH-1N, not this UH-1H."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": []
+}

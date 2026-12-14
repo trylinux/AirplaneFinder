@@ -1,0 +1,55 @@
+{
+  "museum_id": 3876,
+  "aircraft_patches": [
+    {
+      "id": 27447,
+      "expect": [
+        "MiG-15",
+        "50+94"
+      ],
+      "set": {
+        "tail_number": null,
+        "aliases": [
+          "MiG15",
+          "Fagot",
+          "JJ-2",
+          "Lim-1",
+          "Lim-2",
+          "Midget",
+          "S-102"
+        ]
+      },
+      "why": "The museum gives 50+94 to its Transall C-160, not the MiG (an ex-Polish MiG-15/Lim-2)."
+    },
+    {
+      "id": 27438,
+      "expect": [
+        "OH-13",
+        "3B-HA"
+      ],
+      "set": {
+        "manufacturer": "Agusta-Bell"
+      },
+      "why": "Agusta-built per the museum's list."
+    },
+    {
+      "id": 27439,
+      "expect": [
+        "150",
+        "OE-ATP"
+      ],
+      "set": {
+        "aliases": [
+          "C150",
+          "Commuter",
+          "F150",
+          "Reims F150"
+        ]
+      },
+      "why": "Reims Cessna F150 per the museum."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,356 @@
+{
+ "38": {
+  "url": "https://www.esam.org/esam-air-park/lockheed-c-130-2",
+  "serial": "74-2065 (nose '2065', per museum photo)",
+  "variant_site": "Lockheed C-130 (photo shows C-130H in Montana ANG 120 AW/186 AS markings)",
+  "status": "on_display",
+  "f": "A Hercules on the air park shown in former Montana Air National Guard markings (120th Airlift Wing, 186th Airlift Squadron) with nose number 2065. The museum's own image file for it is captioned 'Credible Sport', tying it to the 1980 rocket-assisted short-takeoff project.",
+  "issues": [
+   "mismatch vs DB: serial - museum photo shows nose number 2065 (i.e. 74-2065), DB has 74-1686; 74-1686 is the YMC-130H Credible Sport II preserved at the Museum of Aviation, Robins AFB (secondary knowledge, not from ESAM site)",
+   "mismatch vs DB: variant - museum titles it simply 'Lockheed C-130'; DB YMC-130H with 'Credible Sport II' alias; 74-2065 is understood to be the third Credible Sport airframe, later returned to transport service (secondary knowledge, unconfirmed)",
+   "museum page body is a pasted generic Wikipedia text; serial read from page photo"
+  ],
+  "confidence": "medium"
+ },
+ "24355": {
+  "url": "https://www.esam.org/esam-air-park/f-102a",
+  "serial": "56-1219",
+  "variant_site": "Convair F-102A",
+  "status": "on_display",
+  "f": "Delivered in 1956, this Delta Dagger flew with Aerospace Defense Command and Alaskan Air Command until 1971, including a 1957-60 stint with the 27th Fighter Interceptor Squadron at Griffiss AFB, New York. It is on loan from the National Museum of the USAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24356": {
+  "url": "https://www.esam.org/esam-air-park/mcdonnell-f101b-voodoo-i72jy",
+  "serial": "59-0413",
+  "variant_site": "McDonnell F-101B Voodoo",
+  "status": "on_display",
+  "f": "Delivered in 1959, this Voodoo finished its career with the New York Air National Guard's 107th Fighter Interceptor Group at Niagara Falls. It is on loan from the National Museum of the USAF.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it an F-101B; DB variant F (F-101F was the dual-control conversion; museum does not say this airframe was converted)"
+  ],
+  "confidence": "high"
+ },
+ "24357": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24358": {
+  "url": "https://www.esam.org/esam-air-park/f-84f",
+  "serial": null,
+  "variant_site": "Republic F-84F Thunderstreak",
+  "status": "on_display",
+  "f": "This Thunderstreak served with the USAF and was retired from the Ohio Air National Guard; it is on loan from the National Museum of the USAF.",
+  "issues": [
+   "museum page gives no serial; DB serial 51-1620 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24359": {
+  "url": "https://www.esam.org/esam-air-park/republic-f-105g-thunderchief",
+  "serial": "62-4444",
+  "variant_site": "Republic F-105G Thunderchief",
+  "status": "on_display",
+  "f": "A two-seat Wild Weasel delivered in 1964, it flew in Vietnam with the 355th TFW from Kadena and Takhli; Lt. Col. Ralph Waddell earned a Distinguished Flying Cross in it on a defense-suppression sortie on 16 April 1969. It was among the last in service, retiring from the Georgia ANG in 1983.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24360": {
+  "url": "https://www.esam.org/esam-air-park/fairchild-a-10-thunderbolt-ii",
+  "serial": "75-0263",
+  "variant_site": "Fairchild A-10 Thunderbolt II",
+  "status": "on_display",
+  "f": "Entering service in 1976, this Warthog served with the 20th Tactical Fighter Wing at Shaw AFB, South Carolina. It is on loan from the National Museum of the USAF.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "24361": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-5 Tiger (aggressor)",
+  "status": "on_display",
+  "f": "Described by the museum as an F-5 Tiger aggressor of the type used in the film Top Gun.",
+  "issues": [
+   "no dedicated museum page; mentioned only in field-trip/group-tour text",
+   "serial 162307 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "24362": {
+  "url": null,
+  "serial": null,
+  "variant_site": "F-14 Tomcat",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "no dedicated museum page; mentioned in field-trip/group-tour text and a 'Legends of the Skies' video title",
+   "serial 160411 not confirmed by museum"
+  ],
+  "confidence": "medium"
+ },
+ "24363": {
+  "url": "https://www.esam.org/esam-air-park/grumman-a-6e-intruder",
+  "serial": null,
+  "variant_site": "Grumman A-6E Intruder",
+  "status": "on_display",
+  "f": "Built in 1967 and later brought to A-6E standard, this Intruder flew with the Navy until 1992, including Vietnam service, and deployed aboard America, Nimitz, Saratoga and Forrestal. It wears VA-176 markings from Forrestal and is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 152935 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24364": {
+  "url": "https://www.esam.org/esam-air-park/grumman-s-2-tracker",
+  "serial": null,
+  "variant_site": "Grumman S-2 Tracker (converted to TS-2 trainer)",
+  "status": "on_display",
+  "f": "Delivered to the Navy in 1955 and later converted into a TS-2 trainer, this Tracker came to ESAM from the Intrepid Sea, Air & Space Museum. It is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 133264 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24365": {
+  "url": "https://www.esam.org/esam-air-park/north-american-ra-5c-vigilante",
+  "serial": null,
+  "variant_site": "North American RA-5C Vigilante",
+  "status": "on_display",
+  "f": "This Vigilante flew with RVAH-5 from USS Ranger on Yankee Station in December 1972. It came to ESAM from the Intrepid museum and is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 156621 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24366": {
+  "url": "https://www.esam.org/esam-air-park/north-american-t-2-buckeye",
+  "serial": null,
+  "variant_site": "North American T-2C Buckeye",
+  "status": "on_display",
+  "f": "A long-serving Navy trainer, this T-2C last flew with Training Squadron 86 at NAS Pensacola. It is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 156730 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24367": {
+  "url": "https://www.esam.org/esam-air-park/vought-a-7e-corsair",
+  "serial": null,
+  "variant_site": "Vought A-7E Corsair II",
+  "status": "on_display",
+  "f": "One of the last Corsairs in Navy service, it flew with VA-46 aboard USS John F. Kennedy during the 1991 Gulf War. It is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 160613 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24368": {
+  "url": "https://www.esam.org/esam-air-park/douglas-a-4-skyhawk",
+  "serial": null,
+  "variant_site": "Douglas A-4F Skyhawk",
+  "status": "on_display",
+  "f": "This A-4F served aboard USS Hancock from 1968 to 1972 during the Vietnam War, then finished as an adversary aircraft with Composite Squadron 12 at NAS Oceana. It is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum page gives no BuNo; DB 155009 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24369": {
+  "url": "https://www.esam.org/esam-air-park/douglas-f3-d-skyknight",
+  "serial": null,
+  "variant_site": "Douglas F3D Skyknight",
+  "status": "on_display",
+  "f": "This Skyknight flew from the General Electric Flight Test Center at Schenectady airport, the museum's present site, as a testbed for the radar developed for the F-14 Tomcat. It came via the Intrepid museum and is on loan from the National Museum of Naval Aviation.",
+  "issues": [
+   "museum gives no sub-variant or BuNo; DB F3D-2T / 127074 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24370": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24371": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24372": {
+  "url": "https://www.esam.org/esam-air-park/mikoyan-gurevich-mig-15",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-15",
+  "status": "on_display",
+  "f": "This MiG-15 came to ESAM from the Intrepid Sea, Air & Space Museum in New York City.",
+  "issues": [
+   "museum gives no serial; DB 624 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24373": {
+  "url": "https://www.esam.org/esam-air-park/mikoyan-gurevich-mig-17-fresco",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-17 Fresco",
+  "status": "on_display",
+  "f": "This MiG-17 previously served with the Polish Air Force.",
+  "issues": [
+   "museum gives no variant or serial; DB MiG-17F / 605 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24374": {
+  "url": "https://www.esam.org/esam-air-park/mikoyan-gurevich-mig-21-fishbed",
+  "serial": null,
+  "variant_site": "Mikoyan-Gurevich MiG-21 'Fishbed-E'",
+  "status": "on_display",
+  "f": "A former Polish Air Force MiG-21 which the museum identifies as a Fishbed-E, noting the dorsal avionics spine that gave it limited all-weather capability.",
+  "issues": [
+   "mismatch vs DB: variant - museum says Fishbed-E; DB has MiG-21MF (NATO Fishbed-J); needs physical check",
+   "museum gives no serial; DB 2406 not confirmed"
+  ],
+  "confidence": "medium"
+ },
+ "24375": {
+  "url": null,
+  "serial": null,
+  "variant_site": "UH-1 Huey",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "museum text mentions 'a UH-1 Huey helicopter' (singular) without serial; cannot tell which of DB 24375/24376 it is",
+   "possible duplicate: DB holds two UH-1 records (24375, 24376) while museum mentions one"
+  ],
+  "confidence": "low"
+ },
+ "24376": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "possible duplicate: second UH-1 record with no serial (bare '15623' from a secondary source); museum mentions only one Huey"
+  ],
+  "confidence": "low"
+ },
+ "24377": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24378": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24379": {
+  "url": "https://www.esam.org/field-trips",
+  "serial": null,
+  "variant_site": "Lockheed Electra (replica of Amelia Earhart's)",
+  "status": "on_display",
+  "f": "Shown as part of the women aviators exhibit as a replica of Amelia Earhart's Lockheed Electra.",
+  "issues": [
+   "replica not noted: museum describes it as a replica; DB describes it as a fuselage section of a Lockheed 10E",
+   "museum's Electra 10E is the Earhart type; DB variant E consistent"
+  ],
+  "confidence": "medium"
+ },
+ "24380": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24381": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24382": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24383": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "24384": {
+  "url": "https://www.esam.org/field-trips",
+  "serial": null,
+  "variant_site": "Nieuport 17 (replica)",
+  "status": "on_display",
+  "f": "A replica World War I Nieuport 17 displayed with an aerodrome exhibit in the galleries.",
+  "issues": [
+   "mismatch vs DB: variant - museum specifies Nieuport 17; DB has generic 'Scout' with no variant (replica status already noted in DB description)"
+  ],
+  "confidence": "medium"
+ },
+ "24385": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

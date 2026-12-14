@@ -1,0 +1,45 @@
+{
+ "8316": {
+  "url": "https://www.cafmo.org/b-25",
+  "serial": "N345TH (USAAF 44-31385, ex-N3481G)",
+  "variant_site": "North American B-25J Mitchell",
+  "status": "on_display",
+  "f": "Built for the USAAF as 44-31385 in January 1945, this B-25J served as a trainer until it went into storage at Davis-Monthan in 1958, then passed to civil owners as N3481G. A 1969 windstorm left it grounded until 1975. The Missouri Wing took it on in 1982, registering it N345TH in honor of the 345th Bomb Group 'Air Apaches', and keeps it flying.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8317": {
+  "url": "https://www.cafmo.org/tbm-3",
+  "serial": "N5264V (BuNo 53353)",
+  "variant_site": "TBM-3E Avenger (Eastern Aircraft / General Motors, Trenton)",
+  "status": "on_display",
+  "f": "Completed at General Motors' Eastern Aircraft plant in Trenton in May 1945 as Navy BuNo 53353, this TBM-3E rotated through West Coast, Hawaiian and East Coast stations and later trained Korean War-era crews with anti-submarine squadron VS-27. Retired in 1961, it went to the Georgia Forestry Commission, then a Florida private owner from 1977, and joined the Missouri Wing in 2000; it remains airworthy.",
+  "issues": [
+   "DB missing serial: registration N5264V per commemorativeairforce.org/aircraft/11 (CAF HQ, first-party); BuNo 53353 per cafmo.org - add tail_number/aliases"
+  ],
+  "confidence": "high"
+ },
+ "8318": {
+  "url": "https://www.cafmo.org/l3s",
+  "serial": "N36681",
+  "variant_site": "Aeronca L-3E (built as civil Model 65TAC Defender)",
+  "status": "on_display",
+  "f": "Built in October 1941 as a civilian Aeronca 65TAC Defender, this L-3E is thought to have spent the war years as a primary trainer at Meacham Field in Fort Worth, Texas.",
+  "issues": [
+   "mismatch vs DB: variant - museum and CAF HQ give L-3E, DB has L-3S (page URL slug is 'l3s' but text says L-3E)",
+   "DB missing serial: registration N36681 per commemorativeairforce.org/aircraft/125 (CAF HQ, first-party)"
+  ],
+  "confidence": "high"
+ },
+ "8319": {
+  "url": "https://www.cafmo.org/pt-17-stearman",
+  "serial": "N1631M",
+  "variant_site": "Boeing-Stearman PT-17 Kaydet (Model 75)",
+  "status": "on_display",
+  "f": "Donated to the Missouri Wing in 2022 by the Holton family, who bought the Florida-based biplane in memory of James O. Holton Jr., a WWII and Korea veteran who trained before flying F4U Corsairs in combat.",
+  "issues": [
+   "DB missing serial: registration N1631M per commemorativeairforce.org/aircraft/201 (CAF HQ, first-party)"
+  ],
+  "confidence": "high"
+ }
+}

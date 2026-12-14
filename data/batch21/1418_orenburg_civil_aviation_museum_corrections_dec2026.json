@@ -1,0 +1,16 @@
+{
+  "museum_id": 1418,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "http://www.orenairport.ru/aeroport/vystavka-vozdushnykh-sudov/"
+    },
+    "set": {
+      "website": "https://ar-ren.ru/"
+    },
+    "why": "orenairport.ru now serves an unrelated online-casino site; ar-ren.ru is Orenburg Airport's official site, which runs the exhibition."
+  }
+}

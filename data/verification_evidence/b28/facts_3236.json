@@ -1,0 +1,37 @@
+{
+ "24688": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (sampsonmuseum.org: curl CONNECT 502; WebFetch permission request unanswered)"
+  ],
+  "confidence": "low"
+ },
+ "24687": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (sampsonmuseum.org: curl CONNECT 502; WebFetch permission request unanswered)",
+   "possible duplicate: 24690 (T-33A at Sampson State Park, blank serial, cites identity 18604 = tail-stencil form of 51-8604)"
+  ],
+  "confidence": "low"
+ },
+ "24690": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable (sampsonmuseum.org: curl CONNECT 502; WebFetch permission request unanswered)",
+   "possible duplicate: 24687 (T-33A 51-8604; its own description says 18604 is the tail stencil of 51-8604)"
+  ],
+  "confidence": "low"
+ }
+}

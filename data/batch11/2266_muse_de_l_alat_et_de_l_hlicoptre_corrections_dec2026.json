@@ -1,0 +1,52 @@
+{
+  "museum_id": 2266,
+  "aircraft_patches": [
+    {
+      "id": 18686,
+      "expect": [
+        "47",
+        null
+      ],
+      "set": {
+        "variant": "G-2"
+      },
+      "why": "Bell 47G-2 per the museum's own page."
+    },
+    {
+      "id": 18687,
+      "expect": [
+        "UH-12",
+        null
+      ],
+      "set": {
+        "tail_number": "133",
+        "variant": "A"
+      },
+      "why": "UH-12A n°133 per the museum's own page."
+    },
+    {
+      "id": 18705,
+      "expect": [
+        "AS350",
+        null
+      ],
+      "set": {
+        "model": "AS355",
+        "variant": "F1",
+        "tail_number": "5003",
+        "aliases": [
+          "Ecureuil",
+          "Écureuil",
+          "Squirrel",
+          "AS355",
+          "AS 355 F1",
+          "Twin Squirrel"
+        ]
+      },
+      "why": "AS 355 F1 n°5003 (twin), not an AS350, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

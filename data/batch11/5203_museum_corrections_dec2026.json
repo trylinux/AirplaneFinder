@@ -1,0 +1,264 @@
+{
+  "museum_id": 5203,
+  "aircraft_patches": [
+    {
+      "id": 31986,
+      "expect": [
+        "An-2",
+        null
+      ],
+      "set": {
+        "tail_number": "CCCP-48527",
+        "construction_number": "1G16054"
+      },
+      "why": "Marking CCCP-48527, c/n 1G16054 per the museum's own page."
+    },
+    {
+      "id": 31987,
+      "expect": [
+        "Il-14",
+        null
+      ],
+      "set": {
+        "tail_number": "CCCP-41865"
+      },
+      "why": "Marking CCCP-41865 per the museum's own page."
+    },
+    {
+      "id": 31989,
+      "expect": [
+        "MiG-15",
+        null
+      ],
+      "set": {
+        "tail_number": "96",
+        "construction_number": "1615308"
+      },
+      "why": "Marking 96, c/n 1615308 per the museum's own page."
+    },
+    {
+      "id": 31990,
+      "expect": [
+        "MiG-17",
+        null
+      ],
+      "set": {
+        "tail_number": "28",
+        "construction_number": "54312705"
+      },
+      "why": "Marking 28, c/n 54312705 per the museum's own page."
+    },
+    {
+      "id": 31992,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "53",
+        "construction_number": "50034110"
+      },
+      "why": "Marking 53, c/n 50034110 per the museum's own page."
+    },
+    {
+      "id": 31993,
+      "expect": [
+        "MiG-23",
+        null
+      ],
+      "set": {
+        "tail_number": "95",
+        "construction_number": "0904015"
+      },
+      "why": "Marking 95, c/n 0904015 per the museum's own page."
+    },
+    {
+      "id": 31994,
+      "expect": [
+        "MiG-25",
+        null
+      ],
+      "set": {
+        "tail_number": "78",
+        "construction_number": "66005425"
+      },
+      "why": "Marking 78, c/n 66005425 per the museum's own page."
+    },
+    {
+      "id": 31995,
+      "expect": [
+        "MiG-27",
+        null
+      ],
+      "set": {
+        "construction_number": "76802650075"
+      },
+      "why": "c/n 76802650075 per the museum's own page."
+    },
+    {
+      "id": 31996,
+      "expect": [
+        "Su-7",
+        null
+      ],
+      "set": {
+        "tail_number": "71",
+        "construction_number": "8020"
+      },
+      "why": "Marking 71, c/n 8020 per the museum's own page."
+    },
+    {
+      "id": 31997,
+      "expect": [
+        "Su-17",
+        null
+      ],
+      "set": {
+        "tail_number": "35",
+        "construction_number": "70304"
+      },
+      "why": "Marking 35, c/n 70304 per the museum's own page."
+    },
+    {
+      "id": 31998,
+      "expect": [
+        "Su-25",
+        null
+      ],
+      "set": {
+        "tail_number": "51",
+        "construction_number": "25508108041"
+      },
+      "why": "Marking 51, c/n 25508108041 per the museum's own page."
+    },
+    {
+      "id": 31999,
+      "expect": [
+        "Su-27",
+        null
+      ],
+      "set": {
+        "tail_number": "19",
+        "construction_number": "36911019616"
+      },
+      "why": "Marking 19, c/n 36911019616 per the museum's own page."
+    },
+    {
+      "id": 32001,
+      "expect": [
+        "Yak-25",
+        null
+      ],
+      "set": {
+        "tail_number": "10",
+        "construction_number": "2026"
+      },
+      "why": "Marking 10, c/n 2026 per the museum's own page."
+    },
+    {
+      "id": 32002,
+      "expect": [
+        "Yak-28",
+        null
+      ],
+      "set": {
+        "tail_number": "14",
+        "construction_number": "9970404"
+      },
+      "why": "Marking 14, c/n 9970404 per the museum's own page."
+    },
+    {
+      "id": 32003,
+      "expect": [
+        "L-29",
+        null
+      ],
+      "set": {
+        "construction_number": "591414"
+      },
+      "why": "c/n 591414 per the museum's own page."
+    },
+    {
+      "id": 32004,
+      "expect": [
+        "OW-1",
+        null
+      ],
+      "set": {
+        "tail_number": "EW-555AO"
+      },
+      "why": "Marking EW-555AO per the museum's own page."
+    },
+    {
+      "id": 32006,
+      "expect": [
+        "Mi-2",
+        null
+      ],
+      "set": {
+        "construction_number": "547424111",
+        "variant": "U"
+      },
+      "why": "c/n 547424111 per the museum's own page. Mi-2U per the museum's own page."
+    },
+    {
+      "id": 32007,
+      "expect": [
+        "Mi-8",
+        null
+      ],
+      "set": {
+        "tail_number": "36",
+        "construction_number": "3701"
+      },
+      "why": "Marking 36, c/n 3701 per the museum's own page."
+    },
+    {
+      "id": 32008,
+      "expect": [
+        "Mi-24",
+        null
+      ],
+      "set": {
+        "tail_number": "16"
+      },
+      "why": "Marking 16 per the museum's own page."
+    },
+    {
+      "id": 32009,
+      "expect": [
+        "SZD-41",
+        null
+      ],
+      "set": {
+        "tail_number": "EW-107AS"
+      },
+      "why": "Marking EW-107AS per the museum's own page."
+    },
+    {
+      "id": 31991,
+      "expect": [
+        "MiG-19",
+        null
+      ],
+      "set": {
+        "variant": "P",
+        "construction_number": "62211129",
+        "aliases": [
+          "MiG-19",
+          "MiG19",
+          "F-6",
+          "Farmer",
+          "J-6",
+          "Shenyang J-6",
+          "MiG-19P",
+          "MiG19P"
+        ]
+      },
+      "why": "The museum now shows a MiG-19P (c/n 62211129, red 11); it says this replaced its earlier MiG-19S in May 2014."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,41 @@
+{
+  "museum_id": 46,
+  "aircraft_patches": [],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 8243,
+      "expect": [
+        "Vulcan",
+        "XM573"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.sacmuseum.org/visit/exhibit/avro-vulcan/)."
+    },
+    {
+      "aircraft_id": 8253,
+      "expect": [
+        "T-29",
+        "50-0190"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.sacmuseum.org/visit/exhibit/t-29a-flying-classroom/)."
+    },
+    {
+      "aircraft_id": 8260,
+      "expect": [
+        "HU-16",
+        "51-0006"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.sacmuseum.org/visit/exhibit/hu-16b-albatross/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

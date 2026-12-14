@@ -1,0 +1,29 @@
+{
+ "18918": {
+  "url": "https://www.isae-supaero.fr/mirage/",
+  "serial": "02",
+  "variant_site": "Dassault Mirage IIIA",
+  "status": "on_display",
+  "f": "Pre-production Mirage IIIA number 02, finished in bare metal with a red cockpit flash and French roundels, mounted on a concrete pad beside a walkway on the Toulouse campus. The school also uses it as a landmark meeting point for campus events.",
+  "issues": [
+   "first-party: isae-supaero.fr (school operating the display); identity read from the 'Mirage III A 02' nose marking in the school's 2025 aerial photo, not from a text page",
+   "site has no aircraft list; presence also supported by 2024 news post naming 'le Mirage' as a campus meeting point (https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/lisae-supaero-participe-au-festival-futurs-proches)"
+  ],
+  "confidence": "medium"
+ },
+ "18919": {
+  "url": "https://iris.isae-supaero.fr/le-mirage-iii-a10-de-l-ensica",
+  "serial": "10",
+  "variant_site": "Dassault Mirage IIIA",
+  "status": "on_display",
+  "f": "The tenth and final Mirage IIIA pre-production airframe, rolled out in December 1959 and used for development testing before going to ENSICA as an instructional airframe; students repainted it in 2005. It was slated to move from the Jolimont site to the Rangueil campus, be restored to its original scheme and placed at the entrance of the mechanics building (building 38).",
+  "issues": [
+   "stored copy",
+   "first-party: iris.isae-supaero.fr (ISAE-SUPAERO internal news site, now behind CAS login; read only via WebFetch stored copy)",
+   "unverified: not listed (site has no complete list)",
+   "page describes the move to Rangueil as planned, with no date; completion and current on-display status not confirmed by a live page",
+   "distinct airframe from 18918 (ex-ENSICA A10 vs ex-Supaero A02), not a duplicate"
+  ],
+  "confidence": "low"
+ }
+}

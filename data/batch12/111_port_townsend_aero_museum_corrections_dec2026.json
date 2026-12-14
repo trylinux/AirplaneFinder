@@ -1,0 +1,40 @@
+{
+  "museum_id": 111,
+  "aircraft_patches": [
+    {
+      "id": 5713,
+      "expect": [
+        "CW-1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "CW1",
+          "Junior",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this airframe as a replica."
+    },
+    {
+      "id": 5716,
+      "expect": [
+        "DHC-1",
+        "N1366"
+      ],
+      "set": {
+        "aliases": [
+          "DHC1",
+          "Chipmunk",
+          "NX1366",
+          "FAP 1366",
+          "OGMA"
+        ]
+      },
+      "why": "Ex-Portuguese AF 1366, OGMA-built 1959, NX1366, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

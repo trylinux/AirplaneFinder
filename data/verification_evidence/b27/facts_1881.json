@@ -1,0 +1,40 @@
+{
+ "15319": {
+  "url": "https://www.maps.org.im/news/british-aerospace-atp-g-maud",
+  "serial": "c/n 2020 (displayed as G-MAUD)",
+  "variant_site": "British Aerospace ATP",
+  "status": "on_display",
+  "f": "Built in 1989 as c/n 2020, this ATP flew about a decade in the US before conversion to a freighter, then was saved from scrapping and restored to passenger layout. It carries a replica Manx Airlines livery and the registration G-MAUD, which belonged to a different Manx Airlines ATP named for early employee Maud Pownall; visitors can board it on summer weekends.",
+  "issues": [
+   "mismatch vs DB: serial - G-MAUD is a painted-on identity never worn by this airframe; real identity is c/n 2020 (construction_number null in DB)",
+   "mismatch vs DB: completeness - museum describes a whole aircraft refurbished inside and out and open to board, not just a forward fuselage/cockpit section; DB description likely wrong",
+   "marks not noted: DB does not note the fictitious registration"
+  ],
+  "confidence": "high"
+ },
+ "15318": {
+  "url": "https://www.maps.org.im/archives/museum/bolingbroke",
+  "serial": null,
+  "variant_site": "Bolingbroke (no variant given)",
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "museum's archive section has a page titled 'Bolingbroke' but it has no body text; no serial, variant, completeness or current display status published"
+  ],
+  "confidence": "low"
+ },
+ "15320": {
+  "url": "https://www.maps.org.im/news/embraer-bandeirante",
+  "serial": "G-BGYT (c/n 110-234)",
+  "variant_site": "Embraer EMB-110P1 Bandeirante",
+  "status": "on_display",
+  "f": "Built in Brazil in 1979 as c/n 110-234, G-BGYT came to the museum in 2006 as a stripped hulk after an engine failure on take-off ended its flying career. Volunteers refurbished it in 2008-09 in an early Manx Airlines scheme it never actually wore, fitting a home-built nose leg and propellers turning on modified car hubs in place of the missing engines.",
+  "issues": [
+   "construction_number missing in DB: museum gives c/n 110-234",
+   "DB description should note engines are absent and the Manx Airlines livery is non-authentic for this airframe",
+   "status based on 2009 page; no recent confirmation"
+  ],
+  "confidence": "medium"
+ }
+}

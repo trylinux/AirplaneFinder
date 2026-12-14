@@ -1,0 +1,159 @@
+{
+ "16398": {
+  "url": "https://cms.nationalmuseumsni.org/sites/default/files/2025-01/National%20Museums%20NI%20Collections%20Development%20Policy_updated%202025.pdf",
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": "Shorts SC.1 (VTOL research aircraft)",
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Secondary (museum's own NMNI Collections Development Policy 2025 PDF) confirms the type is in the collection but gives no serial or display location; serial XG905 not stated by museum; display location not stated"
+  ]
+ },
+ "16399": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ]
+ },
+ "16400": {
+  "url": "https://www.ulstertransportmuseum.org/whats-on/european-heritage-open-day-transport-and-industry-store-tour",
+  "serial": null,
+  "variant_site": "Shorts Sealand",
+  "status": "in_storage",
+  "f": "A rare Belfast-built Shorts Sealand amphibian held in National Museums NI's Transport store at Heron Road in Belfast Harbour Estate, away from the Cultra museum site; it is shown to the public only on occasional behind-the-scenes store tours.",
+  "issues": [
+   "mismatch vs DB: status (DB on_display; museum places the Sealand in the off-site Transport store at 22 Heron Road, BT3 9LT, seen only on store tours)",
+   "serial G-AKLW not stated by museum",
+   "CDP 2025 also lists the Sealand in the collection"
+  ],
+  "confidence": "medium"
+ },
+ "16401": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ]
+ },
+ "16402": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ]
+ },
+ "16403": {
+  "url": "https://www.ulstertransportmuseum.org/stories/harry-ferguson-aviation",
+  "serial": null,
+  "variant_site": "Ferguson monoplane Mark 2 (replica)",
+  "status": "on_display",
+  "f": "Replica of Harry Ferguson's rebuilt Mark 2 monoplane of 1911, shown in the Museum of Innovation. It incorporates the original engine and seat, the only parts recovered after the Mark 2's final crash in March 1913.",
+  "issues": [
+   "replica not noted: DB is_replica=false although the museum (and DB description) say it is a replica; set is_replica=true",
+   "mismatch vs DB: variant - museum identifies it specifically as a replica of the Mark 2 (1911) incorporating original engine and seat; DB description says generic 1909-1911 monoplane",
+   "IAHC.6 identifier not stated by museum",
+   "CDP 2025 refers to 'replicas' (plural) of Ferguson monoplanes - a second replica may exist (unconfirmed)"
+  ],
+  "confidence": "high"
+ },
+ "16404": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)"
+  ]
+ },
+ "16405": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "CDP 2025 mentions 'a number of Miles aircraft' without identities"
+  ]
+ },
+ "16406": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "CDP 2025 mentions 'a number of Miles aircraft' without identities"
+  ]
+ },
+ "16407": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "CDP 2025 mentions 'a number of Miles aircraft' without identities"
+  ]
+ },
+ "16408": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "CDP 2025 mentions 'a number of Miles aircraft' without identities"
+  ]
+ },
+ "16409": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Museum store-tour pages say 'Rex McCandless' innovations' are held in the off-site Transport store (Heron Road) - gyroplanes may be in storage rather than on display; unconfirmed",
+   "CDP 2025 mentions only 'a Rex McCandless designed autogyro' (singular) - one of the two DB gyroplane records may not be held"
+  ]
+ },
+ "16410": {
+  "url": null,
+  "serial": null,
+  "f": null,
+  "confidence": "low",
+  "variant_site": null,
+  "status": "on_display",
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "Museum store-tour pages say 'Rex McCandless' innovations' are held in the off-site Transport store (Heron Road) - gyroplanes may be in storage rather than on display; unconfirmed",
+   "CDP 2025 mentions only 'a Rex McCandless designed autogyro' (singular) - one of the two DB gyroplane records may not be held"
+  ]
+ }
+}

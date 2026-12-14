@@ -1,0 +1,27 @@
+{
+  "museum_id": 4453,
+  "aircraft_patches": [
+    {
+      "id": 29452,
+      "expect": [
+        "S-62",
+        "JA9156"
+      ],
+      "set": {
+        "aliases": [
+          "S62",
+          "S-62A",
+          "S62A",
+          "HH-52",
+          "Sea Guard",
+          "SeaGuard",
+          "Mitsubishi-built"
+        ]
+      },
+      "why": "The museum says it was built by Mitsubishi."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

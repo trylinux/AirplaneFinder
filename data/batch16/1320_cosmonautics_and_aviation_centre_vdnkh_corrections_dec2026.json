@@ -1,0 +1,19 @@
+{
+  "museum_id": 1320,
+  "aircraft_patches": [
+    {
+      "id": 12593,
+      "expect": [
+        "Mir",
+        null
+      ],
+      "set": {
+        "is_replica": true
+      },
+      "why": "The centre describes it as a full-scale mock-up."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

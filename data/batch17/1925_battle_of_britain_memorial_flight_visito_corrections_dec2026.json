@@ -1,0 +1,37 @@
+{
+  "museum_id": 1925,
+  "aircraft_patches": [
+    {
+      "id": 14283,
+      "expect": [
+        "Spitfire",
+        "AB910"
+      ],
+      "set": {
+        "aliases": [
+          "Spitfire",
+          "AE-H"
+        ]
+      },
+      "why": "Now 'AE-H' of 402 Sqn RCAF (D-Day scheme), per the RAF."
+    },
+    {
+      "id": 14284,
+      "expect": [
+        "Spitfire",
+        "TE311"
+      ],
+      "set": {
+        "aliases": [
+          "Spitfire",
+          "3W-M",
+          "Polly Grey"
+        ]
+      },
+      "why": "Now '3W-M' of 322 (Dutch) Sqn, 'Polly Grey', per the RAF."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

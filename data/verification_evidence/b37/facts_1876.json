@@ -1,0 +1,17 @@
+{
+ "15240": {
+  "url": "https://www.raf.mod.uk/our-organisation/stations/raf-lossiemouth/news/raf-lossiemouth-honours-memory-of-tornado-gr4-aircrew-with-new-gate-guardian/",
+  "serial": "ZA463",
+  "variant_site": "Panavia Tornado GR4",
+  "status": "on_display",
+  "f": "Retired Tornado GR4 that was moved over from IX(B) Squadron and set up near RAF Lossiemouth's main gate in June 2023, replacing the earlier guardian ZA475. It is a memorial to the four aircrew in the July 2012 mid-air collision over the Moray Firth. Three of them died, and their names are painted on the airframe.",
+  "issues": [
+   "first-party: RAF Lossiemouth station news page on raf.mod.uk, owned by the operator (RAF), dated 13 Jun 2023; curl gets 403 so it was read with WebFetch, which gave no stored-copy flag",
+   "serial inconsistency within the first-party page: the body text says ZA463 but the photo caption says ZA465. The DB's ZA463 is kept, backed by secondary source airhistory.net photo #500168 (stored copy)",
+   "secondary (airhistory.net, stored copy): composite airframe with the fuselage of ZA463 (ex code 028) and the fin of ZA554, now coded 046. The DB description does not mention this",
+   "replica status: the first-party page calls it an airframe and does not say it is a replica. The secondary source shows it is a real ex-RAF composite, so is_replica=false holds",
+   "the station site has no complete aircraft list. This is a one-aircraft gate-guardian site, so no missing-aircraft check is possible"
+  ],
+  "confidence": "medium"
+ }
+}

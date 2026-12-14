@@ -1,0 +1,26 @@
+{
+  "museum_id": 190,
+  "aircraft_patches": [
+    {
+      "id": 7338,
+      "expect": [
+        "B-58",
+        "59-2437"
+      ],
+      "set": {
+        "aliases": [
+          "B-58A-10-CF",
+          "B58",
+          "B58A",
+          "Hustler",
+          "Firefly II",
+          "Rigley's Baby"
+        ]
+      },
+      "why": "Nicknamed 'Firefly II' and 'Rigley's Baby', per Port San Antonio."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

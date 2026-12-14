@@ -1,0 +1,108 @@
+{
+  "museum_id": 385,
+  "aircraft_patches": [
+    {
+      "id": 8498,
+      "expect": [
+        "GZ-22",
+        null
+      ],
+      "set": {
+        "tail_number": "N4A"
+      },
+      "why": "Identifier per the museum's own page; it was only stored as an alias."
+    },
+    {
+      "id": 8499,
+      "expect": [
+        "B-26",
+        null
+      ],
+      "set": {
+        "tail_number": "40-1459"
+      },
+      "why": "Identifier per the museum's own page; it was only stored as an alias."
+    },
+    {
+      "id": 8512,
+      "expect": [
+        "S-1",
+        null
+      ],
+      "set": {
+        "tail_number": "N51LM"
+      },
+      "why": "Identifier per the museum's own page; it was only stored as an alias."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 8479,
+      "expect": [
+        "O-2",
+        "69-7656"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/cessna-o-2-skymaster-or-oscar-deuce/)."
+    },
+    {
+      "aircraft_id": 8483,
+      "expect": [
+        "A-26",
+        "43-22602"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/douglas-a-26c-invader/)."
+    },
+    {
+      "aircraft_id": 8499,
+      "expect": [
+        "B-26",
+        null
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/martin-b-26-marauder/)."
+    },
+    {
+      "aircraft_id": 8501,
+      "expect": [
+        "AV-8",
+        "165306"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/mcdonnell-douglas-av-8b-harrier-ii/)."
+    },
+    {
+      "aircraft_id": 8508,
+      "expect": [
+        "T-28",
+        "51-3565"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/north-american-t-28a-trojan/)."
+    },
+    {
+      "aircraft_id": 8519,
+      "expect": [
+        "F7U",
+        "129685"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://mapsairmuseum.org/vought-f7u-3-cutlass/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

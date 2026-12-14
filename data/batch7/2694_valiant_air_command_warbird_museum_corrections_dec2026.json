@@ -1,0 +1,33 @@
+{
+  "museum_id": 2694,
+  "aircraft_patches": [
+    {
+      "id": 20168,
+      "expect": [
+        "PT-17",
+        "N3716C"
+      ],
+      "set": {
+        "model": "PT-13",
+        "variant": "D",
+        "tail_number": "42-16870",
+        "aliases": [
+          "PT17",
+          "Stearman",
+          "Kaydet",
+          "B75N1",
+          "75-5033",
+          "N3716C",
+          "Boeing-Stearman",
+          "Model 75",
+          "PT-17",
+          "PT13D"
+        ]
+      },
+      "why": "PT-13D, USAAF 42-16870, FAA N3716C per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

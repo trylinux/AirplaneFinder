@@ -1,0 +1,126 @@
+{
+ "8526": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/p-51d-mustang/",
+  "serial": "44-84410 (N83KD)",
+  "variant_site": "P-51D Mustang",
+  "status": "on_display",
+  "f": "A late-war P-51D that went to the Royal Australian Air Force as A68-706, served mainly as a trainer and left RAAF service in 1953 with about 615 hours. After import to the US it changed hands several times unflown until the museum's own crew returned it to the air in 2005, finished as a 353rd FG / 350th FS machine 'Cincinnati Miss'.",
+  "issues": [
+   "mismatch vs DB: serial \u2014 museum gives 44-84410 (ex RAAF A68-706); DB tail_number is 44-73260 based on MustangsMustangs and c/n 122-39719 (secondary source). Museum's own identity contradicts DB; needs human decision"
+  ],
+  "confidence": "medium"
+ },
+ "8527": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/tb-25n-mitchell/",
+  "serial": "45-8898 (N898BW)",
+  "variant_site": "TB-25N Mitchell",
+  "status": "on_display",
+  "f": "Completed at Kansas City in August 1945 but stored at Altus after the B-25 contract was cancelled, it was converted to a TB-25N trainer from 1948 and served at Bolling, Kelly, Offutt and Wright-Patterson before disposal in 1959. It lay derelict in Texas until 1983, was rebuilt by Tom Reilly at Kissimmee with a centre section from another B-25, and was bought by the museum in 2004.",
+  "issues": [
+   "minor: DB description says restoration finished 1988 and names 44-28765 as centre-section donor; museum says restoration completed 1986 and does not identify the donor B-25; museum also notes Coffield (1959), Rayburn (1983), Avra Valley base and Don George (1997) ownership not in DB"
+  ],
+  "confidence": "high"
+ },
+ "8528": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/p-40m-kittyhawk-3/",
+  "serial": "43-5813 (RNZAF NZ3119; N5813)",
+  "variant_site": "P-40M Kittyhawk III",
+  "status": "on_display",
+  "f": "Built in 1943 as 43-5813 and lend-leased to New Zealand as NZ3119, it was left behind as a 16 Squadron hack after a landing-gear collapse at Woodbourne and sold for scrap in 1948. Rescued by John Chambers, it was bought by the museum in 2006, rebuilt by Allied Fighter Rebuilds in Auckland, first flew again in 2011 and returned to flight after an accident in July 2016; it took the 2016 Oshkosh WWII Grand Champion award.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8529": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/fg-1d-corsair/",
+  "serial": "BuNo 92132 (N3466G)",
+  "variant_site": "Goodyear FG-1D Corsair",
+  "status": "under_restoration",
+  "f": "Accepted by the Navy in May 1945 and used for mechanic training and reserve units before being struck in 1955 with 1533 hours. Ed Maloney kept it as a roadside sign for Planes of Fame, David Tallichet made it airworthy in 1975 for Baa Baa Black Sheep, and after Butch Schroeder it passed to the museum, which lists it as under restoration.",
+  "issues": [
+   "minor: museum page text says 'in storage since 1977' but headline status is 'Under Restoration' \u2014 DB status under_restoration kept"
+  ],
+  "confidence": "high"
+ },
+ "8530": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/fw-190/",
+  "serial": "583661 (N190AF)",
+  "variant_site": "Focke-Wulf Fw 190 F-8/R1 (Flug Werk reproduction)",
+  "status": "on_display",
+  "f": "A Flug Werk-built reproduction from a run of 21, carrying the identity of an Arado-built Fw 190 F-8/R1 lost in 1944, with a few parts recovered from that crash site. Donated by Dr Thomas Summer in 2007, it was fitted with a P&W R-2800 and flew for the first time in November 2019.",
+  "issues": [
+   "replica not noted: DB is_replica=false but museum states it is a Flug Werk reproduction (DB description says so too); set is_replica=true or flag as reproduction"
+  ],
+  "confidence": "high"
+ },
+ "8531": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/hu-16-albatross/",
+  "serial": "51-017 (USAF 51-0017; Navy BuNo 149836; N7026C)",
+  "variant_site": "HU-16C Albatross",
+  "status": "on_display",
+  "f": "Accepted by the USAF in October 1951 as SA-16A 51-017, it flew covert CIA-support missions with the 581st Air Resupply and Communications Wing in Korea, then served with the 129th Air Resupply Squadron. Transferred to the Navy in 1960 as UF-1 BuNo 149836 (later HU-16C), it was stored in 1963, eventually restored by Tom Casey, donated in 2024 and ferried to the museum on 8 March 2025.",
+  "issues": [
+   "DB description error: museum's 51-017 IS a valid USAF serial (SA-16A 51-0017) \u2014 the aircraft was ex-USAF before becoming Navy 149836; FAA year 1951 is therefore consistent and year_built should be 1951"
+  ],
+  "confidence": "high"
+ },
+ "8532": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/at-6d-texan/",
+  "serial": "42-84779 (N7RK)",
+  "variant_site": "AT-6D Texan",
+  "status": "on_display",
+  "f": "Dallas-built AT-6D delivered on 15 May 1944 that served at bases across eight states before storage in 1953 and surplus sale in 1958 with 5098 hours. Ron Klemm of Fairbanks spent a decade restoring it and sold it to the museum in 1999; it flies as 'Tweety'.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8533": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/tc-45h-expeditor/",
+  "serial": "51-11529 (N7826L)",
+  "variant_site": "TC-45H Expeditor",
+  "status": "on_display",
+  "f": "Delivered in February 1945 as a C-45F, it was almost completely remanufactured by Beech in 1951-52 and served the USAF until storage in 1959. Sold in 1960 to Busby's Bowling Lanes of Odessa, it was later owned by Virginia Tech and was acquired for the museum in 2014 with help from Stan Cohen; it flies as 'Hokie Pokie'.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8534": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/n2s-3-kaydet/",
+  "serial": "BuNo 38278 (N224DF)",
+  "variant_site": "PT-17 Kaydet (Stearman) \u2014 Navy-delivered, i.e. N2S",
+  "status": "on_display",
+  "f": "Delivered to the Navy in June 1943, it trained cadets at NAS Memphis and NAS Bunker Hill before being stricken at NAS Ottumwa in October 1946. After a 1958 crash it sat in storage until Air Repair rebuilt it with new wooden wings in 1991 for David Funk, who used it to fly more than 150 WWII veterans; the museum bought it in 2005.",
+  "issues": [
+   "minor: museum titles it PT-17; Navy BuNo makes it an N2S \u2014 DB N2S-3 retained (sub-variant -3 not stated by museum)"
+  ],
+  "confidence": "high"
+ },
+ "8535": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/l-4h-grasshopper/",
+  "serial": "43-29332 (N20PM)",
+  "variant_site": "L-4H Grasshopper",
+  "status": "on_display",
+  "f": "Completed as an L-4H on 20 July 1943 and sent to Camp Rucker, Alabama that August, it was struck in February 1945 and released for civil sale. Restored by Patrick McGuiness, it was donated in 2020 by his grandson David Zitt.",
+  "issues": [],
+  "confidence": "high"
+ },
+ "8536": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/j3c-flitfire/",
+  "serial": "22743 (N3513N)",
+  "variant_site": "J3C (J3C-65) Cub in Flitfire markings",
+  "status": "on_display",
+  "f": "A postwar J3C-65 completed in January 1947 and painted to represent the 1941 Flitfire RAF-benefit Cubs; it went through some 20 owners before volunteer Dennis Stewart bought it in 2017 and gave it to the museum in his father's memory. It first flew for the museum just before Christmas 2021, becoming its tenth flyable aircraft.",
+  "issues": [
+   "replica not noted: not an original 1941 Flitfire, only painted as one (DB description says so; is_replica=false acceptable as it is a genuine J3C-65)"
+  ],
+  "confidence": "high"
+ },
+ "8537": {
+  "url": "https://www.tri-statewarbirdmuseum.org/explore/aircraft/pt-22-recruit/",
+  "serial": "41-20995 (N51122)",
+  "variant_site": "PT-22 Recruit",
+  "status": "on_display",
+  "f": "Delivered in June 1942, it was badly damaged in a 1943 ground collision at King City, California and repaired, then sold civil in 1946 with 134.5 hours. It appeared painted in North Korean markings in the 1973 M*A*S*H episode '5 O'Clock Charlie', was restored by Ryan Type Club president Steve Freeman after a 1986 forced landing, and was bought by the Durkee family in November 2023.",
+  "issues": [
+   "ownership: museum page says it was sold to the Durkee family (2023) \u2014 privately owned, displayed/flown with the museum; consider loan/private-owner note"
+  ],
+  "confidence": "high"
+ }
+}

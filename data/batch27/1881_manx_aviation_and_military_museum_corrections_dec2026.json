@@ -1,0 +1,31 @@
+{
+  "museum_id": 1881,
+  "aircraft_patches": [
+    {
+      "id": 15319,
+      "expect": [
+        "ATP",
+        "G-MAUD"
+      ],
+      "set": {
+        "construction_number": "2020",
+        "completeness": "complete"
+      },
+      "why": "The museum: its ATP is c/n 2020 (built 1989), painted with the Manx registration G-MAUD it never carried, refurbished inside and out and open to board."
+    },
+    {
+      "id": 15320,
+      "expect": [
+        "EMB-110",
+        "G-BGYT"
+      ],
+      "set": {
+        "construction_number": "110-234"
+      },
+      "why": "The museum: Bandeirante G-BGYT, c/n 110-234."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

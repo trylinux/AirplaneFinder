@@ -1,0 +1,43 @@
+{
+  "museum_id": 3180,
+  "aircraft_patches": [
+    {
+      "id": 24143,
+      "expect": [
+        "EC-130",
+        "63-7773"
+      ],
+      "set": {
+        "aliases": [
+          "Commando Solo",
+          "Triple Cripple",
+          "Rivet Rider",
+          "7773",
+          "EC130",
+          "EC130E",
+          "Combat King",
+          "Combat Shadow",
+          "Combat Talon",
+          "Combat Talon II",
+          "CombatKing",
+          "CombatShadow",
+          "CombatTalon",
+          "Herc",
+          "Hercules",
+          "Hercules C.3",
+          "Spectre",
+          "Spooky",
+          "Spooky II",
+          "SpookyII",
+          "Super Hercules",
+          "SuperHercules",
+          "Commando Solo II"
+        ]
+      },
+      "why": "The museum's newsletters call it Commando Solo / Commando Solo II, not 'Commando Solo I'."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

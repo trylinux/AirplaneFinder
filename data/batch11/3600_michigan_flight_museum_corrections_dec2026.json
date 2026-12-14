@@ -1,0 +1,86 @@
+{
+  "museum_id": 3600,
+  "aircraft_patches": [
+    {
+      "id": 26429,
+      "expect": [
+        "UH-1",
+        "66-01126"
+      ],
+      "set": {
+        "aircraft_name": "Greyhound"
+      },
+      "why": "Named 'Greyhound' per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 26431,
+      "expect": [
+        "PB4Y",
+        "59876"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    },
+    {
+      "aircraft_id": 26432,
+      "expect": [
+        "EC-121",
+        "141311"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    },
+    {
+      "aircraft_id": 26433,
+      "expect": [
+        "P2V",
+        "140443"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    },
+    {
+      "aircraft_id": 26438,
+      "expect": [
+        "SBD",
+        "06626"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    },
+    {
+      "aircraft_id": 26439,
+      "expect": [
+        "RB-57",
+        "52-1426"
+      ],
+      "set": {
+        "display_status": "in_storage"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    },
+    {
+      "aircraft_id": 26444,
+      "expect": [
+        "F-100",
+        "54-1785"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Status per the museum's own page (https://miflightmuseum.org/aircraft-collection/)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

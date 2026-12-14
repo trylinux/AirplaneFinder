@@ -1,0 +1,16 @@
+{
+  "museum_id": 3310,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://alpharettapost201.org/"
+    },
+    "set": {
+      "website": "https://legion201.org/"
+    },
+    "why": "alpharettapost201.org no longer resolves; the post's current site is legion201.org, whose Walk of Memories page lists the outdoor exhibits."
+  }
+}

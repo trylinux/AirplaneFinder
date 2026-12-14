@@ -1,0 +1,19 @@
+{
+  "museum_id": 432,
+  "aircraft_patches": [
+    {
+      "id": 8692,
+      "expect": [
+        "LGM-25",
+        null
+      ],
+      "set": {
+        "tail_number": "N-10"
+      },
+      "why": "The museum's About page names the missile in the launch duct of 571-7 as N-10."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

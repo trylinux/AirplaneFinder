@@ -1,0 +1,146 @@
+{
+  "museum_id": 61,
+  "aircraft_patches": [
+    {
+      "id": 1860,
+      "expect": [
+        "F8F",
+        "122674"
+      ],
+      "set": {
+        "aliases": [
+          "F8F",
+          "Bearcat",
+          "Bear Cat",
+          "N7825C"
+        ]
+      },
+      "why": "Civil registration N7825C per the museum's own page."
+    },
+    {
+      "id": 1868,
+      "expect": [
+        "Fi 156",
+        null
+      ],
+      "set": {
+        "variant": "D"
+      },
+      "why": "Fi 156D (air ambulance) per the Commemorative Air Force."
+    },
+    {
+      "id": 1861,
+      "expect": [
+        "A6M",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "A6M",
+          "Zero",
+          "Zeke",
+          "Hamp",
+          "Rei-sen",
+          "Reisen",
+          "Rufe",
+          "Zero-sen",
+          "N712Z"
+        ]
+      },
+      "why": "Registered N712Z per the Commemorative Air Force."
+    },
+    {
+      "id": 1862,
+      "expect": [
+        "Spitfire",
+        "NH749"
+      ],
+      "set": {
+        "variant": "FR Mk.XIVe",
+        "aliases": [
+          "Spitfire",
+          "N749DP",
+          "G-MXIV"
+        ]
+      },
+      "why": "FR Mk.XIVe, N749DP (ex G-MXIV), per the museum's own page."
+    },
+    {
+      "id": 1856,
+      "expect": [
+        "C-46",
+        "N53594"
+      ],
+      "set": {
+        "construction_number": "22486",
+        "aliases": [
+          "C-46",
+          "Commando",
+          "China Doll",
+          "C46",
+          "C46F",
+          "44-78663"
+        ]
+      },
+      "why": "c/n 22486, USAAF 44-78663, per the museum's own page."
+    },
+    {
+      "id": 1863,
+      "expect": [
+        "SNJ",
+        "N89014"
+      ],
+      "set": {
+        "construction_number": "88-16676",
+        "aliases": [
+          "SNJ",
+          "Texan",
+          "SNJ5",
+          "AT-6",
+          "Harvard",
+          "T-6",
+          "84865",
+          "290"
+        ]
+      },
+      "why": "c/n 88-16676, BuNo 84865, side number 290, per the museum's own page."
+    },
+    {
+      "id": 1859,
+      "expect": [
+        "F6F",
+        "N1078Z"
+      ],
+      "set": {
+        "aircraft_name": "Minsi III"
+      },
+      "why": "Named 'Minsi III' per the Commemorative Air Force."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 1860,
+      "expect": [
+        "F8F",
+        "122674"
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration per the wing's site."
+    },
+    {
+      "aircraft_id": 1868,
+      "expect": [
+        "Fi 156",
+        null
+      ],
+      "set": {
+        "display_status": "under_restoration"
+      },
+      "why": "Under restoration per the Commemorative Air Force (owner)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

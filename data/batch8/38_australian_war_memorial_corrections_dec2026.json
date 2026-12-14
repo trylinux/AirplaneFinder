@@ -1,0 +1,38 @@
+{
+  "museum_id": 38,
+  "aircraft_patches": [
+    {
+      "id": 22402,
+      "expect": [
+        "Sea Fury",
+        "VX730"
+      ],
+      "set": {
+        "tail_number": "VW232",
+        "aliases": [
+          "Sea Fury",
+          "VX730",
+          "Fury",
+          "SeaFury",
+          "TF925"
+        ]
+      },
+      "why": "Airframe is VW232 built with TF925 parts; VX730 is the painted marking, per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 22409,
+      "expect": [
+        "RF-111",
+        "A8-134"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Status per the museum's own page (https://www.awm.gov.au/collection/C2668232)."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

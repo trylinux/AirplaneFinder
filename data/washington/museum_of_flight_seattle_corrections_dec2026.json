@@ -1,0 +1,52 @@
+{
+  "museum_id": 24,
+  "aircraft_patches": [
+    {
+      "id": 6385,
+      "expect": [
+        "C-2",
+        null
+      ],
+      "set": {
+        "tail_number": "N30RC"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 6399,
+      "expect": [
+        "787",
+        null
+      ],
+      "set": {
+        "tail_number": "ZA003"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 6403,
+      "expect": [
+        "B-29",
+        null
+      ],
+      "set": {
+        "tail_number": "44-69729"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    },
+    {
+      "id": 6478,
+      "expect": [
+        "Model O",
+        null
+      ],
+      "set": {
+        "tail_number": "NC12817"
+      },
+      "why": "Identifier per the museum's own page; DB field was blank."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

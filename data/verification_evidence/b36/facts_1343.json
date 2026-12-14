@@ -1,0 +1,15 @@
+{
+ "12108": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "kremlnn.ru fails TLS certificate verification with curl; WebFetch also failed (robots.txt unreachable); per TLS rule no further attempts",
+   "DB description itself calls the airframe very likely a reproduction while is_replica=false; model_name/alias \"Fin\" looks like a seed artefact"
+  ],
+  "confidence": "low"
+ }
+}

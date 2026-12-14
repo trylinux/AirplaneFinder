@@ -1,0 +1,16 @@
+{
+ "25796": {
+  "url": "https://battleshipnc.com/faqs/",
+  "serial": null,
+  "variant_site": "Vought OS2U Kingfisher (museum names it OS2U; no sub-variant on its own pages)",
+  "status": "on_display",
+  "f": "A Kingfisher scout floatplane exhibited on the battleship's fantail. It crashed on Calvert Island, British Columbia, in 1942, was salvaged in the 1960s and after restoration was placed aboard the ship, where volunteers have since refinished it in a 1944 three-tone scheme.",
+  "issues": [
+   "serial unverified: museum site (battleshipnc.com, first-party) gives no BuNo; DB 01341 is consistent with Aviation Safety Network record of NAF OS2N-1 BuNo 1341 crashing on Calvert Island 20 Aug 1942 (stored copy) and FDVG restoration page saying the ship's aircraft crashed on Calvert Island in 1942 (secondary sources)",
+   "mismatch vs DB: variant (minor) - museum calls it OS2U (FDVG: OS2U-3); DB has NAF OS2N-1, which is the NAF-built OS2U-3 equivalent and matches the BuNo block",
+   "DB description says displayed on the ship's catapult; museum pages place it on the fantail and state the original catapults were removed 1949/1954 - wording should be checked",
+   "status from battleshipnc.com FAQ and Showboat podcast page (Kingfisher on display / sits on fantail); no dedicated aircraft page exists"
+  ],
+  "confidence": "medium"
+ }
+}

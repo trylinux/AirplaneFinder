@@ -1,0 +1,241 @@
+{
+  "museum_id": 1318,
+  "aircraft_patches": [
+    {
+      "id": 12227,
+      "expect": [
+        "Il-2",
+        "21"
+      ],
+      "set": {
+        "tail_number": "151",
+        "aliases": [
+          "Il2",
+          "Bark",
+          "Flying Tank",
+          "FlyingTank",
+          "Ilyusha",
+          "Shturmovik",
+          "Stormovik",
+          "Sturmovik",
+          "replica"
+        ]
+      },
+      "why": "Bort 151 per the museum's own page. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12230,
+      "expect": [
+        "I-16",
+        "61"
+      ],
+      "set": {
+        "tail_number": "91",
+        "variant": "10",
+        "aliases": [
+          "I16",
+          "Ishak",
+          "Mosca",
+          "Rata",
+          "replica"
+        ]
+      },
+      "why": "Bort 91 per the museum's own page. Variant per the museum's encyclopedia. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12228,
+      "expect": [
+        "Hurricane",
+        "11"
+      ],
+      "set": {
+        "variant": "Mk IIA",
+        "aliases": [
+          "HurricaneMkIIB",
+          "Canadian Car and Foundry Hurricane",
+          "Hurricane",
+          "Hurricat",
+          "Sea Hurricane",
+          "SeaHurricane",
+          "replica"
+        ]
+      },
+      "why": "Variant per the museum's encyclopedia. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12234,
+      "expect": [
+        "Bf 109",
+        null
+      ],
+      "set": {
+        "variant": "F-2",
+        "aliases": [
+          "Bf109",
+          "Bf109F",
+          "Me 109",
+          "Me109",
+          "Avia S-199",
+          "Buchon",
+          "Buchón",
+          "Emil",
+          "Gustav",
+          "Mezek",
+          "replica"
+        ]
+      },
+      "why": "Variant per the museum's encyclopedia. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12242,
+      "expect": [
+        "DI-6",
+        "3"
+      ],
+      "set": {
+        "variant": "Sh",
+        "aliases": [
+          "DI6",
+          "replica"
+        ]
+      },
+      "why": "Variant per the museum's encyclopedia. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12239,
+      "expect": [
+        "Mi-8",
+        "68"
+      ],
+      "set": {
+        "variant": "MT"
+      },
+      "why": "Variant per the museum's encyclopedia."
+    },
+    {
+      "id": 12229,
+      "expect": [
+        "P-63",
+        "08"
+      ],
+      "set": {
+        "variant": "A",
+        "construction_number": "44011"
+      },
+      "why": "P-63A, works no. 44011, per the museum's encyclopedia."
+    },
+    {
+      "id": 12244,
+      "expect": [
+        "Po-2",
+        "14"
+      ],
+      "set": {
+        "aliases": [
+          "Po2",
+          "U-2",
+          "U2",
+          "Kukuruznik",
+          "Mule",
+          "Po-2",
+          "replica"
+        ]
+      },
+      "why": "U-2LNB per the museum. The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12231,
+      "expect": [
+        "La-5",
+        "15"
+      ],
+      "set": {
+        "aliases": [
+          "La5",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12232,
+      "expect": [
+        "LaGG-3",
+        "24"
+      ],
+      "set": {
+        "aliases": [
+          "LaGG3",
+          "LaGG-3",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12233,
+      "expect": [
+        "Yak-3",
+        "7"
+      ],
+      "set": {
+        "aliases": [
+          "Yak3",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12241,
+      "expect": [
+        "Su-2",
+        "27"
+      ],
+      "set": {
+        "aliases": [
+          "Su2",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12243,
+      "expect": [
+        "I-15bis",
+        "14"
+      ],
+      "set": {
+        "aliases": [
+          "I15bis",
+          "I-15",
+          "I15",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    },
+    {
+      "id": 12240,
+      "expect": [
+        "Ki-43",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "Ki43",
+          "Oscar",
+          "Hayabusa",
+          "Peregrine Falcon",
+          "PeregrineFalcon",
+          "replica"
+        ]
+      },
+      "why": "The museum describes this exhibit as a mock-up (макет)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

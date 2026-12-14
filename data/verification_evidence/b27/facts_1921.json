@@ -1,0 +1,36 @@
+{
+ "14833": {
+  "url": "https://edencamp.co.uk/discover/vehicles/v1-rocket/",
+  "serial": null,
+  "variant_site": "Fieseler Fi 103 (V1 flying bomb)",
+  "status": "on_display",
+  "f": "Eden Camp lists a V1 flying bomb in its vehicles and large-exhibits collection, shown outdoors on the former POW camp site.",
+  "issues": [
+   "museum page is type-generic: no serial/BAPC number, and it does not state the exhibit is a replica (DB says replica BAPC.235; not verifiable on site)",
+   "DB aliases contain 'HM14', 'Flying Flea' (a Mignet HM.14 type) which do not belong on an Fi 103 record; remove"
+  ],
+  "confidence": "medium"
+ },
+ "14831": {
+  "url": "https://edencamp.co.uk/discover/vehicles/hurricane/",
+  "serial": null,
+  "variant_site": "Hawker Hurricane (mark not stated)",
+  "status": "on_display",
+  "f": "A Hawker Hurricane is part of Eden Camp's outdoor vehicles collection and appears in site photos alongside re-enactors and a CVR(T) Scorpion.",
+  "issues": [
+   "museum page is type-generic: no serial/BAPC number, mark not given (DB Mk I unverified), replica status not stated on page (DB says replica BAPC.236)"
+  ],
+  "confidence": "medium"
+ },
+ "14832": {
+  "url": "https://edencamp.co.uk/discover/vehicles/supermarine-spitfire/",
+  "serial": null,
+  "variant_site": "Supermarine Spitfire Mk IX",
+  "status": "on_display",
+  "f": "Eden Camp displays a Spitfire Mk IX at the front of the site; the museum's own image filenames describe it as a replica.",
+  "issues": [
+   "no serial/BAPC number on museum site (DB BAPC.230 unverified); replica status supported only by image filename on /about/ page"
+  ],
+  "confidence": "medium"
+ }
+}

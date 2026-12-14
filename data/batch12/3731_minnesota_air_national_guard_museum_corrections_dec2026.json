@@ -1,0 +1,40 @@
+{
+  "museum_id": 3731,
+  "aircraft_patches": [
+    {
+      "id": 26845,
+      "expect": [
+        "T-33",
+        null
+      ],
+      "set": {
+        "tail_number": "55-3025"
+      },
+      "why": "USAF 55-3025 per the museum's own page."
+    },
+    {
+      "id": 26831,
+      "expect": [
+        "F-101",
+        "101067"
+      ],
+      "set": {
+        "aliases": [
+          "CF-101B",
+          "EF-101B",
+          "F101",
+          "F101B",
+          "CF101B",
+          "EF101B",
+          "One-Oh-Wonder",
+          "Voodoo",
+          "58-0300"
+        ]
+      },
+      "why": "USAF 58-0300 per the museum's own page."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

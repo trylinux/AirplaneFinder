@@ -1,0 +1,15 @@
+{
+ "27193": {
+  "url": "https://www.nps.gov/places/delta-09.htm",
+  "serial": null,
+  "variant_site": "Minuteman II (LGM-30F), deactivated training missile",
+  "status": "on_display",
+  "f": "An inert Minuteman II training round was lowered into the Delta-09 launch tube in 2001, after the silo had been deactivated in 1993. The launcher door is fixed partly open under START, and visitors look down at the missile through a glass-and-aluminum enclosure; the silo held operational Minuteman IB and then Minuteman II missiles from 1963 into the early 1990s.",
+  "issues": [
+   "first-party: nps.gov (NPS, operator) pages /mimi/planyourvisit/visiting-launch-facility-missile-silo-delta-09.htm and /places/delta-09.htm",
+   "NPS place page is internally inconsistent: one paragraph calls the missile a 'replica', a later paragraph says a deactivated training missile was installed in 2001; DB is_replica=false/training description consistent with the latter, but consider noting the replica wording",
+   "no serial published by the museum"
+  ],
+  "confidence": "high"
+ }
+}

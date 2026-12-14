@@ -1,0 +1,27 @@
+{
+ "27428": {
+  "url": "https://www.novapark.at/flieger-restaurant-flieger-bar/",
+  "serial": null,
+  "variant_site": "Boeing 727-200",
+  "status": "on_display",
+  "f": "This 727-200 was trucked to Graz in spring 2018 and craned onto the hotel roof that August, opening in September 2018 as the hotel's 'Restaurant Boeing'. Its original cabin fittings were largely retained, and it now serves set menus about 22 m above ground and can be hired for private events.",
+  "issues": [
+   "mismatch vs DB: variant (museum gives 727-200; DB variant empty)",
+   "serial not published by museum (registration/c/n unknown)",
+   "first-party: novapark.at (hotel operator); history from https://www.novapark.at/geschichte/"
+  ],
+  "confidence": "high"
+ },
+ "27429": {
+  "url": "https://www.novapark.at/flieger-bar/",
+  "serial": null,
+  "variant_site": "Ilyushin Il-62M",
+  "status": "on_display",
+  "f": "The Il-62M was moved to Graz by heavy transport in April/May 2018 and was the first of the two airliners lifted onto the hotel roof. Since September 2018 it has housed an 1980s-themed bar and restaurant, with the bar in the nose section and seating in the tail looking out toward the Schlossberg.",
+  "issues": [
+   "serial not published by museum (registration/c/n unknown)",
+   "first-party: novapark.at (hotel operator); history from https://www.novapark.at/geschichte/"
+  ],
+  "confidence": "high"
+ }
+}

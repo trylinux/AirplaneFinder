@@ -1,0 +1,37 @@
+{
+  "museum_id": 767,
+  "aircraft_patches": [
+    {
+      "id": 10417,
+      "expect": [
+        "F6F",
+        "N4998V"
+      ],
+      "set": {
+        "variant": "-5N"
+      },
+      "why": "F6F-5N per the museum's own page."
+    },
+    {
+      "id": 10424,
+      "expect": [
+        "PV-2",
+        "N83L"
+      ],
+      "set": {
+        "aliases": [
+          "BuNo 151501",
+          "PV2D",
+          "PV2",
+          "Harpoon",
+          "T-Bird",
+          "Ventura"
+        ]
+      },
+      "why": "Shooting Star / Silver Star aliases belong to the T-33."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,16 @@
+{
+  "museum_id": 4457,
+  "aircraft_patches": [],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": [],
+  "museum_patch": {
+    "expect": {
+      "website": "https://www.mhi.com/jp/expertise/museum/nagoya/index.html"
+    },
+    "set": {
+      "website": "https://www.mhi.com/jp/company/overview/museum/nagoya"
+    },
+    "why": "The listed MHI museum URL no longer serves the page; MHI's current page for the archive is under company/overview/museum/nagoya."
+  }
+}

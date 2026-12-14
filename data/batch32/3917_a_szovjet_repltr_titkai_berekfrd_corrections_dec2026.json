@@ -1,0 +1,30 @@
+{
+  "museum_id": 3917,
+  "aircraft_patches": [
+    {
+      "id": 28142,
+      "expect": [
+        "Mi-24",
+        null
+      ],
+      "set": {
+        "tail_number": "403"
+      },
+      "why": "The museum's restoration page is titled 'Mi-24 (403)'."
+    },
+    {
+      "id": 28143,
+      "expect": [
+        "MiG-21",
+        null
+      ],
+      "set": {
+        "tail_number": "9603"
+      },
+      "why": "The museum gives tactical number 9603 for its MiG-21MF on its Hungarian, English and Russian pages."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

@@ -1,0 +1,245 @@
+{
+  "museum_id": 3226,
+  "aircraft_patches": [
+    {
+      "id": 24575,
+      "expect": [
+        "AT-6",
+        null
+      ],
+      "set": {
+        "tail_number": "2668",
+        "construction_number": "66-2401",
+        "aliases": [
+          "AT6",
+          "Harvard",
+          "Mosquito",
+          "SNJ",
+          "Texan",
+          "Wirraway",
+          "N9435H",
+          "Harvard II",
+          "NA-66"
+        ]
+      },
+      "why": "RCAF Harvard II 2668, N9435H, c/n 66-2401, per the museum's own page."
+    },
+    {
+      "id": 24578,
+      "expect": [
+        "CT-133",
+        null
+      ],
+      "set": {
+        "variant": "CE-133",
+        "tail_number": "133083",
+        "construction_number": "T33-083",
+        "aliases": [
+          "CT133",
+          "Shooting Star",
+          "ShootingStar",
+          "Silver Star",
+          "Silver Star Mk 3",
+          "SilverStar",
+          "T-33",
+          "T-Bird",
+          "N84KK",
+          "CE-133"
+        ]
+      },
+      "why": "CE-133 (electronic-warfare T-33) RCAF 133083, N84KK, c/n T33-083, per the museum's own page."
+    },
+    {
+      "id": 24570,
+      "expect": [
+        "7",
+        null
+      ],
+      "set": {
+        "tail_number": "N84804",
+        "construction_number": "7AC-3518",
+        "aliases": [
+          "Champ",
+          "Champion",
+          "Tandem",
+          "Traveler",
+          "L-16B"
+        ]
+      },
+      "why": "N84804, c/n 7AC-3518, a civil 7AC converted to L-16B configuration, per the museum's own page."
+    },
+    {
+      "id": 24573,
+      "expect": [
+        "BT-13",
+        null
+      ],
+      "set": {
+        "tail_number": "41-21997",
+        "construction_number": "5836",
+        "aliases": [
+          "BT13",
+          "BT13A",
+          "BT-15",
+          "SNV",
+          "Valiant",
+          "Vibrator",
+          "Vultee Vibrator",
+          "VulteeVibrator",
+          "N58698"
+        ]
+      },
+      "why": "41-21997 / N58698, c/n 5836, per the museum's own page."
+    },
+    {
+      "id": 24574,
+      "expect": [
+        "SNV",
+        null
+      ],
+      "set": {
+        "tail_number": "34388",
+        "construction_number": "10227",
+        "aliases": [
+          "SNV2",
+          "Valiant",
+          "N619JH"
+        ]
+      },
+      "why": "BuNo 34388 / N619JH, c/n 10227, per the museum's own page."
+    },
+    {
+      "id": 24576,
+      "expect": [
+        "B-23",
+        null
+      ],
+      "set": {
+        "tail_number": "39-0038",
+        "construction_number": "2724",
+        "aliases": [
+          "B23",
+          "Dragon",
+          "N62G",
+          "UC-67"
+        ]
+      },
+      "why": "39-0038 / N62G, c/n 2724, per the museum's own page."
+    },
+    {
+      "id": 24577,
+      "expect": [
+        "C-47",
+        null
+      ],
+      "set": {
+        "tail_number": "43-49819",
+        "construction_number": "15635",
+        "aliases": [
+          "C47",
+          "C47B",
+          "Dak",
+          "Dakota",
+          "Gooney Bird",
+          "GooneyBird",
+          "Puff the Magic Dragon",
+          "Sky Train",
+          "Sky Trooper",
+          "SkyTrain",
+          "SkyTrooper",
+          "Skytrain II",
+          "SkytrainII",
+          "Spooky",
+          "N54602"
+        ]
+      },
+      "why": "43-49819 / N54602, c/n 15635, per the museum's own page."
+    },
+    {
+      "id": 24579,
+      "expect": [
+        "D.VII",
+        null
+      ],
+      "set": {
+        "tail_number": "N7756J",
+        "construction_number": "BRO-001",
+        "aliases": [
+          "replica"
+        ]
+      },
+      "why": "Replica N7756J, c/n BRO-001, per the museum's own page."
+    },
+    {
+      "id": 24580,
+      "expect": [
+        "Dr.I",
+        null
+      ],
+      "set": {
+        "tail_number": "N1923B",
+        "aliases": [
+          "Dr.I Triplane",
+          "Dreidecker",
+          "Fokker Triplane",
+          "FokkerTriplane",
+          "Triplane",
+          "replica"
+        ]
+      },
+      "why": "Replica N1923B per the museum's own page."
+    },
+    {
+      "id": 24564,
+      "expect": [
+        "D17",
+        "N582"
+      ],
+      "set": {
+        "aliases": [
+          "GB-2 Traveler",
+          "UC-43",
+          "UC43",
+          "Staggerwing",
+          "FT478",
+          "NC582"
+        ]
+      },
+      "why": "FT478, NC582, per the museum's own page."
+    },
+    {
+      "id": 24569,
+      "expect": [
+        "7",
+        "N3033E"
+      ],
+      "set": {
+        "aliases": [
+          "L-16A",
+          "L16A",
+          "Champ",
+          "Champion",
+          "Tandem",
+          "Traveler",
+          "replica"
+        ]
+      },
+      "why": "The museum calls it an L-16A replica (a converted civil 7AC)."
+    }
+  ],
+  "exhibit_patches": [
+    {
+      "aircraft_id": 24560,
+      "expect": [
+        "C-130",
+        "57-0460"
+      ],
+      "set": {
+        "display_status": "on_display"
+      },
+      "why": "Labelled 'Static Display Only' in the Airpark per the museum's own page; cosmetic work continues while displayed."
+    }
+  ],
+  "relinks": [],
+  "deletes": []
+}

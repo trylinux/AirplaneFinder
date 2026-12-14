@@ -1,0 +1,101 @@
+{
+ "19268": {
+  "url": "http://museedelaviation-warluis.com/category/les-merveilles-du-musee/",
+  "serial": "438",
+  "variant_site": "Fouga CM.170 Magister",
+  "status": "on_display",
+  "f": "Ex-French two-seat jet trainer n°438, also carried the civil registration F-WIMQ. It has been exhibited outdoors at Warluis since 2013 as a non-airworthy hulk with engines and equipment removed.",
+  "issues": [
+   "source: WebFetch stored copy (retrieved_at unknown) of museum's own pages; live site returns OVH 503 'site suspended'",
+   "DB description lacks that airframe is an empty shell/engineless; F-WIMQ not in aliases"
+  ],
+  "confidence": "medium"
+ },
+ "19264": {
+  "url": "http://museedelaviation-warluis.com/category/les-merveilles-du-musee/",
+  "serial": "1117",
+  "variant_site": "Sud Aviation SA 342L Gazelle",
+  "status": "on_display",
+  "f": "Gazelle n°1117 was restored by the Les Alouettes association together with students of Lycée Aristide Briand, a project that earned the Fondation Saint-Exupéry cup at the 2018 Grand Prix du Patrimoine.",
+  "issues": [
+   "source: WebFetch stored copy (retrieved_at unknown) of museum's own pages; live site returns OVH 503 'site suspended'",
+   "mismatch vs DB: variant (site 342L, DB SA 341F)",
+   "status: site described a restoration (c.2018); current display status unconfirmed, DB on_display kept"
+  ],
+  "confidence": "medium"
+ },
+ "19266": {
+  "url": "http://museedelaviation-warluis.com/dassault-mirage-iiie-n573/",
+  "serial": "573",
+  "variant_site": "Dassault Mirage IIIE",
+  "status": "on_display",
+  "f": "Mirage IIIE n°573 has been at Warluis since 18 June 1999 on loan from the Musée de l'Air et de l'Espace at Le Bourget. The engine is missing; its ejection seat and control stick are shown separately inside the museum.",
+  "issues": [
+   "source: WebFetch stored copy (retrieved_at unknown) of museum's own pages; live site returns OVH 503 'site suspended'",
+   "dedicated page URL found via search but not readable; details from category page copy",
+   "loan from Musée de l'Air not noted in DB"
+  ],
+  "confidence": "medium"
+ },
+ "19267": {
+  "url": "http://museedelaviation-warluis.com/le-mirage-f1-au-musee/",
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "unverified: not listed (site has no complete list)",
+   "museum has a dedicated Mirage F1 page (found via search), but it was unreachable; variant CT, serial 253 and code 132-QU unconfirmed"
+  ],
+  "confidence": "low"
+ },
+ "19270": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "19265": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "19269": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ },
+ "19271": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: site unreachable",
+   "unverified: not listed (site has no complete list)"
+  ],
+  "confidence": "low"
+ }
+}

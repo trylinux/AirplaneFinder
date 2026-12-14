@@ -1,0 +1,48 @@
+{
+ "6603": {
+  "url": "https://museum.mil.idaho.gov/the-museum/",
+  "serial": null,
+  "variant_site": "F-86A Sabre",
+  "status": "on_display",
+  "f": "Shown outdoors in the colours of the Idaho Air National Guard, whose first jet fighter type was the F-86A; it was restored around 2013 and the painted pilot name is that of Idaho Guard veteran Bill Coburn.",
+  "issues": [
+   "mismatch vs DB: variant - museum calls it an F-86A (collection page and Fall 2013 newsletter); DB has F-86F / built as F-86E-10 (51-2826). Museum appears to describe the marked identity, not the real airframe; museum publishes no serial, so 51-2826 is unconfirmed by the museum"
+  ],
+  "confidence": "medium"
+ },
+ "6604": {
+  "url": "https://museum.mil.idaho.gov/the-museum/",
+  "serial": null,
+  "variant_site": "MiG-21 (variant not stated)",
+  "status": "on_display",
+  "f": "An ex-Polish Air Force Fishbed bought with money from 55 donors from Merle Maine's collection in Ontario, Oregon, and trucked to Boise in June 2011. Civil Air Patrol cadets refinished it in 2014 to approximate a Soviet air force scheme; it stands in the outdoor display.",
+  "issues": [
+   "museum publishes no serial or sub-variant; PFM / 6611 unconfirmed by museum (provenance Polish AF + Merle Maine matches DB)"
+  ],
+  "confidence": "medium"
+ },
+ "6605": {
+  "url": "https://museum.mil.idaho.gov/the-museum/",
+  "serial": null,
+  "variant_site": "RF-4C Phantom II",
+  "status": "on_display",
+  "f": "A former Idaho Air National Guard reconnaissance Phantom, fitted with high-resolution cameras rather than weapons, displayed in the museum's outdoor aircraft area.",
+  "issues": [
+   "museum publishes no serial; 69-0350 unconfirmed by museum",
+   "museum lists it as an aircraft on the outdoor static display, does not say whether it is complete or a nose section (DB completeness 'complete' left as is)"
+  ],
+  "confidence": "medium"
+ },
+ "6606": {
+  "url": "https://museum.mil.idaho.gov/the-museum/",
+  "serial": "383175 (tail marking, read from museum gallery photo)",
+  "variant_site": "PT-23 Cornell",
+  "status": "on_display",
+  "f": "A silver Army Air Forces primary trainer with a radial engine and the fuselage number 75, shown indoors amid the World War II exhibit cases.",
+  "issues": [
+   "serial read only from photo (gallery image PT23-1.jpg, captioned 'World War II'); tail shows 383175, likely 43-83175 or a painted marking - DB has no serial",
+   "indoor PT-23 also confirmed in 3rd Qtr 2011 and Fall 2013 newsletters"
+  ],
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "25559": {
+  "url": "https://masseyaero.org/museum-info/",
+  "serial": null,
+  "variant_site": "Douglas DC-3 (described as a 1937 airliner)",
+  "status": "on_display",
+  "f": "A DC-3 parked outdoors at the aerodrome that visitors can board through the airstair door. Volunteers spent years refurbishing it after 2008, using cowls and fairings salvaged from a scrapped Florida DC-3, and gave it an olive-drab finish with WWII-style red-and-white tail stripes.",
+  "issues": [
+   "serial not published by museum; N18111 / c/n 1983 is from DB/registry only",
+   "museum calls it a 1937 airliner but paints it in a military olive-drab scheme"
+  ],
+  "confidence": "medium"
+ },
+ "25560": {
+  "url": "https://masseyaero.org/news/2020-museum-chatter-newsletter-jan-2021/",
+  "serial": null,
+  "variant_site": "Antonov An-2",
+  "status": "on_display",
+  "f": "A green, red-star-marked An-2 mounted on concrete footings beside the entrance drive opposite the DC-3; visitors may open the door and walk through it. It came in 2020 from the AMC Museum at Dover AFB, whose volunteers had restored it for outdoor display, after Mike Macario bought it for Massey in memory of his mother.",
+  "issues": [
+   "no registration/serial published by museum"
+  ],
+  "confidence": "high"
+ },
+ "25561": {
+  "url": "https://masseyaero.org/news/2025-museum-chatter-newsletter-jan-2026/",
+  "serial": null,
+  "variant_site": "Ercoupe (type only)",
+  "status": "in_storage",
+  "f": "The museum holds a donated Ercoupe that it plans to assemble and put on display once its new shared hangar is built (ground broken late 2025/early 2026). A separate Ercoupe children's cockpit display, built from a crash-damaged airframe, is already shown inside.",
+  "issues": [
+   "mismatch vs DB: status (Jan 2026 newsletter says the Ercoupe awaits assembly for display; DB on_display)",
+   "serial not published; cannot confirm whether N738 is the stored airframe (likely the one donated by John Chirtea c.2017) or the children's cockpit display"
+  ],
+  "confidence": "medium"
+ },
+ "25562": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "no mention of a KR-31/Challenger anywhere on the museum site or 2007-2026 newsletters; Jan 2026 newsletter says the museum hopes to ACQUIRE an antique Fairchild, implying it has none on display",
+   "possible misattribution: DB itself notes Hagerstown Aviation Museum also claims N204H"
+  ],
+  "confidence": "low"
+ },
+ "25563": {
+  "url": null,
+  "serial": null,
+  "variant_site": null,
+  "status": "on_display",
+  "f": null,
+  "issues": [
+   "unverified: not listed (site has no complete list)",
+   "site mentions only one museum-owned SGS 1-26 by registration (N5777S, 1-26B); N2792Z (1-26C) never named",
+   "possible duplicate/confusion with the 1-26 donated by Rusty Lowry in 2014 (restored 2015) or privately owned 1-26s based at Massey"
+  ],
+  "confidence": "low"
+ },
+ "25564": {
+  "url": "https://masseyaero.org/news/2018-vintage-sailplane-rally-at-massey/",
+  "serial": "N5777S, s/n 393",
+  "variant_site": "1968 Schweizer SGS 1-26B",
+  "status": "on_display",
+  "f": "A 1968 single-seat 1-26B sailplane owned and flown by the museum; volunteer Tom Mellies helped restore it and flew it at the 2018 Vintage Sailplane Association rally at Massey. It is kept airworthy rather than as a static exhibit.",
+  "issues": [
+   "DB tail_number/construction match museum (N5777S, c/n 393)",
+   "airworthy glider; on-site display status not stated beyond 2018-2021 flying"
+  ],
+  "confidence": "medium"
+ },
+ "25565": {
+  "url": "https://masseyaero.org/news/2017-vintage-sailplane-association-glider-rally/",
+  "serial": null,
+  "variant_site": "1955 Schweizer SGU 2-22",
+  "status": "on_display",
+  "f": "A 1955 two-seat training sailplane that volunteers refurbished and returned to flight in October 2012, earning a Vintage Sailplane Association restoration award; it was still being towed aloft by the field's Cessna 182 in 2017.",
+  "issues": [
+   "serial not published by museum (N91895 / c/n 39 from DB only)",
+   "DB tail_number is null although alias N91895 is present"
+  ],
+  "confidence": "medium"
+ },
+ "25566": {
+  "url": "https://masseyaero.org/news/2020-museum-chatter-newsletter-jan-2021/",
+  "serial": null,
+  "variant_site": "Bellanca 14-13 Cruisair (Delaware-built), donated by Dorrance B. Lance",
+  "status": "in_storage",
+  "f": "A Bellanca 14-13 Cruisair donated by its builder Dorrance B. Lance, previously fitted with a Ford V-6 auto-engine conversion. It has been kept disassembled; the museum intends to mount the wings, fit a Franklin display engine and exhibit it once the new hangar is complete.",
+  "issues": [
+   "mismatch vs DB: status (disassembled, awaiting space per Jan 2021 and Jan 2026 newsletters; DB on_display)",
+   "replica not noted: DB description calls it a 1993 amateur-built replica but is_replica=false",
+   "DB tail_number null although description gives N42DL; serial not published by museum"
+  ],
+  "confidence": "medium"
+ },
+ "25567": {
+  "url": "https://masseyaero.org/news/2025-museum-chatter-newsletter-jan-2026/",
+  "serial": null,
+  "variant_site": "Pietenpol Air Camper (Model A Ford engine)",
+  "status": "under_restoration",
+  "f": "A Pietenpol homebuilt being rebuilt in the museum shop by volunteers led by Larry Folsom; its rebuilt Model A Ford engine was test-run in 2025 and the uncovered wooden structure has been a visitor favourite. Fabric covering followed the 2025 fly-in, with first flight targeted for 2026.",
+  "issues": [
+   "mismatch vs DB: status (under restoration; DB on_display)",
+   "variant: museum describes a Ford Model A-powered Pietenpol Air Camper, not explicitly a Grega GN-1; DB GN-1 designation unconfirmed",
+   "serial not published (N291MD from DB only); DB tail_number null"
+  ],
+  "confidence": "medium"
+ }
+}

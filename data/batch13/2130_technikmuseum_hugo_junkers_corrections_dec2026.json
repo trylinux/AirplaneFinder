@@ -1,0 +1,65 @@
+{
+  "museum_id": 2130,
+  "aircraft_patches": [
+    {
+      "id": 18009,
+      "expect": [
+        "Ju 52",
+        null
+      ],
+      "set": {
+        "tail_number": "1Z+BY",
+        "aliases": [
+          "Ju52",
+          "Ju 52/3m",
+          "Tante Ju",
+          "AAC.1",
+          "Auntie Ju",
+          "AuntieJu",
+          "CASA 352",
+          "Iron Annie",
+          "IronAnnie",
+          "TanteJu",
+          "Toucan",
+          "CO+EI",
+          "6791"
+        ]
+      },
+      "why": "Composite per the museum: fuselage W.Nr 6134 coded 1Z+BY; wing from W.Nr 6791 still marked CO+EI."
+    },
+    {
+      "id": 18007,
+      "expect": [
+        "F 13",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "F13",
+          "Junkers F13",
+          "replica"
+        ]
+      },
+      "why": "1:1 replica completed by the museum's working group."
+    },
+    {
+      "id": 18008,
+      "expect": [
+        "J 1",
+        null
+      ],
+      "set": {
+        "aliases": [
+          "J1",
+          "Junkers J1",
+          "Blechesel",
+          "replica"
+        ]
+      },
+      "why": "1:1 replica completed December 2020 by the museum's working group."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}

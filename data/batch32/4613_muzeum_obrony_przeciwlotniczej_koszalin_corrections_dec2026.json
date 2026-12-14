@@ -1,0 +1,19 @@
+{
+  "museum_id": 4613,
+  "aircraft_patches": [
+    {
+      "id": 30096,
+      "expect": [
+        "TS-11",
+        null
+      ],
+      "set": {
+        "tail_number": "1226"
+      },
+      "why": "The Air Force Museum's page for its Koszalin branch gives the Iskra side number 1226 (44th Naval Aviation Base colours)."
+    }
+  ],
+  "exhibit_patches": [],
+  "relinks": [],
+  "deletes": []
+}
