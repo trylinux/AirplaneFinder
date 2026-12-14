@@ -4,6 +4,50 @@
   const compact = value => text(value).replace(/[^a-z0-9]/g, '');
   const located = m => typeof m.latitude === 'number' && typeof m.longitude === 'number' &&
     Number.isFinite(m.latitude) && Number.isFinite(m.longitude) && Math.abs(m.latitude) <= 90 && Math.abs(m.longitude) <= 180;
+  const extentLabels = Object.freeze({
+    complete: 'Complete airframe',
+    cockpit: 'Cockpit / nose section',
+    fuselage: 'Fuselage only',
+    section: 'Partial section',
+    wreckage: 'Wreckage / remains',
+  });
+  const presenceLabels = Object.freeze({
+    confirmed: 'Confirmed by the museum',
+    listed: 'Type listed by the museum',
+    reported: 'Reported by other sources',
+    unverified: 'Not verified',
+  });
+  const presenceOrder = Object.keys(presenceLabels);
+  const dayMs = 86_400_000;
+  // Match AircraftMuseum.presence_effective on UTC calendar dates, even
+  // after the snapshot has spent months on a device without a connection.
+  const confirmationDays = 730;
+  function verificationTime(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return NaN;
+    const time = Date.parse(value + 'T00:00:00Z');
+    return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === value ? time : NaN;
+  }
+  function presenceLevel(exhibit, now = Date.now()) {
+    const level = exhibit.presence_confidence;
+    if (level === 'confirmed') {
+      const checked = verificationTime(exhibit.verified_at);
+      const age = Math.floor(now / dayMs) - checked / dayMs;
+      return age <= confirmationDays ? 'confirmed' : 'listed';
+    }
+    return Object.hasOwn(presenceLabels, level) ? level : 'unverified';
+  }
+  function airframeExtent(aircraft) {
+    return Object.hasOwn(extentLabels, aircraft.completeness) ? aircraft.completeness : null;
+  }
+  function groupExhibits(exhibits, field) {
+    const groups = new Map();
+    for (const exhibit of exhibits) {
+      const id = exhibit[field];
+      if (!groups.has(id)) groups.set(id, []);
+      groups.get(id).push(exhibit);
+    }
+    return groups;
+  }
   function distance(a, b) {
     const rad = Math.PI / 180, lat = (b.latitude - a.latitude) * rad, lon = (b.longitude - a.longitude) * rad;
     const h = Math.sin(lat / 2) ** 2 + Math.cos(a.latitude * rad) * Math.cos(b.latitude * rad) * Math.sin(lon / 2) ** 2;
@@ -13,11 +57,29 @@
     const aircraft = new Map(data.aircraft.map(a => [a.id, a]));
     const museums = new Map(data.museums.map(m => [m.id, m]));
     const types = new Map(data.types.map(t => [t.id, t]));
+    const aircraftExhibits = groupExhibits(data.exhibits, 'aircraft_id');
+    const museumExhibits = groupExhibits(data.exhibits, 'museum_id');
+    const exhibitsForAircraft = id => aircraftExhibits.get(id) || [];
+    const exhibitsAtMuseum = id => museumExhibits.get(id) || [];
     const aircraftText = new Map(data.aircraft.map(a => [a.id, text([a.manufacturer, a.model, a.variant, a.full_designation, a.tail_number, a.construction_number, a.model_name, a.aircraft_name, ...(a.aliases || [])].join(' '))]));
-    function searchAircraft(query) {
+    function searchAircraft(query, {completeness = '', replica = '', presence = ''} = {}) {
       const q = text(query).trim(), c = compact(query);
-      return data.aircraft.filter(a => !q || aircraftText.get(a.id).includes(q) ||
-        (c && compact(a.full_designation || a.model).includes(c)));
+      const minimum = presenceOrder.indexOf(presence);
+      const now = Date.now();
+      return data.aircraft.filter(a => {
+        if (q && !aircraftText.get(a.id).includes(q) &&
+            !(c && compact(a.full_designation || a.model).includes(c))) return false;
+        if (replica === 'true' && a.is_replica !== true) return false;
+        if (replica === 'false' && a.is_replica !== false) return false;
+        if (completeness) {
+          const extent = airframeExtent(a);
+          if (!extent || (completeness === 'partial' ? extent === 'complete' : extent !== completeness)) {
+            return false;
+          }
+        }
+        return minimum < 0 || exhibitsForAircraft(a.id).some(exhibit =>
+          exhibit.display_status === 'on_display' && presenceOrder.indexOf(presenceLevel(exhibit, now)) <= minimum);
+      });
     }
     function searchMuseums(query) {
       const q = text(query).trim();
@@ -72,8 +134,8 @@
       return {origin,targets:unique,stops,radius_miles,max_stops,round_trip,total_straight_line_miles:Math.round(total*10)/10,
         unmatched:[...remaining].map(i=>({label:unique[i].label,reason:reasons[i]})),catalog_id:data.meta.catalog_id,revision:data.meta.revision};
     }
-    return {data,aircraft,museums,types,searchAircraft,searchMuseums,nearest,plan};
+    return {data,aircraft,museums,types,exhibitsForAircraft,exhibitsAtMuseum,searchAircraft,searchMuseums,nearest,plan};
   }
-  root.OfflineCatalog = {create,distance,located};
+  root.OfflineCatalog = {create,distance,located,extentLabels,presenceLabels,airframeExtent,presenceLevel,verificationTime};
   if(typeof module!=='undefined')module.exports=root.OfflineCatalog;
 })(globalThis);

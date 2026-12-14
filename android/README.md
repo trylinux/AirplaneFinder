@@ -11,6 +11,9 @@ credentials, `local.properties`, and build outputs do not.
 
 - Aircraft/museum search, sorting, museum country filtering, detail pages, type
   descriptions, published histories and facts from the local catalog.
+- Offline aircraft filters for extent, original or replica, and minimum
+  presence confidence. Aircraft and museum detail screens show exhibit status,
+  confidence, verification date, and a link to the evidence when available.
 - Offline museum globe using the website's bundled country/state boundaries.
 - Near Me using device location or entered coordinates; restricted museums are
   excluded by default and can be explicitly included.
@@ -98,6 +101,13 @@ v1 reader expect the snapshot document's fixed metadata fields and collections.
 Changing that top-level document requires a new schema version and compatible
 readers.
 
+Current v1 aircraft records carry `completeness` and `is_replica`. Exhibit
+records carry `presence_confidence`, `presence_effective`, `verified_at`,
+and `verified_url`. These fields are additive inside each record. Older
+snapshots and the bundled research seed still open. The app shows missing
+airframe classifications as unrecorded and missing presence as unverified.
+Confirmation older than 730 days counts as listed, even while offline.
+
 Until deployed and published, the existing website may return 404/503. The app
 reports that state and keeps the bundled catalog. No production deployment or
 publication is performed by building the Android project.
@@ -117,7 +127,8 @@ snapshot protocol, not a timestamp-based incremental feed.
 
 ## Tests
 
-Backend publication, privacy, deletion, ETag, and type-resolution checks:
+Backend publication, privacy, deletion, ETag, type resolution, and offline
+search and planning parity checks:
 
 ```sh
 python -m pytest tests/test_offline_catalog.py tests/test_android_planner.py
@@ -146,7 +157,8 @@ The fixture is intended only for local tests; it includes a mutation route for
 testing catalog deletion propagation.
 
 The WebView smoke driver uses Playwright's Android support with a running debug
-app on `emulator-5554` (override with `ANDROID_SERIAL`). Run from the repository
+app on `emulator-5554` (override with `ANDROID_SERIAL`). For an isolated debug
+install, set `ANDROID_TEST_PACKAGE` to its package name. Run from the repository
 root with Playwright available to Node:
 
 ```sh
@@ -159,7 +171,10 @@ node tests/browser/android_offline.cjs location
 ```
 
 For update testing, install the fixture-configured build without clearing its
-data, start the fixture server, and run the `sync` phase. POST to
+test data, start the fixture server, and run the `sync` phase. Enable airplane
+mode, reopen the app, and run `evidence` to check filters, classifications,
+source links, and expired confirmations from the local snapshot. Restore
+connectivity, POST to
 `http://127.0.0.1:5058/__test__/delete-aircraft`, then run `deleted`. These phases
 verify replacement/deletion, inert HTML-like catalog content, and preservation
 of the trip created by `seed`. Restore the default production-URL build after

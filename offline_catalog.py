@@ -18,6 +18,7 @@ from sqlalchemy.orm import Session, selectinload
 from models import (db, Aircraft, Museum, AircraftMuseum, AircraftType,
                     AircraftFact, AircraftHistoryEvent, type_match_key,
                     manufacturer_matches)
+from validation import safe_http_url
 
 SCHEMA_VERSION = 1
 KINDS = ('aircraft', 'museums', 'exhibits', 'types', 'facts', 'history')
@@ -47,6 +48,15 @@ def resolve_types(aircraft, types):
         row['type_id'] = min(candidates)[1] if candidates else None
 
 
+def _exhibit_record(link):
+    presence = link.presence_dict()
+    presence['verified_url'] = safe_http_url(presence['verified_url'])
+    return {
+        'id': link.id, 'aircraft_id': link.aircraft_id, 'museum_id': link.museum_id,
+        'display_status': link.display_status, 'notes': link.notes, **presence,
+    }
+
+
 def database_snapshot():
     """One repeatable-read transaction, with no account or unpublished data."""
     isolation = 'REPEATABLE READ' if db.engine.dialect.name in ('mysql', 'mariadb') else 'SERIALIZABLE'
@@ -55,8 +65,7 @@ def database_snapshot():
             payload = {
                 'aircraft': [a.to_dict() for a in session.query(Aircraft).options(selectinload(Aircraft.aliases)).order_by(Aircraft.id)],
                 'museums': [m.to_dict() for m in session.query(Museum).order_by(Museum.id)],
-                'exhibits': [{key: getattr(e, key) for key in ('id', 'aircraft_id', 'museum_id', 'display_status', 'notes')}
-                             for e in session.query(AircraftMuseum).order_by(AircraftMuseum.id)],
+                'exhibits': [_exhibit_record(link) for link in session.query(AircraftMuseum).order_by(AircraftMuseum.id)],
                 'types': [t.to_dict() for t in session.query(AircraftType).options(selectinload(AircraftType.aliases))
                           .filter_by(is_published=True).order_by(AircraftType.id)],
                 'facts': [{'id': f.id, 'aircraft_id': f.aircraft_id, 'fact': f.fact,
