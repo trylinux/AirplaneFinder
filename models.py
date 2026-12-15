@@ -1341,6 +1341,183 @@ class MuseumCitation(_CitationMixin, db.Model):
     museum = db.relationship("Museum", back_populates="citations")
 
 
+# ── Museum events ─────────────────────────────────────────────────────
+#
+# Airshows, fly-ins and flying days tied to museums. One MuseumEvent is a
+# recurring SERIES ("Duxford Battle of Britain Air Show"); its hosts link
+# it to one or more museums and its dates hold one row per year. See
+# migrate_museum_events.sql for why it is shaped this way.
+
+EVENT_CATEGORY_LABELS = {
+    "airshow": "Air show",
+    "fly_in": "Fly-in",
+    "flying_day": "Flying day",
+    "open_house": "Open house",
+    "expo": "Expo",
+    "other": "Event",
+}
+EVENT_CATEGORY_VALUES = frozenset(EVENT_CATEGORY_LABELS)
+
+# Status of the series as a whole. A single cancelled year is
+# MuseumEventDate.cancelled, not a paused series.
+EVENT_STATUS_LABELS = {
+    "active": "Active",
+    "limited": "Limited operations",
+    "paused": "Paused",
+    "discontinued": "Discontinued",
+}
+EVENT_STATUS_VALUES = frozenset(EVENT_STATUS_LABELS)
+
+# host     the museum runs the event
+# on_site  the event happens at or beside the museum, run by someone else
+EVENT_ROLE_LABELS = {"host": "Hosted by the museum", "on_site": "Held on site"}
+EVENT_ROLE_VALUES = frozenset(EVENT_ROLE_LABELS)
+
+
+class MuseumEvent(db.Model):
+    __tablename__ = "museum_events"
+
+    id = db.Column(db.Integer, primary_key=True)
+    slug = db.Column(db.String(80), nullable=False, unique=True)
+    name = db.Column(db.String(200), nullable=False)
+    category = db.Column(db.String(20), nullable=False, default="airshow")
+    type_label = db.Column(db.String(80))
+    status = db.Column(db.String(20), nullable=False, default="active")
+    frequency = db.Column(db.String(120))
+    website = db.Column(db.String(500))
+    description = db.Column(db.Text)
+    created_at = db.Column(db.DateTime, server_default=db.func.now())
+    updated_at = db.Column(db.DateTime, server_default=db.func.now(), onupdate=db.func.now())
+
+    hosts = db.relationship("MuseumEventHost", back_populates="event",
+                            cascade="all, delete-orphan", passive_deletes=True)
+    dates = db.relationship("MuseumEventDate", back_populates="event",
+                            cascade="all, delete-orphan", passive_deletes=True,
+                            order_by="MuseumEventDate.year")
+
+    @property
+    def category_label(self):
+        return EVENT_CATEGORY_LABELS.get(self.category, "Event")
+
+    @property
+    def status_label(self):
+        return EVENT_STATUS_LABELS.get(self.status, self.status)
+
+    def next_date(self, today):
+        """The first year that has not finished yet, or None.
+
+        A dated year counts until its end_date has passed. An undated
+        ("TBA") year counts while its year is current or ahead -- a 2026 TBA
+        seen in 2027 is history, not an announcement.
+        """
+        for d in self.dates:
+            if d.end_date is not None:
+                if d.end_date >= today:
+                    return d
+            elif d.year >= today.year and not d.cancelled:
+                return d
+        return None
+
+    def last_date(self, today):
+        """The most recent year that actually happened (dated and over)."""
+        held = [d for d in self.dates
+                if d.end_date is not None and d.end_date < today and not d.cancelled]
+        return held[-1] if held else None
+
+    def to_dict(self, include_hosts=True):
+        out = {
+            "id": self.id,
+            "slug": self.slug,
+            "name": self.name,
+            "category": self.category,
+            "type_label": self.type_label,
+            "status": self.status,
+            "frequency": self.frequency,
+            "website": safe_http_url(self.website),
+            "description": self.description,
+            "dates": [d.to_dict() for d in self.dates],
+        }
+        if include_hosts:
+            out["hosts"] = [h.to_dict() for h in self.hosts]
+        return out
+
+
+class MuseumEventHost(db.Model):
+    __tablename__ = "museum_event_hosts"
+    __table_args__ = (
+        db.UniqueConstraint("event_id", "museum_id", name="uq_event_host"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    event_id = db.Column(db.Integer, db.ForeignKey("museum_events.id", ondelete="CASCADE"),
+                         nullable=False)
+    museum_id = db.Column(db.Integer, db.ForeignKey("museums.id", ondelete="CASCADE"),
+                          nullable=False, index=True)
+    role = db.Column(db.String(10), nullable=False, default="host")
+
+    event = db.relationship("MuseumEvent", back_populates="hosts")
+    museum = db.relationship("Museum")
+
+    @property
+    def role_label(self):
+        return EVENT_ROLE_LABELS.get(self.role, self.role)
+
+    def to_dict(self):
+        return {"museum_id": self.museum_id,
+                "museum_name": self.museum.name if self.museum else None,
+                "role": self.role}
+
+
+class MuseumEventDate(db.Model):
+    __tablename__ = "museum_event_dates"
+    __table_args__ = (
+        db.UniqueConstraint("event_id", "year", name="uq_event_year"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    event_id = db.Column(db.Integer, db.ForeignKey("museum_events.id", ondelete="CASCADE"),
+                         nullable=False)
+    year = db.Column(db.SmallInteger, nullable=False)
+    start_date = db.Column(db.Date, index=True)
+    end_date = db.Column(db.Date)
+    date_text = db.Column(db.String(160))
+    note = db.Column(db.String(160))
+    tentative = db.Column(db.Boolean, nullable=False, default=False)
+    cancelled = db.Column(db.Boolean, nullable=False, default=False)
+
+    event = db.relationship("MuseumEvent", back_populates="dates")
+
+    @property
+    def is_dated(self):
+        return self.start_date is not None
+
+    @property
+    def label(self):
+        """Human date: '11–12 Sep 2027', '5 Jun 2027', '30 Jul – 1 Aug 2027'."""
+        if not self.is_dated:
+            return self.date_text or str(self.year)
+        s, e = self.start_date, self.end_date or self.start_date
+        if s == e:
+            return f"{s.day} {s:%b %Y}"
+        if (s.year, s.month) == (e.year, e.month):
+            return f"{s.day}–{e.day} {e:%b %Y}"
+        if s.year == e.year:
+            return f"{s.day} {s:%b} – {e.day} {e:%b %Y}"
+        return f"{s.day} {s:%b %Y} – {e.day} {e:%b %Y}"
+
+    def to_dict(self):
+        return {
+            "year": self.year,
+            "start_date": self.start_date.isoformat() if self.start_date else None,
+            "end_date": self.end_date.isoformat() if self.end_date else None,
+            "date_text": self.date_text,
+            "note": self.note,
+            "tentative": bool(self.tentative),
+            "cancelled": bool(self.cancelled),
+            "label": self.label,
+        }
+
+
 class TypeHistory(db.Model):
     """The long-form history of one aircraft type: the Learn page.
 

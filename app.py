@@ -49,6 +49,7 @@ from models import (
     AircraftTemplate, AircraftTemplateAlias,
     AircraftType, AircraftTypeAlias, type_match_key, manufacturer_matches,
     Source, AircraftCitation, MuseumCitation,
+    MuseumEvent, MuseumEventHost,
     join_designation, split_designations,
     AIRFRAME_COMPLETENESS_VALUES, AIRFRAME_COMPLETENESS_DEFAULT,
     PRESENCE_CONFIDENCE_ORDER, PRESENCE_CONFIDENCE_VALUES, PRESENCE_STALE_DAYS,
@@ -61,6 +62,7 @@ from validation import safe_http_url, model_text_errors, alias_errors
 from catalog_identity import is_usable_construction_number
 from validators import http_url_error
 import citations as cite
+import museum_events as mevents
 
 
 # ══════════════════════════════════════════════
@@ -1037,9 +1039,12 @@ def museum_detail_page(museum_id):
         lnk.aircraft.tail_number or "",
     ))
     record_sources, batch_sources = cite.split_citations(cite.load_citations(museum))
+    events = mevents.events_for_museum(museum_id)
     return render_template("museum_detail.html", museum=museum, links=links,
                            learn_types=_learn_types_for([lnk.aircraft for lnk in links]),
-                           record_sources=record_sources, batch_sources=batch_sources)
+                           record_sources=record_sources, batch_sources=batch_sources,
+                           events=events,
+                           next_event=next((e for e in events if e["upcoming"]), None))
 
 
 # ══════════════════════════════════════════════
@@ -2350,6 +2355,75 @@ def museum_search_compat():
 @app.route("/api/museums/<int:museum_id>")
 def museum_detail_compat(museum_id):
     return api_museum_detail(museum_id)
+
+
+# ══════════════════════════════════════════════
+# Museum events (airshows, fly-ins, flying days)
+# ══════════════════════════════════════════════
+#
+# Reads are public. Writes are admin-only and keyed by slug with PUT
+# semantics, so scripts/import_events.py can re-run a whole file safely:
+# an unchanged event is a no-op and a changed one is replaced, never
+# duplicated. Rules live in museum_events.py.
+
+@app.route("/api/v1/museums/<int:museum_id>/events")
+def api_museum_events(museum_id):
+    """Events at one museum, soonest first, with next/last date resolved."""
+    Museum.query.get_or_404(museum_id)
+    items = mevents.events_for_museum(museum_id)
+    return jsonify({"results": [
+        {**it["event"].to_dict(),
+         "role": it["role"],
+         "next_date": it["next"].to_dict() if it["next"] else None,
+         "last_date": it["last"].to_dict() if it["last"] else None,
+         "upcoming": it["upcoming"]}
+        for it in items
+    ]})
+
+
+@app.route("/api/v1/events")
+def api_events():
+    """All events, by slug. ``?museum_id=`` narrows to one museum's hosts."""
+    q = MuseumEvent.query.order_by(MuseumEvent.slug)
+    museum_id = request.args.get("museum_id", type=int)
+    if museum_id:
+        q = q.join(MuseumEventHost).filter(MuseumEventHost.museum_id == museum_id)
+    page = request.args.get("page", 1, type=int)
+    per_page = max(1, min(request.args.get("per_page", 100, type=int), 200))
+    p = q.paginate(page=page, per_page=per_page, error_out=False)
+    return jsonify({"results": [e.to_dict() for e in p.items],
+                    "total": p.total, "page": p.page, "pages": p.pages})
+
+
+@app.route("/api/v1/events/<slug>")
+def api_event_detail(slug):
+    ev = MuseumEvent.query.filter_by(slug=slug).first_or_404()
+    return jsonify(ev.to_dict())
+
+
+@app.route("/api/v1/events/<slug>", methods=["PUT"])
+@api_auth_required("admin")
+def api_put_event(slug):
+    """Create or replace an event. hosts and dates are the complete set."""
+    clean, err = mevents.validate_event_payload(request.get_json(silent=True), slug)
+    if err:
+        return jsonify({"error": err}), 400
+    ev, created = mevents.apply_event(clean)
+    db.session.commit()
+    user = _get_effective_user()
+    change_log.info(f"EVENT_{'CREATE' if created else 'UPDATE'} slug={ev.slug} "
+                    f"museums={','.join(str(h.museum_id) for h in ev.hosts)} by={user.username}")
+    return jsonify(ev.to_dict()), (201 if created else 200)
+
+
+@app.route("/api/v1/events/<slug>", methods=["DELETE"])
+@api_auth_required("admin")
+def api_delete_event(slug):
+    ev = MuseumEvent.query.filter_by(slug=slug).first_or_404()
+    db.session.delete(ev)
+    db.session.commit()
+    change_log.info(f"EVENT_DELETE slug={slug} by={_get_effective_user().username}")
+    return jsonify({"deleted": slug})
 
 @app.route("/api/museums/regions")
 def museum_regions_compat():

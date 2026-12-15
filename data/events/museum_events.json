@@ -1,0 +1,5976 @@
+{
+  "generated_from": "air_museum_airshows.csv",
+  "events": [
+    {
+      "slug": "aaa-apm-annual-invitational-homecoming-fly-in",
+      "name": "AAA/APM Annual Invitational Homecoming Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In Airshow",
+      "status": "active",
+      "frequency": "Annual (Labor Day Week)",
+      "website": "https://antiqueairfield.com/fly-in/",
+      "description": "One of America's oldest antique airplane fly-ins hosted by Antique Airplane Association & Airpower Museum at Antique Airfield.",
+      "hosts": [
+        {
+          "museum_id": 3742,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-02",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-01",
+          "end_date": "2027-09-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "aero-friedrichshafen",
+      "name": "AERO Friedrichshafen",
+      "category": "expo",
+      "type_label": "Aviation Expo & Airshow",
+      "status": "active",
+      "frequency": "Annual (April)",
+      "website": "https://www.aero-expo.com/",
+      "description": "Europe's leading general aviation show held at Friedrichshafen Airport adjacent to Dornier Museum (also Klassikwelt Bodensee in June).",
+      "hosts": [
+        {
+          "museum_id": 2117,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-22",
+          "end_date": "2026-04-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "aero-gatineau-ottawa-airshow",
+      "name": "AERO Gatineau-Ottawa Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://aerogatineauottawa.com/",
+      "description": "Major Canadian heritage & military airshow at Gatineau-Ottawa Executive Airport anchored by Vintage Wings of Canada.",
+      "hosts": [
+        {
+          "museum_id": 2834,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-18",
+          "end_date": "2026-09-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-10",
+          "end_date": "2027-09-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "air-festa-hamamatsu",
+      "name": "Air Festa Hamamatsu (JASDF Open House)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://www.mod.go.jp/asdf/airpark/",
+      "description": "Annual JASDF Hamamatsu Air Base air festival adjacent to JASDF Hamamatsu Air Park museum (Blue Impulse regular performer).",
+      "hosts": [
+        {
+          "museum_id": 37,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-25",
+          "end_date": "2026-10-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "air-military-museum-of-the-ozarks-annual-fly-in",
+      "name": "Air & Military Museum of the Ozarks Annual Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual",
+      "website": "https://www.ammomuseum.com/fly-in/",
+      "description": "Annual community fly-in and open house at Springfield-Branson National Airport.",
+      "hosts": [
+        {
+          "museum_id": 365,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "airshow-london-skydrive",
+      "name": "Airshow London - SkyDrive",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late August)",
+      "website": "https://airshowlondon.com/",
+      "description": "Canada's major drive-in military & heritage airshow at London International Airport adjacent to Jet Aircraft Museum.",
+      "hosts": [
+        {
+          "museum_id": 2698,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-21",
+          "end_date": "2026-08-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-20",
+          "end_date": "2027-08-22",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "airshow-of-the-cascades",
+      "name": "Airshow of the Cascades",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late August)",
+      "website": "https://cascadeairshow.com/",
+      "description": "27th annual airshow at Madras Municipal Airport featuring warbirds from the on-site Erickson Aircraft Collection.",
+      "hosts": [
+        {
+          "museum_id": 767,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-28",
+          "end_date": "2026-08-29",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-27",
+          "end_date": "2027-08-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "altenrhein-airfield-heritage-flying-events",
+      "name": "Altenrhein Airfield Heritage & Flying Events",
+      "category": "airshow",
+      "type_label": "Heritage Airshow / Flying Event",
+      "status": "active",
+      "frequency": "Periodic",
+      "website": "https://www.fliegermuseum.ch/",
+      "description": "Home of FFA Museum Altenrhein's airworthy Swiss vintage jet & prop fleet; celebrated St. Gallen-Altenrhein centennial airshow.",
+      "hosts": [
+        {
+          "museum_id": 3895,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "2026 (100 Years Altenrhein Centennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Periodic)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "antique-fly-in-at-massey-aerodrome",
+      "name": "Antique Fly-In at Massey Aerodrome",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Mid-June)",
+      "website": "https://www.masseyaero.org/",
+      "description": "Annual Potomac Antique Aero Squadron judged antique airplane fly-in hosted at Massey Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 3390,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "June 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-19",
+          "end_date": "2027-06-19",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "atlanta-air-show",
+      "name": "Atlanta Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://airshowatlanta.com/",
+      "description": "Held at Atlanta Regional Airport - Falcon Field directly at CAF Airbase Georgia, which participates with its WWII warbird fleet.",
+      "hosts": [
+        {
+          "museum_id": 3292,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-31",
+          "end_date": "2026-11-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-16",
+          "end_date": "2027-10-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "aviodrome-fly-ins-aviation-events",
+      "name": "Aviodrome Fly-Ins & Aviation Events",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Seasonal",
+      "website": "https://www.aviodrome.nl/",
+      "description": "Dutch national aviation theme park & museum at Lelystad Airport hosting periodic fly-ins (note: FSWeekend moved to Expo Houten).",
+      "hosts": [
+        {
+          "museum_id": 3942,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Seasonal 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Seasonal 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "beech-party-fly-in",
+      "name": "Beech Party Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Mid-October)",
+      "website": "https://beechcrafthm.org/",
+      "description": "Annual multi-day Beechcraft fly-in, formation flying, and heritage gathering at Tullahoma Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 3514,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "October 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-14",
+          "end_date": "2027-10-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "biggest-little-air-show",
+      "name": "Biggest Little Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://www.hiller.org/event/biggest-little-air-show/",
+      "description": "Family-focused airshow and aerial demonstrations at San Carlos Airport hosted by Hiller Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 56,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-13",
+          "end_date": "2026-06-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Mid-June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "biplanes-bands-cruise-in",
+      "name": "Biplanes, Bands & Cruise-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Flight Demo",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://goldenageair.org/",
+      "description": "Vintage biplane fly-in and museum aircraft flight demonstrations at Grimes Airfield.",
+      "hosts": [
+        {
+          "museum_id": 3174,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-19",
+          "end_date": "2026-06-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "blackpool-air-show",
+      "name": "Blackpool Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (August)",
+      "website": "https://www.visitblackpool.com/things-to-do/events/blackpool-air-show/",
+      "description": "Major seaside airshow operating out of Blackpool Airport where Hangar 42 Spitfire Visitor Centre is based.",
+      "hosts": [
+        {
+          "museum_id": 1922,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-08",
+          "end_date": "2026-08-09",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "bluebonnet-air-show",
+      "name": "Bluebonnet Air Show",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (March)",
+      "website": "https://www.bluebonnetairshow.com/",
+      "description": "35th annual Bluebonnet Airshow hosted by CAF Highland Lakes Squadron at Burnet Municipal Airport.",
+      "hosts": [
+        {
+          "museum_id": 184,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-03-21",
+          "end_date": "2026-03-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-03-20",
+          "end_date": "2027-03-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "breighton-vintage-fly-ins-open-days",
+      "name": "Breighton Vintage Fly-Ins & Open Days",
+      "category": "fly_in",
+      "type_label": "Fly-In / Flying Display",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.realaero.com/",
+      "description": "Vintage fly-ins and flying demonstrations hosted by Real Aeroplane Company / Museum at Breighton Airfield.",
+      "hosts": [
+        {
+          "museum_id": 1889,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "british-columbia-aviation-museum-open-house",
+      "name": "British Columbia Aviation Museum Open House",
+      "category": "fly_in",
+      "type_label": "Fly-In / Open House Airshow",
+      "status": "active",
+      "frequency": "Annual (BC Day Weekend, August)",
+      "website": "https://bcam.net/calendar/open-house/",
+      "description": "Annual museum open house at Victoria International Airport featuring visiting flying displays (2026 included Snowbirds appearance).",
+      "hosts": [
+        {
+          "museum_id": 2714,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-02",
+          "end_date": "2026-08-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Early August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "bucharest-international-air-show",
+      "name": "Bucharest International Air Show (BIAS)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late August)",
+      "website": "https://biasairshow.ro/",
+      "description": "Romania's largest airshow at Bucharest-Băneasa Airport near Muzeul Naţional al Aviaţiei Române.",
+      "hosts": [
+        {
+          "museum_id": 4893,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-28",
+          "end_date": "2026-08-29",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "caf-aviation-discovery-fest",
+      "name": "CAF Aviation Discovery Fest",
+      "category": "expo",
+      "type_label": "Airshow & Warbird Expo",
+      "status": "active",
+      "frequency": "Annual (November)",
+      "website": null,
+      "description": "Flagship CAF headquarters event at Dallas Executive Airport featuring warbird flying demonstrations, rides, and living history.",
+      "hosts": [
+        {
+          "museum_id": 164,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-11-06",
+          "end_date": "2026-11-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (November 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "caf-high-sky-wing-airsho",
+      "name": "CAF High Sky Wing AIRSHO",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://www.airsho.org/",
+      "description": "Classic WWII warbird airshow hosted by CAF High Sky Wing at Midland International Air & Space Port (35th Anniversary in 2026).",
+      "hosts": [
+        {
+          "museum_id": 182,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-12",
+          "end_date": "2026-09-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "caf-wings-over-houston-airshow",
+      "name": "CAF Wings Over Houston Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://wingsoverhouston.com/",
+      "description": "Flagship CAF airshow at Ellington Airport co-produced by CAF Houston Wing, Gulf Coast Wing, and Tora! Tora! Tora!; U.S. Navy Blue Angels headline 2027.",
+      "hosts": [
+        {
+          "museum_id": 185,
+          "role": "on_site"
+        },
+        {
+          "museum_id": 162,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-31",
+          "end_date": "2026-11-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-16",
+          "end_date": "2027-10-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "canadian-warplane-heritage-museum-warbird-fly-in-flying-events",
+      "name": "Canadian Warplane Heritage Museum Warbird Fly-In & Flying Events",
+      "category": "fly_in",
+      "type_label": "Warbird Fly-In / Flying Display",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.warplane.com/events/upcoming-events.aspx",
+      "description": "Seasonal flying displays and themed warbird fly-ins at Hamilton International Airport (home of one of two flying Avro Lancasters).",
+      "hosts": [
+        {
+          "museum_id": 2695,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "castle-airfest-family-fun-day",
+      "name": "Castle AirFest & Family Fun Day",
+      "category": "airshow",
+      "type_label": "Airshow / AirFest",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://www.flycastleairport.com/airfest-2026",
+      "description": "Annual aviation festival and flight displays at Castle Airport adjacent to Castle Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 43,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-17",
+          "end_date": "2026-10-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "cavalcade-of-planes",
+      "name": "Cavalcade of Planes",
+      "category": "fly_in",
+      "type_label": "Airshow & Fly-In",
+      "status": "active",
+      "frequency": "Annual (Early June)",
+      "website": "https://www.cavalcadeofplanes.com/",
+      "description": "Annual airshow and warbird/classic aircraft festival hosted by Illinois Aviation Museum at Bolingbrook's Clow International Airport.",
+      "hosts": [
+        {
+          "museum_id": 3616,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-06",
+          "end_date": "2026-06-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-05",
+          "end_date": "2027-06-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "chico-air-museum-annual-fly-in",
+      "name": "Chico Air Museum Annual Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Autumn)",
+      "website": "https://www.chicoairmuseum.org/",
+      "description": "Annual regional fly-in and community open house at Chico Municipal Airport.",
+      "hosts": [
+        {
+          "museum_id": 62,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Fall 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Fall 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "chili-fest-fly-in",
+      "name": "Chili Fest Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Early May)",
+      "website": "https://www.masseyaero.org/",
+      "description": "Grass-field antique/classic aircraft fly-in and museum open house at Massey Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 3390,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "May 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-08",
+          "end_date": "2027-05-08",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "city-of-norwich-aviation-museum-wings-wheels",
+      "name": "City of Norwich Aviation Museum Wings & Wheels",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels",
+      "status": "active",
+      "frequency": "Annual (Early July)",
+      "website": "https://www.cnam.org.uk/",
+      "description": "Annual Wings & Wheels weekend at Norwich Airport hosted by City of Norwich Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 1828,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-04",
+          "end_date": "2026-07-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Early July 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "classics-of-the-sky-airshow",
+      "name": "Classics of the Sky Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (January)",
+      "website": "https://www.classicflyersnz.com/",
+      "description": "Annual summer airshow hosted by Classic Flyers NZ at Tauranga Airport.",
+      "hosts": [
+        {
+          "museum_id": 2958,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "January 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-01-23",
+          "end_date": "2027-01-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "danmarks-flymuseum-summer-flying-evenings",
+      "name": "Danmarks Flymuseum Summer Flying Evenings (Flyveaftener)",
+      "category": "flying_day",
+      "type_label": "Flying Display Series",
+      "status": "active",
+      "frequency": "Annual (Summer Series)",
+      "website": "https://flymuseum.dk/",
+      "description": "Seasonal evening flying demonstrations of the museum's airworthy Danish aviation collection at Stauning Airport.",
+      "hosts": [
+        {
+          "museum_id": 3067,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Seasonal (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "defenders-of-liberty-air-show",
+      "name": "Defenders of Liberty Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (Odd years, Spring)",
+      "website": "https://www.defendersoflibertyairshow.com/",
+      "description": "Barksdale AFB Open House & Air Show held on base alongside Barksdale Global Power Museum.",
+      "hosts": [
+        {
+          "museum_id": 47,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-04-03",
+          "end_date": "2027-04-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "dumfries-galloway-aviation-museum-wings-wheels-day",
+      "name": "Dumfries & Galloway Aviation Museum Wings & Wheels Day",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels",
+      "status": "active",
+      "frequency": "Annual (Late September)",
+      "website": "https://www.dumfriesaviationmuseum.com/",
+      "description": "Annual Wings & Wheels day hosted at former RAF Dumfries.",
+      "hosts": [
+        {
+          "museum_id": 1871,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-27",
+          "end_date": "2026-09-27",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-battle-of-britain-air-show",
+      "name": "Duxford Battle of Britain Air Show",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-September)",
+      "website": "https://www.iwm.org.uk/airshows/duxford-battle-of-britain-airshow",
+      "description": "Premier 2-day WWII warbird airshow commemorating the Battle of Britain with mass Spitfire & Hurricane formations.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-12",
+          "end_date": "2026-09-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-11",
+          "end_date": "2027-09-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-flying-days-d-day",
+      "name": "Duxford Flying Days: D-Day",
+      "category": "flying_day",
+      "type_label": "Flying Day",
+      "status": "active",
+      "frequency": "Annual (Early June)",
+      "website": "https://www.iwm.org.uk/airshows",
+      "description": "D-Day commemorative flying day hosted by IWM Duxford.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-06",
+          "end_date": "2026-06-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-05",
+          "end_date": "2027-06-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-flying-days-the-americans",
+      "name": "Duxford Flying Days: The Americans",
+      "category": "flying_day",
+      "type_label": "Flying Day",
+      "status": "active",
+      "frequency": "Annual (Late July)",
+      "website": "https://www.iwm.org.uk/airshows",
+      "description": "Themed flying display celebrating U.S. aviation heritage at IWM Duxford.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-24",
+          "end_date": "2026-07-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-30",
+          "end_date": "2027-07-30",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-flying-days-ve-day",
+      "name": "Duxford Flying Days: VE Day",
+      "category": "flying_day",
+      "type_label": "Flying Day",
+      "status": "active",
+      "frequency": "Annual (Early May)",
+      "website": "https://www.iwm.org.uk/airshows",
+      "description": "Themed afternoon flying display and living history day hosted by IWM Duxford.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-09",
+          "end_date": "2026-05-09",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-08",
+          "end_date": "2027-05-08",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-flying-evening",
+      "name": "Duxford Flying Evening",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (August)",
+      "website": "https://www.iwm.org.uk/airshows/events/duxford-flying-evening",
+      "description": "Twilight flying display at IWM Duxford.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-22",
+          "end_date": "2026-08-22",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-14",
+          "end_date": "2027-08-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-flying-finale",
+      "name": "Duxford Flying Finale",
+      "category": "flying_day",
+      "type_label": "Flying Day",
+      "status": "active",
+      "frequency": "Annual (Early October)",
+      "website": "https://www.iwm.org.uk/airshows/events/duxford-flying-finale",
+      "description": "Season-closing flying display day at IWM Duxford.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-03",
+          "end_date": "2026-10-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-02",
+          "end_date": "2027-10-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "duxford-summer-air-show",
+      "name": "Duxford Summer Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (June / July)",
+      "website": "https://www.iwm.org.uk/airshows/duxford-summer-air-show",
+      "description": "Flagship 2-day summer airshow at IWM Duxford featuring warbirds, modern military acts, and aerobatics.",
+      "hosts": [
+        {
+          "museum_id": 34,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-04",
+          "end_date": "2026-07-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-19",
+          "end_date": "2027-06-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "eaa-airventure-oshkosh",
+      "name": "EAA AirVenture Oshkosh",
+      "category": "fly_in",
+      "type_label": "Airshow & Fly-In",
+      "status": "active",
+      "frequency": "Annual (Late July)",
+      "website": "https://www.eaa.org/airventure",
+      "description": "World's largest aviation celebration and airshow at Wittman Regional Airport, adjacent to EAA Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 30,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-20",
+          "end_date": "2026-07-26",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-26",
+          "end_date": "2027-08-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "east-kirkby-air-show",
+      "name": "East Kirkby Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late July / Early August)",
+      "website": "https://www.lincsaviation.co.uk/events/",
+      "description": "Annual airshow at Lincolnshire Aviation Heritage Centre featuring flying displays and Avro Lancaster NX611 'Just Jane' taxy runs.",
+      "hosts": [
+        {
+          "museum_id": 1924,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-01",
+          "end_date": "2026-08-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-31",
+          "end_date": "2027-07-31",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "el-reno-airport-fly-in-community-day",
+      "name": "El Reno Airport Fly-In & Community Day",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://www.thecaldwellcollection.org/",
+      "description": "Annual community fly-in and vintage biplane flying day at Mustang Field with The Caldwell Collection.",
+      "hosts": [
+        {
+          "museum_id": 231,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-10",
+          "end_date": "2026-10-10",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "estonian-aviation-days",
+      "name": "Estonian Aviation Days (Eesti Lennupäevad)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://www.lennundusmuuseum.ee/en/estonian-aviation-days/",
+      "description": "The largest annual airshow in the Baltics, hosted directly on the grounds of the Estonian Aviation Museum near Tartu.",
+      "hosts": [
+        {
+          "museum_id": 4962,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-06",
+          "end_date": "2026-06-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-12",
+          "end_date": "2027-06-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "fagen-fighters-fly-ins-warbird-events",
+      "name": "Fagen Fighters Fly-Ins & Warbird Events",
+      "category": "fly_in",
+      "type_label": "Warbird Fly-In / Demo",
+      "status": "active",
+      "frequency": "Seasonal (Summer)",
+      "website": "https://www.fagenfighterswwiimuseum.org/",
+      "description": "Working WWII warbird museum at Granite Falls Municipal Airport hosting periodic fly-ins, reenactor encampments, and weather-permitting warbird flights.",
+      "hosts": [
+        {
+          "museum_id": 3733,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "fall-wings-wheels-fly-in",
+      "name": "Fall Wings & Wheels Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In Airshow",
+      "status": "active",
+      "frequency": "Annual (November)",
+      "website": "https://pioneerflightmuseum.org/aerodrome/fall-wings-wheels-fly-in/",
+      "description": "Autumn vintage aircraft fly-in and classic vehicle show at Old Kingsbury Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 175,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (November 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "fargo-airsho",
+      "name": "Fargo AirSho",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (Odd years, August)",
+      "website": "https://fargoairmuseum.org/",
+      "description": "Major biennial airshow at Hector International Airport next to Fargo Air Museum; USAF Thunderbirds headlining 2027.",
+      "hosts": [
+        {
+          "museum_id": 3750,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-08-21",
+          "end_date": "2027-08-22",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "farnborough-international-airshow",
+      "name": "Farnborough International Airshow",
+      "category": "expo",
+      "type_label": "Airshow & Trade Expo",
+      "status": "active",
+      "frequency": "Biennial (Even years, July)",
+      "website": "https://www.farnboroughairshow.com/",
+      "description": "World-renowned biennial international airshow at Farnborough Airport directly adjacent to Farnborough Air Sciences Trust (FAST) Museum.",
+      "hosts": [
+        {
+          "museum_id": 2000,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-20",
+          "end_date": "2026-07-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2028,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "2028 (Biennial, even years)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "fio-monthly-historic-aircraft-flying-exhibition",
+      "name": "FIO Monthly Historic Aircraft Flying Exhibition (Exhibición de Vuelo)",
+      "category": "flying_day",
+      "type_label": "Flying Display Series",
+      "status": "active",
+      "frequency": "Monthly (1st Sunday, excl. Jan & Aug)",
+      "website": "https://fio.es/",
+      "description": "Scheduled monthly flying display of Spain's premier airworthy historic aircraft collection at Madrid-Cuatro Vientos Airport.",
+      "hosts": [
+        {
+          "museum_id": 4644,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Monthly (1st Sunday, Feb-Jul & Sep-Dec 2026)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Monthly (1st Sunday, Feb-Jul & Sep-Dec 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "flugtag-sinsheim",
+      "name": "Flugtag Sinsheim",
+      "category": "airshow",
+      "type_label": "Airshow / Airfield Day",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://www.flugtag-sinsheim.de/",
+      "description": "Annual flying day at Segelfluggelände Sinsheim 1 km from Technik Museum Sinsheim.",
+      "hosts": [
+        {
+          "museum_id": 2109,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-12",
+          "end_date": "2026-09-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "flying-proms-symphonic-airshow",
+      "name": "Flying Proms Symphonic Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://www.militaryaviationmuseum.org/flying-proms-symphonic-airshow/",
+      "description": "Unique twilight warbird airshow choreographed with live symphonic orchestra music.",
+      "hosts": [
+        {
+          "museum_id": 704,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "June 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "frontiers-in-flight-air-show-airshow-watch-party",
+      "name": "Frontiers in Flight Air Show / Airshow Watch Party",
+      "category": "airshow",
+      "type_label": "Airshow / Watch Party",
+      "status": "active",
+      "frequency": "Biennial (October)",
+      "website": "https://kansasaviationmuseum.org/events/airshow-watch-party",
+      "description": "Kansas Aviation Museum hosts ramp viewing / Airshow Watch Party directly alongside McConnell AFB's Frontiers in Flight Air Show.",
+      "hosts": [
+        {
+          "museum_id": 273,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-24",
+          "end_date": "2026-10-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "geneseo-airshow-the-greatest-show-on-turf",
+      "name": "Geneseo Airshow - The Greatest Show on Turf",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-July)",
+      "website": "https://nationalwarplanemuseum.com/airshow",
+      "description": "Grass-runway warbird airshow hosted directly by National Warplane Museum at Geneseo Airport.",
+      "hosts": [
+        {
+          "museum_id": 3226,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-11",
+          "end_date": "2026-07-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-10",
+          "end_date": "2027-07-11",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "grand-junction-air-show",
+      "name": "Grand Junction Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual / Biennial (October)",
+      "website": "https://gjairshow.com/",
+      "description": "Western Colorado airshow at Grand Junction Regional Airport partnered with on-site CAF Rocky Mountain Wing Museum.",
+      "hosts": [
+        {
+          "museum_id": 308,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-03",
+          "end_date": "2026-10-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "great-pumpkin-fly-in-cruise-in",
+      "name": "Great Pumpkin Fly-In & Cruise-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Flight Demo",
+      "status": "active",
+      "frequency": "Annual (Late October)",
+      "website": "https://goldenageair.org/",
+      "description": "Annual autumn fly-in, flight demos, and pumpkin-drop/cruise-in event at Golden Age Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 3174,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-24",
+          "end_date": "2026-10-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "great-state-of-maine-air-show",
+      "name": "Great State of Maine Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (July)",
+      "website": "https://greatstateofmaineairshow.us/",
+      "description": "Major airshow at Brunswick Executive Airport (former NAS Brunswick) adjacent to Brunswick Naval Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 3348,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-11",
+          "end_date": "2026-07-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "great-war-flying-museum-flying-days",
+      "name": "Great War Flying Museum Flying Days (e.g., Meet the Fokkers)",
+      "category": "flying_day",
+      "type_label": "Flying Display Series",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://greatwarflyingmuseum.org/brampton-caledon-airshow-events/",
+      "description": "WWI replica flying days hosted at Brampton-Caledon Airport showcasing the museum's airworthy WWI fleet.",
+      "hosts": [
+        {
+          "museum_id": 2700,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-25",
+          "end_date": "2026-07-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "headcorn-international-airshow",
+      "name": "Headcorn International Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late June)",
+      "website": "https://headcornairshow.com/",
+      "description": "Annual Battle of Britain & warbird airshow at Headcorn Aerodrome, home of Lashenden Air Warfare Museum.",
+      "hosts": [
+        {
+          "museum_id": 1993,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-27",
+          "end_date": "2026-06-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-26",
+          "end_date": "2027-06-27",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "historical-airshow-mlada-boleslav",
+      "name": "Historical Airshow Mladá Boleslav (Dobový letecký den)",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual / Biennial (Mid-June)",
+      "website": "https://www.historical-airshow.com/",
+      "description": "Premier Czech historic & warbird airshow at Mladá Boleslav Airport showcasing flying aircraft from Letecké muzeum Metoděje Vlacha.",
+      "hosts": [
+        {
+          "museum_id": 4038,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-13",
+          "end_date": "2026-06-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "international-military-air-days",
+      "name": "International Military Air Days",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual / Periodic (September)",
+      "website": "https://imad26.mil.sk/",
+      "description": "Military airshow at Piešťany Airport directly alongside Vojenské historické múzeum Piešťany.",
+      "hosts": [
+        {
+          "museum_id": 4066,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-05",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "iowa-aviation-museum-annual-fly-ins",
+      "name": "Iowa Aviation Museum Annual Fly-Ins",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.flyingmuseum.com/",
+      "description": "Annual grassroots fly-ins and Youth Aviation Day hosted at Greenfield Municipal Airport.",
+      "hosts": [
+        {
+          "museum_id": 3743,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "istanbul-airshow",
+      "name": "Istanbul Airshow",
+      "category": "expo",
+      "type_label": "Airshow & Expo",
+      "status": "active",
+      "frequency": "Annual / Biennial (September)",
+      "website": "https://www.istanbulairshow.com/",
+      "description": "Held at Istanbul Atatürk Airport directly next to İstanbul Hava Kuvvetleri Müzesi (Istanbul Aviation Museum).",
+      "hosts": [
+        {
+          "museum_id": 2659,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-12",
+          "end_date": "2026-09-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-02",
+          "end_date": "2027-09-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "jet-blast-bash",
+      "name": "Jet Blast Bash (Boeing Seafair Air Show)",
+      "category": "airshow",
+      "type_label": "Airshow Festival",
+      "status": "active",
+      "frequency": "Annual (Early August)",
+      "website": "https://www.museumofflight.org/events",
+      "description": "Annual outdoor airshow festival on Museum of Flight's flightline at Boeing Field during Seafair weekend (Blue Angels staging & launches).",
+      "hosts": [
+        {
+          "museum_id": 24,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-01",
+          "end_date": "2026-08-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-07",
+          "end_date": "2027-08-08",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "kelch-aviation-museum-vintage-fly-in-festivals",
+      "name": "Kelch Aviation Museum Vintage Fly-In Festivals",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.kelchmuseum.org/",
+      "description": "Grass-runway antique & Golden Age aircraft fly-in festivals at Brodhead Airport.",
+      "hosts": [
+        {
+          "museum_id": 718,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "la-ferte-alais-meeting-aerien-le-temps-des-helices",
+      "name": "La Ferté-Alais Meeting Aérien: Le Temps des Hélices",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Pentecost Weekend, May)",
+      "website": "https://letempsdeshelices.fr/",
+      "description": "54th edition in 2027; continental Europe's premier vintage & warbird airshow organized by Amicale Jean-Baptiste Salis (AJBS).",
+      "hosts": [
+        {
+          "museum_id": 2263,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-23",
+          "end_date": "2026-05-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-15",
+          "end_date": "2027-05-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "liberty-aviation-museum-fly-in-warbird-events",
+      "name": "Liberty Aviation Museum Fly-In & Warbird Events",
+      "category": "fly_in",
+      "type_label": "Fly-In / Warbird Event",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://libertyaviationmuseum.org/",
+      "description": "Seasonal fly-ins, visiting warbird rides (B-25 / Ford Tri-Motor), and ramp events at Erie-Ottawa International Airport.",
+      "hosts": [
+        {
+          "museum_id": 386,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "luftwaffenmuseum-flugplatzfest",
+      "name": "Luftwaffenmuseum Flugplatzfest",
+      "category": "airshow",
+      "type_label": "Airshow / Airfield Festival",
+      "status": "active",
+      "frequency": "Annual (1st Full Weekend of September)",
+      "website": "https://www.mhm-gatow.de/",
+      "description": "Annual airfield festival and flying displays hosted by the Military History Museum of the Bundeswehr at Berlin-Gatow.",
+      "hosts": [
+        {
+          "museum_id": 2107,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-05",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-04",
+          "end_date": "2027-09-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "manston-international-airshow",
+      "name": "Manston International Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://www.manstoninternationalairshow.com/",
+      "description": "Airshow at historic Manston Airfield adjacent to RAF Manston History Museum.",
+      "hosts": [
+        {
+          "museum_id": 1989,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-06",
+          "end_date": "2026-06-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "marlborough-lines-classic-fighters-omaka-airshow",
+      "name": "Marlborough Lines Classic Fighters Omaka Airshow",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Biennial (Odd years, Easter Weekend)",
+      "website": "https://www.classicfighters.co.nz/",
+      "description": "World-famous theatrical WWI/WWII warbird airshow at Omaka Aerodrome benefiting Omaka Aviation Heritage Centre (2027 celebrates RNZAF 90th).",
+      "hosts": [
+        {
+          "museum_id": 2954,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-03-26",
+          "end_date": "2027-03-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "martin-state-airport-open-house-maryland-fleet-week-airshow",
+      "name": "Martin State Airport Open House / Maryland Fleet Week Airshow",
+      "category": "open_house",
+      "type_label": "Airshow / Open House",
+      "status": "active",
+      "frequency": "Biennial (June)",
+      "website": "https://www.mdairmuseum.org/",
+      "description": "Martin State Airport open house and aerial displays adjacent to Glenn L. Martin Maryland Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 3386,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-27",
+          "end_date": "2026-06-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "mcallister-museum-fly-ins-flight-demonstrations",
+      "name": "McAllister Museum Fly-Ins & Flight Demonstrations",
+      "category": "fly_in",
+      "type_label": "Fly-In / Flight Demo",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://mcallistermuseum.org/fly-ins/",
+      "description": "Seasonal fly-ins and open house aviation events at Yakima Air Terminal.",
+      "hosts": [
+        {
+          "museum_id": 115,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "memorial-day-air-fair-flower-drop",
+      "name": "Memorial Day Air Fair & Flower Drop",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Memorial Day)",
+      "website": "https://palmspringsairmuseum.org/",
+      "description": "Annual warbird flying demonstrations and commemorative flower drop from a B-25 Mitchell at Palm Springs Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 55,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-25",
+          "end_date": "2026-05-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (May 2027, Memorial Day)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "memorial-day-weekend-warbird-flight-demonstrations",
+      "name": "Memorial Day Weekend Warbird Flight Demonstrations",
+      "category": "flying_day",
+      "type_label": "Warbird Flying Display",
+      "status": "active",
+      "frequency": "Annual (Memorial Day Weekend)",
+      "website": "https://www.americanairpowermuseum.com/events-and-airshows/event-calendar/",
+      "description": "Annual WWII warbird flight demonstrations and ride experiences at Republic Airport; museum also serves as staging base for Jones Beach Air Show.",
+      "hosts": [
+        {
+          "museum_id": 3220,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-23",
+          "end_date": "2026-05-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Memorial Day Weekend, May 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "military-heritage-weekend",
+      "name": "Military Heritage Weekend",
+      "category": "fly_in",
+      "type_label": "Fly-In / Flight Demo",
+      "status": "active",
+      "frequency": "Annual (Labor Day Weekend)",
+      "website": "https://goldenageair.org/",
+      "description": "WWI/WWII living history weekend with vintage museum aircraft flight demonstrations at Grimes Airfield.",
+      "hosts": [
+        {
+          "museum_id": 3174,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-05",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "millville-airshow",
+      "name": "Millville Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial / Periodic (May)",
+      "website": "https://www.millvilleairshow.com/",
+      "description": "Major New Jersey airshow hosted by Millville Army Air Field Museum at Millville Executive Airport.",
+      "hosts": [
+        {
+          "museum_id": 3383,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-05-22",
+          "end_date": "2027-05-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "montrose-annual-fly-in-museum-open-weekend",
+      "name": "Montrose Annual Fly-In & Museum Open Weekend",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://rafmontrose.org.uk/",
+      "description": "Annual visiting aircraft fly-in and museum open weekend at Britain's first operational military air station.",
+      "hosts": [
+        {
+          "museum_id": 1872,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "musal-airshow-portoes-abertos",
+      "name": "MUSAL Airshow / Portões Abertos",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (May / October)",
+      "website": "https://www2.fab.mil.br/musal/",
+      "description": "Major Brazilian Air Force Aerospace Museum open-gates airshow at Campo dos Afonsos, Rio de Janeiro.",
+      "hosts": [
+        {
+          "museum_id": 858,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-16",
+          "end_date": "2026-05-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "nas-pensacola-blue-angels-homecoming-air-show",
+      "name": "NAS Pensacola Blue Angels Homecoming Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Early November)",
+      "website": "https://www.naspensacolaairshow.org/",
+      "description": "Season-ending Blue Angels airshow at Sherman Field, NAS Pensacola; museum also hosts viewing for weekly Blue Angels practice flights (Mar-Nov).",
+      "hosts": [
+        {
+          "museum_id": 26,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "November 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-11-05",
+          "end_date": "2027-11-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "nas-wildwood-airfest",
+      "name": "NAS Wildwood AirFest",
+      "category": "fly_in",
+      "type_label": "Fly-In / Static Warbird AirFest",
+      "status": "active",
+      "frequency": "Annual (Labor Day Weekend)",
+      "website": "https://usnasw.org/airfest/",
+      "description": "Annual 4-day visiting warbird fly-in and aviation festival at Cape May Airport (primarily ground-viewing & warbird rides rather than aerobatic box).",
+      "hosts": [
+        {
+          "museum_id": 3380,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-03",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-02",
+          "end_date": "2027-09-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "national-championship-air-races-air-show",
+      "name": "National Championship Air Races & Air Show",
+      "category": "airshow",
+      "type_label": "Airshow & Air Races",
+      "status": "active",
+      "frequency": "Annual (Mid-September)",
+      "website": "https://www.airrace.org/",
+      "description": "Relocated National Championship Air Races & Air Show at Roswell Air Center directly on site with Walker Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 149,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-16",
+          "end_date": "2026-09-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "nhill-airshow",
+      "name": "Nhill Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Periodic / Multi-year",
+      "website": "https://www.nhillaviationheritagecentre.com.au/",
+      "description": "Rural Victorian heritage airshow organized by Nhill Aviation Heritage Centre at Nhill Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 2930,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Not held in 2026 (Last held 2024)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Periodic)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "old-rhinebeck-aerodrome-weekend-air-shows",
+      "name": "Old Rhinebeck Aerodrome Weekend Air Shows",
+      "category": "flying_day",
+      "type_label": "Flying Display Series",
+      "status": "active",
+      "frequency": "Seasonal (Weekends, Jun-Oct)",
+      "website": "https://oldrhinebeck.org/airshows/",
+      "description": "Weekly Pioneer/Golden Age 'History of Flight' (Saturdays) and 'WWI Dog Fight Spectacular' (Sundays) flying shows.",
+      "hosts": [
+        {
+          "museum_id": 3221,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-20",
+          "end_date": "2026-10-18",
+          "date_text": null,
+          "note": "Sat & Sun",
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Seasonal (Sat & Sun, Jun-Oct 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "olympic-air-show",
+      "name": "Olympic Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Father's Day Weekend, June)",
+      "website": "https://olympicairshow.com/",
+      "description": "Annual Father's Day weekend airshow hosted by Olympic Flight Museum at Olympia Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 110,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-20",
+          "end_date": "2026-06-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-19",
+          "end_date": "2027-06-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "oregon-international-air-show-hillsboro",
+      "name": "Oregon International Air Show - Hillsboro",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-May)",
+      "website": "https://oregonairshow.com/",
+      "description": "Major Pacific Northwest airshow at Portland-Hillsboro Airport alongside Classic Aircraft Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 771,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-15",
+          "end_date": "2026-05-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-14",
+          "end_date": "2027-05-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "oregon-international-air-show-mcminnville",
+      "name": "Oregon International Air Show - McMinnville",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Periodic (August)",
+      "website": "https://oregonairshow.com/",
+      "description": "Held at McMinnville Municipal Airport directly across from Evergreen Aviation & Space Museum.",
+      "hosts": [
+        {
+          "museum_id": 49,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-14",
+          "end_date": "2026-08-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027 location alternates)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "palm-springs-air-museum-anniversary-air-fair",
+      "name": "Palm Springs Air Museum Anniversary Air Fair",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (November)",
+      "website": "https://palmspringsairmuseum.org/",
+      "description": "Annual autumn air fair and warbird flight demonstrations (30th Anniversary Air Fair held Nov 7, 2026).",
+      "hosts": [
+        {
+          "museum_id": 55,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-11-07",
+          "end_date": "2026-11-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (November 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "pancake-breakfast-fly-in-car-show",
+      "name": "Pancake Breakfast, Fly-In & Car Show",
+      "category": "fly_in",
+      "type_label": "Fly-In / Wings & Wheels",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.midamericaairmuseum.org/",
+      "description": "Annual fly-in and car show at Sioux Gateway Airport hosted by Mid America Museum of Aviation & Transportation.",
+      "hosts": [
+        {
+          "museum_id": 3746,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "paris-air-show",
+      "name": "Paris Air Show (Salon International de l'Aéronautique et de l'Espace)",
+      "category": "expo",
+      "type_label": "Airshow & Trade Expo",
+      "status": "active",
+      "frequency": "Biennial (Odd years, June)",
+      "website": "https://www.siae.fr/",
+      "description": "World's largest aerospace exhibition & daily flying display held at Paris-Le Bourget Airport directly alongside Musée de l'Air et de l'Espace.",
+      "hosts": [
+        {
+          "museum_id": 36,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-06-14",
+          "end_date": "2027-06-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "paris-villaroche-air-legend",
+      "name": "Paris Villaroche Air Legend",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://airlegend.fr/",
+      "description": "Major French warbird airshow at Melun-Villaroche Aerodrome next to Musée Aéronautique et Spatial Safran.",
+      "hosts": [
+        {
+          "museum_id": 2272,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-05",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-11",
+          "end_date": "2027-09-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "pikes-peak-regional-airshow",
+      "name": "Pikes Peak Regional Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual / Biennial (September)",
+      "website": "https://www.pprairshow.org/",
+      "description": "Major regional airshow at Colorado Springs Airport benefitting and featuring the National Museum of World War II Aviation.",
+      "hosts": [
+        {
+          "museum_id": 306,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-19",
+          "end_date": "2026-09-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "planes-of-fame-air-show-wings-tracks-wheels",
+      "name": "Planes of Fame Air Show / Wings, Tracks & Wheels",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Early May)",
+      "website": "https://planesoffame.org/",
+      "description": "Annual flagship warbird & living-history event at Chino Airport.",
+      "hosts": [
+        {
+          "museum_id": 64,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-02",
+          "end_date": "2026-05-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-01",
+          "end_date": "2027-05-02",
+          "date_text": null,
+          "note": "tentative",
+          "tentative": true,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "planes-of-fame-living-history-flying-days",
+      "name": "Planes of Fame Living History Flying Days",
+      "category": "flying_day",
+      "type_label": "Flying Display Series",
+      "status": "active",
+      "frequency": "Monthly (1st Saturday)",
+      "website": "https://planesoffame.org/",
+      "description": "Monthly hangar talk and warbird flight demonstration featuring aircraft from the Planes of Fame collection.",
+      "hosts": [
+        {
+          "museum_id": 64,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Monthly (1st Saturday, Jan-Dec 2026)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Monthly (1st Saturday, Jan-Dec 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "pueblo-wings-wheels",
+      "name": "Pueblo Wings & Wheels",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (April)",
+      "website": "https://pwam.org/plan-your-visit-copy/wings-wheels-car-show/",
+      "description": "Annual aircraft fly-in, displays, and classic car festival hosted by Pueblo Weisbrod Aircraft Museum at Pueblo Memorial Airport.",
+      "hosts": [
+        {
+          "museum_id": 305,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-18",
+          "end_date": "2026-04-18",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-04-17",
+          "end_date": "2027-04-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "quax-hangartage",
+      "name": "Quax Hangartage",
+      "category": "fly_in",
+      "type_label": "Fly-In / Open Hangar",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://www.quax-flieger.de/veranstaltungen/",
+      "description": "Annual vintage aircraft open hangar & flying days hosted by Quax Verein zur Förderung von historischem Fluggerät.",
+      "hosts": [
+        {
+          "museum_id": 2169,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "June 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-12",
+          "end_date": "2027-06-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "queensland-air-museum-fly-in-open-cockpit-events",
+      "name": "Queensland Air Museum Fly-In & Open Cockpit Events",
+      "category": "fly_in",
+      "type_label": "Fly-In / Open Cockpit",
+      "status": "active",
+      "frequency": "Seasonal",
+      "website": "https://www.qldair.museum/",
+      "description": "Coincides with Rotax Fly-In Australia and seasonal Planes, Trains & Automobiles / Warbird days at Caloundra Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 2878,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Seasonal 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Seasonal 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "raaf-museum-point-cook-heritage-flying-displays",
+      "name": "RAAF Museum Point Cook Heritage Flying Displays",
+      "category": "flying_day",
+      "type_label": "Flying Display",
+      "status": "limited",
+      "frequency": "Periodic",
+      "website": "https://www.airforce.gov.au/community/visit-and-learn/raaf-museum",
+      "description": "Birthplace of RAAF; historic heritage flights managed by RAAF No. 100 Squadron (major 2027 RAAF Air Show is in Perth Sep 12, 2027).",
+      "hosts": [
+        {
+          "museum_id": 2927,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Limited / Scheduled visitor days",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Check RAAF 100 Sqn schedule)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "red-deer-regional-airshow",
+      "name": "Red Deer Regional Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (July)",
+      "website": "https://www.reddeerregionalairshow.com/",
+      "description": "Regional Alberta airshow at Red Deer Regional Airport alongside Harvard Historical Aviation Society.",
+      "hosts": [
+        {
+          "museum_id": 2769,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-24",
+          "end_date": "2026-07-26",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "red-white-and-blue-airshow",
+      "name": "Red, White and Blue Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late April / Early May)",
+      "website": "https://www.redwhiteandblueairshow.com/",
+      "description": "Annual airshow at Monroe Regional Airport adjacent to Chennault Aviation and Military Museum.",
+      "hosts": [
+        {
+          "museum_id": 3505,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-01",
+          "end_date": "2026-05-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-04-30",
+          "end_date": "2027-05-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "rose-city-airfest",
+      "name": "Rose City AirFest",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://rosecityairfest.com/",
+      "description": "Annual East Texas airshow at Tyler Pounds Regional Airport partnering with on-site Historic Aviation Memorial Museum.",
+      "hosts": [
+        {
+          "museum_id": 171,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-09",
+          "end_date": "2026-10-11",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "rotorfest",
+      "name": "RotorFest (Replaced by STEMFest)",
+      "category": "airshow",
+      "type_label": "Helicopter Airshow",
+      "status": "discontinued",
+      "frequency": "Annual (Late May)",
+      "website": "https://americanhelicopter.museum/",
+      "description": "All-helicopter RotorFest airshow was phased out and replaced by annual STEMFest featuring public helicopter rides.",
+      "hosts": [
+        {
+          "museum_id": 3170,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-30",
+          "end_date": "2026-05-31",
+          "date_text": null,
+          "note": "STEMFest w/ heli rides",
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Discontinued (STEMFest May 2027 TBA)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        }
+      ]
+    },
+    {
+      "slug": "saaf-museum-annual-airshow",
+      "name": "SAAF Museum Annual Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (May / June)",
+      "website": "https://www.fsaafm.com/",
+      "description": "South Africa's flagship heritage military airshow hosted by the South African Air Force Museum at AFB Swartkop, Pretoria.",
+      "hosts": [
+        {
+          "museum_id": 691,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-06",
+          "end_date": "2026-06-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (May/June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "salute-to-our-heroes",
+      "name": "Salute to Our Heroes",
+      "category": "airshow",
+      "type_label": "Warbird Airshow / Festival",
+      "status": "active",
+      "frequency": "Annual (Veterans Day Weekend)",
+      "website": "https://www.salutetoourheroes.org/",
+      "description": "Veterans Day weekend air event, flyovers, and warbird displays hosted by Estrella Warbirds Museum at Paso Robles Airport.",
+      "hosts": [
+        {
+          "museum_id": 86,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-11-07",
+          "end_date": "2026-11-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (November 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "season-opener-fly-in-open-house",
+      "name": "Season Opener Fly-In & Open House",
+      "category": "fly_in",
+      "type_label": "Fly-In / Open House",
+      "status": "active",
+      "frequency": "Annual (May)",
+      "website": "https://westfieldaviationmuseum.org/",
+      "description": "Flagship season-opening fly-in at Westfield-Barnes Regional Airport, followed by monthly summer fly-in open houses.",
+      "hosts": [
+        {
+          "museum_id": 3345,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "May 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-15",
+          "end_date": "2027-05-15",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "selfridge-angb-open-house-air-show",
+      "name": "Selfridge ANGB Open House & Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (May/June)",
+      "website": "https://selfridgeairmuseum.org/",
+      "description": "Open house & airshow at Selfridge ANGB with Selfridge Military Air Museum on base.",
+      "hosts": [
+        {
+          "museum_id": 3599,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-30",
+          "end_date": "2026-05-31",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial, 2028 expected)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shannon-airport-harvest-festival-fly-in",
+      "name": "Shannon Airport Harvest Festival Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (Late October)",
+      "website": "https://shannonairmuseum.com/",
+      "description": "Annual fall fly-in and historic aircraft festival at Shannon Airport next to Shannon Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 711,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-31",
+          "end_date": "2026-10-31",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-festival-of-flight",
+      "name": "Shuttleworth Festival of Flight",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late June)",
+      "website": "https://www.shuttleworth.org/events/festival-of-flight-air-show-2027",
+      "description": "Shuttleworth Collection's flagship 2-day airshow at Old Warden featuring Edwardian, WWI, interwar, and WWII aircraft.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-27",
+          "end_date": "2026-06-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-26",
+          "end_date": "2027-06-27",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-flying-proms",
+      "name": "Shuttleworth Flying Proms",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (August)",
+      "website": "https://www.shuttleworth.org/events/flying-proms-air-show-2027",
+      "description": "Iconic evening airshow accompanied by live symphony orchestra at Old Warden.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-15",
+          "end_date": "2026-08-15",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-28",
+          "end_date": "2027-08-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-military-air-show",
+      "name": "Shuttleworth Military Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (May / August)",
+      "website": "https://www.shuttleworth.org/events/military-air-show-2027",
+      "description": "Historic military aircraft flying display at Old Warden Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-29",
+          "end_date": "2026-08-29",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-29",
+          "end_date": "2027-05-29",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-season-finale-air-show",
+      "name": "Shuttleworth Season Finale Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late Sept / Early Oct)",
+      "website": "https://www.shuttleworth.org/events/season-finale-air-show-2027",
+      "description": "Closing vintage airshow of the Shuttleworth flying season at Old Warden.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-04",
+          "end_date": "2026-10-04",
+          "date_text": null,
+          "note": "Race Day Air Show",
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-25",
+          "end_date": "2027-09-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-season-premiere-air-show",
+      "name": "Shuttleworth Season Premiere Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Early May)",
+      "website": "https://www.shuttleworth.org/events/season-premiere-air-show-2027",
+      "description": "Opening airshow of the Shuttleworth Collection's annual flying season at Old Warden Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-10",
+          "end_date": "2026-05-10",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-09",
+          "end_date": "2027-05-09",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-summer-air-show",
+      "name": "Shuttleworth Summer Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late July)",
+      "website": "https://www.shuttleworth.org/events/summer-air-show-2027",
+      "description": "Midsummer vintage airshow at Old Warden (2027 themed around American aviation / USAF 80th Anniversary).",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-25",
+          "end_date": "2026-07-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-24",
+          "end_date": "2027-07-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-vintage-aircraft-club-fly-in",
+      "name": "Shuttleworth Vintage Aircraft Club Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (August)",
+      "website": "https://www.shuttleworth.org/air-shows",
+      "description": "Annual vintage aircraft fly-in hosted at Old Warden Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-22",
+          "end_date": "2026-08-22",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-21",
+          "end_date": "2027-08-21",
+          "date_text": null,
+          "note": "unconfirmed",
+          "tentative": true,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "shuttleworth-wings-wheels-air-show",
+      "name": "Shuttleworth Wings & Wheels Air Show",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.shuttleworth.org/events/wings-wheels-air-show-2027",
+      "description": "Combined historic aircraft flying display and vintage vehicle parade at Old Warden.",
+      "hosts": [
+        {
+          "museum_id": 1819,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-31",
+          "end_date": "2026-05-31",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-14",
+          "end_date": "2027-08-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "sivrihisar-hava-gosterileri",
+      "name": "Sivrihisar Hava Gösterileri (SHG Airshow)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://www.shgairshow.com/",
+      "description": "Turkey's premier civilian & warbird airshow at Sivrihisar Aviation Center directly hosted with on-site M.S.Ö. Air & Space Museum.",
+      "hosts": [
+        {
+          "museum_id": 2586,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-19",
+          "end_date": "2026-09-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-04",
+          "end_date": "2027-09-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "skagit-skies-airshow-community-aviation-festival",
+      "name": "Skagit Skies Airshow & Community Aviation Festival",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (Odd years, August)",
+      "website": "https://heritageflight.org/",
+      "description": "Community airshow at Skagit Regional Airport featuring warbird displays from on-site Heritage Flight Museum.",
+      "hosts": [
+        {
+          "museum_id": 109,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-08-21",
+          "end_date": "2027-08-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "skyfair-fly-days",
+      "name": "SkyFair & Fly Days",
+      "category": "airshow",
+      "type_label": "Warbird Airshow / Fly Days",
+      "status": "paused",
+      "frequency": "Historically Annual (Summer)",
+      "website": "https://flyingheritage.org/",
+      "description": "Historically hosted major warbird & armor SkyFair and summer Fly Days at Paine Field; no 2026/2027 revival dates announced.",
+      "hosts": [
+        {
+          "museum_id": 108,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Not Scheduled",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Not Scheduled (Ownership transition)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        }
+      ]
+    },
+    {
+      "slug": "sleapkosh-fly-in-airshow",
+      "name": "SleapKosh Fly-In & Airshow",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (July)",
+      "website": "https://www.shropshireaeroclub.com/sleapkosh",
+      "description": "Grassroots UK aviation festival & fly-in at Sleap Airfield alongside Wartime Aircraft Recovery Group Museum.",
+      "hosts": [
+        {
+          "museum_id": 1978,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-10",
+          "end_date": "2026-07-12",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-08",
+          "end_date": "2027-07-11",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "slet-ceskoslovenskych-letadel",
+      "name": "Slet československých letadel",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (Late June)",
+      "website": "https://www.scsl.cz/",
+      "description": "Gathering and flying display of Czechoslovak historic aircraft at Kunovice Airport alongside Letecké muzeum v Kunovicích.",
+      "hosts": [
+        {
+          "museum_id": 4033,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-26",
+          "end_date": "2026-06-28",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "slovak-international-air-fest",
+      "name": "Slovak International Air Fest (SIAF)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Early September)",
+      "website": "https://www.siaf.sk/",
+      "description": "Slovakia's flagship international airshow held at Košice Airport directly adjacent to Múzeum letectva Košice.",
+      "hosts": [
+        {
+          "museum_id": 4064,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-05",
+          "end_date": "2026-09-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "sola-airshow",
+      "name": "Sola Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Late May)",
+      "website": "https://www.solaairshow.no/",
+      "description": "Major Norwegian airshow at Stavanger Airport Sola alongside Flyhistorisk Museum Sola.",
+      "hosts": [
+        {
+          "museum_id": 3043,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-30",
+          "end_date": "2026-05-31",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-28",
+          "end_date": "2027-05-30",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "space-coast-warbird-airshow",
+      "name": "Space Coast Warbird AirShow",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "paused",
+      "frequency": "Annual (Spring)",
+      "website": "https://www.valiantaircommand.com/",
+      "description": "Flagship warbird airshow at Space Coast Regional Airport; 2026 show cancelled due to airport runway resurfacing project.",
+      "hosts": [
+        {
+          "museum_id": 2694,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Cancelled (runway resurfacing)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "spring-wings-wheels-fly-in",
+      "name": "Spring Wings & Wheels Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In Airshow",
+      "status": "active",
+      "frequency": "Annual (Early May)",
+      "website": "https://pioneerflightmuseum.org/aerodrome/spring-wings-wheels-fly-in/",
+      "description": "Pioneer-era & vintage aircraft fly-in and flight demonstrations at Old Kingsbury Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 175,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-02",
+          "end_date": "2026-05-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-01",
+          "end_date": "2027-05-01",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "stampe-forever-fly-in",
+      "name": "Stampe Forever Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Vintage Airshow",
+      "status": "active",
+      "frequency": "Annual (May)",
+      "website": "https://www.stampe.be/",
+      "description": "Historic Stampe biplane & warbird fly-in at Antwerp International Airport (Deurne) hosted with Museum Stampe & Vertongen.",
+      "hosts": [
+        {
+          "museum_id": 3973,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-16",
+          "end_date": "2026-05-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (May 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "stearman-friends",
+      "name": "Stearman & Friends",
+      "category": "fly_in",
+      "type_label": "Fly-In / Vintage Airshow",
+      "status": "active",
+      "frequency": "Annual (Early July)",
+      "website": "https://www.quax-flieger.de/veranstaltungen/",
+      "description": "Large German vintage biplane and Stearman fly-in organized by Quax at Flugplatz Bienenfarm.",
+      "hosts": [
+        {
+          "museum_id": 2169,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-03",
+          "end_date": "2026-07-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-02",
+          "end_date": "2027-07-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "stow-maries-wings-and-wheels",
+      "name": "Stow Maries Wings and Wheels",
+      "category": "flying_day",
+      "type_label": "Wings & Wheels / Flying Display",
+      "status": "active",
+      "frequency": "Annual (Late May)",
+      "website": "https://www.stowmaries.org.uk/",
+      "description": "Spring classic vehicle and vintage aircraft display day at Europe's largest surviving WWI aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 1847,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-24",
+          "end_date": "2026-05-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-23",
+          "end_date": "2027-05-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "swedish-air-force-flying-days",
+      "name": "Swedish Air Force Flying Days (Flygdagar)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Periodic (August)",
+      "website": "https://www.flygvapenmuseum.se/",
+      "description": "Major Swedish Air Force airshow (2026 marked SAF 100th Anniversary) held at Malmen Air Base directly next to Flygvapenmuseum.",
+      "hosts": [
+        {
+          "museum_id": 2989,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-22",
+          "end_date": "2026-08-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Periodic at Malmen)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "swieto-lotnictwa-polskiego-krakow-aviation-picnic",
+      "name": "Święto Lotnictwa Polskiego / Kraków Aviation Picnic",
+      "category": "airshow",
+      "type_label": "Airshow / Aviation Picnic",
+      "status": "active",
+      "frequency": "Annual (August)",
+      "website": "https://muzeumlotnictwa.pl/",
+      "description": "Annual Polish Aviation Day celebration and flying displays hosted on the historic Rakowice-Czyżyny airfield at the Polish Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 4611,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "August 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "swift-national-fly-in",
+      "name": "Swift National Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In",
+      "status": "active",
+      "frequency": "Annual (Spring)",
+      "website": "https://swiftmuseumfoundation.org/category/swift-events/national-fly-ins/",
+      "description": "Annual national Globe/TEMCO Swift fly-in hosted by Swift Museum Foundation at McMinn County Airport.",
+      "hosts": [
+        {
+          "museum_id": 3515,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "May 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (May 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "sywell-classic-pistons-props",
+      "name": "Sywell Classic Pistons & Props",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (Late September)",
+      "website": "https://www.sywellclassic.co.uk/",
+      "description": "Annual vintage motorsport & aerial display festival at Sywell Aerodrome alongside Sywell Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 1954,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-26",
+          "end_date": "2026-09-27",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-25",
+          "end_date": "2027-09-26",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "texas-air-museum-fly-in-airshow-events",
+      "name": "Texas Air Museum Fly-In & Airshow Events",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (Autumn)",
+      "website": "https://thetexasairmuseum.org/airshow/",
+      "description": "Regional warbird fly-ins and airshow events hosted by Texas Air Museum Caprock Chapter at Slaton Municipal Airport.",
+      "hosts": [
+        {
+          "museum_id": 170,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Fall 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "texas-capital-air-show",
+      "name": "Texas Capital Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Early November)",
+      "website": "https://texascapitalairshow.com/",
+      "description": "Major Central Texas airshow held at San Marcos Regional Airport directly at the CAF Central Texas Wing hangar/museum.",
+      "hosts": [
+        {
+          "museum_id": 183,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-11-07",
+          "end_date": "2026-11-08",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-11-06",
+          "end_date": "2027-11-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "the-magnificent-warbird-expo",
+      "name": "The Magnificent Warbird Expo",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (July 4th)",
+      "website": "https://tylerhamm.org/",
+      "description": "Independence Day warbird expo and flying display at Tyler Pounds Regional Airport alongside Historic Aviation Memorial Museum.",
+      "hosts": [
+        {
+          "museum_id": 171,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-04",
+          "end_date": "2026-07-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (July 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "the-royal-air-force-air-show",
+      "name": "The Royal Air Force Air Show (RAF Cosford)",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-June)",
+      "website": "https://www.cosfordairshow.co.uk/",
+      "description": "Major UK Royal Air Force airshow held at RAF Cosford directly alongside RAF Museum Midlands.",
+      "hosts": [
+        {
+          "museum_id": 1806,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-14",
+          "end_date": "2026-06-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-13",
+          "end_date": "2027-06-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "the-stow-maries-air-show",
+      "name": "The Stow Maries Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-August)",
+      "website": "https://www.stowmaries.org.uk/event/the-stow-maries-air-show-2027-2003503496892",
+      "description": "Annual airshow hosted directly by Stow Maries Great War Aerodrome in Essex.",
+      "hosts": [
+        {
+          "museum_id": 1847,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-16",
+          "end_date": "2026-08-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-15",
+          "end_date": "2027-08-15",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "thunder-of-niagara-air-show",
+      "name": "Thunder of Niagara Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (June)",
+      "website": "https://thunderofniagara.com/",
+      "description": "Niagara Falls Air Reserve Station airshow held directly next to Niagara Aerospace Museum.",
+      "hosts": [
+        {
+          "museum_id": 3229,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-20",
+          "end_date": "2026-06-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "thunder-over-michigan-air-show",
+      "name": "Thunder Over Michigan Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-July)",
+      "website": "https://thunderovermichigan.org/",
+      "description": "Premier airshow of Michigan Flight Museum (formerly Yankee Air Museum) at Willow Run Airport; USAF Thunderbirds scheduled for 2027.",
+      "hosts": [
+        {
+          "museum_id": 3600,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-17",
+          "end_date": "2026-07-19",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-16",
+          "end_date": "2027-07-18",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "thunder-over-the-heartland-airshow",
+      "name": "Thunder Over the Heartland Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Periodic (June)",
+      "website": "https://www.americanflightmuseum.com/",
+      "description": "Major Topeka airshow at Forbes Field alongside American Flight Museum.",
+      "hosts": [
+        {
+          "museum_id": 279,
+          "role": "on_site"
+        },
+        {
+          "museum_id": 274,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-06-19",
+          "end_date": "2027-06-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "tillamook-air-museum-vintage-aviation-weekend",
+      "name": "Tillamook Air Museum Vintage Aviation Weekend",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (Labor Day Weekend)",
+      "website": "https://www.tillamookair.com/",
+      "description": "Vintage aviation weekend at the historic WWII blimp hangar at Tillamook Airport.",
+      "hosts": [
+        {
+          "museum_id": 766,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "September 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-04",
+          "end_date": "2027-09-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "tri-state-warbird-museum-open-house-warbird-fly-in-events",
+      "name": "Tri-State Warbird Museum Open House & Warbird Fly-In Events",
+      "category": "fly_in",
+      "type_label": "Warbird Fly-In / Demo",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.tri-statewarbirdmuseum.org/",
+      "description": "Seasonal warbird flight days and Wings & Wheels / fly-in events at Clermont County Airport.",
+      "hosts": [
+        {
+          "museum_id": 393,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "waaam-annual-hood-river-fly-in",
+      "name": "WAAAM Annual Hood River Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://www.waaamuseum.org/events/fly-in",
+      "description": "Antique aircraft fly-in and flight demonstrations at Ken Jernstedt Airfield celebrating WAAAM's anniversary.",
+      "hosts": [
+        {
+          "museum_id": 768,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-12",
+          "end_date": "2026-09-13",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Mid-September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "waco-annual-fly-in",
+      "name": "WACO Annual Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In Airshow",
+      "status": "active",
+      "frequency": "Annual (September)",
+      "website": "https://www.wacoairmuseum.org/annualflyin",
+      "description": "Annual gathering of ~70 vintage WACO biplanes and historic aircraft with flying demos and biplane rides.",
+      "hosts": [
+        {
+          "museum_id": 392,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-09-18",
+          "end_date": "2026-09-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Mid-September 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wallop-wheels-and-wings",
+      "name": "Wallop Wheels and Wings",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (Mid-July)",
+      "website": "https://armyflying.com/what-s-on/events/wallop-wheels-wings/",
+      "description": "Annual aviation, fly-in, and motoring show hosted by the Army Flying Museum at Middle Wallop.",
+      "hosts": [
+        {
+          "museum_id": 1987,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-11",
+          "end_date": "2026-07-11",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-07-10",
+          "end_date": "2027-07-10",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbird-roundup",
+      "name": "Warbird Roundup",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Late August)",
+      "website": "https://warhawkairmuseum.org/",
+      "description": "Annual gathering of flying warbirds and historical presentations at Nampa Municipal Airport.",
+      "hosts": [
+        {
+          "museum_id": 123,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-29",
+          "end_date": "2026-08-30",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbird-weekend-at-naec",
+      "name": "Warbird Weekend at NAEC",
+      "category": "fly_in",
+      "type_label": "Warbird Fly-In / Demo",
+      "status": "active",
+      "frequency": "Annual (Spring)",
+      "website": "https://flynaec.org/warbird-weekend/",
+      "description": "Spring warbird sendoff and flying event at the Henry B. Tippie National Aviation Education Center (B-29 FIFI & B-24 Diamond Lil).",
+      "hosts": [
+        {
+          "museum_id": 164,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-11",
+          "end_date": "2026-04-11",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (April 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbirds-downunder-flying-display-days",
+      "name": "Warbirds Downunder / Flying Display Days",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "paused",
+      "frequency": "Discontinued",
+      "website": "https://www.aviationmuseum.com.au/events",
+      "description": "Flagship Warbirds Downunder permanently cancelled; official website states no flying displays scheduled during 2026 or 2027.",
+      "hosts": [
+        {
+          "museum_id": 2857,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "None Scheduled",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Cancelled / None Scheduled (2026-2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        }
+      ]
+    },
+    {
+      "slug": "warbirds-on-parade",
+      "name": "Warbirds on Parade",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (March)",
+      "website": "https://nzwarbirds.org.nz/warbirds-on-parade-2027/",
+      "description": "Auckland's premier warbird airshow hosted by New Zealand Warbirds Association at Ardmore Aerodrome.",
+      "hosts": [
+        {
+          "museum_id": 2957,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "March 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-03-14",
+          "end_date": "2027-03-14",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbirds-over-the-beach",
+      "name": "Warbirds Over the Beach",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Early October)",
+      "website": "https://www.militaryaviationmuseum.org/events-calendar/",
+      "description": "Flagship WWII warbird airshow at Virginia Beach Airport; full flying airshow returns Oct 1-3, 2027 (practice day Oct 1; main show Oct 2-3).",
+      "hosts": [
+        {
+          "museum_id": 704,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-03",
+          "end_date": "2026-10-04",
+          "date_text": null,
+          "note": "Living History ground event",
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-01",
+          "end_date": "2027-10-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbirds-over-wanaka-international-airshow",
+      "name": "Warbirds Over Wanaka International Airshow",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Biennial (Even years, Easter Weekend)",
+      "website": "https://www.warbirdsoverwanaka.com/",
+      "description": "One of the world's premier biennial warbird airshows at Wanaka Airport right beside the National Transport & Toy Museum.",
+      "hosts": [
+        {
+          "museum_id": 2961,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-03",
+          "end_date": "2026-04-05",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2028,
+          "start_date": "2028-04-14",
+          "end_date": "2028-04-16",
+          "date_text": null,
+          "note": "Biennial, even years",
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warbirds-wheels",
+      "name": "Warbirds & Wheels",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels / Warbird Event",
+      "status": "active",
+      "frequency": "Annual",
+      "website": "https://www.dfwwing.com/events/warbirdnwheels",
+      "description": "Annual warbird & classic car event hosted by CAF Dallas/Fort Worth Wing at Lancaster Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 220,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "warriors-over-the-wasatch-air-show",
+      "name": "Warriors Over the Wasatch Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual / Biennial (Spring-Summer)",
+      "website": "https://theutahairshow.com/",
+      "description": "Major USAF open house and airshow at Hill Air Force Base directly adjacent to Hill Aerospace Museum.",
+      "hosts": [
+        {
+          "museum_id": 28,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Cancelled (postponed to 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-01",
+          "end_date": "2027-05-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wasp-homecoming-celebration-fly-in",
+      "name": "WASP Homecoming Celebration & Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Airshow",
+      "status": "active",
+      "frequency": "Annual (April)",
+      "website": "https://www.waspmuseum.org/homecoming/",
+      "description": "Annual Women Airforce Service Pilots homecoming and historic aircraft fly-in at Avenger Field.",
+      "hosts": [
+        {
+          "museum_id": 177,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2027,
+          "start_date": "2027-04-16",
+          "end_date": "2027-04-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wasp-wwii-museum-biennial-airshow",
+      "name": "WASP WWII Museum Biennial AirShow",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Biennial (Even years, April)",
+      "website": "https://waspmuseum.org/",
+      "description": "Full biennial airshow hosted by the National WASP WWII Museum at Avenger Field in even-numbered years.",
+      "hosts": [
+        {
+          "museum_id": 177,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-25",
+          "end_date": "2026-04-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2028,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "2028 (Biennial, even years)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "western-sky-fall-fly-in",
+      "name": "Western Sky Fall Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Warbird Event",
+      "status": "active",
+      "frequency": "Annual (Autumn)",
+      "website": "https://www.westernskywarbirds.org/",
+      "description": "Annual fall warbird fly-in event hosted by Western Sky Aviation Warbird Museum at St. George Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 120,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Fall 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Fall 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "westmoreland-county-international-airshow",
+      "name": "Westmoreland County International Airshow",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (May / June)",
+      "website": "https://www.westmorelandcountyairshow.com/",
+      "description": "Major Western Pennsylvania airshow at Arnold Palmer Regional Airport adjacent to KLBE Air Museum.",
+      "hosts": [
+        {
+          "museum_id": 3178,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-23",
+          "end_date": "2026-05-24",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-19",
+          "end_date": "2027-06-20",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-and-wheels-calgary",
+      "name": "Wings and Wheels",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels",
+      "status": "active",
+      "frequency": "Annual (Father's Day Weekend, June)",
+      "website": "https://thehangarmuseum.ca/",
+      "description": "Annual Father's Day weekend aircraft open-cockpit & classic vehicle festival at The Hangar Flight Museum.",
+      "hosts": [
+        {
+          "museum_id": 2710,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-20",
+          "end_date": "2026-06-21",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Father's Day Weekend, June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-and-wheels-fly-in",
+      "name": "Wings and Wheels Fly-In",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels / Fly-In",
+      "status": "active",
+      "frequency": "Annual (June)",
+      "website": "https://oregonaviation.org/",
+      "description": "Annual vintage aircraft fly-in and car show at Cottage Grove State Airport hosted by Oregon Aviation Historical Society.",
+      "hosts": [
+        {
+          "museum_id": 770,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-27",
+          "end_date": "2026-06-27",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Late June 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-and-wheels-minot",
+      "name": "Wings and Wheels",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (July)",
+      "website": "https://dakotaterritoryairmuseum.com/",
+      "description": "Annual summer event featuring warbird displays and flying heritage showcase at Minot International Airport.",
+      "hosts": [
+        {
+          "museum_id": 3751,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-07-15",
+          "end_date": "2026-07-15",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Mid-July 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-and-wheels-webb-city",
+      "name": "Wings and Wheels",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels / Fly-In",
+      "status": "active",
+      "frequency": "Annual (Late September)",
+      "website": "https://freedomofflightmuseum.org/",
+      "description": "Annual aviation & classic vehicle event hosted by Freedom of Flight Museum at Joplin Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 367,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "September 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-09-25",
+          "end_date": "2027-09-25",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-of-history-open-house-airport-fly-in",
+      "name": "Wings of History Open House & Airport Fly-In",
+      "category": "fly_in",
+      "type_label": "Fly-In / Open House",
+      "status": "active",
+      "frequency": "Annual (October)",
+      "website": "https://www.wingsofhistory.org/",
+      "description": "Annual museum open house held in conjunction with San Martin Airport Fly-In.",
+      "hosts": [
+        {
+          "museum_id": 89,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "October 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (October 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-over-camarillo-air-show",
+      "name": "Wings Over Camarillo Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (3rd Weekend of August)",
+      "website": "https://www.wingsovercamarillo.com/",
+      "description": "Major Southern California warbird & aerobatic airshow at Camarillo Airport co-hosted with CAF Southern California Wing.",
+      "hosts": [
+        {
+          "museum_id": 61,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-15",
+          "end_date": "2026-08-16",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-08-21",
+          "end_date": "2027-08-22",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-over-north-georgia",
+      "name": "Wings Over North Georgia",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (Spring / Fall)",
+      "website": "https://www.wingsovernorthgeorgia.com/",
+      "description": "Major Georgia airshow at Richard B. Russell Regional Airport directly adjacent to The Museum of Flight -- Rome.",
+      "hosts": [
+        {
+          "museum_id": 3295,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-03",
+          "end_date": "2026-04-04",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-over-shellharbour",
+      "name": "Wings Over Shellharbour",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Annual (May)",
+      "website": "https://wingsovershellharbour.com.au/",
+      "description": "Major NSW airshow at Shellharbour Airport anchored by HARS Aviation Museum's flying fleet (Super Constellation, Catalina, Caribou, etc.).",
+      "hosts": [
+        {
+          "museum_id": 2854,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-05-16",
+          "end_date": "2026-05-17",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-05-22",
+          "end_date": "2027-05-23",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-over-solano-open-house-air-show",
+      "name": "Wings Over Solano Open House & Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "active",
+      "frequency": "Biennial (Spring)",
+      "website": "https://www.travisafbaviationmuseum.org/",
+      "description": "Travis AFB airshow held alongside Travis Air Force Base Aviation Museum.",
+      "hosts": [
+        {
+          "museum_id": 98,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-04-25",
+          "end_date": "2026-04-26",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Biennial, 2028 expected)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-over-wine-country-air-show",
+      "name": "Wings Over Wine Country Air Show",
+      "category": "airshow",
+      "type_label": "Airshow",
+      "status": "paused",
+      "frequency": "Historically Annual (September)",
+      "website": "https://pacificcoastairmuseum.org/events/",
+      "description": "Historically Pacific Coast Air Museum's signature airshow at Sonoma County Airport; currently on hiatus in favor of ground/open-cockpit events.",
+      "hosts": [
+        {
+          "museum_id": 93,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "On Hiatus",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "On Hiatus (Replaced by Wheels & Wings Car Show)",
+          "note": null,
+          "tentative": false,
+          "cancelled": true
+        }
+      ]
+    },
+    {
+      "slug": "wings-wheels-a-georgetown-fall-festival",
+      "name": "Wings & Wheels - A Georgetown Fall Festival",
+      "category": "fly_in",
+      "type_label": "Wings & Wheels / Fly-In",
+      "status": "active",
+      "frequency": "Annual (Early October)",
+      "website": "https://www.wings-wheels.com/",
+      "description": "Annual warbird fly-in, aerial demonstrations, and car festival at Delaware Coastal Airport with Delaware Aviation Museum (B-25 Panchito).",
+      "hosts": [
+        {
+          "museum_id": 3396,
+          "role": "on_site"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-10-02",
+          "end_date": "2026-10-03",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-10-01",
+          "end_date": "2027-10-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-wheels-airshow",
+      "name": "Wings & Wheels Airshow",
+      "category": "airshow",
+      "type_label": "Wings & Wheels / Airshow",
+      "status": "active",
+      "frequency": "Annual (Early August)",
+      "website": "https://owlshead.org/series/wings-and-wheels/",
+      "description": "Flagship annual aerobatic airshow, vintage aircraft demonstrations, and classic car festival at Knox County Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 3346,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-08-01",
+          "end_date": "2026-08-02",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Early August 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "wings-wheels-family-fun-day",
+      "name": "Wings & Wheels Family Fun Day",
+      "category": "flying_day",
+      "type_label": "Wings & Wheels / Flying Display",
+      "status": "active",
+      "frequency": "Annual (Summer)",
+      "website": "https://www.harvards.com/",
+      "description": "Annual Harvard formation flying showcase and family aviation day at Tillsonburg Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 2821,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "Summer 2026",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": null,
+          "end_date": null,
+          "date_text": "TBA (Summer 2027)",
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    },
+    {
+      "slug": "world-war-ii-weekend-a-gathering-of-warbirds",
+      "name": "World War II Weekend - A Gathering of Warbirds",
+      "category": "airshow",
+      "type_label": "Warbird Airshow",
+      "status": "active",
+      "frequency": "Annual (Early June)",
+      "website": "https://www.maam.org/wwii/",
+      "description": "36th annual WWII living-history festival and major warbird airshow at Reading Regional Airport.",
+      "hosts": [
+        {
+          "museum_id": 3169,
+          "role": "host"
+        }
+      ],
+      "occurrences": [
+        {
+          "year": 2026,
+          "start_date": "2026-06-05",
+          "end_date": "2026-06-07",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        },
+        {
+          "year": 2027,
+          "start_date": "2027-06-04",
+          "end_date": "2027-06-06",
+          "date_text": null,
+          "note": null,
+          "tentative": false,
+          "cancelled": false
+        }
+      ]
+    }
+  ],
+  "unmatched": [
+    {
+      "museum_name": "Fantasy of Flight",
+      "city": "Polk City",
+      "country": "United States",
+      "event_name": "Mustangs & Mustangs / Splash-In & Flying Demonstrations",
+      "reason": "museum not in airplane.museum"
+    },
+    {
+      "museum_name": "Florida Air Museum / Aerospace Center for Excellence",
+      "city": "Lakeland",
+      "country": "United States",
+      "event_name": "SUN 'n FUN Aerospace Expo",
+      "reason": "museum not in airplane.museum"
+    },
+    {
+      "museum_name": "Hunter Warbirds Aviation Attraction",
+      "city": "Scone",
+      "country": "Australia",
+      "event_name": "Warbirds Over Scone",
+      "reason": "museum not in airplane.museum"
+    }
+  ]
+}
