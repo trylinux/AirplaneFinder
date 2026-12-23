@@ -1,0 +1,137 @@
+{
+  "note": "Not for bulk intake until full retrieval and curator evidence check. Official indexed excerpts and historical inventory where applicable; candidate event statements require further review.",
+  "candidate_rows": [
+    {
+      "aircraft_id": 43,
+      "expected_identity": {
+        "full_designation": "B-36J",
+        "tail_number": "52-2220",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "transfer",
+      "title": "Ferry flight to the museum",
+      "event_year": 1959,
+      "event_month": 4,
+      "event_day": 30,
+      "is_approximate": false,
+      "description": "The museum identifies its B-36J as the aircraft making the last B-36 flight, from Davis-Monthan AFB to Dayton.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197636/convair-b-36j-peacemaker/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 53,
+      "expected_identity": {
+        "full_designation": "F-22A",
+        "tail_number": "91-4003",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "built",
+      "title": "Rolled off the assembly line",
+      "event_year": 1999,
+      "event_month": 5,
+      "event_day": 22,
+      "is_approximate": false,
+      "description": "Museum identifies serial 91-4003 as the aircraft completed on this date in Georgia.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196040/AFmuseum/lockheed-martin-f-22a-raptor/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 53,
+      "expected_identity": {
+        "full_designation": "F-22A",
+        "tail_number": "91-4003",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "transfer",
+      "title": "Arrived at the museum",
+      "event_year": 2007,
+      "event_month": 1,
+      "event_day": null,
+      "is_approximate": false,
+      "description": "After completing its test work, 91-4003 was received by the museum.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196040/AFmuseum/lockheed-martin-f-22a-raptor/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 4096,
+      "expected_identity": {
+        "full_designation": "Ca.36",
+        "tail_number": "2378",
+        "is_replica": false
+      },
+      "event_type": "transfer",
+      "title": "Acquired from Caproni museum",
+      "event_year": 1987,
+      "event_month": null,
+      "event_day": null,
+      "is_approximate": false,
+      "description": "The Dayton museum received its original Ca.36 from the Caproni museum in Taliedo, Italy.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197396/caproni-ca-36/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 4125,
+      "expected_identity": {
+        "full_designation": "B-17F",
+        "tail_number": "41-24485",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "transfer",
+      "title": "Moved from Memphis to Dayton",
+      "event_year": 2005,
+      "event_month": null,
+      "event_day": null,
+      "is_approximate": false,
+      "description": "Memphis Belle was relocated to the Air Force museum after its loan to Memphis.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195966/boeing-b-17f-memphis-belle/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 4125,
+      "expected_identity": {
+        "full_designation": "B-17F",
+        "tail_number": "41-24485",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "display",
+      "title": "Public exhibit opened",
+      "event_year": 2018,
+      "event_month": 5,
+      "event_day": 17,
+      "is_approximate": false,
+      "description": "The museum’s exhibit announcement confirms this date for the restored Memphis Belle’s public opening.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Upcoming/Boeing-B-17F-Memphis-Belle-Exhibit-Opening-May-17-2018/",
+      "is_published": false
+    },
+    {
+      "aircraft_id": 123,
+      "expected_identity": {
+        "full_designation": "VC-137C",
+        "tail_number": "62-6000",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "event_type": "retirement",
+      "title": "Retired to the National Museum of the U.S. Air Force",
+      "event_year": 1998,
+      "event_month": 5,
+      "event_day": null,
+      "is_approximate": false,
+      "description": "SAM 26000 concluded its service and was transferred to the museum.",
+      "source_name": "National Museum of the U.S. Air Force fact sheet (indexed excerpt)",
+      "source_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195807/boeing-vc-137c-sam-26000/",
+      "is_published": false
+    }
+  ]
+}
