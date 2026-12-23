@@ -1,5 +1,5 @@
 {
-  "note": "100 existing research leads, not milestones. Source URL and expected identity from dated December 2026 source worksheets; live identity observations where captured, no source revalidation asserted for pending rows.",
+  "note": "100 distinct pre-existing research leads, not 100 milestone-verified histories. All IDs checked through public aircraft API and tail number matches the source worksheet; source-level identity and event confidence only for rows marked as checked. No current display claims.",
   "research_date": "2026-12-23",
   "items": [
     {
@@ -27,6 +27,7 @@
       "identity_observed": {
         "full_designation": "B-36J",
         "tail_number": "52-2220",
+        "construction_number": null,
         "is_replica": false,
         "operator_country": "US"
       },
@@ -58,6 +59,7 @@
       "identity_observed": {
         "full_designation": "F-22A",
         "tail_number": "91-4003",
+        "construction_number": null,
         "is_replica": false,
         "operator_country": "US"
       },
@@ -89,6 +91,7 @@
       "identity_observed": {
         "full_designation": "VC-137C",
         "tail_number": "62-6000",
+        "construction_number": null,
         "is_replica": false,
         "operator_country": "US"
       },
@@ -104,7 +107,9 @@
       "identity_observed": {
         "full_designation": "Ca.36",
         "tail_number": "2378",
-        "is_replica": false
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
       },
       "identity_status": "matches_source_worksheet",
       "research_status": "indexed_evidence_pending_full_retrieval"
@@ -262,6 +267,7 @@
       "identity_observed": {
         "full_designation": "B-17F",
         "tail_number": "41-24485",
+        "construction_number": null,
         "is_replica": false,
         "operator_country": "US"
       },
@@ -882,9 +888,15 @@
       "expected_tail_number": "58-6970",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-vc-137b-707-120sam-970-air-force-one",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "VC-137B",
+        "tail_number": "58-6970",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6385,
@@ -892,9 +904,15 @@
       "expected_tail_number": "N30RC",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aeronca-c-2",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "C-2",
+        "tail_number": "N30RC",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6386,
@@ -902,9 +920,15 @@
       "expected_tail_number": "N47427",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aeronca-l-3b-o-58b-grasshopper",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "L-3B",
+        "tail_number": "N47427",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6387,
@@ -912,9 +936,15 @@
       "expected_tail_number": "NX36DV",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/albatros-dva-reproduction",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "D.Va",
+        "tail_number": "NX36DV",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6388,
@@ -922,9 +952,15 @@
       "expected_tail_number": "N4648",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/alexander-eaglerock",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Eaglerock",
+        "tail_number": "N4648",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6389,
@@ -932,9 +968,15 @@
       "expected_tail_number": "N61SL",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/antonov-2-colt",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "An-2",
+        "tail_number": "N61SL",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6391,
@@ -942,9 +984,15 @@
       "expected_tail_number": "101.4",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/aviatik-berg-di",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "D.I",
+        "tail_number": "101.4",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6392,
@@ -952,9 +1000,15 @@
       "expected_tail_number": "51-11696",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/beech-c-45h-expeditor",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "C-45H",
+        "tail_number": "51-11696",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6393,
@@ -962,9 +1016,15 @@
       "expected_tail_number": "69-15140",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bell-uh-1h-iroquois-huey",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "UH-1H",
+        "tail_number": "69-15140",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6394,
@@ -972,9 +1032,15 @@
       "expected_tail_number": "N872H",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-100p-12f4b",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Model 100",
+        "tail_number": "N872H",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6395,
@@ -985,8 +1051,9 @@
       "identity_observed": {
         "full_designation": "Model 247D",
         "tail_number": "N13347",
-        "operator_country": "US",
-        "is_replica": false
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
       },
       "identity_status": "matches_source_worksheet",
       "research_status": "source_full_page_checked"
@@ -1000,8 +1067,9 @@
       "identity_observed": {
         "full_designation": "727-100",
         "tail_number": "N7001U",
-        "operator_country": "US",
-        "is_replica": false
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
       },
       "identity_status": "matches_source_worksheet",
       "research_status": "source_full_page_checked"
@@ -1015,8 +1083,9 @@
       "identity_observed": {
         "full_designation": "747-121",
         "tail_number": "N7470",
-        "operator_country": "US",
-        "is_replica": false
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
       },
       "identity_status": "matches_source_worksheet",
       "research_status": "source_full_page_checked"
@@ -1027,9 +1096,15 @@
       "expected_tail_number": "ZA003",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-787-dreamliner",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "787-8",
+        "tail_number": "ZA003",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6400,
@@ -1037,9 +1112,15 @@
       "expected_tail_number": "N224M",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-80a-1",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Model 80A-1",
+        "tail_number": "N224M",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6401,
@@ -1047,9 +1128,15 @@
       "expected_tail_number": "N1916",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-bw-replica",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "B&W-1A",
+        "tail_number": "N1916",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6402,
@@ -1057,9 +1144,15 @@
       "expected_tail_number": "42-29782",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-17f-flying-fortress",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "B-17F",
+        "tail_number": "42-29782",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6403,
@@ -1067,9 +1160,15 @@
       "expected_tail_number": "44-69729",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-29-superfortress",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "B-29",
+        "tail_number": "44-69729",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6404,
@@ -1077,9 +1176,15 @@
       "expected_tail_number": "59-2584",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-52g-stratofortress",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "B-52G",
+        "tail_number": "59-2584",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6405,
@@ -1087,9 +1192,15 @@
       "expected_tail_number": "91-00261",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/CH-47D-Chinook",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "CH-47D",
+        "tail_number": "91-00261",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6409,
@@ -1097,9 +1208,15 @@
       "expected_tail_number": "51-7066",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-wb-47e-stratojet",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "B-47E",
+        "tail_number": "51-7066",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6410,
@@ -1107,9 +1224,15 @@
       "expected_tail_number": "N4339",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowers-flybaby-1a",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Fly Baby-1A",
+        "tail_number": "N4339",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6411,
@@ -1117,9 +1240,15 @@
       "expected_tail_number": "N500F",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowers-flybaby-prototype",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Fly Baby",
+        "tail_number": "N500F",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6412,
@@ -1127,9 +1256,15 @@
       "expected_tail_number": "N25605",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/bowlus-hawley-ba-100-baby-albatross",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "BA-100",
+        "tail_number": "N25605",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6413,
@@ -1137,9 +1272,15 @@
       "expected_tail_number": "23363",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/canadair-cl-13b-sabre-mk-6",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "CL-13B",
+        "tail_number": "23363",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6415,
@@ -1147,9 +1288,15 @@
       "expected_tail_number": "N178V",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/cessna-cg-2-glider",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "CG-2",
+        "tail_number": "N178V",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6416,
@@ -1157,9 +1304,15 @@
       "expected_tail_number": "67-21363",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/Cessna-O-2A",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "O-2A",
+        "tail_number": "67-21363",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6418,
@@ -1170,8 +1323,9 @@
       "identity_observed": {
         "full_designation": "Concorde",
         "tail_number": "G-BOAG",
-        "operator_country": "GB",
-        "is_replica": false
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "GB"
       },
       "identity_status": "matches_source_worksheet",
       "research_status": "source_full_page_checked"
@@ -1182,9 +1336,15 @@
       "expected_tail_number": "44-4192",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/curtiss-p-40n-warhawk",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "P-40N",
+        "tail_number": "44-4192",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6421,
@@ -1192,9 +1352,15 @@
       "expected_tail_number": "N979K",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/curtiss-robertson-robin-c-1",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Robin C-1",
+        "tail_number": "N979K",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6422,
@@ -1202,9 +1368,15 @@
       "expected_tail_number": "N888WA",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/de-havilland-dh-106-comet-mk-4c",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Comet-4C",
+        "tail_number": "N888WA",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6424,
@@ -1212,9 +1384,15 @@
       "expected_tail_number": "154180",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-4f-skyhawk-ii",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "A-4F",
+        "tail_number": "154180",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6425,
@@ -1222,9 +1400,15 @@
       "expected_tail_number": "N1934D",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-dc-2",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "DC-2",
+        "tail_number": "N1934D",
+        "construction_number": "1368",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6426,
@@ -1232,9 +1416,15 @@
       "expected_tail_number": "N138D",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/douglas-dc-3",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "DC-3",
+        "tail_number": "N138D",
+        "construction_number": "2245",
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6427,
@@ -1242,9 +1432,15 @@
       "expected_tail_number": "N37161",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fairchild-24w",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Model 24W-41A",
+        "tail_number": "N37161",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6430,
@@ -1252,9 +1448,15 @@
       "expected_tail_number": "NX7557U",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-dviii-reproduction",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "D.VIII",
+        "tail_number": "NX7557U",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6431,
@@ -1262,9 +1464,15 @@
       "expected_tail_number": "NX2203",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-dri-reproduction",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Dr.I",
+        "tail_number": "NX2203",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6432,
@@ -1272,9 +1480,15 @@
       "expected_tail_number": "N3363G",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/fokker-eiii-reproduction",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "E.III",
+        "tail_number": "N3363G",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": "US"
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6434,
@@ -1282,9 +1496,15 @@
       "expected_tail_number": "74512",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/general-motors-eastern-fm-2-wildcat",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "FM-2",
+        "tail_number": "74512",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6435,
@@ -1292,9 +1512,15 @@
       "expected_tail_number": "88454",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/goodyear-f2g-1-super-corsair",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "F2G-1",
+        "tail_number": "88454",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6436,
@@ -1302,9 +1528,15 @@
       "expected_tail_number": "88382",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/goodyear-fg-1d-corsair",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "FG-1D",
+        "tail_number": "88382",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6437,
@@ -1312,9 +1544,15 @@
       "expected_tail_number": "NR77V",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/granville-brothers-gee-bee-z-city-springfield",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "Gee Bee Z",
+        "tail_number": "NR77V",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "blocked_catalog_replica_flag_conflicts_with_official_source"
     },
     {
       "aircraft_id": 6438,
@@ -1322,9 +1560,15 @@
       "expected_tail_number": "158794",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/grumman-6e-intruder",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "A-6E",
+        "tail_number": "158794",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6439,
@@ -1332,9 +1576,15 @@
       "expected_tail_number": "161884",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/Grumman-EA-6B-Prowler",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "EA-6B",
+        "tail_number": "161884",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     },
     {
       "aircraft_id": 6440,
@@ -1342,9 +1592,15 @@
       "expected_tail_number": "160382",
       "expected_museum_id": 24,
       "source_url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/grumman-f-14a-tomcat",
-      "identity_observed": null,
-      "identity_status": "pending",
-      "research_status": "pending_event_evidence"
+      "identity_observed": {
+        "full_designation": "F-14A",
+        "tail_number": "160382",
+        "construction_number": null,
+        "is_replica": false,
+        "operator_country": null
+      },
+      "identity_status": "matches_source_worksheet",
+      "research_status": "source_full_page_checked"
     }
   ]
 }
