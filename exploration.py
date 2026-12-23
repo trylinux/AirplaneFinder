@@ -5,7 +5,7 @@ from math import isfinite
 from flask import abort, jsonify, render_template, request
 from flask_login import current_user, login_required
 from sqlalchemy import and_, func, or_
-from sqlalchemy.orm import joinedload
+from sqlalchemy.orm import joinedload, lazyload
 
 from models import db, Aircraft, AircraftMuseum, AircraftHistoryEvent, Museum, haversine
 from logger import change_log
@@ -58,6 +58,108 @@ def history_fields(data):
         except (ValueError, OverflowError):
             raise ValueError('Enter a valid date (year 1–9999).') from None
     return clean
+
+
+# Import only proposed individual-airframe milestones. A bulk import is never
+# a publication action, and cannot create or change aircraft or exhibit rows.
+HISTORY_BULK_MAX = 500
+HISTORY_IDENTITY_FIELDS = ('full_designation', 'tail_number', 'construction_number',
+                           'operator_country', 'is_replica')
+HISTORY_EVENT_FIELDS = ('title', 'description', 'operator', 'location', 'registration',
+                        'source_name', 'source_url', 'event_type', 'event_year',
+                        'event_month', 'event_day', 'is_approximate', 'is_published')
+
+
+def _bulk_identity(aircraft, expected):
+    if not isinstance(expected, dict) or set(expected) - set(HISTORY_IDENTITY_FIELDS):
+        raise ValueError('expected_identity must contain supported identity fields.')
+    if not isinstance(expected.get('full_designation'), str) or not expected['full_designation'].strip():
+        raise ValueError('A full designation from the current catalog is required.')
+    if not any(isinstance(expected.get(key), str) and expected[key].strip()
+               for key in ('tail_number', 'construction_number')):
+        raise ValueError('A current tail number or construction number is required.')
+    for key, value in expected.items():
+        if value is None:
+            continue
+        if key == 'is_replica':
+            if not isinstance(value, bool):
+                raise ValueError('is_replica must be boolean.')
+        elif not isinstance(value, str) or not value.strip():
+            raise ValueError(f'{key} must be nonempty text or null.')
+        if getattr(aircraft, key) != value:
+            raise ValueError(f'Catalog identity mismatch: {key}.')
+
+
+def _event_key(fields):
+    # Conservative collision key: same type, title and date. Different
+    # descriptions/citations/precision flags for that key require review.
+    return (fields['event_type'], fields['title'].strip().casefold(),
+            fields['event_year'], fields['event_month'], fields['event_day'])
+
+
+def _event_content(fields):
+    # Publishing an existing draft does not turn a subsequent import into
+    # a different event. Nothing here changes the existing publication flag.
+    return {key: fields.get(key) for key in HISTORY_EVENT_FIELDS if key != 'is_published'}
+
+
+def plan_history_bulk(payload, locking=False):
+    if not isinstance(payload, dict) or set(payload) - {'rows', 'apply'}:
+        raise ValueError('Expected an object with rows and optional apply.')
+    apply = payload.get('apply', False)
+    if not isinstance(apply, bool):
+        raise ValueError('apply must be boolean.')
+    rows = payload.get('rows')
+    if not isinstance(rows, list) or not 1 <= len(rows) <= HISTORY_BULK_MAX:
+        raise ValueError(f'Choose between 1 and {HISTORY_BULK_MAX} rows.')
+    ids = sorted({row['aircraft_id'] for row in rows if isinstance(row, dict)
+                  and type(row.get('aircraft_id')) is int and 0 < row['aircraft_id'] <= 2147483647})
+    query = Aircraft.query.options(lazyload(Aircraft.aliases)).filter(Aircraft.id.in_(ids)).order_by(Aircraft.id)
+    if locking:
+        query = query.with_for_update()
+    aircraft_by_id = {aircraft.id: aircraft for aircraft in query.all()}
+    query = AircraftHistoryEvent.query.filter(AircraftHistoryEvent.aircraft_id.in_(ids))
+    if locking:
+        # Use a current read after acquiring airframe locks even under MySQL
+        # repeatable-read isolation. Concurrent bulk applies serialize.
+        query = query.with_for_update()
+    known = {}
+    for event in query.all():
+        fields = {key: getattr(event, key) for key in HISTORY_EVENT_FIELDS}
+        known.setdefault((event.aircraft_id, _event_key(fields)), []).append(
+            (_event_content(fields), event.id))
+    results, proposed = [], []
+    allowed = set(HISTORY_EVENT_FIELDS) | {'aircraft_id', 'expected_identity'}
+    for index, row in enumerate(rows):
+        result = {'index': index}
+        try:
+            if not isinstance(row, dict) or set(row) - allowed:
+                raise ValueError('Unknown field or non-object row.')
+            aircraft_id = positive_int(row.get('aircraft_id'), 'aircraft_id', 2147483647)
+            result['aircraft_id'] = aircraft_id
+            aircraft = aircraft_by_id.get(aircraft_id)
+            if aircraft is None:
+                raise ValueError('Aircraft does not exist.')
+            _bulk_identity(aircraft, row.get('expected_identity'))
+            if row.get('is_published', False) is not False:
+                raise ValueError('Bulk import only accepts unpublished milestones.')
+            fields = history_fields({**row, 'is_published': False})
+            content = _event_content(fields)
+            key = (aircraft_id, _event_key(fields))
+            matches = known.get(key, [])
+            if matches:
+                if len(matches) == 1 and matches[0][0] == content:
+                    result.update(status='duplicate', event_id=matches[0][1])
+                else:
+                    result.update(status='conflict', error='Existing or proposed milestone has the same event key; review manually.')
+            else:
+                known[key] = [(content, None)]
+                proposed.append((index, aircraft_id, fields))
+                result.update(status='draft')
+        except ValueError as exc:
+            result.update(status='invalid', error=str(exc))
+        results.append(result)
+    return results, proposed
 
 
 def museum_map_data():
@@ -304,6 +406,39 @@ def register_exploration(app, api_auth_required, get_user, increment_contributio
         db.session.commit()
         change_log.info(f'HISTORY_CREATE id={event.id} aircraft={aircraft_id} by={user.username}')
         return jsonify(event.to_dict()), 201
+
+
+    @app.route('/api/v1/history/bulk', methods=['POST'])
+    @api_auth_required('readwrite')
+    def api_bulk_history():
+        payload = request.get_json(silent=True)
+        apply = isinstance(payload, dict) and payload.get('apply') is True
+        try:
+            results, proposed = plan_history_bulk(payload, locking=apply)
+        except ValueError as exc:
+            return jsonify(error=str(exc)), 400
+        blocked = any(row['status'] in ('invalid', 'conflict') for row in results)
+        if apply and not blocked:
+            user = get_user()
+            events = []
+            for index, aircraft_id, fields in proposed:
+                event = AircraftHistoryEvent(aircraft_id=aircraft_id, created_by=user.id,
+                                             updated_by=user.id, **fields)
+                db.session.add(event)
+                events.append((index, event))
+            if events:
+                # Contribution counter is a batch operation, not one action per source.
+                increment_contribution()
+                db.session.flush()
+                for index, event in events:
+                    results[index].update(event_id=event.id, status='created')
+            db.session.commit()
+            if events:
+                change_log.info(f'HISTORY_BULK_DRAFT count={len(events)} by={user.username}')
+        else:
+            db.session.rollback()
+        return jsonify(applied=apply and not blocked, blocked=blocked,
+                       rows=results, created=sum(r['status'] == 'created' for r in results)), (400 if blocked else 200)
 
     @app.route('/api/v1/history/<int:event_id>', methods=['PUT', 'PATCH'])
     @api_auth_required('readwrite')
