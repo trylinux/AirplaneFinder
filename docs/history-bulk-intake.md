@@ -99,6 +99,16 @@ all historical events.
 
 Check the cited evidence and identity again, especially contested service,
 serial transfers, restoration vs replica, and exhibit/ownership distinctions.
+List the per-airframe curator page paths from the successful apply receipt:
+
+```sh
+jq -r '.rows[] | select(.status == "created") | .aircraft_id' applied.json \\
+  | sort -nu | sed 's|^|/admin/aircraft/|; s|$|/history|'
+```
+
+Open those paths on the same intended environment. Use the returned event IDs
+when reconciling each event against the management API; duplicates on a retry
+may refer to an already reviewed event, so keep the first successful receipt.
 Review each draft at `/admin/aircraft/{id}/history`, edit inaccuracies, and
 explicitly check **Publish this milestone** only when approved, then save.
 Managers/data admins can do this using the existing editor. The protected GET
