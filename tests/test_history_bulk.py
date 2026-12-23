@@ -1,7 +1,15 @@
 """Bulk history review uses the same permission, identity and publication boundaries."""
 import pytest
 
-from test_exploration import login_as, milestone
+def login_as(client, user):
+    client.post('/logout')
+    response = client.post('/login', data={'username': user.username, 'password': 'Tester-1234'})
+    assert response.status_code == 302
+
+
+def milestone():
+    return {'title': 'Delivered to operator', 'event_type': 'delivered', 'event_year': 1954,
+            'source_name': 'Museum archive, page 12'}
 
 
 URL = '/api/v1/history/bulk'
