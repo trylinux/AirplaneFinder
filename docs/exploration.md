@@ -55,6 +55,9 @@ status or registration. They do not automatically move an aircraft between museu
 | POST `/api/v1/aircraft/{id}/history` | `readwrite` |
 | PUT/PATCH `/api/v1/history/{event_id}` | `readwrite`, partial edits |
 | DELETE `/api/v1/history/{event_id}` | `admin` data permission |
+| POST `/api/v1/history/bulk` | `readwrite`, preview or draft-only atomic intake |
+
+For research batches, see the [draft intake and curator review runbook](history-bulk-intake.md).
 
 The existing account-role cap applies to keys. Managers and data admins may edit
 shared aircraft histories; only data admins delete entries. Deleting an airframe
