@@ -1,0 +1,11 @@
+# Yanks Air Museum visitor research — December 2026
+
+Visitor supplied 73 photos and access/replica/ownership observations on December 24, 2026. Actual photo capture date is not independently established. This is a review-only supplement to the separate 100-airframe pilot, not production publication. The images are not copied into the repository. Sources are identified by exhibit placard title and upload date; use original photographs for curator review. Where the Aeronca sign is blurry, the museum's own collection page confirms the dates.
+
+- **drafts_exact_identity.json**: 105 candidate milestones for 18 airframes currently linked to museum 65; every row matches a current public record's exact stable ID, designation, and known identifier, and includes a source citation and an unpublished flag. Validated structurally (unique event keys, partial dates and explicit apply=false). The target-specific authenticated dry run is still required and must be clean before draft creation. These are not curator-approved facts. Existing descriptions may overlap but do not populate histories.
+- **catalog_review.md**: Visitor observations, exact tail evidence, public-catalog mismatches, proposed access/partial/replica corrections, identity and ownership checks. Review against all-status data before changing current fields. Not executable.
+- **history_candidates_held.md**: Placard histories for further airframes, including those with missing catalog identity, incorrect labels or dates, and ambiguous provenance. Do not bulk import that file; resolve exact identities first.
+
+The museum advertises guided restoration/boneyard tours at select times; neither the tours nor the museum's opening hours prove individual aircraft are regularly viewable. Keep the B-52 partial and non-display, conditional restoration hangar access, and boneyard location distinct from ownership. Keep the Blue Angels F/A-18's existing loan relationship and Wright Flyer's replica flag separate. Never use a history milestone to change live registration or current exhibit status.
+
+Operator runbook: [source-backed individual airframe history intake](../../docs/history-bulk-intake.md). Use a permitted editor key, preview only first, review blockers, explicitly create drafts only, and curate individually. No production writes were made during preparation.
